@@ -79,7 +79,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih antara Si MOSFET, SiC MOSFET, dan GaN HEMT untuk tiap tahap OBC dan DC-DC.</p>
   <h4>Poin bahasan</h4>
-  <p>Ketiadaan *reverse recovery* ($Q_{rr} \approx 0$) pada GaN dan sangat rendah pada SiC; frekuensi switching 100 kHz–500 kHz untuk memperkecil magnetik; penghematan rugi konduksi dan ukuran pendingin.</p>
+  <p>Ketiadaan <em>reverse recovery</em> ($Q_{rr} \approx 0$) pada GaN dan sangat rendah pada SiC; frekuensi switching 100 kHz–500 kHz untuk memperkecil magnetik; penghematan rugi konduksi dan ukuran pendingin.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>WBG (<em>Wide-Bandgap</em>): semikonduktor dengan celah pita energi > 2 eV (SiC ~3,26 eV, GaN ~3,4 eV vs Si ~1,1 eV); $FOM = R_{\mathrm{DS(on)}} \cdot Q_g$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -124,7 +124,7 @@
   <p><strong>Catatan:</strong> Memetakan syarat proteksi sentuh tidak langsung dan isolasi ganda pada EV.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan syarat isolasi dasar, penguat (*reinforced*), dan pemutusan cepat ke dalam desain PCB dan kabel.</p>
+  <p>Pembaca mampu menurunkan syarat isolasi dasar, penguat (<em>reinforced</em>), dan pemutusan cepat ke dalam desain PCB dan kabel.</p>
   <h4>Poin bahasan</h4>
   <p>Batas tegangan sentuh aman (60 V DC / 30 V AC RMS); waktu pelepasan tegangan kapasitor bus (< 1 s hingga < 60 V); syarat pemutusan kontaktor saat kondisi gangguan atau interlock terbuka.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -132,13 +132,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konstanta waktu pengosongan kapasitor: $t_d = R_d C_{\mathrm{bus}} \ln(V_0 / 60)$. Untuk $C_{\mathrm{bus}} = 1\text{ mF}$ dan $V_0 = 450\text{ V}$, agar $t_d \le 1\text{ s}$ dibutuhkan $R_d \le 496\,\Omega$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menghitung disipasi daya resistor *bleed* 500 $\Omega$ yang dipasang permanen pada 450 V ($P = V^2/R = 405\text{ W}$ — tidak mungkin), sehingga wajib memakai *active discharge* terpicu relai/MOSFET. Latihan: Hitung energi tersimpan pada kapasitor 1,5 mF di 800 V.</p>
+  <p>Contoh: Menghitung disipasi daya resistor <em>bleed</em> 500 $\Omega$ yang dipasang permanen pada 450 V ($P = V^2/R = 405\text{ W}$ — tidak mungkin), sehingga wajib memakai <em>active discharge</em> terpicu relai/MOSFET. Latihan: Hitung energi tersimpan pada kapasitor 1,5 mF di 800 V.</p>
   <h4>Batas Cakupan</h4>
   <p>Mengacu pada ketentuan dasar keselamatan tegangan tinggi EV. Sumber: IEC 61851-1 (2017); ISO 6469-3 (2021).</p>
   <h4>Keterkaitan</h4>
   <p>Berlanjut ke desain isolasi galvanik pada Bab 5, 8, dan 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasang resistor *passive bleed* kecil tanpa menghitung disipasi daya kontinu.</p>
+  <p>Memasang resistor <em>passive bleed</em> kecil tanpa menghitung disipasi daya kontinu.</p>
   </details>
   <details>
   <summary><h3>B. Batas Arus Bocor Tanah, RCD Tipe B, dan Kapasitansi Y</h3></summary>
@@ -187,21 +187,21 @@
   <p><strong>Catatan:</strong> Menghitung jarak fisik isolasi antar jalur HV dan LV pada PCB OBC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan *clearance* dan *creepage* untuk bus 400 V dan 800 V pada kondisi Pollution Degree 2/3.</p>
+  <p>Pembaca mampu menentukan <em>clearance</em> dan <em>creepage</em> untuk bus 400 V dan 800 V pada kondisi Pollution Degree 2/3.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbedaan *clearance* (lewat udara) vs *creepage* (sepanjang permukaan PCB); peran CTI (<em>Comparative Tracking Index</em>); penggunaan slot isolasi dan *conformal coating*; faktor koreksi ketinggian (> 2000 m dpl).</p>
+  <p>Perbedaan <em>clearance</em> (lewat udara) vs <em>creepage</em> (sepanjang permukaan PCB); peran CTI (<em>Comparative Tracking Index</em>); penggunaan slot isolasi dan <em>conformal coating</em>; faktor koreksi ketinggian (> 2000 m dpl).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>CTI: indeks ketahanan permukaan isolator terhadap pembentukan jalur konduktif; PD2 (<em>Pollution Degree 2</em>): lingkungan dengan kondensasi sesekali non-konduktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk isolasi diperkuat (*reinforced*) pada bus DC 400 V RMS/DC (Material Group IIIa, PD2), creepage tipikal $\ge 6{,}4\text{ mm}$–$8{,}0\text{ mm}$; pada 800 V meningkat secara proporsional atau membutuhkan *conformal coating* terverifikasi.</p>
+  <p>Untuk isolasi diperkuat (<em>reinforced</em>) pada bus DC 400 V RMS/DC (Material Group IIIa, PD2), creepage tipikal $\ge 6{,}4\text{ mm}$–$8{,}0\text{ mm}$; pada 800 V meningkat secara proporsional atau membutuhkan <em>conformal coating</em> terverifikasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada PCB OBC 7,4 kW yang ringkas, pembuatan *milled slot* selebar 2 mm di bawah *optocoupler* atau *isolated gate driver* secara efektif memutus jalur creepage permukaan. Latihan: Tentukan dampak pengoperasian kendaraan di pegunungan 3000 m terhadap *clearance* udara.</p>
+  <p>Contoh: Pada PCB OBC 7,4 kW yang ringkas, pembuatan <em>milled slot</em> selebar 2 mm di bawah <em>optocoupler</em> atau <em>isolated gate driver</em> secara efektif memutus jalur creepage permukaan. Latihan: Tentukan dampak pengoperasian kendaraan di pegunungan 3000 m terhadap <em>clearance</em> udara.</p>
   <h4>Batas Cakupan</h4>
   <p>Wajib dikonfirmasi terhadap tabel standar resmi saat sertifikasi. Sumber: ISO 6469-3 (2021); IEC 62368-1 (2018).</p>
   <h4>Keterkaitan</h4>
   <p>Dipakai dalam pedoman tata letak PCB Bab 13 dan uji Hi-Pot Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengukur jarak *clearance* dari tengah pad solder alih-alih tepi tembaga terluar.</p>
+  <p>Mengukur jarak <em>clearance</em> dari tengah pad solder alih-alih tepi tembaga terluar.</p>
   </details>
   <details>
   <summary><h3>E. Ringkasan Persyaratan Uji Sertifikasi Produk (UL 2202 &amp; UN ECE R100)</h3></summary>
@@ -236,13 +236,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu merancang anggaran tegangan dan daya di antara tahap PFC, bus DC antara, dan tahap DC-DC terisolasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Tahap 1 (AC-DC PFC): membentuk arus jala sinus dan menstabilkan bus DC 400 V (atau 700–800 V untuk 3-fasa); Tahap 2 (DC-DC terisolasi): menyediakan isolasi galvanik dan menyesuaikan tegangan lebar baterai (250–450 V atau 500–850 V); kapasitor *bulk* menyerap riak $2f_1$.</p>
+  <p>Tahap 1 (AC-DC PFC): membentuk arus jala sinus dan menstabilkan bus DC 400 V (atau 700–800 V untuk 3-fasa); Tahap 2 (DC-DC terisolasi): menyediakan isolasi galvanik dan menyesuaikan tegangan lebar baterai (250–450 V atau 500–850 V); kapasitor <em>bulk</em> menyerap riak $2f_1$.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Riak daya 1-fasa ($2f_1$): daya sesaat berosilasi dua kali frekuensi jala (100/120 Hz); kapasitor link DC ($C_{\mathrm{link}}$) menjaga agar riak tegangan bus terkendali.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus kapasitas link DC 1-fasa: $C_{\mathrm{link}} \ge \dfrac{P_o}{2\pi f_1 V_{\mathrm{dc}} \Delta V_{\mathrm{dc,pk-pk}}}$. Untuk $P_o = 6{,}6\text{ kW}$, $f_1 = 50\text{ Hz}$, $V_{\mathrm{dc}} = 400\text{ V}$, $\Delta V = 40\text{ V}$: $C_{\mathrm{link}} \approx 1{,}31\text{ mF}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada TI PMP22650 (7,4 kW 1-fasa), bank kapasitor *bulk* dirancang cukup untuk menahan riak 100 Hz tanpa mengganggu stabilitas kontrol CLLLC. Latihan: Mengapa OBC 3-fasa membutuhkan $C_{\mathrm{link}}$ jauh lebih kecil per kW?</p>
+  <p>Contoh: Pada TI PMP22650 (7,4 kW 1-fasa), bank kapasitor <em>bulk</em> dirancang cukup untuk menahan riak 100 Hz tanpa mengganggu stabilitas kontrol CLLLC. Latihan: Mengapa OBC 3-fasa membutuhkan $C_{\mathrm{link}}$ jauh lebih kecil per kW?</p>
   <h4>Batas Cakupan</h4>
   <p>Mengacu pada arsitektur standar industri. Sumber: TI TIDUF18A (2023); Erickson &amp; Maksimović (2020).</p>
   <h4>Keterkaitan</h4>
@@ -257,7 +257,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih arsitektur fasa berdasarkan daya target dan ketersediaan jaringan AC.</p>
   <h4>Poin bahasan</h4>
-  <p>1-fasa 230 V/16 A (3,7 kW) hingga 32 A (7,4 kW); 3-fasa 400 V/16 A (11 kW) hingga 32 A (22 kW); opsi *dual-mode* yang dapat berjalan pada 1-fasa maupun 3-fasa (misalnya Vienna rectifier atau 3-arm totem-pole).</p>
+  <p>1-fasa 230 V/16 A (3,7 kW) hingga 32 A (7,4 kW); 3-fasa 400 V/16 A (11 kW) hingga 32 A (22 kW); opsi <em>dual-mode</em> yang dapat berjalan pada 1-fasa maupun 3-fasa (misalnya Vienna rectifier atau 3-arm totem-pole).</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Three-phase 3-leg PFC</em>: jembatan aktif 6-sakelar untuk arus 3-fasa dua arah; Vienna rectifier: penyearah 3-fasa 3-level satu arah dengan efisiensi tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -278,19 +278,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan perbedaan perangkat keras dan kendali antara OBC searah dan dua arah.</p>
   <h4>Poin bahasan</h4>
-  <p>Ganti dioda jembatan dan dioda boost dengan MOSFET/SiC/GaN aktif; ganti tahap DC-DC LLC searah menjadi CLLLC atau DAB dua arah; tambahkan sinkronisasi PLL jala dan deteksi *anti-islanding* untuk mode V2G.</p>
+  <p>Ganti dioda jembatan dan dioda boost dengan MOSFET/SiC/GaN aktif; ganti tahap DC-DC LLC searah menjadi CLLLC atau DAB dua arah; tambahkan sinkronisasi PLL jala dan deteksi <em>anti-islanding</em> untuk mode V2G.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>V2L (<em>Vehicle-to-Load</em>): suplai peralatan AC standalone; V2H (<em>Vehicle-to-Home</em>): suplai rumah; V2G (<em>Vehicle-to-Grid</em>): injeksi daya ke jaringan utilitas.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Arah daya balik: mode V2L membentuk tegangan referensi $v_o(t) = 230\sqrt{2}\sin(2\pi 50 t)$ secara *grid-forming*; mode V2G mengatur arus $i_g(t)$ sinkron dengan tegangan jala (*grid-following*).</p>
+  <p>Arah daya balik: mode V2L membentuk tegangan referensi $v_o(t) = 230\sqrt{2}\sin(2\pi 50 t)$ secara <em>grid-forming</em>; mode V2G mengatur arus $i_g(t)$ sinkron dengan tegangan jala (<em>grid-following</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: TI TIDUF18A (PMP22650) mendukung pengisian 7,4 kW serta pengosongan balik ke jala AC 240 V melalui kontrol *interleaved totem-pole* dan CLLLC simetris. Latihan: Sebutkan 2 proteksi tambahan wajib saat beralih dari mode V2L ke mode V2G.</p>
+  <p>Contoh: TI TIDUF18A (PMP22650) mendukung pengisian 7,4 kW serta pengosongan balik ke jala AC 240 V melalui kontrol <em>interleaved totem-pole</em> dan CLLLC simetris. Latihan: Sebutkan 2 proteksi tambahan wajib saat beralih dari mode V2L ke mode V2G.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan detail V2G berada pada Bab 11; sertifikasi *grid-tie* dibahas terpisah. Sumber: TI TIDUF18A (2023); WattEcho (2024).</p>
+  <p>Pembahasan detail V2G berada pada Bab 11; sertifikasi <em>grid-tie</em> dibahas terpisah. Sumber: TI TIDUF18A (2023); WattEcho (2024).</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi jembatan menuju Bab 5 (CLLLC) dan Bab 11 (V2G/V2H).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyambungkan keluaran mode V2L langsung ke jala PLN tanpa proteksi *anti-islanding* dan *grid-tie sync*.</p>
+  <p>Menyambungkan keluaran mode V2L langsung ke jala PLN tanpa proteksi <em>anti-islanding</em> dan <em>grid-tie sync</em>.</p>
   </details>
   <details>
   <summary><h3>D. Profil Pengisian Baterai CC-CV dan Penyesuaian Kurva Daya</h3></summary>
@@ -299,7 +299,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerjemahkan kurva pengisian CC-CV baterai menjadi batas kerja tegangan-arus konverter.</p>
   <h4>Poin bahasan</h4>
-  <p>Tahap *pre-charge* (arus sangat kecil bila tegangan sel rendah); tahap *Constant Current* (CC) sampai batas tegangan paket; tahap *Constant Voltage* (CV) dengan penurunan arus hingga *cutoff* (C/20–C/10); kompensasi suhu sel.</p>
+  <p>Tahap <em>pre-charge</em> (arus sangat kecil bila tegangan sel rendah); tahap <em>Constant Current</em> (CC) sampai batas tegangan paket; tahap <em>Constant Voltage</em> (CV) dengan penurunan arus hingga <em>cutoff</em> (C/20–C/10); kompensasi suhu sel.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>CC (<em>Constant Current</em>): mode arus tetap; CV (<em>Constant Voltage</em>): mode tegangan tetap; SoC (<em>State of Charge</em>): persentase muatan baterai.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -320,19 +320,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menetapkan target W/L, W/kg, dan efisiensi puncak serta beban parsial pada spesifikasi proyek OBC.</p>
   <h4>Poin bahasan</h4>
-  <p>Evolusi densitas daya dari ~1 kW/L (generasi Si) menuju 3–4+ kW/L (generasi SiC/GaN terintegrasi pendingin cair); pentingnya efisiensi beban parsial 25–75%; kurva *derating* di atas suhu pendingin nominal (misalnya 65 °C).</p>
+  <p>Evolusi densitas daya dari ~1 kW/L (generasi Si) menuju 3–4+ kW/L (generasi SiC/GaN terintegrasi pendingin cair); pentingnya efisiensi beban parsial 25–75%; kurva <em>derating</em> di atas suhu pendingin nominal (misalnya 65 °C).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Densitas daya gravimetrik (kW/kg) dan volumetrik (kW/L); *derating*: pengurangan daya keluaran sengaja guna menjaga suhu sambungan ($T_j$) aman.</p>
+  <p>Densitas daya gravimetrik (kW/kg) dan volumetrik (kW/L); <em>derating</em>: pengurangan daya keluaran sengaja guna menjaga suhu sambungan ($T_j$) aman.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perhitungan volume rugi panas: $P_{\mathrm{loss}} = P_o \left(\frac{1}{\eta} - 1\right)$. Pada $P_o = 7{,}4\text{ kW}$ dan $\eta = 96{,}5\%$, $P_{\mathrm{loss}} \approx 268\text{ W}$ yang harus dibuang ke pelat pendingin cair.</p>
+  <p>Perhitungan volume rugi panas: $P_{\mathrm{loss}} = P_o \left(\frac{1}{\eta} - 1\right)$. Pada OBC 1-fasa $P_o = 3{,}7\text{ kW}$ dan $\eta = 95{,}0\%$, $P_{\mathrm{loss}} = 3700 \times (1/0{,}95 - 1) \approx 194{,}7\text{ W}$ yang harus dibuang ke pelat pendingin cair.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Peningkatan efisiensi dari 94% ke 97% pada OBC 11 kW memangkas panas buangan dari 702 W menjadi 340 W (hemat lebih dari 50% beban pendinginan). Latihan: Hitung panas buangan OBC 22 kW pada $\eta = 96\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Angka efisiensi puncak merujuk desain referensi TI TIDUF18A (96,5%). Sumber: TI TIDUF18A (2023); TI TIDUE54B (2018).</p>
+  <p>Rentang efisiensi nominal 94–97% merujuk tren industri OBC terintegrasi SiC/GaN (target spesifik PMP22650 7,4 kW dibahas terpisah pada Bab 15.B). Sumber: TI TIDUF18A (2023); TI TIDUE54B (2018).</p>
   <h4>Keterkaitan</h4>
   <p>Berlanjut ke Bab 12 (Manajemen Termal OBC dan DC-DC).</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya menargetkan efisiensi puncak 100% beban namun mengabaikan rugi *standby* dan *light-load*.</p>
+  <p>Hanya menargetkan efisiensi puncak 100% beban namun mengabaikan rugi <em>standby</em> dan <em>light-load</em>.</p>
   </details>
 </details>
 
@@ -346,7 +346,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menganalisis prinsip kerja lengan cepat (GaN/SiC) dan lengan lambat (Si) pada totem-pole PFC.</p>
   <h4>Poin bahasan</h4>
-  <p>Lengan cepat (65–100 kHz, dua fasa bergeser 180°); lengan lambat (50/60 Hz, penyearah sinkron tanpa rugi jembatan dioda); pengurangan riak arus bersih akibat pembatalan antar fasa (*ripple cancellation*).</p>
+  <p>Lengan cepat (65–100 kHz, dua fasa bergeser 180°); lengan lambat (50/60 Hz, penyearah sinkron tanpa rugi jembatan dioda); pengurangan riak arus bersih akibat pembatalan antar fasa (<em>ripple cancellation</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Interleaving</em> 2-fasa: dua konverter boost paralel dengan pergeseran fasa sinyal PWM sebesar $180^\circ$; lengan cepat: sakelar HF; lengan lambat: sakelar LF sinkron.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -358,7 +358,7 @@
   <h4>Keterkaitan</h4>
   <p>Melanjutkan materi PFC dasar di Buku 22 ke level daya tinggi EV.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan MOSFET Si biasa sebagai lengan cepat pada mode CCM sehingga *reverse recovery* memicu kegagalan *shoot-through*.</p>
+  <p>Menggunakan MOSFET Si biasa sebagai lengan cepat pada mode CCM sehingga <em>reverse recovery</em> memicu kegagalan <em>shoot-through</em>.</p>
   </details>
   <details>
   <summary><h3>B. Desain Induktor PFC Daya Tinggi dan Pembatalan Riak</h3></summary>
@@ -367,7 +367,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan $L_{\mathrm{pfc}}$, celah udara inti, dan kawat Litz/pelat tembaga agar tidak saturasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Target rasio riak arus $\Delta I_L / I_{\mathrm{pk}} = 20\%$–$40\%$; kerugian inti (*core loss* Steinmetz) vs tembaga (efek kulit &amp; proksimitas); pemilihan inti Sendust/High-Flux/ferit bercelah.</p>
+  <p>Target rasio riak arus $\Delta I_L / I_{\mathrm{pk}} = 20\%$–$40\%$; kerugian inti (<em>core loss</em> Steinmetz) vs tembaga (efek kulit &amp; proksimitas); pemilihan inti Sendust/High-Flux/ferit bercelah.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>$I_{\mathrm{pk}}$: arus puncak fundamental per fasa; $B_{\mathrm{sat}}$: rapat fluks saturasi inti; $L_{\mathrm{pfc}}$: induktansi per fasa.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -386,17 +386,17 @@
   <p><strong>Catatan:</strong> Menguraikan mekanisme lonjakan arus saat tegangan jala AC melewati nol dan cara meredamnya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan urutan *blanking* dan *soft-start* PWM di sekitar titik *zero-crossing* jala AC.</p>
+  <p>Pembaca mampu menerapkan urutan <em>blanking</em> dan <em>soft-start</em> PWM di sekitar titik <em>zero-crossing</em> jala AC.</p>
   <h4>Poin bahasan</h4>
-  <p>Penyebab lonjakan: ketidakmampuan mengontrol tegangan seketika akibat muatan $C_{\mathrm{oss}}$ saat sakelar LF bertukar polaritas; prosedur *soft-switching* ramp duty cycle saat $|v_{\mathrm{ac}}| < V_{\mathrm{zc}}$.</p>
+  <p>Penyebab lonjakan: ketidakmampuan mengontrol tegangan seketika akibat muatan $C_{\mathrm{oss}}$ saat sakelar LF bertukar polaritas; prosedur <em>soft-switching</em> ramp duty cycle saat $|v_{\mathrm{ac}}| < V_{\mathrm{zc}}$.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Zero-crossing spike</em>: pulsa arus sempit beramplitudo tinggi saat polaritas AC berbalik; <em>blanking window</em>: jeda mati PWM singkat di sekitar nol volt.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Durasi jeda aman tipikal ~100–300 $\mu$s (di sekitar sudut 0° dan 180° pada 50 Hz = 20 ms/siklus) dengan penaikan *duty cycle* bertahap selama beberapa siklus switching.</p>
+  <p>Durasi jeda aman tipikal ~100–300 $\mu$s (di sekitar sudut 0° dan 180° pada 50 Hz = 20 ms/siklus) dengan penaikan <em>duty cycle</em> bertahap selama beberapa siklus switching.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Penerapan strategi *soft-transition* pada TI TIDUE54B menekan lonjakan arus *zero-crossing* sehingga THDi total tetap di bawah 2%. Latihan: Hitung berapa persen siklus 50 Hz yang ditempati oleh jeda 200 $\mu$s.</p>
+  <p>Contoh: Penerapan strategi <em>soft-transition</em> pada TI TIDUE54B menekan lonjakan arus <em>zero-crossing</em> sehingga THDi total tetap di bawah 2%. Latihan: Hitung berapa persen siklus 50 Hz yang ditempati oleh jeda 200 $\mu$s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Memerlukan deteksi *zero-crossing* presisi via PLL digital. Sumber: TI TIDUE54B (2018); TI TIDUF18A (2023).</p>
+  <p>Memerlukan deteksi <em>zero-crossing</em> presisi via PLL digital. Sumber: TI TIDUE54B (2018); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
   <p>Diterapkan pada firmware DSP/MCU di Bab 7.</p>
   <h4>Kesalahan umum</h4>
@@ -407,15 +407,15 @@
   <p><strong>Catatan:</strong> Merancang kendali arus cepat dalam DSP dan kendali tegangan bus lambat agar harmonisa tetap rendah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan bandwidth loop arus, bandwidth loop tegangan, serta struktur *Phase-Locked Loop* (PLL).</p>
+  <p>Pembaca mampu menentukan bandwidth loop arus, bandwidth loop tegangan, serta struktur <em>Phase-Locked Loop</em> (PLL).</p>
   <h4>Poin bahasan</h4>
-  <p>Loop arus (bandwidth 2–5 kHz, PI + *feed-forward* tegangan jala); loop tegangan (bandwidth 5–15 Hz dengan *notch filter* 100/120 Hz); PLL ortogonal SOGI untuk melacak fasa dan frekuensi 50/60 Hz meski tegangan jala terdistorsi.</p>
+  <p>Loop arus (bandwidth 2–5 kHz, PI + <em>feed-forward</em> tegangan jala); loop tegangan (bandwidth 5–15 Hz dengan <em>notch filter</em> 100/120 Hz); PLL ortogonal SOGI untuk melacak fasa dan frekuensi 50/60 Hz meski tegangan jala terdistorsi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>SOGI-PLL (<em>Second-Order Generalized Integrator PLL</em>): algoritma pembentuk sinyal kuadratur 90° untuk sistem 1-fasa; *notch filter*: penapis penolak frekuensi tunggal ($2f_1$).</p>
+  <p>SOGI-PLL (<em>Second-Order Generalized Integrator PLL</em>): algoritma pembentuk sinyal kuadratur 90° untuk sistem 1-fasa; <em>notch filter</em>: penapis penolak frekuensi tunggal ($2f_1$).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Persamaan referensi arus PFC: $i_L^* = K_v (V_o^* - V_o) \cdot \dfrac{v_{\mathrm{in}}}{V_{\mathrm{in,rms}}^2}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Penggunaan *notch filter* pada 100 Hz menekan riak tegangan bus masuk ke referensi arus, menjaga THDi tetap rendah pada daya penuh 6,6 kW. Latihan: Mengapa bandwidth loop tegangan tidak boleh dipasang 200 Hz pada PFC 1-fasa?</p>
+  <p>Contoh: Penggunaan <em>notch filter</em> pada 100 Hz menekan riak tegangan bus masuk ke referensi arus, menjaga THDi tetap rendah pada daya penuh 6,6 kW. Latihan: Mengapa bandwidth loop tegangan tidak boleh dipasang 200 Hz pada PFC 1-fasa?</p>
   <h4>Batas Cakupan</h4>
   <p>Merujuk arsitektur kontrol C2000 pada dokumen referensi TI. Sumber: TI TIDUE54B (2018); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
@@ -425,20 +425,20 @@
   </details>
   <details>
   <summary><h3>E. Rangkaian Pre-Charge, Proteksi Inrush, dan Relai Bypass</h3></summary>
-  <p><strong>Catatan:</strong> Merancang proteksi pengisian awal kapasitor *bulk* agar tidak merusak sakelar dan sekering.</p>
+  <p><strong>Catatan:</strong> Merancang proteksi pengisian awal kapasitor <em>bulk</em> agar tidak merusak sakelar dan sekering.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung resistansi *pre-charge* dan waktu penutupan relai bypass saat *power-up*.</p>
+  <p>Pembaca mampu menghitung resistansi <em>pre-charge</em> dan waktu penutupan relai bypass saat <em>power-up</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Bahaya arus inrush tanpa pembatas saat bus DC kosong dihubungkan ke puncak 325 V; perbandingan NTC *thermistor* vs resistor *pre-charge* + relai/SCR bypass; deteksi *brownout* dan AC *surge*.</p>
+  <p>Bahaya arus inrush tanpa pembatas saat bus DC kosong dihubungkan ke puncak 325 V; perbandingan NTC <em>thermistor</em> vs resistor <em>pre-charge</em> + relai/SCR bypass; deteksi <em>brownout</em> dan AC <em>surge</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Inrush current</em>: lonjakan arus pengisian awal kapasitor saat tersambung ke sumber AC; <em>bypass relay</em>: sakelar mekanis/solid-state yang menghubung singkat resistor pembatas setelah tegangan bus mencapai ~85–90% puncak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Energi disipasi pada resistor *pre-charge* saat pengisian awal: $E_R \approx \tfrac{1}{2} C_{\mathrm{link}} V_{\mathrm{pk}}^2$. Pada $C = 1{,}3\text{ mF}$, $V_{\mathrm{pk}} = 325\text{ V}$: $E_R \approx 68{,}7\text{ J}$.</p>
+  <p>Energi disipasi pada resistor <em>pre-charge</em> saat pengisian awal: $E_R \approx \tfrac{1}{2} C_{\mathrm{link}} V_{\mathrm{pk}}^2$. Pada $C = 1{,}3\text{ mF}$, $V_{\mathrm{pk}} = 325\text{ V}$: $E_R \approx 68{,}7\text{ J}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika dipakai resistor *wirewound* 22 $\Omega$ (tahan pulsa 100 J), arus puncak awal terbatas menjadi $325 / 22 \approx 14{,}8\text{ A}$. Latihan: Hitung waktu pengisian $3\tau$ pada $R = 22\,\Omega$ dan $C = 1{,}3\text{ mF}$.</p>
+  <p>Contoh: Jika dipakai resistor <em>wirewound</em> 22 $\Omega$ (tahan pulsa 100 J), arus puncak awal terbatas menjadi $325 / 22 \approx 14{,}8\text{ A}$. Latihan: Hitung waktu pengisian $3\tau$ pada $R = 22\,\Omega$ dan $C = 1{,}3\text{ mF}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Nilai energi harus dicek terhadap rating *single-pulse* datasheet resistor. Sumber: TI TIDUE54B (2018); Rashid (2014).</p>
+  <p>Nilai energi harus dicek terhadap rating <em>single-pulse</em> datasheet resistor. Sumber: TI TIDUE54B (2018); Rashid (2014).</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan perlindungan masukan ke prosedur uji Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -456,7 +456,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan daerah kerja ZVS primer dan ZCS sekunder pada CLLLC 500 kHz.</p>
   <h4>Poin bahasan</h4>
-  <p>Penambahan induktor dan kapasitor resonansi di sisi sekunder membuat fungsi alih *forward* dan *reverse* simetris; pengoperasian *zero-voltage switching* (ZVS) penuh; tantangan rentang tegangan baterai lebar (250–450 V).</p>
+  <p>Penambahan induktor dan kapasitor resonansi di sisi sekunder membuat fungsi alih <em>forward</em> dan <em>reverse</em> simetris; pengoperasian <em>zero-voltage switching</em> (ZVS) penuh; tantangan rentang tegangan baterai lebar (250–450 V).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>CLLLC: konverter resonansi kapasitor-induktor-induktor-induktor-kapasitor simetris; ZVS (<em>Zero-Voltage Switching</em>): pensaklaran saat tegangan melintasi nol.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -475,17 +475,17 @@
   <p><strong>Catatan:</strong> Menganalisis kontrol aliran daya dua arah menggunakan sudut fasa antara jembatan primer dan sekunder.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan persamaan daya *Single Phase Shift* (SPS) dan memahami batas arus reaktifnya.</p>
+  <p>Pembaca mampu menurunkan persamaan daya <em>Single Phase Shift</em> (SPS) dan memahami batas arus reaktifnya.</p>
   <h4>Poin bahasan</h4>
-  <p>Dua full-bridge aktif dihubungkan oleh transformator dan induktor bocor $L_{\mathrm{lk}}$; kemudahan kendali arah daya hanya dengan membalik tanda sudut fasa $\phi$; kendala *circulating current* pada rasio tegangan jauh dari 1.</p>
+  <p>Dua full-bridge aktif dihubungkan oleh transformator dan induktor bocor $L_{\mathrm{lk}}$; kemudahan kendali arah daya hanya dengan membalik tanda sudut fasa $\phi$; kendala <em>circulating current</em> pada rasio tegangan jauh dari 1.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>SPS (<em>Single Phase Shift</em>): pergeseran fasa tunggal $\phi$ antara jembatan primer dan sekunder; DPS/TPS: modulasi dua/tiga derajat kebebasan untuk menekan rugi beban ringan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Daya transfer ideal SPS: $P = \dfrac{n V_1 V_2}{2\pi f_s L_{\mathrm{lk}}} \phi \left(1 - \dfrac{|\phi|}{\pi}\right)$, daya maksimum tercapai pada $|\phi| = \pi/2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $V_1 = 400\text{ V}$, $V_2 = 400\text{ V}$, $n = 1$, $f_s = 100\text{ kHz}$, dan $L_{\mathrm{lk}} = 10\,\mu\text{H}$, daya puncak teoretis mencapai $\approx 19{,}9\text{ kW}$. Latihan: Hitung sudut fasa $\phi$ untuk menyalurkan daya 6,6 kW.</p>
+  <p>Contoh: Pada $V_1 = 400\text{ V}$, $V_2 = 400\text{ V}$, $n = 1$, $f_s = 100\text{ kHz}$, dan $L_{\mathrm{lk}} = 10\,\mu\text{H}$, daya puncak teoretis mencapai tepat $20{,}0\text{ kW}$ ($P_{\max} = \frac{1 \cdot 400 \cdot 400}{2\pi \cdot 10^5 \cdot 10^{-5}} \cdot \frac{\pi}{2}(1 - \frac{1}{2}) = 20{.}000\text{ W}$). Latihan: Hitung sudut fasa $\phi$ untuk menyalurkan daya 6,6 kW.</p>
   <h4>Batas Cakupan</h4>
-  <p>Asumsi komponen ideal tanpa resistansi seri dan *dead-time*. Sumber: Rashid (2014); Erickson &amp; Maksimović (2020).</p>
+  <p>Asumsi komponen ideal tanpa resistansi seri dan <em>dead-time</em>. Sumber: Rashid (2014); Erickson &amp; Maksimović (2020).</p>
   <h4>Keterkaitan</h4>
   <p>Alternatif langsung bagi CLLLC di arsitektur OBC dua arah.</p>
   <h4>Kesalahan umum</h4>
@@ -498,7 +498,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih antara PSFB (searah), CLLLC, dan DAB berdasarkan spesifikasi OBC.</p>
   <h4>Poin bahasan</h4>
-  <p>PSFB (*Phase-Shifted Full Bridge*): matang untuk OBC searah, butuh induktor keluaran besar; CLLLC: efisiensi tertinggi dan EMI rendah pada GaN/SiC 250–500 kHz namun sulit di rentang tegangan sangat lebar; DAB: kendali sederhana, kuat di rentang lebar dan tegangan 800 V.</p>
+  <p>PSFB (<em>Phase-Shifted Full Bridge</em>): matang untuk OBC searah, butuh induktor keluaran besar; CLLLC: efisiensi tertinggi dan EMI rendah pada GaN/SiC 250–500 kHz namun sulit di rentang tegangan sangat lebar; DAB: kendali sederhana, kuat di rentang lebar dan tegangan 800 V.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Soft-switching range</em>: rentang tegangan dan beban tempat sakelar tetap mempertahankan ZVS.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -510,18 +510,18 @@
   <h4>Keterkaitan</h4>
   <p>Menjadi panduan keputusan arsitektur Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih CLLLC dengan bus DC tetap 400 V untuk baterai yang turun hingga 200 V tanpa mode *pulse skipping*.</p>
+  <p>Memilih CLLLC dengan bus DC tetap 400 V untuk baterai yang turun hingga 200 V tanpa mode <em>pulse skipping</em>.</p>
   </details>
   <details>
   <summary><h3>D. Desain Transformator Frekuensi Tinggi (Planar &amp; Kawat Litz)</h3></summary>
   <p><strong>Catatan:</strong> Merancang transformator isolasi 100–500 kHz yang ringkas, minim rugi kulit, dan memenuhi isolasi diperkuat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung rasio lilitan, luas inti, dan strategi lilitan *interleaved* untuk menekan induktansi bocor.</p>
+  <p>Pembaca mampu menghitung rasio lilitan, luas inti, dan strategi lilitan <em>interleaved</em> untuk menekan induktansi bocor.</p>
   <h4>Poin bahasan</h4>
-  <p>Perhitungan jumlah lilitan primer via Hukum Faraday; integrasi *leakage inductance* ke dalam tank resonansi; perbandingan transformator planar PCB vs inti PQ/EE kawat Litz; syarat isolasi kawat *triple-insulated* (TIW).</p>
+  <p>Perhitungan jumlah lilitan primer via Hukum Faraday; integrasi <em>leakage inductance</em> ke dalam tank resonansi; perbandingan transformator planar PCB vs inti PQ/EE kawat Litz; syarat isolasi kawat <em>triple-insulated</em> (TIW).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Skin depth</em> ($\delta$): kedalaman penetrasi arus bolak-balik di tembaga; TIW (<em>Triple Insulated Wire</em>): kawat berlapis isolasi tiga lapis yang lolos syarat *reinforced insulation*.</p>
+  <p><em>Skin depth</em> ($\delta$): kedalaman penetrasi arus bolak-balik di tembaga; TIW (<em>Triple Insulated Wire</em>): kawat berlapis isolasi tiga lapis yang lolos syarat <em>reinforced insulation</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlah lilitan minimum primer (gelombang persegi 50% duty): $N_p = \dfrac{V_1}{4\, f_s\, B_{\max}\, A_e}$. Kedalaman kulit tembaga pada 500 kHz: $\delta \approx 93\,\mu\text{m}$.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -531,22 +531,22 @@
   <h4>Keterkaitan</h4>
   <p>Terkait langsung dengan pengujian dielektrik Bab 2 dan manajemen termal Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan kawat email tunggal tebal 1,5 mm pada frekuensi 300 kHz sehingga rugi *eddy current* membakar belitan.</p>
+  <p>Menggunakan kawat email tunggal tebal 1,5 mm pada frekuensi 300 kHz sehingga rugi <em>eddy current</em> membakar belitan.</p>
   </details>
   <details>
   <summary><h3>E. Penyearahan Sinkron Sekunder dan Deteksi Arus Balik</h3></summary>
   <p><strong>Catatan:</strong> Mengoptimalkan sisi sekunder agar rugi konduksi dioda digantikan oleh MOSFET resistansi rendah.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang kendali *synchronous rectification* (SR) yang aman terhadap arus balik.</p>
+  <p>Pembaca mampu merancang kendali <em>synchronous rectification</em> (SR) yang aman terhadap arus balik.</p>
   <h4>Poin bahasan</h4>
-  <p>Penghematan rugi konduksi dari $V_f I_o$ menjadi $I_o^2 R_{\mathrm{DS(on)}}$; algoritma deteksi waktu mati SR pada CLLLC di atas dan di bawah $f_r$; proteksi terhadap *shoot-through* bila arus berbalik arah.</p>
+  <p>Penghematan rugi konduksi dari $V_f I_o$ menjadi $I_o^2 R_{\mathrm{DS(on)}}$; algoritma deteksi waktu mati SR pada CLLLC di atas dan di bawah $f_r$; proteksi terhadap <em>shoot-through</em> bila arus berbalik arah.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>SR (<em>Synchronous Rectification</em>): penggantian dioda penyearah pasif oleh sakelar aktif yang disulut sinkron dengan polaritas arus sekunder.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Titik impas rugi: $I_o^2 R_{\mathrm{DS(on)}} < V_f I_o \implies I_o R_{\mathrm{DS(on)}} < V_f$. Pada $R_{\mathrm{DS(on)}} = 15\text{ m}\Omega$ dan $V_f = 1{,}0\text{ V}$, SR menguntungkan di bawah 66 A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada arus keluaran 20 A, dioda SiC ($V_f \approx 1{,}2\text{ V}$) membuang 24 W per jalur, sedangkan MOSFET 20 m$\Omega$ hanya membuang 8 W. Latihan: Jelaskan bahaya mengaktifkan SR saat mode *light load* DCM.</p>
+  <p>Contoh: Pada arus keluaran 20 A, dioda SiC ($V_f \approx 1{,}2\text{ V}$) membuang 24 W per jalur, sedangkan MOSFET 20 m$\Omega$ hanya membuang 8 W. Latihan: Jelaskan bahaya mengaktifkan SR saat mode <em>light load</em> DCM.</p>
   <h4>Batas Cakupan</h4>
   <p>Merujuk teknik kendali SR digital. Sumber: TI TIDUF18A (2023); Rashid (2014).</p>
   <h4>Keterkaitan</h4>
@@ -572,7 +572,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Arus keluaran APM pada 3 kW / 13,8 V: $I_o = 3000 / 13{,}8 \approx 217{,}4\text{ A}$. Pada bus 48 V: $I_o = 62{,}5\text{ A}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kenaikan beban mendadak saat pompa ABS aktif dapat menarik lonjakan arus 50–100 A selama ratusan milidetik sehingga baterai 12 V LV tetap berperan sebagai penyangga (*buffer*). Latihan: Hitung rugi daya pada resistansi sambungan $2\text{ m}\Omega$ saat arus 200 A.</p>
+  <p>Contoh: Kenaikan beban mendadak saat pompa ABS aktif dapat menarik lonjakan arus 50–100 A selama ratusan milidetik sehingga baterai 12 V LV tetap berperan sebagai penyangga (<em>buffer</em>). Latihan: Hitung rugi daya pada resistansi sambungan $2\text{ m}\Omega$ saat arus 200 A.</p>
   <h4>Batas Cakupan</h4>
   <p>Standar sistem kelistrikan LV otomotif LV124/LV148. Sumber: ISO 6469-3 (2021); Rashid (2014).</p>
   <h4>Keterkaitan</h4>
@@ -585,15 +585,15 @@
   <p><strong>Catatan:</strong> Memilih dan menghitung komponen tahap penurunan tegangan rasio besar (400:14 atau 800:14).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menentukan rasio belitan, rugi konduksi sekunder, dan desain penyearah *center-tap* vs *current doubler*.</p>
+  <p>Pembaca mampu menentukan rasio belitan, rugi konduksi sekunder, dan desain penyearah <em>center-tap</em> vs <em>current doubler</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Rasio belitan sangat besar (misalnya $N_p : N_s = 28 : 1$ untuk 400 V ke 14 V); keunggulan *current doubler* untuk memangkas arus per induktor menjadi $I_o/2$; tantangan paralelisasi MOSFET sekunder berresistansi $< 1\text{ m}\Omega$.</p>
+  <p>Rasio belitan sangat besar (misalnya $N_p : N_s = 28 : 1$ untuk 400 V ke 14 V); keunggulan <em>current doubler</em> untuk memangkas arus per induktor menjadi $I_o/2$; tantangan paralelisasi MOSFET sekunder berresistansi $< 1\text{ m}\Omega$.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Current doubler rectifier</em>: penyearah sekunder dengan dua induktor identik yang masing-masing membawa setengah arus beban rata-rata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rasio tegangan ideal *current doubler* PSFB: $V_o = \dfrac{D_{\mathrm{eff}} V_{\mathrm{in}}}{2 n}$.</p>
+  <p>Rasio tegangan ideal <em>current doubler</em> PSFB: $V_o = \dfrac{D_{\mathrm{eff}} V_{\mathrm{in}}}{2 n}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk 200 A keluaran, struktur *current doubler* menggunakan dua induktor 100 A dengan frekuensi riak efektif $2f_s$, mengurangi panas tembaga pada PCB sekunder. Latihan: Tentukan rasio belitan ideal untuk APM 800 V ke 14 V dengan $D_{\mathrm{eff}} = 0{,}7$.</p>
+  <p>Contoh: Untuk 200 A keluaran, struktur <em>current doubler</em> menggunakan dua induktor 100 A dengan frekuensi riak efektif $2f_s$, mengurangi panas tembaga pada PCB sekunder. Latihan: Tentukan rasio belitan ideal untuk APM 800 V ke 14 V dengan $D_{\mathrm{eff}} = 0{,}7$.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan ideal belum memasukkan jatuh tegangan parasitik jalur tembaga. Sumber: Erickson &amp; Maksimović (2020); Rashid (2014).</p>
   <h4>Keterkaitan</h4>
@@ -606,15 +606,15 @@
   <p><strong>Catatan:</strong> Menjelaskan penghematan biaya, bobot, dan pendinginan dengan menyatukan OBC dan APM.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi risiko interferensi EMI dan pembagian saluran air pendingin pada unit *combo*.</p>
+  <p>Pembaca mampu mengidentifikasi risiko interferensi EMI dan pembagian saluran air pendingin pada unit <em>combo</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Berbagi pelat pendingin cair (*cold plate*), konektor HV, sekering masukan, dan kontroler pengawas; isolasi saluran sinyal LV dari switching daya tinggi OBC; kemudahan perakitan di ruang mesin EV.</p>
+  <p>Berbagi pelat pendingin cair (<em>cold plate</em>), konektor HV, sekering masukan, dan kontroler pengawas; isolasi saluran sinyal LV dari switching daya tinggi OBC; kemudahan perakitan di ruang mesin EV.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Combo OBC+DC/DC</em>: unit tunggal yang menggabungkan fungsi pengisian AC dan konversi HV-ke-12 V.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Anggaran termal gabungan: $Q_{\mathrm{tot}} = P_{\mathrm{loss,OBC}} + P_{\mathrm{loss,APM}}$. Contoh: 270 W + 150 W = 420 W harus dikelola dalam satu pelat pendingin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Banyak EV modern mengintegrasikan OBC 11 kW dan APM 3 kW dalam satu rumah aluminium kedap air IP67 untuk menghemat kabel HV eksternal. Latihan: Apa konsekuensi jika kontroler tunggal mengalami gangguan *reset*?</p>
+  <p>Contoh: Banyak EV modern mengintegrasikan OBC 11 kW dan APM 3 kW dalam satu rumah aluminium kedap air IP67 untuk menghemat kabel HV eksternal. Latihan: Apa konsekuensi jika kontroler tunggal mengalami gangguan <em>reset</em>?</p>
   <h4>Batas Cakupan</h4>
   <p>Pendekatan arsitektur industri otomotif. Sumber: TI TIDUF18A (2023); ISO 6469-3 (2021).</p>
   <h4>Keterkaitan</h4>
@@ -627,42 +627,42 @@
   <p><strong>Catatan:</strong> Menjamin ketersediaan daya kritis meskipun satu modul mengalami gangguan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan pembagian arus (*current sharing*) aktif maupun *droop* antara dua konverter.</p>
+  <p>Pembaca mampu menerapkan pembagian arus (<em>current sharing</em>) aktif maupun <em>droop</em> antara dua konverter.</p>
   <h4>Poin bahasan</h4>
-  <p>Metode *droop control* (sederhana tanpa kabel komunikasi) vs *active current sharing*; fungsi sakelar *OR-ing* MOSFET ideal; mode operasi *wake-up* saat pengisian agar baterai LV tidak terkuras.</p>
+  <p>Metode <em>droop control</em> (sederhana tanpa kabel komunikasi) vs <em>active current sharing</em>; fungsi sakelar <em>OR-ing</em> MOSFET ideal; mode operasi <em>wake-up</em> saat pengisian agar baterai LV tidak terkuras.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Droop control</em>: penurunan sengaja tegangan keluaran seiring naiknya arus beban untuk menyeimbangkan pembagian beban paralel secara alami.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Persamaan karakteristik *droop*: $V_o = V_{o0} - R_{\mathrm{droop}} I_o$. Pada $R_{\mathrm{droop}} = 5\text{ m}\Omega$, lonjakan 100 A menurunkan tegangan sebesar 0,5 V.</p>
+  <p>Persamaan karakteristik <em>droop</em>: $V_o = V_{o0} - R_{\mathrm{droop}} I_o$. Pada $R_{\mathrm{droop}} = 5\text{ m}\Omega$, lonjakan 100 A menurunkan tegangan sebesar 0,5 V.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selama sesi pengisian AC 6 jam, OBC menyalakan APM atau mengaktifkan *12 V maintenance mode* untuk menjaga muatan aki 12 V tetap penuh. Latihan: Hitung selisih arus antara dua modul identik jika $V_{o0}$ berbeda 50 mV dan $R_{\mathrm{droop}} = 5\text{ m}\Omega$.</p>
+  <p>Contoh: Selama sesi pengisian AC 6 jam, OBC menyalakan APM atau mengaktifkan <em>12 V maintenance mode</em> untuk menjaga muatan aki 12 V tetap penuh. Latihan: Hitung selisih arus antara dua modul identik jika $V_{o0}$ berbeda 50 mV dan $R_{\mathrm{droop}} = 5\text{ m}\Omega$.</p>
   <h4>Batas Cakupan</h4>
   <p>Sesuai praktik keselamatan sistem LV EV. Sumber: Erickson &amp; Maksimović (2020); ISO 6469-3 (2021).</p>
   <h4>Keterkaitan</h4>
   <p>Berinteraksi dengan manajemen baterai pada Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghubungkan paralel dua keluaran tegangan tetap murni tanpa *droop* atau *current sharing*.</p>
+  <p>Menghubungkan paralel dua keluaran tegangan tetap murni tanpa <em>droop</em> atau <em>current sharing</em>.</p>
   </details>
   <details>
   <summary><h3>E. Efisiensi Beban Ringan dan Mode Tidur (Low Quiescent Current)</h3></summary>
   <p><strong>Catatan:</strong> Menjaga agar baterai traksi tidak terkuras habis ketika EV diparkir berminggu-minggu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang mode *standby* APM dengan arus tenang (*quiescent*) sangat rendah.</p>
+  <p>Pembaca mampu merancang mode <em>standby</em> APM dengan arus tenang (<em>quiescent</em>) sangat rendah.</p>
   <h4>Poin bahasan</h4>
-  <p>Mode *burst/skip* pada beban < 10%; catu daya bantu (*bias supply*) terpisah berbasis flyback kecil; pemutusan relai HV saat kendaraan *sleep* dan pengisian ulang terjadwal dari HV ke LV.</p>
+  <p>Mode <em>burst/skip</em> pada beban < 10%; catu daya bantu (<em>bias supply</em>) terpisah berbasis flyback kecil; pemutusan relai HV saat kendaraan <em>sleep</em> dan pengisian ulang terjadwal dari HV ke LV.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Quiescent current</em> ($I_q$): arus yang ditarik modul saat aktif namun tanpa beban nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Energi hilang selama 30 hari parkir: $E = V I_q t$. Bila $V = 400\text{ V}$ dan $I_q = 10\text{ mA}$ (4 W), kerugian mencapai $2{,}88\text{ kWh}$ per bulan!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menurunkan daya *standby* unit OBC+APM dari 4 W menjadi 0,2 W saat *sleep* menjaga baterai traksi kehilangan kurang dari 0,15 kWh/bulan. Latihan: Hitung berapa hari baterai 12 V 45 Ah bertahan pada arus bocor 100 mA.</p>
+  <p>Contoh: Menurunkan daya <em>standby</em> unit OBC+APM dari 4 W menjadi 0,2 W saat <em>sleep</em> menjaga baterai traksi kehilangan kurang dari 0,15 kWh/bulan. Latihan: Hitung berapa hari baterai 12 V 45 Ah bertahan pada arus bocor 100 mA.</p>
   <h4>Batas Cakupan</h4>
   <p>Praktik standar otomotif LV124. Sumber: TI TIDUF18A (2023); Rashid (2014).</p>
   <h4>Keterkaitan</h4>
   <p>Diuji pada verifikasi bangku uji Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membiarkan DSP utama dan *gate driver* aktif penuh 24 jam meski kunci kontak EV dalam keadaan mati.</p>
+  <p>Membiarkan DSP utama dan <em>gate driver</em> aktif penuh 24 jam meski kunci kontak EV dalam keadaan mati.</p>
   </details>
 </details>
 
@@ -676,13 +676,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan alokasi timer PWM, ADC sinkron, dan komparator analog pada kontroler OBC.</p>
   <h4>Poin bahasan</h4>
-  <p>Penggunaan HRPWM (resolusi pikodetik) untuk CLLLC 500 kHz; *shadow register* agar pembaruan duty/periode bebas *glitch*; pemicuan ADC tepat di tengah pulsa PWM; komparator internal (*trip-zone*) untuk proteksi siklus-per-siklus.</p>
+  <p>Penggunaan HRPWM (resolusi pikodetik) untuk CLLLC 500 kHz; <em>shadow register</em> agar pembaruan duty/periode bebas <em>glitch</em>; pemicuan ADC tepat di tengah pulsa PWM; komparator internal (<em>trip-zone</em>) untuk proteksi siklus-per-siklus.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>HRPWM (<em>High-Resolution PWM</em>): modulasi lebar pulsa dengan langkah sub-nanodetik; <em>Trip-Zone</em>: jalur perangkat keras yang mematikan PWM dalam hitungan puluhan nanodetik tanpa menunggu interupsi CPU.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Resolusi frekuensi CLLLC pada 500 kHz dengan clock PWM 200 MHz biasa hanya 1 langkah = 5 ns (~1,25 kHz!), sedangkan HRPWM (150 ps) memberikan resolusi ~37 Hz.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: TI TIDUF18A memakai mikrokontroler real-time C2000 (TMS320F28003x/F28004x) untuk mengeksekusi kendali PFC dan CLLLC secara presisi. Latihan: Hitung resolusi *duty cycle* pada 100 kHz dengan clock 100 MHz.</p>
+  <p>Contoh: TI TIDUF18A memakai mikrokontroler real-time C2000 (TMS320F28003x/F28004x) untuk mengeksekusi kendali PFC dan CLLLC secara presisi. Latihan: Hitung resolusi <em>duty cycle</em> pada 100 kHz dengan clock 100 MHz.</p>
   <h4>Batas Cakupan</h4>
   <p>Berdasarkan arsitektur kontroler TI C2000 pada referensi resmi. Sumber: TI TIDUF18A (2023); TI TIDUE54B (2018).</p>
   <h4>Keterkaitan</h4>
@@ -692,16 +692,16 @@
   </details>
   <details>
   <summary><h3>B. Sensor Arus, Tegangan, dan Isolasi Sinyal Ukur</h3></summary>
-  <p><strong>Catatan:</strong> Memilih sensor arus Hall, shunt presisi, dan amplifier terisolasi dengan akurasi dan *bandwidth* tepat.</p>
+  <p><strong>Catatan:</strong> Memilih sensor arus Hall, shunt presisi, dan amplifier terisolasi dengan akurasi dan <em>bandwidth</em> tepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu merancang pengkondisian sinyal analog dari terminal HV ke pin ADC 3,3 V.</p>
   <h4>Poin bahasan</h4>
-  <p>Shunt resistansi rendah + *isolated modulator/amplifier* (presisi tinggi, tahan DC offset); sensor arus Hall *closed-loop* (bandwidth lebar, isolasi alami); pembagi tegangan HV dengan proteksi TVS dan filter anti-aliasing.</p>
+  <p>Shunt resistansi rendah + <em>isolated modulator/amplifier</em> (presisi tinggi, tahan DC offset); sensor arus Hall <em>closed-loop</em> (bandwidth lebar, isolasi alami); pembagi tegangan HV dengan proteksi TVS dan filter anti-aliasing.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>CMTI (<em>Common-Mode Transient Immunity</em>): ketahanan isolasi terhadap transien $dv/dt$ tinggi tanpa menghasilkan sinyal palsu (target > 50–100 kV/$\mu$s untuk GaN/SiC).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Filter anti-aliasing RC orde-1: $f_c = \dfrac{1}{2\pi R C}$, disetel pada $\approx 0{,}1$–$0{,}25\, f_{\mathrm{sample}}$ untuk mencegah *aliasing* harmonisa switching.</p>
+  <p>Filter anti-aliasing RC orde-1: $f_c = \dfrac{1}{2\pi R C}$, disetel pada $\approx 0{,}1$–$0{,}25\, f_{\mathrm{sample}}$ untuk mencegah <em>aliasing</em> harmonisa switching.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada tegangan 450 V, pembagi resistif 3 M$\Omega$ / 18 k$\Omega$ menghasilkan 2,68 V pada ADC 3,3 V dengan disipasi hanya 67 mW (dipakai 3–4 resistor seri agar rating tegangan aman). Latihan: Hitung disipasi resistor shunt 2 m$\Omega$ pada arus RMS 20 A.</p>
   <h4>Batas Cakupan</h4>
@@ -713,18 +713,18 @@
   </details>
   <details>
   <summary><h3>C. Mesin Status (State Machine) dan Sekuens Penyalaan OBC</h3></summary>
-  <p><strong>Catatan:</strong> Merancang alur transisi aman dari status *idle* hingga pengisian penuh dan pemadaman.</p>
+  <p><strong>Catatan:</strong> Merancang alur transisi aman dari status <em>idle</em> hingga pengisian penuh dan pemadaman.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuat diagram *state machine* deterministik untuk menangani mulai, isi, berhenti, dan gangguan.</p>
+  <p>Pembaca mampu membuat diagram <em>state machine</em> deterministik untuk menangani mulai, isi, berhenti, dan gangguan.</p>
   <h4>Poin bahasan</h4>
   <p>Status utama: INIT -> STANDBY -> HANDSHAKE (CP/BMS/PLC) -> PRECHARGE -> PFC_SOFTSTART -> DCDC_RAMP (CC/CV) -> SHUTDOWN / FAULT_LATCH.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Fault latch</em>: status penguncian gangguan yang mengharuskan pelepasan pemicu atau reset manual sebelum sistem boleh menyala kembali.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Syarat transisi `PRECHARGE -> PFC_SOFTSTART`: $V_{\mathrm{bus}} \ge 0{,}85\, V_{\mathrm{ac,pk}}$ DAN tidak ada *flag* IMD/HVIL aktif.</p>
+  <p>Syarat transisi `PRECHARGE -> PFC_SOFTSTART`: $V_{\mathrm{bus}} \ge 0{,}85\, V_{\mathrm{ac,pk}}$ DAN tidak ada <em>flag</em> IMD/HVIL aktif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika pengguna menekan tombol pelepas kunci konektor saat mengisi 7,4 kW, perubahan tegangan CP memicu penurunan arus cepat ke 0 A sebelum kontaktor DC membuka (mencegah busur listrik). Latihan: Urutkan langkah pemadaman darurat akibat *over-temperature*.</p>
+  <p>Contoh: Jika pengguna menekan tombol pelepas kunci konektor saat mengisi 7,4 kW, perubahan tegangan CP memicu penurunan arus cepat ke 0 A sebelum kontaktor DC membuka (mencegah busur listrik). Latihan: Urutkan langkah pemadaman darurat akibat <em>over-temperature</em>.</p>
   <h4>Batas Cakupan</h4>
   <p>Standar rekayasa perangkat lunak keselamatan tertanam. Sumber: IEC 61851-1 (2017); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
@@ -737,15 +737,15 @@
   <p><strong>Catatan:</strong> Mengimplementasikan mekanisme pengamanan berlapis di tingkat perangkat keras dan perangkat lunak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan ambang peringatan (*warning*), *derating*, dan *shutdown* keras (*trip*).</p>
+  <p>Pembaca mampu membedakan ambang peringatan (<em>warning</em>), <em>derating</em>, dan <em>shutdown</em> keras (<em>trip</em>).</p>
   <h4>Poin bahasan</h4>
-  <p>OVP (*Over-Voltage Protection*) bus DC dan baterai; OCP (*Over-Current Protection*) siklus-per-siklus; OTP (*Over-Temperature Protection*) NTC pada SiC/GaN dan magnetik; *watchdog timer* perangkat keras.</p>
+  <p>OVP (<em>Over-Voltage Protection</em>) bus DC dan baterai; OCP (<em>Over-Current Protection</em>) siklus-per-siklus; OTP (<em>Over-Temperature Protection</em>) NTC pada SiC/GaN dan magnetik; <em>watchdog timer</em> perangkat keras.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Hysteresis</em>: celah antara ambang pemicu gangguan dan ambang pemulihan agar sistem tidak berosilasi (*chattering*).</p>
+  <p><em>Hysteresis</em>: celah antara ambang pemicu gangguan dan ambang pemulihan agar sistem tidak berosilasi (<em>chattering</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Ambang berjenjang tipikal bus 400 V: nominal 400 V -> kontrol terbatas 420 V -> OVP perangkat lunak 435 V -> OVP komparator perangkat keras 450 V (rating kapasitor/MOSFET 500–650 V).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pengukuran suhu *heatsink* memicu *derating* linier mulai 75 °C dan mematikan daya total di 90 °C dengan *hysteresis* pemulihan 10 °C. Latihan: Mengapa rating tegangan kapasitor harus memiliki *margin* minimal 15–20% di atas titik OVP keras?</p>
+  <p>Contoh: Pengukuran suhu <em>heatsink</em> memicu <em>derating</em> linier mulai 75 °C dan mematikan daya total di 90 °C dengan <em>hysteresis</em> pemulihan 10 °C. Latihan: Mengapa rating tegangan kapasitor harus memiliki <em>margin</em> minimal 15–20% di atas titik OVP keras?</p>
   <h4>Batas Cakupan</h4>
   <p>Nilai ambang menyesuaikan spesifikasi komponen terpilih. Sumber: TI TIDUE54B (2018); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
@@ -758,13 +758,13 @@
   <p><strong>Catatan:</strong> Menyiapkan antarmuka pemeliharaan firmware lapangan yang aman pada unit pengisi daya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang pencatatan log gangguan (*black box*) dan pembaruan firmware terenkripsi.</p>
+  <p>Pembaca mampu merancang pencatatan log gangguan (<em>black box</em>) dan pembaruan firmware terenkripsi.</p>
   <h4>Poin bahasan</h4>
-  <p>Pencatatan kode gangguan UDS (ISO 14229) pada memori NVM/EEPROM; *bootloader* ganda (A/B bank) untuk mencegah *brick*; verifikasi tanda tangan kriptografi firmware (keamanan siber otomotif).</p>
+  <p>Pencatatan kode gangguan UDS (ISO 14229) pada memori NVM/EEPROM; <em>bootloader</em> ganda (A/B bank) untuk mencegah <em>brick</em>; verifikasi tanda tangan kriptografi firmware (keamanan siber otomotif).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>DTC (<em>Diagnostic Trouble Code</em>): kode gangguan standar otomotif; UDS (<em>Unified Diagnostic Services</em>): protokol diagnostik di atas CAN.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Anggaran ukuran memori log: 1 rekaman *snapshot* gangguan (tegangan, arus, suhu, timestamp, status state) $\approx 64\text{ byte}$; 100 rekaman hanya membutuhkan $6{,}4\text{ KB}$.</p>
+  <p>Anggaran ukuran memori log: 1 rekaman <em>snapshot</em> gangguan (tegangan, arus, suhu, timestamp, status state) $\approx 64\text{ byte}$; 100 rekaman hanya membutuhkan $6{,}4\text{ KB}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat OBC menolak mengisi daya, teknisi membaca DTC via CAN untuk mengetahui apakah penyebabnya OVP grid, suhu konektor tinggi, atau gangguan IMD. Latihan: Sebutkan risiko keamanan jika OBC memungkinkan pembaruan firmware tanpa autentikasi.</p>
   <h4>Batas Cakupan</h4>
@@ -772,7 +772,7 @@
   <h4>Keterkaitan</h4>
   <p>Menunjang keandalan layanan pada ekosistem CCS/ISO 15118 (Bab 10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpan pembaruan firmware tanpa mekanisme *rollback* bila listrik putus di tengah proses *flashing*.</p>
+  <p>Menyimpan pembaruan firmware tanpa mekanisme <em>rollback</em> bila listrik putus di tengah proses <em>flashing</em>.</p>
   </details>
 </details>
 
@@ -786,7 +786,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan komponen kunci yang menghubungkan port DC+/DC- ke bus paket baterai.</p>
   <h4>Poin bahasan</h4>
-  <p>Pemintasan penuh OBC; kontaktor DC positif &amp; negatif bertenaga tinggi (*HV DC contactor* dengan pemadam busur magnetik); sensor arus presisi; sekering HVDC berkecepatan tinggi; penguncian termal konektor.</p>
+  <p>Pemintasan penuh OBC; kontaktor DC positif &amp; negatif bertenaga tinggi (<em>HV DC contactor</em> dengan pemadam busur magnetik); sensor arus presisi; sekering HVDC berkecepatan tinggi; penguncian termal konektor.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>DCFC (<em>DC Fast Charging</em>): pengisian baterai langsung menggunakan arus searah dari kabinet eksternal; <em>Arc chute / magnetic blowout</em>: ruang pemadam busur listrik di dalam kontaktor DC.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -805,9 +805,9 @@
   <p><strong>Catatan:</strong> Menguraikan urutan keselamatan penyamaan tegangan sebelum kontaktor DC menutup.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang alur *cable check* dan *pre-charge matching* antara DCFC dan EV.</p>
+  <p>Pembaca mampu merancang alur <em>cable check</em> dan <em>pre-charge matching</em> antara DCFC dan EV.</p>
   <h4>Poin bahasan</h4>
-  <p>Tahap *cable check* oleh DCFC (uji tegangan tinggi 500–1000 V untuk memastikan isolasi kabel tidak bocor); penyesuaian tegangan keluaran DCFC hingga selisih $|V_{\mathrm{EVSE}} - V_{\mathrm{bat}}| < 20\text{ V}$ sebelum kontaktor menutup.</p>
+  <p>Tahap <em>cable check</em> oleh DCFC (uji tegangan tinggi 500–1000 V untuk memastikan isolasi kabel tidak bocor); penyesuaian tegangan keluaran DCFC hingga selisih $|V_{\mathrm{EVSE}} - V_{\mathrm{bat}}| < 20\text{ V}$ sebelum kontaktor menutup.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Cable check</em>: verifikasi isolasi otomatis kabel pengisian sebelum daya dialirkan; <em>welding detection</em>: pemeriksaan apakah kontak relai menempel/meleleh pasca pengisian.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -819,7 +819,7 @@
   <h4>Keterkaitan</h4>
   <p>Dipasangkan dengan logika BMS pada Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melewatkan pemeriksaan *welding detection* sehingga pin port DC berisiko bertegangan saat konektor dicabut.</p>
+  <p>Melewatkan pemeriksaan <em>welding detection</em> sehingga pin port DC berisiko bertegangan saat konektor dicabut.</p>
   </details>
   <details>
   <summary><h3>C. Boosting Tegangan 400 V ke 800 V untuk Kompatibilitas Stasiun Lama</h3></summary>
@@ -832,7 +832,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>Split-pack reconfiguration</em>: teknik menyambung dua setengah paket baterai secara seri saat berkendara (800 V) dan paralel saat mengisi daya di DCFC 400 V.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Daya maksimum pengisian EV 800 V di DCFC 400 V dengan boost 50 kW adalah 50 kW, sedangkan dengan *split-pack* paralel dapat memanfaatkan kapasitas penuh stasiun 400 V (misalnya 150 kW).</p>
+  <p>Daya maksimum pengisian EV 800 V di DCFC 400 V dengan boost 50 kW adalah 50 kW, sedangkan dengan <em>split-pack</em> paralel dapat memanfaatkan kapasitas penuh stasiun 400 V (misalnya 150 kW).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada rekonfigurasi paket, kontaktor tambahan memastikan tegangan kedua blok seimbang dalam batas ketat sebelum diparalelkan. Latihan: Sebutkan 2 risiko utama jika kedua sub-paket berbeda SoC saat disambung paralel.</p>
   <h4>Batas Cakupan</h4>
@@ -849,7 +849,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengevaluasi pemantauan termistor PT1000/NTC di port pengisian kendaraan.</p>
   <h4>Poin bahasan</h4>
-  <p>Penggunaan pendingin cair di kabel HPC (*High Power Charging*) untuk arus > 250 A; sensor suhu pada setiap pin DC+ dan DC-; strategi *current derating* otomatis saat suhu pin mendekati 85–90 °C.</p>
+  <p>Penggunaan pendingin cair di kabel HPC (<em>High Power Charging</em>) untuk arus > 250 A; sensor suhu pada setiap pin DC+ dan DC-; strategi <em>current derating</em> otomatis saat suhu pin mendekati 85–90 °C.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>HPC: pengisian berdaya tinggi ($\ge 150\text{ kW}$, umumnya 350–500 A); resistansi kontak pin tipikal $50$–$150\,\mu\Omega$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -870,9 +870,9 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memverifikasi batas riak arus frekuensi tinggi dan rendah sesuai IEC 61851-23.</p>
   <h4>Poin bahasan</h4>
-  <p>Batas riak arus puncak-ke-puncak agar tidak mempercepat pemanasan sel dan degradasi lithium plating; proteksi *short-circuit* eksternal; deteksi busur pada konektor.</p>
+  <p>Batas riak arus puncak-ke-puncak agar tidak mempercepat pemanasan sel dan degradasi lithium plating; proteksi <em>short-circuit</em> eksternal; deteksi busur pada konektor.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Current ripple</em>: komponen AC yang menumpang pada arus DC pengisian baterai; *lithium plating*: pengendapan logam litium berbahaya di anoda saat pengisian arus tinggi/dingin.</p>
+  <p><em>Current ripple</em>: komponen AC yang menumpang pada arus DC pengisian baterai; <em>lithium plating</em>: pengendapan logam litium berbahaya di anoda saat pengisian arus tinggi/dingin.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Batas praktis riak arus DCFC IEC 61851-23 umumnya $\le 5\%$ pada frekuensi rendah ($< 50\text{ Hz}$) dan $\le 5$–$9\text{ A}_{\mathrm{rms}}$ untuk pita menengah.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -894,15 +894,15 @@
   <p><strong>Catatan:</strong> Merancang pertukaran pesan terstruktur untuk mengatur setpoint tegangan dan arus secara dinamis.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun matriks sinyal CAN (ID, *cycle time*, timeout, CRC, *alive counter*) untuk pengisian aman.</p>
+  <p>Pembaca mampu menyusun matriks sinyal CAN (ID, <em>cycle time</em>, timeout, CRC, <em>alive counter</em>) untuk pengisian aman.</p>
   <h4>Poin bahasan</h4>
-  <p>Pesan dari BMS ke OBC: `V_req`, `I_req`, `Charge_Enable`, `Pack_Voltage`, `Max_Cell_V`, `Max_Temp`; pesan dari OBC ke BMS: `V_out`, `I_out`, `Fault_Status`, `AC_Limit`; proteksi *timeout* komunikasi (misalnya 200–500 ms).</p>
+  <p>Pesan dari BMS ke OBC: `V_req`, `I_req`, `Charge_Enable`, `Pack_Voltage`, `Max_Cell_V`, `Max_Temp`; pesan dari OBC ke BMS: `V_out`, `I_out`, `Fault_Status`, `AC_Limit`; proteksi <em>timeout</em> komunikasi (misalnya 200–500 ms).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>CAN (<em>Controller Area Network</em>): bus komunikasi diferensial tahan derau otomotif (500 kbps / CAN-FD 2–5 Mbps); <em>Alive counter</em>: penghitung berputar untuk mendeteksi pesan macet (*frozen frame*).</p>
+  <p>CAN (<em>Controller Area Network</em>): bus komunikasi diferensial tahan derau otomotif (500 kbps / CAN-FD 2–5 Mbps); <em>Alive counter</em>: penghitung berputar untuk mendeteksi pesan macet (<em>frozen frame</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Beban bus ideal CAN: $< 50\%$ untuk menjamin latensi rendah. Jika satu frame 128 bit dikirim tiap 10 ms pada 500 kbps, beban 1 pesan adalah $0{,}256 / 10 = 2{,}56\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika pesan `Charge_Enable` dari BMS terputus lebih dari 300 ms, OBC wajib menurunkan arus ke 0 A dan membuka kontaktor demi mencegah *overcharge*. Latihan: Mengapa *alive counter* dan CRC diperlukan di samping ID pesan standar?</p>
+  <p>Contoh: Jika pesan `Charge_Enable` dari BMS terputus lebih dari 300 ms, OBC wajib menurunkan arus ke 0 A dan membuka kontaktor demi mencegah <em>overcharge</em>. Latihan: Mengapa <em>alive counter</em> dan CRC diperlukan di samping ID pesan standar?</p>
   <h4>Batas Cakupan</h4>
   <p>Standar komunikasi ISO 11898-1 (CAN). Sumber: TI TIDUF18A (2023); ISO 6469-3 (2021).</p>
   <h4>Keterkaitan</h4>
@@ -917,11 +917,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu merancang sirkuit deteksi HVIL berbasis sinyal arus lemah atau PWM termodulasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Konektor HV dilengkapi pin *first-make, last-break* yang lebih pendek; sinyal loop melewati semua penutup OBC, APM, port DC, dan baterai; pemutusan segera kontaktor bila loop terputus atau hubung singkat ke ground/12 V.</p>
+  <p>Konektor HV dilengkapi pin <em>first-make, last-break</em> yang lebih pendek; sinyal loop melewati semua penutup OBC, APM, port DC, dan baterai; pemutusan segera kontaktor bila loop terputus atau hubung singkat ke ground/12 V.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>HVIL (<em>High-Voltage Interlock Loop</em>): sirkuit keselamatan tegangan rendah yang memverifikasi integritas penutupan seluruh koneksi tegangan tinggi secara kontinu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Deteksi berbasis PWM (misalnya 80–100 Hz, duty 50%, 10 mA) memungkinkan sistem membedakan rangkaian putus (*open*), hubung singkat ke ground, dan hubung singkat ke 12 V secara pasti.</p>
+  <p>Deteksi berbasis PWM (misalnya 80–100 Hz, duty 50%, 10 mA) memungkinkan sistem membedakan rangkaian putus (<em>open</em>), hubung singkat ke ground, dan hubung singkat ke 12 V secara pasti.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat penutup servis OBC mulai dibuka, pin HVIL terputus beberapa milimeter sebelum pin daya HV terpisah, memberi waktu ~10–50 ms untuk mematikan bus. Latihan: Mengapa sinyal tegangan DC statis lebih lemah dibandingkan PWM untuk HVIL?</p>
   <h4>Batas Cakupan</h4>
@@ -944,49 +944,49 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ambang standar peringatan: $500\,\Omega/\text{V}$; ambang gangguan/trip kritis: $100\,\Omega/\text{V}$. Pada 400 V: peringatan $200\text{ k}\Omega$, trip $40\text{ k}\Omega$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila dua perangkat IMD (di EV dan di DCFC) sama-sama menyuntikkan pulsa pada bus yang terhubung, sinyal keduanya saling mengganggu dan menimbulkan *false alarm*. Latihan: Hitung resistansi trip kritis untuk baterai 800 V.</p>
+  <p>Contoh: Bila dua perangkat IMD (di EV dan di DCFC) sama-sama menyuntikkan pulsa pada bus yang terhubung, sinyal keduanya saling mengganggu dan menimbulkan <em>false alarm</em>. Latihan: Hitung resistansi trip kritis untuk baterai 800 V.</p>
   <h4>Batas Cakupan</h4>
   <p>Merujuk ketentuan IEC 61557-8 &amp; ISO 6469-3. Sumber: IEC 61557-8 (2014); ISO 6469-3 (2021).</p>
   <h4>Keterkaitan</h4>
-  <p>Bekerja bersama tahap *cable check* Bab 8.</p>
+  <p>Bekerja bersama tahap <em>cable check</em> Bab 8.</p>
   <h4>Kesalahan umum</h4>
   <p>Membiarkan IMD internal kendaraan tetap aktif menyuntikkan pulsa saat sesi pengisian DCFC berjalan.</p>
   </details>
   <details>
   <summary><h3>D. Kontrol Kontaktor Utama dan Rangkaian Pre-Charge Baterai</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung nilai resistor *pre-charge* paket baterai untuk melindungi kontaktor dari percikan api.</p>
+  <p><strong>Catatan:</strong> Menghitung nilai resistor <em>pre-charge</em> paket baterai untuk melindungi kontaktor dari percikan api.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang urutan penyalaan kontaktor negatif, *pre-charge*, kontaktor positif, lalu pemutusan *pre-charge*.</p>
+  <p>Pembaca mampu merancang urutan penyalaan kontaktor negatif, <em>pre-charge</em>, kontaktor positif, lalu pemutusan <em>pre-charge</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengisian bertahap kapasitor link DC di OBC/inverter saat startup; pemilihan daya pulsa resistor *pre-charge*; deteksi *weld* (kontak lengket) dengan memeriksa tegangan sebelum dan sesudah penutupan.</p>
+  <p>Pengisian bertahap kapasitor link DC di OBC/inverter saat startup; pemilihan daya pulsa resistor <em>pre-charge</em>; deteksi <em>weld</em> (kontak lengket) dengan memeriksa tegangan sebelum dan sesudah penutupan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Pre-charge resistor</em>: resistor berdaya pulsa tinggi yang dipasang seri dengan relai *pre-charge* paralel terhadap kontaktor utama positif.</p>
+  <p><em>Pre-charge resistor</em>: resistor berdaya pulsa tinggi yang dipasang seri dengan relai <em>pre-charge</em> paralel terhadap kontaktor utama positif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Waktu *pre-charge* hingga 95% tegangan baterai ($3\tau$): $t_{95} = 3 R_{\mathrm{pre}} C_{\mathrm{bus}}$. Pada $R = 30\,\Omega$ dan $C = 2\text{ mF}$: $t_{95} = 180\text{ ms}$.</p>
+  <p>Waktu <em>pre-charge</em> hingga 95% tegangan baterai ($3\tau$): $t_{95} = 3 R_{\mathrm{pre}} C_{\mathrm{bus}}$. Pada $R = 30\,\Omega$ dan $C = 2\text{ mF}$: $t_{95} = 180\text{ ms}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Energi yang diserap resistor $R_{\mathrm{pre}}$ pada baterai 400 V dan $C = 2\text{ mF}$ adalah $E = \tfrac{1}{2} C V^2 = 160\text{ J}$. Latihan: Hitung arus puncak awal pada $R = 30\,\Omega$ dan $V = 400\text{ V}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wajib memeriksa batas energi *single-pulse* resistor. Sumber: ISO 6469-3 (2021); TI TIDUF18A (2023).</p>
+  <p>Wajib memeriksa batas energi <em>single-pulse</em> resistor. Sumber: ISO 6469-3 (2021); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait langsung dengan proteksi *inrush* Bab 4 dan *cable check* Bab 8.</p>
+  <p>Terkait langsung dengan proteksi <em>inrush</em> Bab 4 dan <em>cable check</em> Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menentukan daya resistor *pre-charge* hanya berdasarkan *wattage* kontinu tanpa memeriksa rating energi pulsa (Joule).</p>
+  <p>Menentukan daya resistor <em>pre-charge</em> hanya berdasarkan <em>wattage</em> kontinu tanpa memeriksa rating energi pulsa (Joule).</p>
   </details>
   <details>
   <summary><h3>E. Penyeimbangan Sel (Cell Balancing) Selama Fase Akhir Pengisian</h3></summary>
   <p><strong>Catatan:</strong> Memahami peran pengurangan arus CV OBC agar BMS memiliki waktu menyeimbangkan tegangan sel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyinkronkan profil arus ekor OBC dengan permintaan *balancing* pasif/aktif dari BMS.</p>
+  <p>Pembaca mampu menyinkronkan profil arus ekor OBC dengan permintaan <em>balancing</em> pasif/aktif dari BMS.</p>
   <h4>Poin bahasan</h4>
-  <p>Terjadinya sel tercepat penuh pada tahap CV; penurunan arus bertahap oleh OBC sesuai batas sel tertinggi; perbedaan *passive balancing* (buang ke resistor) vs *active balancing* (transfer energi).</p>
+  <p>Terjadinya sel tercepat penuh pada tahap CV; penurunan arus bertahap oleh OBC sesuai batas sel tertinggi; perbedaan <em>passive balancing</em> (buang ke resistor) vs <em>active balancing</em> (transfer energi).</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Passive balancing</em>: menyalakan resistor bleeder kecil (50–200 mA) di paralel sel tertinggi; <em>delta-V</em>: selisih tegangan antara sel tertinggi dan terendah dalam satu paket.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Waktu penyeimbangan untuk selisih kapasitas $\Delta Q = 1\text{ Ah}$ pada arus *passive bleed* 100 mA membutuhkan $t = \Delta Q / I_{\mathrm{bal}} = 10\text{ jam}$.</p>
+  <p>Waktu penyeimbangan untuk selisih kapasitas $\Delta Q = 1\text{ Ah}$ pada arus <em>passive bleed</em> 100 mA membutuhkan $t = \Delta Q / I_{\mathrm{bal}} = 10\text{ jam}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika satu sel lebih cepat mencapai 4,20 V sementara sel lain masih 4,05 V, BMS meminta OBC menurunkan arus dari 15 A ke 1 A agar semua sel mengejar dengan aman. Latihan: Mengapa *top balancing* paling efektif dilakukan di mendekati SoC 90–100%?</p>
+  <p>Contoh: Jika satu sel lebih cepat mencapai 4,20 V sementara sel lain masih 4,05 V, BMS meminta OBC menurunkan arus dari 15 A ke 1 A agar semua sel mengejar dengan aman. Latihan: Mengapa <em>top balancing</em> paling efektif dilakukan di mendekati SoC 90–100%?</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada interaksi OBC dan BMS (bukan kimia sel mendalam). Sumber: IEC 61851-1 (2017); Rashid (2014).</p>
   <h4>Keterkaitan</h4>
@@ -1033,7 +1033,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perbandingan utama: CCS memakai PLC di atas pin CP (1 sinyal untuk AC &amp; DC), sedangkan CHAdeMO memakai port DC terpisah dengan CAN bus terdedikasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Banyak kendaraan armada Jepang memanfaatkan port CHAdeMO dengan *external bidirectional inverter* untuk V2H saat pemadaman listrik. Latihan: Sebutkan 2 kelebihan dan 2 kekurangan pendekatan dua port (AC + CHAdeMO) dibanding satu port gabungan CCS.</p>
+  <p>Contoh: Banyak kendaraan armada Jepang memanfaatkan port CHAdeMO dengan <em>external bidirectional inverter</em> untuk V2H saat pemadaman listrik. Latihan: Sebutkan 2 kelebihan dan 2 kekurangan pendekatan dua port (AC + CHAdeMO) dibanding satu port gabungan CCS.</p>
   <h4>Batas Cakupan</h4>
   <p>Perbandingan netral teknis. Sumber: WattEcho CCS vs CHAdeMO (2024); Ultrafastchargers (2024).</p>
   <h4>Keterkaitan</h4>
@@ -1048,7 +1048,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membedakan status tegangan DC/PWM CP (A–F) dan transisi menuju komunikasi digital 5% duty.</p>
   <h4>Poin bahasan</h4>
-  <p>Status tegangan puncak CP: +12 V (A: belum terhubung), +9 V (B: terhubung), +6 V (C: siap isi), +3 V (D: butuh ventilasi), 0 V/-12 V (E/F: gangguan); sinyal PWM 1 kHz duty 5% memberi tanda dimulainya komunikasi PLC (*Power Line Communication*).</p>
+  <p>Status tegangan puncak CP: +12 V (A: belum terhubung), +9 V (B: terhubung), +6 V (C: siap isi), +3 V (D: butuh ventilasi), 0 V/-12 V (E/F: gangguan); sinyal PWM 1 kHz duty 5% memberi tanda dimulainya komunikasi PLC (<em>Power Line Communication</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>PLC HomePlug Green PHY: modulasi OFDM frekuensi tinggi (2–30 MHz) yang ditumpangkan di atas kawat Control Pilot (CP) dan PE.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1069,7 +1069,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan perbedaan antara DIN 70121, ISO 15118-2, dan ISO 15118-20.</p>
   <h4>Poin bahasan</h4>
-  <p>DIN 70121 (fokus pengisian DC dasar); ISO 15118-2 (menambahkan *Plug &amp; Charge* dengan sertifikat PKI/TLS); ISO 15118-20 (menambahkan *Bi-directional Power Transfer* AC/DC dan pengisian nirkabel).</p>
+  <p>DIN 70121 (fokus pengisian DC dasar); ISO 15118-2 (menambahkan <em>Plug &amp; Charge</em> dengan sertifikat PKI/TLS); ISO 15118-20 (menambahkan <em>Bi-directional Power Transfer</em> AC/DC dan pengisian nirkabel).</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Plug &amp; Charge</em> (PnC): fitur autentikasi dan penagihan otomatis tanpa kartu RFID melalui sertifikat digital terenkripsi TLS.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1111,13 +1111,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan rantai sertifikat PKI (Root CA -> Sub-CA -> Kontrak/OEM) pada ISO 15118-2/-20.</p>
   <h4>Poin bahasan</h4>
-  <p>Perlindungan terhadap serangan *man-in-the-middle* dan pemalsuan tagihan; peran *Hardware Security Module* (HSM) untuk menyimpan kunci privat di EV; pembaruan sertifikat kontrak *over-the-air*.</p>
+  <p>Perlindungan terhadap serangan <em>man-in-the-middle</em> dan pemalsuan tagihan; peran <em>Hardware Security Module</em> (HSM) untuk menyimpan kunci privat di EV; pembaruan sertifikat kontrak <em>over-the-air</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>PKI (<em>Public Key Infrastructure</em>): kerangka kriptografi kunci publik untuk autentikasi perangkat; TLS 1.2/1.3: protokol enkripsi lapisan transport di atas TCP/IPv6.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Alur *handshake* ringkas: EVSE mengirim sertifikat identitas -> EV memverifikasi rantai Root CA -> kedua pihak menyepakati kunci sesi terenkripsi sebelum data penagihan dikirim.</p>
+  <p>Alur <em>handshake</em> ringkas: EVSE mengirim sertifikat identitas -> EV memverifikasi rantai Root CA -> kedua pihak menyepakati kunci sesi terenkripsi sebelum data penagihan dikirim.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Penyimpanan kunci privat kontrak di dalam elemen aman (*secure element* TPM/HSM) mencegah penyalinan identitas kendaraan meskipun memori flash MCU dibaca secara fisik. Latihan: Apa konsekuensi jika sertifikat Root CA kedaluwarsa di kendaraan tanpa jalur pembaruan?</p>
+  <p>Contoh: Penyimpanan kunci privat kontrak di dalam elemen aman (<em>secure element</em> TPM/HSM) mencegah penyalinan identitas kendaraan meskipun memori flash MCU dibaca secara fisik. Latihan: Apa konsekuensi jika sertifikat Root CA kedaluwarsa di kendaraan tanpa jalur pembaruan?</p>
   <h4>Batas Cakupan</h4>
   <p>Ringkasan aspek keamanan siber antarmuka ISO 15118. Sumber: ISO 15118 (2019); WattEcho (2024).</p>
   <h4>Keterkaitan</h4>
@@ -1132,12 +1132,12 @@
 <p><strong>Catatan:</strong> Membahas aliran daya dua arah, manajemen beban pintar, dan integrasi mikrogrid.</p>
   <details>
   <summary><h3>A. Mode Vehicle-to-Load (V2L) dan Pembentukan Tegangan Sinus Mandiri</h3></summary>
-  <p><strong>Catatan:</strong> Merancang pengoperasian OBC dua arah dalam mode *grid-forming* untuk beban listrik eksternal.</p>
+  <p><strong>Catatan:</strong> Merancang pengoperasian OBC dua arah dalam mode <em>grid-forming</em> untuk beban listrik eksternal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengatur mode inverter lokal 230 V/50 Hz yang aman dari hubung singkat beban luar.</p>
   <h4>Poin bahasan</h4>
-  <p>Penggunaan adaptor V2L pada port pengisian; batas daya tipikal 2,2–3,6 kW; peralihan CLLLC ke mode *reverse* (bus 400 V) dan totem-pole ke mode inverter SPWM sinus murni; proteksi arus lebih dan batas SoC bawah (misalnya 20%).</p>
+  <p>Penggunaan adaptor V2L pada port pengisian; batas daya tipikal 2,2–3,6 kW; peralihan CLLLC ke mode <em>reverse</em> (bus 400 V) dan totem-pole ke mode inverter SPWM sinus murni; proteksi arus lebih dan batas SoC bawah (misalnya 20%).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>V2L: fitur catu daya AC darurat dari EV ke peralatan eksternal; <em>Grid-forming</em>: kendali sumber tegangan mandiri yang menentukan frekuensi dan amplitudo AC sendiri.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1156,51 +1156,51 @@
   <p><strong>Catatan:</strong> Menjelaskan antarmuka antara EV, panel distribusi rumah, PV surya, dan isolasi jala utilitas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memahami peran ATS dan proteksi *island mode* agar tidak menyuplai balik ke jaringan PLN saat padam.</p>
+  <p>Pembaca mampu memahami peran ATS dan proteksi <em>island mode</em> agar tidak menyuplai balik ke jaringan PLN saat padam.</p>
   <h4>Poin bahasan</h4>
-  <p>Koneksi EV ke panel rumah via *wallbox* dua arah; peran *transfer switch* otomatis (ATS) memutus sambungan PLN saat *blackout*; integrasi dengan inverter PV hibrida untuk menyimpan surplus siang hari dan menggunakannya malam hari.</p>
+  <p>Koneksi EV ke panel rumah via <em>wallbox</em> dua arah; peran <em>transfer switch</em> otomatis (ATS) memutus sambungan PLN saat <em>blackout</em>; integrasi dengan inverter PV hibrida untuk menyimpan surplus siang hari dan menggunakannya malam hari.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>ATS (<em>Automatic Transfer Switch</em>): sakelar mekanis/elektromagnetik yang memastikan beban rumah terhubung hanya ke PLN atau hanya ke EV (tidak pernah paralel saat darurat).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Anggaran otonomi rumah: $t_{\mathrm{backup}} = \dfrac{E_{\mathrm{usable}} \cdot \eta_{\mathrm{OBC}}}{P_{\mathrm{home}}}$. Untuk 40 kWh tersedia, $\eta = 0{,}94$, beban rata-rata 1,5 kW: $\approx 25\text{ jam}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat siang hari PV atap menghasilkan surplus 4 kW, sistem manajemen energi rumah (HEMS) menyalurkan kelebihan tersebut ke EV; malam hari EV menyuplai beban puncak rumah. Latihan: Apa bahaya jika ATS gagal membuka jalur PLN saat mode *backup* aktif?</p>
+  <p>Contoh: Saat siang hari PV atap menghasilkan surplus 4 kW, sistem manajemen energi rumah (HEMS) menyalurkan kelebihan tersebut ke EV; malam hari EV menyuplai beban puncak rumah. Latihan: Apa bahaya jika ATS gagal membuka jalur PLN saat mode <em>backup</em> aktif?</p>
   <h4>Batas Cakupan</h4>
   <p>Catatan keselamatan: instalasi V2H wajib mematuhi kode kelistrikan setempat. Sumber: WattEcho (2024); ISO 15118 (2019).</p>
   <h4>Keterkaitan</h4>
   <p>Berlanjut ke mode V2G tersinkron jala pada subbab C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghubungkan keluaran V2H langsung ke stopkontak rumah tanpa memutus sakelar utama jaringan PLN (*suicide cord*).</p>
+  <p>Menghubungkan keluaran V2H langsung ke stopkontak rumah tanpa memutus sakelar utama jaringan PLN (<em>suicide cord</em>).</p>
   </details>
   <details>
   <summary><h3>C. Mode Vehicle-to-Grid (V2G): Arus Terkendali dan Anti-Islanding</h3></summary>
-  <p><strong>Catatan:</strong> Menguraikan syarat kendali *grid-following* untuk menginjeksi daya aktif ($P$) dan reaktif ($Q$) ke jala.</p>
+  <p><strong>Catatan:</strong> Menguraikan syarat kendali <em>grid-following</em> untuk menginjeksi daya aktif ($P$) dan reaktif ($Q$) ke jala.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang referensi arus sinkron fasa serta memahami kebutuhan deteksi *anti-islanding*.</p>
+  <p>Pembaca mampu merancang referensi arus sinkron fasa serta memahami kebutuhan deteksi <em>anti-islanding</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Mode *grid-following*: PLL mengunci fasa jala, arus diinjeksi berlawanan fasa 180° dari arus konsumsi; layanan *peak shaving*, *frequency response*, dan *reactive power support*; kewajiban *anti-islanding* (misalnya batas deteksi < 2 s).</p>
+  <p>Mode <em>grid-following</em>: PLL mengunci fasa jala, arus diinjeksi berlawanan fasa 180° dari arus konsumsi; layanan <em>peak shaving</em>, <em>frequency response</em>, dan <em>reactive power support</em>; kewajiban <em>anti-islanding</em> (misalnya batas deteksi < 2 s).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>V2G: injeksi daya terkendali dari baterai EV ke jaringan listrik utilitas; *Islanding*: kondisi berbahaya ketika EV terus menyuplai bagian jaringan yang telah diputus dari gardu.</p>
+  <p>V2G: injeksi daya terkendali dari baterai EV ke jaringan listrik utilitas; <em>Islanding</em>: kondisi berbahaya ketika EV terus menyuplai bagian jaringan yang telah diputus dari gardu.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pengaturan daya aktif/reaktif via referensi sumbu $d$-$q$: $P = \tfrac{1}{2} V_d I_d$ dan $Q = -\tfrac{1}{2} V_d I_q$ (sistem 1-fasa skalar ortogonal).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 10.000 EV yang masing-masing menyuntikkan 5 kW saat beban puncak sore hari membentuk *Virtual Power Plant* (VPP) berkapasitas 50 MW. Latihan: Mengapa sertifikasi *grid-tie* untuk V2G diatur oleh kode jaringan utilitas (dibahas di rumpun Energi Terbarukan)?</p>
+  <p>Contoh: 10.000 EV yang masing-masing menyuntikkan 5 kW saat beban puncak sore hari membentuk <em>Virtual Power Plant</em> (VPP) berkapasitas 50 MW. Latihan: Mengapa sertifikasi <em>grid-tie</em> untuk V2G diatur oleh kode jaringan utilitas (dibahas di rumpun Energi Terbarukan)?</p>
   <h4>Batas Cakupan</h4>
-  <p>Sertifikasi *grid-tie* di luar cakupan buku ini. Sumber: WattEcho (2024); TI TIDUF18A (2023).</p>
+  <p>Sertifikasi <em>grid-tie</em> di luar cakupan buku ini. Sumber: WattEcho (2024); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
   <p>Berinteraksi dengan manajemen armada pada subbab D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menginjeksi daya balik ke jala tanpa algoritma *anti-islanding* aktif sehingga membahayakan teknisi jaringan.</p>
+  <p>Menginjeksi daya balik ke jala tanpa algoritma <em>anti-islanding</em> aktif sehingga membahayakan teknisi jaringan.</p>
   </details>
   <details>
   <summary><h3>D. Smart Charging, Load Balancing, dan Respons Permintaan</h3></summary>
   <p><strong>Catatan:</strong> Menerapkan algoritma penjadwalan arus pengisian agar tidak melampaui daya panel listrik gedung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang *dynamic load management* (DLM) untuk banyak pengisi daya dalam satu panel.</p>
+  <p>Pembaca mampu merancang <em>dynamic load management</em> (DLM) untuk banyak pengisi daya dalam satu panel.</p>
   <h4>Poin bahasan</h4>
-  <p>Protokol OCPP antara stasiun pengisi daya dan server CSMS; penyesuaian sinyal PWM CP secara dinamis sesuai daya tersisa rumah/gedung; penjadwalan tarif listrik murah (*off-peak*).</p>
+  <p>Protokol OCPP antara stasiun pengisi daya dan server CSMS; penyesuaian sinyal PWM CP secara dinamis sesuai daya tersisa rumah/gedung; penjadwalan tarif listrik murah (<em>off-peak</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>DLM (<em>Dynamic Load Management</em>): pembagian daya tersedia secara dinamis di antara beberapa EV yang sedang mengisi; OCPP: protokol terbuka komunikasi pengisi daya dan sistem pusat.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1216,12 +1216,12 @@
   </details>
   <details>
   <summary><h3>E. Dampak Siklus Pengisian/Pengosongan V2G terhadap Kesehatan Baterai</h3></summary>
-  <p><strong>Catatan:</strong> Menilai keseimbangan antara manfaat finansial V2G dengan degradasi kapasitas sel (*State of Health*).</p>
+  <p><strong>Catatan:</strong> Menilai keseimbangan antara manfaat finansial V2G dengan degradasi kapasitas sel (<em>State of Health</em>).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membatasi jendela SoC dan laju C-rate V2G agar umur pakai baterai tetap panjang.</p>
   <h4>Poin bahasan</h4>
-  <p>Kedalaman pengosongan dangkal (*shallow cycling* SoC 30–80%) menghasilkan umur siklus jauh lebih panjang; arus V2G rendah (< 0,2 C) hanya memicu panas minimal; strategi pembatasan suhu operasi.</p>
+  <p>Kedalaman pengosongan dangkal (<em>shallow cycling</em> SoC 30–80%) menghasilkan umur siklus jauh lebih panjang; arus V2G rendah (< 0,2 C) hanya memicu panas minimal; strategi pembatasan suhu operasi.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>SoH (<em>State of Health</em>): rasio kapasitas tersisa baterai terhadap kapasitas awal barunya; C-rate: laju arus dibagi kapasitas nominal (1 C pada 60 Ah = 60 A).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1247,19 +1247,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung laju aliran pendingin dan kenaikan suhu cairan terhadap rugi daya total.</p>
   <h4>Poin bahasan</h4>
-  <p>Sambungan seri/paralel dengan loop pendingin inverter/baterai; suhu cairan masuk tipikal 45–65 °C; profil saluran (*serpentine* vs *pin-fin*); ketahanan korosi aluminium dan penyegelan IP67.</p>
+  <p>Sambungan seri/paralel dengan loop pendingin inverter/baterai; suhu cairan masuk tipikal 45–65 °C; profil saluran (<em>serpentine</em> vs <em>pin-fin</em>); ketahanan korosi aluminium dan penyegelan IP67.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Cold plate</em>: pelat penukar panas aluminium berongga tempat komponen daya dipasang dengan lapisan TIM.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kenaikan suhu cairan pendingin: $\Delta T = \dfrac{P_{\mathrm{loss}}}{\dot{m}\, c_p}$. Untuk air-glikol 50/50 ($c_p \approx 3400\text{ J/kg}\cdot\text{K}$), laju 6 L/min ($\dot{m} \approx 0{,}1\text{ kg/s}$), dan $P_{\mathrm{loss}} = 340\text{ W}$: $\Delta T = 1{,}0\text{ °C}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kenaikan suhu cairan hanya 1 °C menunjukkan resistansi termal dominan berada pada antarmuka TIM dan *case-to-junction*, bukan pada kapasitas panas cairan. Latihan: Hitung $\Delta T$ jika aliran turun menjadi 2 L/min pada rugi 500 W.</p>
+  <p>Contoh: Kenaikan suhu cairan hanya 1 °C menunjukkan resistansi termal dominan berada pada antarmuka TIM dan <em>case-to-junction</em>, bukan pada kapasitas panas cairan. Latihan: Hitung $\Delta T$ jika aliran turun menjadi 2 L/min pada rugi 500 W.</p>
   <h4>Batas Cakupan</h4>
   <p>Sifat fluida glikol-air 50/50 tipikal otomotif. Sumber: Mohan et al. (2003); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
   <p>Mendasari pemilihan TIM pada subbab B dan perhitungan $T_j$ pada subbab C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasang komponen daya langsung ke pelat logam tanpa lapisan isolator listrik termal (TIM) ketika *drain/tab* bertegangan tinggi.</p>
+  <p>Memasang komponen daya langsung ke pelat logam tanpa lapisan isolator listrik termal (TIM) ketika <em>drain/tab</em> bertegangan tinggi.</p>
   </details>
   <details>
   <summary><h3>B. Thermal Interface Material (TIM), Gap Pad, dan Isolasi Listrik</h3></summary>
@@ -1268,13 +1268,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung resistansi termal lapisan TIM serta menjamin ketahanan tegangan tembusnya.</p>
   <h4>Poin bahasan</h4>
-  <p>Perbandingan *gap pad* silikon, *ceramic pad* (AlN/Al$_2$O$_3$), dan pasta termal; syarat isolasi 2,5–4 kV RMS; pengaruh tekanan mekanis klem dan toleransi kerataan permukaan.</p>
+  <p>Perbandingan <em>gap pad</em> silikon, <em>ceramic pad</em> (AlN/Al$_2$O$_3$), dan pasta termal; syarat isolasi 2,5–4 kV RMS; pengaruh tekanan mekanis klem dan toleransi kerataan permukaan.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>TIM (<em>Thermal Interface Material</em>): lapisan penghantar panas antara bodi komponen dan pendingin; $k$: konduktivitas termal ($\text{W/m}\cdot\text{K}$).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Resistansi termal lapisan TIM: $R_{\theta,\mathrm{TIM}} = \dfrac{t}{k \cdot A}$. Untuk $t = 0{,}5\text{ mm}$, $k = 5\text{ W/m}\cdot\text{K}$, dan luas $A = 2\text{ cm}^2$: $R_{\theta,\mathrm{TIM}} = 0{,}5\text{ °C/W}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menambah ketebalan *gap pad* dari 0,5 mm ke 2 mm untuk mengejar toleransi mekanis meningkatkan resistansi termal 4× lipat, membuat $T_j$ melonjak drastis. Latihan: Hitung beda suhu $\Delta T_{\mathrm{TIM}}$ pada daya disipasi 15 W dan $R_{\theta,\mathrm{TIM}} = 0{,}5\text{ °C/W}$.</p>
+  <p>Contoh: Menambah ketebalan <em>gap pad</em> dari 0,5 mm ke 2 mm untuk mengejar toleransi mekanis meningkatkan resistansi termal 4× lipat, membuat $T_j$ melonjak drastis. Latihan: Hitung beda suhu $\Delta T_{\mathrm{TIM}}$ pada daya disipasi 15 W dan $R_{\theta,\mathrm{TIM}} = 0{,}5\text{ °C/W}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Wajib memeriksa ketahanan dielektrik sesuai suhu kerja. Sumber: Mohan et al. (2003); TI TIDUE54B (2018).</p>
   <h4>Keterkaitan</h4>
@@ -1291,15 +1291,15 @@
   <h4>Poin bahasan</h4>
   <p>Batas $T_{j,\max}$ (150–175 °C untuk SiC, 150 °C untuk GaN); margin keamanan minimal 20–25 °C; impedansi termal transien $Z_{\theta JC}(t)$ untuk lonjakan arus singkat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$T_j$: suhu sambungan (*junction*); $T_c$: suhu *case* komponen; $T_a/T_{\mathrm{cool}}$: suhu fluida pendingin.</p>
+  <p>$T_j$: suhu sambungan (<em>junction</em>); $T_c$: suhu <em>case</em> komponen; $T_a/T_{\mathrm{cool}}$: suhu fluida pendingin.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Persamaan steady-state: $T_j = T_{\mathrm{cool}} + P_d \left(R_{\theta JC} + R_{\theta CS} + R_{\theta SA}\right)$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dengan $T_{\mathrm{cool}} = 65\text{ °C}$, $P_d = 18\text{ W}$, $R_{\theta JC} = 0{,}8\text{ °C/W}$, $R_{\theta CS} = 0{,}6\text{ °C/W}$, $R_{\theta SA} = 0{,}4\text{ °C/W}$, maka $T_j = 65 + 18(1{,}8) = 97{,}4\text{ °C}$ (sangat aman). Latihan: Hitung daya maksimum yang boleh didisipasikan bila $T_{j,\max} = 125\text{ °C}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perhitungan ideal orde pertama tanpa memperhitungkan *thermal coupling* antar komponen berdekatan. Sumber: Rashid (2014); TI TIDUE54B (2018).</p>
+  <p>Perhitungan ideal orde pertama tanpa memperhitungkan <em>thermal coupling</em> antar komponen berdekatan. Sumber: Rashid (2014); TI TIDUE54B (2018).</p>
   <h4>Keterkaitan</h4>
-  <p>Mendasari profil *derating* pada Bab 3 dan Bab 7.</p>
+  <p>Mendasari profil <em>derating</em> pada Bab 3 dan Bab 7.</p>
   <h4>Kesalahan umum</h4>
   <p>Menggunakan nilai $R_{\mathrm{DS(on)}}$ pada suhu 25 °C saat menghitung $P_d$ di suhu kerja 100 °C (mengabaikan koefisien suhu positif).</p>
   </details>
@@ -1308,9 +1308,9 @@
   <p><strong>Catatan:</strong> Mencegah pemanasan berlebih pada induktor PFC, transformator planar, dan kapasitor elektrolitik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang *thermal potting* atau *heat spreader* untuk magnetik dan memperkirakan umur kapasitor.</p>
+  <p>Pembaca mampu merancang <em>thermal potting</em> atau <em>heat spreader</em> untuk magnetik dan memperkirakan umur kapasitor.</p>
   <h4>Poin bahasan</h4>
-  <p>Penggunaan *thermal potting resin* untuk mengeluarkan panas dari inti induktor/trafo ke dinding aluminium; batas suhu kapasitor elektrolitik (105 °C); dampak panas tetangga terhadap umur pakai kapasitor.</p>
+  <p>Penggunaan <em>thermal potting resin</em> untuk mengeluarkan panas dari inti induktor/trafo ke dinding aluminium; batas suhu kapasitor elektrolitik (105 °C); dampak panas tetangga terhadap umur pakai kapasitor.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Thermal potting</em>: pengisian rongga komponen magnetik dengan resin konduktif termal untuk membuang panas sekaligus meredam getaran.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1329,19 +1329,19 @@
   <p><strong>Catatan:</strong> Memastikan EV tetap dapat mengisi dengan aman di iklim tropis atau cuaca sangat panas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun kurva *derating* arus yang halus berdasarkan pembacaan sensor NTC multi-titik.</p>
+  <p>Pembaca mampu menyusun kurva <em>derating</em> arus yang halus berdasarkan pembacaan sensor NTC multi-titik.</p>
   <h4>Poin bahasan</h4>
-  <p>Penempatan NTC pada MOSFET lengan cepat, transformator, pelat pendingin, dan port AC/DC; penurunan daya linier alih-alih mematikan sistem seketika (*graceful degradation*).</p>
+  <p>Penempatan NTC pada MOSFET lengan cepat, transformator, pelat pendingin, dan port AC/DC; penurunan daya linier alih-alih mematikan sistem seketika (<em>graceful degradation</em>).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Graceful degradation</em>: penurunan daya keluaran terkendali agar operasi tetap berlangsung aman tanpa *shutdown* mendadak.</p>
+  <p><em>Graceful degradation</em>: penurunan daya keluaran terkendali agar operasi tetap berlangsung aman tanpa <em>shutdown</em> mendadak.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kurva linier: untuk $T_{\mathrm{warn}} < T < T_{\mathrm{trip}}$, $I_{\mathrm{lim}} = I_{\max} \cdot \dfrac{T_{\mathrm{trip}} - T}{T_{\mathrm{trip}} - T_{\mathrm{warn}}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di siang hari suhu 40 °C, jika pelat pendingin mencapai 75 °C (ambang peringatan) dengan batas mati 90 °C, arus dipotong menjadi 50% pada 82,5 °C. Latihan: Tentukan berapa suhu awal *derating* untuk melindungi port AC.</p>
+  <p>Contoh: Di siang hari suhu 40 °C, jika pelat pendingin mencapai 75 °C (ambang peringatan) dengan batas mati 90 °C, arus dipotong menjadi 50% pada 82,5 °C. Latihan: Tentukan berapa suhu awal <em>derating</em> untuk melindungi port AC.</p>
   <h4>Batas Cakupan</h4>
   <p>Praktik keselamatan termal otomotif. Sumber: TI TIDUF18A (2023); IEC 61851-1 (2017).</p>
   <h4>Keterkaitan</h4>
-  <p>Terkait dengan algoritma *state machine* Bab 7.</p>
+  <p>Terkait dengan algoritma <em>state machine</em> Bab 7.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai satu sensor suhu tunggal di pojok PCB tanpa memantau suhu inti transformator atau pin daya.</p>
   </details>
@@ -1349,27 +1349,27 @@
 
 <details>
 <summary><h2>Bab 13: Kompatibilitas Elektromagnetik (EMI/EMC) dan Tata Letak PCB</h2></summary>
-<p><strong>Catatan:</strong> Mengatasi tantangan derau *common-mode* dan *differential-mode* akibat kecepatan switching WBG.</p>
+<p><strong>Catatan:</strong> Mengatasi tantangan derau <em>common-mode</em> dan <em>differential-mode</em> akibat kecepatan switching WBG.</p>
   <details>
   <summary><h3>A. Sumber Derau EMI pada Topologi Totem-Pole GaN/SiC dan CLLLC</h3></summary>
   <p><strong>Catatan:</strong> Memahami bagaimana $dv/dt$ dan $di/dt$ tinggi memicu emisi terkonduksi dan terpancar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi simpul *switching* panas (*hot loop*) sebagai sumber emisi utama.</p>
+  <p>Pembaca mampu mengidentifikasi simpul <em>switching</em> panas (<em>hot loop</em>) sebagai sumber emisi utama.</p>
   <h4>Poin bahasan</h4>
-  <p>Rangkaian *switching* $dv/dt > 50\text{ V/ns}$ menghasilkan arus kapasitif ke sasis ($I = C_p \, dv/dt$); arus pulsa cepat $di/dt$ menginduksi tegangan parasitik ($V = L_p \, di/dt$); resonansi parasitik gelombang dering (*ringing*).</p>
+  <p>Rangkaian <em>switching</em> $dv/dt > 50\text{ V/ns}$ menghasilkan arus kapasitif ke sasis ($I = C_p \, dv/dt$); arus pulsa cepat $di/dt$ menginduksi tegangan parasitik ($V = L_p \, di/dt$); resonansi parasitik gelombang dering (<em>ringing</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>DM (<em>Differential Mode</em>): arus derau yang mengalir berlawanan arah di jalur fasa dan netral; CM (<em>Common Mode</em>): arus derau searah yang kembali melalui sasis PE.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Arus derau CM akibat kapasitansi parasitik 20 pF dari *drain* MOSFET ke pelat pendingin pada $dv/dt = 50\text{ V/ns}$: $I_{\mathrm{cm}} = 20\times 10^{-12} \times 50\times 10^9 = 1\text{ A}_{\mathrm{pk}}$!</p>
+  <p>Arus derau CM akibat kapasitansi parasitik 20 pF dari <em>drain</em> MOSFET ke pelat pendingin pada $dv/dt = 50\text{ V/ns}$: $I_{\mathrm{cm}} = 20\times 10^{-12} \times 50\times 10^9 = 1\text{ A}_{\mathrm{pk}}$!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menurunkan *dv/dt* sedikit melalui resistor gate atau menempatkan lapisan perisai (*shield*) terhubung ke *source* menekan emisi CM belasan dB. Latihan: Hitung tegangan *overshoot* parasitik pada $L_p = 10\text{ nH}$ dan $di/dt = 2\text{ A/ns}$.</p>
+  <p>Contoh: Menurunkan <em>dv/dt</em> sedikit melalui resistor gate atau menempatkan lapisan perisai (<em>shield</em>) terhubung ke <em>source</em> menekan emisi CM belasan dB. Latihan: Hitung tegangan <em>overshoot</em> parasitik pada $L_p = 10\text{ nH}$ dan $di/dt = 2\text{ A/ns}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada sumber derau utama OBC. Sumber: Mohan et al. (2003); TI TIDUE54B (2018).</p>
   <h4>Keterkaitan</h4>
   <p>Mendasari desain filter EMI pada subbab B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melewatkan jalur pengembali *drain* ke *heatsink* berisolator tipis tanpa menghitung kopling kapasitif ke sasis.</p>
+  <p>Melewatkan jalur pengembali <em>drain</em> ke <em>heatsink</em> berisolator tipis tanpa menghitung kopling kapasitif ke sasis.</p>
   </details>
   <details>
   <summary><h3>B. Perancangan Filter EMI Masukan (CM Choke, Kapasitor X dan Y)</h3></summary>
@@ -1378,13 +1378,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung frekuensi sudut filter DM dan CM dengan tetap mematuhi batas arus bocor kapasitor Y.</p>
   <h4>Poin bahasan</h4>
-  <p>Pemilihan kapasitor X (kelas X1/X2, antara L dan N); kapasitor Y (kelas Y1/Y2, dari L/N ke PE, dibatasi arus bocor RCD Bab 2); *common-mode choke* (CMC) inti nanokristalin/ferit berimpedansi tinggi.</p>
+  <p>Pemilihan kapasitor X (kelas X1/X2, antara L dan N); kapasitor Y (kelas Y1/Y2, dari L/N ke PE, dibatasi arus bocor RCD Bab 2); <em>common-mode choke</em> (CMC) inti nanokristalin/ferit berimpedansi tinggi.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>CMC (<em>Common-Mode Choke</em>): dua belitan identik pada satu inti magnetik yang membatalkan fluks beban dan menghadirkan induktansi tinggi terhadap arus CM.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Frekuensi potong filter CM: $f_{c,\mathrm{CM}} = \dfrac{1}{2\pi\sqrt{L_{\mathrm{CM}} \cdot 2 C_Y}}$. Untuk $L_{\mathrm{CM}} = 2\text{ mH}$ dan $C_Y = 4{,}7\text{ nF}$: $f_c \approx 36{,}7\text{ kHz}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menambahkan filter DM menggunakan induktor bocor CMC dan kapasitor X 1 $\mu$F meredam harmonisa switching 100 kHz secara signifikan. Latihan: Mengapa penempatan CMC tepat di sebelah komponen switching panas dapat mengurangi efektivitasnya akibat *magnetic coupling*?</p>
+  <p>Contoh: Menambahkan filter DM menggunakan induktor bocor CMC dan kapasitor X 1 $\mu$F meredam harmonisa switching 100 kHz secara signifikan. Latihan: Mengapa penempatan CMC tepat di sebelah komponen switching panas dapat mengurangi efektivitasnya akibat <em>magnetic coupling</em>?</p>
   <h4>Batas Cakupan</h4>
   <p>Mengacu pada standar batas emisi CISPR 25 Kelas 3/5. Sumber: TI TIDUE54B (2018); Mohan et al. (2003).</p>
   <h4>Keterkaitan</h4>
@@ -1394,31 +1394,31 @@
   </details>
   <details>
   <summary><h3>C. Tata Letak PCB Daya Tinggi: Loop Arus Komutasi dan Kelvin Source</h3></summary>
-  <p><strong>Catatan:</strong> Merancang tumpukan lapis (*stack-up*) PCB yang meminimalkan induktansi parasitik.</p>
+  <p><strong>Catatan:</strong> Merancang tumpukan lapis (<em>stack-up</em>) PCB yang meminimalkan induktansi parasitik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan aturan *Kelvin source*, *tight commutation loop*, dan pemisahan ground daya vs analog.</p>
+  <p>Pembaca mampu menerapkan aturan <em>Kelvin source</em>, <em>tight commutation loop</em>, dan pemisahan ground daya vs analog.</p>
   <h4>Poin bahasan</h4>
-  <p>Minimasi luas area loop kapasitor *decoupling*-MOSFET; jalur *return* langsung di lapis tepat di bawah (*plane coupling* berjarak 0,1–0,2 mm); pin *Kelvin source* untuk mengisolasi arus beban dari loop pengemudi gate; pemilihan tembaga 2–4 oz atau *copper inlay*.</p>
+  <p>Minimasi luas area loop kapasitor <em>decoupling</em>-MOSFET; jalur <em>return</em> langsung di lapis tepat di bawah (<em>plane coupling</em> berjarak 0,1–0,2 mm); pin <em>Kelvin source</em> untuk mengisolasi arus beban dari loop pengemudi gate; pemilihan tembaga 2–4 oz atau <em>copper inlay</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p><em>Kelvin source</em>: sambungan pengembali terpisah dari pin *source* menuju *gate driver* sehingga tegangan $L_s\, di/dt$ tidak memperlambat penyalaan atau mematikan MOSFET secara palsu.</p>
+  <p><em>Kelvin source</em>: sambungan pengembali terpisah dari pin <em>source</em> menuju <em>gate driver</em> sehingga tegangan $L_s\, di/dt$ tidak memperlambat penyalaan atau mematikan MOSFET secara palsu.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Induktansi loop sebanding dengan luas area tertutupnya; menumpuk jalur maju dan jalur balik pada lapis berdekatan memotong induktansi parasitik hingga > 70%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Memasang kapasitor *decoupling* keramik bertegangan tinggi tepat di samping *half-bridge* GaN pada TI PMP22650 mencegah lonjakan *ringing* di atas rating tegangan sakelar. Latihan: Mengapa jalur gate harus sependek mungkin (< 15 mm) dan berpasangan rapat dengan *Kelvin source*?</p>
+  <p>Contoh: Memasang kapasitor <em>decoupling</em> keramik bertegangan tinggi tepat di samping <em>half-bridge</em> GaN pada TI PMP22650 mencegah lonjakan <em>ringing</em> di atas rating tegangan sakelar. Latihan: Mengapa jalur gate harus sependek mungkin (< 15 mm) dan berpasangan rapat dengan <em>Kelvin source</em>?</p>
   <h4>Batas Cakupan</h4>
   <p>Panduan desain PCB WBG. Sumber: TI TIDUF18A (2023); TI TIDUE54B (2018).</p>
   <h4>Keterkaitan</h4>
   <p>Terkait langsung dengan stabilitas kendali Bab 4 dan 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyatukan jalur *return* arus gate langsung ke pin *power source* bersama arus beban 30 A.</p>
+  <p>Menyatukan jalur <em>return</em> arus gate langsung ke pin <em>power source</em> bersama arus beban 30 A.</p>
   </details>
   <details>
   <summary><h3>D. Perisai (Shielding) dan Pembumian Sasis Logam Enklosur</h3></summary>
   <p><strong>Catatan:</strong> Mengendalikan emisi terpancar melalui integritas sangkar Faraday rumah aluminium OBC.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang sambungan gasket konduktif, sekat logam internal, dan *filter feed-through* konektor.</p>
+  <p>Pembaca mampu merancang sambungan gasket konduktif, sekat logam internal, dan <em>filter feed-through</em> konektor.</p>
   <h4>Poin bahasan</h4>
   <p>Celah sambungan rumah aluminium berfungsi sebagai antena slot pada frekuensi tinggi; penggunaan gasket EMI; pemisahan kompartemen daya tinggi dari kompartemen kontrol digital dan filter EMI.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1426,28 +1426,28 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Panjang celah slot maksimum diusahakan $\ll \lambda / 20$ pada frekuensi emisi tertinggi yang dituju (pada 100 MHz, $\lambda = 3\text{ m}$, $\lambda/20 = 15\text{ cm}$; pada 500 MHz hanya 3 cm).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menambahkan sekat pelat logam terbumikan di antara papan filter EMI masukan dan tahap PFC mencegah derau meloncat melewati filter secara radiatif. Latihan: Mengapa cat isolator di area kontak baut sasis harus dibersihkan (*masked*)?</p>
+  <p>Contoh: Menambahkan sekat pelat logam terbumikan di antara papan filter EMI masukan dan tahap PFC mencegah derau meloncat melewati filter secara radiatif. Latihan: Mengapa cat isolator di area kontak baut sasis harus dibersihkan (<em>masked</em>)?</p>
   <h4>Batas Cakupan</h4>
   <p>Praktik baku EMC otomotif. Sumber: Mohan et al. (2003); ISO 6469-3 (2021).</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi verifikasi EMC Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasang filter EMI masukan namun membiarkan kabel input dan kabel output terikat dalam satu bundel (*wire harness*).</p>
+  <p>Memasang filter EMI masukan namun membiarkan kabel input dan kabel output terikat dalam satu bundel (<em>wire harness</em>).</p>
   </details>
   <details>
   <summary><h3>E. Proteksi Surge Jala AC, ESD, dan Transien Otomotif ISO 7637-2</h3></summary>
-  <p><strong>Catatan:</strong> Melindungi port masukan AC dan antarmuka LV dari lonjakan petir serta *load dump*.</p>
+  <p><strong>Catatan:</strong> Melindungi port masukan AC dan antarmuka LV dari lonjakan petir serta <em>load dump</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih MOV, GDT, dan TVS yang tepat di kedua sisi AC (HV) dan 12 V (LV).</p>
   <h4>Poin bahasan</h4>
-  <p>Kombinasi MOV + GDT pada jalur AC L-N dan L/N-PE untuk uji *surge* 2–4 kV (IEC 61000-4-5); proteksi ESD pada pin CP/PP/CAN; penekanan pulsa *load dump* dan *reverse polarity* pada catu 12 V kontrol.</p>
+  <p>Kombinasi MOV + GDT pada jalur AC L-N dan L/N-PE untuk uji <em>surge</em> 2–4 kV (IEC 61000-4-5); proteksi ESD pada pin CP/PP/CAN; penekanan pulsa <em>load dump</em> dan <em>reverse polarity</em> pada catu 12 V kontrol.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>MOV (<em>Metal Oxide Varistor</em>): penekan lonjakan energi tinggi; GDT (<em>Gas Discharge Tube</em>): pemutus kebocoran paralel untuk mencegah penuaan MOV ke tanah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tegangan jepit (*clamping voltage*) TVS/MOV harus berada di bawah rating maksimum komponen hilir dengan *margin* keselamatan minimal 15–20%.</p>
+  <p>Tegangan jepit (<em>clamping voltage</em>) TVS/MOV harus berada di bawah rating maksimum komponen hilir dengan <em>margin</em> keselamatan minimal 15–20%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada sisi masukan 12 V kontrol, memasang dioda ideal (*reverse polarity protection*) dan TVS 36 V menjaga mikrokontroler aman saat aki dipasangkan terbalik atau terjadi transien. Latihan: Mengapa GDT dipasang seri dengan MOV pada jalur L-PE?</p>
+  <p>Contoh: Pada sisi masukan 12 V kontrol, memasang dioda ideal (<em>reverse polarity protection</em>) dan TVS 36 V menjaga mikrokontroler aman saat aki dipasangkan terbalik atau terjadi transien. Latihan: Mengapa GDT dipasang seri dengan MOV pada jalur L-PE?</p>
   <h4>Batas Cakupan</h4>
   <p>Merujuk batas IEC 61000-4-5 dan ISO 7637-2. Sumber: IEC 61851-1 (2017); Rashid (2014).</p>
   <h4>Keterkaitan</h4>
@@ -1467,7 +1467,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mensimulasikan startup, steady-state 230 V, dan transien beban pada tahap PFC.</p>
   <h4>Poin bahasan</h4>
-  <p>Menghindari waktu simulasi terlalu lambat dengan memakai model sakelar ideal terlebih dahulu sebelum memasukkan model termal WBG; pengukuran spektrum FFT arus masukan; verifikasi lonjakan *zero-crossing*.</p>
+  <p>Menghindari waktu simulasi terlalu lambat dengan memakai model sakelar ideal terlebih dahulu sebelum memasukkan model termal WBG; pengukuran spektrum FFT arus masukan; verifikasi lonjakan <em>zero-crossing</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Averaged model</em>: model yang mengabaikan riak switching berkecepatan tinggi guna mempercepat analisis kestabilan loop tegangan dan arus.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1488,13 +1488,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memverifikasi bahwa CLLLC tetap bekerja di daerah induktif ZVS di seluruh rentang 250–450 V.</p>
   <h4>Poin bahasan</h4>
-  <p>Pembuatan kurva *First Harmonic Approximation* (FHA) di Python/MATLAB; pengecekan batas atas dan bawah frekuensi switching (misalnya 350–700 kHz); validasi terhadap simulasi transien domain waktu di PLECS/SIMPLIS.</p>
+  <p>Pembuatan kurva <em>First Harmonic Approximation</em> (FHA) di Python/MATLAB; pengecekan batas atas dan bawah frekuensi switching (misalnya 350–700 kHz); validasi terhadap simulasi transien domain waktu di PLECS/SIMPLIS.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>FHA (<em>First Harmonic Approximation</em>): penyederhanaan analisis konverter resonansi dengan hanya mengambil komponen harmonisa fundamental gelombang persegi.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Frekuensi ternormalisasi: $f_n = f_s / f_r$; rasio induktansi $L_n = L_m / L_{r1}$; faktor kualitas $Q = \dfrac{\sqrt{L_{r1}/C_{r1}}}{R_{\mathrm{ac}}}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di beban sangat ringan ($Q$ kecil), kurva gain menjadi datar sehingga perlu pembatasan *frequency clamping* atau mode *burst*. Latihan: Hitung resistansi beban ekuivalen $R_{\mathrm{ac}} = \dfrac{8 n^2}{\pi^2} R_o$ untuk jembatan penuh.</p>
+  <p>Contoh: Di beban sangat ringan ($Q$ kecil), kurva gain menjadi datar sehingga perlu pembatasan <em>frequency clamping</em> atau mode <em>burst</em>. Latihan: Hitung resistansi beban ekuivalen $R_{\mathrm{ac}} = \dfrac{8 n^2}{\pi^2} R_o$ untuk jembatan penuh.</p>
   <h4>Batas Cakupan</h4>
   <p>FHA akurat di dekat $f_n = 1$, tetapi meleset bila jauh dari resonansi. Sumber: TI TIDUF18A (2023); Erickson &amp; Maksimović (2020).</p>
   <h4>Keterkaitan</h4>
@@ -1504,22 +1504,22 @@
   </details>
   <details>
   <summary><h3>C. Simulasi Co-Simulation Kontrol Digital dan Sirkuit Daya</h3></summary>
-  <p><strong>Catatan:</strong> Menguji algoritma C-code kontroler asli (PI, SOGI-PLL, *state machine*) bersama model daya.</p>
+  <p><strong>Catatan:</strong> Menguji algoritma C-code kontroler asli (PI, SOGI-PLL, <em>state machine</em>) bersama model daya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi masalah *fixed-point overflow*, kuantisasi ADC, dan *time delay* sampel.</p>
+  <p>Pembaca mampu mengidentifikasi masalah <em>fixed-point overflow</em>, kuantisasi ADC, dan <em>time delay</em> sampel.</p>
   <h4>Poin bahasan</h4>
-  <p>Pemakaian blok C-script/DLL untuk menjalankan *interrupt service routine* (ISR) sesungguhnya; penambahan keterlambatan 1 siklus PWM akibat *computation delay*; uji ketahanan terhadap distorsi jala AC.</p>
+  <p>Pemakaian blok C-script/DLL untuk menjalankan <em>interrupt service routine</em> (ISR) sesungguhnya; penambahan keterlambatan 1 siklus PWM akibat <em>computation delay</em>; uji ketahanan terhadap distorsi jala AC.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Co-simulation</em>: eksekusi bersamaan model fisika rangkaian analog dan kode perangkat lunak kendali diskrit.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Penundaan fasa kontrol akibat sampling dan ZOH: $\Delta \phi \approx 1{,}5\, \omega_c\, T_s$. Pada $f_c = 3\text{ kHz}$ dan $f_s = 100\text{ kHz}$: $\Delta \phi \approx 16{,}2^\circ$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menemukan ketidakstabilan pada algoritma *zero-crossing* totem-pole saat tegangan jala mengandung harmonisa ke-5 sebesar 5% sebelum kode diunduh ke DSP nyata. Latihan: Apa dampak menurunkan frekuensi sampling loop arus setengahnya terhadap *phase margin*?</p>
+  <p>Contoh: Menemukan ketidakstabilan pada algoritma <em>zero-crossing</em> totem-pole saat tegangan jala mengandung harmonisa ke-5 sebesar 5% sebelum kode diunduh ke DSP nyata. Latihan: Apa dampak menurunkan frekuensi sampling loop arus setengahnya terhadap <em>phase margin</em>?</p>
   <h4>Batas Cakupan</h4>
-  <p>Pendekatan *Model-Based Design*. Sumber: TI TIDUE54B (2018); TI TIDUF18A (2023).</p>
+  <p>Pendekatan <em>Model-Based Design</em>. Sumber: TI TIDUE54B (2018); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
-  <p>Mempersingkat waktu *debugging* firmware di bangku uji Bab 16.</p>
+  <p>Mempersingkat waktu <em>debugging</em> firmware di bangku uji Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menguji kestabilan loop menggunakan sinyal kontinu ideal tanpa memodelkan penundaan ADC dan PWM.</p>
   </details>
@@ -1530,7 +1530,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memperkirakan suhu puncak komponen dan durasi pengisian 10–80% secara otomatis.</p>
   <h4>Poin bahasan</h4>
-  <p>Model baterai Thevenin RC; perubahan rugi konverter seiring perubahan tegangan paket selama kurva CC dan CV; evaluasi apakah batas *derating* termal tercapai sebelum pengisian selesai.</p>
+  <p>Model baterai Thevenin RC; perubahan rugi konverter seiring perubahan tegangan paket selama kurva CC dan CV; evaluasi apakah batas <em>derating</em> termal tercapai sebelum pengisian selesai.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Thevenin battery model</em>: sumber tegangan OCV seri dengan resistansi internal $R_0$ dan cabang polarisasi RC.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1557,7 +1557,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Deviasi relatif: $\delta = \dfrac{|X_{\mathrm{sim}} - X_{\mathrm{meas}}|}{X_{\mathrm{meas}}} \times 100\%$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila efisiensi terukur 96,2% vs simulasi 96,8%, periksa kembali nilai $R_{\mathrm{DS(on)}}(T_j)$ dan rugi sambungan kabel/busbar. Latihan: Sebutkan 3 alat ukur wajib untuk melakukan korelasi gelombang *switching*.</p>
+  <p>Contoh: Bila efisiensi terukur 96,2% vs simulasi 96,8%, periksa kembali nilai $R_{\mathrm{DS(on)}}(T_j)$ dan rugi sambungan kabel/busbar. Latihan: Sebutkan 3 alat ukur wajib untuk melakukan korelasi gelombang <em>switching</em>.</p>
   <h4>Batas Cakupan</h4>
   <p>Standar verifikasi rekayasa. Sumber: TI TIDUF18A (2023); Erickson &amp; Maksimović (2020).</p>
   <h4>Keterkaitan</h4>
@@ -1577,7 +1577,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menarik pelajaran rekayasa praktis dari spesifikasi 6,6-kW SiC Totem-Pole PFC.</p>
   <h4>Poin bahasan</h4>
-  <p>Arsitektur: *interleaved* 2-fasa totem-pole PFC CCM memakai SiC MOSFET; frekuensi switching 100 kHz; tegangan masukan 85–265 V AC; keluaran 400–600 V DC; efisiensi puncak 98,86%; PF $\ge 0{,}99$ dan harmonisa arus $< 2\%$.</p>
+  <p>Arsitektur: <em>interleaved</em> 2-fasa totem-pole PFC CCM memakai SiC MOSFET; frekuensi switching 100 kHz; tegangan masukan 85–265 V AC; keluaran 400–600 V DC; efisiensi puncak 98,86%; PF $\ge 0{,}99$ dan harmonisa arus $< 2\%$.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>TIDA-01604 (TIDUE54B): desain referensi OBC tahap depan berbasiskan kontroler real-time C2000.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1598,7 +1598,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan keterkaitan tahap PFC dan tahap CLLLC 500 kHz pada desain referensi PMP22650.</p>
   <h4>Poin bahasan</h4>
-  <p>Arsitektur: *interleaved* 2-fasa totem-pole PFC + full-bridge CLLLC simetris; switching 500 kHz pada CLLLC dengan GaN FET terintegrasi; keluaran baterai 250–450 V DC; efisiensi puncak ujung-ke-ujung 96,5% (daya 7,4 kW).</p>
+  <p>Arsitektur: <em>interleaved</em> 2-fasa totem-pole PFC + full-bridge CLLLC simetris; switching 500 kHz pada CLLLC dengan GaN FET terintegrasi; keluaran baterai 250–450 V DC; efisiensi puncak ujung-ke-ujung 96,5% (daya 7,4 kW).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>PMP22650 / TIDM-02013 (TIDUF18A): desain referensi OBC dua arah kepadatan daya tinggi berbasiskan GaN.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1619,7 +1619,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memilih platform SiC atau GaN sesuai prioritas tegangan, ukuran magnetik, dan kompleksitas PCB.</p>
   <h4>Poin bahasan</h4>
-  <p>SiC unggul di rating tegangan tinggi (650/1200 V, arsitektur 800 V), ketahanan *avalanche*, dan suhu sambungan hingga 175 °C; GaN unggul di kecepatan switching (300–500+ kHz), ketiadaan $Q_{rr}$, dan penyusutan ukuran magnetik.</p>
+  <p>SiC unggul di rating tegangan tinggi (650/1200 V, arsitektur 800 V), ketahanan <em>avalanche</em>, dan suhu sambungan hingga 175 °C; GaN unggul di kecepatan switching (300–500+ kHz), ketiadaan $Q_{rr}$, dan penyusutan ukuran magnetik.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Trade-off</em> desain: rugi magnetik dan kompleksitas EMI meningkat pada frekuensi sangat tinggi, namun volume dan berat modul menurun.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1631,22 +1631,22 @@
   <h4>Keterkaitan</h4>
   <p>Membantu pengambilan keputusan arsitektur Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih teknologi semikonduktor semata dari satu angka $R_{\mathrm{DS(on)}}$ tanpa mengevaluasi biaya *gate driver* dan layout PCB.</p>
+  <p>Memilih teknologi semikonduktor semata dari satu angka $R_{\mathrm{DS(on)}}$ tanpa mengevaluasi biaya <em>gate driver</em> dan layout PCB.</p>
   </details>
   <details>
   <summary><h3>D. Strategi Daftar Komponen Kritis (BOM) dan Manajemen Rantai Pasok</h3></summary>
-  <p><strong>Catatan:</strong> Mengidentifikasi komponen berwaktu tunggu panjang (*long-lead*) dan alternatif *pin-to-pin*.</p>
+  <p><strong>Catatan:</strong> Mengidentifikasi komponen berwaktu tunggu panjang (<em>long-lead</em>) dan alternatif <em>pin-to-pin</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun strategi multi-sourcing untuk semikonduktor WBG, inti magnetik, dan kontaktor HV.</p>
   <h4>Poin bahasan</h4>
-  <p>Rencana cadangan footprint PCB untuk dua vendor MOSFET/GaN berbeda; kualifikasi alternatif *isolated gate driver*; pemilihan kapasitor film/elektrolitik standar industri.</p>
+  <p>Rencana cadangan footprint PCB untuk dua vendor MOSFET/GaN berbeda; kualifikasi alternatif <em>isolated gate driver</em>; pemilihan kapasitor film/elektrolitik standar industri.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Second-source</em>: vendor komponen alternatif yang telah terverifikasi secara elektrik dan termal pada papan yang sama.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Proporsi biaya BOM tipikal OBC 7,4 kW: semikonduktor daya + driver (~35–40%), magnetik + kapasitor bulk (~25–30%), mekanis/pendingin/konektor HV (~20%), kontrol/PCB/sensor (~15%).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Merancang *pad* SMT yang mengakomodasi paket TO-247-4 maupun alternatif Kelvin-source serupa mengurangi risiko penghentian produksi. Latihan: Komponen apa yang paling sensitif terhadap perubahan frekuensi switching 100 ke 500 kHz?</p>
+  <p>Contoh: Merancang <em>pad</em> SMT yang mengakomodasi paket TO-247-4 maupun alternatif Kelvin-source serupa mengurangi risiko penghentian produksi. Latihan: Komponen apa yang paling sensitif terhadap perubahan frekuensi switching 100 ke 500 kHz?</p>
   <h4>Batas Cakupan</h4>
   <p>Persentase biaya bersifat ilustratif rekayasa umum. Sumber: TI TIDUF18A (2023); TI TIDUE54B (2018).</p>
   <h4>Keterkaitan</h4>
@@ -1659,15 +1659,15 @@
   <p><strong>Catatan:</strong> Memvisualisasikan profil efisiensi datar dari beban 20% hingga 100%.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengevaluasi kurva efisiensi multi-titik beserta strategi *phase-shedding*.</p>
+  <p>Pembaca mampu mengevaluasi kurva efisiensi multi-titik beserta strategi <em>phase-shedding</em>.</p>
   <h4>Poin bahasan</h4>
-  <p>Strategi mematikan 1 fasa PFC (*phase shedding*) saat daya di bawah ~30–40% untuk memangkas rugi switching dan inti; optimasi *dead-time* adaptif terhadap arus beban.</p>
+  <p>Strategi mematikan 1 fasa PFC (<em>phase shedding</em>) saat daya di bawah ~30–40% untuk memangkas rugi switching dan inti; optimasi <em>dead-time</em> adaptif terhadap arus beban.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Phase shedding</em>: teknik menonaktifkan sementara satu atau lebih lengan konverter paralel saat beban ringan agar efisiensi tetap tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ambang perpindahan *phase shedding* tipikal ditentukan pada titik potong rugi total 1 fasa vs 2 fasa (biasanya disertai *hysteresis* 5–10% beban agar tidak berosilasi).</p>
+  <p>Ambang perpindahan <em>phase shedding</em> tipikal ditentukan pada titik potong rugi total 1 fasa vs 2 fasa (biasanya disertai <em>hysteresis</em> 5–10% beban agar tidak berosilasi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mematikan satu fasa di bawah 2,0 kW pada OBC 7,4 kW dapat menaikkan efisiensi beban 10–20% sebesar 1–2%. Latihan: Mengapa perlu ditambahkan *hysteresis* saat beralih dari 1 fasa kembali ke 2 fasa?</p>
+  <p>Contoh: Mematikan satu fasa di bawah 2,0 kW pada OBC 7,4 kW dapat menaikkan efisiensi beban 10–20% sebesar 1–2%. Latihan: Mengapa perlu ditambahkan <em>hysteresis</em> saat beralih dari 1 fasa kembali ke 2 fasa?</p>
   <h4>Batas Cakupan</h4>
   <p>Prinsip optimasi beban parsial. Sumber: TI TIDUE54B (2018); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
@@ -1685,21 +1685,21 @@
   <p><strong>Catatan:</strong> Menetapkan disiplin kerja wajib saat menguji OBC dan DC-DC berdaya kilowatt.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyiapkan sumber AC terisolasi, *battery simulator*, beban elektronik, dan APD tegangan tinggi.</p>
+  <p>Pembaca mampu menyiapkan sumber AC terisolasi, <em>battery simulator</em>, beban elektronik, dan APD tegangan tinggi.</p>
   <h4>Poin bahasan</h4>
-  <p>Penggunaan *isolation transformer* dan RCD Tipe B; *HV probe differential* terkalibrasi (bukan probe single-ended biasa!); batas kerja dua orang (*buddy system*); verifikasi pelepasan muatan kapasitor dengan *discharge wand* sebelum menyentuh PCB.</p>
+  <p>Penggunaan <em>isolation transformer</em> dan RCD Tipe B; <em>HV probe differential</em> terkalibrasi (bukan probe single-ended biasa!); batas kerja dua orang (<em>buddy system</em>); verifikasi pelepasan muatan kapasitor dengan <em>discharge wand</em> sebelum menyentuh PCB.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>LOTO (<em>Lockout/Tagout</em>): prosedur penguncian dan pelabelan sumber energi sebelum perawatan; CAT III/IV: kelas keamanan alat ukur terhadap energi transien jaringan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Energi kapasitor bus 2 mF pada 800 V: $E = \tfrac{1}{2} (2\times 10^{-3}) (800)^2 = 640\text{ J}$ (sangat mematikan!).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menghubungkan jepit ground osiloskop *single-ended* ke titik *half-bridge* bertegangan 400 V langsung memicu hubung singkat ke bumi dan merusak instrumen. Latihan: Sebutkan 3 alat wajib yang harus ada di sebelah meja uji HV.</p>
+  <p>Contoh: Menghubungkan jepit ground osiloskop <em>single-ended</em> ke titik <em>half-bridge</em> bertegangan 400 V langsung memicu hubung singkat ke bumi dan merusak instrumen. Latihan: Sebutkan 3 alat wajib yang harus ada di sebelah meja uji HV.</p>
   <h4>Batas Cakupan</h4>
   <p>Keselamatan kerja laboratorium prioritas mutlak. Sumber: IEC 61851-1 (2017); ISO 6469-3 (2021).</p>
   <h4>Keterkaitan</h4>
   <p>Melindungi seluruh tahapan uji pada subbab B–E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menguji papan PFC/OBC secara langsung ke jala listrik tanpa *isolation transformer* atau pembatas arus sumber.</p>
+  <p>Menguji papan PFC/OBC secara langsung ke jala listrik tanpa <em>isolation transformer</em> atau pembatas arus sumber.</p>
   </details>
   <details>
   <summary><h3>B. Prosedur Pengujian Bertahap (Bring-Up) dari Tegangan Rendah</h3></summary>
@@ -1708,13 +1708,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menaikkan tegangan masukan secara bertahap sambil memantau arus, gelombang gate, dan suhu.</p>
   <h4>Poin bahasan</h4>
-  <p>1. Uji resistansi &amp; hubung singkat dingin; 2. Uji catu bantu 12 V/3,3 V &amp; firmware tanpa daya HV; 3. Uji sinyal gate PWM &amp; *dead-time*; 4. Uji *low-voltage HV bus* (50–100 V DC) berbatas arus; 5. Uji tegangan nominal bertahap (25% -> 50% -> 100%).</p>
+  <p>1. Uji resistansi &amp; hubung singkat dingin; 2. Uji catu bantu 12 V/3,3 V &amp; firmware tanpa daya HV; 3. Uji sinyal gate PWM &amp; <em>dead-time</em>; 4. Uji <em>low-voltage HV bus</em> (50–100 V DC) berbatas arus; 5. Uji tegangan nominal bertahap (25% -> 50% -> 100%).</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Bring-up</em>: tahapan penghidupan perdana perangkat keras baru secara hati-hati dengan verifikasi bertingkat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi *dead-time*: pastikan tidak ada tumpang tindih sinyal $V_{gs}$ sisi atas dan bawah pada beban ringan maupun penuh.</p>
+  <p>Verifikasi <em>dead-time</em>: pastikan tidak ada tumpang tindih sinyal $V_{gs}$ sisi atas dan bawah pada beban ringan maupun penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Memantau suhu PCB dengan kamera termal sejak daya 20% segera menangkap resistor *snubber* atau konektor yang panas tidak normal sebelum sempat terbakar. Latihan: Apa yang harus diperiksa bila arus tanpa beban tiba-tiba melonjak di tahap 50 V?</p>
+  <p>Contoh: Memantau suhu PCB dengan kamera termal sejak daya 20% segera menangkap resistor <em>snubber</em> atau konektor yang panas tidak normal sebelum sempat terbakar. Latihan: Apa yang harus diperiksa bila arus tanpa beban tiba-tiba melonjak di tahap 50 V?</p>
   <h4>Batas Cakupan</h4>
   <p>Urutan baku laboratorium elektronika daya. Sumber: TI TIDUE54B (2018); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
@@ -1724,7 +1724,7 @@
   </details>
   <details>
   <summary><h3>C. Uji Kinerja Utama: Efisiensi, PF, THDi, dan Profil CC-CV</h3></summary>
-  <p><strong>Catatan:</strong> Mengukur metrik utama secara akurat dengan *power analyzer* presisi tinggi.</p>
+  <p><strong>Catatan:</strong> Mengukur metrik utama secara akurat dengan <em>power analyzer</em> presisi tinggi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menyusun protokol pemindaian titik uji daya dan menganalisis hasil kepatuhan.</p>
@@ -1735,7 +1735,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sensitivitas kesalahan efisiensi: pada $\eta = 98\%$, galat pengukuran daya 0,5% menghasilkan galat perhitungan rugi panas sebesar $25\%$!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pengujian kurva CC-CV menggunakan *bidirectional battery simulator* memastikan peralihan dari mode arus tetap ke tegangan tetap berlangsung mulus tanpa *overshoot*. Latihan: Hitung rentang efisiensi bila $P_{\mathrm{in}}$ dan $P_{\mathrm{out}}$ masing-masing memiliki ketidakpastian 0,2%.</p>
+  <p>Contoh: Pengujian kurva CC-CV menggunakan <em>bidirectional battery simulator</em> memastikan peralihan dari mode arus tetap ke tegangan tetap berlangsung mulus tanpa <em>overshoot</em>. Latihan: Hitung rentang efisiensi bila $P_{\mathrm{in}}$ dan $P_{\mathrm{out}}$ masing-masing memiliki ketidakpastian 0,2%.</p>
   <h4>Batas Cakupan</h4>
   <p>Mengacu pada prosedur uji IEC 61000-4-7 &amp; TI. Sumber: TI TIDUE54B (2018); IEC 61000-4-7 (2009).</p>
   <h4>Keterkaitan</h4>
@@ -1750,11 +1750,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memicu simulasi gangguan terkendali untuk memvalidasi waktu respons proteksi.</p>
   <h4>Poin bahasan</h4>
-  <p>Uji pemutusan HVIL saat berbeban; simulasi resistansi bocor 50 k$\Omega$ ke sasis (IMD trip); pelepasan beban mendadak (*load dump*); putusnya kabel CAN BMS; uji *short-circuit* arus keluaran.</p>
+  <p>Uji pemutusan HVIL saat berbeban; simulasi resistansi bocor 50 k$\Omega$ ke sasis (IMD trip); pelepasan beban mendadak (<em>load dump</em>); putusnya kabel CAN BMS; uji <em>short-circuit</em> arus keluaran.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Fault injection</em>: teknik menyuntikkan kondisi kesalahan terkendali untuk membuktikan keamanan sistem.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Batas waktu respons *trip-zone* perangkat keras $< 1\,\mu\text{s}$ untuk OCP; pemutusan komunikasi CAN/HVIL $< 200$–$500\text{ ms}$.</p>
+  <p>Batas waktu respons <em>trip-zone</em> perangkat keras $< 1\,\mu\text{s}$ untuk OCP; pemutusan komunikasi CAN/HVIL $< 200$–$500\text{ ms}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memasang resistor 100 k$\Omega$ teruji antara DC+ dan PE pada tegangan 400 V harus segera memicu peringatan atau penghentian IMD. Latihan: Mengapa uji pelepasan kabel CAN harus dilakukan saat arus pengisian berada di beban penuh?</p>
   <h4>Batas Cakupan</h4>
@@ -1771,19 +1771,19 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengaitkan gejala kerusakan spesifik dengan akar masalah elektrik/termal.</p>
   <h4>Poin bahasan</h4>
-  <p>Gejala: THDi tinggi di beban ringan (penyebab: *zero-crossing*, offset sensor arus); *overheat* di 1 fasa (ketidakseimbangan *current sharing*); gagal *handshake* CCS (sinyal CP terdistorsi atau TLS gagal); MOSFET mati seketika saat *power-up* (*shoot-through*, $dv/dt$ *false turn-on*).</p>
+  <p>Gejala: THDi tinggi di beban ringan (penyebab: <em>zero-crossing</em>, offset sensor arus); <em>overheat</em> di 1 fasa (ketidakseimbangan <em>current sharing</em>); gagal <em>handshake</em> CCS (sinyal CP terdistorsi atau TLS gagal); MOSFET mati seketika saat <em>power-up</em> (<em>shoot-through</em>, $dv/dt$ <em>false turn-on</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>False turn-on</em> (Miller effect): penyalaan tidak sengaja sakelar bawah saat tegangan sisi atas melonjak cepat melalui kapasitansi $C_{gd}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus arus Miller: $I_M = C_{gd} \dfrac{dv}{dt}$. Bila $I_M \cdot R_{g,\mathrm{off}} > V_{th}$, sakelar dapat menyala sesaat dan memicu *shoot-through*.</p>
+  <p>Rumus arus Miller: $I_M = C_{gd} \dfrac{dv}{dt}$. Bila $I_M \cdot R_{g,\mathrm{off}} > V_{th}$, sakelar dapat menyala sesaat dan memicu <em>shoot-through</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Memeriksa jejak gelombang $V_{gs}$ tepat pada momen transisi PWM mengungkap adanya lonjakan Miller yang teratasi dengan *negative gate bias* (-3 V) atau fitur *active Miller clamp*. Latihan: Sebutkan 3 penyebab paling umum gagalnya komunikasi CAN antara OBC dan BMS.</p>
+  <p>Contoh: Memeriksa jejak gelombang $V_{gs}$ tepat pada momen transisi PWM mengungkap adanya lonjakan Miller yang teratasi dengan <em>negative gate bias</em> (-3 V) atau fitur <em>active Miller clamp</em>. Latihan: Sebutkan 3 penyebab paling umum gagalnya komunikasi CAN antara OBC dan BMS.</p>
   <h4>Batas Cakupan</h4>
   <p>Berbasis pengalaman rekayasa pengujian daya tinggi. Sumber: TI TIDUF18A (2023); TI TIDUE54B (2018).</p>
   <h4>Keterkaitan</h4>
   <p>Menutup siklus verifikasi sebelum tren masa depan Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung mengganti MOSFET yang terbakar dan menyalakan ulang tanpa menganalisis bentuk gelombang gate atau *dead-time*.</p>
+  <p>Langsung mengganti MOSFET yang terbakar dan menyalakan ulang tanpa menganalisis bentuk gelombang gate atau <em>dead-time</em>.</p>
   </details>
 </details>
 
@@ -1797,7 +1797,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengidentifikasi tantangan termal, kabel, dan isolasi pada daya kelas megawatt.</p>
   <h4>Poin bahasan</h4>
-  <p>Migrasi luas dari 400 V ke 800 V/1000 V+; standar *Megawatt Charging System* (MCS) hingga 1250 V dan 3000 A (3,75 MW) untuk truk listrik; pendinginan cair langsung hingga ke dalam konektor.</p>
+  <p>Migrasi luas dari 400 V ke 800 V/1000 V+; standar <em>Megawatt Charging System</em> (MCS) hingga 1250 V dan 3000 A (3,75 MW) untuk truk listrik; pendinginan cair langsung hingga ke dalam konektor.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>MCS (<em>Megawatt Charging System</em>): standar pengisian DC ultra-tinggi untuk kendaraan niaga berat yang dikembangkan bersama CharIN.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1816,11 +1816,11 @@
   <p><strong>Catatan:</strong> Menjelaskan konsep penyatuan elektronik pengisian, DC-DC bantu, dan unit kontrol dalam satu rumah ringkas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menilai penghematan kabel HV, konektor, dan bobot pada arsitektur *x-in-1*.</p>
+  <p>Pembaca mampu menilai penghematan kabel HV, konektor, dan bobot pada arsitektur <em>x-in-1</em>.</p>
   <h4>Poin bahasan</h4>
   <p>Integrasi 3-in-1 (motor, inverter, girboks) berkembang menjadi 6-in-1 hingga 8-in-1 (menambahkan OBC, APM, BMS, PDU); pemanfaatan bersama pelat pendingin dan kontroler berkinerja tinggi; tantangan kemudahan perbaikan saat salah satu subsistem rusak.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>PDU (<em>Power Distribution Unit</em>): kotak distribusi tegangan tinggi berisi kontaktor, sekering, dan sensor arus; *x-in-1*: konsep integrasi tinggi komponen EV.</p>
+  <p>PDU (<em>Power Distribution Unit</em>): kotak distribusi tegangan tinggi berisi kontaktor, sekering, dan sensor arus; <em>x-in-1</em>: konsep integrasi tinggi komponen EV.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Penghematan bobot terutama datang dari penghapusan rumah aluminium ganda, braket terpisah, dan kabel tembaga pelindung HV antar kotak.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1828,7 +1828,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pembahasan fokus pada sisi arsitektur pengisian/distribusi (bukan motor). Sumber: TI TIDUF18A (2023); ISO 6469-3 (2021).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan konsep *combo unit* Bab 6.</p>
+  <p>Melanjutkan konsep <em>combo unit</em> Bab 6.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan risiko gangguan servisabilitas dan biaya penggantian modul penuh pada desain terintegrasi ekstrem.</p>
   </details>
@@ -1837,9 +1837,9 @@
   <p><strong>Catatan:</strong> Menguraikan dasar transfer daya induktif resonansi untuk pengisian EV tanpa kabel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan struktur koil pengirim (*ground assembly*) dan penerima (*vehicle assembly*).</p>
+  <p>Pembaca mampu menjelaskan struktur koil pengirim (<em>ground assembly</em>) dan penerima (<em>vehicle assembly</em>).</p>
   <h4>Poin bahasan</h4>
-  <p>Frekuensi operasi standar SAE J2954 pada 85 kHz (pita 79–90 kHz); kelas daya WPT1–WPT3 (3,7–11 kW); kompensasi kapasitor seri-seri (SS) atau LCC; tantangan efisiensi akibat pergeseran posisi parkir (*misalignment*) dan benda asing logam (*FOD*).</p>
+  <p>Frekuensi operasi standar SAE J2954 pada 85 kHz (pita 79–90 kHz); kelas daya WPT1–WPT3 (3,7–11 kW); kompensasi kapasitor seri-seri (SS) atau LCC; tantangan efisiensi akibat pergeseran posisi parkir (<em>misalignment</em>) dan benda asing logam (<em>FOD</em>).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>WPT (<em>Wireless Power Transfer</em>): transfer daya listrik tanpa kontak logam melalui kopling medan magnet; FOD (<em>Foreign Object Detection</em>): deteksi benda logam panas di atas koil.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1881,7 +1881,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mempertimbangkan keterbukaan desain mekanis dan pemilihan material ramah lingkungan.</p>
   <h4>Poin bahasan</h4>
-  <p>Pemanfaatan kembali modul baterai *second-life* bersama OBC/inverter stasioner untuk penyimpanan energi surya; kemudahan pembongkaran *thermal potting*; pengurangan zat berbahaya sesuai RoHS/REACH.</p>
+  <p>Pemanfaatan kembali modul baterai <em>second-life</em> bersama OBC/inverter stasioner untuk penyimpanan energi surya; kemudahan pembongkaran <em>thermal potting</em>; pengurangan zat berbahaya sesuai RoHS/REACH.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Second-life battery</em>: pemanfaatan ulang baterai EV yang SoH-nya turun di bawah ~70–80% untuk aplikasi penyimpanan energi statis.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1907,7 +1907,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menentukan kombinasi PFC, DC-DC terisolasi, APM, dan semikonduktor dalam satu lembar evaluasi.</p>
   <h4>Poin bahasan</h4>
-  <p>1-fasa 3,7–7,4 kW / 400 V searah -> Boost/Totem-pole PFC + LLC/PSFB; 1-fasa 7,4 kW / 400 V dua arah -> Totem-pole PFC + CLLLC (GaN/SiC); 3-fasa 11–22 kW / 800 V dua arah -> 3-leg SiC PFC + DAB/CLLLC 1200 V; APM 12 V 3 kW -> PSFB/LLC *current doubler*.</p>
+  <p>1-fasa 3,7–7,4 kW / 400 V searah -> Boost/Totem-pole PFC + LLC/PSFB; 1-fasa 7,4 kW / 400 V dua arah -> Totem-pole PFC + CLLLC (GaN/SiC); 3-fasa 11–22 kW / 800 V dua arah -> 3-leg SiC PFC + DAB/CLLLC 1200 V; APM 12 V 3 kW -> PSFB/LLC <em>current doubler</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Design decision tree</em>: kerangka pemilihan topologi berbasis syarat tegangan, arah daya, efisiensi, dan biaya.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1934,13 +1934,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rujukan silang kurikulum: bila membutuhkan dasar PFC -> Buku 22; dasar konverter DC-DC -> Buku 20; dasar inverter SPWM -> Buku 21; motor traksi -> cabang Mesin Listrik, Motor, dan Transformator.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebuah tim riset EV memakai Buku 23 untuk membangun OBC 7,4 kW dan port CCS2, lalu membuka cabang Mesin Listrik untuk merancang motor PMSM 100 kW. Latihan: Di cabang mana pembaca harus mencari pembahasan *field-oriented control* (FOC) motor EV?</p>
+  <p>Contoh: Sebuah tim riset EV memakai Buku 23 untuk membangun OBC 7,4 kW dan port CCS2, lalu membuka cabang Mesin Listrik untuk merancang motor PMSM 100 kW. Latihan: Di cabang mana pembaca harus mencari pembahasan <em>field-oriented control</em> (FOC) motor EV?</p>
   <h4>Batas Cakupan</h4>
   <p>Sesuai Batas Cakupan resmi Buku 23. Sumber: dokumen kurikulum bidang 04. KELISTRIKAN (2026).</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi peta keterkaitan subbab C dan D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan rancangan *gate drive* penggerak motor traksi 3-fasa berarus ratusan ampere ke dalam modul OBC.</p>
+  <p>Mencampuradukkan rancangan <em>gate drive</em> penggerak motor traksi 3-fasa berarus ratusan ampere ke dalam modul OBC.</p>
   </details>
   <details>
   <summary><h3>C. Glosarium Istilah Teknis dan Singkatan Elektronika Daya EV</h3></summary>
@@ -1955,7 +1955,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Notasi utama: $V_{\mathrm{bat}}$ (tegangan paket), $I_{\mathrm{chg}}$ (arus pengisian), $P_{\mathrm{OBC}}$ (daya nominal OBC), $f_s$ (frekuensi switching), $f_r$ (frekuensi resonansi), $T_j$ (suhu sambungan), $R_{\mathrm{iso}}$ (resistansi isolasi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Perhatikan perbedaan DLM (*Dynamic Load Management* untuk pembagian daya banyak EV) dengan BMS (*Battery Management System* untuk pengamanan sel internal). Latihan: Sebutkan kepanjangan dan fungsi HVIL serta IMD.</p>
+  <p>Contoh: Perhatikan perbedaan DLM (<em>Dynamic Load Management</em> untuk pembagian daya banyak EV) dengan BMS (<em>Battery Management System</em> untuk pengamanan sel internal). Latihan: Sebutkan kepanjangan dan fungsi HVIL serta IMD.</p>
   <h4>Batas Cakupan</h4>
   <p>Glosarium konsisten untuk seluruh naskah Buku 23. Sumber: IEC 61851-1 (2017); ISO 6469-3 (2021); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
@@ -1976,7 +1976,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Peta baca balik: bila perlu memperdalam teori PLL/inverter 1-fasa -> kembali ke Buku 21; bila perlu batas harmonisa IEC 61000-3-2 -> kembali ke Buku 22.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Insinyur yang ingin mendesain OBC 7,4 kW GaN sangat terbantu dengan meninjau bab *interleaved totem-pole* di Buku 22 dan *driver* GaN di Buku 19. Latihan: Buku mana yang paling relevan sebagai prasyarat sebelum mempelajari tahap CLLLC pada Bab 5?</p>
+  <p>Contoh: Insinyur yang ingin mendesain OBC 7,4 kW GaN sangat terbantu dengan meninjau bab <em>interleaved totem-pole</em> di Buku 22 dan <em>driver</em> GaN di Buku 19. Latihan: Buku mana yang paling relevan sebagai prasyarat sebelum mempelajari tahap CLLLC pada Bab 5?</p>
   <h4>Batas Cakupan</h4>
   <p>Peta kurikulum bidang 04. KELISTRIKAN. Sumber: dokumen kurikulum bidang 04. KELISTRIKAN (2026).</p>
   <h4>Keterkaitan</h4>
@@ -1991,13 +1991,13 @@
   <h4>Tujuan</h4>
   <p>Memastikan seluruh data teknis, angka efisiensi, dan syarat keselamatan dapat diverifikasi secara mandiri.</p>
   <h4>Poin bahasan</h4>
-  <p>Dokumen referensi pabrikan resmi, standar internasional IEC/ISO/SAE, dan buku teks elektronika daya klasik.</p>
+  <p>Daftar pustaka utama Buku 23: 1. Texas Instruments (2023). <em>Bidirectional, High-Density, 7.4-kW On-Board Charger Reference Design Using GaN (PMP22650 / TIDM-02013)</em> (User's Guide TIDUF18A). 2. Texas Instruments (2018). <em>98.6% Efficiency, 6.6-kW Totem-Pole PFC Reference Design for HEV/EV Onboard Charger (TIDA-01604)</em> (User's Guide TIDUE54B). 3. Erickson, R. W., &amp; Maksimović, D. (2020). <em>Fundamentals of Power Electronics</em> (3rd ed.). Springer. 4. Rashid, M. H. (2014). <em>Power Electronics: Devices, Circuits, and Applications</em> (4th ed.). Pearson. 5. Mohan, N., Undeland, T. M., &amp; Robbins, W. P. (2003). <em>Power Electronics: Converters, Applications, and Design</em> (3rd ed.). Wiley. 6. IEC 61851-1 (2017). <em>Electric vehicle conductive charging system - Part 1: General requirements</em>. 7. IEC 61851-23 (2014). <em>Part 23: DC electric vehicle charging station</em>. 8. ISO 15118 (2019). <em>Road vehicles - Vehicle to grid communication interface</em>. 9. ISO 6469-3 (2021). <em>Electrically propelled road vehicles - Safety specifications - Part 3: Electrical safety</em>. 10. IEC 61557-8 (2014). <em>Insulation monitoring devices for IT systems</em>. 11. WattEcho (2024). <em>CCS vs CHAdeMO: A Technical Comparison of EV Charging Standards</em>. 12. Ultrafastchargers (2024). <em>CCS2 vs CHAdeMO EV Charging Standards</em>. 13. LearnEVCharging (2024). <em>EV Charging Connectors Explained</em>.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Format sitasi konsisten: Penulis/Lembaga (Tahun). <em>Judul</em>. Penerbit/Nomor Dokumen.</p>
+  <p>Format sitasi konsisten: Penulis/Lembaga (Tahun). <em>Judul</em>. Penerbit/Nomor Dokumen. Revisi dokumen desain TI ditandai akhiran huruf (mis. A, B) pada nomor literatur.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Texas Instruments (2023). <em>Bidirectional, High-Density, 7.4-kW On-Board Charger Reference Design Using GaN (PMP22650 / TIDM-02013)</em> (User's Guide TIDUF18A).<br>2. Texas Instruments (2018). <em>98.6% Efficiency, 6.6-kW Totem-Pole PFC Reference Design for HEV/EV Onboard Charger (TIDA-01604)</em> (User's Guide TIDUE54B).<br>3. Erickson, R. W., &amp; Maksimović, D. (2020). <em>Fundamentals of Power Electronics</em> (3rd ed.). Springer.<br>4. Rashid, M. H. (2014). <em>Power Electronics: Devices, Circuits, and Applications</em> (4th ed.). Pearson.<br>5. Mohan, N., Undeland, T. M., &amp; Robbins, W. P. (2003). <em>Power Electronics: Converters, Applications, and Design</em> (3rd ed.). Wiley.</p>
+  <p>Prosedur verifikasi silang rujukan: (1) cocokkan kode dokumen pabrikan (mis. <code>TIDUF18A</code>, <code>TIDUE54B</code>) dengan situs resmi TI untuk memastikan tidak ada revisi lebih baru yang mengubah angka efisiensi atau batas daya; (2) periksa edisi tahun standar IEC/ISO aktif (mis. IEC 61851-1:2017, ISO 6469-3:2021, IEC 61851-23:2014/2023) pada katalog resmi IEC/ISO; (3) catat halaman tabel spesifikasi sumber setiap kali menyalin nilai numerik ke dalam naskah atau BOM.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>6. IEC 61851-1 (2017). <em>Electric vehicle conductive charging system — Part 1: General requirements</em>.<br>7. IEC 61851-23 (2014). <em>Part 23: DC electric vehicle charging station</em>.<br>8. ISO 15118 (2019). <em>Road vehicles — Vehicle to grid communication interface</em>.<br>9. ISO 6469-3 (2021). <em>Electrically propelled road vehicles — Safety specifications — Part 3: Electrical safety</em>.<br>10. IEC 61557-8 (2014). <em>Insulation monitoring devices for IT systems</em>.<br>11. WattEcho (2024). <em>CCS vs CHAdeMO: A Technical Comparison of EV Charging Standards</em>.<br>12. Ultrafastchargers (2024). <em>CCS2 vs CHAdeMO EV Charging Standards</em>.<br>13. LearnEVCharging (2024). <em>EV Charging Connectors Explained</em>.</p>
+  <p>Contoh: Penelusuran angka efisiensi puncak 98,86% dan $THD_i &lt; 2\%$ pada desain referensi 6,6 kW totem-pole PFC mengarah ke <em>User's Guide</em> TI TIDUE54B (2018) untuk TIDA-01604 pada tegangan masukan 230 V AC, sehingga setiap angka memiliki jejak verifikasi tunggal. Latihan: Periksa situs katalog IEC dan TI untuk memastikan apakah terdapat revisi baru terhadap IEC 61851-23 dan TIDUF18A, lalu catat nomor edisi serta tanggal publikasi terbarunya.</p>
   <h4>Batas Cakupan</h4>
   <p>Seluruh rujukan fokus pada sumber primer resmi dan literatur terbuka terkait EV &amp; Charger. Sumber: daftar terverifikasi proyek Pustaka-Media.</p>
   <h4>Keterkaitan</h4>
@@ -2012,13 +2012,13 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu melakukan audit akhir mandiri terhadap kelengkapan elektrik, termal, keselamatan, dan komunikasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Verifikasi *derating* tegangan/arus/suhu seluruh komponen; kepatuhan jarak *clearance* dan *creepage*; keberhasilan uji Hi-Pot, IMD, HVIL, dan *fault injection*; validasi EMI pra-kepatuhan CISPR 25/32; kelengkapan dokumentasi BOM *second-source*.</p>
+  <p>Verifikasi <em>derating</em> tegangan/arus/suhu seluruh komponen; kepatuhan jarak <em>clearance</em> dan <em>creepage</em>; keberhasilan uji Hi-Pot, IMD, HVIL, dan <em>fault injection</em>; validasi EMI pra-kepatuhan CISPR 25/32; kelengkapan dokumentasi BOM <em>second-source</em>.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>DVT (<em>Design Validation Test</em>): tahap pengujian prototipe mendekati produksi untuk memastikan kepatuhan penuh terhadap spesifikasi dan standar keselamatan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Ambang lulus minimum internal: $\eta_{\mathrm{OBC}} \ge 95\%$ pada beban nominal, $\mathrm{PF} \ge 0{,}99$, $\mathrm{THDi} < 5\%$, margin $T_j \ge 20\text{ °C}$ di kondisi terburuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menjalankan uji *burn-in* termal 100 jam pada beban penuh sebelum pengiriman sampel OEM mengungkap potensi retak solder pada pad induktor berat. Latihan: Sebutkan 3 uji keselamatan wajib yang tidak boleh dilewati pada prototipe 400/800 V.</p>
+  <p>Contoh: Menjalankan uji <em>burn-in</em> termal 100 jam pada beban penuh sebelum pengiriman sampel OEM mengungkap potensi retak solder pada pad induktor berat. Latihan: Sebutkan 3 uji keselamatan wajib yang tidak boleh dilewati pada prototipe 400/800 V.</p>
   <h4>Batas Cakupan</h4>
   <p>Rangkuman praktis penutup Buku 23. Sumber: IEC 61851-1 (2017); ISO 6469-3 (2021); TI TIDUF18A (2023).</p>
   <h4>Keterkaitan</h4>
