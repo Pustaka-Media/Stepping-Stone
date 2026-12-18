@@ -1,2372 +1,2498 @@
 <h1>Arus Kas Umum dan Persamaan Nilai</h1>
 
-<p><strong>Identitas Buku:</strong> Bidang 01. Matematika | Cabang 07. Matematika Keuangan | Rumpun 02. Anuitas dan Arus Kas Periodik | Buku 09</p>
-
 <h2>Daftar Bab Buku 09</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini memfokuskan pembahasan pada arus kas tidak seragam (dalam waktu maupun nominal), penyusunan diagram dan tabel arus kas, prinsip persamaan nilai (<em>equation of value</em>) pada tanggal fokus, penentuan waktu ekivalen tunggal (<em>equated time</em>), bunga implisit 2 arus, persamaan nilai dua variabel, soal pembayaran bertahap, taksiran saldo, perbandingan skema pembayaran, kajian kasus restrukturisasi utang, serta analisis kepekaan satu arus. Arus kas level dan anuitas berpola seragam menjadi milik Buku 06 hingga Buku 08; jadwal amortisasi pinjaman dan penyusutan menjadi milik Buku 10 hingga Buku 13; valuasi obligasi dan <em>yield</em> menjadi milik Buku 14 hingga Buku 16; NPV serta IRR proyek investasi multi-periode menjadi milik Buku 19; imunisasi serta pencocokan aset-liabilitas menjadi milik Buku 24.</p>
+<p><strong>Bidang:</strong> 01. MATEMATIKA | <strong>Cabang:</strong> 07. Matematika Keuangan | <strong>Rumpun:</strong> 02. Anuitas dan Arus Kas Periodik | <strong>Berkas:</strong> Blueprint Buku 09.md</p>
 
-<p><strong>Rujukan Utama:</strong></p>
+<p><strong>Batas Cakupan:</strong> arus kas tidak seragam dan penyeimbangan persamaan nilai pada tanggal fokus yang setara (bunga majemuk, bunga tunggal komersial, serta kekuatan bunga berubah); arus kas level menjadi milik Buku 06 sampai Buku 08, perhitungan yield berbagai alternatif menjadi milik Buku 16, analisis NPV serta IRR proyek investasi menjadi milik Buku 19, dan imunisasi serta pencocokan arus kas menjadi milik Buku 24 [S1][S2].</p>
+
+<details>
+<summary><h2>Bab 1: Hakikat Arus Kas Umum</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka menetapkan struktur arus kas tidak seragam beserta aturan tanggal, tanda, dan validasi data sebelum persamaan nilai disusun, terpisah dari anuitas level Buku 06 sampai Buku 08 [S1].</p>
+  <details>
+  <summary><h3>A. Waktu dan besar arus kas tidak seragam</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan transaksi bernominal berubah dengan jeda waktu tidak tetap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan transaksi acak ke pasangan $(t_k, CF_k)$ serta membedakannya dari anuitas biasa [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ciri transaksi tak seragam pada kontrak dagang dan kas proyek</li>
+    <li>Notasi pasangan terurut $(t_k, CF_k)$</li>
+    <li>Perbedaan jeda tetap versus tanggal jatuh tempo acak</li>
+    <li>Pencatatan tiga termin berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arus kas umum adalah himpunan berhingga pasangan $(t_k, CF_k)$ dengan $t_k \ge 0$ dalam satuan periode bunga dan $CF_k \in \mathbb{R}$ bertanda [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutkan $t_1 < t_2 < \dots < t_m$, samakan satuan waktu terhadap $i$, lalu hitung $PV_k = CF_k(1+i)^{-t_k}$ sebelum dijumlahkan [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $i=8\%$, penerimaan $(1, 12\,\text{jt})$, $(3, 18{,}5\,\text{jt})$, $(4, 9\,\text{jt})$ bernilai kini Rp32.412.276,25. Latihan: ubah $t_2$ menjadi $2$ dan hitung selisihnya [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas arus diskret berhingga deterministik; arus stokastik atau kontinu tak terbatas berada di luar Buku 09 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendasari Bab 1B (diagram waktu) dan Bab 5 (nilai kini campuran) [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan tiga termin tak sama ke rumus anuitas level $a_{\overline{3}|i}$ [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Diagram garis waktu dan konvensi tanda</h3></summary>
+  <p><strong>Catatan:</strong> Membakukan sketsa garis waktu horizontal beserta tanda arus masuk dan keluar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggambar garis waktu lengkap dengan satu sudut pandang pihak secara konsisten [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sumbu waktu $t=0$ sampai $t=T$ berlabel satuan</li>
+    <li>Panah atas ($+$) masuk dan panah bawah ($-$) keluar</li>
+    <li>Simetri tanda debitur versus kreditur</li>
+    <li>Penandaan laju bunga $i$ per selang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diagram garis waktu menyajikan urutan posisi $t_k$ dari kiri ke kanan beserta besaran bertanda $CF_k$ dan laju bunga aktif $i$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih satu pihak acuan; semua uang masuk bertanda $+$, uang keluar bertanda $-$. Untuk pihak lawan, balik seluruh tanda secara serempak [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sudut pandang debitur ($i=5\%$/semester): $+5\,\text{jt}$ ($t=0$), $-2\,\text{jt}$ ($t=1$), $+8\,\text{jt}$ ($t=2$); nilai bersih di $t=0$ ialah Rp10.351.473,92. Latihan: gambar ulang untuk kreditur [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tanda kas murni menyatakan arah fisik uang, bukan debit/kredit akuntansi neraca [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menopang pemisahan ruas pada Bab 2B [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur sudut pandang bank dan nasabah dalam satu diagram yang sama [S4].</p>
+  </details>
+  <details>
+  <summary><h3>C. Pemisahan tegas dari anuitas level Buku 06 sampai Buku 08</h3></summary>
+  <p><strong>Catatan:</strong> Memilah bagian jadwal yang seragam dan bagian pencar secara tepat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memutuskan kapan memakai rumus anuitas level dan kapan menghitung arus tunggal [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga syarat anuitas level: nominal, jarak waktu, dan laju bunga tetap</li>
+    <li>Strategi hibrida blok level ditambah arus pencar</li>
+    <li>Efisiensi hitung saat hanya satu arus menyimpang</li>
+    <li>Rujukan ke Buku 06 (biasa), 07 (dimuka), 08 (tertunda)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Suatu aliran disebut umum apabila minimal satu dari tiga syarat anuitas level tidak terpenuhi [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kesamaan $CF_k$, kesamaan $\Delta t$, dan konstansi $i$; bila salah satu gagal, pisahkan suku penyimpang dari blok level [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pembayaran Rp3.000.000 di $t=1..4$ ditambah biaya Rp1.200.000 di $t=5$ ($i=6\%$) memberi nilai kini total Rp11.292.026,65. Latihan: ubah arus $t=3$ menjadi Rp3.500.000 [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Buku 09 tidak menurunkan ulang rumus $a_{\overline{n}|i}$ atau $s_{\overline{n}|i}$ milik Buku 06 sampai Buku 08 [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga batas cakupan dalam Rumpun 02 agar bebas tumpang tindih [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan biaya penutup Rp1.200.000 di $t=5$ ke dalam periode $t=4$ [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Indeks tanggal transaksi dan pecahan periode</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi selisih tanggal kalender ke bilangan riil $t$ menurut basis hitung hari.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan koordinat $t=d/B$ secara konsisten untuk basis 365, 360, atau kabisat [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan basis aktual/365, aktual/360, dan 30/360</li>
+    <li>Penetapan titik acuan $t=0$</li>
+    <li>Penanganan tahun kabisat 366 hari</li>
+    <li>Menghindari pembulatan dini pada $t$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Waktu pecahan dinyatakan sebagai $t = d/B$ dengan $d$ selisih hari dan $B \in \{360, 365, 366\}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan satu basis hari untuk seluruh jadwal, lalu substitusikan $t=d/B$ langsung ke $(1+i)^t$ atau $(1+i)^{-t}$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tempo 90 hari pada $i=10\%$/tahun menghasilkan faktor $(1{,}10)^{-90/365} = 0.976773$ (basis 365) dibanding $(1{,}10)^{-0{,}25} = 0.976454$ (basis 360). Latihan: hitung selisihnya atas nominal Rp100.000.000 [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konvensi hari obligasi pemerintah lintas negara (actual/actual ICMA) dibahas pada Buku 14 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar ketelitian waktu bagi Bab 4 dan Bab 13 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur basis 360 untuk satu transaksi dan 365 untuk transaksi lain dalam satu persamaan [S4].</p>
+  </details>
+  <details>
+  <summary><h3>E. Validasi kelengkapan data arus kas</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa kelengkapan tanggal, mata uang, dan konvensi suku bunga sebelum memodelkan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan transaksi bertanggal sama dan menyamakan satuan sebelum berhitung [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji baris lengkap $(t_k, CF_k)$ tanpa nilai kosong</li>
+    <li>Keseragaman mata uang tunggal</li>
+    <li>Identifikasi laju nominal vs efektif</li>
+    <li>Penggabungan arus ganda pada tanggal sama</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan aditivitas tanggal sama menyatakan $CF^*(t) = \sum_{k: t_k = t} CF_k$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gabungkan entri bertanggal kembar, konversi $i^{(m)}$ ke efektif per periode $t$, dan pastikan setiap nominal bertanda jelas [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $t=6$ bulan tercatat masuk Rp4.000.000 dan tagihan Rp750.000; nilai bersih tunggal ialah $+Rp3.250.000$. Jika $i^{(12)}=12\%$, pakai $j=1\%$/bulan. Latihan: gabungkan tiga transaksi di $t=12$ bulan [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup audit forensik akuntansi maupun rekonsiliasi rekening koran bank [S4].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga mutu masukan untuk tabel audit Bab 12 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan laju nominal tahunan $12\%$ langsung pada eksponen $t$ bersatuan bulan [S2].</p>
+  </details>
+  <details>
+  <summary><h3>F. Peta empat tipe masalah pada Buku 09</h3></summary>
+  <p><strong>Catatan:</strong> Klasifikasi cepat variabel yang dicari dalam persamaan nilai.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggolongkan soal cerita ke tipe cari $X$, cari $t$, cari $i$, atau uji keseimbangan [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tipe 1: mencari pembayaran pengganti $X$</li>
+    <li>Tipe 2: mencari waktu $t$ atau $t^*$</li>
+    <li>Tipe 3: mencari suku bunga efektif tersirat $i$</li>
+    <li>Tipe 4: memverifikasi kesetaraan dua jadwal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap persamaan nilai memuat $(CF_k, t_k, i, t_f)$ dengan tepat satu besaran sebagai variabel utama [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat keempat kelompok besaran, lingkari variabel tak diketahui, lalu ikuti prosedur pada Bab 7 sampai Bab 11 [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp10 jt ($t=1$) dan Rp15 jt ($t=3$) dilunasi Rp26 jt ($t=2$) dengan $i$ dicari merupakan Tipe 3; jika $i=8\%$ diketahui dan nominal $X$ di $t=2$ dicari, itu Tipe 1. Latihan: klasifikasikan tiga soal pendanaan [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis yield multi-alternatif dan IRR proyek penuh dibahas di Buku 16 dan Buku 19 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kompas navigasi Bab 2 sampai Bab 18 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung melakukan pemangkatan tanpa menentukan lebih dulu variabel bebasnya [S3].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 2: Prinsip Persamaan Nilai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merumuskan inti buku: menyamakan nilai dua himpunan arus kas pada satu titik waktu acuan [S1].</p>
+  <details>
+  <summary><h3>A. Aksioma kesetaraan nilai uang terhadap waktu</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa nominal di tanggal berbeda tidak boleh dijumlahkan langsung saat $i > 0$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyatakan syarat kesetaraan dua arus kas di bawah fungsi akumulasi $a(t)$ [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konsep nilai waktu uang deterministik</li>
+    <li>Larangan penjumlahan nominal lintas tanggal</li>
+    <li>Syarat kesetaraan $A/a(t_1) = B/a(t_2)$</li>
+    <li>Sifat positif monoton naik $a(t)$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nominal $A$ di $t_1$ setara dengan $B$ di $t_2$ bila $A/a(t_1) = B/a(t_2)$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada bunga majemuk $i$, cek kesamaan $A(1+i)^{-t_1} = B(1+i)^{-t_2}$ atau $B = A(1+i)^{t_2 - t_1}$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $i=10\%$, Rp10.000.000 di $t=0$ setara dengan Rp12.100.000,00 di $t=2$. Latihan: tentukan nilai setaranya di $t=5$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas preferensi waktu psikologis di luar suku bunga pasar [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan rumus umum Bab 2C [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan Rp10 jt hari ini dan Rp10 jt dua tahun lagi sebagai Rp20 jt hari ini saat $i > 0$ [S4].</p>
+  </details>
+  <details>
+  <summary><h3>B. Pemisahan arus masuk dan arus keluar</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun dua ruas persamaan nilai dari kewajiban dan pelunasan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menempatkan arus masuk di ruas kiri dan arus keluar di ruas kanan tanpa duplikasi [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk $\sum PV(\text{masuk}) = \sum PV(\text{keluar})$</li>
+    <li>Kesetaraan dengan $\sum PV(CF_k) = 0$</li>
+    <li>Uji tiap transaksi muncul tepat satu kali</li>
+    <li>Pola peminjaman versus pelunasan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan indeks arus masuk $I$ dan keluar $O$, persamaan pada $t_f$ berbentuk $\sum_{k\in I} |CF_k|m(t_k,t_f) = \sum_{j\in O} |CF_j|m(t_j,t_f)$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat dua kolom (Terima dan Bayar) bernilai positif, kalikan tiap entri dengan faktor ke $t_f$, lalu samakan jumlah kedua kolom [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pinjaman $L$ di $t=0$ dilunasi Rp5 jt ($t=1$) dan Rp7 jt ($t=2$) pada $i=6\%$, memberi $L = Rp10.946.956,21$. Latihan: tambahkan biaya admin Rp250.000 di $t=0$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Evaluasi kelayakan proyek NPV/IRR dipisahkan ke Buku 19 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Meneruskan konvensi tanda Bab 1B ke aljabar Bab 9 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan arus keluar bertanda negatif di ruas kanan sehingga diperoleh $L < 0$ [S4].</p>
+  </details>
+  <details>
+  <summary><h3>C. Struktur umum persamaan nilai bunga majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan satu persamaan baku untuk tanggal fokus $t_f$ sembarang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun $\sum CF_k(1+i)^{t_f - t_k} = 0$ untuk posisi $t_f$ di awal, tengah, atau akhir [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus umum majemuk</li>
+    <li>Eksponen positif saat $t_f > t_k$</li>
+    <li>Eksponen negatif saat $t_f < t_k$</li>
+    <li>Eksponen nol tepat di $t_f = t_k$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk laju efektif $i > -1$, persamaan nilai majemuk di $t_f$ adalah $\sum_{k=1}^m CF_k (1+i)^{t_f - t_k} = 0$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan tanda $\Delta t_k = t_f - t_k$ untuk setiap arus; maju jika positif, mundur jika negatif, tetap jika nol [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $i=8\%$, utang Rp4 jt ($t=1$) dan Rp6 jt ($t=4$) dilunasi $X$ di $t=2$: $X = 4(1{,}08)^1 + 6(1{,}08)^{-2} = Rp9.464.032,92$. Latihan: pindahkan $t_f$ ke $t=4$ dan cek ulang [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kurva hasil stokastik antar-tenor tidak dibahas di sini melainkan di Buku 14–16 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai berulang di seluruh Bab 3 sampai Bab 18 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis eksponen $t_k - t_f$ sehingga arus lampau justru mengecil [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Persamaan nilai di bawah bunga tunggal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan faktor linear $(1+r\Delta t)$ yang bersifat tidak multiplikatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis persamaan nilai bunga tunggal dengan tanggal fokus eksplisit [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktor akumulasi $1 + r(t_f - t_k)$</li>
+    <li>Faktor diskonto $[1 + r(t_k - t_f)]^{-1}$</li>
+    <li>Ketidaksetaraan $(1+rt_1)(1+rt_2) \ne 1+r(t_1+t_2)$</li>
+    <li>Kewajiban menyebut tanggal fokus di kontrak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di bawah bunga tunggal $r$, faktor perpindahan bernilai $1+r(t_f-t_k)$ bila $t_f \ge t_k$ dan $1/[1+r(t_k-t_f)]$ bila $t_f < t_k$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kunci tanggal fokus di awal, terapkan faktor akumulasi atau diskonto sesuai arah masing-masing arus, lalu selesaikan [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp10 jt di $t=1$ dilunasi $X$ di $t=0{,}5$ pada $r=12\%$ tunggal memberi $X = 10/1{,}06 = Rp9.433.962,26$. Latihan: uji bila ada dua utang berbeda di $t=0{,}25$ dan $t=1$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aturan Pedagang dan Aturan AS secara rinci berada di Bab 13 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan kontras invariansi di Bab 3C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai $(1-r\Delta t)$ tanpa menyatakan asumsi diskonto tunggal (*simple discount*) [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Verifikasi keseimbangan kedua sisi persamaan</h3></summary>
+  <p><strong>Catatan:</strong> Disiplin substitusi balik untuk memastikan solusi akurat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung residu keseimbangan $\varepsilon(t_f)$ pada dua tanggal fokus berbeda [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi balik ke ruas kiri dan kanan</li>
+    <li>Uji silang di tanggal fokus kedua $t_f'$</li>
+    <li>Ambang toleransi pembulatan di bawah Rp1</li>
+    <li>Pencatatan ringkas bukti cek</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Residu didefinisikan $\varepsilon(t_f) = \sum_{k\in I} |CF_k|m(t_k,t_f) - \sum_{j\in O} |CF_j|m(t_j,t_f)$, idealnya bernilai $0$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung nilai kedua ruas secara terpisah setelah menemukan solusi; untuk bunga majemuk, ulangi di $t_f' \ne t_f$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji $X=9464032.92$ dari Bab 2C di $t_f'=0$: kiri Rp8.113.882,82, kanan Rp8.113.882,82 (selisih pembulatan nol). Latihan: uji di $t_f''=4$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kepekaan terhadap perubahan parameter $i$ atau $t$ dibahas pada Bab 17 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi protokol standar seluruh bab hitungan [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti sesudah kalkulator memberi angka tanpa menguji substitusi balik [S3].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 3: Pemilihan Tanggal Fokus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas peran tanggal fokus, sifat invariansinya pada bunga majemuk, serta strategi memilih tanggal paling ringkas [S1].</p>
+  <details>
+  <summary><h3>A. Definisi dan peran tanggal fokus</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan satu titik acuan perbandingan bagi seluruh transaksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menetapkan posisi tanggal fokus (*focal date*) pada diagram garis waktu [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Padanan istilah: tanggal fokus, perbandingan, dan valuasi</li>
+    <li>Hubungan dengan arah pemindahan arus</li>
+    <li>Fungsi referensi bersama saat negosiasi utang</li>
+    <li>Kebebasan posisi $t_f$ pada majemuk</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tanggal fokus $t_f$ adalah satu titik tetap tempat seluruh arus kas dipindahkan untuk dibandingkan [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tandai garis vertikal `TF` di titik yang diinginkan sebelum menuliskan eksponen satu pun [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk utang Rp15 jt ($t=6$ bln) dan pembayaran Rp7 jt ($t=3$ bln) plus $X$ ($t=9$ bln), memilih $t_f=9$ membuat $X$ berkoefisien $1$. Latihan: gambarkan posisi `TF` pada $t=0, 3, 6, 9$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas tanggal pengakuan akuntansi akrual [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 2C menuju pembuktian Bab 3B [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggeser `TF` diam-diam di tengah perhitungan [S4].</p>
+  </details>
+  <details>
+  <summary><h3>B. Pembuktian invariansi tanggal fokus pada bunga majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Bukti aljabar mengapa solusi majemuk tidak berubah bila $t_f$ digeser.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan invariansi lewat faktor tak nol $(1+i)^{t_f' - t_f}$ [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sifat $(1+i)^{t_f'-t_f} > 0$</li>
+    <li>Pemfaktoran bersama di depan tanda sigma</li>
+    <li>Implikasi praktis kebebasan memilih $t_f$</li>
+    <li>Kapan invariansi gugur</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Berlaku $\sum_k CF_k(1+i)^{t_f'-t_k} = (1+i)^{t_f'-t_f}\sum_k CF_k(1+i)^{t_f-t_k}$ sehingga akar persamaan tidak berubah [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk menggeser persamaan dari $t_f$ ke $t_f'$, cukup kalikan seluruh suku dengan $(1+i)^{t_f'-t_f}$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $i=7\%$, $X$ di $t=2$ melunasi Rp5 jt ($t=0$) dan Rp8 jt ($t=5$). Baik di $t_f=2$ maupun $t_f'=5$, diperoleh $X = Rp12.254.883,02$. Latihan: buktikan di $t_f''=0$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perluasan untuk $a(t)$ kontinu umum ada pada Bab 14E [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan efisiensi hitung Bab 3D [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua hasil berbeda di bunga majemuk akibat sifat teori, bukan salah eksponen [S3].</p>
+  </details>
+  <details>
+  <summary><h3>C. Ketergantungan tanggal fokus pada bunga tunggal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan selisih nyata saat $t_f$ bunga tunggal dipindahkan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung perbedaan hasil antara $t_f=1$ dan $t_f=2$ pada bunga tunggal [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh dua utang digabung ke satu pembayaran</li>
+    <li>Kegagalan pemfaktoran linear</li>
+    <li>Potensi sengketa akibat selisih nominal</li>
+    <li>Pentingnya klausul $t_f$ tertulis</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena $[1+r(t_f'-t_k)] \ne [1+r(t_f'-t_f)][1+r(t_f-t_k)]$, solusi bunga tunggal bergantung pada pilihan $t_f$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi $X$ di dua tanggal fokus berbeda dan ukur selisih absolutnya [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp6 jt ($t=1$) dan Rp9 jt ($t=2$) diganti $X$ di $t=1$ ($r=10\%$ tunggal). Di $t_f=1$: Rp14.181.818,18. Di $t_f=2$: Rp14.181.818,18. Latihan: hitung untuk $t_f=0$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan Merchant's Rule vs U.S. Rule dibahas lengkap di Bab 13 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Kontras langsung terhadap Bab 3B [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira selisih kedua tanggal fokus di bunga tunggal adalah salah tekan kalkulator [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Strategi memilih tanggal fokus paling hemat hitung</h3></summary>
+  <p><strong>Catatan:</strong> Aturan memilih $t_f$ untuk memangkas langkah aljabar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan $t_f^*$ yang menghilangkan pecahan negatif atau langsung mengisolasi $X$ [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cari $X$ tunggal: pilih $t_f = t_X$</li>
+    <li>Cari $t$: pilih $t_f = 0$ atau akhir</li>
+    <li>Cari $i$: pilih $t_f = t_{\max}$ agar menjadi polinomial</li>
+    <li>Pengurangan risiko salah pangkat negatif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tanggal fokus optimal $t_f^*$ menyederhanakan koefisien variabel utama menjadi $1$ atau seluruh eksponen menjadi non-negatif [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek tipe masalah dari Bab 1F lalu langsung tempatkan `TF` sesuai aturan di atas [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pinjaman Rp10 jt ($t=0$) dilunasi Rp5 jt ($t=1$) dan Rp7 jt ($t=2$): $t_f=2$ langsung memberi polinomial $10u^2 - 5u - 7 = 0$ ($u=1+i$). Latihan: tuliskan bentuknya di $t_f=3$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teknik numerik akar polinomial dibahas pada Bab 10 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai langsung di Bab 8, Bab 9, dan Bab 10 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Selalu memaksakan $t_f=0$ meski membuat aljabar penuh pecahan berpangkat negatif [S4].</p>
+  </details>
+  <details>
+  <summary><h3>E. Alih bentuk persamaan antar-tanggal fokus</h3></summary>
+  <p><strong>Catatan:</strong> Uji kesetaraan cepat dua persamaan yang ditulis pada titik fokus berbeda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa rasio suku demi suku untuk memastikan ekuivalensi aljabar [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengalian menyeluruh $(1+i)^{\Delta t}$</li>
+    <li>Uji rasio antarsuku</li>
+    <li>Deteksi kesalahan satu suku yang tertinggal</li>
+    <li>Transformasi nilai kini ke nilai akhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua persamaan majemuk ekuivalen bila $F_2(X) = (1+i)^{t_2 - t_1} F_1(X)$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi setiap suku di persamaan kedua dengan suku pasangan di persamaan pertama; semua rasio wajib identik [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Persamaan $10 - 4v - 7v^2 = 0$ ($t_f=0$) dan $10(1+i)^2 - 4(1+i) - 7 = 0$ ($t_f=2$) memiliki rasio tepat $(1+i)^2$ di setiap suku. Latihan: cek bila suku terakhir berubah menjadi $-7(1+i)$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk satu laju bunga tetap $i$ [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 3B sebelum masuk ke pemindahan arus Bab 4 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan hanya satu ruas persamaan dengan $(1+i)^{\Delta t}$ [S3].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 4: Pemindahan Nilai Arus pada Banyak Titik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pergeseran maju, mundur, campuran, serta lintas pergantian suku bunga [S2].</p>
+  <details>
+  <summary><h3>A. Akumulasi ke masa depan dengan faktor $(1+i)^t$</h3></summary>
+  <p><strong>Catatan:</strong> Mekanika pertumbuhan eksponensial ke tanggal fokus di sisi kanan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung nilai akumulasi untuk eksponen bulat maupun pecahan [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti $(1+i)^t$ untuk $t>0$</li>
+    <li>Pemajemukan tahunan, semesteran, bulanan</li>
+    <li>Sifat perkalian selang berturutan</li>
+    <li>Urutan eksponen menurun kronologis</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai akumulasi arus $CF_k$ dari $t_k$ ke $t_f > t_k$ ialah $AV_k = CF_k(1+i)^{t_f - t_k}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung lama pengendapan $\Delta t_k = t_f - t_k > 0$ dalam satuan $i$, lalu kalikan $CF_k$ dengan $(1+i)^{\Delta t_k}$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Setoran Rp5 jt ($t=1$) dan Rp8 jt ($t=3$) ke $t_f=6$ pada $i=9\%$ menghasilkan Rp18.053.351,77. Latihan: hitung ulang jika $t_1=2$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kekuatan bunga kontinu dibahas khusus di Bab 14 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi dasar Bab 6 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai posisi $t_k$ sebagai eksponen, bukan lama pengendapan $t_f - t_k$ [S4].</p>
+  </details>
+  <details>
+  <summary><h3>B. Diskonto ke masa kini dengan faktor $v^t$</h3></summary>
+  <p><strong>Catatan:</strong> Menarik mundur nilai nominal masa depan memakai faktor diskonto $v$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai $v=(1+i)^{-1}$ untuk banyak arus tanpa pembulatan dini [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan $v=(1+i)^{-1}=1-d$</li>
+    <li>Perpindahan mundur $CF_k v^{t_k - t_f}$</li>
+    <li>Penurunan nilai seiring jauhnya tanggal</li>
+    <li>Uji kewajaran nilai terdiskonto lebih kecil dari nominal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan $v=(1+i)^{-1}$, perpindahan dari $t_k$ ke $t_f < t_k$ menghasilkan $CF_k v^{t_k - t_f}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan selisih mundur $\Delta t_k = t_k - t_f > 0$, lalu kalikan $CF_k$ dengan $v^{\Delta t_k}$ memakai presisi penuh [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kewajiban Rp12 jt ($t=3$) dan Rp20 jt ($t=5$) ditarik ke $t_f=1$ pada $i=7\%$ bernilai Rp25.739.168,98. Latihan: tarik ke $t=0$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Laju diskonto nominal T-bill dibahas terpisah di modul pasar uang [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung Bab 5 dan Bab 12 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan $v=1/1{,}07$ menjadi $0{,}93$ sebelum dipangkatkan [S4].</p>
+  </details>
+  <details>
+  <summary><h3>C. Pemindahan campuran melewati tanggal fokus</h3></summary>
+  <p><strong>Catatan:</strong> Menangani tanggal fokus di tengah garis waktu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memindahkan arus di kiri, tepat di, dan di kanan $t_f$ tanpa keliru arah [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Klasifikasi tiga zona: kiri, tepat, kanan</li>
+    <li>Satu rumus universal $(1+i)^{t_f - t_k}$</li>
+    <li>Uji arah membesar vs mengecil</li>
+    <li>Tabel kerja tiga kolom</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai di $t_f$ adalah $CF_k(1+i)^{\Delta t_k}$ dengan $\Delta t_k = t_f - t_k$ positif (kiri), nol (tepat), atau negatif (kanan) [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tandai tiap arus dengan huruf `A` (akumulasi), `T` (tetap), atau `D` (diskonto) sebelum berhitung [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $t_f=3$ ($i=6\%$): Rp4 jt ($t=1$, A), Rp5 jt ($t=3$, T), Rp7 jt ($t=5$, D) memberi total Rp15.724.375,08. Latihan: uji di $t_f=4$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku untuk rezim satu suku bunga tetap [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Keterampilan inti Bab 8 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengakumulasi semua arus termasuk yang jatuh tempo sesudah `TF` [S4].</p>
+  </details>
+  <details>
+  <summary><h3>D. Pemindahan dengan suku bunga berubah antar-subperiode</h3></summary>
+  <p><strong>Catatan:</strong> Perkalian berantai faktor pertumbuhan saat laju efektif berganti.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memotong perjalanan arus di batas pergantian suku bunga [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Partisi selang $i_1, i_2, \dots, i_r$</li>
+    <li>Faktor gabungan $\prod (1+i_j)^{\tau_j}$</li>
+    <li>Kebalikan faktor saat bergerak mundur</li>
+    <li>Uji tidak ada celah antarbatas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $i_1$ berlaku di $[0, t_1)$ dan $i_2$ di $[t_1, t_2]$, faktor akumulasi $0 \to t_2$ adalah $(1+i_1)^{t_1}(1+i_2)^{t_2 - t_1}$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pecah durasi tiap arus menurut selang suku bunga aktif, hitung faktor tiap segmen, lalu kalikan semuanya [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Modal Rp10 jt ($t=0$) ke $t=3$ dengan $i=6\%$ di $[0,2)$ dan $9\%$ di $[2,3]$ tumbuh menjadi Rp12.247.240,00. Latihan: tarik mundur Rp15 jt dari $t=3$ ke $t=1$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kekuatan bunga kontinu diuraikan di Bab 14 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Bab 4A–4C ke bunga berubah terjadwal [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rata-rata aritmetika $(6\%+9\%)/2 = 7{,}5\%$ selama 3 tahun [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Audit faktor perpindahan pada deret tanggal acak</h3></summary>
+  <p><strong>Catatan:</strong> Checklist kendali eksponen saat jumlah arus lebih dari lima.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan jumlah porsi waktu tepat sama dengan $|t_f - t_k|$ [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji jumlah $\tau_j = |t_f - t_k|$</li>
+    <li>Uji monotonisitas faktor pada $i > 0$</li>
+    <li>Cek titik awal dan akhir dulu</li>
+    <li>Deteksi perubahan tanda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat konsistensi partisi setiap baris adalah $\sum_j \tau_{k,j} = |t_f - t_k|$ dengan $\tau_{k,j} \ge 0$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tambahkan kolom kontrol $\sum \tau - |t_f - t_k|$ yang wajib bernilai $0$ pada setiap baris [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari $t=0{,}5$ ke $t=3{,}0$ dengan batas bunga di $t=2{,}0$: $\tau_1 = 1{,}5$, $\tau_2 = 1{,}0$, kontrol $= 2{,}5 - 2{,}5 = 0$. Latihan: audit empat arus dengan dua batas pergantian [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas otomatisasi makro spreadsheet [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan disiplin audit Bab 12 dan Bab 18 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan segmen awal $0{,}5$ tahun saat arus dimulai di tengah periode [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 5: Nilai Kini Arus Kas Campuran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memusatkan pembahasan pada penghitungan nilai kini di $t=0$ untuk berbagai kombinasi arus [S2].</p>
+  <details>
+  <summary><h3>A. Penjumlahan nilai kini arus diskret berhingga</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $PV_0$ tunggal dari deret arus masa depan tak seragam.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $PV_0$ total serta porsi kontribusi tiap arus [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus $PV_0 = \sum CF_k (1+i)^{-t_k}$</li>
+    <li>Urutan kronologis menaik</li>
+    <li>Makna modal awal setara</li>
+    <li>Porsi persen tiap arus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai kini total adalah $PV_0 = \sum_{k=1}^m CF_k v^{t_k}$ dengan $v=(1+i)^{-1}$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun kolom $(t_k, CF_k, v^{t_k}, PV_k)$, simpan minimal 6 desimal faktor, lalu jumlahkan $PV_k$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $i=8\%$: Rp15 jt ($t=1$), Rp20 jt ($t=2$), Rp10 jt ($t=4$), Rp25 jt ($t=5$) memberi $PV_0 = Rp55.400.543,75$. Latihan: hitung porsi persen arus $t=5$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menilai kelayakan bisnis berbasis NPV/IRR (ranah Buku 19) [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Padanan mundur dari Bab 6 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus celah tahun ke-3 sehingga menggeser $t=4$ dan $t=5$ menjadi $3$ dan $4$ [S3].</p>
+  </details>
+  <details>
+  <summary><h3>B. Penanganan arus di $t=0$ dan arus tertunda</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan uang muka langsung dari penerimaan di masa depan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menempatkan DP dan periode jeda tanpa salah menggeser pangkat [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uang muka $CF_0$ bernilai penuh ($v^0=1$)</li>
+    <li>Pemisahan transaksi sekarang vs tertunda</li>
+    <li>Kombinasi DP + termin acak</li>
+    <li>Contoh paket pembelian</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika ada transaksi di $t=0$, maka $PV_0 = CF_0 + \sum_{k=1}^m CF_k v^{t_k}$ dengan $t_k > 0$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis $CF_0$ di baris teratas berfaktor $1$; diskontokan hanya arus dengan $t_k > 0$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>DP Rp10 jt ($t=0$), termin Rp12 jt ($t=2$), dan Rp18 jt ($t=4$) pada $i=9\%$ bernilai kini Rp32.851.813,72. Latihan: naikkan DP menjadi Rp15 jt [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Anuitas tertunda level tetap merujuk ke Buku 08 [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah salah indeks jadwal pinjaman Bab 15 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Ikut mendiskonto DP di $t=0$ dengan $v^1$ [S4].</p>
+  </details>
+  <details>
+  <summary><h3>C. Arus kas negatif atau penarikan di tengah periode</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung nilai kini bersih aliran dua arah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjaga tanda negatif pada setiap penarikan/biaya selama penjumlahan [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti arus positif dan negatif segaris waktu</li>
+    <li>Larangan pembatalan nominal lintas tanggal</li>
+    <li>Contoh biaya perawatan berkala</li>
+    <li>Interpretasi $PV_0 < 0$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada arus bertanda $CF_k \in \mathbb{R}$, nilai $PV_0$ dapat positif, nol, atau negatif sesuai bobot diskontonya [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Diskontokan setiap arus masuk dan keluar dengan tanda aslinya lalu jumlahkan secara aljabar [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $i=10\%$: $+20$ jt ($t=1$), $-18$ jt ($t=2$), $+10$ jt ($t=4$) memberi $PV_0 = Rp10.135.919,68$. Latihan: cari biaya $t=2$ agar $PV_0=0$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis *multiple IRR* dibahas penuh pada Buku 19 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Pengantar tanda berubah untuk Bab 10E [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung $20 - 18 + 10 = 12$ juta dulu baru didiskonto sekali [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Nilai kini dengan frekuensi pemajemukan sub-tahunan</h3></summary>
+  <p><strong>Catatan:</strong> Menyelaraskan suku bunga nominal $i^{(m)}$ ke tanggal bulanan/kuartalan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai laju per sub-periode $j=i^{(m)}/m$ secara akurat [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi $j = i^{(m)}/m$</li>
+    <li>Konversi $n_k = m \cdot t_k$</li>
+    <li>Alternatif efektif tahunan $i=(1+j)^m-1$</li>
+    <li>Bukti kesamaan dua jalur hitung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor diskonto sub-tahunan adalah $(1+i^{(m)}/m)^{-mt} = (1+i)^{-t}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $j$, ubah seluruh tanggal menjadi satuan sub-periode $mt_k$, lalu diskontokan tiap arus [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $i^{(4)}=12\%$ ($j=3\%$), arus Rp8 jt ($6$ bln) dan Rp12 jt ($15$ bln) bernilai kini Rp17.892.072,69. Latihan: buktikan identik dengan efektif tahunan [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Anuitas umum $p \ne m$ dirinci dalam Buku 07 dan lanjutan [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 1D ke perhitungan nilai kini [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi $i^{(4)}$ dengan 4 tetapi lupa mengalikan waktu tahun dengan 4 [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Pemeriksaan batas bawah dan batas atas nilai kini</h3></summary>
+  <p><strong>Catatan:</strong> Pagar cepat kewajaran angka $PV_0$ memakai tanggal ekstrem.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengapit nilai $PV_0$ untuk arus positif dalam hitungan detik [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas bawah $(1+i)^{-t_{\max}} \sum CF_k$</li>
+    <li>Batas atas $(1+i)^{-t_{\min}} \sum CF_k$</li>
+    <li>Uji wajib $PV_0 \le \sum CF_k$</li>
+    <li>Deteksi salah tekan pangkat positif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika seluruh $CF_k \ge 0$ dan $i > 0$, maka $(1+i)^{-t_{\max}} S \le PV_0 \le (1+i)^{-t_{\min}} S \le S$ dengan $S=\sum CF_k$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan total nominal $S$ dengan faktor diskonto tanggal terjauh dan terdekat untuk mengapit hasil rinci [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk Bab 5A ($S=70$ jt, $t \in [1,5]$, $i=8\%$), rentang wajib ialah [Rp47.640.823,79; Rp64.814.814,81], mengapit Rp55.400.543,75. Latihan: buat pagar untuk Bab 5D [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku langsung bila semua arus bertanda sama [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi kendali mutu sebelum masuk ke Bab 6 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil $PV_0 > S$ saat $i > 0$ karena lupa tanda negatif di eksponen [S3].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 6: Nilai Akumulasi Arus Kas Campuran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas akumulasi saldo masa depan dari transaksi tak seragam ke satu horizon akhir $T$ [S1].</p>
+  <details>
+  <summary><h3>A. Akumulasi saldo pada tanggal akhir</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan beberapa setoran berbeda ke satu tanggal akhir $T$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $AV_T$ dari seluruh arus sebelum $T$ [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus $AV_T = \sum CF_k(1+i)^{T-t_k}$</li>
+    <li>Perbedaan $T-t_k$ vs $t_k$</li>
+    <li>Arti saldo rekening akhir</li>
+    <li>Perencanaan dana proyek</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai akumulasi pada horizon $T \ge t_m$ adalah $AV_T = \sum_{k=1}^m CF_k(1+i)^{T-t_k}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kurangkan tiap tanggal arus dari $T$, hitung $(1+i)^{T-t_k}$, kalikan nominal, lalu jumlahkan [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Setoran Rp5 jt ($t=0$), Rp8 jt ($t=2$), Rp6 jt ($t=3$) pada $i=7\%$ memberi $AV_4 = Rp22.133.180,05$. Latihan: tambah setoran Rp4 jt tepat di $T=4$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bunga tabungan berjenjang (*tiering*) berada di luar bab ini [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Kebalikan langsung dari Bab 5A [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai indeks tanggal $t_k$ sebagai pangkat, bukan lama pengendapan $T-t_k$ [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Arus bertahap dengan jeda waktu tidak sama</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung saldo dana cadangan dari pengisian sporadis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $AV_T$ dan total bunga yang terkumpul dari jadwal tak teratur [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Transaksi berjarak bulan acak</li>
+    <li>Eksponen pecahan tahun</li>
+    <li>Pengaruh lama pengendapan</li>
+    <li>Total bunga $I = AV_T - \sum CF_k$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Total bunga bersih selama $[0,T]$ ialah $I_{\text{total}} = AV_T - \sum_{k=1}^m CF_k$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan satuan waktu terkecil secara konsisten lalu kurangkan total nominal setoran dari $AV_T$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $i=6\%$: Rp10 jt ($t=0$), Rp5 jt ($t=0{,}5$), Rp7 jt ($t=1{,}25$) menghasilkan $AV_2 = Rp24.005.378,62$ (bunga Rp2.005.378,62). Latihan: geser $t_2$ ke $0{,}75$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Biaya administrasi bulanan tetap diperlakukan sebagai arus negatif terpisah [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan analisis urutan waktu Bab 6C [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh Rp22 jt mengendap penuh selama 2 tahun [S4].</p>
+  </details>
+  <details>
+  <summary><h3>C. Efek urutan waktu terhadap nilai akhir</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua jadwal bernominal total sama tetapi urutan berbeda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengukur keuntungan setoran lebih awal saat $i > 0$ [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Jadwal *front-loaded* vs *back-loaded*</li>
+    <li>Selisih $\Delta[(1+i)^{T-t_a}-(1+i)^{T-t_b}]$</li>
+    <li>Dampak pada likuiditas</li>
+    <li>Persentase perbedaan saldo akhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Memindahkan nominal $\Delta > 0$ lebih awal sebesar $h>0$ menaikkan $AV_T$ sebesar $\Delta[(1+i)^{T-t_a} - (1+i)^{T-t_b}]$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $AV_T$ kedua jadwal pada $T$ identik lalu cek selisihnya langsung dari suku yang berpindah [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>A: 12 jt ($t=0$), 6 jt ($t=2$); B: 6 jt ($t=0$), 12 jt ($t=2$). Pada $T=3$ ($i=8\%$): selisih $AV_A - AV_B = Rp1.078.272,00$. Latihan: verifikasi sama dengan $6\,\text{jt}(1{,}08^3-1{,}08)$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Risiko likuiditas di luar $i$ tidak dimodelkan [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung intuisi waktu ekivalen Bab 7 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan dua jadwal semata dari jumlah nominal totalnya [S3].</p>
+  </details>
+  <details>
+  <summary><h3>D. Akumulasi lintas rezim suku bunga nominal dan efektif</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan akun berbeda format penulisan suku bunga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyamakan $i^{(m)}$ dan $i$ ke satu faktor pertumbuhan tahunan [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesetaraan $(1+i) = (1+i^{(m)}/m)^m$</li>
+    <li>Efek frekuensi majemuk</li>
+    <li>Rangkaian dua rezim berurutan</li>
+    <li>Laju efektif rata-rata tahunan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua rezim setara bila menghasilkan faktor tahunan sama: $(1+i) = (1+i^{(m)}/m)^m = e^{\delta}$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung faktor pertumbuhan masing-masing selang dalam satu basis konsisten lalu kalikan berantai [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rp10 jt selama 2 tahun: tahun 1 memakai $i^{(12)}=12\%$ ($(1{,}01)^{12}$), tahun 2 memakai $i=10\%$ efektif. Saldo akhir Rp12.395.075,33. Latihan: cari laju efektif rata-rata tahunannya [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pajak atas bunga deposito tidak dimasukkan kecuali diminta [S4].</p>
+  <h4>Keterkaitan</h4>
+  <p>Pengantar menuju Bab 14 (kekuatan bunga berubah) [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan $i^{(12)}=12\%$ dengan $12\%$ efektif tahunan [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Rekonsiliasi nilai akumulasi terhadap nilai kini</h3></summary>
+  <p><strong>Catatan:</strong> Uji silang bahwa $AV_T = PV_0(1+i)^T$ terpenuhi tepat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan dua hitungan terpisah konsisten via faktor $(1+i)^T$ [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti $AV_T = PV_0(1+i)^T$</li>
+    <li>Deteksi salah tekan eksponen</li>
+    <li>Rasio $AV_T/PV_0$ bebas nominal</li>
+    <li>Batas selisih pembulatan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada bunga majemuk konstan $i$, selalu berlaku identitas eksak $AV_T = PV_0 (1+i)^T$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi $AV_T$ dengan $PV_0$ dari dua hitungan terpisah; wajib sama persis dengan $(1+i)^T$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada Bab 6A ($i=7\%$, $T=4$): $PV_0=Rp16.885.297,09$ dan $PV_0(1{,}07)^4=Rp22.133.180,05 = AV_4$. Latihan: rekonsiliasi Bab 5A pada $T=5$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku umum untuk bunga tunggal [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok Bab 4–6 sebelum pemecahan variabel Bab 7–11 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan selisih ribuan rupiah akibat memotong desimal terlalu awal [S3].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 7: Waktu Ekivalen Tunggal (Equated Time)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas satu tanggal $t^*$ saat pembayaran tunggal sebesar jumlah nominal melunasi seluruh kewajiban [S1].</p>
+  <details>
+  <summary><h3>A. Masalah satu pembayaran pengganti sebesar jumlah nominal</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan syarat pembayaran pengganti $X = \sum CF_k$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun persamaan $(\sum CF_k)v^{t^*} = \sum CF_k v^{t_k}$ [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asumsi nominal pengganti tepat $S = \sum CF_k$</li>
+    <li>Makna pusat waktu nilai uang</li>
+    <li>Syarat seluruh $CF_k > 0$</li>
+    <li>Rentang jaminan $t_{\min} \le t^* \le t_{\max}$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Waktu ekivalen tunggal $t^*$ memenuhi $\left(\sum_{k=1}^m CF_k\right) v^{t^*} = \sum_{k=1}^m CF_k v^{t_k}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan semua arus positif, hitung $S = \sum CF_k$, lalu jadikan $t^*$ sebagai variabel tunggal [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp10 jt ($t=1$), Rp20 jt ($t=3$), Rp15 jt ($t=5$) diganti Rp45 jt ($i=8\%$): $45 v^{t^*} = 10v + 20v^3 + 15v^5$. Latihan: buktikan $1 < t^* < 5$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Nominal pengganti berbeda dari $S$ dibahas pada Bab 8 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menuju solusi eksak logaritmik Bab 7B [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap $t^*$ selalu sama dengan rata-rata sederhana $(1+3+5)/3$ [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Solusi eksak waktu ekivalen dengan logaritma</h3></summary>
+  <p><strong>Catatan:</strong> Penurunan rumus tertutup $t^*$ untuk bunga majemuk.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $t^*$ eksak dan mengonversinya ke bulan/hari [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Isolasi $v^{t^*} = PV_0/S$</li>
+    <li>Rumus $t^* = \ln(S/PV_0)/\ln(1+i)$</li>
+    <li>Konversi pecahan tahun ke hari</li>
+    <li>Substitusi balik verifikasi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan $S = \sum CF_k > 0$ dan $PV_0 = \sum CF_k v^{t_k}$, solusi eksak ialah $t^* = \frac{\ln(S/PV_0)}{\ln(1+i)}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $S$ dan $PV_0$, ambil rasio $S/PV_0 > 1$, lalu bagi $\ln(S/PV_0)$ dengan $\ln(1+i)$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Melanjutkan Bab 7A ($i=8\%$): $PV_0=Rp35.344.652,04$, sehingga $t^* = 3.1382$ tahun (37.66 bulan). Latihan: uji balik $45\,\text{jt}(1{,}08)^{-3.1382}$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Keunikan terjamin untuk $CF_k > 0$ dan $i > 0$ [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Tolok ukur akurasi bagi pendekatan Bab 7C [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda $\ln(PV_0/S)$ tanpa minus sehingga menghasilkan $t^* < 0$ [S3].</p>
+  </details>
+  <details>
+  <summary><h3>C. Pendekatan rata-rata tertimbang (method of equated time)</h3></summary>
+  <p><strong>Catatan:</strong> Rumus aproksimasi klasik tanpa logaritma.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $\bar{t}$ sebagai estimasi awal tanpa kalkulator ilmiah [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus $\bar{t} = \sum t_k CF_k / \sum CF_k$</li>
+    <li>Asumsi linearitas saat $i$ kecil</li>
+    <li>Ketidakbergantungan $\bar{t}$ terhadap $i$</li>
+    <li>Fungsi sebagai tebakan awal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metode waktu ekivalen pendekatan mendefinisikan $\bar{t} = \frac{\sum_{k=1}^m t_k CF_k}{\sum_{k=1}^m CF_k}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jumlahkan hasil kali $t_k CF_k$ lalu bagi dengan total nominal $S = \sum CF_k$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk Bab 7A: $\bar{t} = (10\cdot 1 + 20\cdot 3 + 15\cdot 5)/45 = 3.2222$ tahun, sedikit melebihi $t^* = 3.1382$ tahun. Latihan: hitung ulang jika arus $t=5$ menjadi Rp30 jt [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kurang akurat untuk suku bunga tinggi atau rentang waktu panjang [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Objek pembuktian Jensen di Bab 7D [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai $\bar{t}$ sebagai angka final kontrak bernilai besar [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Pembuktian ketaksamaan $\bar{t} \ge t^*$</h3></summary>
+  <p><strong>Catatan:</strong> Bukti analitis bahwa pendekatan selalu melebihi atau sama dengan eksak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan $\bar{t} \ge t^*$ lewat ketaksamaan Jensen [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konveksitas ketat $f(t)=v^t$ untuk $i>0$</li>
+    <li>Bobot probabilitas $w_k = CF_k/S$</li>
+    <li>Pembalikan tanda saat mengambil $\log_v$</li>
+    <li>Syarat kesamaan ($i=0$ atau satu tanggal)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena $v^t$ konveks, $v^{\bar{t}} = v^{\sum w_k t_k} \le \sum w_k v^{t_k} = v^{t^*}$, sehingga $\bar{t} \ge t^*$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan Jensen pada bobot $w_k > 0$, lalu terapkan $\log_v$ yang membalik ketaksamaan karena $0<v<1$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada Bab 7B–7C, $v^{\bar{t}}=0.780371 < v^{t^*}=0.785437$, selisih $\bar{t}-t^* = 0.0841$ tahun (30.7 hari). Latihan: uji pada $i=20\%$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Wajib seluruh $CF_k > 0$ agar bobot sah [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan bias sistematis bagi penerima pembayaran [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membalik tanda pertidaksamaan ketika mengambil $\log_v$ [S3].</p>
+  </details>
+  <details>
+  <summary><h3>E. Evaluasi galat pendekatan pada rentang suku bunga berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur pelebaran selisih $\bar{t} - t^*$ saat suku bunga meningkat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir galat orde kedua memakai variansi waktu bobot [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Simulasi galat untuk $i=2\%$ sampai $18\%$</li>
+    <li>Keterkaitan terhadap $\delta$ dan variansi waktu</li>
+    <li>Rumus taksiran $\frac{\delta}{2}\text{Var}_w(t)$</li>
+    <li>Ambang beralih ke solusi eksak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ekspansi orde kedua menghasilkan taksiran $\bar{t} - t^* \approx \frac{\delta}{2} \sum_{k=1}^m w_k(t_k - \bar{t})^2$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung variansi bobot $\text{Var}_w(t)$, kalikan dengan $\delta/2$, lalu bandingkan terhadap ambang toleransi hari [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $\text{Var}_w(t)=2.1728$ dan $i=8\%$ ($\delta=0.0770$), taksiran galat ialah 0.0836 tahun, dekat dengan eksak 0.0841 tahun. Latihan: cek untuk $i=15\%$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Durasi Macaulay obligasi menjadi bahasan Buku 24 [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 sebelum desain pembayaran pengganti Bab 8 [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira selisih hari $\bar{t}-t^*$ konstan terlepas dari tingkat bunga [S2].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 8: Pembayaran Pengganti Tunggal dan Jamak</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan persamaan nilai pada konsolidasi utang maupun penjadwalan ulang menjadi dua, tiga, atau pembayaran balon [S4].</p>
+  <details>
+  <summary><h3>A. Konsolidasi beberapa utang menjadi satu pembayaran</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan tiga kewajiban jatuh tempo berbeda ke satu tanggal $t_x$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung pembayaran tunggal pengganti $X$ di $t_x$ [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan $t_f = t_x$</li>
+    <li>Akumulasi kiri dan diskonto kanan</li>
+    <li>Perbandingan $X$ terhadap total nominal</li>
+    <li>Uji silang di $t_f=0$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembayaran tunggal di $t_x$ adalah $X = \sum_{k=1}^m D_k (1+i)^{t_x - t_k}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kunci `TF` di $t_x$, pindahkan seluruh utang lama ke $t_x$, lalu jumlahkan [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp10 jt ($t=1$), Rp15 jt ($t=3$), Rp20 jt ($t=5$) diganti $X$ di $t_x=3$ ($i=8\%$) memberi Rp43.810.776,41. Latihan: geser ke $t_x=4$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Denda pelunasan dipercepat dibahas pada Bab 15 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan langsung Bab 3D [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengakumulasi utang $t=5$ meski dibayar lebih cepat di $t=3$ [S4].</p>
+  </details>
+  <details>
+  <summary><h3>B. Penjadwalan ulang satu utang menjadi dua pembayaran</h3></summary>
+  <p><strong>Catatan:</strong> Memecah kewajiban menjadi dua cicilan sama besar $X$ pada $t_1, t_2$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memfaktorkan koefisien $X$ untuk memecahkan dua pembayaran setara [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan nilai di $t_f = t_1$</li>
+    <li>Pemfaktoran $X(1 + v^{t_2 - t_1})$</li>
+    <li>Perbandingan total bayar $2X$ terhadap pokok</li>
+    <li>Verifikasi di $t_f = t_2$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila dua pembayaran sama besar $X$ di $t_1, t_2$ menggantikan $D$ di $t_D$, maka $X = \frac{D(1+i)^{t_1 - t_D}}{1 + v^{t_2 - t_1}}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih $t_f = t_1$, faktorkan $X$, lalu bagi nilai utang di $t_1$ dengan koefisiennya [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp30 jt ($t=0$, $i=6\%$) dilunasi $X$ di $t=2$ dan $t=4$: $X = Rp17.834.954,23$ (total $2X=Rp35.669.908,46$). Latihan: uji di $t_f=4$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tabel amortisasi pokok/bunga bulanan dibahas pada Buku 10 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Bab 8A ke jadwal dua pembayaran [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi utang dengan $2$ lalu memajukan masing-masing tanpa memfaktorkan persamaan [S3].</p>
+  </details>
+  <details>
+  <summary><h3>C. Penjadwalan ulang ke tiga pembayaran dengan perbandingan tetap</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tiga pembayaran berasio seperti $X, 2X, 2X$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memodelkan pembayaran berasio dalam satu variabel $X$ [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi $c_1 X, c_2 X, c_3 X$</li>
+    <li>Pemilihan $t_f = t_3$</li>
+    <li>Cek akhir rasio nominal</li>
+    <li>Pola arus musiman</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan rasio $(c_1, c_2, c_3)$ pada $t_f=t_3$, $X \sum_{j=1}^3 c_j (1+i)^{t_3 - t_j} = \text{Utang di } t_3$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kumpulkan koefisien $X$ pada $t_f$, selesaikan $X$, lalu kalikan dengan $c_j$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp50 jt ($t=0$, $i=7\%$) dibayar $X, 2X, 2X$ di $t=1,2,3$ memberi $X=Rp11.590.030,09$. Latihan: hitung ketiganya dan cek $PV_0$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Deret tumbuh panjang ($n$ besar) merujuk ke topik anuitas berubah [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan ke Bab 9B [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan $1+2+2=5$ lalu membagi nilai akhir utang langsung dengan $5$ [S4].</p>
+  </details>
+  <details>
+  <summary><h3>D. Pengaturan pembayaran akhir (balloon payment)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung sisa besar $B$ di akhir kontrak ketika cicilan awal lebih kecil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan *balloon payment* $B$ agar saldo akhir tepat nol [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peran cicilan awal $P_k < $ angsuran normal</li>
+    <li>Pemilihan $t_f = T$</li>
+    <li>Rumus $B = L(1+i)^T - \sum P_k(1+i)^{T-t_k}$</li>
+    <li>Uji kemampuan bayar di $T$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembayaran balon di akhir tenor $T$ adalah $B = L(1+i)^T - \sum_k P_k(1+i)^{T-t_k}$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Akumulasi pokok dan semua cicilan awal ke $T$, lalu ambil selisih keduanya [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp80 jt ($t=0$, $i=8\%$) dicicil Rp15 jt ($t=1$) dan Rp20 jt ($t=2$); sisa balon $B$ di $t=3$ ialah Rp61.680.960,00. Latihan: naikkan cicilan $t=1$ sebesar Rp5 jt [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Risiko *refinancing* perbankan tidak dibahas di buku ini [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Landasan restrukturisasi Bab 15 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung $80 - 15 - 20 = 45$ jt dulu baru dimajukan ke $t=3$ [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Uji sensitivitas waktu jatuh tempo pembayaran pengganti</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur dampak menggeser tanggal pembayaran pengganti sebesar $\Delta t$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memindahkan $X_1$ ke tanggal kandidat $t_2$ dalam satu langkah [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus $X_2 = X_1 (1+i)^{t_2 - t_1}$</li>
+    <li>Tambahan biaya penundaan</li>
+    <li>Penghematan percepatan bayar</li>
+    <li>Tabel opsi tanggal bayar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $X_1$ di $t_1$ setara dengan jadwal lama, maka $X_2 = X_1(1+i)^{t_2 - t_1}$ setara di $t_2$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cukup geser nilai acuan $X_1$ menggunakan $(1+i)^{\Delta t}$ tanpa menghitung ulang utang lama [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari Bab 8A ($i=8\%$): $X(3)=Rp43.810.776,41$, $X(4)=Rp47.315.638,52$, $X(2)=Rp40.565.533,71$. Latihan: hitung selisih $X(5)-X(2)$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Turunan lokal dibahas pada Bab 17 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7–8 menuju Bab 9 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung ulang semua utang lama setiap kali menggeser tanggal bayar [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 9: Persamaan Nilai dengan Variabel Nilai Tak Diketahui</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas isolasi aljabar untuk satu maupun dua pembayaran tak diketahui beserta arus tertahan [S3].</p>
+  <details>
+  <summary><h3>A. Isolasi aljabar satu pembayaran tak diketahui $X$</h3></summary>
+  <p><strong>Catatan:</strong> Menata ulang persamaan linear saat suku tersebar di kedua ruas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan bentuk $aX = b$ dengan rapi [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemisahan suku $X$ ke satu ruas</li>
+    <li>Pengumpulan konstanta ke ruas lain</li>
+    <li>Penyederhanaan koefisien $(1+i)^{t_f - t_X}$</li>
+    <li>Uji balik nilai akhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap persamaan nilai linear dalam satu variabel $X$ dapat direduksi menjadi $aX = b$ ($a > 0$) sehingga $X = b/a$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih `TF`, kumpulkan koefisien $X$, pindahkan semua konstanta ke ruas seberang, lalu bagi $b/a$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $i=7\%$, kewajiban Rp12 jt ($t=1$) dan $X$ ($t=4$) diimbangi Rp8 jt ($t=0$) dan Rp15 jt ($t=3$), memberi $X=Rp11.835.852,08$. Latihan: ulangi di $t_f=0$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Persamaan non-linear untuk $i$ dan $t$ dibahas di Bab 10–11 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Template aljabar dasar bagi Bab 9B [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membalik tanda konstanta saat menyeberangi tanda sama dengan [S4].</p>
+  </details>
+  <details>
+  <summary><h3>B. Dua pembayaran tak diketahui dengan relasi linear</h3></summary>
+  <p><strong>Catatan:</strong> Menangani syarat seperti $Y = X + c$ atau $Y = kX$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mensubstitusikan relasi linear hingga tersisa satu variabel [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi selisih tetap $Y = X + c$</li>
+    <li>Substitusi proporsional $Y = kX$</li>
+    <li>Pemisahan konstanta $c(1+i)^{t_f - t_Y}$</li>
+    <li>Verifikasi dua syarat sekaligus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila $Y=kX+c$, maka $X[(1+i)^{t_f-t_X}+k(1+i)^{t_f-t_Y}] = K - c(1+i)^{t_f-t_Y}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusi $Y$, pindahkan suku $c$ ke ruas konstanta, cari $X$, lalu hitung $Y$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp40 jt ($t=0$, $i=8\%$) dilunasi $X$ ($t=2$) dan $Y=X+5\,\text{jt}$ ($t=4$), memberi $X=Rp22.811.834,56$. Latihan: ganti syarat menjadi $Y=1{,}2X$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dua variabel bebas dibahas singkat pada Bab 9F [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 8C dengan suku selisih tetap [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memindahkan nilai konstanta $c=5$ jt ke tanggal fokus [S4].</p>
+  </details>
+  <details>
+  <summary><h3>C. Persamaan linear gabungan dengan arus tertahan</h3></summary>
+  <p><strong>Catatan:</strong> Memasukkan saldo awal $B_0$ dan target saldo akhir $B_T$ secara benar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencari setoran/penarikan tak diketahui di tengah masa tabungan [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saldo awal $B_0$ sebagai arus di $t=0$</li>
+    <li>Target $B_T$ sebagai saldo di $t=T$</li>
+    <li>Kombinasi penarikan tengah jalan</li>
+    <li>Pengecekan saldo tidak turun di bawah nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Target akhir memenuhi $B_T = B_0(1+i)^T + \sum CF_k(1+i)^{T-t_k}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan $t_f = T$, masukkan $B_0$ dan semua transaksi sebelum $T$, lalu selesaikan variabel setoran [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saldo awal Rp15 jt ($t=0$, $i=6\%$), tarik Rp8 jt ($t=2$), setor $X$ ($t=3$), target Rp30 jt ($t=5$) memberi $X=Rp17.314.653,20$. Latihan: cek saldo tepat sesudah $t=2$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penalti saldo minimum bank tidak dimodelkan [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani Bab 12C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan bunga atas saldo awal sesudah penarikan sebagian [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Pemecahan masalah penarikan dan setoran berulang tak seragam</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung beberapa setoran sama $X$ di antara jadwal penarikan berbeda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjumlahkan faktor perpindahan seluruh lokasi $X$ [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengelompokan setoran dan penarikan</li>
+    <li>Koefisien total $\sum (1+i)^{t_f-s_j}$</li>
+    <li>Cek saldo antara tidak negatif</li>
+    <li>Uji silang di $t=0$ dan $T$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $k$ setoran $X$ di $s_1,\dots,s_k$, koefisien $X$ pada $t_f$ adalah $\sum_{j=1}^k (1+i)^{t_f - s_j}$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jumlahkan faktor setiap posisi $X$, lalu bagi nilai target bersih dengan koefisien total [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Penarikan Rp10 jt ($t=2$) dan Rp12 jt ($t=4$) pada $i=5\%$ ditutup dua setoran $X$ ($t=0,1$), memberi $X=Rp9.702.371,08$. Latihan: verifikasi saldo di $t=2$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Anuitas jiwa berbasis tabel mortalitas di luar lingkup buku ini [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan langsung ke tabel saldo berjalan Bab 12 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak memeriksa kecukupan saldo saat penarikan pertama tiba [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Pemeriksaan kewajaran tanda dan besar $X$</h3></summary>
+  <p><strong>Catatan:</strong> Menafsirkan makna finansial bila solusi $X$ bernilai negatif atau nol.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan tanda negatif sah (*refund*) dari kesalahan tanda hitung [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti $X>0$, $X=0$, $X<0$</li>
+    <li>Kasus kelebihan bayar</li>
+    <li>Uji kasar terhadap total nominal</li>
+    <li>Penelusuran mundur jika orde meleset</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Solusi $X < 0$ pada model pembayaran berarti kewajiban telah terlampaui sehingga terjadi pengembalian dana $|X|$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Audit ulang semua eksponen dan tanda; bila benar, tafsirkan nilai negatif sebagai arus berbalik arah [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp20 jt ($t=0$, $i=10\%$) sudah dibayar Rp25 jt ($t=1$); sisa di $t=2$ ialah $24{{,}}2 - 27{{,}}5 = -3{{,}}3$ jt (kreditur mengembalikan Rp3,3 jt). Latihan: hitung nilai pengembalian di $t=1$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aspek hukum pengembalian kelebihan bayar tidak dibahas [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Filter logika sebelum masuk ke Bab 10 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus tanda minus secara sepihak dan tetap menagih debitur [S3].</p>
+  </details>
+  <details>
+  <summary><h3>F. Sistem dua persamaan nilai dengan dua variabel bebas</h3></summary>
+  <p><strong>Catatan:</strong> Pengantar penyelesaian sistem linear $2 \times 2$ independen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan dua pembayaran bebas $(X, Y)$ dari dua syarat independen [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Syarat independensi dua persamaan</li>
+    <li>Metode eliminasi $2 \times 2$</li>
+    <li>Uji determinan $\Delta \ne 0$</li>
+    <li>Contoh dua tingkat bunga berbeda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sistem $a_1 X + b_1 Y = c_1$ dan $a_2 X + b_2 Y = c_2$ unik bila $a_1 b_2 - a_2 b_1 \ne 0$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun dua persamaan independen, periksa determinan tak nol, lalu eliminasi salah satu variabel [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika $X$ ($t=1$) dan $Y$ ($t=2$) bernilai kini Rp18 jt pada $i=5\%$ dan Rp16,5 jt pada $i=10\%$, eliminasi menghasilkan $(X, Y)$ unik. Latihan: hitung determinan sistem dan nilai $X, Y$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Optimasi portofolio multi-aset dibahas pada Buku 23–24 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kelompok aljabar linear Bab 9 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membentuk persamaan kedua sekadar dengan menggeser tanggal fokus persamaan pertama [S3].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 10: Pencarian Suku Bunga dari Persamaan Nilai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas pencarian suku bunga efektif tersirat $i$ dari persamaan nilai dasar tanpa menggantikan analisis yield lanjutan Buku 16 [S3].</p>
+  <details>
+  <summary><h3>A. Pengantar inversi suku bunga sebagai akar polinomial</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah persamaan nilai bertanggal bulat menjadi polinomial dalam $u=1+i$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis polinomial baku $P(u)=0$ pada tanggal fokus paling kanan [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi $u=1+i>0$ di $t_f=t_{\max}$</li>
+    <li>Derajat sama dengan rentang $t_{\max}-t_{\min}$</li>
+    <li>Syarat $u>0$ ($i>-100\%$)</li>
+    <li>Batas dibanding MWRR/TWRR Buku 16</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $t_f=T$ dengan $t_k \in \mathbb{Z}$, persamaan nilai menjadi polinomial $P(u)=\sum CF_k u^{T-t_k}=0$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutkan pangkat $T-t_k$ menurun lalu sederhanakan koefisien dengan FPB [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pinjaman Rp10 jt ($t=0$) dilunasi Rp4 jt ($t=1$), Rp4 jt ($t=2$), Rp5 jt ($t=3$) membentuk $10u^3-4u^2-4u-5=0$. Latihan: susun ulang bila pembayaran $t=2$ dihapus [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan metrik yield lanjutan ada pada Buku 16 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan trik Bab 3D [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyisakan eksponen negatif sehingga salah membaca derajat polinomial [S3].</p>
+  </details>
+  <details>
+  <summary><h3>B. Kasus eksak satu atau dua periode (linear dan kuadratik)</h3></summary>
+  <p><strong>Catatan:</strong> Solusi tertutup untuk rentang satu atau dua periode.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan akar positif eksak $i$ memakai rumus kuadratik [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Satu periode: $i = AV_1/PV_0 - 1$</li>
+    <li>Dua periode: rumus ABC</li>
+    <li>Pemilihan akar $u>0$</li>
+    <li>Uji substitusi balik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $au^2+bu+c=0$ ($a>0, c<0$), akar positif tunggal ialah $u=(-b+\sqrt{b^2-4ac})/(2a)$ dan $i=u-1$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi $a,b,c$, hitung $\Delta=b^2-4ac$, ambil akar positif $u$, lalu kurangi $1$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari $10u^2-5u-7=0$: $\Delta=305$, $u=1.123212$, sehingga $i=12.3212\%$. Latihan: selesaikan $8u^2-3u-6=0$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rumus tertutup derajat tiga atau empat tidak dianjurkan untuk hitungan tangan [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembanding eksak bagi aproksimasi Bab 10C [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengurangkan $1$ dari $u$ saat melaporkan nilai $i$ [S4].</p>
+  </details>
+  <details>
+  <summary><h3>C. Metode interpolasi linear untuk estimasi cepat</h3></summary>
+  <p><strong>Catatan:</strong> Menaksir akar di antara dua persentase berbeda tanda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melakukan interpolasi linear satu langkah [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua titik awal $f(i_L)f(i_R)<0$</li>
+    <li>Rumus interpolasi linear</li>
+    <li>Pengaruh lebar selang</li>
+    <li>Iterasi berulang untuk presisi tinggi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $f(i_L)f(i_R)<0$, aproksimasi linear memberi $i_1 = i_L - f(i_L)\frac{i_R-i_L}{f(i_R)-f(i_L)}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji dua angka persen bulat berlawanan tanda, hitung $i_1$, lalu persempit selang [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $f(i)=10(1+i)^2-5(1+i)-7$: $f(10\%)=-0.4000$, $f(15\%)=0.4750$, interpolasi memberi $12.2857\%$ (eksak $12.3212\%$). Latihan: ulangi pada $[12\%, 13\%]$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode Newton-Raphson atau secant berada pada cabang metode numerik [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Praktis tanpa kalkulator keuangan [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan ekstrapolasi di luar selang bila tanda kedua titik sama [S3].</p>
+  </details>
+  <details>
+  <summary><h3>D. Metode bagi dua (bisection) untuk rentang aman</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin konvergensi pencarian $i$ dengan membelah dua selang pengapit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjalankan iterasi *bisection* hingga galat di bawah $0{,}01\%$ [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Teorema Nilai Antara pada $[a_0,b_0]$</li>
+    <li>Titik tengah $m_k=(a_k+b_k)/2$</li>
+    <li>Pembaruan selang berdasarkan tanda $f(m_k)$</li>
+    <li>Batas galat $(b_0-a_0)/2^{k+1}$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sesudah $k$ iterasi, lebar selang menjadi $(b_0-a_0)/2^k$ sehingga titik tengah aman dari divergensi [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $f(m)$; ganti ujung selang yang bertanda sama dengan $f(m)$ hingga lebar cukup kecil [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $[0{,}10;0{,}14]$, $m_1=0{,}12$ memberi $f=-0{,}056<0$ sehingga selang menjadi $[0{,}12;0{,}14]$; $m_2=0{,}13$ memberi $f=+0{,}119>0$, menjadi $[0{,}12;0{,}13]$. Latihan: lanjutkan dua iterasi [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lebih lambat dari Newton-Raphson tetapi kebal divergensi [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai ulang untuk mencari $t$ di Bab 11C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih ujung baru berdasarkan kecilnya $|f(m)|$ bukan tandanya [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Penafsiran akar ganda dan syarat kelayakan ekonomis</h3></summary>
+  <p><strong>Catatan:</strong> Menguji jumlah kemungkinan akar positif menggunakan perubahan tanda arus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan aturan tanda Descartes pada barisan arus kas [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hubungan pergantian tanda arus dengan akar positif</li>
+    <li>Satu pergantian tanda menjamin keunikan $i$</li>
+    <li>Arus bolak-balik dapat memicu dua akar</li>
+    <li>Penyaringan $u \le 0$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan Tanda Descartes membatasi banyaknya akar riil positif paling banyak sama dengan jumlah perubahan tanda koefisien $P(u)$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung perubahan tanda $+$ ke $-$ (dan sebaliknya) pada arus terurut waktu sebelum menyimpulkan keunikan $i$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Arus $(+10, -23, +13{,}2)$ memiliki dua perubahan tanda sehingga memiliki dua akar positif: $i=10\%$ dan $i=20\%$. Latihan: substitusi balik keduanya [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Keputusan investasi pada proyek *multiple IRR* dibahas penuh di Buku 19 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup pencarian $i$ menuju pencarian $t$ di Bab 11 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim suku bunga selalu unik tanpa memeriksa tanda arus [S3].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 11: Pencarian Waktu Tidak Diketahui dalam Arus Campuran</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas pencarian tanggal $t$ secara logaritmik maupun numerik agar persamaan nilai seimbang [S4].</p>
+  <details>
+  <summary><h3>A. Persamaan waktu pada dua arus berbeda arah</h3></summary>
+  <p><strong>Catatan:</strong> Mencari lama pengendapan modal tunggal untuk menyamai satu target.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan $t=\ln(B/A)/\ln(1+i)$ [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bentuk $A(1+i)^t = B$</li>
+    <li>Logaritma natural atau basis 10</li>
+    <li>Syarat $B>A$ untuk $t>0$</li>
+    <li>Uji balik pangkat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $A, B > 0$ dan $i > 0$, waktu eksak ialah $t = \frac{\ln(B/A)}{\ln(1+i)}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi $B/A$, ambil $\ln$ kedua ruas, lalu bagi dengan $\ln(1+i)$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rp12 jt tumbuh menjadi Rp20 jt pada $i=9\%$ dalam $t=5.9276$ tahun. Latihan: ulangi bila $i^{(2)}=9\%$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Waktu untuk anuitas seragam sudah dicakup Buku 06 [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar aljabar bagi Bab 11B [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi $\ln(B/A)$ dengan $i$ langsung alih-alih $\ln(1+i)$ [S4].</p>
+  </details>
+  <details>
+  <summary><h3>B. Persamaan logaritmik saat jumlah arus dapat difaktorkan</h3></summary>
+  <p><strong>Catatan:</strong> Menarik faktor persekutuan $v^t$ dari dua pembayaran berjarak tetap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan bentuk $v^t(C_1 + C_2 v^k) = P$ secara tertutup [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola $t$ dan $t+k$</li>
+    <li>Pemilihan $t_f=0$</li>
+    <li>Pemfaktoran $v^t$</li>
+    <li>Perluasan ke tiga arus berjarak relatif tetap</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika tanggal pembayaran berbentuk $t+d_j$, maka $v^t = P / \sum_j C_j v^{d_j}$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Keluarkan $v^t$, hitung angka dalam kurung, bagi $P$, lalu selesaikan dengan logaritma [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pembayaran Rp10 jt ($t$) dan Rp15 jt ($t+2$) melunasi Rp18 jt ($t=0$, $i=6\%$) pada $t=4.4659$ tahun. Latihan: cek $PV_0$ keduanya [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bila terdapat arus tetap bukan di $t=0$ dan lebih dari satu suku $t$, pakai Bab 11C [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas ide Bab 7B [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\ln(C_1 v^t + C_2 v^{t+2})$ seolah sama dengan penjumlahan logaritma [S3].</p>
+  </details>
+  <details>
+  <summary><h3>C. Pencarian waktu secara numerik pada arus campuran</h3></summary>
+  <p><strong>Catatan:</strong> Mengapit $t$ saat faktor $v^t$ tidak dapat diisolasi secara aljabar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan $t$ memakai pengapitan selang dan bagi dua [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arus campuran tanggal tetap dan variabel</li>
+    <li>Uji monotonisitas saldo $g(t)$</li>
+    <li>Pengapitan $[t_L, t_R]$</li>
+    <li>Presisi satu hari ($\approx 0{,}003$ tahun)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi sisa monoton $g(t)$ menjamin akar unik di $[t_L, t_R]$ saat $g(t_L)g(t_R)<0$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji nilai bulat $t$ hingga tanda berganti lalu jalankan *bisection* seperti Bab 10D [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Utang Rp25 jt ($t=0$, $i=8\%$) dibayar Rp10 jt ($t=1$) dan Rp18 jt ($t>1$): $18(1{,}08)^{-t} = 25 - 10(1{,}08)^{-1} = 15{,}7407$ jt. Latihan: selesaikan $t$ eksaknya lalu uji numerik bila bunga berganti di $t=2$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Implementasi pustaka numerik pemrograman tidak dibahas di sini [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan kembali metode Bab 10D [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus $\bar{t}$ Bab 7C padahal jumlah pembayaran berbeda dari pokok [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Pembulatan waktu ke hari atau periode pembayaran utuh</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah bilangan riil $t^*$ menjadi tanggal kalender nyata.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengukur efek pembulatan ke atas maupun ke bawah pada saldo [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi desimal tahun ke hari ($\times 365$)</li>
+    <li>Efek kurang/lebih bayar saat pembulatan</li>
+    <li>Konvensi hari kerja akhir bulan</li>
+    <li>Kebutuhan penyesuaian nominal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Membulatkan $t^*$ ke $t_{\text{bulat}} = t^* + \Delta t$ mengubah nilai bayar menjadi $X_{\text{baru}} = X_{\text{lama}}(1+i)^{\Delta t}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bulatkan $t^*$ ke tanggal sah lalu lanjutkan koreksi rupiah di Bab 11E [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari Bab 11A ($t^*=5.9276$ thn), membulatkan ke $t=6$ thn mengubah akumulasi Rp12 jt menjadi Rp20.125.201,33. Latihan: hitung selisihnya terhadap Rp20 jt [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Aturan kliring hari libur bank antar-negara di luar bahasan ini [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Pengantar langsung ke Bab 11E [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan waktu ke bilangan bulat tetapi tetap mempertahankan nominal lama [S4].</p>
+  </details>
+  <details>
+  <summary><h3>E. Penyesuaian selisih pembayaran akibat pembulatan waktu</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung *drop payment* atau koreksi akhir agar saldo kembali nol.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $\Delta X$ tepat pada tanggal jatuh tempo bulat [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saldo pada pembulatan bawah</li>
+    <li>Kelebihan bayar pada pembulatan atas</li>
+    <li>Penggabungan ke pembayaran akhir</li>
+    <li>Rekonsiliasi nol rupiah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Koreksi pembayaran di $t_{\text{bulat}}$ ialah $\Delta X = S(t_{\text{bulat}}) - S(t^*)$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung saldo terutang pada $t_{\text{bulat}}$ memakai akumulasi Bab 6 agar pelunasan bersih [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada Bab 11A ($i=9\%$), jika dibayar tepat di $t=5$ tahun, nilai utang ialah Rp18.463.487,46, menghemat Rp1.536.512,54 dari rencana Rp20 jt. Latihan: cek untuk $t=5{,}5$ tahun [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penyesuaian bunga harian kartu kredit dibahas di buku amortisasi [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok variabel $(X, i, t)$ Bab 7–11 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan selisih pembulatan waktu pada pinjaman nominal besar [S3].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 12: Tabel Arus Kas dan Audit Rekonsiliasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan format tabel kerja standar agar perpindahan nilai dan saldo berjalan mudah diaudit [S4].</p>
+  <details>
+  <summary><h3>A. Penyusunan tabel kronologis arus masuk dan keluar</h3></summary>
+  <p><strong>Catatan:</strong> Menata semua transaksi ke satu tabel urut waktu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuat kolom Tanggal, $t_k$, Masuk, Keluar, dan Bersih [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan menaik $t_k$</li>
+    <li>Penggabungan tanggal sama</li>
+    <li>Pemisahan kolom Masuk/Keluar</li>
+    <li>Label satuan dan bunga di header</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiap baris memuat $(t_k, CF_k^{\text{masuk}}, CF_k^{\text{keluar}}, CF_k^{\text{bersih}})$ dengan selisih bersih di kolom terakhir [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutkan kronologis, gabungkan tanggal kembar, lalu jumlahkan kolom Bersih sebagai kontrol awal [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh ($i=8\%$): `t=0` (+50 jt), `t=1` (-15 jt), `t=3` (-25 jt); total nominal bersih +Rp10 jt (sebelum bunga). Latihan: sisipkan arus masuk Rp5 jt di `t=2` [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Format PSAK 2 / IAS 7 laporan arus kas tidak dibahas [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Masukan utama bagi Bab 12B [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan tanggal acak sehingga perhitungan bunga berjalan tertukar [S4].</p>
+  </details>
+  <details>
+  <summary><h3>B. Kolom faktor akumulasi dan diskonto per baris</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan faktor $(1+i)^{t_f - t_k}$ dan nilai setara di $t_f$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung dan menjumlahkan kolom `Nilai di tf` [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konstanta $t_f$ dan $i$ di header</li>
+    <li>Kolom $\Delta t_k = t_f - t_k$</li>
+    <li>Minimal 6 desimal faktor</li>
+    <li>Syarat jumlah total nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai baris ke-$k$ pada $t_f$ adalah $V_k(t_f) = CF_k^{\text{bersih}}(1+i)^{t_f - t_k}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tambahkan kolom `dt`, `Faktor`, dan `Nilai di tf`; cek apakah jumlahnya mendekati nol [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $t_f=3$ ($i=8\%$): `t=0` (+50 jt) menjadi Rp62.985.600,00, `t=1` (-15 jt) menjadi Rp-17.496.000,00, `t=3` (-25 jt). Latihan: cari pelunasan di `t=3` agar total nol [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sintaks rumus spreadsheet `XNPV`/`XIRR` tidak dibahas khusus [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi tabel sebelum saldo berjalan Bab 12C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memotong faktor `1,259712` menjadi `1,26` pada nominal besar [S3].</p>
+  </details>
+  <details>
+  <summary><h3>C. Kolom saldo berjalan dari periode ke periode</h3></summary>
+  <p><strong>Catatan:</strong> Melacak perkembangan saldo secara rekursif di setiap tanggal transaksi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan saldo sebelum ($B_k^-$) dan sesudah ($B_k^+$) transaksi [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rekursi $B_k^- = B_{k-1}^+(1+i)^{t_k - t_{k-1}}$</li>
+    <li>Pembaruan $B_k^+ = B_k^- + CF_k$</li>
+    <li>Bunga selang $I_k = B_k^- - B_{k-1}^+$</li>
+    <li>Pemantauan pergantian tanda saldo</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saldo berjalan diperbarui lewat $B_k^- = B_{k-1}^+(1+i)^{t_k-t_{k-1}}$ dan $B_k^+ = B_k^- + CF_k$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Mulai dari $B_0^+ = CF_0$, kembangkan saldo antar-tanggal, catat bunga, lalu tambahkan arus [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari Rp50 jt ($t=0$, $i=8\%$): bayar 15 jt di $t=1$ menyisakan $B_1^+=39$ jt; di $t=3$, $B_2^-=Rp45.489.600,00$, setelah bayar 25 jt tersisa $B_2^+=Rp20.489.600,00$. Latihan: samakan dengan jumlah kolom Bab 12B [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jadwal amortisasi angsuran tetap bulanan ada di Buku 10 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar rekonsiliasi retrospektif-prospektif Bab 12D [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung bunga selang baru dari saldo sesudah pembayaran keliru [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Rekonsiliasi metode retrospektif dan prospektif</h3></summary>
+  <p><strong>Catatan:</strong> Uji kesamaan saldo dari masa lalu dan masa depan di sembarang titik $t$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan $B_t^{\text{retro}} = B_t^{\text{prosp}}$ [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi retrospektif ($t_k \le t$)</li>
+    <li>Definisi prospektif ($t_k > t$)</li>
+    <li>Bukti kesetaraan saat saldo seimbang</li>
+    <li>Pencarian entri terlewat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat persamaan nilai seimbang, $\sum_{t_k \le t} CF_k(1+i)^{t-t_k} = -\sum_{t_k > t} CF_k(1+i)^{t-t_k}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung kedua sisi secara independen di titik tengah $t$ lalu pastikan selisihnya nol [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Melanjutkan Bab 12C, pelunasan di $t=5$ adalah Rp23.899.069,44; nilai prospektif di $t=1$ tepat Rp39.000.000,00 (= Rp39 jt). Latihan: uji di $t=2$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Biaya administrasi tertangguh dibahas pada Buku 10–11 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Wujud operasional invariansi Bab 3B [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan transaksi tepat di tanggal $t$ ke kedua metode sekaligus [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Deteksi selisih pembulatan dan kesalahan entri tanda</h3></summary>
+  <p><strong>Catatan:</strong> Aturan cepat melacak sumber residu $\varepsilon(t_f) \ne 0$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memakai tes bagi-2 untuk menemukan entri bertanda terbalik [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Residu kecil (< Rp1) vs besar</li>
+    <li>Tes bagi-2: $\Delta \varepsilon = 2|CF_k|m(t_k,t_f)$</li>
+    <li>Indikasi salah geser satu periode</li>
+    <li>Penyesuaian akhir bersih</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan tanda pada satu arus bernilai $A$ menyebabkan residu tepat $\Delta \varepsilon = 2A(1+i)^{t_f-t_k}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi residu dengan $2$ lalu cocokkan hasilnya dengan kolom `Nilai di tf` [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika arus `t=1` (-15 jt, nilai `t=3` = -17.496.000) keliru bertanda +, residu menjadi +34.992.000; dibagi 2 langsung menunjuk baris `t=1`. Latihan: lacak jika residu dua kali baris `t=0` [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Skrip audit ERP elektronik di luar lingkup buku ini [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 menuju aturan komersial Bab 13 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis selisih besar sebagai pembulatan tanpa melacak baris sumbernya [S2].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 13: Arus Kas Berbasis Bunga Tunggal dan Aturan Komersial</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pelunasan sebagian jangka pendek di bawah Aturan Pedagang (*Merchant's Rule*) dan Aturan AS (*U.S. Rule*) [S2].</p>
+  <details>
+  <summary><h3>A. Perbandingan konseptual Aturan Pedagang dan Aturan AS</h3></summary>
+  <p><strong>Catatan:</strong> Perbedaan perlakuan bunga berjalan saat pembayaran sebagian diterima.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan rumus dan dampak saldo antara Merchant's Rule dan U.S. Rule [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Merchant's Rule: semua pokok/cicilan diakumulasi ke $T$</li>
+    <li>U.S. Rule: bunga dilunasi tiap tanggal cicilan</li>
+    <li>Pemajemukan implisit pada U.S. Rule</li>
+    <li>Perbandingan di bawah 1 tahun</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Merchant's Rule: $B_T = L(1+rT) - \sum P_k(1+r(T-t_k))$; U.S. Rule memperbarui pokok pada setiap $t_k$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa klausul kontrak terlebih dahulu; bila tidak tertulis, sajikan kedua hasil beserta selisihnya [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rp10 jt ($r=12\%$, 12 bln) dicicil 4 jt (bln 3) dan 3 jt (bln 8): Merchant's Rp3.720.000,00 vs U.S. Rule Rp3.759.600,00. Latihan: jelaskan sumber selisih Rp39.600,00 [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas hukum kredit konsumen di luar lingkup buku ini [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi langsung Bab 3C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur pengurangan bunga U.S. Rule dengan akumulasi cicilan Merchant's Rule [S2].</p>
+  </details>
+  <details>
+  <summary><h3>B. Penerapan Merchant's Rule pada pembayaran sebagian</h3></summary>
+  <p><strong>Catatan:</strong> Langkah hitung sisa utang akhir di tanggal jatuh tempo $T$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan Merchant's Rule pada 2–4 cicilan [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Akumulasi pokok $L(1+rT)$</li>
+    <li>Akumulasi tiap cicilan $P_k(1+r(T-t_k))$</li>
+    <li>Pengurangan kedua blok</li>
+    <li>Basis hari 365/360</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Merchant's Rule mengunci tanggal fokus bunga tunggal pada $t_f = T$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung sisa waktu $T-t_k$ tiap cicilan, kalikan $[1+r(T-t_k)]$, lalu kurangkan dari $L(1+rT)$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pokok 11,2 jt dikurangi cicilan 1 ($4\times 1{,}09=4{,}36$ jt) dan cicilan 2 ($3\times 1{,}04=3{,}12$ jt) menghasilkan Rp3.720.000,00. Latihan: ubah tenor menjadi 15 bulan [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kurang sesuai untuk kontrak lebih dari satu tahun [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembanding langsung bagi Bab 13C [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai waktu berjalan $t_k$ alih-alih sisa waktu $T-t_k$ [S2].</p>
+  </details>
+  <details>
+  <summary><h3>C. Penerapan U.S. Rule pada tanggal setiap transaksi</h3></summary>
+  <p><strong>Catatan:</strong> Pembaruan pokok bertahap dengan pelunasan bunga berjalan dulu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun tabel U.S. Rule termasuk kasus cicilan lebih kecil dari bunga [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bunga berjalan $I_k = B_{k-1}r(t_k-t_{k-1})$</li>
+    <li>Pengurangan pokok bila $P_k \ge I_k$</li>
+    <li>Penyimpanan bunga tertahan $U_k$ tanpa bunga</li>
+    <li>Penyelesaian akhir di $T$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $P_k \ge I_k + U_{k-1}$, maka $B_k = B_{k-1} - (P_k - I_k - U_{k-1})$ dan $U_k = 0$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan kolom Pokok ($B$) dan Bunga Tertahan ($U$) baris demi baris [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bulan 3: bunga 0,3 jt, $B_1=6{,}3$ jt; bulan 8: bunga 0,315 jt, $B_2=3{,}615$ jt; bulan 12: saldo akhir Rp3.759.600,00. Latihan: uji bila cicilan bulan 3 hanya Rp200.000 [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Metode *average daily balance* kartu kredit tidak dibahas di sini [S4].</p>
+  <h4>Keterkaitan</h4>
+  <p>Setara bunga majemuk di tanggal cicilan [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan kekurangan bunga langsung ke pokok berbunga [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Dampak pemilihan tanggal fokus terhadap saldo akhir</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur selisih angka rupiah akibat pergeseran $t_f$ pada bunga tunggal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan hasil $t_f=0$ dan $t_f=T$ [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus diskonto di $t_f=0$</li>
+    <li>Perbandingan dengan $t_f=T$</li>
+    <li>Pelebaran selisih saat $r$ naik</li>
+    <li>Pentingnya kesepakatan awal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di $t_f=0$, saldo akhir adalah $X(0) = \left(L - \sum P_k/(1+rt_k)\right)(1+rT) \ne X(T)$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $X(0)$ dan $X(T)$ paralel untuk memetakan rentang sengketa [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari Bab 13B: $X(T)=Rp3.720.000,00$, sedangkan $X(0)=Rp3.739.374,33$. Latihan: tentukan pihak mana yang diuntungkan bila memilih $t_f=0$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis arbitrase teoretis bunga tunggal di luar bab ini [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Konfirmasi numerik Bab 3C [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira selisih $X(0)$ dan $X(T)$ sekadar galat pembulatan [S4].</p>
+  </details>
+  <details>
+  <summary><h3>E. Kriteria kejelasan kontrak untuk menghindari sengketa bunga</h3></summary>
+  <p><strong>Catatan:</strong> Empat elemen wajib dalam klausul pinjaman jangka pendek.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun checklist klausul bunga yang bebas tafsir ganda [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rezim bunga (tunggal vs majemuk)</li>
+    <li>Basis hitung hari (365/360/30-360)</li>
+    <li>Aturan cicilan sebagian</li>
+    <li>Tanggal fokus acuan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Spesifikasi kontrak lengkap bila tupel $(\text{rezim},\, \text{basis hari},\, \text{aturan cicilan},\, t_f)$ ditetapkan tunggal [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tandai draf perjanjian sebagai ambigu bila satu saja elemen tersebut tidak tertulis [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh lengkap: 'Bunga tunggal 12%/thn basis aktual/365; pembayaran sebagian memakai U.S. Rule per tanggal dana efektif.' Latihan: lengkapi klausul faktur tempo 6 bulan [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan nasihat hukum penyusunan akta [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 menuju kekuatan bunga Bab 14 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyepakati bunga tanpa menuliskan basis hari dan aturan cicilan [S4].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 14: Arus Kas dengan Kekuatan Bunga Berubah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengangkat persamaan nilai ke fungsi akumulasi umum $a(t)$ berbasis kekuatan bunga kontinu $\delta_s$ [S3].</p>
+  <details>
+  <summary><h3>A. Definisi fungsi akumulasi berbasis kekuatan bunga $\delta_s$</h3></summary>
+  <p><strong>Catatan:</strong> Hubungan integral $\delta_s$ terhadap fungsi akumulasi $a(t)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menurunkan $a(t)=\exp(\int_0^t \delta_s\,ds)$ [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Makna laju pertumbuhan seketika $\delta_t$</li>
+    <li>Syarat $a(0)=1, a(t)>0$</li>
+    <li>Kasus konstan $e^{\delta t}$</li>
+    <li>Hubungan $\delta=\ln(1+i)$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi akumulasi kontinu adalah $a(t) = \exp\left(\int_0^t \delta_s\,ds\right)$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Integralkan $\delta_s$ dari $0$ ke $t$ lalu ambil fungsi eksponensialnya [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $\delta_s = 0{,}04+0{,}02s$, diperoleh $a(t)=e^{0{,}04t+0{,}01t^2}$ sehingga $a(3)=1.233678$. Latihan: hitung $a(2)$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Model stokastik Vasicek/CIR di luar Buku 09 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar bagi Bab 14B [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $a(t)=1+\int_0^t \delta_s\,ds$ tanpa eksponensial [S3].</p>
+  </details>
+  <details>
+  <summary><h3>B. Pemindahan nilai antar dua titik $t_1$ dan $t_2$</h3></summary>
+  <p><strong>Catatan:</strong> Memindahkan arus lewat rasio $a(t_2)/a(t_1)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $\exp(\int_{t_1}^{t_2}\delta_s\,ds)$ untuk maju maupun mundur [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rasio $a(t_2)/a(t_1)$</li>
+    <li>Tanda integral otomatis negatif saat $t_2<t_1$</li>
+    <li>Larangan memakai $a(t_2-t_1)$</li>
+    <li>Penggunaan di tabel arus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor perpindahan $t_1 \to t_2$ adalah $m(t_1,t_2) = a(t_2)/a(t_1) = \exp\left(\int_{t_1}^{t_2}\delta_s\,ds\right)$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pasang $t_1$ sebagai batas bawah dan $t_2$ sebagai batas atas integral [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $\delta_s=0{,}04+0{,}02s$, memindahkan Rp10 jt dari $t_1=1$ ke $t_2=3$ memberi $10\,e^{0{,}16}=Rp11.735.108,71$. Latihan: bandingkan dengan $10\,a(2)$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Integrasi spline kurva hasil dirujuk ke buku obligasi [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Generalisasi Bab 2C [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan $a(t_2-t_1)$ saat $\delta_s$ bergantung waktu [S1].</p>
+  </details>
+  <details>
+  <summary><h3>C. Persamaan nilai dengan kekuatan bunga sepotong-sepotong</h3></summary>
+  <p><strong>Catatan:</strong> Memecah integral pada titik pergantian fungsi $\delta_s$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun persamaan nilai bila $\delta_s$ berganti rumus [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Partisi integral di titik sambung $c$</li>
+    <li>Kontinuitas $a(c)$</li>
+    <li>Penyelesaian pembayaran $X$</li>
+    <li>Penggunaan $t_f=0$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $t>c$, $a(t)=a(c)\exp(\int_c^t \delta_s\,ds)$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi $a(t_k)$ di tiap tanggal transaksi lalu terapkan $\sum CF_k/a(t_k)=0$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika $\delta_s=0{,}05$ di $[0,2)$ dan $0{,}08$ di $[2,5]$, maka $a(4)=e^{0{,}26}$; pelunasan Rp10 jt ($t=0$) di $t=4$ ialah Rp12.969.300,87. Latihan: tambah arus Rp5 jt di $t=2$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Arus kas kontinu $\int \rho(t)\,dt$ berada di buku anuitas kontinu [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Versi kontinu dari Bab 4D [S2].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan faktor akumulasi awal $a(c)$ saat $t>c$ [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Perbandingan terhadap suku bunga efektif konstan setara</h3></summary>
+  <p><strong>Catatan:</strong> Mencari $i_{\text{{eq}}}$ yang menyamakan akumulasi pada $[0,T]$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $\bar{\delta}=\frac{1}{T}\int_0^T \delta_s\,ds$ dan $i_{\text{{eq}}}=e^{\bar{\delta}}-1$ [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi $i_{\text{{eq}}}=[a(T)]^{1/T}-1$</li>
+    <li>Ketidaksamaan di titik tengah $(0,T)$</li>
+    <li>Hubungan dengan rata-rata waktu $\bar{\delta}$</li>
+    <li>Makna imbal hasil nol-kupon</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju efektif setara di atas $[0,T]$ ialah $i_{\text{{eq}}} = [a(T)]^{1/T} - 1$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ambil akar ke-$T$ dari $a(T)$ lalu kurangi $1$; uji apakah nilai di titik tengah ikut berubah [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari Bab 14A ($T=3, a(3)=e^{0{,}21}$), $i_{\text{eq}}=e^{0{,}07}-1=7.2508\%$, namun di $t=1$, $a(1)=e^{0{,}05} \ne e^{0{,}07}$. Latihan: hitung selisihnya atas Rp10 jt di $t=1$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konstruksi kurva *spot/forward* dibahas di Buku 14–16 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan batas penggunaan suku bunga konstan [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap $i_{\text{{eq}}}$ tepat untuk semua tanggal perantara di dalam $(0,T)$ [S3].</p>
+  </details>
+  <details>
+  <summary><h3>E. Verifikasi sifat invariansi tanggal fokus untuk $a(t)$ umum</h3></summary>
+  <p><strong>Catatan:</strong> Syarat rasio $a(t_f)/a(t_k)$ sebagai akar invariansi tanggal fokus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan invariansi bagi sembarang fungsi $a(t)>0$ [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemfaktoran bersama $a(t_f)$</li>
+    <li>Bukti konsistensi transitif $m(t_k,t_f')$</li>
+    <li>Kontras kegagalan bunga tunggal</li>
+    <li>Penerapan pada tabel panjang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio $m(t_k,t_f)=a(t_f)/a(t_k)$ memenuhi transitivitas sehingga akar $\sum CF_k m(t_k,t_f)=0$ invarian terhadap $t_f$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis ulang faktor sebagai $a(t_f)/a(t_k)$ dan tarik $a(t_f)$ keluar penjumlahan [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Karena $a(t_f)>0$, persamaan $\sum CF_k/a(t_k)=0$ dan $\sum CF_k[a(t_f)/a(t_k)]=0$ selalu identik akarnya. Latihan: uji dengan fungsi linear $a(t)=1+0{,}1t$ sebagai rasio [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teori bebas arbitrase menyeluruh dibahas di Buku 25 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup teori Bab 13–14 sebelum restrukturisasi Bab 15 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua fungsi akumulasi termasuk $1+r\Delta t$ otomatis invarian [S1].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 15: Restrukturisasi Utang dan Perpanjangan Jatuh Tempo</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memodelkan perpindahan kewajiban dari jadwal kontrak lama ke jadwal kontrak baru di tanggal negosiasi ulang $t_R$ [S4].</p>
+  <details>
+  <summary><h3>A. Pemodelan kewajiban lama sebelum tanggal perubahan</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan sejarah lama (kiri $t_R$) dari skema baru (kanan $t_R$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan transaksi lama beserta biaya negosiasi di $t_R$ [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penetapan tanggal potong $t_R$</li>
+    <li>Arus historis dengan $i_{\text{lama}}$</li>
+    <li>Biaya admin/penalti $F_R$</li>
+    <li>Pemisahan dua fase kontrak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tanggal $t_R$ membagi garis waktu menjadi fase lama ($t \le t_R$, laju $i_{\text{lama}}$) dan fase baru ($t > t_R$, laju $i_{\text{baru}}$) [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tarik garis batas vertikal di $t_R$ lalu isi seluruh transaksi aktual di sisi kiri [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pinjaman Rp100 jt ($t=0, i_{\text{lama}}=9\%$), cicilan Rp20 jt ($t=1$) dan Rp15 jt ($t=2$); biaya admin Rp2 jt di $t_R=2$. Latihan: gambar diagram dua fase [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kolektibilitas kredit perbankan tidak dibahas [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Langkah awal Bab 15B [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan suku bunga baru mundur ke transaksi sebelum $t_R$ [S2].</p>
+  </details>
+  <details>
+  <summary><h3>B. Penentuan saldo terutang pada tanggal negosiasi ulang</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung pokok bersih awal $B_R$ untuk kontrak baru.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $B_R$ retrospektif ditambah biaya/dikurangi potongan [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saldo retrospektif di $t_R$</li>
+    <li>Penambahan biaya $F_R$ atau *haircut* $H_R$</li>
+    <li>Uji perbandingan sisa lama</li>
+    <li>Penguncian $B_R$ di $t'=0$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pokok baru ialah $B_R = L(1+i_{\text{lama}})^{t_R} - \sum_{t_k\le t_R} P_k(1+i_{\text{lama}})^{t_R-t_k} + F_R - H_R$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Akumulasi pokok dan cicilan lama ke $t_R$ memakai $i_{\text{lama}}$, lalu tambahkan $F_R - H_R$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Melanjutkan Bab 15A: saldo sebelum biaya Rp82.010.000,00; ditambah admin Rp2 jt menjadi $B_R=Rp84.010.000,00$. Latihan: hitung jika ada *haircut* 5% [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pajak atas penghapusan utang tidak dibahas [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Nilai ruas kiri bagi Bab 15C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengakumulasi cicilan yang jatuh tepat di $t_R$ sekali lagi [S1].</p>
+  </details>
+  <details>
+  <summary><h3>C. Penyusunan skema cicilan tak seragam pasca-restrukturisasi</h3></summary>
+  <p><strong>Catatan:</strong> Merancang pembayaran baru sesuai kapasitas pemulihan kas debitur.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memecahkan skema berasio pada waktu relatif $t'=t-t_R$ [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Skema *step-up*</li>
+    <li>Waktu relatif $t'=t-t_R$</li>
+    <li>Koefisien rasio pembayaran</li>
+    <li>Verifikasi nilai kini sama dengan $B_R$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skema baru $\{Q_j\}$ wajib memenuhi $\sum_j Q_j(1+i_{\text{baru}})^{-t_j'} = B_R$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konversi tanggal ke $t'=t-t_R$, hitung koefisien $X$ pada $i_{\text{baru}}$, lalu pecahkan $X$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $i_{\text{baru}}=10\%$, cicilan $X, 1{,}5X, 2X$ di $t'=1,2,3$ memberi $X=Rp23.007.676,95$. Latihan: hitung ketiga nominal cicilannya [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tabel amortisasi rinci ada pada Buku 10 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan Bab 8C ke kasus nyata [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengurangkan $t_R$ sehingga memakai koordinat waktu lama $t$ [S1].</p>
+  </details>
+  <details>
+  <summary><h3>D. Dampak penundaan pembayaran (grace period)</h3></summary>
+  <p><strong>Catatan:</strong> Beda antara bunga dikapitalisasi dan bunga dibayar berjalan saat jeda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung lonjakan pokok $B_R(1+i_{\text{baru}})^g$ selama masa jeda [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kapitalisasi bunga penuh</li>
+    <li>Pembayaran bunga berjalan saja</li>
+    <li>Perbandingan total bayar</li>
+    <li>Tekanan arus kas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selama masa jeda kapitalisasi $g$, pokok tumbuh menjadi $B_R(1+i_{\text{baru}})^g$ sebelum cicilan pertama dimulai [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan $B_R$ dengan $(1+i_{\text{baru}})^g$ untuk menentukan pokok efektif sesudah masa jeda [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $B_R=Rp84.010.000,00$ dan $i=10\%$, jeda kapitalisasi 1 tahun menaikkan pokok menjadi Rp92.411.000,00. Latihan: bandingkan dengan bayar bunga saja tahun ke-1 [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Program subsidi bunga pemerintah berada di luar lingkup buku [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah salah kaprah *grace period* = bebas bunga [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pokok tetap $B_R$ setelah masa jeda tanpa pembayaran bunga [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Verifikasi kesetaraan nilai kewajiban lama dan baru</h3></summary>
+  <p><strong>Catatan:</strong> Audit keadilan matematis kedua jadwal pada tanggal $t_R$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan selisih nilai kini tepat sama dengan $F_R - H_R$ [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan $PV_{t_R}$ baru vs sisa lama</li>
+    <li>Tambahan nominal akibat tenor panjang</li>
+    <li>Ringkasan audit kontrak</li>
+    <li>Uji ulang suku bunga acuan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Restrukturisasi seimbang bila $PV_{t_R}(\text{baru}) - PV_{t_R}(\text{sisa lama}) = F_R - H_R$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi keduanya pada $t_R$ lalu pastikan selisihnya persis mencerminkan biaya dan potongan [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nilai kini skema baru Bab 15C pada $10\%$ tepat Rp84.010.000,00; dikurangi saldo lama Rp82.010.000,00 menyisakan tepat Rp2.000.000,00 ($F_R$). Latihan: uji skema baru pada $i=9\%$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Uji modifikasi liabilitas PSAK 71/IFRS 9 merupakan ranah akuntansi [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai kembali dalam Bab 18D [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan total nominal baru dan lama tanpa mendiskonto [S3].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 16: Kesalahan Konseptual dan Jebakan Persamaan Nilai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkodifikasi lima kekeliruan paling sering muncul beserta contoh tandingan terhitung [S1].</p>
+  <details>
+  <summary><h3>A. Menjumlahkan nilai uang dari tanggal yang berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Kesalahan mengabaikan nilai waktu uang saat menjumlahkan nominal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung besar galat penjumlahan mentah lintas tanggal [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Contoh tandingan nominal vs $PV_0$</li>
+    <li>Pertumbuhan eksponensial galat</li>
+    <li>Uji kesamaan indeks tanggal</li>
+    <li>Pengecualian $i=0$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat $i>0$ dan $t_1<t_2$ ($CF_2>0$), selalu berlaku $CF_1+CF_2 > CF_1+CF_2(1+i)^{-(t_2-t_1)}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan semua suku bertanggal $t_f$ sama sebelum menuliskan tanda $+$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rp20 jt ($t=0$) + Rp20 jt ($t=5$) pada $i=10\%$ bernilai kini Rp32.418.426,46, bukan Rp40 jt (galat Rp7.581.573,54). Latihan: uji di $i=4\%$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Inflasi makroekonomi tidak dimodelkan [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Meneguhkan aksioma Bab 2A [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih kontrak dari total nominal terbesar tanpa diskonto [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Ketidaksesuaian satuan waktu antara $t$ dan suku bunga $i$</h3></summary>
+  <p><strong>Catatan:</strong> Mencampur bunga tahunan dengan eksponen bulan atau nominal dengan efektif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengoreksi pasangan satuan sebelum pemangkatan [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pasangan wajib tahun-tahun / bulan-bulan</li>
+    <li>Bahaya membagi efektif dengan 12</li>
+    <li>Header tabel berlabel satuan</li>
+    <li>Contoh perbedaan ekstrem</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gunakan $(1+i_{\text{eff}})^{t_{\text{thn}}}$ atau $(1+i^{(m)}/m)^{m t_{\text{thn}}}$, bukan $(1+i_{\text{thn}})^{t_{\text{bln}}}$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis satuan eksplisit di sebelah setiap angka sebelum menghitung [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rp10 jt selama 6 bln pada $i=12\%$ efektif/thn: benar Rp10.583.005,24; salah pakai $t=6$ menjadi Rp19.738.226,85. Latihan: hitung bila $i^{(12)}=12\%$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konversi lintas pasar uang didalami di Cabang 01 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga presisi Bab 1D dan 5D [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi suku bunga efektif tahunan dengan 12 untuk mendapatkan laju bulanan [S2].</p>
+  </details>
+  <details>
+  <summary><h3>C. Salah membalik arah tanda arus masuk dan keluar</h3></summary>
+  <p><strong>Catatan:</strong> Dampak fatal saat kedua arah arus diberi tanda sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali gejala tanda terbalik pada hasil akhir [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ketiadaan akar $i$ bila semua arus bertanda sama</li>
+    <li>Aturan satu sudut pandang</li>
+    <li>Dampak ganda $2\times$ nilai arus</li>
+    <li>Uji kasar tanda</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika semua $CF_k$ bertanda sama, $\sum CF_k m(t_k, t_f)=0$ tak memiliki solusi riil [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis satu kalimat sudut pandang di awal soal lalu cocokkan setiap panah [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pinjam $+10$ jt ($t=0$), bayar $-6$ jt ($t=1$), $-6$ jt ($t=2$) memberi $i\approx 13{,}07\%$; menulis $+6$ membuat persamaan tak terpecahkan. Latihan: cek $PV_0$ pada $13{,}07\%$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembukuan berpasangan akuntansi di luar bab ini [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Terkait langsung dengan tes bagi-2 Bab 12E [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan tanda minus pada biaya admin di tengah jadwal [S3].</p>
+  </details>
+  <details>
+  <summary><h3>D. Mengabaikan perubahan tanggal fokus pada bunga tunggal</h3></summary>
+  <p><strong>Catatan:</strong> Kesalahan memindahkan aturan invariansi majemuk ke bunga tunggal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji sifat transitivitas sebelum menggeser $t_f$ [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daftar rezim invarian vs peka</li>
+    <li>Uji transitivitas $m(t_1,t_3)=m(t_1,t_2)m(t_2,t_3)$</li>
+    <li>Kasus selisih kecil menipu</li>
+    <li>Pengingat cantum $t_f$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Invariansi $t_f$ hanya sah apabila $m(t_1,t_3) = m(t_1,t_2)m(t_2,t_3)$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji satu langkah perkalian faktor sebelum bebas memindahkan $t_f$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada bunga tunggal $10\%$, $1{,}1\times 1{,}1=1{,}21 \ne 1{,}20$; ini membuktikan ketidaktransitifan. Latihan: uji pada bunga majemuk [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rincian komersial sudah diulas di Bab 13 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Rangkuman Bab 3C, 13D, dan 14E [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bunga tunggal invarian asal kedua ruas memakai tanggal yang sama [S2].</p>
+  </details>
+  <details>
+  <summary><h3>E. Pembulatan terlalu dini pada faktor diskonto dan akumulasi</h3></summary>
+  <p><strong>Catatan:</strong> Akumulasi galat ketika faktor dibulatkan ke dua desimal di awal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjaga minimal 6 desimal di langkah antara [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dampak galat pada nominal besar</li>
+    <li>Aturan simpan 6–8 desimal</li>
+    <li>Rusaknya rekonsiliasi saldo</li>
+    <li>Pembulatan hanya di hasil akhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Galat pembulatan $|\Delta v| \le \varepsilon$ merambat sebesar $|CF_k|\cdot\varepsilon$ tiap suku [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan memori penuh kalkulator; bulatkan hanya angka rupiah akhir [S2].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rp500 jt di $t=5$ ($i=8\%$): eksak Rp340.291.598,52; membulatkan $v=0{,}93$ memberi Rp347.844.184,65 (meleset Rp7.552.586,13). Latihan: uji $0{,}926$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Representasi *floating-point* komputer berada di ilmu komputer [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Standar kerapian Bab 17–18 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan suku bunga efektif antara ke dua desimal untuk tenor 10 tahun [S2].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 17: Analisis Kepekaan Persamaan Nilai</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan ukuran perubahan lokal nilai kini dan pembayaran pengganti sebagai jembatan sebelum durasi dan konveksitas Buku 24 [S1].</p>
+  <details>
+  <summary><h3>A. Kepekaan nilai kini terhadap perubahan suku bunga</h3></summary>
+  <p><strong>Catatan:</strong> Turunan pertama $dPV/di$ untuk melihat dampak kenaikan bunga kecil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $PV'(i) = -\sum t_k CF_k (1+i)^{-(t_k+1)}$ [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arti tanda negatif $PV'(i)<0$</li>
+    <li>Bobot arus jauh lebih sensitif</li>
+    <li>Taksiran $\Delta PV \approx PV'(i)\Delta i$</li>
+    <li>Batas dibanding durasi Buku 24</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan pertama ialah $\frac{dPV_0}{di} = -\sum_{k=1}^m t_k CF_k (1+i)^{-(t_k+1)}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan setiap $PV_k$ dengan $-t_k/(1+i)$, jumlahkan, lalu kalikan $\Delta i$ desimal [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Arus 10 jt ($t=1$), 15 jt ($t=3$), 20 jt ($t=5$) di $i=8\%$: $PV'=Rp-104.666.694,27$. Untuk $\Delta i=+0{,}01$, linear memberi Rp-1.046.666,94 vs eksak Rp-1.022.714,96. Latihan: hitung galatnya [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Durasi/konveksitas penuh ada di Buku 24 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 5A dan turunan dasar [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan $\Delta i=1$ alih-alih $0{,}01$ [S1].</p>
+  </details>
+  <details>
+  <summary><h3>B. Kepekaan saldo terhadap pergeseran tanggal satu pembayaran</h3></summary>
+  <p><strong>Catatan:</strong> Dampak menunda satu arus tertentu sebesar $\Delta t_k$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung turunan parsial $\partial PV_0/\partial t_k = -\delta\, PV_k$ [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus turunan terhadap $t_k$</li>
+    <li>Proporsionalitas ke $PV_k$</li>
+    <li>Biaya tunda 3 bulan</li>
+    <li>Identifikasi arus paling peka</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan $\delta=\ln(1+i)$, berlaku $\frac{\partial PV_0}{\partial t_k} = -\delta\, PV_k$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan $PV_k$ arus yang digeser dengan $-\delta \Delta t_k$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menunda arus Rp20 jt ($t=5$, $i=8\%$) 0,25 thn menurunkan $PV_0$ sekitar Rp261.891,96 (eksak Rp259.388,60). Latihan: uji pada arus $t=1$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Denda keterlambatan tetap harian tidak dibahas [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Bab 6C secara analitis [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tunda 3 bulan berdampak sama tanpa memperhatikan besar $PV_k$ [S3].</p>
+  </details>
+  <details>
+  <summary><h3>C. Kepekaan pembayaran pengganti $X$ terhadap biaya modal</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kapan naiknya $i$ justru menurunkan pembayaran pengganti $X$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca tanda $dX/di$ dari posisi $t_x$ terhadap utang lama [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$t_x$ di kanan pusat waktu: $X$ naik</li>
+    <li>$t_x$ di kiri pusat waktu: $X$ turun</li>
+    <li>Titik netral lokal</li>
+    <li>Konfirmasi dua titik bunga</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan $X(i)=\sum D_k(1+i)^{t_x-t_k}$ adalah $\frac{dX}{di}=\sum (t_x-t_k)D_k(1+i)^{t_x-t_k-1}$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek selisih bertanda $t_x-t_k$ atau bandingkan $X(i+0{,}01)$ terhadap $X(i)$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada Bab 8A ($t_x=3$), kenaikan $i$ dari $8\%$ ke $9\%$ justru menurunkan $X$ dari Rp43.810.776,41 ke Rp43.714.599,87. Latihan: uji saat $t_x=5$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Imunisasi aset-liabilitas ada di Buku 24 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 7 dan Bab 8 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kenaikan suku bunga selalu menaikkan $X$ di tanggal mana pun [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Penaksiran perubahan lokal dengan pendekatan linear</h3></summary>
+  <p><strong>Catatan:</strong> Diferensial total perubahan simultan suku bunga dan nominal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung estimasi cepat gabungan $\Delta PV$ [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus diferensial total</li>
+    <li>Kepekaan nominal $v^{t_k}$</li>
+    <li>Kegunaan saat negosiasi cepat</li>
+    <li>Perbandingan dengan nilai eksak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk pergeseran kecil, $\Delta PV \approx PV'(i)\Delta i + v^{t_k}\Delta CF_k$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jumlahkan kontribusi perubahan bunga dan perubahan nominal secara terpisah [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika $i$ naik $0{,}5\%$ sekaligus arus $t=3$ naik Rp1 jt pada Bab 17A: taksiran $\Delta PV \approx Rp270.498,77$. Latihan: bandingkan dengan hitung eksak [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Suku turunan silang orde dua diabaikan untuk perubahan kecil [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Perangkat cepat bagi Bab 18 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan aproksimasi linear untuk lonjakan bunga $+10\%$ [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Batas validitas aproksimasi saat pergeseran besar</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa kurva konveks $PV(i)$ membuat taksiran garis singgung selalu lebih rendah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali batas aman $|\Delta i| \le 1\%$ [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>$PV''(i) > 0$ untuk semua $CF_k > 0$</li>
+    <li>Garis singgung di bawah kurva</li>
+    <li>Perbandingan galat untuk $\Delta i$ besar</li>
+    <li>Kapan wajib hitung eksak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena $PV''(i)>0$, taksiran linear $PV(i)+PV'(i)\Delta i$ selalu $\le PV(i+\Delta i)$ [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan perhitungan eksak setiap kali $|\Delta i|>1\%$ atau tenor panjang [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada Bab 17A ($8\%\to 9\%$), selisih konveksitas sebesar Rp23.951,98 (taksiran linear terlalu rendah). Latihan: uji untuk $8\%\to 13\%$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lindung nilai berbasis konveksitas dibahas di Buku 24 [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16–17 menuju sintesis Bab 18 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap galat garis singgung simetris pada kenaikan dan penurunan bunga besar [S2].</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 18: Studi Kasus Terpadu dan Sintesis Pemodelan</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup menyatukan seluruh teknik Buku 09 pada empat kasus utuh serta satu daftar periksa akhir [S4].</p>
+  <details>
+  <summary><h3>A. Kasus kas usaha musiman dengan pendapatan tidak seragam</h3></summary>
+  <p><strong>Catatan:</strong> Menilai arus kas musiman kuartalan pada suku bunga nominal $i^{(4)}=8\%$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $PV_0$ dan saldo berjalan empat kuartal [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pendapatan kuartalan berubah (30, 80, 25, 60 jt)</li>
+    <li>Konversi $j=2\%$/kuartal</li>
+    <li>Gabungan dengan beban tetap</li>
+    <li>Audit saldo berjalan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan $j=i^{(4)}/4$, $PV_0 = \sum_{q=1}^4 CF_q (1+j)^{-q}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah ke laju kuartalan, buat tabel 4 baris, jumlahkan nilai kini, lalu cek saldo akhir [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pendapatan 30, 80, 25, 60 jt pada $j=2\%$ bernilai kini Rp185.294.051,13. Latihan: kurangi beban tetap Rp40 jt/kuartal dan cek sisa di $t=0$ serta $t=4$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Peramalan statistik ARIMA berada di cabang statistika [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan Bab 1B, 5D, 6E, dan 12A–C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Merata-ratakan Rp195 jt dibagi 4 menjadi anuitas tetap [S4].</p>
+  </details>
+  <details>
+  <summary><h3>B. Kasus dana pendidikan multi-jenjang dengan biaya berubah</h3></summary>
+  <p><strong>Catatan:</strong> Mencari setoran penutup $X$ di $t=2$ dengan saldo awal tersedia.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merakit persamaan nilai multi-arus dan menguji kepekaan bunga [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Biaya di $t=3, 5, 7$</li>
+    <li>Saldo awal $B_0$ di $t=0$</li>
+    <li>Setoran tunggal $X$ di $t=2$</li>
+    <li>Uji turun bunga $-1\%$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persamaan nilai di $t_f$: $B_0(1+i)^{t_f} + X(1+i)^{t_f-t_X} = \sum E_k(1+i)^{t_f-t_k}$ [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan $t_f=2$, pisahkan $B_0$ dan seluruh biaya, pecahkan $X$, lalu uji ulang di $t_f=0$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $B_0=20$ jt ($i=7\%$) dan biaya 30 ($t=3$), 45 ($t=5$), 50 ($t=7$) jt, setoran $X$ di $t=2$ ialah Rp77.522.096,61. Latihan: hitung jika $i=6\%$ [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Alokasi aset investasi portofolio berada di luar buku ini [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Memadukan Bab 9C dan Bab 17A [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengakumulasi $B_0$ dari $t=0$ ke $t=2$ saat memakai $t_f=2$ [S3].</p>
+  </details>
+  <details>
+  <summary><h3>C. Kasus penyelesaian sengketa faktur dan diskon bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan klaim pelunasan faktur di bawah tiga rezim bunga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun tabel pembanding objektif bagi kedua pihak [S2].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktur Rp60 jt tempo 9 bln</li>
+    <li>Dua cicilan sebagian (bln 3 & 6)</li>
+    <li>Tiga angka: MR, US, majemuk</li>
+    <li>Klausul pencegahan sengketa</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan mencakup $(B_T^{\text{MR}},\, B_T^{\text{US}},\, B_T^{\text{maj}})$ pada laju acuan sama [S2].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan prosedur Bab 13B, 13C, dan Bab 6 terpisah tanpa mencampur rumus [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Faktur Rp60 jt ($r=12\%$), cicilan 25 jt (bln 3) dan 20 jt (bln 6), tempo 9 bln: Merchant's Rule = $65{,}4 - 26{,}5 - 20{,}6 = 18{,}3$ jt. Latihan: hitung U.S. Rule dan majemuk $j=1\%$ [S2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memberikan opini hukum atas keabsahan bukti bayar [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan penuh Bab 13A–E [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Merata-ratakan hasil MR dan US tanpa dasar kontrak [S2].</p>
+  </details>
+  <details>
+  <summary><h3>D. Kasus konsolidasi tiga fasilitas kredit dengan tanggal berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan tiga utang menjadi DP 40% di $t=2$ dan sisa di $t=4$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung nilai konsolidasi $K_c$ dan memverifikasi $PV_0$ lama sama dengan baru [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Utang 12 ($t=0$), 20 ($t=1$), 15 ($t=3$) jt</li>
+    <li>Tanggal konsolidasi $t_c=2$</li>
+    <li>DP 40% dan sisa $Y$ di $t=4$</li>
+    <li>Uji rekonsiliasi penuh</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai konsolidasi $K_c = \sum D_k(1+i)^{t_c-t_k}$; sisa di $t_Y$ ialah $Y = 0{,}6 K_c (1+i)^{t_Y-t_c}$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $K_c$ di $t_c=2$, ambil 40% sebagai DP, akumulasi 60% ke $t=4$, lalu uji $PV_0$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $i=9\%$, $K_c=Rp49.818.667,89$, DP=Rp19.927.467,16, dan sisa di $t=4$ sebesar $Y=Rp35.513.735,59$. Latihan: cek $PV_0$ lama = $PV_0$ baru [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Biaya notaris/provisi dikecualikan kecuali dimasukkan sebagai arus terpisah [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 8A, 8B, 12D, dan 15E [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis sisa $Y=0{,}6K_c$ tanpa menambahkan bunga 2 tahun [S4].</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar periksa akhir penyusunan dan audit persamaan nilai</h3></summary>
+  <p><strong>Catatan:</strong> Tujuh titik kendali mutu sebelum hasil dilaporkan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit seluruh alur pemodelan persamaan nilai secara mandiri [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek 1–2: kelengkapan data, satuan seragam, tanda</li>
+    <li>Cek 3–4: rezim bunga dan ketepatan eksponen</li>
+    <li>Cek 5–6: presisi $\ge 6$ desimal dan pagar kewajaran</li>
+    <li>Cek 7: uji silang di tanggal fokus kedua</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model lulus audit bila residu $|\varepsilon(t_f)| < Rp1$ dan lolos uji silang $t_f' \ne t_f$ pada rezim invarian [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Centang ketujuh cek berurutan; tahan laporan bila ada selisih tak terjelaskan [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ketujuh cek pada Bab 18D: tanggal 0–4 urut, satuan tahun efektif, sudut pandang debitur, majemuk invarian, faktor 6 desimal, $K_c$ wajar dekat 47 jt, serta residu $PV_0 < Rp0{,}01$. Latihan: terapkan pada Bab 18B [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup cakupan Buku 09; topik berikutnya berlanjut ke amortisasi (Buku 10–13) dan obligasi/yield (Buku 14–16) [S2].</p>
+  <h4>Keterkaitan</h4>
+  <p>Sintesis operasional seluruh Bab 1–18 Buku 09 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyerahkan hasil tanpa satu kali pun uji substitusi balik [S3].</p>
+  </details>
+</details>
+
+<h2>Daftar Pustaka Terverifikasi</h2>
+
 <ul>
-  <li><strong>[S1]</strong> Kellison, S. G. (2009). <em>The Theory of Interest</em> (3rd ed.). McGraw-Hill. Bab 1 dan Bab 2 (§2.4 Persamaan Nilai dan Tanggal Fokus, §2.5 Waktu Ekivalen, §2.6 Tingkat Bunga Tak Diketahui).</li>
-  <li><strong>[S2]</strong> Broverman, S. A. (2017). <em>Mathematics of Investment and Credit</em> (7th ed.). ACTEX Learning. ISBN 978-1-63588-221-6. Bab 1 (§1.1–§1.5 Fungsi Akumulasi, Nilai Sekarang, dan Persamaan Nilai) serta Bab 3 (§3.1 Metode Retrospektif dan Prospektif Saldo).</li>
-  <li><strong>[S3]</strong> Society of Actuaries (SOA). <em>Financial Mathematics Exam FM Syllabus</em> — topik <em>Time Value of Money</em> (<em>equation of value</em> dan arus kas umum).</li>
+  <li><strong>[S1]</strong> Kellison, S. G. (2008). <em>The Theory of Interest</em> (ed. ke-3). McGraw-Hill / Irwin. ISBN: 978-0-073-38244-9. (Persamaan nilai, tanggal fokus, waktu ekivalen, dan invariansi bunga majemuk.)</li>
+  <li><strong>[S2]</strong> Broverman, S. A. (2017). <em>Mathematics of Investment and Credit</em> (ed. ke-7). ACTEX Learning. ISBN: 978-1-63588-221-6. (Pengukuran bunga, arus tak seragam, Merchant's Rule, U.S. Rule, dan restrukturisasi pinjaman.)</li>
+  <li><strong>[S3]</strong> Vaaler, L. J. F., Harper, S. K., &amp; Daniel, J. W. (2019). <em>Mathematical Interest Theory</em> (ed. ke-3). Providence, RI: MAA Press / American Mathematical Society. ISBN: 978-1-4704-4393-1. (Bab 2 persamaan nilai, fungsi akumulasi, dan kekuatan bunga berubah.)</li>
+  <li><strong>[S4]</strong> Brown, R., &amp; Kopp, S. (2021). <em>Mathematics of Finance</em>. McGraw-Hill Ryerson. ISBN: 978-1-260-32693-2. (Pemodelan persamaan nilai, konversi hari, pencarian waktu/bunga tak diketahui, dan tabel rekonsiliasi.)</li>
 </ul>
-
-<details>
-<summary><h2>Bab 1: Gagasan arus kas umum</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperkenalkan arus kas tidak seragam dalam waktu maupun besaran, cara memetakannya pada garis waktu, serta pembedaan tegas antara arus kas umum dan anuitas level. Konsep di bab ini mengacu pada Broverman (2017) Bab 1 dan Kellison (2009) Bab 1 tentang fungsi akumulasi dan faktor diskonto.</p>
-
-  <details>
-  <summary><h3>A. Waktu dan besar tak seragam</h3></summary>
-  <p><strong>Catatan:</strong> Mengidentifikasi transaksi keuangan yang nominal dan selang waktunya tidak konstan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membedakan arus kas umum tak seragam dari anuitas seragam dan menuliskan pasangan $(t_k, CF_k)$ secara tepat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Karakteristik pembayaran tak berkala; pasangan waktu-nilai $(t_k, CF_k)$; pengaruh selang waktu pecahan terhadap pangkat faktor $(1+i)^{t_k}$; pengantar struktur buku (Broverman, 2017, §1.1). Sumber: [S2] Broverman (2017) §1.1–§1.3; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Arus kas umum adalah himpunan pasangan $\{(t_k, CF_k)\}_{k=1}^{m}$ dengan $t_k \ge 0$ (satuan tahun atau periode efektif) dan $CF_k \in \mathbb{R}$ (satuan mata uang). Tanda positif menyatakan arus masuk, negatif menyatakan arus keluar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi setiap peristiwa kas dari kontrak, petakan $t_k$ dari tanggal asal $t=0$, lalu verifikasi tidak ada peristiwa yang terlewat atau tercatat ganda.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Kontrak proyek mencatat keluar Rp10.000.000 di $t=0$, masuk Rp4.000.000 di $t=1$, dan masuk Rp7.500.000 di $t=3$ pada bunga efektif $i=8\%$. Nilai sekarang bersihnya Rp-342.554. Latihan: Daftarkan pasangan $(t_k, CF_k)$ untuk pembayaran Rp2.000.000 di bulan ke-3, Rp3.500.000 di bulan ke-9, dan Rp1.500.000 di bulan ke-18 dalam satuan tahun.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rumus deret geometri anuitas level maupun anuitas bertumbuh aritmetik/geometrik (milik Buku 06–08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan fondasi nilai waktu uang Buku 01–05; menjadi dasar langsung bagi Subbab 1.B tentang contoh kasus.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap selang waktu antar-pembayaran selalu 1 tahun sehingga memaksakan rumus anuitas standar pada arus kas yang melompat.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus arus kas bisnis dan pribadi</h3></summary>
-  <p><strong>Catatan:</strong> Menerjemahkan deskripsi naratif transaksi nyata menjadi daftar arus kas terstruktur.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengonversi skenario utang bertahap, renovasi rumah, dan pendapatan musiman ke dalam daftar pasangan $(t_k, CF_k)$ yang bebas ambiguitas.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kasus biaya kuliah berjenjang; kasus pembayaran kontraktor theo termin; kasus cicilan kendaraan dengan uang muka dan pembayaran balon; pemetaan tanggal kalender ke indeks $t_k$ (Kellison, 2009, §1.5). Sumber: [S2] Broverman (2017) §1.1–§1.3; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tanggal transaksi kalender dikonversi ke waktu $t_k = (\text{tanggal}_k - \text{tanggal}_0) / D$, dengan $D=365$ (exact/365) atau $D=360$ (30/360) sesuai konvensi kontrak.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan tanggal asal $t=0$. 2) Pisahkan hak (arus masuk) dan kewajiban (arus keluar). 3) Hitung $t_k$ untuk setiap tanggal. 4) Susun urut dari $t$ terkecil ke terbesar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Uang muka Rp5.000.000 hari ini ($t=0$), termin kedua Rp8.000.000 pada bulan ke-4 ($t=1/3$), dan pelunasan Rp12.000.000 pada bulan ke-12 ($t=1$) membentuk tiga titik arus kas terpisah. Latihan: Ubah jadwal bayar semesteran Rp6.500.000 (awal semester 1) dan Rp7.200.000 (awal semester 2) menjadi pasangan $(t_k, CF_k)$ dengan satuan bulan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konvensi hari bunga lanjutan (actual/actual pasar obligasi) tidak dibahas rinci; diserahkan ke Buku 14–16.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggunakan notasi $(t_k, CF_k)$ dari Subbab 1.A; diteruskan ke penggambaran visual pada Subbab 1.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan uang muka di $t=0$ atau menyatukan pembayaran bulan ke-4 dan bulan ke-12 tanpa mencatat perbedaan waktunya.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menandai diagram arus kas</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun garis waktu (timeline) berstandar aktuaria untuk meminimalkan kesalahan posisi dan tanda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menggambar diagram arus kas lengkap dengan sumbu waktu, skala satuan, panah masuk/keluar, dan penandaan laju bunga berlaku per segmen.</p>
-  <h4>Poin bahasan</h4>
-  <p>Konvensi panah ke atas (masuk) dan ke bawah (keluar); penulisan laju bunga efektif per periode; penandaan titik fokus $f$ dengan garis putus-putus vertikal (Broverman, 2017, §1.3). Sumber: [S2] Broverman (2017) §1.1–§1.3; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Diagram arus kas terdiri atas garis horizontal $t \in [0, T]$, tanda centang periode $0, 1, \dots, T$, panah bernilai $CF_k$ di $t_k$, dan label laju bunga $i$ di atas segmen.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gambar sumbu waktu dari kiri ($t=0$) ke kanan ($t=T$), beri label satuan di ujung kanan, tulis besar uang tanpa mencampur ribuan/jutaan, dan beri tanda segitiga/bintang pada titik fokus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Arus keluar Rp10.000.000 di $t=0$ digambar panah ke bawah; masuk Rp4.000.000 di $t=1$ dan Rp7.500.000 di $t=3$ panah ke atas; label $i=8\%$ per tahun. Latihan: Gambar diagram untuk pinjaman Rp15.000.000 di $t=0$ yang dilunasi Rp6.000.000 di $t=1$ dan sisa $X$ di $t=2{,}5$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pembuatan grafik otomatis di Excel atau Python; fokus pada representasi matematis tangan dan naskah buku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memvisualisasikan daftar arus dari Subbab 1.B; menjadi alat bantu utama untuk memeriksa hasil di Subbab 1.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggambar panah arus masuk dan arus keluar ke arah yang sama sehingga tanda aljabar pada persamaan nilai tertukar.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa kewajaran hasil awal</h3></summary>
-  <p><strong>Catatan:</strong> Melakukan sanity check nilai sekarang dan nilai masa depan terhadap batas atas dan batas bawah aritmetik.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa apakah hasil evaluasi arus kas berada di antara batas diskonto minimum dan maksimum tanpa menghitung ulang dari awal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip bahwa $PV \lt  \sum CF_k$ untuk $i\gt 0$ dan $t_k\gt 0$; taksiran titik tengah; deteksi kesalahan tanda dan salah satuan waktu (bulan vs tahun). Sumber: [S2] Broverman (2017) §1.1–§1.3; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk seluruh $CF_k \gt  0$ dan $i \gt  0$ pada $0 \le t_k \le T$: $\left(\sum CF_k\right) v^T \le PV_0 \le \sum CF_k$, dengan $v = (1+i)^{-1}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung jumlah nominal mentah $\sum CF_k$. 2) Hitung batas bawah $(\sum CF_k)(1+i)^{-T}$. 3) Pastikan hasil terhitung jatuh dalam selang tersebut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada kasus Subbab 1.A (hanya arus masuk Rp4.000.000 di $t=1$ dan Rp7.500.000 di $t=3$, total nominal Rp11.500.000, $i=8\%$), batas bawah = $11.500.000 \times 1{,}08^{-3} = Rp9.129.071$, sehingga PV masuk akal (Rp9.657.446). Latihan: Uji kewajaran klaim PV Rp13.000.000 untuk dua arus masuk Rp5.000.000 di $t=1$ dan Rp7.000.000 di $t=2$ pada $i=6\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uji kewajaran statistik atau simulasi Monte Carlo tidak dibahas pada bab pengantar ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memverifikasi angka yang dihasilkan dari diagram Subbab 1.C; menjadi kebiasaan wajib pada Subbab 1.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerima hasil kalkulator yang lebih besar dari jumlah nominal ketika seluruh arus positif dan suku bunga positif.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan nilai sederhana</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah dua arus atau jadwal sederhana menjadi kalimat kesetaraan aljabar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis bentuk persamaan nilai awal antara satu kewajiban tunggal dan dua pembayaran tidak seragam pada tingkat bunga efektif tertentu.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pengenalan simbol kesetaraan nilai $\sum \text{Sisi Kiri}(f) = \sum \text{Sisi Kanan}(f)$; penempatan variabel tak diketahui $X$ di sisi kanan. Sumber: [S2] Broverman (2017) §1.1–§1.3; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk jadwal lama $L_j$ di $s_j$ dan jadwal baru $R_k$ di $t_k$ dengan bunga efektif $i$, persamaan nilai di titik fokus $f$ adalah $\sum L_j (1+i)^{f-s_j} = \sum R_k (1+i)^{f-t_k}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan arus menjadi dua sisi setara (lama vs baru), pilih satu titik fokus $f$, geser setiap arus dengan faktor $(1+i)^{f - t}$, lalu tulis persamaan tanpa tergesa menyelesaikan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp10.000.000 di $t=0$ dilunasi oleh $X$ di $t=1$ dan Rp6.000.000 di $t=2$ pada $i=7\%$. Di $f=0$: $10.000.000 = X(1{,}07)^{-1} + 6.000.000(1{,}07)^{-2}$. Latihan: Tulis persamaan nilai di $f=2$ untuk utang Rp8.000.000 di $t=0$ yang dibayar $X$ di $t=1$ dan $X$ di $t=3$ pada $i=9\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Belum membahas penyelesaian numerik dengan metode Newton-Raphson untuk $i$ tak diketahui (dibahas Bab 8).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan konsep diagram Subbab 1.C ke perumusan penuh Persamaan Nilai di Bab 2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan arus dengan $(1+i)^{t-f}$ alih-alih $(1+i)^{f-t}$, sehingga arus masa depan justru bertambah besar saat ditarik mundur.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa konsistensi titik fokus awal</h3></summary>
-  <p><strong>Catatan:</strong> Menyadari sejak awal bahwa satu tanggal perbandingan harus dipakai untuk semua suku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mendeteksi suku yang masih berada di tanggal berbeda dalam sebuah persamaan nilai draf dan memperbaikinya ke satu titik fokus tunggal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip kesatuan tanggal evaluasi (SOA Exam FM Learning Outcome 1d); pemeriksaan eksponen $(f - t_k)$ untuk setiap suku. Sumber: [S2] Broverman (2017) §1.1–§1.3; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika titik fokus adalah $f$, arus di $t_k \lt  f$ harus dikalikan $(1+i)^{f-t_k} \gt  1$ (diakumulasi), sedangkan arus di $t_k \gt  f$ dikalikan $(1+i)^{-(t_k-f)} \lt  1$ (didiskonto).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buat daftar pasangan $(t_k, \text{eksponen})$ dari persamaan yang sudah ditulis, pastikan $t_k + \text{eksponen} = f$ selalu bernilai sama untuk seluruh suku.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada persamaan $10.000.000(1{,}07)^2 = X(1{,}07)^1 + 6.000.000(1{,}07)^0$, jumlah $t_k + \text{eksponen}$ adalah $0+2=2$, $1+1=2$, $2+0=2$ (konsisten di $f=2$). Latihan: Periksa eksponen yang salah pada $5(1{,}05)^2 = X(1{,}05)^2 + 3$ jika $X$ di $t=1$ dan $3$ di $t=2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kasus bunga sederhana yang bergantung pada pilihan titik fokus (dijelaskan singkat di Bab 3).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 1 dan langsung melandasi Bab 2 tentang perumusan formal persamaan nilai.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur suku yang sudah bernilai di $t=0$ dengan suku yang baru diakumulasi sampai $t=2$ dalam satu tanda sama dengan.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 2: Persamaan nilai</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memformalkan persamaan nilai (equation of value) sebagai prinsip kesetaraan ekonomi pada satu titik fokus di bawah bunga majemuk. Referensi utama: Kellison (2009) §2.4 dan Broverman (2017) §1.5.</p>
-
-  <details>
-  <summary><h3>A. Menyamakan dua sisi pada satu titik</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan identitas dasar kesetaraan antara dua himpunan arus kas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan persamaan nilai umum untuk sembarang fungsi akumulasi positif $a(t)$ dan menyederhanakannya pada bunga majemuk $a(t) = (1+i)^t$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Himpunan arus kewajiban dan arus pelunasan; operator akumulasi $a(f)/a(t_k)$; kesetaraan dua arus kas pada titik fokus $f$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Secara umum: $\sum_j L_j \frac{a(f)}{a(s_j)} = \sum_k R_k \frac{a(f)}{a(t_k)}$. Pada bunga majemuk konstan $i$: $a(f)/a(t) = (1+i)^{f-t}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi sisi debit/kewajiban ($L_j$) dan sisi kredit/pembayaran ($R_k$), tentukan $f$, lalu samakan nilai bawaan kedua sisi pada $f$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan $a(t)=(1+i)^t$, memindahkan seluruh arus ke $f=0$ setara dengan membagi kedua sisi oleh $(1+i)^f$. Latihan: Turunkan bentuk persamaan nilai di $f=3$ jika $a(t)=e^{0{,}06 t}$ (bunga kontinu).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Persamaan nilai dengan laju bunga variabel $\delta(t)$ per segmen hanya disentuh secara konseptual; pembahasan penuh di Buku 05.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memformalkan intuisi Bab 1.E; dipakai pada contoh numerik di Subbab 2.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan jumlah nominal mentah $\sum L_j = \sum R_k$ tanpa faktor waktu $(1+i)^{f-t}$.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus penyelesaian nilai $X$</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan nilai pembayaran yang tidak diketahui dari persamaan nilai linear dalam $X$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan persamaan nilai yang memuat kelipatan $X$ (seperti $X$ dan $2X$) pada dua tanggal berbeda.</p>
-  <h4>Poin bahasan</h4>
-  <p>Faktorisasi koefisien $X$; pembagian nilai sisi kiri oleh jumlah koefisien waktu; pembulatan uang ke rupiah terdekat (Broverman, 2017, §1.5). Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika sisi pembayaran berbentuk $\sum c_k X (1+i)^{f-t_k}$, maka $X = \dfrac{\sum L_j (1+i)^{f-s_j}}{\sum c_k (1+i)^{f-t_k}}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan $f$ yang membuat eksponen termudah. 2) Hitung nilai numerik sisi diketahui. 3) Hitung koefisien total $X$. 4) Bagi sisi diketahui oleh koefisien $X$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp5.000.000 di $t=0$ dan Rp3.000.000 di $t=2$ diganti pembayaran $X$ di $t=1$ dan $2X$ di $t=3$ pada $i=10\%$. Di $f=2$: sisi kiri = Rp9.050.000; koefisien $X$ = $1{,}1 + 2/1{,}1 = 2.918182$; diperoleh $X = Rp3.101.246$. Latihan: Hitung $X$ bila pembayaran kedua menjadi $3X$ di $t=4$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup persamaan kuadrat/kubik dalam tingkat bunga $i$ (dibahas di Bab 8).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan formulasi Subbab 2.A; diuji ulang pada Subbab 2.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan faktor $(1+i)^{f-t}$ terlalu dini hingga 2 desimal sehingga hasil $X$ meleset puluhan ribu rupiah.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil dengan substitusi balik</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan nilai $X$ yang ditemukan benar-benar menyeimbangkan kedua sisi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi solusi $X$ dengan memasukkannya kembali ke sisi pembayaran pada tanggal berbeda dari tanggal perhitungan awal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Substitusi balik pada titik fokus alternatif $f' \ne f$; toleransi selisih pembulatan rupiah; verifikasi tanda arus. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selisih verifikasi $\varepsilon = \left|\sum L_j(1+i)^{f'-s_j} - \sum R_k(1+i)^{f'-t_k}\right|$ harus mendekati $0$ (kurang dari Rp10 untuk pembulatan rupiah penuh).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil $f'=0$ bila tadinya menghitung di $f=2$, masukkan nilai $X$ terhitung, jumlahkan kedua sisi, lalu hitung selisih absolut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $X = Rp3.101.246$ pada Subbab 2.B, cek di $f'=0$: sisi kiri $= 5.000.000 + 3.000.000/1{,}1^2 = Rp7.479.339$; sisi kanan $= X/1{,}1 + 2X/1{,}1^3 = Rp7.479.339$ (selisih < Rp1). Latihan: Verifikasi jawaban latihan Subbab 2.B di $f'=0$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian simbolik teorema independensi titik fokus berada di Bab 3.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjamin akurasi contoh Subbab 2.B; dasar penarikan kesimpulan di Subbab 2.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengulang perhitungan pada titik fokus yang sama dengan cara yang sama sehingga kesalahan aljabar awal tidak terdeteksi.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan arti ekonomi hasil persamaan nilai</h3></summary>
-  <p><strong>Catatan:</strong> Menafsirkan angka $X$ ke dalam keputusan kontrak dan membandingkan total kas nominal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa total nominal pembayaran baru dapat lebih besar atau lebih kecil daripada utang awal bergantung pada waktu rata-rata pembayaran.</p>
-  <h4>Poin bahasan</h4>
-  <p>Perbandingan total nominal vs nilai waktu; makna perpanjangan tenor; biaya bunga implisit akibat penundaan. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Total nominal selisih $= \sum R_k - \sum L_j$; nilai waktu bersih $= 0$ tepat pada tingkat bunga kesepakatan $i$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan $\sum R_k$ dengan $\sum L_j$, nyatakan arah pergeseran waktu (lebih cepat atau lebih lambat), lalu simpulkan implikasi likuiditas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 2.B, total nominal utang awal Rp8.000.000, sedangkan total nominal pembayaran baru $3X = Rp9.303.738$ (lebih besar karena $2X$ dibayar lebih lambat di $t=3$). Latihan: Jelaskan mengapa jika kedua pembayaran dipercepat ke $t=0$ dan $t=1$, total nominal turun di bawah Rp8.000.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menilai risiko gagal bayar atau biaya administrasi restrukturisasi bank (dibahas konseptual di Bab 18).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup kasus Subbab 2.B–C; mengarah ke disiplin titik fokus di Subbab 2.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan jadwal baru 'merugikan' semata-mata karena total nominalnya lebih tinggi tanpa memperhitungkan nilai waktu uang.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa konsistensi titik fokus persamaan</h3></summary>
-  <p><strong>Catatan:</strong> Mengaudit persamaan nilai sebelum perhitungan dimulai untuk mencegah kesalahan struktural.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjalankan daftar periksa empat poin pada setiap persamaan nilai sebelum menekan tombol kalkulator.</p>
-  <h4>Poin bahasan</h4>
-  <p>Daftar periksa: (1) satu satuan waktu, (2) satu laju bunga per periode yang sesuai, (3) eksponen $f-t_k$ benar, (4) semua arus masuk tercatat. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika bunga nominal $j_m$ dikonversi $m$ kali setahun, gunakan $i = j_m/m$ dan ubah $t_k$ ke dalam jumlah periode konversi $n_k = m \cdot t_k$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Cocokkan satuan $i$ dan satuan $t_k$, periksa tanda eksponen tiap suku, dan pastikan arus yang tepat berada di $t=f$ memiliki faktor $1$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika $j_2 = 8\%$ (semesteran), pakai $i=4\%$ per semester dan konversi $t=1{,}5$ tahun menjadi $n=3$ semester. Latihan: Temukan ketidaksesuaian satuan pada $5(1{,}08)^6$ untuk bunga $8\%$ per tahun selama 6 bulan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konversi antar-laju bunga efektif dan nominal rinci adalah milik Buku 01–04.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengunci standar kerja Bab 2; menjadi jembatan langsung ke Bab 3 tentang pemilihan titik fokus.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai suku bunga tahunan $i=8\%$ langsung dengan pangkat jumlah bulan $t=6$.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Memilih titik fokus</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan pemilihan titik fokus di titik awal ($f=0$), titik akhir ($f=T$), atau titik tengah strategis, serta menegaskan bahwa bunga majemuk bersifat independen terhadap titik fokus (berbeda dengan bunga sederhana). Referensi: Kellison (2009) §2.4 dan Broverman (2017) §1.5.</p>
-
-  <details>
-  <summary><h3>A. Titik awal sebagai titik fokus ($f=0$)</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun seluruh perhitungan sebagai nilai sekarang (*present value*).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mereduksi sembarang jadwal arus kas ke tanggal $t=0$ dan mengenali kapan $f=0$ paling efisien.</p>
-  <h4>Poin bahasan</h4>
-  <p>Faktor diskonto $v^t = (1+i)^{-t}$; efisiensi bila banyak arus di awal atau bila membandingkan nilai sekarang kewajiban. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada $f=0$: $\sum L_j v^{s_j} = \sum R_k v^{t_k}$. Seluruh eksponen bernilai non-positif.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan tombol pangkat negatif atau faktor $v = (1+i)^{-1}$ untuk setiap arus dengan $t_k \gt  0$; arus di $t=0$ tetap tidak berubah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp2.000.000 di $t=1$ dan Rp4.000.000 di $t=3$ diganti $X$ di $t=2$ dan $X$ di $t=4$ pada $i=6\%$. Di $f=0$: diperoleh $X = Rp3.118.305$. Latihan: Tulis persamaan nilai di $f=0$ untuk mengganti arus Rp5.000.000 di $t=4$ dengan pembayaran sama besar $X$ di $t=1$ dan $t=2$ pada $i=5\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas diskonto komersial atau diskonto wesel (milik Buku 03).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2.A; dibandingkan dengan titik akhir pada Subbab 3.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memberi tanda negatif pada eksponen sehingga justru mengakumulasi arus masa depan.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Titik akhir sebagai titik fokus ($f=T$)</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun seluruh perhitungan sebagai nilai akumulasi (*accumulated value*).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membawa semua arus kas maju ke tanggal paling akhir $T$ sehingga seluruh eksponen menjadi bilangan bulat positif.</p>
-  <h4>Poin bahasan</h4>
-  <p>Faktor akumulasi $(1+i)^{T-t}$; keuntungan aritmetik tanpa pecahan negatif; kecocokan untuk target dana tabungan. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada $f=T$: $\sum L_j (1+i)^{T-s_j} = \sum R_k (1+i)^{T-t_k}$. Pembagian oleh $(1+i)^T$ mengembalikannya persis ke persamaan $f=0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi tanggal arus terakhir $T$, hitung selisih maju $T - t_k \ge 0$ untuk tiap arus, lalu kalikan setiap arus dengan $(1+i)^{T-t_k}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada soal Subbab 3.A dengan $f=4$: $2.000.000(1{,}06)^3 + 4.000.000(1{,}06)^1 = X(1{,}06)^2 + X$, menghasilkan $X = Rp3.118.305$ (identik dengan $f=0$). Latihan: Selesaikan latihan Subbab 3.A menggunakan $f=4$ dan bandingkan kemudahannya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas akumulasi dana pensiun berulang teratur (milik Buku 06–07).</p>
-  <h4>Keterkaitan</h4>
-  <p>Berpasangan langsung dengan Subbab 3.A; menjadi dasar bukti independensi di Subbab 3.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan $T$ sebagai eksponen untuk semua arus alih-alih selisih $T - t_k$.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kasus independensi titik fokus</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan secara aljabar dan numerik bahwa bunga majemuk kebal terhadap pilihan $f$, sedangkan bunga sederhana tidak.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menunjukkan bahwa dua titik fokus berbeda selalu menghasilkan $X$ sama pada bunga majemuk, dan menjelaskan mengapa hal itu gagal pada bunga sederhana.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sifat semi-grup bunga majemuk $a(t+s)=a(t)a(s)$; kegagalan sifat ini pada $a(t)=1+it$ (Kellison, 2009, §2.4). Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada bunga majemuk, mengalikan persamaan $f=0$ dengan $(1+i)^f$ menghasilkan persamaan di titik fokus $f$ secara identik. Pada bunga sederhana, $\frac{1+if}{1+it} \ne 1 + i(f-t)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $X$ pada $f=0$ dan $f=T$ di bawah bunga majemuk (harus identik), lalu ulangi pada bunga sederhana untuk mengamati perbedaan hasilnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp1.000.000 di $t=0$ dibayar $X$ di $t=1$ pada bunga sederhana $10\%$: di $f=0$ memberi $X = 1.000.000(1{,}1) = 1.100.000$, tetapi di $f=2$ memberi $1.000.000(1{,}2) = X(1{,}1) \implies X = 1.090.909$. Latihan: Tunjukkan bahwa untuk bunga majemuk $10\%$, kedua titik fokus sama-sama memberi $X = 1.100.000$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penetapan tanggal fokus hukum pada kontrak pinjaman bank tertentu.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan hasil Subbab 3.A dan 3.B; diteruskan ke pemeriksaan praktis di Subbab 3.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa aturan bebas memilih titik fokus juga berlaku untuk semua soal bunga sederhana.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa efisiensi titik fokus pilihan</h3></summary>
-  <p><strong>Catatan:</strong> Memilih tanggal fokus yang meminimalkan jumlah perhitungan dan meniadakan variabel berpangkat.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih titik fokus yang menempatkan variabel $X$ tepat pada tanggal $t_X$ sehingga koefisien $X$ bernilai $1$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Strategi menempatkan $f$ di tanggal pembayaran tunggal $X$; perbandingan jumlah perkalian antara $f=0$, $f=T$, dan $f=t_X$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika hanya ada satu pembayaran tak diketahui $X$ di $t=t_X$, pilih $f = t_X$ sehingga $X = \sum L_j (1+i)^{t_X - s_j} - \sum_{k\ne X} R_k (1+i)^{t_X - t_k}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung berapa suku non-nol pada tiap kandidat $f$, lalu pilih $f$ yang paling banyak memunculkan eksponen $0$ atau bilangan bulat kecil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila ada pembayaran Rp2.000.000 di $t=1$, $X$ di $t=3$, dan Rp5.000.000 di $t=5$, memilih $f=3$ langsung mengisolasi $X$ tanpa pembagian. Latihan: Tentukan titik fokus paling praktis untuk utang di $t=0$ dan $t=2$ dengan pelunasan tunggal $X$ di $t=5$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Optimasi algoritmik komputer untuk ribuan arus kas berada di luar cakupan bab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan sifat independensi Subbab 3.C untuk mempercepat pengerjaan; dirangkum pada Subbab 3.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih $f=0$ secara mekanis padahal memilih $f=t_X$ menghemat satu langkah pembagian faktor diskonto.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil dan dokumentasi pemilihan $f$</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan jawaban akhir yang transparan dengan menyatakan $f$ secara eksplisit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menuliskan format jawaban standar yang mencantumkan konvensi bunga, titik fokus terpilih, serta persamaan awal sebelum substitusi angka.</p>
-  <h4>Poin bahasan</h4>
-  <p>Format dokumentasi empat baris: asumsi bunga, tanggal fokus $f$, bentuk simbolik persamaan nilai, dan verifikasi ringkas. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penulisan baku: 'Menggunakan bunga majemuk efektif $i$ per periode dengan titik fokus $f = t^*$, persamaan nilai adalah $\dots$'.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Catat laju bunga beserta periode konversinya, nyatakan $f$, tuliskan persamaan, baru tampilkan langkah numerik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Catatan lengkap 'Bunga efektif $i=6\%$ per tahun; titik fokus $f=4$; $2(1{,}06)^3+4(1{,}06)=X(1{,}06)^2+X$'. Latihan: Rapikan pengerjaan tanpa keterangan menjadi catatan empat baris berstandar aktuaria.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas format tabel laporan keuangan formal IFRS/PSAK.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 3; mempersiapkan disiplin kerja pada arus kas multi-titik di Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menuliskan deretan angka tanpa menyebutkan di tanggal mana persamaan tersebut disetarakan.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 4: Arus kas pada beberapa titik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperluas persamaan nilai ke jadwal dengan tiga atau lebih arus kas pada waktu dan besaran yang seluruhnya berbeda, menggunakan pengelompokan dan pencacahan bertahap.</p>
-
-  <details>
-  <summary><h3>A. Tiga arus berbeda dalam satu jadwal</h3></summary>
-  <p><strong>Catatan:</strong> Menilai total nilai sekarang dari tiga arus berbeda tanpa kesalahan urutan waktu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung $PV_0$ dan $FV_T$ dari tiga arus kas tak seragam secara terstruktur.</p>
-  <h4>Poin bahasan</h4>
-  <p>Struktur $PV_0 = CF_1 v^{t_1} + CF_2 v^{t_2} + CF_3 v^{t_3}$; hubungan $FV_T = PV_0 (1+i)^T$. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (General Cash Flows).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk tiga arus $(t_1, CF_1), (t_2, CF_2), (t_3, CF_3)$: $PV_0 = \sum_{k=1}^{3} CF_k (1+i)^{-t_k}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung faktor diskonto $v^{t_k}$ masing-masing dengan presisi minimal 6 desimal. 2) Kalikan dengan $CF_k$. 3) Jumlahkan seluruh hasil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $i=5\%$, arus Rp1.200.000 ($t=1$), Rp2.500.000 ($t=2$), dan Rp3.800.000 ($t=4$) memiliki $PV_0 = Rp6.536.700$. Latihan: Hitung $FV_4 = PV_0(1{,}05)^4$ lalu cocokkan dengan akumulasi langsung masing-masing arus ke $t=4$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup penggunaan fungsi `NPV` spreadsheet untuk deret panjang (dibahas sebagai tabel di Bab 10).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas Bab 1–3 ke tiga titik waktu; diterapkan pada contoh kasus Subbab 4.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan ketiga arus lalu mendiskontokannya dengan rata-rata waktu tanpa pembobotan nominal.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus penjadwalan ulang tiga kewajiban</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan tiga utang berbeda menjadi satu atau dua pembayaran pengganti.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyederhanakan tiga kewajiban yang jatuh tempo berbeda menjadi satu kewajiban tunggal setara pada tanggal pilihan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip konsolidasi utang; pemisahan arus awal ke satu nilai akumulasi bersama; pengaruh perubahan tanggal bayar tunggal. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (General Cash Flows).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nilai pelunasan tunggal $X$ di $t=f$ memenuhi $X = CF_1(1+i)^{f-t_1} + CF_2(1+i)^{f-t_2} + CF_3(1+i)^{f-t_3}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih $f$ sama dengan tanggal pembayaran tunggal, geser ketiga utang ke $f$, lalu jumlahkan seluruhnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tiga tagihan Rp2.000.000 ($t=0{,}5$), Rp3.000.000 ($t=1$), dan Rp4.000.000 ($t=2$) digabung menjadi satu pembayaran $X$ di $t=1{,}5$ pada $i=8\%$. Eksponennya $+1$, $+0{,}5$, dan $-0{,}5$. Latihan: Hitung nilai numerik $X$ pada contoh tersebut dan bandingkan dengan total nominal Rp9.000.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Biaya penalti pelunasan dipercepat atau denda keterlambatan tidak dimasukkan di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Subbab 4.A ke kasus nyata; diperiksa pada Subbab 4.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membawa ketiga arus ke $t=0$ lalu lupa memajukannya ke tanggal pembayaran tunggal $t=1{,}5$.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil tiga arus dengan dua jalur hitung</h3></summary>
-  <p><strong>Catatan:</strong> Mendeteksi kekeliruan aritmetik pada jadwal multi-titik lewat metode rekursif bertahap (*roll-forward*).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi $PV_0$ dan $FV_T$ menggunakan metode bergulir saldo dari satu titik arus ke titik berikutnya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Metode bergulir $B_{t_k} = B_{t_{k-1}}(1+i)^{t_k - t_{k-1}} + CF_k$ sebagai pembanding independen terhadap penjumlahan tertutup. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (General Cash Flows).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada metode *roll-forward*, saldo akhir $B_T$ harus sama persis dengan $PV_0(1+i)^T$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mulai dari $B_0 = 0$, tambahkan $CF_1$ di $t_1$, gulir ke $t_2$ dengan $(1+i)^{t_2-t_1}$, tambahkan $CF_2$, ulangi hingga $T$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 4.A ($i=5\%$): $B_1 = 1.200.000$; $B_2 = B_1(1{,}05) + 2.500.000 = 3.760.000$; $B_4 = B_2(1{,}05)^2 + 3.800.000 = Rp7.945.400$. Cek $PV_0(1{,}05)^4 = Rp7.945.400$. Latihan: Lakukan *roll-forward* untuk kasus Subbab 4.B.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Belum membahas tabel amortisasi rinci pokok vs bunga (milik Buku 10).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyediakan uji silang untuk Subbab 4.B; diringkas menjadi simpulan di Subbab 4.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan saldo pada $t_2$ hanya dengan $(1+i)^1$ saat melompat ke $t_4$ (lupa selisih waktu $4-2=2$).</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan profil arus multi-titik</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan dampak waktu arus terbesar terhadap total nilai sekarang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali arus dominan (*dominant cash flow*) dalam jadwal tiga atau empat titik dan memprediksi arah perubahan PV bila arus tersebut bergeser.</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep bobot nilai sekarang $w_k = PV_k / PV_0$; sensitivitas kualitatif terhadap pergeseran waktu arus terbesar. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (General Cash Flows).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $CF_k \gt  0$, bobot tiap arus $w_k = \frac{CF_k v^{t_k}}{\sum CF_j v^{t_j}}$ memenuhi $\sum w_k = 1$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $PV_k$ tiap arus, bagi oleh $PV_0$ untuk memperoleh persentase kontribusi, lalu identifikasi arus terbesar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 4.A, kontribusi $t=4$ (Rp3.126.269) menyumbang lebih dari 48% total PV (Rp6.536.700), sehingga paling menentukan. Latihan: Hitung bobot $w_1, w_2, w_3$ dan pastikan jumlahnya 100%.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pengukuran durasi Macaulay formal dibahas di Buku 16 dan Buku 24; di sini hanya bobot dasar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Meringkas makna angka Subbab 4.A–C; diterapkan ke latihan Subbab 4.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira arus terbesar secara nominal pasti tetap menjadi kontributor terbesar setelah didiskonto pada tenor sangat panjang.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan nilai multi-arus</h3></summary>
-  <p><strong>Catatan:</strong> Melatih ketepatan translasi soal dengan 4–5 titik waktu ke bentuk persamaan nilai.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis persamaan nilai lengkap untuk jadwal dua sisi yang masing-masing memuat minimal dua arus berbeda.</p>
-  <h4>Poin bahasan</h4>
-  <p>Latihan bertingkat tanpa celah: sisi kiri 2–3 arus, sisi kanan 2 arus dengan satu variabel $X$ atau rasio $X$ dan $1{,}5X$. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (General Cash Flows).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Persamaan umum: $\sum_{j=1}^{p} L_j (1+i)^{f-s_j} = \sum_{k=1}^{q} R_k (1+i)^{f-t_k}$ dengan $p + q \ge 4$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai semua titik waktu unik, pisahkan kiri dan kanan, pilih $f$ paling bersih, lalu tulis persamaan dan selesaikan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp3.000.000 ($t=0$) dan Rp5.000.000 ($t=2$) dilunasi dengan $X$ ($t=1$), $1{,}5X$ ($t=3$), dan Rp2.000.000 ($t=4$) pada $i=7\%$. Di $f=3$, arus Rp2.000.000 didiskonto 1 periode. Latihan: Tulis dan selesaikan persamaan nilai tersebut.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup kasus arus tak terhingga (perpetuitas di Buku 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan keterampilan Subbab 4.A–D; dicek ulang titik fokusnya di Subbab 4.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memisahkan pembayaran konstan Rp2.000.000 ke sisi kiri saat mengisolasi koefisien $X$.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik fokus pada jadwal multi-arus</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah salah eksponen ketika jumlah titik waktu mencapai empat atau lebih.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengaudit persamaan nilai multi-arus menggunakan tabel kecil $(t_k, f-t_k)$ sebelum menghitung.</p>
-  <h4>Poin bahasan</h4>
-  <p>Audit cepat selisih waktu bertanda; pengecekan simetri tanda untuk arus sebelum dan sesudah $f$. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (General Cash Flows).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika $t_k \lt  f$ maka $f-t_k \gt  0$; jika $t_k = f$ maka $f-t_k = 0$; jika $t_k \gt  f$ maka $f-t_k \lt  0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buat tiga kolom: Arus, Tanggal $t_k$, dan Eksponen $f - t_k$. Pastikan seluruh baris mematuhi aturan tanda di atas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $f=3$ pada Subbab 4.E: $(0, +3)$, $(2, +1)$, $(1, +2)$, $(3, 0)$, $(4, -1)$. Latihan: Buat tabel audit yang sama bila dipilih $f=1$ dan pastikan tidak ada tanda yang terbalik.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penggunaan makro spreadsheet untuk audit otomatis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 4; siap melangkah ke arus campuran positif–negatif di Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap arus di $t=4$ masih memiliki eksponen positif hanya karena angkanya lebih besar daripada $f=3$.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Nilai sekarang arus campuran</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menangani jadwal yang sekaligus berisi arus kas masuk (positif) dan arus kas keluar (negatif) pada titik waktu berbeda, dengan tetap membedakannya dari analisis NPV/IRR proyek modal di Buku 19.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus arus campuran bertanda</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung nilai sekarang bersih dari deretan arus masuk dan keluar yang bergantian tanda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjaga konsistensi tanda positif–negatif pada setiap suku arus kas saat menghitung nilai sekarang di $t=0$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi arus bertanda $CF_k \in \mathbb{R}$; efek pemotongan nilai akibat arus keluar di tengah jadwal (Broverman, 2017, §1.5). Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$PV_0 = \sum_{k=1}^{m} CF_k (1+i)^{-t_k}$, dengan $CF_k \gt  0$ untuk arus masuk dan $CF_k \lt  0$ untuk arus keluar.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Beri tanda $+$ untuk masuk dan $-$ untuk keluar. 2) Diskonto setiap suku sesuai $t_k$. 3) Jumlahkan secara aljabar tanpa mengubah tanda.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $i=12\%$, arus +Rp3.000.000 ($t=1$), -Rp1.000.000 ($t=2$), +Rp5.000.000 ($t=3$), dan +Rp2.000.000 ($t=4$) memberi $PV_0 = Rp6.711.315$. Latihan: Hitung perubahan $PV_0$ bila arus keluar di $t=2$ membesar menjadi -Rp2.500.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kriteria keputusan kelayakan investasi NPV/IRR/PI/Payback (milik Buku 19).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas Bab 4 dari arus searah ke arus campuran; diperiksa di Subbab 5.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan nilai absolut semua arus sehingga arus keluar di $t=2$ justru memperbesar nilai sekarang.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil arus campuran secara terpisah</h3></summary>
-  <p><strong>Catatan:</strong> Memisahkan perhitungan $PV(\text{masuk})$ dan $PV(\text{keluar})$ untuk menghindari galat tanda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memvalidasi $PV_0$ arus campuran menggunakan identitas $PV_0 = PV_{\text{masuk}} - PV_{\text{keluar}}$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Dekomposisi dua pos positif; pemeriksaan bahwa selisih harus sama dengan hasil aljabar langsung. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$PV_{\text{masuk}} = \sum_{CF_k \gt  0} CF_k v^{t_k}$ dan $PV_{\text{keluar}} = \sum_{CF_k \lt  0} |CF_k| v^{t_k}$, sehingga $PV_0 = PV_{\text{masuk}} - PV_{\text{keluar}}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlahkan seluruh PV arus positif, jumlahkan magnitudo seluruh PV arus negatif, lalu kurangkan keduanya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 5.A, $PV_{\text{masuk}} = Rp7.508.509$ dan $PV_{\text{keluar}} = Rp797.194$; selisihnya Rp6.711.315 (cocok). Latihan: Terapkan pemisahan ini untuk soal dengan dua arus keluar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perlakuan pajak atas arus kas negatif (di luar cakupan matematika keuangan dasar).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji Subbab 5.A; memberi landasan interpretasi di Subbab 5.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengurangkan $PV_{\text{keluar}}$ dari arus masuk nominal sebelum mendiskonto.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan makna PV positif, nol, dan negatif</h3></summary>
-  <p><strong>Catatan:</strong> Menafsirkan arti matematis tanda $PV_0$ terhadap tingkat bunga acuan $i$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan bahwa $PV_0 \gt  0$ berarti nilai arus masuk melebihi nilai arus keluar pada tingkat bunga $i$, tanpa melebih-lebihkan menjadi teori investasi korporat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Interpretasi ekonomi $PV_0 \gt  0$, $PV_0 = 0$ (titik impas nilai waktu), dan $PV_0 \lt  0$ pada tingkat bunga patokan $i$. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada $f=0$, kesetaraan dua sisi tercapai tepat ketika $PV_{\text{masuk}} - PV_{\text{keluar}} = 0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Amati tanda $PV_0$: jika positif, arus masuk lebih besar pada $i$ tersebut; jika negatif, arus keluar mendominasi pada $i$ tersebut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 5.A, $PV_0 = Rp6.711.315 \gt  0$ pada $i=12\%$, sehingga jadwal masuk melebihi biaya di $t=2$ setelah memperhitungkan bunga $12\%$. Latihan: Tentukan berapa tambahan arus keluar di $t=0$ agar $PV_0$ tepat menjadi $0$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas risiko pasar, WACC, atau beta CAPM untuk menentukan laju diskonto $i$.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan pemeriksaan Subbab 5.B; ditutup lewat dokumentasi pada Subbab 5.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menafsirkan $PV_0 = 0$ sebagai 'tidak ada uang yang bergerak' alih-alih 'arus masuk dan keluar seimbang secara nilai waktu'.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil arus campuran secara rapi</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun ringkasan tiga baris: PV masuk, PV keluar, dan PV bersih.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mendokumentasikan evaluasi arus campuran dalam format yang mudah diperiksa pihak lain.</p>
-  <h4>Poin bahasan</h4>
-  <p>Struktur ringkasan standar: tanggal asal, laju bunga efektif, PV masuk, PV keluar, PV bersih, dan persentase cakupan. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio nilai masuk terhadap keluar $= PV_{\text{masuk}} / PV_{\text{keluar}}$ (hanya didefinisikan bila $PV_{\text{keluar}} \gt  0$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tuliskan ketiga angka sejajar dengan pemisah ribuan konsisten dan beri tanda kurung atau minus yang tegas pada arus keluar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Tanggal fokus $t=0$, $i=12\%$: PV masuk Rp7.508.133, PV keluar (Rp797.194), PV bersih Rp6.710.939.' Latihan: Tulis format ringkasan serupa untuk latihan Subbab 5.A.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pembuatan laporan arus kas akuntansi (PSAK 2).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan keterbacaan tabel arus kas di Bab 10; ditutup pemeriksaan fokus di Subbab 5.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyajikan hanya angka bersih akhir tanpa mencatat komponen masuk dan keluarnya.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa titik fokus arus campuran</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan pergeseran titik fokus tidak mengubah tanda PV bersih selama $i \gt  -1$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan bahwa $FV_T = PV_0(1+i)^T$ selalu mempertahankan tanda yang sama dengan $PV_0$ untuk semua $T$ dan $i \gt  -1$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Invarian tanda di bawah pengalian faktor positif $(1+i)^f \gt  0$. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena $(1+i)^f \gt  0$ untuk $i \gt  -1$, maka $\operatorname{sgn}(PV_f) = \operatorname{sgn}(PV_0)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $PV_f$ pada salah satu $f \gt  0$, lalu pastikan tandanya identik dengan $PV_0$ dan rasio $PV_f / PV_0 = (1+i)^f$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 5.A, membawa Rp6.711.315 maju ke $t=4$ pada $12\%$ memberi Rp10.560.384 (tetap positif). Latihan: Verifikasi langsung dengan mengakumulasi keempat arus ke $t=4$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kemungkinan beberapa perubahan tanda yang menghasilkan akar ganda IRR (dibahas singkat Bab 8 dan penuh di Buku 19).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 5; menjadi dasar penyederhanaan saldo bersih pada Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa arus negatif di akhir periode dapat mengubah tanda nilai sekarang saat hanya tanggal fokus yang dipindahkan.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 6: Arus masuk dan arus keluar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengajarkan penyederhanaan arus kas yang bertumpuk pada tanggal yang sama menjadi saldo bersih ($CF_t^{\text{net}}$) sebelum menyusun persamaan nilai.</p>
-
-  <details>
-  <summary><h3>A. Saldo bersih tiap titik waktu</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan beberapa arus yang jatuh pada tanggal sama agar persamaan lebih ringkas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mereduksi transaksi harian/bulanan di tanggal $t$ yang sama menjadi satu arus kas bersih tunggal $CF_t^{\text{net}}$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi $CF_t^{\text{net}} = \text{Masuk}_t - \text{Keluar}_t$; efisiensi jumlah suku persamaan nilai. Sumber: [S2] Broverman (2017) §1.3 &amp; §1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$CF_t^{\text{net}} = \sum_{a \in \text{masuk di } t} a - \sum_{b \in \text{keluar di } t} b$. Arus dengan $CF_t^{\text{net}} = 0$ dapat dihilangkan dari persamaan nilai.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kelompokkan semua arus menurut $t$, jumlahkan yang masuk, kurangkan yang keluar, lalu pakai $CF_t^{\text{net}}$ untuk perhitungan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika di $t=0$ masuk Rp1.500.000 dan keluar Rp4.000.000, maka $CF_0^{\text{net}} = -\text{Rp}2.500.000$. Di $t=1..3$ berturut-turut +Rp2.000.000, +Rp2.000.000, +Rp3.000.000. Pada $i=9\%$, $PV_0 = Rp3.334.773$. Latihan: Hitung $CF_t^{\text{net}}$ jika di $t=2$ terdapat tambahan keluar Rp2.000.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak boleh menyatukan arus dari tanggal berbeda meskipun berada pada bulan yang sama bila konvensi bunga harian berlaku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperhalus Bab 5 dengan menyederhanakan suku bertumpuk; diterapkan pada Subbab 6.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggabungkan arus dari $t=1$ dan $t=2$ menjadi satu saldo bersih padahal ada bunga yang berjalan di antara kedua titik itu.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus dua arus berlawanan di tanggal sama</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan efisiensi hitung memakai arus kotor versus arus bersih.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan bahwa mendiskonto saldo bersih $CF_t^{\text{net}}$ memberi hasil identik dengan mendiskonto tiap arus kotor secara terpisah.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sifat distributif perkalian atas penjumlahan $(A_t - B_t) v^t = A_t v^t - B_t v^t$. Sumber: [S2] Broverman (2017) §1.3 &amp; §1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$(A_t - B_t)(1+i)^{f-t} = A_t(1+i)^{f-t} - B_t(1+i)^{f-t}$ untuk sembarang $f, t, i$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung menggunakan arus kotor, lalu hitung ulang menggunakan saldo bersih, dan bandingkan hasilnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $t=3$, masuk Rp4.500.000 dan keluar Rp1.500.000 memberi bersih Rp3.000.000. Pada $i=9\%$: $3.000.000/1{,}09^3 = 4.500.000/1{,}09^3 - 1.500.000/1{,}09^3$. Latihan: Tunjukkan kesamaan ini untuk $f=2$ pada jadwal Subbab 6.A.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Catatan hukum: untuk tujuan audit pajak/kontrak, rincian kotor tetap disimpan dalam lampiran.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan prinsip Subbab 6.A; diverifikasi pada Subbab 6.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghapus transaksi yang saling meniadakan dari catatan riwayat tanpa mencatatnya pada tabel dasar.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil saldo bersih terhadap total bruto</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan identitas rekonsiliasi jumlah bruto untuk menangkap kesalahan entri.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi bahwa jumlah seluruh $CF_t^{\text{net}}$ sama persis dengan total seluruh arus masuk dikurangi total seluruh arus keluar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Identitas rekonsiliasi $\sum CF_t^{\text{net}} = \sum \text{Masuk} - \sum \text{Keluar}$. Sumber: [S2] Broverman (2017) §1.3 &amp; §1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kontrol silang: $\Delta_{\text{cek}} = \sum CF_t^{\text{net}} - (\sum A_t - \sum B_t) = 0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlahkan kolom Masuk, kolom Keluar, dan kolom Bersih; pastikan selisih dua kolom pertama tepat sama dengan kolom ketiga.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada jadwal Subbab 6.A, total masuk = $1{,}5+3{,}2+2{,}8+4{,}5 = 12{,}0$ juta; total keluar = $4{,}0+1{,}2+0{,}8+1{,}5 = 7{,}5$ juta; selisih = $4{,}5$ juta = $(-2{,}5+2{,}0+2{,}0+3{,}0)$ juta. Latihan: Cari satu kesalahan entri bila jumlah kolom Bersih tercatat $4{,}2$ juta.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rekonsiliasi bank operasional dengan cek beredar tidak termasuk bahasan buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memastikan akurasi Subbab 6.A–B; diteruskan ke simpulan di Subbab 6.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung membuang baris yang bernilai nol sebelum melakukan cek total bruto.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan posisi kas per titik waktu</h3></summary>
-  <p><strong>Catatan:</strong> Membaca kapan posisi bersih berubah tanda dari defisit ke surplus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menandai titik waktu terjadinya arus kas bersih negatif dan menyimpulkan kebutuhan likuiditas sementara di titik tersebut.</p>
-  <h4>Poin bahasan</h4>
-  <p>Identifikasi defisit sementara ($CF_t^{\text{net}} \lt  0$) dan surplus ($CF_t^{\text{net}} \gt  0$) sepanjang garis waktu. Sumber: [S2] Broverman (2017) §1.3 &amp; §1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Titik defisit adalah himpunan $D = \{t_k : CF_{t_k}^{\text{net}} \lt  0\}$; nilai $PV_{\text{defisit}} = \sum_{t \in D} |CF_t^{\text{net}}| v^t$ mengukur dana cadangan hari ini.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daftar semua $t$ dengan $CF_t^{\text{net}} \lt  0$ dan hitung berapa dana awal di $t=0$ untuk menutupnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 6.A, defisit hanya terjadi di $t=0$ sebesar Rp2.500.000; pada $t=1..3$ selalu surplus. Latihan: Bila di $t=2$ terdapat defisit tambahan Rp1.000.000, hitung dana cadangan tambahan yang diperlukan di $t=0$ pada $i=9\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pembiayaan modal kerja jangka pendek atau fasilitas cerukan bank.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberi konteks praktis pada angka bersih Subbab 6.C; didokumentasikan pada Subbab 6.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap total nominal surplus menjamin likuiditas di setiap tanggal tanpa melihat kapan defisit muncul.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil dalam format tiga kolom</h3></summary>
-  <p><strong>Catatan:</strong> Membakukan penyajian arus masuk, arus keluar, dan arus bersih sebelum masuk ke Bab 7.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis ringkasan jadwal arus dengan kolom `t`, `Arus Masuk`, `Arus Keluar`, dan `Saldo Bersih`.</p>
-  <h4>Poin bahasan</h4>
-  <p>Persiapan menuju tabel arus kas lengkap di Bab 10; disiplin pemisahan catatan bruto dan nilai bersih. Sumber: [S2] Broverman (2017) §1.3 &amp; §1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap baris memenuhi `Saldo Bersih = Arus Masuk - Arus Keluar`.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Susun baris urut waktu naik dari $t=0$ sampai $t=T$, isi nol bila salah satu sisi kosong, lalu tambahkan baris total di bawah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Baris $t=0$: Masuk Rp1.500.000, Keluar Rp4.000.000, Bersih -Rp2.500.000. Latihan: Lengkapi keempat baris jadwal Subbab 6.A beserta baris total rekonsiliasi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup visualisasi grafik batang bertumpuk atau format PDF akuntansi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 6; menjadi bekal langsung bagi penyederhanaan waktu ekivalen tunggal di Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis angka negatif di kolom Arus Keluar sehingga rumus `Masuk - Keluar` malah menjadi penjumlahan.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Waktu ekivalen tunggal</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas waktu ekivalen tunggal (equated time atau average due date), baik rumus eksak dengan logaritma maupun aproksimasi rata-rata tertimbang, sesuai Kellison (2009) §2.5.</p>
-
-  <details>
-  <summary><h3>A. Satu waktu setara untuk banyak arus</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan satu tanggal $t^*$ saat jumlah nominal seluruh pembayaran setara dengan nilai jadwal aslinya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menurunkan persamaan waktu ekivalen eksak dan membandingkannya dengan pendekatan rata-rata tertimbang (*method of equated time*).</p>
-  <h4>Poin bahasan</h4>
-  <p>Persamaan $\left(\sum CF_k\right) v^{t^*} = \sum CF_k v^{t_k}$; aproksimasi linier $\bar{t} = \frac{\sum t_k CF_k}{\sum CF_k}$; ketaksamaan $t^* \lt  \bar{t}$ (Kellison, 2009, §2.5). Sumber: [S1] Kellison (2009) §2.5 (Method of Equated Time).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$t^* = \dfrac{\ln\left(\sum CF_k / PV_0\right)}{\ln(1+i)}$, sedangkan $\bar{t} = \dfrac{\sum t_k CF_k}{\sum CF_k}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung $\sum CF_k$ dan $PV_0$ pada laju $i$. 2) Hitung $t^*$ dengan logaritma. 3) Hitung $\bar{t}$ sebagai pembanding cepat dan verifikasi $t^* \lt  \bar{t}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tiga pembayaran Rp2.000.000 ($t=1$), Rp3.000.000 ($t=3$), Rp5.000.000 ($t=5$) pada $i=8\%$ memiliki total nominal Rp10.000.000 dan $PV_0 = Rp7.636.265$. Diperoleh $t^* = 3.5041$ tahun, sedangkan $\bar{t} = 3.6000$ tahun. Latihan: Buktikan selisih $\bar{t} - t^*$ membesar bila $i$ dinaikkan ke $15\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas durasi Macaulay obligasi sebagai ukuran kepekaan harga (milik Buku 16 dan 24).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggunakan penyederhanaan Bab 6; diterapkan ke kasus pelunasan gabungan di Subbab 7.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan rata-rata tertimbang $\bar{t}$ sebagai nilai eksak tanpa menyadari bahwa $\bar{t}$ selalu terlalu tinggi dibanding $t^*$.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus penentuan tanggal bayar tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung tanggal jatuh tempo gabungan dari beberapa faktur atau utang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan $t^*$ untuk menemukan satu tanggal pelunasan seluruh utang senilai total nominalnya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Konversi $t^*$ desimal ke bulan dan hari (misal $3{,}47$ tahun $\approx 3$ tahun 5 bulan 19 hari); dampak pembulatan ke hari kalender terdekat. Sumber: [S1] Kellison (2009) §2.5 (Method of Equated Time).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tanggal kalender ekivalen $= \text{tanggal}_0 + \lfloor 365 \cdot t^* \rceil$ hari (konvensi 365 hari/tahun).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $t^*$ eksak, ubah pecahan tahun ke hari dengan mengalikan $365$, lalu tambahkan ke tanggal acuan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari Subbab 7.A, $t^* = 3.5041$ tahun setara dengan $\approx 3$ tahun 184 hari setelah $t=0$. Latihan: Hitung tanggal pelunasan tunggal jika dua faktur Rp4.000.000 (6 bulan) dan Rp6.000.000 (18 bulan) digabung pada $i=10\%$ efektif tahunan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hari libur perbankan dan aturan *modified following* tidak diperhitungkan di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan rumus Subbab 7.A; diperiksa kembali pada Subbab 7.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan sisa desimal tahun dengan $12$ lalu memperlakukannya sebagai hari alih-alih bulan.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil waktu ekivalen</h3></summary>
-  <p><strong>Catatan:</strong> Menguji $t^*$ ke dalam persamaan nilai asli untuk memastikan kesetaraan tercapai.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menguji $t^*$ dan $\bar{t}$ dengan memasukkan keduanya kembali ke sisi kanan persamaan nilai.</p>
-  <h4>Poin bahasan</h4>
-  <p>Verifikasi galat nominal pada $t^*$ vs galat yang muncul bila memakai $\bar{t}$ sebagai pengganti. Sumber: [S1] Kellison (2009) §2.5 (Method of Equated Time).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bila $t^*$ tepat, maka $\left(\sum CF_k\right)(1+i)^{-t^*} - PV_0 = 0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan $t^*$ ke faktor $(1+i)^{-t^*}$, kalikan dengan $\sum CF_k$, lalu bandingkan dengan $PV_0$ dan lakukan hal sama untuk $\bar{t}$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan $t^*=3.5041$ pada Subbab 7.A, $10.000.000(1{,}08)^{-t^*} = Rp7.636.265$ (tepat sama dengan $PV_0$). Jika memakai $\bar{t}=3.6000$, hasilnya hanya Rp7.580.092 (terlalu kecil!). Latihan: Hitung selisih rupiah antara kedua nilai tersebut.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas koreksi orde dua dengan variansi waktu pada deret Taylor.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memvalidasi Subbab 7.B; diringkas sebagai kaidah di Subbab 7.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan uji substitusi karena menganggap rumus $\bar{t}$ sudah cukup dekat untuk semua nilai bunga.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan hubungan $t^*$ dan rata-rata tertimbang</h3></summary>
-  <p><strong>Catatan:</strong> Memahami secara konseptual mengapa $t^*$ selalu lebih kecil dari $\bar{t}$ untuk $i \gt  0$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan intuisi matematis ketaksamaan Jensen pada fungsi eksponensial $v^t = e^{-\delta t}$ yang cembung.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kecembungan fungsi $f(t) = v^t$; implikasi $E[v^T] \gt  v^{E[T]}$ untuk arus tak serentak (Kellison, 2009, §2.5). Sumber: [S1] Kellison (2009) §2.5 (Method of Equated Time).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $CF_k \gt  0$ tidak seluruhnya di titik waktu sama dan $i \gt  0$: $t_{\min} \lt  t^* \lt  \bar{t} \lt  t_{\max}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi sifat cembung $f''(t) = (\ln v)^2 v^t \gt  0$, lalu terapkan ketaksamaan Jensen dengan bobot $w_k = CF_k / \sum CF_j$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk $t=0$ dan $t=2$ sama besar pada $i=10\%$, $\bar{t}=1$, namun $(1 + 1{,}1^{-2})/2 = 0{,}91322 \gt  1{,}1^{-1} = 0{,}90909$, sehingga $t^* = 0{,}9546 \lt  1$. Latihan: Jelaskan apa yang terjadi pada $t^*$ saat $i \to 0^+$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian formal analisis real tentang ketaksamaan Jensen tidak diuraikan panjang (lihat Buku Kalkulus).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyimpulkan Subbab 7.A–C; diterapkan ke latihan Subbab 7.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan bahwa $t^*$ dan $\bar{t}$ hanya berbeda karena kesalahan pembulatan kalkulator.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan waktu tak diketahui</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan variasi soal waktu ekivalen ketika arus tunggalnya bukan sebesar $\sum CF_k$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan persamaan $\sum CF_k v^{t_k} = S v^{t^*}$ untuk sembarang nilai target $S \gt  0$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Generalisasi $t^* = \frac{\ln(S / PV_0)}{\ln(1+i)}$; pemeriksaan syarat kelayakan $t^* \ge 0$ bila $S \ge PV_0$. Sumber: [S1] Kellison (2009) §2.5 (Method of Equated Time).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Solusi waktu positif ada jika dan hanya jika $S \gt  PV_0$ (untuk $i \gt  0$).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $PV_0$ sisi kiri, bentuk rasio $S / PV_0$, ambil logaritma natural kedua sisi, lalu bagi oleh $\ln(1+i)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika jadwal Subbab 7.A ($PV_0 = Rp7.636.265$) ingin dilunasi dengan satu pembayaran $S = $ Rp11.000.000 pada $i=8\%$, maka $t^* = \ln(11.000.000/7636264.56)/\ln(1{,}08) = 4.7425$ tahun. Latihan: Tentukan apakah $S = $ Rp7.000.000 memiliki solusi $t^* \ge 0$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kasus bunga majemuk dengan lompatan suku bunga di tengah periode.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melatih fleksibilitas rumus Subbab 7.A; diverifikasi di Subbab 7.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengambil logaritma dari nilai negatif atau lupa mensyaratkan $S \ge PV_0$.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik fokus pada waktu tak diketahui</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan pemilihan titik fokus tidak mempersulit isolasi variabel $t^*$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali bahwa $f=0$ selalu menjadi pilihan terbaik ketika mencari waktu tak diketahui $t^*$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Keunggulan $f=0$ (mengisolasi $(1+i)^{-t^*}$) dibanding $f=T$ yang justru mengacaukan pangkat. Sumber: [S1] Kellison (2009) §2.5 (Method of Equated Time).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di $f=0$, seluruh $PV_0$ menjadi konstanta numerik tunggal sehingga $t^*$ cukup muncul di satu suku $S(1+i)^{-t^*}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan $f=0$ sebelum mulai, evaluasi semua arus diketahui ke $t=0$, baru selesaikan $t^*$ dengan logaritma.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Memakai $f=0$ menghasilkan bentuk ringkas $PV_0 = S(1+i)^{-t^*}$ tanpa harus mendefinisikan ulang variabel selisih $T - t^*$. Latihan: Bandingkan jumlah langkah aljabar antara $f=0$ dan $f=5$ pada latihan Subbab 7.E.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kasus pembayaran berkala tak diketahui $n$ (milik Buku 06–07).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 7; menjadi transisi menuju variabel tak diketahui kedua (laju bunga $i$) di Bab 8.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih titik fokus yang masih memuat $t^*$ di dalam lebih dari satu eksponen.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 8: Tingkat pengembalian dari persamaan nilai</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengajarkan cara mencari tingkat bunga efektif implisit $i$ dari persamaan nilai sederhana (kuadratik atau interpolasi linear), tanpa mengambil alih teori IRR multi-proyek di Buku 19.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus mencari bunga implisit $i$</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan laju bunga efektif dari dua arus pembayaran yang menyeimbangkan satu pinjaman awal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengubah persamaan nilai dua periode menjadi persamaan kuadrat dalam $v = (1+i)^{-1}$ dan memilih akar positif yang masuk akal secara ekonomi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Substitusi $v = (1+i)^{-1}$; rumus kuadrat $av^2 + bv + c = 0$; pemilihan akar $0 \lt  v \lt  1$ (Kellison, 2009, §2.6). Sumber: [S1] Kellison (2009) §2.6 (Unknown Interest Rate).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $L = R_1 v + R_2 v^2$, diskriminan $\Delta = R_1^2 + 4 R_2 L \gt  0$ menjamin tepat satu akar positif $v = \dfrac{-R_1 + \sqrt{R_1^2 + 4 R_2 L}}{2 R_2}$, lalu $i = v^{-1} - 1$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tulis persamaan nilai di $f=0$. 2) Susun dalam bentuk kuadratik $R_2 v^2 + R_1 v - L = 0$. 3) Ambil akar positif $v$. 4) Konversi $i = 1/v - 1$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp10.000.000 ($t=0$) dilunasi Rp5.000.000 ($t=1$) dan Rp7.000.000 ($t=2$). Persamaan $7v^2 + 5v - 10 = 0$ memberi $v = 0.890304$, sehingga $i = 12.3212\%$ per tahun. Latihan: Cari $i$ jika pembayaran kedua dinaikkan menjadi Rp8.000.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas solusi polinomial derajat $\ge 3$ secara umum atau aturan tanda Descartes untuk multi-IRR (dibahas di Buku 19).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan konsep variabel tak diketahui Bab 7 ke laju bunga $i$; diverifikasi di Subbab 8.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan akar negatif persamaan kuadrat atau lupa mengonversi $v$ kembali menjadi $i = v^{-1} - 1$.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil bunga implisit dengan interpolasi</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan interpolasi linear sebagai pembanding cepat atau metode untuk 3+ arus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengecek akar $i$ melalui dua nilai uji yang mengapit nol (*bracketing*) dan menghitung estimasi interpolasi linear.</p>
-  <h4>Poin bahasan</h4>
-  <p>Definisi fungsi $g(i) = PV_{\text{masuk}}(i) - PV_{\text{keluar}}(i)$; syarat pengapitan $g(i_1) \gt  0 \gt  g(i_2)$; rumus interpolasi linear. Sumber: [S1] Kellison (2009) §2.6 (Unknown Interest Rate).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$i \approx i_1 + (i_2 - i_1) \dfrac{g(i_1)}{g(i_1) - g(i_2)}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Evaluasi $g(i)$ di dua titik bulat terdekat (misal $10\%$ dan $15\%$), pastikan tandanya berlawanan, lalu terapkan rumus interpolasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 8.A, $g(12\%) = 5/1{,}12 + 7/1{,}12^2 - 10 = 0.044643$ dan $g(13\%) = -0.093194$. Interpolasi linear memberi $i \approx 12\% + 1\% \times \frac{g(12\%)}{g(12\%)-g(13\%)} = 12.3239\%$. Latihan: Persempit selang ke $12{,}5\%$ dan $12{,}6\%$ lalu hitung ulang.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Metode Newton-Raphson atau fungsi `IRR`/`RATE` spreadsheet tidak dibahas panjang pada bab ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memvalidasi Subbab 8.A; disimpulkan pada Subbab 8.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melakukan ekstrapolasi di luar selang pengapitan $[i_1, i_2]$ padahal kelengkungan $g(i)$ membuat galat membesar.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan keunikan dan makna bunga implisit</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kapan satu tingkat bunga unik ada dan bagaimana membandingkannya dengan suku bunga pasar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali bahwa bila semua arus masuk terjadi setelah arus keluar tunggal di $t=0$ dan total nominal masuk melebihi keluar, solusi $i \gt  0$ pasti tunggal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kemonotonan ketat $g'(i) \lt  0$ untuk arus kas konvensional; perbandingan $i$ implisit vs bunga pinjaman bank. Sumber: [S1] Kellison (2009) §2.6 (Unknown Interest Rate).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $CF_0 \lt  0$ dan $CF_k \ge 0$ ($k \ge 1$) dengan $\sum CF_k \gt  |CF_0|$, $g(0) \gt  0$, $\lim_{i\to\infty} g(i) = CF_0 \lt  0$, dan $g'(i) \lt  0$ menjamin tepat satu akar positif.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa apakah seluruh $CF_k$ ($k\ge 1$) bertanda sama; bila ya, akar $i$ yang ditemukan bersifat tunggal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 8.A, $i = 12.3212\%$ adalah satu-satunya tingkat pengembalian positif. Bila alternatif deposito hanya $6\%$, skema ini memberikan imbal hasil tahunan lebih tinggi secara matematis. Latihan: Tentukan apakah arus $(-10, +6, +3)$ memiliki bunga implisit positif.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menilai risiko gagal bayar penerbit pembayaran atau likuiditas sekunder.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup interpretasi Subbab 8.A–B; dirapikan menjadi dokumentasi di Subbab 8.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan bunga implisit pasti menguntungkan secara finansial tanpa memeriksa risiko arus kas masa depan.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil pencarian bunga implisit</h3></summary>
-  <p><strong>Catatan:</strong> Menuliskan laju bunga efektif implisit lengkap dengan satuan periode dan galat residu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu melaporkan hasil $i$ sampai ketelitian dua hingga empat desimal persen disertai verifikasi nilai $g(i) \approx 0$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Satuan wajib: '% efektif per tahun' atau '% efektif per periode'; pencatatan residu rupiah saat substitusi balik. Sumber: [S1] Kellison (2009) §2.6 (Unknown Interest Rate).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Residu $r = \left|g(i_{\text{laporan}})\right|$ dinyatakan dalam satuan rupiah untuk menunjukkan tingkat ketelitian.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis nilai $i$, periode berlakunya, metode yang digunakan (kuadratik atau interpolasi), dan residu $g(i)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Tingkat bunga efektif implisit $i = 12.3212\%$ per tahun (metode kuadratik dalam $v$, residu $g(i) \lt  $ Rp1).' Latihan: Tulis laporan lengkap untuk hasil latihan Subbab 8.A.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup konversi wajib ke APR/APY regulasi kredit konsumen.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjaga konsistensi dokumentasi lintas bab; diperiksa titik fokusnya di Subbab 8.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melaporkan $i = 12{,}5\%$ tanpa menyebutkan apakah itu per tahun, per semester, atau per bulan.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa titik fokus pada pencarian $i$</h3></summary>
-  <p><strong>Catatan:</strong> Menjamin bahwa persamaan nilai untuk mencari $i$ bebas dari pangkat pecahan yang tidak perlu.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menggeser titik fokus ke $t=0$ atau $t=T$ agar pangkat terbesar pada $v$ atau $(1+i)$ sekecil mungkin.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kesetaraan akar antara persamaan di $f=0$ (polinomial dalam $v$) dan $f=T$ (polinomial dalam $x = 1+i$). Sumber: [S1] Kellison (2009) §2.6 (Unknown Interest Rate).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mengalikan $\sum CF_k v^{t_k} = 0$ oleh $x^T = (1+i)^T$ memberi polinomial $\sum CF_k x^{T-t_k} = 0$ dengan himpunan akar positif yang identik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih $f=0$ untuk memakai $v$ atau $f=T$ untuk memakai $x=1+i$, pastikan semua eksponen bilangan bulat non-negatif.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 8.A, $f=2$ memberi $10x^2 - 5x - 7 = 0$ yang akarnya $x = 1{,}1255$ langsung sama dengan $1+i$. Latihan: Selesaikan $10x^2 - 5x - 7 = 0$ dan pastikan nilainya sama persis dengan $i$ di Subbab 8.A.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penggunaan faktorisasi polinomial tingkat lanjut.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8; mempersiapkan persamaan dua variabel di Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis campuran $v$ dan $(1+i)$ tanpa mengganti semuanya ke satu variabel sebelum memakai rumus kuadrat.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 9: Persamaan nilai dengan dua variabel</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membahas penentuan dua nilai pembayaran tak diketahui $(X, Y)$ ketika satu persamaan nilai dipasangkan dengan satu kendala tambahan (jumlah, selisih, atau rasio).</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus dua variabel dengan satu kendala</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan sistem dua persamaan linear untuk dua pembayaran tak diketahui.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menerjemahkan syarat tambahan seperti '$X + Y = K$' atau '$Y = 2X$' bersama persamaan nilai untuk menemukan $X$ dan $Y$ secara unik.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sistem linear $2 \times 2$: persamaan nilai $aX + bY = C$ dan kendala tambahan $pX + qY = K$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Determinan sistem $\Delta = aq - bp \ne 0$ menjamin solusi unik $(X, Y)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tulis persamaan nilai dalam $X$ dan $Y$ di $f$ pilihan. 2) Tulis kendala tambahan. 3) Gunakan substitusi atau eliminasi untuk memperoleh $X$ dan $Y$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp10.000.000 ($t=0$) dilunasi oleh $X$ ($t=1$) dan $Y$ ($t=3$) pada $i=10\%$ dengan syarat total nominal $X + Y = $ Rp12.000.000. Diperoleh $X = Rp6.238.095$ dan $Y = Rp5.761.905$. Latihan: Selesaikan ulang bila syarat berubah menjadi $Y = 1{,}5 X$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sistem persamaan lebih dari dua variabel atau pemrograman linear optimasi (dibahas di Buku Matematika Terapan).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas persamaan satu variabel Bab 2 ke dua variabel; diverifikasi di Subbab 9.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba menyelesaikan dua variabel $(X, Y)$ hanya dari satu persamaan nilai tanpa memakai kendala kedua.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil sistem dua variabel</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan pasangan $(X, Y)$ memenuhi kedua persamaan sekaligus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi solusi $(X, Y)$ baik pada persamaan kendala nominal maupun pada persamaan nilai di titik fokus lain.</p>
-  <h4>Poin bahasan</h4>
-  <p>Uji ganda: (1) uji kendala $pX + qY = K$; (2) uji kesetaraan nilai di $f' \ne f$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kedua syarat harus lolos serentak: $|pX + qY - K| \approx 0$ dan $|PV_{\text{baru}}(f') - PV_{\text{lama}}(f')| \approx 0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Substitusikan $X$ dan $Y$ ke kendala pertama, lalu hitung nilai sekarang keduanya di $f=0$ dan bandingkan dengan utang awal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Cek kendala: $Rp6.238.095 + Rp5.761.905 = Rp12.000.000$. Cek PV di $t=0$: $X/1{,}1 + Y/1{,}1^3 = Rp10.000.000$. Latihan: Periksa syarat non-negatif $X \gt  0, Y \gt  0$ pada latihan Subbab 9.A.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas analisis sensitivitas terhadap perubahan koefisien kendala (lihat Bab 19).</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengamankan keakuratan Subbab 9.A; mengarah ke simpulan di Subbab 9.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya mengecek $X + Y = 12.000.000$ tanpa mengecek kembali nilai sekarangnya pada $i=10\%$.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan kelayakan dan syarat tanda solusi</h3></summary>
-  <p><strong>Catatan:</strong> Menilai apakah solusi matematis $(X, Y)$ juga layak secara ekonomi ($X \ge 0, Y \ge 0$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mendeteksi kondisi batas ketika kendala nominal terlalu kecil atau terlalu besar sehingga menghasilkan pembayaran negatif.</p>
-  <h4>Poin bahasan</h4>
-  <p>Rentang layak untuk $K = X + Y$: harus berada di antara $C(1+i)^{t_1}$ dan $C(1+i)^{t_2}$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada contoh Subbab 9.A, untuk $X \ge 0$ dan $Y \ge 0$, nilai $K$ harus memenuhi $10.000.000(1{,}1)^1 \le K \le 10.000.000(1{,}1)^3$, yakni Rp11.000.000 $\le K \le$ Rp13.310.000.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung batas bawah (semua dibayar di $t_1$) dan batas atas (semua dibayar di $t_2$), lalu pastikan $K$ berada di antara keduanya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Karena $K = $ Rp12.000.000 berada di antara Rp11.000.000 dan Rp13.310.000, maka pasti $X \gt  0$ dan $Y \gt  0$. Latihan: Tentukan apa yang terjadi jika kontrak meminta $K = $ Rp10.500.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas restrukturisasi dengan penghapusan utang (*haircut* pokok).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup analisis Subbab 9.A–B; dirapikan di Subbab 9.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerima nilai $X$ negatif sebagai 'pembayaran masuk' tanpa memeriksa maksud kontrak pelunasan.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil dua variabel dengan jelas</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan $(X, Y)$, tanggal bayar masing-masing, serta bukti kedua syarat terpenuhi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merangkum hasil sistem dua variabel dalam satu blok jawaban ringkas dan lengkap.</p>
-  <h4>Poin bahasan</h4>
-  <p>Format ringkas: nilai $X$ di $t_1$, nilai $Y$ di $t_2$, total nominal, dan konfirmasi $PV_0 = L_0$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tidak ada rumus baru; fokus pada keterlacakan pasangan $(t_1, X)$ dan $(t_2, Y)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sebutkan urutan pembayaran berdasarkan waktu, sertakan laju bunga efektif, dan cantumkan nilai cek kendala.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Jadwal pelunasan ($i=10\%$): $X = Rp6.238.095$ di $t=1$, $Y = Rp5.761.905$ di $t=3$; total Rp12.000.000; PV = Rp10.000.000.' Latihan: Tulis ringkasan serupa untuk kasus rasio $Y = 2X$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup ekspor format dokumen perbankan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membangun kebiasaan pelaporan; diperluas dengan latihan pada Subbab 9.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar label $X$ dan $Y$ pada kesimpulan akhir sehingga jadwal bayar besar jatuh pada tanggal yang salah.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan nilai dua variabel</h3></summary>
-  <p><strong>Catatan:</strong> Melatih variasi kendala selisih ($Y - X = D$) dan persentase ($Y = 1{,}2X$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan minimal dua variasi kendala berbeda tanpa bingung saat memsubstitusi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kendala selisih tetap $Y - X = D$; kendala pertumbuhan tetap $Y = (1+g)X$; kendala batas maksimum $X \le M$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $Y - X = D$, substitusi $Y = X + D$ menghasilkan $X = \frac{C - D v^{t_2}}{v^{t_1} + v^{t_2}}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi hubungan antara $X$ dan $Y$, nyatakan satu variabel dalam variabel lain, lalu selesaikan persamaan nilai tunggal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp10.000.000 ($t=0$) dilunasi $X$ ($t=1$) dan $Y = X + 2.000.000$ ($t=2$) pada $i=8\%$. Di $f=0$: $10 = X v + (X+2) v^2$. Latihan: Selesaikan untuk $X$ dan $Y$ lalu uji hasilnya di $f=2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup sistem non-linear dalam $i$ dan $X$ sekaligus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9; mengarah pada sistematisasi tabel di Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengalikan konstanta selisih $D$ dengan faktor diskonto $v^{t_2}$ saat memsubstitusi $Y = X + D$.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Tabel arus kas</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyusun format tabel arus kas standar untuk menghitung nilai sekarang maupun nilai akumulasi banyak arus secara rapi, auditable, dan mudah direplikasi di lembar kerja.</p>
-
-  <details>
-  <summary><h3>A. Kolom waktu dan konvensi satuan</h3></summary>
-  <p><strong>Catatan:</strong> Merancang kolom indeks waktu agar siap dipakai untuk perhitungan faktor diskonto.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menetapkan kolom `t` (tahun/periode) dan `f - t` (selisih menuju titik fokus) secara konsisten untuk seluruh baris jadwal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kolom wajib waktu: nomor baris, tanggal kalender (opsional), waktu $t_k$, dan eksponen $f - t_k$. Sumber: [S2] Broverman (2017) §1.3–§1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika satuan $t$ dalam bulan sementara bunga efektif tahunan $i$, tambahkan kolom $t_{\text{thn}} = t_{\text{bln}} / 12$ sebelum menghitung $(1+i)^{f-t}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buat header kolom dengan satuan tertulis jelas di dalam kurung, misal `t (tahun)`.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Baris 1..4 memiliki `t (tahun)`: `0`, `1`, `2`, `3`; bila $f=0$, maka `f - t` adalah `0`, `-1`, `-2`, `-3`. Latihan: Rancang kolom waktu untuk arus pada bulan ke-0, 4, 9, dan 15 dalam satuan tahun.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pembuatan fungsi tanggal otomatis VBA/Excel lanjutan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyistematiskan diagram Bab 1.C dan Bab 6.E; dilengkapi kolom nilai di Subbab 10.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur baris bersatuan bulan dan baris bersatuan tahun di kolom `t` yang sama.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom nilai dan faktor waktu</h3></summary>
-  <p><strong>Catatan:</strong> Menambahkan kolom arus nominal, faktor diskonto/akumulasi, dan nilai setara pada titik fokus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang hubungan antar-kolom sehingga setiap baris menghasilkan kontribusi nilai yang dapat langsung dijumlahkan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kolom: `CF_t` (Rupiah), `Faktor (1+i)^(f-t)`, `Nilai di f`, dan `Kumulatif`. Sumber: [S2] Broverman (2017) §1.3–§1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\text{Nilai di } f = CF_t \times (1+i)^{f-t}$; $\text{Total} = \sum \text{Nilai di } f$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pertahankan minimal 6 digit desimal pada kolom `Faktor` agar pembulatan kolom `Nilai di f` akurat hingga rupiah terdekat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $i=6\%$ dan $f=0$: $t=2$, `CF_2` = Rp2.500.000, `Faktor` = $1{,}06^{-2} = 0{,}889996$, `Nilai di f` = Rp2.224.991. Latihan: Lengkapi kolom `Faktor` untuk $t=0, 1, 2, 3$ pada $i=6\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas tabel amortisasi pokok/bunga pinjaman (milik Buku 10).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi kolom waktu Subbab 10.A; diisi penuh pada Subbab 10.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan faktor diskonto ke 2 desimal (`0,89`) pada tabel sehingga akumulasi galat membesar.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian tabel lengkap</h3></summary>
-  <p><strong>Catatan:</strong> Membangun satu tabel empat baris utuh dari input hingga jumlah akhir.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengisi tabel arus kas dari jadwal campuran dan memperoleh total PV bersih yang terverifikasi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pengisian baris demi baris jadwal: $(-5\text{jt}, +2\text{jt}, +2{,}5\text{jt}, +1{,}8\text{jt})$ pada $i=6\%$ dengan $f=0$. Sumber: [S2] Broverman (2017) §1.3–§1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jumlah kolom `Nilai di f` harus sama dengan $PV_0$ analitik.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Isi `t`, isi `CF_t`, hitung `Faktor`, kalikan ke `Nilai di f`, lalu isi kolom `Kumulatif` berjalan dari baris pertama ke baris terakhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Total nominal = +Rp1.300.000; $PV_0$ bersih di $f=0$ pada $i=6\%$ = Rp623.098. Latihan: Ulangi pengisian tabel yang sama untuk $f=3$ dan pastikan baris total = $PV_0 \times 1{,}06^3$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas kasus ratusan baris berbasis kode Python (opsional pada bab lanjutan).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan Subbab 10.A–B; diuji silang pada Subbab 10.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memasukkan arus di $t=0$ ke kolom `Kumulatif` sehingga nilai akhir meleset sebesar Rp5.000.000.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil tabel dengan cek silang baris dan kolom</h3></summary>
-  <p><strong>Catatan:</strong> Menjalankan kontrol integritas aritmetik pada tabel arus kas.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memastikan jumlah kolom `Nilai di f` selalu sama dengan nilai terakhir kolom `Kumulatif` dan tidak ada sel yang tertinggal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tiga cek integritas tabel: (1) total masuk - keluar = total nominal; (2) akhir kumulatif = jumlah nilai di $f$; (3) faktor $t=f$ bernilai tepat $1{,}000000$. Sumber: [S2] Broverman (2017) §1.3–§1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rekonsiliasi: $\sum_{k=0}^{n} \text{Nilai}_k = \text{Kumulatif}_n$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan angka sudut kanan bawah dengan jumlah vertikal kolom `Nilai di f`, dan pastikan baris dengan $t=f$ tidak berubah nilainya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 10.C, baris terakhir `Kumulatif` = Rp623.098, cocok dengan jumlah vertikal kolom `Nilai di f`. Latihan: Temukan satu baris yang faktornya terbalik pada tabel tiruan yang diberikan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup fitur *Data Validation* atau *Conditional Formatting* perangkat lunak.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memvalidasi Subbab 10.C; siap dipakai untuk latihan Subbab 10.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyalin nilai kolom `Faktor` tanpa mengunci sel laju bunga `$i$` ketika menggunakan lembar kerja.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan nilai dari tabel</h3></summary>
-  <p><strong>Catatan:</strong> Membaca tabel berkolom `Nilai di f` untuk langsung mengisolasi variabel $X$ yang terselip di salah satu baris.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengisi baris dengan arus tak diketahui sebagai '$1 \cdot X$' lalu membagi total diketahui oleh faktor diskonto baris $X$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Representasi linear satu baris tak diketahui di dalam tabel; isolasi `X = -Total_diketahui / Faktor_X`. Sumber: [S2] Broverman (2017) §1.3–§1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bila `Total = 0`, maka $X \cdot (1+i)^{f-t_X} + \sum_{k\ne X} CF_k(1+i)^{f-t_k} = 0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Isi `Nilai di f` untuk semua baris diketahui, jumlahkan sebagai $S$, lalu hitung $X = -S / \text{Faktor}_X$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada tabel Subbab 10.C, jika arus di $t=3$ diganti $X$ dan kita ingin $PV_0 = 0$, maka $X = -(-888216.45) \times 1{,}06^3 = Rp1.057.880$. Latihan: Hitung $X$ jika targetnya berada di $t=2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penggunaan solver otomatis untuk mencari banyak variabel.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan tabel dengan konsep pemecahan variabel Bab 2; dicek di Subbab 10.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa tanda minus saat memindahkan $S$ ke ruas kanan persamaan $X \cdot F_X + S = 0$.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik fokus pada tabel multi-kolom</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga konsistensi satu parameter $f$ global di seluruh rumus baris tabel.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengganti satu sel parameter $f$ dan memverifikasi bahwa seluruh baris di bawahnya bergerak serempak ke tanggal baru tersebut.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pemisahan sel parameter ($i$ dan $f$) dari sel data transaksi. Sumber: [S2] Broverman (2017) §1.3–§1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio `Total(f2) / Total(f1)` harus tepat bernilai $(1+i)^{f_2 - f_1}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji tabel dengan mengubah $f$ dari $0$ ke $3$, lalu cek apakah total baru tepat $(1+i)^3$ kali total lama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari $f=0$ ke $f=3$ pada $i=6\%$, total tabel Subbab 10.C berubah dari Rp623.098 menjadi Rp742.120. Latihan: Verifikasi perpindahan dari $f=3$ ke $f=1$ menghasilkan faktor $1{,}06^{-2}$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas tabel arus kas dengan struktur bunga *spot rate* berjenjang (dibahas di Buku 16 dan 24).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10; mempersiapkan pemetaan kesalahan umum di Bab 11.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengubah nilai $f$ secara manual hanya pada dua baris pertama tetapi membiarkan dua baris terakhir tetap memakai $f$ lama.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 11: Kesalahan umum persamaan nilai</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengkatalogkan empat kelas kesalahan paling sering dalam menyusun dan menghitung persamaan nilai — arus terlewat, salah tanda, salah titik fokus, serta ketidaksesuaian satuan — lengkap dengan cara mendeteksi dan memperbaikinya.</p>
-
-  <details>
-  <summary><h3>A. Melupakan arus di satu titik waktu</h3></summary>
-  <p><strong>Catatan:</strong> Mendeteksi arus kecil, uang muka di $t=0$, atau biaya penutup di $t=T$ yang tidak masuk ke persamaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mencegah penghilangan suku dengan mencocokkan cacah peristiwa di narasi soal terhadap cacah suku dalam persamaan nilai.</p>
-  <h4>Poin bahasan</h4>
-  <p>Teknik pencacahan satu-ke-satu antara kalimat kontrak dan suku persamaan. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Syarat perlu: $|\{\text{peristiwa kas unik}\}| = |\{\text{suku } CF_k\}|$ (sebelum penyederhanaan saldo bersih).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Beri nomor urut pada setiap angka uang di soal, coret tiap nomor hanya setelah sukunya tertulis di persamaan nilai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pinjaman Rp10.000.000 dengan uang muka Rp1.500.000 di $t=0$ dan 2 cicilan di $t=1, 2$ harus memiliki 4 pos awal (atau bersih Rp8.500.000 di $t=0$). Latihan: Temukan arus yang hilang pada persamaan soal cerita pendek yang diberikan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup kesalahan pencatatan akuntansi non-kas seperti depresiasi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum pola salah dari Bab 1–10; diikuti kesalahan tanda di Subbab 11.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menuliskan hanya arus cicilan masa depan dan lupa memotong uang muka di $t=0$.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tanda arus masuk dan arus keluar</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah pembalikan tanda $+$ dan $-$ saat memindahkan suku lintas tanda sama dengan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memperbaiki kesalahan tanda dengan memisahkan sisi kiri (kewajiban) dan sisi kanan (pembayaran) secara disiplin.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pola galat pindah ruas; pembalikan tanda saat menjumlahkan arus campuran. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kesalahan tanda satu arus sebesar $CF_k$ menimbulkan galat total sebesar $2 |CF_k| (1+i)^{f-t_k}$ (dua kali nilai arus tersebut!).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Uji perubahan tanda dengan membandingkan hasil terhadap taksiran batas atas/bawah dari Subbab 1.D.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika pembayaran keluar Rp1.000.000 di $t=0$ keliru ditulis $+1.000.000$, nilai PV meleset Rp2.000.000 lebih besar. Latihan: Tunjukkan berapa galat PV pada $i=8\%$ jika arus masuk Rp3.000.000 di $t=2$ salah ditulis negatif.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas konvensi tanda positif/negatif pada kalkulator finansial BA II Plus secara spesifik (cukup disinggung prinsip umumnya).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 11.A; dilanjutkan dengan kesalahan titik fokus di Subbab 11.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira selisih akibat salah tanda hanya sebesar satu kali nilai arus tersebut.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Salah memilih atau mencampur titik fokus</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali persamaan 'hibrida' yang menggabungkan arus pada dua tanggal berbeda dalam satu kesetaraan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memperbaiki eksponen yang terbalik atau tercampur agar seluruh suku mematuhi satu titik fokus $f$ tunggal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Deteksi jumlah `t_k + eksponen` yang tidak seragam; salah arah eksponen saat mendiskonto. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suku $CF_k(1+i)^e$ berada tepat di tanggal $t_k + e$; persamaan sah hanya bila seluruh nilai $t_k + e$ sama persis.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $t_k + e$ untuk setiap suku di kedua ruas. Suku yang angkanya berbeda adalah sumber kesalahan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada persamaan $10 = X(1{,}08)^1 + 4(1{,}08)^{-2}$ (dengan $X$ di $t=1$, $4$ di $t=2$), nilai $t_k + e$ adalah $0, 2, 0$ — jelas suku $X$ salah arah eksponen (seharusnya $(1{,}08)^{-1}$). Latihan: Audit persamaan 5 suku dan perbaiki semua eksponen keliru.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas salah pilih metode bunga (sederhana vs majemuk) secara mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 11.B; dikumpulkan menjadi prosedur perbaikan di Subbab 11.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membaca eksponen positif hanya dari urutan kiri ke kanan kalimat soal alih-alih posisi waktu relatif terhadap $f$.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Cara sistematis memperbaiki persamaan keliru</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun prosedur diagnostik empat langkah untuk menemukan baris pertama yang salah.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengoreksi pengerjaan yang gagal tanpa menghapus seluruh lembar kerja dari nol.</p>
-  <h4>Poin bahasan</h4>
-  <p>Alur koreksi: (1) cek satuan $i$ vs $t$; (2) cek cacah arus; (3) cek tanda; (4) cek $t_k + e = f$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bila hasil keliru tidak terjawab oleh keempat langkah di atas, periksa presisi pembulatan antara dan urutan operasi hitung.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai baris pertama yang melanggar aturan, perbaiki baris tersebut, lalu hitung ulang ke bawah secara berurutan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Saat seorang siswa memperoleh $X$ terlalu besar 10 kali lipat, cek langkah (1) langsung mengungkap $i=0{,}8$ (80%) alih-alih $i=0{,}08$ (8%). Latihan: Diagnosa dan perbaiki tiga contoh pengerjaan keliru berurutan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas *debugging* kode skrip keuangan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan Subbab 11.A–C; ditutup audit fokus di Subbab 11.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengganti-ganti titik fokus saat hasil terasa aneh padahal akar masalahnya adalah salah desimal bunga.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa ulang titik fokus sesudah perbaikan</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan perbaikan satu suku tidak merusak konsistensi suku lainnya.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengonfirmasi kembali keselarasan eksponen dan melakukan uji substitusi balik setelah melakukan revisi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Audit pasca-revisi; pencatatan perbandingan hasil sebelum dan sesudah perbaikan. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Seluruh suku hasil perbaikan wajib memenuhi $t_k + e = f$ dan lolos uji substitusi balik pada $f' \ne f$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Setelah memperbaiki, cek ulang semua eksponen dari kiri ke kanan, hitung ulang $X$, lalu uji pada $f'=0$ atau $f'=T$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Setelah memperbaiki $X(1{,}08)^1$ menjadi $X(1{,}08)^{-1}$ pada Subbab 11.C, nilai $t_k+e$ menjadi $(0, 0, 0)$ dan $X = (10 - 4/1{,}08^2) \times 1{,}08 = 7{,}096$. Latihan: Verifikasi $X$ tersebut pada $f'=2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup revisi dokumen kontrak legal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 11; siap masuk ke rangkaian latihan komprehensif di Bab 12 dan Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Berhenti memeriksa segera setelah satu suku diperbaiki padahal ada suku kedua yang ikut keliru.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Latihan persamaan nilai</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan bank latihan bertingkat untuk menguji penguasaan penyusunan dan penyelesaian persamaan nilai dari dua arus hingga campuran multi-variabel, lengkap dengan kunci pembahasan terhitung.</p>
-
-  <details>
-  <summary><h3>A. Soal dua arus dasar</h3></summary>
-  <p><strong>Catatan:</strong> Memantapkan kecepatan dan ketepatan pada pasangan kewajiban–pelunasan paling sederhana.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan soal penggantian satu utang dengan satu pembayaran lain atau dua arus setara dalam waktu kurang dari tiga menit.</p>
-  <h4>Poin bahasan</h4>
-  <p>Lima variasi soal dua arus: pindah maju, pindah mundur, pecah dua pembayaran, ganti suku bunga nominal ke efektif, dan waktu pecahan. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk dasar: $L(1+i)^{f-s} = R(1+i)^{f-t}$ atau $L = X(v^{t_1} + v^{t_2})$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis persamaan, pilih $f$ tersingkat, hitung eksak, lalu periksa kewajaran batas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp6.000.000 di $t=1$ dilunasi sekaligus di $t=3$ pada bunga nominal $j_2 = 8\%$ ($i=4\%$ per semester, 4 semester): $X = 6.000.000(1{,}04)^4 = $ Rp7.019.151. Latihan: Ulangi jika dibayar di $t=0$ dan $t=2$ sama besar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memuat soal anuitas lebih dari 3 pembayaran berjarak sama (milik Buku 06).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguji keterampilan Bab 1–3; tingkat kesulitan dinaikkan di Subbab 12.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan pangkat 2 tahun alih-alih 4 semester saat bunga ditulis nominal konversi semesteran.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Soal tiga arus bertahap</h3></summary>
-  <p><strong>Catatan:</strong> Melatih konsistensi perhitungan pada jadwal tiga kewajiban atau tiga pembayaran tidak sama besar.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan soal rasio ($X, 2X, 3X$) maupun pembayaran sebagian konstan pada tiga tanggal berbeda.</p>
-  <h4>Poin bahasan</h4>
-  <p>Lima variasi soal tiga arus: rasio naik, rasio turun, satu pembayaran sudah diketahui, waktu setengah tahun, dan penggabungan saldo. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk umum: $\sum_{j=1}^{p} L_j v^{s_j} = X \sum_{k=1}^{3} c_k v^{t_k}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung faktor diskonto masing-masing untuk ketiga tanggal dengan 6 desimal, jumlahkan koefisien $X$, lalu bagi nilai sisi kiri.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp12.000.000 di $t=0$ dilunasi $X$ ($t=1$), $2X$ ($t=2$), dan $3X$ ($t=3$) pada $i=7\%$. Koefisien total = $1/1{,}07 + 2/1{,}07^2 + 3/1{,}07^3 = 5{,}130226$; diperoleh $X = $ Rp2.339.078. Latihan: Hitung pembayaran terakhir $3X$ dan cek PV-nya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup penggunaan fungsi tabel anuitas meningkat $(Ia)_n$ (milik Buku 07–08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 12.A; diperluas ke arus campuran di Subbab 12.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi Rp12.000.000 dengan $6$ untuk mencari $X$ tanpa memperhitungkan faktor diskonto.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran arus positif–negatif dan dua variabel</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan materi Bab 5, Bab 6, dan Bab 9 ke dalam soal sintetis.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyelesaikan soal jadwal yang berisi arus masuk, arus keluar, saldo bersih, dan satu kendala tambahan untuk $(X, Y)$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tiga paket soal campuran lengkap dengan variasi laju bunga konversi bulanan dan kuartalan. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Gunakan reduksi saldo bersih per titik waktu terlebih dahulu sebelum mengisolasi $X$ dan $Y$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Susun tabel kecil $(t_k, CF_k^{\text{net}})$, terapkan kendala kedua, selesaikan variabel, lalu cek dua syarat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jadwal masuk Rp4.000.000 ($t=0$), keluar Rp10.000.000 ($t=0$), dibayar $X$ ($t=1$) dan $Y$ ($t=2$) pada $i=8\%$ dengan syarat $Y - X = $ Rp1.000.000. Bersih awal = -Rp6.000.000; sehingga persamaan nilai menjadi $6.000.000 = X/1{,}08 + (X + 1.000.000)/1{,}08^2$ (kunci lengkap diperiksa pada Subbab 12.D). Latihan: Selesaikan secara tepat untuk $X$ dan $Y$ dari $6.000.000 = X/1{,}08 + (X+1.000.000)/1{,}08^2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas soal optimasi portofolio atau obligasi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan Bab 5–9; seluruh kunci dibahas sistematis pada Subbab 12.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memperhitungkan bahwa Rp4.000.000 di $t=0$ sudah mengurangi kewajiban awal menjadi Rp6.000.000.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan terstruktur dan cek balik</h3></summary>
-  <p><strong>Catatan:</strong> Memberikan panduan verifikasi langkah demi langkah untuk seluruh latihan Subbab 12.A–C.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mencocokkan tidak hanya angka akhir, melainkan alasan tiap eksponen, tanda, dan titik fokus yang dipilih.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kunci lengkap Subbab 12.A–C beserta toleransi pembulatan $\pm$Rp5 dan uji substitusi balik pada $f' \ne f$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Formula cek soal Subbab 12.C: $X = \dfrac{6.000.000 - 1.000.000/1{,}08^2}{1/1{,}08 + 1/1{,}08^2}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan setiap baris kerja pembaca dengan baris kunci; bila berbeda, terapkan alur diagnostik Subbab 11.D.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada latihan Subbab 12.C, $X = 2,883,846$ (Rp2.883.846) dan $Y = $ Rp3.883.846. Verifikasi: $X/1{,}08 + Y/1{,}08^2 = $ Rp6.000.000 (tepat!). Latihan: Verifikasi kembali kunci Subbab 12.B di titik fokus $f=3$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyediakan soal pilihan ganda cepat tanpa uraian langkah.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup validasi Subbab 12.A–C; dirapikan menjadi catatan kesalahan pribadi di Subbab 12.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menyalin angka kunci akhir tanpa memeriksa apakah eksponen di langkah tengah sudah benar.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil dan pemetaan penguasaan</h3></summary>
-  <p><strong>Catatan:</strong> Merekam pola kesalahan berulang untuk diperbaiki sebelum masuk ke latihan titik fokus di Bab 13.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengklasifikasikan kesalahan latihan ke empat kategori Bab 11 (arus terlewat, tanda, fokus, satuan) dan menetapkan target perbaikan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Lembar log mandiri: kode soal, jenis galat, waktu pengerjaan, dan status ulang. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Target kelulusan bab: $\ge 80\%$ soal terjawab benar dengan verifikasi titik fokus independen.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tandai setiap soal yang gagal, kelompokkan menurut kategori Bab 11, lalu kerjakan ulang soal sejenis setelah jeda.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika 2 dari 3 galat berada di konversi $j_2 \to i$, ulangi Subbab 2.E dan Subbab 12.A sebelum lanjut ke Bab 13. Latihan: Isi log mandiri untuk 5 soal Bab 12.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sistem penilaian otomatis LMS.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 12; mengantar ke latihan fokus khusus di Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melanjutkan ke bab berikutnya tanpa memperbaiki jenis kesalahan yang muncul berulang kali.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 13: Latihan titik fokus</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih penguasaan pemindahan titik fokus ($f=0$, $f=T$, dan titik antara) pada soal yang sama untuk membuktikan secara langsung kekonsistenan hasil di bawah bunga majemuk.</p>
-
-  <details>
-  <summary><h3>A. Soal titik awal ($f=0$)</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan paket soal menggunakan metode nilai sekarang murni.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung seluruh soal paket dengan semua eksponen bernilai negatif atau nol secara cepat dan akurat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Latihan perhitungan faktor diskonto $v^t$; pencatatan presisi 6 digit desimal untuk mencegah galat pembulatan. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$PV_{\text{lama}}(0) = PV_{\text{baru}}(0) \implies \sum L_j v^{s_j} = \sum R_k v^{t_k}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi semua arus ke $t=0$, jumlahkan sisi kiri, jumlahkan koefisien $X$ sisi kanan, lalu bagi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp4.000.000 ($t=1$) dan Rp6.000.000 ($t=3$) diganti $X$ ($t=2$) dan $X$ ($t=4$) pada $i=8\%$. Dengan $f=0$: diperoleh $X = Rp5.317.046$. Latihan: Ulangi untuk $i=10\%$ memakai $f=0$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas bunga sederhana pada bab latihan majemuk ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti Bab 3.A dan Bab 12; dibandingkan langsung pada Subbab 13.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan $v^t$ terlalu pendek sehingga nilai $X$ pada $f=0$ tampak berbeda dengan $f=4$.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Soal titik akhir ($f=T$)</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan kembali paket soal Subbab 13.A menggunakan metode nilai akumulasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memperoleh hasil yang identik hingga rupiah terdekat tanpa menggunakan eksponen negatif.</p>
-  <h4>Poin bahasan</h4>
-  <p>Latihan faktor akumulasi $(1+i)^{T-t}$; keuntungan aritmetik di kalkulator sederhana. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$FV_{\text{lama}}(T) = FV_{\text{baru}}(T) \implies \sum L_j (1+i)^{T-s_j} = \sum R_k (1+i)^{T-t_k}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Ambil tanggal terakhir $T=4$, majukan seluruh arus dengan selisih $4 - t_k$, lalu isolasi $X$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada soal Subbab 13.A dengan $f=4$: $4.000.000(1{,}08)^3 + 6.000.000(1{,}08)^1 = X(1{,}08)^2 + X$, menghasilkan $X = Rp5.317.046$ (identik!). Latihan: Ulangi latihan Subbab 13.A ($i=10\%$) memakai $f=4$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas masalah dana cadangan teratur (*sinking fund*, milik Buku 10).</p>
-  <h4>Keterkaitan</h4>
-  <p>Berpasangan langsung dengan Subbab 13.A; diteruskan ke titik fokus tengah di Subbab 13.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa arus yang sudah berada di $t=4$ memiliki eksponen $0$, bukan $4$.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran dengan titik fokus strategis</h3></summary>
-  <p><strong>Catatan:</strong> Memilih sendiri titik fokus paling hemat langkah untuk soal dengan 4–5 arus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih titik fokus $f = t_X$ atau titik tengah $f = 2$ dan membenarkan alasannya secara tertulis.</p>
-  <h4>Poin bahasan</h4>
-  <p>Strategi minimalisasi operasi; perbandingan panjang hitung antar tiga pilihan $f$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada soal Subbab 13.A dengan $f=2$: $4.000.000(1{,}08) + 6.000.000(1{,}08)^{-1} = X + X(1{,}08)^{-2}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung banyaknya eksponen non-nol untuk tiap opsi $f$, pilih yang paling ringkas, lalu selesaikan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $f=2$, sisi kiri $= Rp9.875.556$, koefisien $X = 1 + 1/1{,}08^2 = 1.857339$, memberi $X = Rp5.317.046$. Latihan: Selesaikan soal dengan arus di $t=0, 1, 3, 5$ dan pembayaran tunggal $X$ di $t=3$ memakai pilihan $f$ paling efisien.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan berbantuan algoritma komputer.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menggabungkan Subbab 13.A dan 13.B; dievaluasi lengkap pada Subbab 13.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih $f$ di luar rentang $[t_{\min}, t_{\max}]$ tanpa alasan sehingga menambah jumlah perkalian.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan perbandingan tiga titik fokus</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi kesamaan absolut hasil ketiga jalur perhitungan dan menganalisis sumber selisih pembulatan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyajikan tabel perbandingan hasil $f=0$, $f=2$, dan $f=4$ beserta selisih absolut dalam rupiah.</p>
-  <h4>Poin bahasan</h4>
-  <p>Toleransi pembulatan numerik; pemisahan galat pembulatan dari galat konseptual. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika selisih antar-fokus $\gt  $ Rp10 pada soal jutaan rupiah, curigai adanya kesalahan eksponen atau koefisien.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Susun tabel ringkas dengan baris `f=0`, `f=2`, `f=4` dan kolom `Sisi Kiri`, `Koefisien X`, dan `Nilai X`.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ketiga fokus Subbab 13.A–C seluruhnya menghasilkan $X = Rp5.317.046$ (selisih Rp0 pada presisi penuh). Latihan: Buat tabel perbandingan serupa untuk latihan $i=10\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis galat *floating point* IEEE-754 tidak dibahas di buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup validasi Subbab 13.A–C; diterapkan kembali pada Subbab 13.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap selisih Rp5.000 antar-titik fokus sebagai 'pembulatan wajar' padahal itu tanda kesalahan eksponen.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan pada titik fokus bebas</h3></summary>
-  <p><strong>Catatan:</strong> Melatih penerjemahan cepat satu soal ke dalam dua versi titik fokus berbeda.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menuliskan dua persamaan nilai sah yang ekuivalen untuk satu soal baru tanpa menyelesaikannya terlebih dahulu.</p>
-  <h4>Poin bahasan</h4>
-  <p>Penguatan kelancaran simbolik: ubah persamaan dari $f_1$ ke $f_2$ dengan mengalikan faktor $(1+i)^{f_2 - f_1}$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika $E(f_1)$ adalah persamaan sah di $f_1$, maka $(1+i)^{f_2 - f_1} E(f_1) = E(f_2)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis persamaan di $f_1$, kalikan setiap suku dengan $(1+i)^{f_2 - f_1}$, lalu sederhanakan pangkatnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mengalikan persamaan $f=0$ ($4v + 6v^3 = Xv^2 + Xv^4$) oleh $(1+i)^4$ langsung menghasilkan persamaan $f=4$ ($4(1+i)^3 + 6(1+i) = X(1+i)^2 + X$). Latihan: Ubah persamaan $f=1$ menjadi $f=5$ untuk jadwal 4 arus.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup transformasi untuk laju bunga berubah-ubah per tahun.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 13 dengan bukti konseptual; diperiksa ulang pada Subbab 13.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan hanya ruas kiri oleh $(1+i)^{f_2 - f_1}$ tetapi lupa mengalikan ruas kanan.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik fokus seluruh soal paket</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan kebiasaan cek akhir sebelum beralih ke soal cerita nyata di Bab 14.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memastikan tidak ada satu pun suku yang tertinggal di tanggal lama setelah transformasi titik fokus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Audit final $t_k + e = f$ di semua baris latihan. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konsistensi wajib: untuk setiap suku $j$, $t_j + e_j = f$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa satu per satu seluruh persamaan Subbab 13.A–E dengan aturan jumlah indeks + eksponen.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $4(1+i)^3 + 6(1+i)^1 = X(1+i)^2 + X(1+i)^0$, seluruh jumlah adalah $1+3=4$, $3+1=4$, $2+2=4$, $4+0=4$. Latihan: Tandai dan perbaiki satu suku yang sengaja digeser pada soal latihan teman.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perangkat lunak audit simbolik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 13; menjadi bekal langsung untuk soal cerita Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melewatkan cek eksponen $0$ karena mengira suku tanpa tanda pangkat selalu berarti $t=0$.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Soal cerita pembayaran bertahap</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerapkan persamaan nilai pada transaksi nyata bertahap seperti pembelian mesin, biaya pendidikan, dan renovasi dengan uang muka serta cicilan tidak seragam.</p>
-
-  <details>
-  <summary><h3>A. Membaca jadwal dari narasi kontrak</h3></summary>
-  <p><strong>Catatan:</strong> Mengekstrak angka uang muka, tanggal termin, dan proporsi cicilan dari paragraf soal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengubah paragraf kontrak pembelian bertahap menjadi daftar bersih $(t_k, CF_k)$ tanpa ada syarat tersembunyi yang terlewat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Identifikasi harga tunai, uang muka di $t=0$, masa tenggang (*grace period*), serta satuan bunga efektif/nominal. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sisa pokok yang harus dibiayai di $t=0$: $L_0 = \text{Harga Tunai} - \text{Uang Muka}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Garis bawahi semua frasa waktu ('hari ini', '6 bulan lagi', 'akhir tahun ke-2'), pisahkan uang muka, lalu catat proporsi tiap termin.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Harga mesin Rp25.000.000, uang muka Rp5.000.000 hari ini, sisa dibayar $X$ di bulan ke-6 ($t=0{,}5$), $1{,}5X$ di bulan ke-18 ($t=1{,}5$), dan $2X$ di bulan ke-24 ($t=2$) pada bunga efektif $9\%$/tahun. Sisa pokok $L_0 = $ Rp20.000.000. Latihan: Ekstrak jadwal dari narasi renovasi rumah 4 termin.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan pajak pertambahan nilai (PPN) atau biaya notaris.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan keterampilan ekstraksi Bab 1.B ke transaksi nyata; dihitung pada Subbab 14.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membiayai harga tunai penuh Rp25.000.000 tanpa mengurangkan uang muka Rp5.000.000 terlebih dahulu.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung cicilan bertahap tak seragam</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan besar setiap termin pembayaran dari persamaan nilai sisa pokok.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung nilai dasar $X$ dan nominal setiap termin proporsional secara akurat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Penerapan faktor diskonto berpangkat pecahan $(1+i)^{-0{,}5}$ dan $(1+i)^{-1{,}5}$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$L_0 = X v^{t_1} + c_2 X v^{t_2} + c_3 X v^{t_3} \implies X = \dfrac{L_0}{v^{t_1} + c_2 v^{t_2} + c_3 v^{t_3}}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung setiap $v^{t_k}$ dengan presisi minimal 6 desimal, kalikan oleh koefisien terminnya, jumlahkan, lalu bagi $L_0$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada kasus Subbab 14.A ($L_0 = $ Rp20.000.000, $i=9\%$): diperoleh $X = Rp5.051.403$, termin ke-2 ($1{,}5X$) = Rp7.577.105, dan termin ke-3 ($2X$) = Rp10.102.807. Latihan: Hitung ulang jika bunga naik menjadi $11\%$/tahun.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas cicilan tetap bulanan KPR/KKB (milik Buku 10).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyelesaikan data Subbab 14.A; dirangkum artinya di Subbab 14.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan pangkat $0{,}5$ menjadi $1$ tahun karena enggan menghitung akar kuadrat $(1+i)^{1/2}$.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan total pembayaran dan beban bunga</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan total kas yang dibayarkan konsumen terhadap harga tunai awal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memisahkan total pokok dan total bunga implisit yang muncul akibat penundaan pembayaran.</p>
-  <h4>Poin bahasan</h4>
-  <p>Identitas $\text{Total Bunga} = (\text{Uang Muka} + \sum \text{Termin}) - \text{Harga Tunai}$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Persentase beban bunga $= \dfrac{\text{Total Bunga}}{L_0} \times 100\%$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Jumlahkan seluruh termin termasuk uang muka, lalu kurangkan harga tunai untuk melihat biaya waktu total.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 14.B, total termin $= 4{,}5X = Rp22.731.315$. Ditambah uang muka Rp5.000.000 menjadi Rp27.731.315, sehingga total bunga implisit $= Rp2.731.315$. Latihan: Hitung total bunga bila seluruh sisa dilunasi di bulan ke-12.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pengungkapan APR sesuai aturan perbankan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberi makna praktis pada angka Subbab 14.B; diuji di Subbab 14.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan uang muka ke dalam penyebut beban bunga seolah-olah uang muka itu ikut dibiayai bunga.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa kembali jadwal dengan simulasi saldo</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan pembayaran terakhir tepat menutup sisa utang hingga menjadi Rp0.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu melakukan penelusuran saldo (*roll-forward*) dari $t=0$ sampai $t=2$ untuk memvalidasi jadwal termin.</p>
-  <h4>Poin bahasan</h4>
-  <p>Penelusuran saldo: $B_{t_k} = B_{t_{k-1}}(1+i)^{t_k - t_{k-1}} - R_k$, berakhir di $B_T = 0$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Saldo akhir setelah termin terakhir wajib memenuhi $|B_T| \lt  $ Rp10 (toleransi pembulatan).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Mulai dari $B_0 = L_0$, gulirkan saldo antar-tanggal termin, kurangkan tiap pembayaran $R_k$, cek hasil akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 14.B: $B_{0{,}5} = 20\text{jt}(1{,}09)^{0{,}5} - Rp5.051.403 = Rp15.829.210$. Lanjutkan ke $t=1{,}5$ dan $t=2$ hingga tepat nol. Latihan: Tunjukkan langkah penuh $B_{1{,}5}$ dan $B_2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rincian pajak bunga atau akuntansi pendapatan bunga penjual.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memverifikasi hasil Subbab 14.B–C; ditutup audit titik fokus di Subbab 14.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengakumulasi saldo hanya setahun penuh untuk selang setengah tahun ($0{,}5$ tahun).</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa titik fokus pada soal cerita</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga konsistensi tanggal kontrak vs tanggal serah terima barang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali bahwa tanggal serah terima tidak selalu sama dengan tanggal pembayaran pertama.</p>
-  <h4>Poin bahasan</h4>
-  <p>Penetapan $t=0$ yang jelas pada tanggal transaksi/harga tunai berlaku. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika harga tunai berlaku di $t=0$, seluruh termin diukur relatif terhadap tanggal harga tunai tersebut.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tanyakan: 'Di tanggal berapa harga tunai tersebut berlaku?' Jadikan tanggal itu $t=0$ dan $f=0$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila harga tunai Rp25.000.000 berlaku 1 Januari dan termin pertama 1 Juli, maka $t_1 = 0{,}5$ tahun (bukan $t_1 = 0$). Latihan: Ubah jadwal bila penjual memberi diskon jika dibayar 1 bulan lebih awal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas klausa penyesuaian inflasi kontrak konstruksi panjang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 14; mengantar ke penaksiran saldo di Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap tanggal termin pertama selalu $t=0$ meskipun ada jarak 6 bulan dari tanggal harga tunai.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 15: Menaksir saldo</h2></summary>
-<p><strong>Catatan:</strong> Bab ini melatih keterampilan mengestimasi sisa utang atau saldo dana pada suatu titik tanggal tanpa harus menurunkan ulang semua arus ke awal, serta mengecek kewajaran angkanya secara cepat.</p>
-
-  <details>
-  <summary><h3>A. Contoh pembanding saldo prospektif vs retrospektif</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan cara menghitung saldo dari riwayat masa lalu (retrospektif) versus kewajiban tersisa (prospektif).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung saldo berjalan pada $t^*$ dari arus yang sudah terjadi dan menyadarinya sebagai nilai fokus di $t^*$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Persamaan saldo retrospektif: $B_{t^*} = L_0(1+i)^{t^*} - \sum_{t_k \le t^*} R_k(1+i)^{t^*-t_k}$ (Broverman, 2017, §3.1). Sumber: [S2] Broverman (2017) §3.1 (Retrospective &amp; Prospective Outstanding Balance).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada saat $B_{t^*}$ tepat melunasi sisa arus, $B_{t^*} = \sum_{t_k \gt  t^*} R_k(1+i)^{-(t_k-t^*)}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Akumulasikan seluruh kewajiban hingga $t^*$, lalu kurangkan akumulasi seluruh pembayaran yang sudah jatuh pada atau sebelum $t^*$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Utang Rp10.000.000 ($t=0$) pada $i=7\%$ sudah dibayar Rp3.500.000 ($t=1$) dan Rp4.000.000 ($t=2$). Sisa saldo di $t=3$ adalah $10(1{,}07)^3 - 3{,}5(1{,}07)^2 - 4(1{,}07) = Rp3.963.280$. Latihan: Hitung saldo yang sama tepat setelah pembayaran ke-2 di $t=2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas tabel amortisasi penuh berkolom bunga dan pokok (milik Buku 10).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memanfaatkan metode bergulir Bab 4.C dan Bab 14.D; diuji kewajarannya di Subbab 15.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung saldo di $t=3$ hanya dengan mengurangkan total nominal $10 - 3{,}5 - 4 = 2{,}5$ juta tanpa bunga berjalan.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa kewajaran taksiran saldo</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan estimasi mental cepat untuk menangkap kesalahan besar sebelum menghitung presisi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memperkirakan rentang saldo masuk akal menggunakan pendekatan bunga sederhana kasar.</p>
-  <h4>Poin bahasan</h4>
-  <p>Batas bawah/atas cepat: saldo nominal + perkiraan bunga periode aktif. Sumber: [S2] Broverman (2017) §3.1 (Retrospective &amp; Prospective Outstanding Balance).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $B_{t^*} \gt  0$ dengan bunga positif, saldo riil setelah akumulasi selalu melebihi selisih nominal ketika belum lunas di awal.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung selisih nominal kasar, tambahkan taksiran bunga $\approx i \times \text{saldo rata-rata} \times \text{lama tahun}$, lalu bandingkan dengan hasil eksak.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 15.A, pokok tersisa kasar $\approx 2{,}5$ juta; bunga berjalan selama 3 tahun pada saldo menyusut $\approx 0{,}07 \times (10+6{,}5+2{,}5) \approx 1{,}33$ juta $\implies$ taksiran $3{,}83$ juta. Nilai eksak Rp3.963.280 (masuk akal!). Latihan: Taksir cepat saldo untuk $i=12\%$ lalu bandingkan dengan hasil presisi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup metode proyeksi statistik berbasis regresi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberikan pengaman intuisi atas Subbab 15.A; disimpulkan di Subbab 15.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memperhitungkan bunga dari bunga ketika selang waktu sangat panjang ($\gt  5$ tahun).</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan status pelunasan saldo</h3></summary>
-  <p><strong>Catatan:</strong> Membaca tanda saldo $B_{t^*}$ sebagai kurang bayar (positif), lunas (nol), atau lebih bayar (negatif).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengambil kesimpulan kontraktual yang tepat dari tanda dan besar $B_{t^*}$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Interpretasi $B_{t^*} \gt  0$ (sisa utang), $B_{t^*} = 0$ (lunas tepat), dan $B_{t^*} \lt  0$ (kelebihan bayar/piutang). Sumber: [S2] Broverman (2017) §3.1 (Retrospective &amp; Prospective Outstanding Balance).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Nilai kelebihan bayar yang harus dikembalikan di $t^*$ adalah $|B_{t^*}|$ bila $B_{t^*} \lt  0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa tanda hasil akhir, nyatakan status dalam Bahasa Indonesia baku, dan sebutkan tanggal berlakunya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Karena $B_3 = Rp3.963.280 \gt  0$, debitur masih memiliki sisa kewajiban Rp3.963.280 tepat di $t=3$. Latihan: Tentukan berapa pembayaran tambahan di $t=2$ agar saldo di $t=3$ tepat menjadi $0$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas denda keterlambatan harian di luar suku bunga kesepakatan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerjemahkan angka Subbab 15.A–B menjadi keputusan jelas; dicatat di Subbab 15.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melaporkan angka saldo tanpa menyebut tanggal acuan berlakunya (padahal saldo terus berubah tiap periode akibat bunga).</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil taksiran dan saldo eksak</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan secara eksplisit antara angka taksiran kasar dan angka eksak di dalam laporan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis catatan saldo dengan label tegas mana angka estimasi dan mana angka akhir.</p>
-  <h4>Poin bahasan</h4>
-  <p>Format pelaporan: tanggal saldo, taksiran kasar, saldo eksak, dan selisih keduanya. Sumber: [S2] Broverman (2017) §3.1 (Retrospective &amp; Prospective Outstanding Balance).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Galat taksiran relatif $= \dfrac{|\text{Taksiran} - \text{Eksak}|}{\text{Eksak}} \times 100\%$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis kedua angka berdampingan agar pemeriksa dapat langsung melihat kewajaran hasil akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Per $t=3$ ($i=7\%$): taksiran kasar Rp3.830.000, saldo eksak Rp3.963.280, galat taksiran $\approx 0{,}8\%$.' Latihan: Lengkapi format catatan serupa untuk latihan Subbab 15.B.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup catatan kaki audit keuangan eksternal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjaga keterlacakan Bab 15; diperluas dengan latihan pada Subbab 15.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyajikan taksiran kasar sebagai angka tagihan akhir kepada pihak lain.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan saldo pada tanggal bebas</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung saldo yang langsung setara dengan melunasi seluruh sisa utang di tanggal antara.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menyusun persamaan nilai dengan $f = t^*$ untuk menentukan nilai pelunasan dipercepat (*early payoff*).</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep *payoff amount* pada tanggal $t^*$ di antara dua jadwal pembayaran. Sumber: [S2] Broverman (2017) §3.1 (Retrospective &amp; Prospective Outstanding Balance).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jumlah pelunasan dipercepat di $t^*$ adalah tepat sebesar $B_{t^*}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tetapkan $f = t^*$, bawa seluruh utang awal dan pembayaran yang sudah lewat ke $t^*$, lalu kurangkan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila debitur Subbab 15.A ingin melunasi seluruh sisa utang pada $t=2{,}5$, maka $B_{2{,}5} = B_2(1{,}07)^{0{,}5}$. Latihan: Hitung nilai numerik $B_{2{,}5}$ dan buktikan bahwa $B_{2{,}5}(1{,}07)^{0{,}5} = B_3$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas biaya penalti pelunasan dipercepat (*prepayment penalty*).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15; menjadi jembatan ke perbandingan keputusan di Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan langsung pembayaran yang belum jatuh tempo tanpa mendiskontokannya ke $t^*$.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 16: Arus kas dan keputusan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membandingkan dua atau tiga alternatif skema pembayaran/penerimaan yang tidak seragam memakai dasar tanggal fokus yang sama agar keputusan adil secara ekonomi.</p>
-
-  <details>
-  <summary><h3>A. Contoh kasus membandingkan tiga skema pembayaran</h3></summary>
-  <p><strong>Catatan:</strong> Menilai alternatif tunai, cicilan pendek, dan cicilan tunda pada tingkat bunga patokan yang sama.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih skema pembayaran paling murah (atau skema penerimaan paling bernilai) secara objektif melalui nilai sekarang di $f=0$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Perbandingan apel-dengan-apel (*apples-to-apples*): seluruh alternatif wajib dinilai pada $f$ dan $i$ yang sama. Sumber: [S1] Kellison (2009) §2.4; [S3] SOA Exam FM Syllabus (Equation of Value).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk biaya/pengeluaran: pilih skema dengan $PV_{\text{biaya}}$ **terkecil**. Untuk pendapatan/penerimaan: pilih skema dengan $PV_{\text{terima}}$ **terbesar**.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $PV_0$ tiap alternatif pada laju acuan $i$ yang sama, susun urut dari terbaik ke terburuk, lalu ukur selisihnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pemasok menawarkan tiga opsi pembayaran pada $i=10\%$: (A) tunai Rp15.000.000 (Rp15.000.000); (B) Rp5jt di $t=0$ + Rp6jt di $t=1$ + Rp6jt di $t=2$ (Rp15.413.223); (C) Rp8,5jt di $t=1$ + Rp9,5jt di $t=3$ (Rp14.864.763). Opsi termurah bagi pembeli adalah B. Latihan: Ulangi perbandingan jika bunga acuan naik menjadi $15\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas NPV proyek investasi korporat multi-faktor atau risiko arus kas (milik Buku 19).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan semua keterampilan Bab 1–15 pada situasi pilihan; diperiksa di Subbab 16.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih opsi A semata-mata karena total nominalnya Rp15.000.000 paling kecil dibanding Rp17.000.000 dan Rp18.000.000.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil keputusan di titik fokus lain</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa peringkat ketiga opsi tidak berubah bila dibandingkan di $f=3$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengonfirmasi bahwa peringkat pilihan bersifat invarian terhadap perubahan titik fokus di bawah bunga majemuk.</p>
-  <h4>Poin bahasan</h4>
-  <p>Invarian urutan $PV_A \lt  PV_B \iff FV_A \lt  FV_B$ untuk semua $f$ dan $i \gt  -1$. Sumber: [S1] Kellison (2009) §2.4; [S3] SOA Exam FM Syllabus (Equation of Value).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mengalikan seluruh nilai $PV_0$ dengan konstanta positif $(1+i)^f$ mempertahankan urutan peringkat.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $FV_3$ untuk opsi A, B, dan C pada $i=10\%$, lalu pastikan peringkatnya tetap sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di $f=3$: Opsi A = Rp19.965.000, Opsi B = Rp20.515.000, Opsi C = Rp19.785.000 (Opsi B tetap termurah!). Latihan: Hitung selisih penghematan Opsi B terhadap Opsi A di $f=0$ dan $f=3$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak berlaku bila setiap alternatif dikenakan suku bunga pembiayaan yang berbeda (harus dianalisis terpisah).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memvalidasi Subbab 16.A; dirumuskan sebagai kesimpulan di Subbab 16.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan $f=0$ untuk opsi A namun $f=3$ untuk opsi C saat membandingkan.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan kepekaan pilihan terhadap suku bunga</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kapan urutan dua opsi dapat berbalik akibat kenaikan atau penurunan bunga acuan $i$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengenali secara intuitif bahwa suku bunga tinggi menguntungkan pihak yang membayar lebih lambat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Konsep titik potong (*crossover rate*) kualitatif antara skema tunai dan skema tunda. Sumber: [S1] Kellison (2009) §2.4; [S3] SOA Exam FM Syllabus (Equation of Value).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Opsi lebih lambat menjadi semakin murah relatif terhadap opsi tunai seiring meningkatnya $i$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Amati apakah opsi C (paling lambat) mengejar opsi B dan A saat $i$ digeser naik dari $10\%$ ke $15\%$ atau $20\%$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $i=10\%$, Opsi C (Rp14.864.763) masih lebih mahal dari B (Rp15.413.223). Pada $i=15\%$, cek ulang: C = Rp13.637.709 vs B = Rp14.754.253 — kini C justru termurah! Latihan: Tentukan opsi mana terbaik pada $i=8\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan analitik *crossover rate* polinomial tinggi tidak dibahas di buku ini (lihat Buku 19).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperkaya simpulan Subbab 16.A–B; dicatat di Subbab 16.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan satu opsi 'selamanya terbaik' tanpa menyebut pada tingkat bunga acuan berapa peringkat itu berlaku.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat rekomendasi keputusan yang terukur</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan rekomendasi lengkap dengan asumsi bunga acuan, nilai setara, dan besar penghematan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menulis memo keputusan singkat 3–4 kalimat berbasis angka terverifikasi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Elemen memo wajib: pilihan terpilih, laju bunga acuan, nilai PV tiap opsi, dan selisih penghematan terhadap alternatif kedua. Sumber: [S1] Kellison (2009) §2.4; [S3] SOA Exam FM Syllabus (Equation of Value).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penghematan saat ini $= PV_{\text{opsi lain}} - PV_{\text{opsi terpilih}}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Nyatakan syarat asumsi bunga di kalimat pertama agar rekomendasi tetap akurat bila kondisi pasar berubah.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'Pada bunga acuan $i=10\%$ efektif/tahun, Opsi B (Rp15.413.223) adalah skema termurah, menghemat Rp-413.223 dibanding tunai Opsi A (Rp15.000.000).' Latihan: Tulis memo keputusan untuk hasil latihan $i=15\%$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pertimbangan hukum garansi atau hubungan pemasok di luar arus kas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup aspek pelaporan Bab 16; diikuti latihan tambahan di Subbab 16.E dan cek fokus di 16.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis rekomendasi tanpa menyebutkan laju bunga acuan yang digunakan.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun perbandingan dua tawaran</h3></summary>
-  <p><strong>Catatan:</strong> Melatih kecepatan menyamakan dua tawaran dengan jadwal tak sama menjadi satu keputusan tunggal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan dua skema pembayaran yang memiliki uang muka, bonus, atau potongan harga tunai berbeda.</p>
-  <h4>Poin bahasan</h4>
-  <p>Integrasi diskon tunai ke sisi $t=0$ dan biaya admin tambahan ke titik waktunya. Sumber: [S1] Kellison (2009) §2.4; [S3] SOA Exam FM Syllabus (Equation of Value).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bandingkan $PV_{\text{Skema 1}}(f)$ vs $PV_{\text{Skema 2}}(f)$ pada satu titik fokus bersama.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Daftarkan semua arus tiap skema secara terpisah, hitung PV keduanya, dan tentukan mana yang lebih efisien.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Harga Rp12.000.000 diskon tunai 5% (Rp11.400.000 di $t=0$) vs bayar Rp4.000.000 di $t=0$ dan Rp8.500.000 di $t=1$ pada $i=10\%$. Skema cicilan memiliki PV Rp11.727.273 (lebih mahal Rp327.273). Latihan: Tentukan berapa besar cicilan maksimal di $t=1$ agar kedua skema tepat setara.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas perhitungan pajak penghasilan atas diskon.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memantapkan Subbab 16.A–D; dicek titik fokusnya di Subbab 16.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memasukkan pengurangan diskon tunai 5% sehingga membandingkan Rp12.000.000 penuh.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa kesamaan titik fokus antar-opsi</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah perbandingan timpang akibat perbedaan tanggal evaluasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memeriksa bahwa seluruh alternatif memiliki tanggal acuan $t=0$, satuan waktu, dan laju bunga efektif yang sama.</p>
-  <h4>Poin bahasan</h4>
-  <p>Daftar periksa kesetaraan tiga parameter: $(f, \text{satuan } t, i_{\text{eff}})$. Sumber: [S1] Kellison (2009) §2.4; [S3] SOA Exam FM Syllabus (Equation of Value).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketiga parameter wajib identik di seluruh opsi yang dibandingkan.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Cocokkan header tabel tiap opsi sebelum mengambil selisih PV.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila Opsi 1 memakai bunga $j_2 = 10\%$ (efektif $10{,}25\%$/thn) sedangkan Opsi 2 memakai $i=10\%$/thn, samakan dulu ke satu laju efektif yang disepakati. Latihan: Temukan ketidaksamaan parameter pada contoh dua tawaran di soal latihan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemodelan risiko kredit berbeda antar-penerbit.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16; mengarah ke gabungan persamaan nilai Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membandingkan langsung $PV_0$ opsi pertama terhadap $FV_2$ opsi kedua.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Gabungan persamaan nilai</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menggabungkan beberapa sub-keterampilan sekaligus — arus bertumpuk, pembayaran sebagian di $t=0$, rasio pembayaran, dan pergeseran titik fokus — dalam satu alur penyelesaian utuh.</p>
-
-  <details>
-  <summary><h3>A. Membaca soal gabungan multi-syarat</h3></summary>
-  <p><strong>Catatan:</strong> Mengurai soal panjang menjadi daftar fakta terpisah sebelum menulis satu simbol pun.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memisahkan kewajiban lama, pelunasan baru, suku bunga berlaku, dan syarat proporsional dari satu soal terpadu.</p>
-  <h4>Poin bahasan</h4>
-  <p>Teknik pemecahan blok: (1) Kewajiban Lama, (2) Pelunasan Baru, (3) Parameter Bunga, (4) Pertanyaan. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tidak ada rumus baru; fokus pada kelengkapan pemodelan informasi.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Buat dua kotak di kertas kerja: 'Lama' di kiri dan 'Baru' di kanan, lalu pindahkan setiap fakta dari soal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dua utang Rp4.000.000 ($t=1$) dan Rp8.000.000 ($t=3$) pada $i=6\%$ diganti oleh pembayaran segera Rp2.000.000 ($t=0$), $X$ ($t=2$), dan $2X$ ($t=4$). Kotak Lama berisi 2 arus; kotak Baru berisi 3 arus. Latihan: Pecah satu soal gabungan 6 arus menjadi dua kotak serupa.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas soal gabungan yang melibatkan anuitas panjang (milik Buku 06–08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan teknik Bab 4, 6, dan 14; disusun persamaannya pada Subbab 17.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menulis rumus panjang tanpa memilah mana utang lama dan mana pembayaran baru.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun persamaan nilai gabungan</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah dua kotak fakta menjadi satu persamaan nilai bersih dan seimbang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memindahkan komponen konstan sisi baru ke sisi lama agar variabel $X$ berdiri terpisah.</p>
-  <h4>Poin bahasan</h4>
-  <p>Penggabungan konstanta di satu sisi: $\sum L_j v^{s_j} - \sum R_{\text{konstan}} v^{t_k} = X \sum c_m v^{t_m}$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk di $f=0$ untuk contoh Subbab 17.A: $(4v + 8v^3) - 2 = X(v^2 + 2v^4)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis seluruh suku terlebih dahulu, cek $t_k + e = f$, baru kelompokkan suku tanpa $X$ di sisi kiri.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Memindahkan pembayaran segera Rp2.000.000 ke kiri membuat sisi kiri berisi nilai bersih yang tersisa untuk didanai oleh $X$ dan $2X$. Latihan: Tulis versi $f=4$ dari persamaan Subbab 17.A.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas pemodelan ketidakpastian probabilistik (di luar cakupan buku).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerjemahkan kotak Subbab 17.A; dihitung numerik pada Subbab 17.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengganti tanda pembayaran Rp2.000.000 dari $+$ menjadi $-$ saat memindahkannya dari sisi kanan ke sisi kiri.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung solusi gabungan secara presisi</h3></summary>
-  <p><strong>Catatan:</strong> Mengeksekusi perhitungan multi-suku tanpa kehilangan akurasi desimal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjaga minimal 6 desimal di langkah antara untuk menghasilkan $X$ akurat hingga rupiah terdekat.</p>
-  <h4>Poin bahasan</h4>
-  <p>Langkah hitung berurutan: nilai lama, dikurangi konstanta, dibagi koefisien total $X$. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada contoh Subbab 17.A ($i=6\%$): diperoleh $X$ dengan rumus eksak tertutup.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung sisi kiri penuh, simpan ke memori kalkulator, hitung koefisien $X$, lalu lakukan pembagian sekali di akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $PV_{\text{lama}} = Rp10.490.539$; dikurangi Rp2.000.000 menjadi Rp8.490.539; koefisien $X = 1/1{,}06^2 + 2/1{,}06^4 = 2.474184$; diperoleh $X = Rp3.431.653$ dan $2X = Rp6.863.305$. Latihan: Ulangi perhitungan memakai $f=4$ dan bandingkan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup penggunaan perangkat lunak CAS simbolik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyelesaikan persamaan Subbab 17.B; diuji ulang di Subbab 17.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan setiap suku antara ke ribuan rupiah sehingga jawaban akhir melenceng jauh.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil gabungan lewat dua cara</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan solusi memenuhi keseimbangan penuh baik lewat $PV_0$ maupun lewat $FV_T$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memvalidasi bahwa selisih antara jadwal lama dan jadwal baru bernilai nol pada kedua titik uji.</p>
-  <h4>Poin bahasan</h4>
-  <p>Uji ganda: `PV_lama(0) == PV_baru(0)` dan `FV_lama(T) == FV_baru(T)`. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selisih $|PV_{\text{lama}}(0) - PV_{\text{baru}}(0)| \lt  $ Rp10.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Masukkan $X$ dan $2X$ yang diperoleh kembali ke jadwal baru, lalu jumlahkan nilai di $t=0$ dan di $t=4$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jadwal baru di $t=0$: $2.000.000 + Rp3.431.653/1{,}06^2 + Rp6.863.305/1{,}06^4 = Rp10.490.539$ (cocok dengan Rp10.490.539!). Latihan: Verifikasi pula pada $f=2$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas audit eksternal sistem perbankan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjamin keandalan Subbab 17.C; dirapikan dengan cek fokus di Subbab 17.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya mengecek kembali pembagian terakhir tanpa menguji apakah jadwal baru benar-benar setara jadwal lama.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa titik fokus akhir pada soal gabungan</h3></summary>
-  <p><strong>Catatan:</strong> Memastikan tidak ada arus terlewat atau salah posisi sebelum memasuki kajian kasus penuh di Bab 18.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjalankan daftar periksa menyeluruh (jumlah arus, tanda, satuan, fokus) dalam satu menit.</p>
-  <h4>Poin bahasan</h4>
-  <p>Daftar periksa 4 langkah final dari Bab 11.D diterapkan ke soal gabungan. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Seluruh suku wajib lulus aturan $t_k + e_k = f$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Coret satu per satu item daftar periksa pada lembar kerja.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 2 arus lama + 3 arus baru = 5 arus total; seluruhnya konsisten di $f=0$ (atau $f=4$) dengan bunga efektif $6\%$/tahun. Latihan: Terapkan daftar periksa pada satu soal gabungan baru pilihan sendiri.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas dokumentasi akuntansi lanjutan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17; membuka kajian kasus dunia nyata Bab 18.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan daftar periksa karena merasa sudah yakin dengan angka dari kalkulator.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 18: Kajian kasus restrukturisasi utang</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan satu kajian kasus menyeluruh: merancang ulang jadwal utang perusahaan yang sedang mengalami tekanan likuiditas dengan menggunakan persamaan nilai pada tingkat bunga kesepakatan baru.</p>
-
-  <details>
-  <summary><h3>A. Membaca tawaran restrukturisasi utang</h3></summary>
-  <p><strong>Catatan:</strong> Mengidentifikasi kewajiban awal yang membebani arus kas jangka pendek dan usulan jadwal pengganti.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memetakan tiga tagihan jatuh tempo lama versus satu uang muka kecil plus tiga pembayaran tunda baru.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pemetaan profil likuiditas awal vs usulan; pencatatan laju bunga kesepakatan restrukturisasi (Kellison, 2009, §2.4). Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5 &amp; §3.1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jadwal lama: Rp20jt ($t=1$), Rp30jt ($t=2$), Rp50jt ($t=3$). Tawaran baru: Rp10jt ($t=0$), $X$ ($t=2$), $X$ ($t=4$), $2X$ ($t=5$) pada $i=10\%$/tahun.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis jadwal lama dan baru berdampingan beserta alasan bisnis mengapa pembayaran digeser ke tahun ke-4 dan ke-5.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Penggeseran ini bertujuan menurunkan kewajiban tahun pertama dari Rp20jt menjadi Rp10jt (penghematan kas sementara Rp10jt di $t=1$). Latihan: Gambar diagram arus kas dua baris untuk jadwal lama dan jadwal baru.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup aspek hukum kepailitan, jaminan agunan, atau pemotongan pokok (*haircut*).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan seluruh perangkat Bab 1–17 pada kasus nyata; disusun persamaannya di Subbab 18.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampur bunga kontrak lama dengan bunga kesepakatan baru tanpa alasan yang tertulis.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun persamaan restrukturisasi</h3></summary>
-  <p><strong>Catatan:</strong> Menyetarakan nilai sekarang kewajiban lama dan jadwal baru di tanggal efektif restrukturisasi ($f=0$).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu merumuskan persamaan nilai yang menjamin tidak ada pihak yang dirugikan secara nilai waktu uang pada $i=10\%$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Asas kesetaraan ekonomi restrukturisasi (*net present value neutrality* pada tingkat bunga kesepakatan $i$). Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5 &amp; §3.1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\sum L_j (1+i)^{-s_j} = \text{DP} + X \left(v^2 + v^4 + 2v^5\right)$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $PV_{\text{lama}}(0)$, kurangkan pembayaran segera di $t=0$, dan susun koefisien $X$ untuk tahun ke-2, ke-4, dan ke-5.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $PV_{\text{lama}}(0) = 20v + 30v^2 + 50v^3 = Rp80.540.947$. Sisa yang harus ditutup oleh pembayaran tunda $= Rp70.540.947$. Latihan: Tulis persamaan setara jika disepakati pada titik fokus $f=5$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Biaya administrasi restrukturisasi atau denda keterlambatan tidak dimasukkan ke persamaan dasar ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan pemetaan Subbab 18.A; diselesaikan numerik di Subbab 18.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan total nominal lama Rp100jt dengan $10 + 4X$ tanpa faktor waktu.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung jadwal baru dan memverifikasi saldo</h3></summary>
-  <p><strong>Catatan:</strong> Memperoleh besar pembayaran $X$ dan $2X$ serta mengecek pelunasan akhir di $t=5$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung seluruh angka nominal jadwal baru dan membuktikan saldo akhir tepat nol pada $t=5$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Perhitungan koefisien $v^2 + v^4 + 2v^5$ pada $i=10\%$ dan penelusuran saldo akhir. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5 &amp; §3.1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$X = \dfrac{PV_{\text{lama}}(0) - 10.000.000}{v^2 + v^4 + 2v^5}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung pembilang dan penyebut dengan presisi penuh, peroleh $X$ dan $2X$, lalu verifikasi $PV_{\text{baru}}(0) = PV_{\text{lama}}(0)$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Koefisien $X = 2.751302$; diperoleh $X = Rp25.639.111$ dan pembayaran akhir $2X = Rp51.278.222$. Cek: $PV_{\text{baru}}(0) = Rp80.540.947$. Latihan: Hitung ulang jika pembayaran akhir dikurangi menjadi $1{,}5X$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas model penjadwalan ulang berbasis anuitas tetap tahunan (lihat Buku 10–11).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyelesaikan persamaan Subbab 18.B; ditafsirkan pada Subbab 18.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa membedakan koefisien $2$ pada pembayaran $t=5$ dari pembayaran $X$ di $t=2$ dan $t=4$.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan dampak likuiditas dan total biaya nominal</h3></summary>
-  <p><strong>Catatan:</strong> Mengevaluasi *trade-off* antara kelonggaran kas jangka pendek dan kenaikan total nominal jangka panjang.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan mengapa total kas nominal naik di atas Rp100.000.000 meskipun transaksi tetap adil pada $i=10\%$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Perbandingan total nominal baru vs lama; perbandingan beban kas tahun 1–3 vs tahun 4–5. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5 &amp; §3.1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selisih nominal total $= (10.000.000 + 4X) - 100.000.000$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sajikan total nominal baru, selisihnya terhadap Rp100jt, dan perubahan puncak beban kas tahunan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Total nominal baru $= Rp112.556.443$, naik Rp12.556.443 akibat perpanjangan tenor ke $t=4$ dan $t=5$, tetapi kewajiban tahun 1–3 turun drastis menjadi Rp35.639.111. Latihan: Jelaskan bagi siapa skema ini masuk akal dan risikonya di $t=5$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup analisis rasio keuangan DSCR perusahaan secara menyeluruh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyimpulkan hasil Subbab 18.C; dirapikan menjadi dokumen ringkas di Subbab 18.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menilai restrukturisasi gagal semata-mata karena total rupiah nominalnya naik.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil restrukturisasi dalam ringkasan formal</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun satu lembar ringkasan eksekutif perbandingan jadwal lama vs jadwal baru.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuat tabel perbandingan tahun demi tahun lengkap dengan kolom selisih arus dan bukti kesetaraan PV.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tabel ringkas 6 baris ($t=0..5$) dengan kolom `Lama`, `Baru`, `Selisih`, dan `PV(10%)`. Sumber: [S1] Kellison (2009) §2.4; [S2] Broverman (2017) §1.5 &amp; §3.1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Total kolom `PV(10%) Lama` wajib sama dengan `PV(10%) Baru`.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Isi tiap baris $t=0..5$, jumlahkan kolom nominal dan kolom PV, dan cantumkan catatan asumsi bunga $10\%$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Baris total mencatat Lama = Rp100.000.000 (PV Rp80.540.947) dan Baru = Rp112.556.443 (PV Rp80.540.947). Latihan: Buat tabel lengkap untuk kasus latihan Subbab 18.C ($1{,}5X$ di $t=5$).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup klausul hukum akta perjanjian utang baru.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Bab 18; mengantar ke analisis kepekaan satu arus pada Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyajikan jadwal baru tanpa mencantumkan baris pembuktian kesetaraan PV.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Kepekaan persamaan nilai pada satu arus</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini menganalisis bagaimana perubahan nominal atau pergeseran waktu pada satu arus tunggal memengaruhi nilai sekarang total, tanpa perlu menghitung ulang keseluruhan jadwal.</p>
-
-  <details>
-  <summary><h3>A. Mengganti satu arus dalam jadwal</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan rumus selisih cepat ketika satu arus $CF_m$ berubah sebesar $\Delta CF_m$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memanfaatkan kelinearan nilai sekarang untuk langsung menghitung dampak $\Delta PV_0 = \Delta CF_m \cdot v^{t_m}$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Prinsip superposisi dan kelinearan operator nilai sekarang terhadap arus kas individual. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika hanya arus di $t_m$ berubah dari $CF_m$ menjadi $CF_m + \Delta CF_m$, maka $\Delta PV_0 = \Delta CF_m (1+i)^{-t_m}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Identifikasi tanggal arus yang berubah $t_m$, hitung besar perubahannya $\Delta CF_m$, lalu diskontokan hanya suku itu ke titik fokus.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menambah satu pembayaran sebesar Rp1.000.000 di $t=2$ pada $i=8\%$ langsung menaikkan $PV_0$ sebesar $1.000.000/1{,}08^2 = $ Rp857.339 tanpa menyentuh arus lain. Latihan: Hitung dampak jika arus Rp1.000.000 di $t=2$ justru dikurangi Rp1.000.000.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sensitivitas simultan terhadap perubahan laju bunga (durasi/konveksitas, milik Buku 16 dan 24).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memanfaatkan sifat aljabar Bab 2–5 sebagai jalan pintas analitis; dicontohkan penuh di Subbab 19.B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung ulang seluruh sepuluh arus dalam tabel padahal hanya satu angka yang berubah.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh selisih satu pembayaran</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung dampak penambahan dan penundaan satu arus pada jadwal 3 pembayaran.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan dua jenis gangguan: perubahan nominal ($\Delta CF$) vs penundaan waktu ($\Delta t$).</p>
-  <h4>Poin bahasan</h4>
-  <p>Perubahan waktu dari $t_m$ ke $t_m + \Delta t$: $\Delta PV_0 = CF_m (v^{t_m + \Delta t} - v^{t_m})$. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Faktor pengali penundaan: $PV_{\text{baru}}/PV_{\text{lama}}$ pada suku tersebut adalah $v^{\Delta t} = (1+i)^{-\Delta t}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pisahkan gangguan nominal dan gangguan waktu, hitung $\Delta PV_0$ masing-masing, lalu bandingkan besarnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jadwal dasar ($i=8\%$): Rp5jt ($t=1$), Rp7jt ($t=2$), Rp10jt ($t=4$) memiliki $PV_{\text{dasar}} = Rp17.981.300$. Menambah Rp1jt di $t=2$ memberi $PV_{\text{baru}} = Rp18.838.639$ (selisih Rp857.339). Latihan: Hitung penurunan PV jika pembayaran Rp7jt di $t=2$ ditunda 1 tahun menjadi $t=3$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup analisis sensitivitas skenario makroekonomi multi-variabel.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan rumus Subbab 19.A; diverifikasi pada Subbab 19.C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira menunda pembayaran 1 tahun mengurangi nilainya sebesar $i \cdot CF_m$ alih-alih $CF_m v^{t_m}(1 - v)$.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa nilai sekarang baru secara langsung</h3></summary>
-  <p><strong>Catatan:</strong> Memvalidasi rumus selisih cepat dengan menghitung ulang jadwal lengkap sebagai kontrol.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan bahwa $PV_{\text{dasar}} + \Delta PV_0$ tepat sama dengan $PV_{\text{lengkap baru}}$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Uji identitas linearitas $PV(CF + \Delta) = PV(CF) + PV(\Delta)$. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selisih $|(PV_{\text{dasar}} + \Delta PV_0) - PV_{\text{lengkap baru}}| = 0$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung ulang seluruh arus dengan nilai baru, kurangkan dengan $PV_{\text{dasar}}$, dan cocokkan dengan $\Delta PV_0$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Rp17.981.300 + Rp857.339 = Rp18.838.639, tepat sama dengan Rp18.838.639. Latihan: Lakukan uji serupa untuk kasus penundaan waktu pada latihan Subbab 19.B.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penggunaan fitur *Data Table* spreadsheet.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memverifikasi Subbab 19.B; mengarah ke kesimpulan kepekaan di Subbab 19.D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memperhitungkan tanda minus ketika arus yang berubah adalah arus keluar.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan kepekaan relatif tiap arus</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa perubahan nominal yang sama memberi dampak PV lebih besar bila terjadi lebih awal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu mengurutkan arus mana dalam suatu jadwal yang paling sensitif terhadap perubahan nominal Rp1.000.000.</p>
-  <h4>Poin bahasan</h4>
-  <p>Turunan parsial $\frac{\partial PV_0}{\partial CF_k} = v^{t_k}$ yang menurun secara eksponensial terhadap $t_k$. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $i \gt  0$ dan $t_1 \lt  t_2$, berlaku $v^{t_1} \gt  v^{t_2}$, sehingga arus lebih awal selalu lebih peka per rupiah.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan nilai $v^{t_k}$ untuk setiap tanggal arus; arus dengan $t_k$ terkecil memiliki dampak PV terbesar per unit perubahan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada $i=8\%$, tambahan Rp1jt di $t=1$ bernilai Rp925.926, di $t=2$ bernilai Rp857.339, dan di $t=4$ hanya Rp735.030. Latihan: Tentukan rasio kepekaan arus $t=1$ dibanding arus $t=4$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas turunan terhadap $i$ (durasi termodifikasi, milik Buku 16 dan 24).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyimpulkan inti konseptual Bab 19; dirapikan di Subbab 19.E.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyangka arus yang nominalnya paling besar di akhir tenor pasti paling peka per rupiah perubahan.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat selisih nilai dan dampak ke variabel $X$</h3></summary>
-  <p><strong>Catatan:</strong> Menerjemahkan perubahan satu arus menjadi penyesuaian langsung pada pembayaran penyeimbang $X$.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung seberapa besar $X$ bergeser bila satu arus lain berubah tanpa mengulang dari awal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Hubungan $\Delta X = \dfrac{\Delta PV_0}{\sum c_k v^{t_k}}$ (bila koefisien penyeimbang diketahui). Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Format catatan: arus berubah, $\Delta CF_m$, $\Delta PV_0$, dan dampak $\Delta X$ (bila ada).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Catat perubahan nominal, efeknya pada PV di titik fokus, dan efeknya pada arus penyeimbang.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika perubahan Rp1.000.000 di $t=2$ (Rp857.339) harus diimbangi oleh satu pembayaran tunggal di $t=4$ pada $i=8\%$, maka kompensasi di $t=4$ adalah Rp1.166.400. Latihan: Hitung kompensasi setara bila dilakukan di $t=0$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas negosiasi legal perubahan jadwal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan Bab 19 dengan konsep persamaan nilai Bab 2; dicek titik fokusnya di Subbab 19.F.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memindahkan $\Delta CF_m$ dari $t=2$ ke $t=4$ tanpa mengakumulasikannya dengan $(1+i)^{4-2}$.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik fokus pada analisis kepekaan</h3></summary>
-  <p><strong>Catatan:</strong> Menutup buku dengan memastikan selisih nilai dapat dievaluasi di tanggal fokus mana pun secara konsisten.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Pembaca mampu memverifikasi bahwa $\Delta PV_f = \Delta CF_m (1+i)^{f - t_m}$ konsisten dengan $\Delta PV_0 (1+i)^f$.</p>
-  <h4>Poin bahasan</h4>
-  <p>Konfirmasi akhir independensi titik fokus pada seluruh perhitungan buku. Sumber: [S2] Broverman (2017) §1.5; [S3] SOA Exam FM Syllabus (Time Value of Money).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>$\Delta PV_f = \Delta PV_0 (1+i)^f = \Delta CF_m (1+i)^{f - t_m}$.</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Pilih satu $f$ acak (misal $f=4$), hitung $\Delta PV_4$ langsung dari arus berubah, lalu cocokkan dengan $\Delta PV_0 (1+i)^4$.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Subbab 19.A ($\Delta CF_2 = $ Rp1jt, $i=8\%$), di $f=4$: $\Delta PV_4 = 1.000.000(1{,}08)^2 = Rp1.166.400$, tepat sama dengan Rp1.166.400. Latihan: Uji konsistensi serupa di $f=1$.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas penyesuaian buku lanjutan (Buku 10 amortisasi, Buku 16 obligasi, Buku 19 NPV/IRR, Buku 24 imunisasi).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup Buku 09 secara utuh dan menyerahkan pembaca ke Buku 10 (Pinjaman dan Amortisasi) serta kelompok lanjutan Matematika Keuangan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa faktor konversi dari $f=0$ ke $f=4$ juga berlaku sama untuk selisih $\Delta PV$.</p>
-  </details>
-
-</details>
