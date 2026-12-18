@@ -41,9 +41,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Saham biasa = klaim residual setelah utang &amp; preferen.</li>
-    <li>Menunjukkan hak pemegang saham biasa pada studi kasus numerik.</li>
+    <li>Hak pemegang saham biasa: Saham biasa = klaim residual setelah utang &amp; preferen.</li>
     <li>Mengenali hak suara, klaim residual atas laba, dan keterbatasan tanggung jawab pemilik saham.</li>
+    <li>Patokan hitung: Emiten berutang 600 dan beraset 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -52,9 +52,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutkan prioritas klaim likuidasi dari kreditur hingga pemegang saham biasa.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 1A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 1A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Saham biasa = klaim residual setelah utang &amp; preferen berdasarkan hak pemegang saham biasa.</li>
+    <li>Terapkan langkah operasional: Urutkan prioritas klaim likuidasi dari kreditur hingga pemegang saham biasa.</li>
+    <li>Verifikasi angka uji terhadap hasil Emiten berutang 600 dan beraset 1.000 menyisakan ekuitas residual.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -82,9 +82,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: r = (D_1 / P_0) + [(P_1 - P_0) / P_0].</li>
-    <li>Memetakan dua sumber return saham: dividen dan capital gain pada studi kasus numerik.</li>
+    <li>Dua sumber return saham: dividen dan capital gain: r = (D_1 / P_0) + [(P_1 - P_0) / P_0].</li>
     <li>Memecah return total pemegang saham menjadi yield dividen dan pertumbuhan harga.</li>
+    <li>Patokan hitung: Beli 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -93,9 +93,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung dividend yield dan capital gain yield secara terpisah lalu jumlahkan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 1B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 1B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi r = berdasarkan dua sumber return saham: dividen dan capital gain.</li>
+    <li>Terapkan langkah operasional: Hitung dividend yield dan capital gain yield secara terpisah lalu jumlahkan.</li>
+    <li>Verifikasi angka uji terhadap hasil Beli 2.000, terima dividen 100, harga akhir 2.160 menghasilkan 5%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -123,9 +123,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: BV = Ekuitas / Lembar;  V_0 = PV(arus kas masa depan).</li>
-    <li>Menyelaraskan nilai nominal, nilai buku, pasar, dan intrinsik pada studi kasus numerik.</li>
+    <li>Nilai nominal, nilai buku, pasar, dan intrinsik: BV = Ekuitas / Lembar;  V_0 = PV(arus kas masa depan).</li>
     <li>Membedakan empat definisi nilai saham agar tidak keliru menafsirkan murah/mahalnya saham.</li>
+    <li>Patokan hitung: Saham dengan BV 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -134,9 +134,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan harga pasar P_0 terhadap nilai intrinsik V_0 guna mengambil keputusan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 1C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 1C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi BV = Ekuitas / Lembar;  V_0 = PV berdasarkan nilai nominal, nilai buku, pasar, dan intrinsik.</li>
+    <li>Terapkan langkah operasional: Bandingkan harga pasar P_0 terhadap nilai intrinsik V_0 guna mengambil keputusan.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham dengan BV 1.200, harga pasar 1.900, dan nilai intrinsik 2.1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -164,9 +164,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: k = r_f + β · (r_m - r_f).</li>
-    <li>Memvalidasi hubungan risiko dan required return (k) pada studi kasus numerik.</li>
+    <li>Hubungan risiko dan required return (k): k = r_f + β · (r_m - r_f).</li>
     <li>Mengaitkan risiko bisnis/pasar saham dengan tingkat imbal hasil disyaratkan investor.</li>
+    <li>Patokan hitung: Pada r_f=6%, β=1,2, ERP=5%, tingkat diskonto disyaratkan adalah k = 6% + 6% = 12%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -175,9 +175,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Masukkan suku bunga bebas risiko r_f, beta β, dan premi risiko pasar ERP.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 1D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 1D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi k = r_f + β · berdasarkan hubungan risiko dan required return (k).</li>
+    <li>Terapkan langkah operasional: Masukkan suku bunga bebas risiko r_f, beta β, dan premi risiko pasar ERP.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada r_f=6%, β=1,2, ERP=5%, tingkat diskonto disyaratkan adalah k.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -205,9 +205,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: DDM (arus dividen) vs Relatif (P/E, P/BV).</li>
-    <li>Mengaitkan peta pendekatan valuasi ekuitas pada studi kasus numerik.</li>
+    <li>Peta pendekatan valuasi ekuitas: DDM (arus dividen) vs Relatif (P/E, P/BV).</li>
     <li>Memetakan model DDM, kelipatan P/E, serta batasan saham tanpa dividen.</li>
+    <li>Patokan hitung: Bank matang cocok memakai DDM/PBV, sedangkan startup teknologi lebih tepat memakai proyeksi arus kas bebas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -216,9 +216,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih model sesuai kematangan perusahaan dan konsistensi pembagian dividen.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 1E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 1E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi DDM berdasarkan peta pendekatan valuasi ekuitas.</li>
+    <li>Terapkan langkah operasional: Pilih model sesuai kematangan perusahaan dan konsistensi pembagian dividen.</li>
+    <li>Verifikasi angka uji terhadap hasil Bank matang cocok memakai DDM/PBV, sedangkan startup teknologi le.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -253,9 +253,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: P_0 = (D_1 + P_1) / (1 + k).</li>
-    <li>Membedakan ddm satu periode pemilikan pada studi kasus numerik.</li>
+    <li>DDM satu periode pemilikan: P_0 = (D_1 + P_1) / (1 + k).</li>
     <li>Menghitung nilai sekarang dividen tahun depan dan harga jual estimasi P_1.</li>
+    <li>Patokan hitung: Dengan D_1=105, P_1=2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -264,9 +264,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Diskontokan kedua arus kas akhir tahun pertama memakai required return k.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 2A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 2A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 = berdasarkan ddm satu periode pemilikan.</li>
+    <li>Terapkan langkah operasional: Diskontokan kedua arus kas akhir tahun pertama memakai required return k.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan D_1=105, P_1=2.205, dan k=10%, nilai wajar adalah P_0 = 2..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -294,9 +294,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: P_0 = Σ_{t=1}^H D_t/(1+k)^t + P_H/(1+k)^H.</li>
-    <li>Menguraikan ddm multiperiode h tahun pada studi kasus numerik.</li>
+    <li>DDM multiperiode H tahun: P_0 = Σ_{t=1}^H D_t/(1+k)^t + P_H/(1+k)^H.</li>
     <li>Menilai saham yang disimpan selama H tahun sebelum dilepas di harga P_H.</li>
+    <li>Patokan hitung: Saham dengan D_1=100, D_2=110, P_2=2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -305,9 +305,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buat tabel arus kas tahun 1..H lalu jumlahkan seluruh nilai sekarangnya.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 2B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 2B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 = Σ_{t=1}^H D_t/ berdasarkan ddm multiperiode h tahun.</li>
+    <li>Terapkan langkah operasional: Buat tabel arus kas tahun 1.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham dengan D_1=100, D_2=110, P_2=2.200 pada k=10% bernilai P_0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -335,9 +335,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: P_0 = Σ_{t=1}^∞ D_t / (1 + k)^t.</li>
-    <li>Menganalisis invariansi horizon investasi pada studi kasus numerik.</li>
+    <li>Invariansi horizon investasi: P_0 = Σ_{t=1}^∞ D_t / (1 + k)^t.</li>
     <li>Menunjukkan bahwa horizon H tidak mengubah nilai intrinsik bila P_H mengikuti ekspektasi dividen lanjutan.</li>
+    <li>Patokan hitung: Menjual di tahun ke-1 atau tahun ke-10 pada harga wajar tetap menghasilkan PV yang sama persis di t=0.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -346,9 +346,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buktikan substitusi berulang P_H mengembalikan deret tak hingga seluruh dividen.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 2C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 2C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 = Σ_{t=1}^∞ D_t / berdasarkan invariansi horizon investasi.</li>
+    <li>Terapkan langkah operasional: Buktikan substitusi berulang P_H mengembalikan deret tak hingga seluruh dividen.</li>
+    <li>Verifikasi angka uji terhadap hasil Menjual di tahun ke-1 atau tahun ke-10 pada harga wajar tetap men.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -376,9 +376,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: P_0 = D / k.</li>
-    <li>Memastikan ddm pertumbuhan nol (zero growth) pada studi kasus numerik.</li>
+    <li>DDM pertumbuhan nol (zero growth): P_0 = D / k.</li>
     <li>Menilai saham dengan dividen tetap sepanjang waktu seperti perpetuitas.</li>
+    <li>Patokan hitung: Dividen tetap 120/tahun pada k=8% menghasilkan nilai saham P_0 = 120 / 0,08 = 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -387,9 +387,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bagi dividen tahunan konstan dengan tingkat diskonto k.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 2D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 2D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 = D / k berdasarkan ddm pertumbuhan nol (zero growth).</li>
+    <li>Terapkan langkah operasional: Bagi dividen tahunan konstan dengan tingkat diskonto k.</li>
+    <li>Verifikasi angka uji terhadap hasil Dividen tetap 120/tahun pada k=8% menghasilkan nilai saham P_0 =.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -417,9 +417,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: D_t = 0 ⇒ perlu FCFE/DCF alternatif.</li>
-    <li>Menjelaskan keterbatasan ddm bagi saham growth pada studi kasus numerik.</li>
+    <li>Keterbatasan DDM bagi saham growth: D_t = 0 ⇒ perlu FCFE/DCF alternatif.</li>
     <li>Mencatat batas model saat perusahaan menahan seluruh laba untuk ekspansi.</li>
+    <li>Patokan hitung: Perusahaan bertumbuh cepat dengan payout 0% tidak bisa dinilai nol rupiah oleh DDM polos.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -428,9 +428,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan DDM hanya untuk perusahaan yang punya rekam jejak pembagian dividen jelas.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 2E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 2E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi D_t = 0 ⇒ perlu FCFE/DCF alternatif berdasarkan keterbatasan ddm bagi saham growth.</li>
+    <li>Terapkan langkah operasional: Gunakan DDM hanya untuk perusahaan yang punya rekam jejak pembagian dividen jelas.</li>
+    <li>Verifikasi angka uji terhadap hasil Perusahaan bertumbuh cepat dengan payout 0% tidak bisa dinilai no.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -465,9 +465,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: P_0 = D_0(1 + g) / (k - g) = D_1 / (k - g).</li>
-    <li>Menunjukkan rumus gordon growth model pada studi kasus numerik.</li>
+    <li>Rumus Gordon Growth Model: P_0 = D_0(1 + g) / (k - g) = D_1 / (k - g).</li>
     <li>Menurunkan rumus tertutup P_0 = D_1 / (k - g) dari deret geometri tak hingga.</li>
+    <li>Patokan hitung: Dengan D_0=100, g=5%, k=10%: D_1=105,00, sehingga P_0 = 105,00 / 0,05 = 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -476,9 +476,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan selalu memakai D_1 (dividen tahun depan), bukan D_0 yang sudah dibayar.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 3A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 3A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 = D_0 berdasarkan rumus gordon growth model.</li>
+    <li>Terapkan langkah operasional: Pastikan selalu memakai D_1 (dividen tahun depan), bukan D_0 yang sudah dibayar.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan D_0=100, g=5%, k=10%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -506,9 +506,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Konvergensi deret menuntut k &gt; g.</li>
-    <li>Memetakan syarat mutlak k &gt; g pada studi kasus numerik.</li>
+    <li>Syarat mutlak k &gt; g: Konvergensi deret menuntut k di atas  g.</li>
     <li>Menjelaskan mengapa rumus Gordon runtuh menghasilkan nilai negatif atau tak hingga bila g ≥ k.</li>
+    <li>Patokan hitung: Jika g=12% dan k=10%, rumus polos memberi nilai negatif yang tidak bermakna secara ekonomi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -517,9 +517,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan model multi-tahap (Bab 4) setiap kali g jangka pendek melebihi k.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 3B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 3B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Konvergensi deret menuntut k di atas  g berdasarkan syarat mutlak k &gt; g.</li>
+    <li>Terapkan langkah operasional: Gunakan model multi-tahap (Bab 4) setiap kali g jangka pendek melebihi k.</li>
+    <li>Verifikasi angka uji terhadap hasil Jika g=12% dan k=10%, rumus polos memberi nilai negatif yang tida.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -547,9 +547,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: g = ROE × b = ROE × (1 - DPR).</li>
-    <li>Menyelaraskan mengukur pertumbuhan g berkelanjutan pada studi kasus numerik.</li>
+    <li>Mengukur pertumbuhan g berkelanjutan: g = ROE × b = ROE × (1 - DPR).</li>
     <li>Menaksir g dari perkalian Return on Equity (ROE) dan rasio laba ditahan (b).</li>
+    <li>Patokan hitung: Perusahaan ber-ROE 12,5% yang menahan 40% laba (payout 60%) memiliki g = 12,5% × 40% = 5,0%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -558,9 +558,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ambil rata-rata historis ROE yang stabil serta kebijakan payout DPR perusahaan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 3C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 3C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi g = ROE × b = ROE × berdasarkan mengukur pertumbuhan g berkelanjutan.</li>
+    <li>Terapkan langkah operasional: Ambil rata-rata historis ROE yang stabil serta kebijakan payout DPR perusahaan.</li>
+    <li>Verifikasi angka uji terhadap hasil Perusahaan ber-ROE 12,5% yang menahan 40% laba (payout 60%) memil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -588,9 +588,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: k = (D_1 / P_0) + g.</li>
-    <li>Memvalidasi menurunkan implied expected return pada studi kasus numerik.</li>
+    <li>Menurunkan implied expected return: k = (D_1 / P_0) + g.</li>
     <li>Membalik rumus Gordon guna mencari imbal hasil tersirat dari harga pasar saat ini.</li>
+    <li>Patokan hitung: Harga pasar 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -599,9 +599,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlahkan dividend yield tahun depan dengan proyeksi pertumbuhan jangka panjang g.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 3D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 3D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi k = berdasarkan menurunkan implied expected return.</li>
+    <li>Terapkan langkah operasional: Jumlahkan dividend yield tahun depan dengan proyeksi pertumbuhan jangka panjang g.</li>
+    <li>Verifikasi angka uji terhadap hasil Harga pasar 2.100 dengan D_1=105 dan g=5% menyiratkan k = 5% + 5%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -629,9 +629,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: ΔP/P sensitif terhadap perubahan ±1% pada g.</li>
-    <li>Mengaitkan sensitivitas tinggi terhadap selisih (k - g) pada studi kasus numerik.</li>
+    <li>Sensitivitas tinggi terhadap selisih (k - g): ΔP/P sensitif terhadap perubahan ±1% pada g.</li>
     <li>Mengukur lonjakan drastis nilai intrinsik ketika spread (k - g) menyempit tipis.</li>
+    <li>Patokan hitung: Saat k=10% dan D_1=105, menggeser g dari 5% ke 6% mengangkat P_0 dari 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -640,9 +640,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu jalankan rentang sensitivitas tabel 3×3 untuk (k, g) sebelum memutuskan beli.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 3E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 3E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi ΔP/P sensitif terhadap perubahan ±1% pada g berdasarkan sensitivitas tinggi terhadap selisih (k - g).</li>
+    <li>Terapkan langkah operasional: Selalu jalankan rentang sensitivitas tabel 3×3 untuk (k, g) sebelum memutuskan beli.</li>
+    <li>Verifikasi angka uji terhadap hasil Saat k=10% dan D_1=105, menggeser g dari 5% ke 6% mengangkat P_0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -677,9 +677,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Tahap 1: t=1..T (g_1);  Tahap 2: t&gt;T (g_2).</li>
-    <li>Membedakan arsitektur arus kas dua tahap pada studi kasus numerik.</li>
+    <li>Arsitektur arus kas dua tahap: Tahap 1: t=1..T (g_1);  Tahap 2: tdi atas T (g_2).</li>
     <li>Memisahkan fase pertumbuhan tinggi g_1 selama T tahun dari fase dewasa g_2 selamanya.</li>
+    <li>Patokan hitung: Perusahaan tumbuh 15% selama 3 tahun pertama lalu melambat stabil di 5% mulai tahun ke-4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -688,9 +688,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gambarkan garis waktu dan tandai titik terminal t = T secara tegas.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 4A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 4A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Tahap 1: t=1..T berdasarkan arsitektur arus kas dua tahap.</li>
+    <li>Terapkan langkah operasional: Gambarkan garis waktu dan tandai titik terminal t = T secara tegas.</li>
+    <li>Verifikasi angka uji terhadap hasil Perusahaan tumbuh 15% selama 3 tahun pertama lalu melambat stabil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -718,9 +718,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: P_T = D_{T+1} / (k - g_2) = D_T(1 + g_2) / (k - g_2).</li>
-    <li>Menguraikan menghitung terminal value (p_t) pada studi kasus numerik.</li>
+    <li>Menghitung terminal value (P_T): P_T = D_{T+1} / (k - g_2) = D_T(1 + g_2) / (k - g_2).</li>
     <li>Menerapkan rumus Gordon tepat di titik transisi menggunakan dividen D_{T+1}.</li>
+    <li>Patokan hitung: Dengan D_0=100, g_1=15% (3 thn): D_3=152,09, D_4=159,69, dan terminal value P_3=3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -729,9 +729,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan pembilang memakai g_2 (bukan g_1) untuk mendapatkan D_{T+1}.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 4B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 4B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_T = D_{T+1} / berdasarkan menghitung terminal value (p_t).</li>
+    <li>Terapkan langkah operasional: Pastikan pembilang memakai g_2 (bukan g_1) untuk mendapatkan D_{T+1}.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan D_0=100, g_1=15% (3 thn).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -759,9 +759,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: P_0 = Σ_{t=1}^T D_t/(1+k)^t + P_T/(1+k)^T.</li>
-    <li>Menganalisis mendiskontokan dividen dan terminal value pada studi kasus numerik.</li>
+    <li>Mendiskontokan dividen dan terminal value: P_0 = Σ_{t=1}^T D_t/(1+k)^t + P_T/(1+k)^T.</li>
     <li>Menjumlahkan PV seluruh dividen Tahap 1 serta PV dari P_T ke hari ini (t=0).</li>
+    <li>Patokan hitung: Pada contoh 4B (k=10%): PV dividen 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -770,9 +770,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan eksponen T (bukan T+1) saat mendiskontokan P_T ke t=0.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 4C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 4C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 = Σ_{t=1}^T D_t/ berdasarkan mendiskontokan dividen dan terminal value.</li>
+    <li>Terapkan langkah operasional: Gunakan eksponen T (bukan T+1) saat mendiskontokan P_T ke t=0.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada contoh 4B (k=10%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -800,9 +800,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: P_0 ≈ D_0(1+g_2)/(k-g_2) + D_0·H·(g_1-g_2)/(k-g_2).</li>
-    <li>Memastikan model h transisi linier singkat pada studi kasus numerik.</li>
+    <li>Model H transisi linier singkat: P_0 ≈ D_0(1+g_2)/(k-g_2) + D_0·H·(g_1-g_2)/(k-g_2).</li>
     <li>Menjelaskan peralihan bertahap dari g_1 ke g_2 guna menghindari patahan tajam.</li>
+    <li>Patokan hitung: Transisi linier 6 tahun (H=3) meredam lonjakan nilai terminal dibanding patahan mendadak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -811,9 +811,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan H = setengah panjang periode transisi pelandaian pertumbuhan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 4D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 4D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 ≈ D_0 berdasarkan model h transisi linier singkat.</li>
+    <li>Terapkan langkah operasional: Gunakan H = setengah panjang periode transisi pelandaian pertumbuhan.</li>
+    <li>Verifikasi angka uji terhadap hasil Transisi linier 6 tahun (H=3) meredam lonjakan nilai terminal dib.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -841,9 +841,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Bobot_TV = [P_T/(1+k)^T] / P_0.</li>
-    <li>Menjelaskan validasi bobot terminal value pada studi kasus numerik.</li>
+    <li>Validasi bobot terminal value: Bobot_TV = [P_T/(1+k)^T] / P_0.</li>
     <li>Mengevaluasi risiko ketergantungan valuasi bila PV(P_T) melampaui 75% total harga.</li>
+    <li>Patokan hitung: Pada contoh 4C, bobot PV(P_3) mencapai 87,97% dari harga wajar saham.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -852,9 +852,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jalankan uji tekanan ±1% pada g_2 setiap kali bobot terminal value dominan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 4E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 4E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Bobot_TV = [P_T/ berdasarkan validasi bobot terminal value.</li>
+    <li>Terapkan langkah operasional: Jalankan uji tekanan ±1% pada g_2 setiap kali bobot terminal value dominan.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada contoh 4C, bobot PV(P_3) mencapai 87,97% dari harga wajar sa.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -889,9 +889,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Trailing = P_0 / EPS_0 ;  Forward = P_0 / EPS_1.</li>
-    <li>Menunjukkan trailing p/e versus forward p/e pada studi kasus numerik.</li>
+    <li>Trailing P/E versus forward P/E: Trailing = P_0 / EPS_0 ;  Forward = P_0 / EPS_1.</li>
     <li>Membedakan P/E berbasis laba historis 12 bulan lalu terhadap estimasi laba 12 bulan depan.</li>
+    <li>Patokan hitung: Harga 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -900,9 +900,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan forward P/E untuk membandingkan saham dengan pertumbuhan laba berbeda.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 5A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 5A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Trailing = P_0 / EPS_0 ;  Forward = P_0 / EPS_1 berdasarkan trailing p/e versus forward p/e.</li>
+    <li>Terapkan langkah operasional: Gunakan forward P/E untuk membandingkan saham dengan pertumbuhan laba berbeda.</li>
+    <li>Verifikasi angka uji terhadap hasil Harga 2.100 dengan EPS_0=140 memberi trailing P/E 15×; bila EPS_1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -930,9 +930,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: P_0 / EPS_1 = DPR / (k - g) = (1 - b) / (k - g).</li>
-    <li>Memetakan menghubungkan p/e dengan model gordon pada studi kasus numerik.</li>
+    <li>Menghubungkan P/E dengan model Gordon: P_0 / EPS_1 = DPR / (k - g) = (1 - b) / (k - g).</li>
     <li>Menurunkan rumus P/E teoritis (justified forward P/E) langsung dari GGM.</li>
+    <li>Patokan hitung: Dengan DPR=70%, k=10%, dan g=5%, justified forward P/E = 0,70 / 0,05 = 14,0×.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -941,9 +941,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan P/E pasar terhadap justified P/E guna menilai premi valuasi.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 5B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 5B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 / EPS_1 = DPR / berdasarkan menghubungkan p/e dengan model gordon.</li>
+    <li>Terapkan langkah operasional: Bandingkan P/E pasar terhadap justified P/E guna menilai premi valuasi.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan DPR=70%, k=10%, dan g=5%, justified forward P/E = 0,70 / 0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -971,9 +971,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: PEG = (P/E) / (g dalam %).</li>
-    <li>Menyelaraskan rasio peg untuk menyetarakan pertumbuhan pada studi kasus numerik.</li>
+    <li>Rasio PEG untuk menyetarakan pertumbuhan: PEG = (P/E) / (g dalam %).</li>
     <li>Membagi P/E dengan laju pertumbuhan laba g dalam persentase.</li>
+    <li>Patokan hitung: Saham ber-P/E 15× dengan pertumbuhan laba 15%/tahun memiliki PEG = 1,0.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -982,9 +982,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan PEG &lt; 1 sebagai saringan awal saham bertumbuh wajar.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 5C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 5C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi PEG = berdasarkan rasio peg untuk menyetarakan pertumbuhan.</li>
+    <li>Terapkan langkah operasional: Gunakan PEG &lt; 1 sebagai saringan awal saham bertumbuh wajar.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham ber-P/E 15× dengan pertumbuhan laba 15%/tahun memiliki PEG.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1012,9 +1012,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: V_0 = EPS_1 × (P/E)_industri.</li>
-    <li>Memvalidasi menaksir harga wajar dengan p/e industri pada studi kasus numerik.</li>
+    <li>Menaksir harga wajar dengan P/E industri: V_0 = EPS_1 × (P/E)_industri.</li>
     <li>Mengalikan EPS proyeksi emiten dengan median P/E kelompok pembanding sejenis.</li>
+    <li>Patokan hitung: EPS_1=150 dan median P/E industri 14× menghasilkan estimasi nilai wajar 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1023,9 +1023,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan kelompok pembanding punya profil leverage dan margin laba serupa.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 5D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 5D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi V_0 = EPS_1 × berdasarkan menaksir harga wajar dengan p/e industri.</li>
+    <li>Terapkan langkah operasional: Pastikan kelompok pembanding punya profil leverage dan margin laba serupa.</li>
+    <li>Verifikasi angka uji terhadap hasil EPS_1=150 dan median P/E industri 14× menghasilkan estimasi nilai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1053,9 +1053,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Cek tren pendapatan, utang, dan arus kas operasi.</li>
-    <li>Mengaitkan jebakan p/e murah (value trap) pada studi kasus numerik.</li>
+    <li>Jebakan P/E murah (value trap): Cek tren pendapatan, utang, dan arus kas operasi.</li>
     <li>Mendeteksi saham ber-P/E rendah akibat laba puncak sementara atau penurunan struktural.</li>
+    <li>Patokan hitung: Emiten komoditas di puncak siklus sering tampak ber-P/E 4× tepat sebelum labanya anjlok separuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1064,9 +1064,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jangan menyimpulkan saham murah hanya dari angka P/E satu digit.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 5E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 5E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Cek tren pendapatan, utang, dan arus kas operasi berdasarkan jebakan p/e murah (value trap).</li>
+    <li>Terapkan langkah operasional: Jangan menyimpulkan saham murah hanya dari angka P/E satu digit.</li>
+    <li>Verifikasi angka uji terhadap hasil Emiten komoditas di puncak siklus sering tampak ber-P/E 4× tepat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1101,9 +1101,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: P_ex ≈ P_cum - Dividen_per_lembar.</li>
-    <li>Membedakan tanggal cum-dividend dan ex-dividend pada studi kasus numerik.</li>
+    <li>Tanggal cum-dividend dan ex-dividend: P_ex ≈ P_cum - Dividen_per_lembar.</li>
     <li>Memahami penyesuaian harga teoritis saham tepat saat hak dividen terlepas.</li>
+    <li>Patokan hitung: Saham berharga 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1112,9 +1112,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat jadwal cum-date, ex-date, recording date, dan payment date.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 6A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 6A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_ex ≈ P_cum - Dividen_per_lembar berdasarkan tanggal cum-dividend dan ex-dividend.</li>
+    <li>Terapkan langkah operasional: Catat jadwal cum-date, ex-date, recording date, dan payment date.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham berharga 2.100 pada cum-date dengan dividen 100 diperkiraka.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1142,9 +1142,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: DPR = DPS / EPS ;  b = 1 - DPR.</li>
-    <li>Menguraikan rasio payout (dpr) vs retention ratio (b) pada studi kasus numerik.</li>
+    <li>Rasio payout (DPR) vs retention ratio (b): DPR = DPS / EPS ;  b = 1 - DPR.</li>
     <li>Memecah laba bersih menjadi bagian yang dibagikan dan bagian yang diinvestasikan ulang.</li>
+    <li>Patokan hitung: Dari EPS 150 dan dividen 105, diperoleh DPR = 70% dan laba ditahan b = 30%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1153,9 +1153,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji apakah perusahaan memiliki proyek dengan ROE di atas biaya modal k.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 6B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 6B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi DPR = DPS / EPS ;  b = 1 - DPR berdasarkan rasio payout (dpr) vs retention ratio (b).</li>
+    <li>Terapkan langkah operasional: Uji apakah perusahaan memiliki proyek dengan ROE di atas biaya modal k.</li>
+    <li>Verifikasi angka uji terhadap hasil Dari EPS 150 dan dividen 105, diperoleh DPR = 70% dan laba ditaha.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1183,9 +1183,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: Buyback mengurangi lembar beredar → menaikkan EPS.</li>
-    <li>Menganalisis pengganti dividen: buyback saham pada studi kasus numerik.</li>
+    <li>Pengganti dividen: buyback saham: Buyback mengurangi lembar beredar → menaikkan EPS.</li>
     <li>Membandingkan pembelian kembali saham terhadap pembagian dividen tunai.</li>
+    <li>Patokan hitung: Buyback 5% lembar saham menaikkan EPS per lembar sekitar 5,26% bila laba bersih tetap.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1194,9 +1194,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan efisiensi pajak dan fleksibilitas sinyal pasar kedua metode.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 6C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 6C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Buyback mengurangi lembar beredar → menaikkan EPS berdasarkan pengganti dividen: buyback saham.</li>
+    <li>Terapkan langkah operasional: Bandingkan efisiensi pajak dan fleksibilitas sinyal pasar kedua metode.</li>
+    <li>Verifikasi angka uji terhadap hasil Buyback 5% lembar saham menaikkan EPS per lembar sekitar 5,26% bi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1224,9 +1224,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: Pemangkasan dividen memberi sinyal negatif ke pasar.</li>
-    <li>Memastikan dividend signaling dan kestabilan pembayaran pada studi kasus numerik.</li>
+    <li>Dividend signaling dan kestabilan pembayaran: Pemangkasan dividen memberi sinyal negatif ke pasar.</li>
     <li>Mengapa manajemen enggan memotong dividen reguler kecuali dalam krisis kas.</li>
+    <li>Patokan hitung: Perusahaan blue-chip sering memakai rasio payout moderat agar dividen tetap aman saat laba melambat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1235,9 +1235,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Amati rekam jejak konsistensi dividen 5–10 tahun terakhir.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 6D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 6D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Pemangkasan dividen memberi sinyal negatif ke pasar berdasarkan dividend signaling dan kestabilan pembayaran.</li>
+    <li>Terapkan langkah operasional: Amati rekam jejak konsistensi dividen 5–10 tahun terakhir.</li>
+    <li>Verifikasi angka uji terhadap hasil Perusahaan blue-chip sering memakai rasio payout moderat agar div.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1265,9 +1265,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Split 1:5 ⇒ lembar ×5, harga ÷5.</li>
-    <li>Menjelaskan dividen saham dan stock split pada studi kasus numerik.</li>
+    <li>Dividen saham dan stock split: Split 1:5 ⇒ lembar ×5, harga ÷5.</li>
     <li>Menjelaskan mengapa pemecahan saham menambah jumlah lembar tanpa mengubah total nilai ekuitas.</li>
+    <li>Patokan hitung: Stock split 1:2 pada saham 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1276,9 +1276,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sesuaikan histori EPS dan DPS per lembar agar grafik tetap sebanding.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 6E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 6E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Split 1:5 ⇒ lembar ×5, harga ÷5 berdasarkan dividen saham dan stock split.</li>
+    <li>Terapkan langkah operasional: Sesuaikan histori EPS dan DPS per lembar agar grafik tetap sebanding.</li>
+    <li>Verifikasi angka uji terhadap hasil Stock split 1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1313,9 +1313,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: E(r) = Σ p_s · r_s.</li>
-    <li>Menunjukkan expected return dari skenario ekonomi pada studi kasus numerik.</li>
+    <li>Expected return dari skenario ekonomi: E(r) = Σ p_s · r_s.</li>
     <li>Menghitung rata-rata tertimbang return berdasarkan probabilitas kondisi pasar.</li>
+    <li>Patokan hitung: Bull (30%, +25%), Normal (50%, +10%), Bear (20%, -15%) memberi E(r) = 7,5% + 5% - 3% = 9,5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1324,9 +1324,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan jumlah seluruh probabilitas Σp_s tepat sama dengan 100%.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 7A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 7A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi E berdasarkan expected return dari skenario ekonomi.</li>
+    <li>Terapkan langkah operasional: Pastikan jumlah seluruh probabilitas Σp_s tepat sama dengan 100%.</li>
+    <li>Verifikasi angka uji terhadap hasil Bull (30%, +25%), Normal (50%, +10%), Bear (20%, -15%) memberi E(.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1354,9 +1354,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: σ = √[Σ p_s · (r_s - E(r))^2].</li>
-    <li>Memetakan mengukur risiko total (varians &amp; sd) pada studi kasus numerik.</li>
+    <li>Mengukur risiko total (varians &amp; SD): σ = √[Σ p_s · (r_s - E(r))^2].</li>
     <li>Mengkuantifikasi sebaran penyimpangan return skenario di sekitar rata-ratanya.</li>
+    <li>Patokan hitung: Untuk skenario 7A di atas, deviasi standar return tahunan berada di sekitar 14,5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1365,9 +1365,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung kuadrat deviasi tiap skenario lalu kalikan probabilitasnya.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 7B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 7B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi σ = √[Σ p_s · berdasarkan mengukur risiko total (varians &amp; sd).</li>
+    <li>Terapkan langkah operasional: Hitung kuadrat deviasi tiap skenario lalu kalikan probabilitasnya.</li>
+    <li>Verifikasi angka uji terhadap hasil Untuk skenario 7A di atas, deviasi standar return tahunan berada.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1395,9 +1395,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: β_i = Cov(r_i, r_m) / Var(r_m).</li>
-    <li>Menyelaraskan risiko sistematis beta (β) pada studi kasus numerik.</li>
+    <li>Risiko sistematis beta (β): β_i = Cov(r_i, r_m) / Var(r_m).</li>
     <li>Mengukur kepekaan gerak harga saham terhadap fluktuasi indeks pasar keseluruhan.</li>
+    <li>Patokan hitung: Saham ber-β=1,3 cenderung naik 13% saat indeks naik 10%, dan turun 13% saat pasar turun 10%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1406,9 +1406,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tafsirkan β &gt; 1 sebagai saham agresif dan β &lt; 1 sebagai defensif.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 7C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 7C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi β_i = Cov berdasarkan risiko sistematis beta (β).</li>
+    <li>Terapkan langkah operasional: Tafsirkan β &gt; 1 sebagai saham agresif dan β &lt; 1 sebagai defensif.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham ber-β=1,3 cenderung naik 13% saat indeks naik 10%, dan turu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1436,9 +1436,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: E(r_i) = r_f + β_i · [E(r_m) - r_f].</li>
-    <li>Memvalidasi security market line (capm) pada studi kasus numerik.</li>
+    <li>Security Market Line (CAPM): E(r_i) = r_f + β_i · [E(r_m) - r_f].</li>
     <li>Menetapkan batas return wajar minimum berdasarkan premi risiko sistematis.</li>
+    <li>Patokan hitung: Dengan r_f=6%, ERP=5%, β=0,8, return wajar saham adalah 6% + 4% = 10,0%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1447,9 +1447,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan proyeksi return aktual (DDM) terhadap garis CAPM untuk mencari alpha.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 7D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 7D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi E berdasarkan security market line (capm).</li>
+    <li>Terapkan langkah operasional: Bandingkan proyeksi return aktual (DDM) terhadap garis CAPM untuk mencari alpha.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan r_f=6%, ERP=5%, β=0,8, return wajar saham adalah 6% + 4% =.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1477,9 +1477,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: α = E(r_proyeksi) - k_CAPM.</li>
-    <li>Mengaitkan rekonsiliasi alpha positif dan keputusan beli pada studi kasus numerik.</li>
+    <li>Rekonsiliasi alpha positif dan keputusan beli: α = E(r_proyeksi) - k_CAPM.</li>
     <li>Mengubah selisih return proyeksi vs CAPM menjadi sinyal undervalued atau overvalued.</li>
+    <li>Patokan hitung: Alpha +1,5% menandakan harga pasar saat ini sedikit di bawah nilai intrinsik teoritisnya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1488,9 +1488,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa ulang asumsi g dan D_1 sebelum meyakini keberadaan alpha besar.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 7E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 7E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi α = E berdasarkan rekonsiliasi alpha positif dan keputusan beli.</li>
+    <li>Terapkan langkah operasional: Periksa ulang asumsi g dan D_1 sebelum meyakini keberadaan alpha besar.</li>
+    <li>Verifikasi angka uji terhadap hasil Alpha +1,5% menandakan harga pasar saat ini sedikit di bawah nila.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1525,9 +1525,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Dividen tetap, tanpa jatuh tempo, prioritas di atas biasa.</li>
-    <li>Membedakan sifat hibrida ekuitas dan obligasi pada studi kasus numerik.</li>
+    <li>Sifat hibrida ekuitas dan obligasi: Dividen tetap, tanpa jatuh tempo, prioritas di atas biasa.</li>
     <li>Memahami posisi tengah saham preferen antara klaim kreditur dan saham biasa.</li>
+    <li>Patokan hitung: Saham preferen nominal 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1536,9 +1536,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tinjau klausul kumulatif vs non-kumulatif pada prospektus penerbitan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 8A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 8A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Dividen tetap, tanpa jatuh tempo, prioritas di atas biasa berdasarkan sifat hibrida ekuitas dan obligasi.</li>
+    <li>Terapkan langkah operasional: Tinjau klausul kumulatif vs non-kumulatif pada prospektus penerbitan.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham preferen nominal 1.000 dengan dividen 8% membayar 80/tahun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1566,9 +1566,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: P_0 = D_p / k_p.</li>
-    <li>Menguraikan penilaian saham preferen perpetuitas pada studi kasus numerik.</li>
+    <li>Penilaian saham preferen perpetuitas: P_0 = D_p / k_p.</li>
     <li>Menghitung harga wajar dengan rumus perpetuitas sederhana.</li>
+    <li>Patokan hitung: Dividen preferen tetap 120 pada k_p=8% memberi nilai wajar P_0 = 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1577,9 +1577,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bagi dividen preferen tahunan tetap dengan imbal hasil disyaratkan k_p.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 8B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 8B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 = D_p / k_p berdasarkan penilaian saham preferen perpetuitas.</li>
+    <li>Terapkan langkah operasional: Bagi dividen preferen tahunan tetap dengan imbal hasil disyaratkan k_p.</li>
+    <li>Verifikasi angka uji terhadap hasil Dividen preferen tetap 120 pada k_p=8% memberi nilai wajar P_0 =.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1607,9 +1607,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: k_p = D_p / P_0.</li>
-    <li>Menganalisis mencari imbal hasil tersirat (k_p) pada studi kasus numerik.</li>
+    <li>Mencari imbal hasil tersirat (k_p): k_p = D_p / P_0.</li>
     <li>Membalik rumus guna menghitung yield yang ditawarkan harga pasar saham preferen.</li>
+    <li>Patokan hitung: Harga pasar 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1618,9 +1618,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan k_p terhadap yield obligasi penerbit yang sama untuk menilai premi risiko.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 8C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 8C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi k_p = D_p / P_0 berdasarkan mencari imbal hasil tersirat (k_p).</li>
+    <li>Terapkan langkah operasional: Bandingkan k_p terhadap yield obligasi penerbit yang sama untuk menilai premi risiko.</li>
+    <li>Verifikasi angka uji terhadap hasil Harga pasar 1.600 dengan dividen tetap 120 memberi imbal hasil te.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1648,9 +1648,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: Kumulatif menyimpan tunggakan; Convertible bisa ditukar.</li>
-    <li>Memastikan saham preferen kumulatif &amp; convertible pada studi kasus numerik.</li>
+    <li>Saham preferen kumulatif &amp; convertible: Kumulatif menyimpan tunggakan; Convertible bisa ditukar.</li>
     <li>Menilai proteksi tambahan tunggakan dividen dan opsi konversi menjadi saham biasa.</li>
+    <li>Patokan hitung: Bila rasio konversi 1:2 dan saham biasa 900, nilai konversi saham preferen adalah 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1659,9 +1659,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung nilai konversi (rasio × harga saham biasa) sebagai lantai nilai bawah.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 8D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 8D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Kumulatif menyimpan tunggakan; Convertible bisa ditukar berdasarkan saham preferen kumulatif &amp; convertible.</li>
+    <li>Terapkan langkah operasional: Hitung nilai konversi (rasio × harga saham biasa) sebagai lantai nilai bawah.</li>
+    <li>Verifikasi angka uji terhadap hasil Bila rasio konversi 1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1689,9 +1689,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: D_mod ≈ 1 / k_p.</li>
-    <li>Menjelaskan sensitivitas harga terhadap suku bunga pada studi kasus numerik.</li>
+    <li>Sensitivitas harga terhadap suku bunga: D_mod ≈ 1 / k_p.</li>
     <li>Membuktikan saham preferen tanpa jatuh tempo sangat peka terhadap perubahan yield pasar.</li>
+    <li>Patokan hitung: Pada k_p=8%, kenaikan yield pasar ke 9% (+100 bps) menekan harga saham preferen turun 11,1%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1700,9 +1700,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan formula aproksimasi durasi perpetuitas untuk uji tekanan 100 bps.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 8E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 8E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi D_mod ≈ 1 / k_p berdasarkan sensitivitas harga terhadap suku bunga.</li>
+    <li>Terapkan langkah operasional: Gunakan formula aproksimasi durasi perpetuitas untuk uji tekanan 100 bps.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada k_p=8%, kenaikan yield pasar ke 9% (+100 bps) menekan harga.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1737,9 +1737,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Pilih model berdasar stabilitas dividen dan tahap siklus hidup.</li>
-    <li>Menunjukkan matriks lima model valuasi saham pada studi kasus numerik.</li>
+    <li>Matriks lima model valuasi saham: Pilih model berdasar stabilitas dividen dan tahap siklus hidup.</li>
     <li>Membandingkan Zero-Growth, GGM, Dua Tahap, P/E Relatif, dan Preferen.</li>
+    <li>Patokan hitung: Perusahaan utilitas mapan cocok dengan GGM, sedangkan emiten baru berkembang memakai dua tahap.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1748,9 +1748,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cocokkan ketersediaan data input sebelum memilih formula.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 9A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 9A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Pilih model berdasar stabilitas dividen dan tahap siklus hidup berdasarkan matriks lima model valuasi saham.</li>
+    <li>Terapkan langkah operasional: Cocokkan ketersediaan data input sebelum memilih formula.</li>
+    <li>Verifikasi angka uji terhadap hasil Perusahaan utilitas mapan cocok dengan GGM, sedangkan emiten baru.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1778,9 +1778,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Gunakan data tersaji konsisten dalam satu mata uang.</li>
-    <li>Memetakan input kritis dan sumber datanya pada studi kasus numerik.</li>
+    <li>Input kritis dan sumber datanya: Gunakan data tersaji konsisten dalam satu mata uang.</li>
     <li>Mendaftarkan D_0, EPS, ROE, DPR, β, dan r_f dari laporan keuangan serta data pasar.</li>
+    <li>Patokan hitung: Rasio payout historis 5 tahun membantu meredam distorsi laba luar biasa satu tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1789,9 +1789,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pisahkan angka historis laporan tahunan dari proyeksi konsensus analis.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 9B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 9B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Gunakan data tersaji konsisten dalam satu mata uang berdasarkan input kritis dan sumber datanya.</li>
+    <li>Terapkan langkah operasional: Pisahkan angka historis laporan tahunan dari proyeksi konsensus analis.</li>
+    <li>Verifikasi angka uji terhadap hasil Rasio payout historis 5 tahun membantu meredam distorsi laba luar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1819,9 +1819,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: Rentang wajar = [min(DDM, P/E), max(DDM, P/E)].</li>
-    <li>Menyelaraskan uji silang nilai intrinsik lintas metode pada studi kasus numerik.</li>
+    <li>Uji silang nilai intrinsik lintas metode: Rentang wajar = [min(DDM, P/E), max(DDM, P/E)].</li>
     <li>Menggabungkan hasil DDM dan P/E untuk menghasilkan rentang harga wajar.</li>
+    <li>Patokan hitung: Jika GGM memberi 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1830,9 +1830,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hindari bergantung mutlak pada satu angka titik tunggal.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 9C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 9C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Rentang wajar = [min berdasarkan uji silang nilai intrinsik lintas metode.</li>
+    <li>Terapkan langkah operasional: Hindari bergantung mutlak pada satu angka titik tunggal.</li>
+    <li>Verifikasi angka uji terhadap hasil Jika GGM memberi 2.100,00 dan P/E industri memberi 2.100, konverg.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1860,9 +1860,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: Batas beli = V_0 × (1 - MoS).</li>
-    <li>Memvalidasi konsep margin of safety pada studi kasus numerik.</li>
+    <li>Konsep margin of safety: Batas beli = V_0 × (1 - MoS).</li>
     <li>Menetapkan diskon beli minimum di bawah nilai intrinsik untuk melindungi kesalahan estimasi.</li>
+    <li>Patokan hitung: Nilai intrinsik 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1871,9 +1871,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan MoS 20%–30% pada bisnis berisiko sedang atau siklus.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 9D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 9D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Batas beli = V_0 × berdasarkan konsep margin of safety.</li>
+    <li>Terapkan langkah operasional: Terapkan MoS 20%–30% pada bisnis berisiko sedang atau siklus.</li>
+    <li>Verifikasi angka uji terhadap hasil Nilai intrinsik 2.100 dengan MoS 20% menetapkan harga masuk konse.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1901,9 +1901,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Bayar dividen? → g stabil? → laba siklis?.</li>
-    <li>Mengaitkan daftar periksa pemilihan model pada studi kasus numerik.</li>
+    <li>Daftar periksa pemilihan model: Bayar dividen? → g stabil? → laba siklis?.</li>
     <li>Menyediakan alur keputusan tiga pertanyaan sebelum membangun valuasi.</li>
+    <li>Patokan hitung: Emiten tanpa dividen langsung diarahkan ke arus kas bebas atau rasio penjualan/aset.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1912,9 +1912,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan alur ini di awal setiap sesi analisis emiten baru.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 9E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 9E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Bayar dividen? → g stabil? → laba siklis? berdasarkan daftar periksa pemilihan model.</li>
+    <li>Terapkan langkah operasional: Gunakan alur ini di awal setiap sesi analisis emiten baru.</li>
+    <li>Verifikasi angka uji terhadap hasil Emiten tanpa dividen langsung diarahkan ke arus kas bebas atau ra.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1949,9 +1949,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: P_0 = (E_1 / k) + PVGO.</li>
-    <li>Membedakan konsep pvgo dalam harga saham pada studi kasus numerik.</li>
+    <li>Konsep PVGO dalam harga saham: P_0 = (E_1 / k) + PVGO.</li>
     <li>Memisahkan nilai perusahaan tanpa pertumbuhan dari premi peluang ekspansi masa depan.</li>
+    <li>Patokan hitung: Dengan E_1=150, k=10%, nilai no-growth = 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1960,9 +1960,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung nilai no-growth (E_1/k) lalu kurangkan dari harga pasar P_0.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 10A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 10A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 = berdasarkan konsep pvgo dalam harga saham.</li>
+    <li>Terapkan langkah operasional: Hitung nilai no-growth (E_1/k) lalu kurangkan dari harga pasar P_0.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan E_1=150, k=10%, nilai no-growth = 1.500; pada harga 2.100,.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1990,9 +1990,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: ROE &gt; k ⇒ PVGO &gt; 0 ;  ROE = k ⇒ PVGO = 0.</li>
-    <li>Menguraikan syarat pertumbuhan menciptakan nilai pada studi kasus numerik.</li>
+    <li>Syarat pertumbuhan menciptakan nilai: ROE di atas  k ⇒ PVGO di atas  0 ;  ROE = k ⇒ PVGO = 0.</li>
     <li>Membuktikan ekspansi hanya menaikkan harga saham jika ROE melampaui biaya modal k.</li>
+    <li>Patokan hitung: Perusahaan yang menahan laba untuk proyek ber-ROE 7% saat k=10% justru menghancurkan nilai ekuitas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2001,9 +2001,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan ROE proyek baru terhadap k sebelum memuji pertumbuhan laba.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 10B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 10B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi ROE di atas  k ⇒ PVGO di atas  0 ;  ROE = k ⇒ PVGO = 0 berdasarkan syarat pertumbuhan menciptakan nilai.</li>
+    <li>Terapkan langkah operasional: Bandingkan ROE proyek baru terhadap k sebelum memuji pertumbuhan laba.</li>
+    <li>Verifikasi angka uji terhadap hasil Perusahaan yang menahan laba untuk proyek ber-ROE 7% saat k=10% j.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2031,9 +2031,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: g = ROE × b.</li>
-    <li>Menganalisis dampak menggeser rasio laba ditahan b pada studi kasus numerik.</li>
+    <li>Dampak menggeser rasio laba ditahan b: g = ROE × b.</li>
     <li>Menunjukkan bahwa menaikkan b pada ROE &gt; k menaikkan P/E dan nilai saham.</li>
+    <li>Patokan hitung: Saat ROE=15% dan k=10%, menahan 40% laba menghasilkan g=6% dan menaikkan harga wajar tajam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2042,9 +2042,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji dampak perubahan b dari 0% ke 50% pada dua kasus ROE berbeda.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 10C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 10C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi g = ROE × b berdasarkan dampak menggeser rasio laba ditahan b.</li>
+    <li>Terapkan langkah operasional: Uji dampak perubahan b dari 0% ke 50% pada dua kasus ROE berbeda.</li>
+    <li>Verifikasi angka uji terhadap hasil Saat ROE=15% dan k=10%, menahan 40% laba menghasilkan g=6% dan me.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2072,9 +2072,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: g_terminal ≤ laju pertumbuhan PDB nominal.</li>
-    <li>Memastikan batas atas g jangka panjang pada studi kasus numerik.</li>
+    <li>Batas atas g jangka panjang: g_terminal ≤ laju pertumbuhan PDB nominal.</li>
     <li>Menghindari asumsi pertumbuhan abadi melampaui pertumbuhan PDB nominal.</li>
+    <li>Patokan hitung: Mengasumsikan satu perusahaan tumbuh 10% selamanya secara matematis melampaui ukuran ekonomi dunia.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2083,9 +2083,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pangkas asumsi g jangka panjang ke kisaran 3%–6% untuk mata uang stabil.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 10D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 10D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi g_terminal ≤ laju pertumbuhan PDB nominal berdasarkan batas atas g jangka panjang.</li>
+    <li>Terapkan langkah operasional: Pangkas asumsi g jangka panjang ke kisaran 3%–6% untuk mata uang stabil.</li>
+    <li>Verifikasi angka uji terhadap hasil Mengasumsikan satu perusahaan tumbuh 10% selamanya secara matemat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2113,9 +2113,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Uji k ± 1% dan g ± 1%.</li>
-    <li>Menjelaskan matriks sensitivitas (k, g) pada studi kasus numerik.</li>
+    <li>Matriks sensitivitas (k, g): Uji k ± 1% dan g ± 1%.</li>
     <li>Membangun tabel 3×3 untuk menguji ketahanan estimasi nilai wajar terhadap kesalahan parameter.</li>
+    <li>Patokan hitung: Mengubah k dari 9% ke 11% dan g dari 4% ke 6% menggerakkan rentang harga saham secara substansial.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2124,9 +2124,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tandai sel terburuk (k tinggi, g rendah) sebagai batas kehati-hatian.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 10E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 10E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Uji k ± 1% dan g ± 1% berdasarkan matriks sensitivitas (k, g).</li>
+    <li>Terapkan langkah operasional: Tandai sel terburuk (k tinggi, g rendah) sebagai batas kehati-hatian.</li>
+    <li>Verifikasi angka uji terhadap hasil Mengubah k dari 9% ke 11% dan g dari 4% ke 6% menggerakkan rentan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2161,9 +2161,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Benar: D_0(1+g)/(k-g); Salah: D_0/(k-g).</li>
-    <li>Menunjukkan memakai d_0 alih-alih d_1 di rumus gordon pada studi kasus numerik.</li>
+    <li>Memakai D_0 alih-alih D_1 di rumus Gordon: Benar: D_0(1+g)/(k-g); Salah: D_0/(k-g).</li>
     <li>Mengoreksi kelalaian tidak mengalikan dividen lalu dengan faktor (1 + g).</li>
+    <li>Patokan hitung: Pada D_0=100, g=5%, k=10%: memakai D_0 memberi 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2172,9 +2172,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi apakah angka dividen di soal sudah dibayar atau akan dibayar tahun depan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Benar: D_0 berdasarkan memakai d_0 alih-alih d_1 di rumus gordon.</li>
+    <li>Terapkan langkah operasional: Verifikasi apakah angka dividen di soal sudah dibayar atau akan dibayar tahun depan.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada D_0=100, g=5%, k=10%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2202,9 +2202,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Wajib gunakan DDM multi-tahap jika g_1 ≥ k.</li>
-    <li>Memetakan menetapkan g ≥ k dalam model gordon pada studi kasus numerik.</li>
+    <li>Menetapkan g ≥ k dalam model Gordon: Wajib gunakan DDM multi-tahap jika g_1 ≥ k.</li>
     <li>Mencegah hasil negatif atau pembagian nol akibat memakai pertumbuhan tinggi selamanya.</li>
+    <li>Patokan hitung: Saham bertumbuh 20% saat k=12% menghasilkan angka negatif tak masuk akal bila dipaksa ke rumus Gordon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2213,9 +2213,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pindahkan fase pertumbuhan tinggi ke Tahap 1 terbatas T tahun.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Wajib gunakan DDM multi-tahap jika g_1 ≥ k berdasarkan menetapkan g ≥ k dalam model gordon.</li>
+    <li>Terapkan langkah operasional: Pindahkan fase pertumbuhan tinggi ke Tahap 1 terbatas T tahun.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham bertumbuh 20% saat k=12% menghasilkan angka negatif tak mas.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2243,9 +2243,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: Benar: P_T / (1 + k)^T.</li>
-    <li>Menyelaraskan salah pangkat diskonto terminal value pada studi kasus numerik.</li>
+    <li>Salah pangkat diskonto terminal value: Benar: P_T / (1 + k)^T.</li>
     <li>Menghindari penggunaan pangkat (T+1) saat mendiskontokan P_T ke hari ini.</li>
+    <li>Patokan hitung: Pada T=3, P_3 wajib dibagi (1,10)^3 bukan (1,10)^4 (kesalahan memangkas nilai hampir 10%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2254,9 +2254,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ingat bahwa P_T sudah berdiri di titik waktu t = T, bukan t = T+1.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Benar: P_T / berdasarkan salah pangkat diskonto terminal value.</li>
+    <li>Terapkan langkah operasional: Ingat bahwa P_T sudah berdiri di titik waktu t = T, bukan t = T+1.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada T=3, P_3 wajib dibagi (1,10)^3 bukan (1,10)^4 (kesalahan mem.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2284,9 +2284,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: Nominal ↔ Nominal;  Riil ↔ Riil.</li>
-    <li>Memvalidasi mencampur d_t nominal dan k riil pada studi kasus numerik.</li>
+    <li>Mencampur D_t nominal dan k riil: Nominal ↔ Nominal;  Riil ↔ Riil.</li>
     <li>Menjaga keselarasan basis inflasi antara arus kas pembilang dan diskonto penyebut.</li>
+    <li>Patokan hitung: Mendiskontokan proyeksi dividen nominal 5% dengan suku bunga riil menggelembungkan nilai wajar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2295,9 +2295,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan inflasi dihitung konsisten pada keduanya.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Nominal ↔ Nominal;  Riil ↔ Riil berdasarkan mencampur d_t nominal dan k riil.</li>
+    <li>Terapkan langkah operasional: Pastikan inflasi dihitung konsisten pada keduanya.</li>
+    <li>Verifikasi angka uji terhadap hasil Mendiskontokan proyeksi dividen nominal 5% dengan suku bunga riil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2325,9 +2325,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Bandingkan hanya dalam industri serupa (peers).</li>
-    <li>Mengaitkan membandingkan p/e lintas sektor berbeda pada studi kasus numerik.</li>
+    <li>Membandingkan P/E lintas sektor berbeda: Bandingkan hanya dalam industri serupa (peers).</li>
     <li>Menghindari kesimpulan salah saat menyandingkan P/E perbankan dengan teknologi.</li>
+    <li>Patokan hitung: P/E 12× mungkin mahal untuk emiten komoditas siklus puncak tetapi murah untuk sektor kesehatan stabil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2336,9 +2336,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertimbangkan karakteristik margin, leverage, dan siklus pertumbuhan sektor.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Bandingkan hanya dalam industri serupa berdasarkan membandingkan p/e lintas sektor berbeda.</li>
+    <li>Terapkan langkah operasional: Pertimbangkan karakteristik margin, leverage, dan siklus pertumbuhan sektor.</li>
+    <li>Verifikasi angka uji terhadap hasil P/E 12× mungkin mahal untuk emiten komoditas siklus puncak tetapi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2366,9 +2366,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Beli hanya saat P_pasar di bawah batas MoS.</li>
-    <li>Membedakan melupakan faktor margin of safety pada studi kasus numerik.</li>
+    <li>Melupakan faktor margin of safety: Beli hanya saat P_pasar di bawah batas MoS.</li>
     <li>Menyadari bahwa harga wajar hasil rumus adalah estimasi rentan galat, bukan kepastian.</li>
+    <li>Patokan hitung: Membeli tepat di nilai intrinsik tanpa diskon membuat investor kehilangan bantalan bila laba meleset 5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2377,9 +2377,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji kepekaan harga terhadap penurunan tipis proyeksi g.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11F dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11F konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Beli hanya saat P_pasar di bawah batas MoS berdasarkan melupakan faktor margin of safety.</li>
+    <li>Terapkan langkah operasional: Uji kepekaan harga terhadap penurunan tipis proyeksi g.</li>
+    <li>Verifikasi angka uji terhadap hasil Membeli tepat di nilai intrinsik tanpa diskon membuat investor ke.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2414,9 +2414,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: D_1 = 105; P_0 = 105 / 0,05.</li>
-    <li>Menguraikan latihan ggm dasar d_0 ke p_0 pada studi kasus numerik.</li>
+    <li>Latihan GGM dasar D_0 ke P_0: D_1 = 105; P_0 = 105 / 0,05.</li>
     <li>Menghitung P_0 ketika D_0=100, g=5%, dan k=10%.</li>
+    <li>Patokan hitung: Diperoleh P_0 tepat 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2425,9 +2425,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan D_1 terlebih dahulu baru bagi dengan selisih (k - g).</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 12A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 12A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi D_1 = 105; P_0 = 105 / 0,05 berdasarkan latihan ggm dasar d_0 ke p_0.</li>
+    <li>Terapkan langkah operasional: Tentukan D_1 terlebih dahulu baru bagi dengan selisih (k - g).</li>
+    <li>Verifikasi angka uji terhadap hasil Diperoleh P_0 tepat 2.100,00..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2455,9 +2455,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: k = (105 / 2.100) + 0,05.</li>
-    <li>Menganalisis latihan mencari implied return k pada studi kasus numerik.</li>
+    <li>Latihan mencari implied return k: k = (105 / 2.100) + 0,05.</li>
     <li>Menghitung ekspektasi pasar dari harga 2.100, D_1=105, g=5%.</li>
+    <li>Patokan hitung: Hasil eksak: k = 10,00%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2466,9 +2466,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlahkan dividend yield dan laju pertumbuhan g.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 12B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 12B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi k = berdasarkan latihan mencari implied return k.</li>
+    <li>Terapkan langkah operasional: Jumlahkan dividend yield dan laju pertumbuhan g.</li>
+    <li>Verifikasi angka uji terhadap hasil Hasil eksak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2496,9 +2496,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: g = 0,16 × (1 - 0,60).</li>
-    <li>Memastikan latihan menaksir g dari roe dan dpr pada studi kasus numerik.</li>
+    <li>Latihan menaksir g dari ROE dan DPR: g = 0,16 × (1 - 0,60).</li>
     <li>Menghitung g jika ROE=16% dan payout ratio DPR=60%.</li>
+    <li>Patokan hitung: Hasil: b = 40% sehingga g = 6,4% per tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2507,9 +2507,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari rasio laba ditahan b lebih dahulu sebelum mengalikan ROE.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 12C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 12C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi g = 0,16 × berdasarkan latihan menaksir g dari roe dan dpr.</li>
+    <li>Terapkan langkah operasional: Cari rasio laba ditahan b lebih dahulu sebelum mengalikan ROE.</li>
+    <li>Verifikasi angka uji terhadap hasil Hasil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2537,9 +2537,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: P_3 = P_0 · (1 + g)^3.</li>
-    <li>Menjelaskan latihan harga proyeksi 3 tahun lagi pada studi kasus numerik.</li>
+    <li>Latihan harga proyeksi 3 tahun lagi: P_3 = P_0 · (1 + g)^3.</li>
     <li>Menghitung ekspektasi P_3 berdasarkan pertumbuhan konstan harga seiring g.</li>
+    <li>Patokan hitung: P_3 = 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2548,9 +2548,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan majemuk g atas P_0 untuk memperoleh P_3.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 12D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 12D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_3 = P_0 · berdasarkan latihan harga proyeksi 3 tahun lagi.</li>
+    <li>Terapkan langkah operasional: Terapkan majemuk g atas P_0 untuk memperoleh P_3.</li>
+    <li>Verifikasi angka uji terhadap hasil P_3 = 2.100,00 × (1,05)^3 = 2.431,01..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2578,9 +2578,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: D_1/P_0 + g = k (uji balik).</li>
-    <li>Menunjukkan audit silang bab 12 pada studi kasus numerik.</li>
+    <li>Audit silang Bab 12: D_1/P_0 + g = k (uji balik).</li>
     <li>Memverifikasi konsistensi seluruh angka A–D terhadap rumus dasar.</li>
+    <li>Patokan hitung: Seluruh jawaban latihan Bab 12 lolos uji konsistensi internal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2589,9 +2589,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa apakah seluruh hasil tidak melanggar syarat k &gt; g.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 12E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 12E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi D_1/P_0 + g = k berdasarkan audit silang bab 12.</li>
+    <li>Terapkan langkah operasional: Periksa apakah seluruh hasil tidak melanggar syarat k &gt; g.</li>
+    <li>Verifikasi angka uji terhadap hasil Seluruh jawaban latihan Bab 12 lolos uji konsistensi internal..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2626,9 +2626,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: D_t = D_0 · (1,15)^t.</li>
-    <li>Memetakan proyeksi dividen tahap tinggi t=1..3 pada studi kasus numerik.</li>
+    <li>Proyeksi dividen tahap tinggi t=1..3: D_t = D_0 · (1,15)^t.</li>
     <li>Menghitung D_1, D_2, D_3 dari D_0=100 dengan g_1=15%.</li>
+    <li>Patokan hitung: D_1=115,00, D_2=132,25, D_3=152,09.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2637,9 +2637,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertahankan dua desimal atau presisi penuh selama menghitung.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 13A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 13A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi D_t = D_0 · berdasarkan proyeksi dividen tahap tinggi t=1..3.</li>
+    <li>Terapkan langkah operasional: Pertahankan dua desimal atau presisi penuh selama menghitung.</li>
+    <li>Verifikasi angka uji terhadap hasil D_1=115,00, D_2=132,25, D_3=152,09..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2667,9 +2667,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: P_3 = D_4 / (0,10 - 0,05).</li>
-    <li>Menyelaraskan menghitung terminal value p_3 pada studi kasus numerik.</li>
+    <li>Menghitung terminal value P_3: P_3 = D_4 / (0,10 - 0,05).</li>
     <li>Mengaplikasikan Gordon di t=3 menggunakan D_4 dan g_2=5% pada k=10%.</li>
+    <li>Patokan hitung: D_4=159,69 menghasilkan P_3 = 3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2678,9 +2678,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan faktor pengali dari D_3 ke D_4 adalah 1,05.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 13B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 13B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_3 = D_4 / berdasarkan menghitung terminal value p_3.</li>
+    <li>Terapkan langkah operasional: Pastikan faktor pengali dari D_3 ke D_4 adalah 1,05.</li>
+    <li>Verifikasi angka uji terhadap hasil D_4=159,69 menghasilkan P_3 = 3.193,84..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2708,9 +2708,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: P_0 = PV(D_1..D_3) + PV(P_3).</li>
-    <li>Memvalidasi diskonto seluruh arus kas ke t=0 pada studi kasus numerik.</li>
+    <li>Diskonto seluruh arus kas ke t=0: P_0 = PV(D_1..D_3) + PV(P_3).</li>
     <li>Menjumlahkan PV dividen 1..3 dan PV terminal value P_3 pada k=10%.</li>
+    <li>Patokan hitung: Total nilai intrinsik eksak: P_0 = 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2719,9 +2719,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan pembagi 1,10^3 tepat untuk D_3 dan P_3.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 13C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 13C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_0 = PV berdasarkan diskonto seluruh arus kas ke t=0.</li>
+    <li>Terapkan langkah operasional: Gunakan pembagi 1,10^3 tepat untuk D_3 dan P_3.</li>
+    <li>Verifikasi angka uji terhadap hasil Total nilai intrinsik eksak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2749,9 +2749,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Ubah T dari 3 menjadi 2 tahun.</li>
-    <li>Mengaitkan perbandingan bila g_1 hanya 2 tahun pada studi kasus numerik.</li>
+    <li>Perbandingan bila g_1 hanya 2 tahun: Ubah T dari 3 menjadi 2 tahun.</li>
     <li>Melihat turunnya nilai intrinsik ketika fase supernormal berakhir lebih cepat.</li>
+    <li>Patokan hitung: Memangkas fase supernormal satu tahun menurunkan nilai wajar saham secara signifikan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2760,9 +2760,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung ulang D_3 = D_2(1,05) dan P_2 = D_3/0,05.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 13D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 13D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Ubah T dari 3 menjadi 2 tahun berdasarkan perbandingan bila g_1 hanya 2 tahun.</li>
+    <li>Terapkan langkah operasional: Hitung ulang D_3 = D_2(1,05) dan P_2 = D_3/0,05.</li>
+    <li>Verifikasi angka uji terhadap hasil Memangkas fase supernormal satu tahun menurunkan nilai wajar saha.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2790,9 +2790,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Pastikan g_2 &lt; k dan pangkat P_T tepat T.</li>
-    <li>Membedakan audit kunci bab 13 pada studi kasus numerik.</li>
+    <li>Audit kunci Bab 13: Pastikan g_2 di bawah  k dan pangkat P_T tepat T.</li>
     <li>Memeriksa urutan eksponen dan ketepatan g_1 vs g_2 pada seluruh hitungan.</li>
+    <li>Patokan hitung: Audit Bab 13 tuntas: D_3=152,09, P_3=3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2801,9 +2801,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tinjau ulang pembilang dan penyebut terminal value.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 13E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 13E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Pastikan g_2 di bawah  k dan pangkat P_T tepat T berdasarkan audit kunci bab 13.</li>
+    <li>Terapkan langkah operasional: Tinjau ulang pembilang dan penyebut terminal value.</li>
+    <li>Verifikasi angka uji terhadap hasil Audit Bab 13 tuntas.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2838,9 +2838,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: Bandingkan V_0 / P_0 (upside potensial).</li>
-    <li>Menguraikan memilih saham bank dividen tinggi vs pertumbuhan pada studi kasus numerik.</li>
+    <li>Memilih saham bank dividen tinggi vs pertumbuhan: Bandingkan V_0 / P_0 (upside potensial).</li>
     <li>Menyandingkan return DDM dua emiten dengan profil risiko setara.</li>
+    <li>Patokan hitung: Saham A (upside +22%) unggul atas Saham B (+5%) jika beta dan kualitas laba keduanya setara.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2849,9 +2849,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih emiten dengan diskon terbesar terhadap nilai wajar setelah MoS.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 14A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 14A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Bandingkan V_0 / P_0 berdasarkan memilih saham bank dividen tinggi vs pertumbuhan.</li>
+    <li>Terapkan langkah operasional: Pilih emiten dengan diskon terbesar terhadap nilai wajar setelah MoS.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham A (upside +22%) unggul atas Saham B (+5%) jika beta dan kua.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2879,9 +2879,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: Bandingkan harga IPO dengan rentang sensitivitas V_0.</li>
-    <li>Menganalisis menilai ipo dengan fase ekspansi cepat pada studi kasus numerik.</li>
+    <li>Menilai IPO dengan fase ekspansi cepat: Bandingkan harga IPO dengan rentang sensitivitas V_0.</li>
     <li>Menguji kewajaran harga penawaran perdana memakai pertumbuhan dua tahap.</li>
+    <li>Patokan hitung: Harga IPO 3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2890,9 +2890,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Waspadai asumsi terminal value yang terlalu optimistis pada prospektus IPO.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 14B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 14B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Bandingkan harga IPO dengan rentang sensitivitas V_0 berdasarkan menilai ipo dengan fase ekspansi cepat.</li>
+    <li>Terapkan langkah operasional: Waspadai asumsi terminal value yang terlalu optimistis pada prospektus IPO.</li>
+    <li>Verifikasi angka uji terhadap hasil Harga IPO 3.500 terasa mahal apabila model konservatif hanya memb.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2920,9 +2920,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: k_p tetap vs dividend yield + g.</li>
-    <li>Memastikan saham biasa defensif vs preferen pada studi kasus numerik.</li>
+    <li>Saham biasa defensif vs preferen: k_p tetap vs dividend yield + g.</li>
     <li>Membandingkan arus dividen tetap preferen terhadap potensi pertumbuhan saham biasa.</li>
+    <li>Patokan hitung: Preferen yield 8,00% tanpa pertumbuhan bersaing ketat dengan saham biasa ber-yield 5% + g=5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2931,9 +2931,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cocokkan pilihan dengan tujuan pendapatan pasti atau pertumbuhan modal.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 14C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 14C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi k_p tetap vs dividend yield + g berdasarkan saham biasa defensif vs preferen.</li>
+    <li>Terapkan langkah operasional: Cocokkan pilihan dengan tujuan pendapatan pasti atau pertumbuhan modal.</li>
+    <li>Verifikasi angka uji terhadap hasil Preferen yield 8,00% tanpa pertumbuhan bersaing ketat dengan saha.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2961,9 +2961,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Harga ↓ dengan D tetap ⇒ implied k ↑.</li>
-    <li>Menjelaskan keputusan saat pasar terkoreksi -20% pada studi kasus numerik.</li>
+    <li>Keputusan saat pasar terkoreksi -20%: Harga ↓ dengan D tetap ⇒ implied k ↑.</li>
     <li>Memanfaatkan penurunan harga sementara ketika fundamental dividen tidak berubah.</li>
+    <li>Patokan hitung: Koreksi harga 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2972,9 +2972,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek apakah koreksi disebabkan faktor makro sementara atau kerusakan bisnis.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 14D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 14D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Harga ↓ dengan D tetap ⇒ implied k ↑ berdasarkan keputusan saat pasar terkoreksi -20%.</li>
+    <li>Terapkan langkah operasional: Cek apakah koreksi disebabkan faktor makro sementara atau kerusakan bisnis.</li>
+    <li>Verifikasi angka uji terhadap hasil Koreksi harga 2.100 ke 1.680 saat D_1 tetap 105 dan g=5% menaikka.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3002,9 +3002,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: ROE · g realistis · MoS · Bobot portofolio.</li>
-    <li>Menunjukkan daftar periksa sebelum order beli pada studi kasus numerik.</li>
+    <li>Daftar periksa sebelum order beli: ROE · g realistis · MoS · Bobot portofolio.</li>
     <li>Menguji empat syarat akhir: kualitas ROE, kewajaran g, valuasi MoS, dan diversifikasi.</li>
+    <li>Patokan hitung: Disiplin daftar periksa mencegah pembelian emosional saat harga euforia.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3013,9 +3013,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan satu saham tidak mendominasi porsi berlebihan portofolio.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 14E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 14E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi ROE · g realistis · MoS · Bobot portofolio berdasarkan daftar periksa sebelum order beli.</li>
+    <li>Terapkan langkah operasional: Pastikan satu saham tidak mendominasi porsi berlebihan portofolio.</li>
+    <li>Verifikasi angka uji terhadap hasil Disiplin daftar periksa mencegah pembelian emosional saat harga e.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3050,9 +3050,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: g_tersirat = k - (D_1 / P_0).</li>
-    <li>Memetakan reverse-engineering pertumbuhan g dari harga pada studi kasus numerik.</li>
+    <li>Reverse-engineering pertumbuhan g dari harga: g_tersirat = k - (D_1 / P_0).</li>
     <li>Mencari berapa g yang sedang diperkirakan pasar pada harga P_0 saat ini.</li>
+    <li>Patokan hitung: Pada k=10%, D_1=100, harga 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3061,9 +3061,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan g_tersirat dengan kemampuan pertumbuhan historis emiten.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 15A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 15A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi g_tersirat = k - berdasarkan reverse-engineering pertumbuhan g dari harga.</li>
+    <li>Terapkan langkah operasional: Bandingkan g_tersirat dengan kemampuan pertumbuhan historis emiten.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada k=10%, D_1=100, harga 4.000 menyiratkan g=7,5%/tahun selaman.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3091,9 +3091,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: Lantai ≈ EPS / k.</li>
-    <li>Menyelaraskan aturan cepat nilai no-growth pada studi kasus numerik.</li>
+    <li>Aturan cepat nilai no-growth: Lantai ≈ EPS / k.</li>
     <li>Menggunakan E_1/k sebagai lantai kasar valuasi saham tanpa ekspansi.</li>
+    <li>Patokan hitung: Jika k=10%, P/E tanpa pertumbuhan adalah 10×; P/E 20× berarti separuh harga berasal dari harapan tumbuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3102,9 +3102,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan kelipatan P/E pasar terhadap kebalikan biaya modal (1/k).</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 15B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 15B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Lantai ≈ EPS / k berdasarkan aturan cepat nilai no-growth.</li>
+    <li>Terapkan langkah operasional: Bandingkan kelipatan P/E pasar terhadap kebalikan biaya modal (1/k).</li>
+    <li>Verifikasi angka uji terhadap hasil Jika k=10%, P/E tanpa pertumbuhan adalah 10×; P/E 20× berarti sep.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3132,9 +3132,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: Justified P/E = DPR / (k - g).</li>
-    <li>Memvalidasi uji kewajaran target harga analis pada studi kasus numerik.</li>
+    <li>Uji kewajaran target harga analis: Justified P/E = DPR / (k - g).</li>
     <li>Memeriksa apakah target P/E analis konsisten dengan DPR, ROE, dan suku bunga.</li>
+    <li>Patokan hitung: Klaim target P/E 30× pada perusahaan dewasa ber-DPR 50% dan g=4% sulit dipertanggungjawabkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3143,9 +3143,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tolak target harga yang mengandalkan ekspansi P/E tanpa alasan fundamental.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 15C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 15C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Justified P/E = DPR / berdasarkan uji kewajaran target harga analis.</li>
+    <li>Terapkan langkah operasional: Tolak target harga yang mengandalkan ekspansi P/E tanpa alasan fundamental.</li>
+    <li>Verifikasi angka uji terhadap hasil Klaim target P/E 30× pada perusahaan dewasa ber-DPR 50% dan g=4%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3173,9 +3173,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Kasus Bawah · Dasar · Atas.</li>
-    <li>Mengaitkan menaksir rentang nilai wajar pesimis-optimis pada studi kasus numerik.</li>
+    <li>Menaksir rentang nilai wajar pesimis-optimis: Kasus Bawah · Dasar · Atas.</li>
     <li>Menyajikan valuasi dalam tiga skenario: pesimis, dasar, dan optimis.</li>
+    <li>Patokan hitung: Rentang wajar 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3184,9 +3184,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Beri bobot probabilitas sesuai tingkat kepastian model bisnis.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 15D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 15D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Kasus Bawah · Dasar · Atas berdasarkan menaksir rentang nilai wajar pesimis-optimis.</li>
+    <li>Terapkan langkah operasional: Beri bobot probabilitas sesuai tingkat kepastian model bisnis.</li>
+    <li>Verifikasi angka uji terhadap hasil Rentang wajar 1.750–2.450 (dasar 2.100) lebih jujur secara ilmiah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3214,9 +3214,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Disiplin menolak menilai di luar kompetensi.</li>
-    <li>Membedakan sinyal berhenti bila data terlalu kabur pada studi kasus numerik.</li>
+    <li>Sinyal berhenti bila data terlalu kabur: Disiplin menolak menilai di luar kompetensi.</li>
     <li>Mengetahui kapan emiten harus dimasukkan ke 'too hard pile' karena ketidakpastian ekstrem.</li>
+    <li>Patokan hitung: Menunda keputusan pada saham spekulatif melindungi modal dari galat model besar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3225,9 +3225,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hindari memaksakan angka Gordon pada emiten merugi dengan arus kas tak terduga.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 15E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 15E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Disiplin menolak menilai di luar kompetensi berdasarkan sinyal berhenti bila data terlalu kabur.</li>
+    <li>Terapkan langkah operasional: Hindari memaksakan angka Gordon pada emiten merugi dengan arus kas tak terduga.</li>
+    <li>Verifikasi angka uji terhadap hasil Menunda keputusan pada saham spekulatif melindungi modal dari gal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3262,9 +3262,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: r_f ↑ ⇒ k ↑ ⇒ P_0 ↓.</li>
-    <li>Menguraikan pengaruh kenaikan suku bunga r_f pada studi kasus numerik.</li>
+    <li>Pengaruh kenaikan suku bunga r_f: r_f ↑ ⇒ k ↑ ⇒ P_0 ↓.</li>
     <li>Menunjukkan bagaimana kenaikan r_f mengangkat k dan menekan harga wajar saham.</li>
+    <li>Patokan hitung: Pada D_1=105, g=5%: kenaikan k dari 10% ke 11% memangkas nilai wajar dari 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3273,9 +3273,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji sensitivitas P_0 untuk kenaikan +100 bps pada tingkat bebas risiko.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 16A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 16A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi r_f ↑ ⇒ k ↑ ⇒ P_0 ↓ berdasarkan pengaruh kenaikan suku bunga r_f.</li>
+    <li>Terapkan langkah operasional: Uji sensitivitas P_0 untuk kenaikan +100 bps pada tingkat bebas risiko.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada D_1=105, g=5%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3303,9 +3303,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: β_siklikal &gt; 1 &gt; β_defensif.</li>
-    <li>Menganalisis beta siklikal vs defensif pada studi kasus numerik.</li>
+    <li>Beta siklikal vs defensif: β_siklikal di atas  1 di atas  β_defensif.</li>
     <li>Membandingkan kepekaan laba sektor komoditas/properti terhadap utilitas/pangan.</li>
+    <li>Patokan hitung: Saham pangan (β=0,6) menuntut k=9%, jauh di bawah saham tambang (β=1,5, k=13,5%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3314,9 +3314,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sesuaikan required return k dengan profil beta masing-masing industri.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 16B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 16B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi β_siklikal di atas  1 di atas  β_defensif berdasarkan beta siklikal vs defensif.</li>
+    <li>Terapkan langkah operasional: Sesuaikan required return k dengan profil beta masing-masing industri.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham pangan (β=0,6) menuntut k=9%, jauh di bawah saham tambang (.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3344,9 +3344,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: D_1 ↓ dan k ↑ memicu koreksi tajam.</li>
-    <li>Memastikan risiko pemotongan dividen pada studi kasus numerik.</li>
+    <li>Risiko pemotongan dividen: D_1 ↓ dan k ↑ memicu koreksi tajam.</li>
     <li>Mengukur guncangan harga ganda bila dividen turun bersamaan dengan naiknya k.</li>
+    <li>Patokan hitung: Jika dividen dipotong 20% dan k naik 1%, harga wajar dapat anjlok lebih dari 30%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3355,9 +3355,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pantau rasio cakupan dividen oleh arus kas bebas (FCF payout).</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 16C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 16C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi D_1 ↓ dan k ↑ memicu koreksi tajam berdasarkan risiko pemotongan dividen.</li>
+    <li>Terapkan langkah operasional: Pantau rasio cakupan dividen oleh arus kas bebas (FCF payout).</li>
+    <li>Verifikasi angka uji terhadap hasil Jika dividen dipotong 20% dan k naik 1%, harga wajar dapat anjlok.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3385,9 +3385,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: σ_portofolio &lt; Σ w_i · σ_i bila ρ &lt; 1.</li>
-    <li>Menjelaskan manfaat diversifikasi portofolio pada studi kasus numerik.</li>
+    <li>Manfaat diversifikasi portofolio: σ_portofolio di bawah  Σ w_i · σ_i bila ρ di bawah  1.</li>
     <li>Menjelaskan penurunan risiko total ketika saham kurang berkorelasi digabungkan.</li>
+    <li>Patokan hitung: Memadukan saham teknologi dan barang konsumsi menurunkan volatilitas gabungan secara nyata.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3396,9 +3396,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gabungkan sektor berbeda guna menekan gejolak tanpa mengorbankan E(r).</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 16D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 16D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi σ_portofolio di bawah  Σ w_i · σ_i bila ρ di bawah  1 berdasarkan manfaat diversifikasi portofolio.</li>
+    <li>Terapkan langkah operasional: Gabungkan sektor berbeda guna menekan gejolak tanpa mengorbankan E(r).</li>
+    <li>Verifikasi angka uji terhadap hasil Memadukan saham teknologi dan barang konsumsi menurunkan volatili.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3426,9 +3426,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Risiko tinggi ⇒ Bobot lebih kecil &amp; MoS lebih besar.</li>
-    <li>Menunjukkan ringkasan manajemen risiko ekuitas pada studi kasus numerik.</li>
+    <li>Ringkasan manajemen risiko ekuitas: Risiko tinggi ⇒ Bobot lebih kecil &amp; MoS lebih besar.</li>
     <li>Merangkum disiplin penentuan ukuran posisi berdasarkan volatilitas saham.</li>
+    <li>Patokan hitung: Saham beta tinggi diberi batas alokasi maksimum agar penurunan tajam tidak mengganggu target dana.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3437,9 +3437,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kunci prinsip ini sebelum memasuki model gabungan Bab 17.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 16E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 16E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Risiko tinggi ⇒ Bobot lebih kecil &amp; MoS lebih besar berdasarkan ringkasan manajemen risiko ekuitas.</li>
+    <li>Terapkan langkah operasional: Kunci prinsip ini sebelum memasuki model gabungan Bab 17.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham beta tinggi diberi batas alokasi maksimum agar penurunan ta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3474,9 +3474,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: CAPM(k) → GGM(V_0) → V_0(1-MoS).</li>
-    <li>Memetakan integrasi capm → gordon → mos pada studi kasus numerik.</li>
+    <li>Integrasi CAPM → Gordon → MoS: CAPM(k) → GGM(V_0) → V_0(1-MoS).</li>
     <li>Menyusun alur utuh dari penetapan k via CAPM hingga harga beli konservatif.</li>
+    <li>Patokan hitung: Dari CAPM k=10%, GGM memberi 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3485,9 +3485,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dokumentasikan setiap asumsi pada satu lembar kerja penilaian.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 17A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 17A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi CAPM berdasarkan integrasi capm → gordon → mos.</li>
+    <li>Terapkan langkah operasional: Dokumentasikan setiap asumsi pada satu lembar kerja penilaian.</li>
+    <li>Verifikasi angka uji terhadap hasil Dari CAPM k=10%, GGM memberi 2.100,00; dengan MoS 20%, batas beli.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3515,9 +3515,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: TV_1 = D_4/(k-g_2) vs TV_2 = EPS_3 × P/E_keluar.</li>
-    <li>Menyelaraskan menyandingkan ddm dua tahap dengan p/e terminal pada studi kasus numerik.</li>
+    <li>Menyandingkan DDM dua tahap dengan P/E terminal: TV_1 = D_4/(k-g_2) vs TV_2 = EPS_3 × P/E_keluar.</li>
     <li>Menggunakan kelipatan P/E akhir sebagai pembanding terminal value Gordon.</li>
+    <li>Patokan hitung: Konvergensi antara terminal GGM dan P/E keluar memperkuat keyakinan atas valuasi saham.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3526,9 +3526,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa apakah kedua estimasi terminal value berada dalam kisaran wajar berdekatan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 17B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 17B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi TV_1 = D_4/ berdasarkan menyandingkan ddm dua tahap dengan p/e terminal.</li>
+    <li>Terapkan langkah operasional: Periksa apakah kedua estimasi terminal value berada dalam kisaran wajar berdekatan.</li>
+    <li>Verifikasi angka uji terhadap hasil Konvergensi antara terminal GGM dan P/E keluar memperkuat keyakin.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3556,9 +3556,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: E(r_p) = w_b · E(r_b) + w_p · k_p.</li>
-    <li>Memvalidasi valuasi portofolio campuran saham &amp; preferen pada studi kasus numerik.</li>
+    <li>Valuasi portofolio campuran saham &amp; preferen: E(r_p) = w_b · E(r_b) + w_p · k_p.</li>
     <li>Menggabungkan expected return tertimbang dari ekuitas biasa dan saham preferen.</li>
+    <li>Patokan hitung: Portofolio 70% saham biasa (11%) + 30% preferen (7,5%) menghasilkan target return 9,95%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3567,9 +3567,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung bobot nilai pasar masing-masing aset untuk memperoleh return portofolio.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 17C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 17C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi E berdasarkan valuasi portofolio campuran saham &amp; preferen.</li>
+    <li>Terapkan langkah operasional: Hitung bobot nilai pasar masing-masing aset untuk memperoleh return portofolio.</li>
+    <li>Verifikasi angka uji terhadap hasil Portofolio 70% saham biasa (11%) + 30% preferen (7,5%) menghasilk.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3597,9 +3597,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: r_bersih = [D(1-τ_d) + ΔP - biaya] / P_beli.</li>
-    <li>Mengaitkan menaksir yield total setelah biaya broker pada studi kasus numerik.</li>
+    <li>Menaksir yield total setelah biaya broker: r_bersih = [D(1-τ_d) + ΔP - biaya] / P_beli.</li>
     <li>Memasukkan komisi beli-jual dan pajak dividen ke return investasi saham.</li>
+    <li>Patokan hitung: Frekuensi trading tinggi menggerus return bersih akibat akumulasi biaya transaksi dan pajak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3608,9 +3608,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kurangkan seluruh biaya gesekan sebelum membandingkan dengan benchmark indeks.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 17D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 17D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi r_bersih = [D berdasarkan menaksir yield total setelah biaya broker.</li>
+    <li>Terapkan langkah operasional: Kurangkan seluruh biaya gesekan sebelum membandingkan dengan benchmark indeks.</li>
+    <li>Verifikasi angka uji terhadap hasil Frekuensi trading tinggi menggerus return bersih akibat akumulasi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3638,9 +3638,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Buku 17 (Ekuitas murni) → Buku 18 (Margin &amp; FX).</li>
-    <li>Membedakan peralihan ke margin dan valuta asing pada studi kasus numerik.</li>
+    <li>Peralihan ke margin dan valuta asing: Buku 17 (Ekuitas murni) → Buku 18 (Margin &amp; FX).</li>
     <li>Menyiapkan pembaca menghadapi efek ungkitan (leverage) utang margin dan risiko kurs.</li>
+    <li>Patokan hitung: Membeli saham di bursa asing atau memakai fasilitas margin menambahkan dimensi risiko baru.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3649,9 +3649,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tegaskan berakhirnya analisis tanpa leverage di bab ini.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 17E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 17E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Buku 17 berdasarkan peralihan ke margin dan valuta asing.</li>
+    <li>Terapkan langkah operasional: Tegaskan berakhirnya analisis tanpa leverage di bab ini.</li>
+    <li>Verifikasi angka uji terhadap hasil Membeli saham di bursa asing atau memakai fasilitas margin menamb.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3686,9 +3686,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: Hitung ROE, DPR, dan b rata-rata 5 tahun.</li>
-    <li>Menguraikan ekstraksi data kunci laporan tahunan pada studi kasus numerik.</li>
+    <li>Ekstraksi data kunci laporan tahunan: Hitung ROE, DPR, dan b rata-rata 5 tahun.</li>
     <li>Mengambil EPS, DPS, ekuitas, ROE, dan pertumbuhan historis 5 tahun terakhir.</li>
+    <li>Patokan hitung: Emiten kasus mencatat EPS_0=140, DPS_0=100, ROE=12,5%, DPR≈71%, dan beta pasar 0,8.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3697,9 +3697,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi konsistensi angka laba bersih terhadap arus kas operasi.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 18A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 18A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Hitung ROE, DPR, dan b rata-rata 5 tahun berdasarkan ekstraksi data kunci laporan tahunan.</li>
+    <li>Terapkan langkah operasional: Verifikasi konsistensi angka laba bersih terhadap arus kas operasi.</li>
+    <li>Verifikasi angka uji terhadap hasil Emiten kasus mencatat EPS_0=140, DPS_0=100, ROE=12,5%, DPR≈71%, d.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3727,9 +3727,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: k=10% (CAPM), g=5% → P_0=2.100.</li>
-    <li>Menganalisis menetapkan k, g, dan membangun valuasi dasar pada studi kasus numerik.</li>
+    <li>Menetapkan k, g, dan membangun valuasi dasar: k=10% (CAPM), g=5% → P_0=2.100.</li>
     <li>Menghitung nilai intrinsik memakai GGM dan menguji silang dengan P/E industri.</li>
+    <li>Patokan hitung: Kedua metode bertemu di sekitar 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3738,9 +3738,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan perbandingan silang terhadap median P/E 14× atas EPS_1=150.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 18B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 18B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi k=10% berdasarkan menetapkan k, g, dan membangun valuasi dasar.</li>
+    <li>Terapkan langkah operasional: Lakukan perbandingan silang terhadap median P/E 14× atas EPS_1=150.</li>
+    <li>Verifikasi angka uji terhadap hasil Kedua metode bertemu di sekitar 2.100,00 per lembar..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3768,9 +3768,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: P_stress = D_1 / (0,11 - 0,04).</li>
-    <li>Memastikan uji tekanan asumsi (k + 1%, g - 1%) pada studi kasus numerik.</li>
+    <li>Uji tekanan asumsi (k + 1%, g - 1%): P_stress = D_1 / (0,11 - 0,04).</li>
     <li>Menguji ketahanan nilai saham apabila suku bunga naik dan ekspansi melambat.</li>
+    <li>Patokan hitung: Pada k=11% dan g=4%, nilai wajar turun ke 105 / 0,07 = 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3779,9 +3779,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa apakah harga beli saat ini tetap aman pada skenario pesimis.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 18C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 18C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_stress = D_1 / berdasarkan uji tekanan asumsi (k + 1%, g - 1%).</li>
+    <li>Terapkan langkah operasional: Periksa apakah harga beli saat ini tetap aman pada skenario pesimis.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada k=11% dan g=4%, nilai wajar turun ke 105 / 0,07 = 1.500,00..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3809,9 +3809,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: FCF &gt; Total Dividen Tunai.</li>
-    <li>Menjelaskan evaluasi kesehatan neraca dan arus kas pada studi kasus numerik.</li>
+    <li>Evaluasi kesehatan neraca dan arus kas: FCF di atas  Total Dividen Tunai.</li>
     <li>Memastikan pembagian dividen ditopang kas operasi nyata, bukan tambahan utang.</li>
+    <li>Patokan hitung: Rasio FCF / Dividen sebesar 1,4× mengonfirmasi keamanan kelanjutan dividen di tahun mendatang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3820,9 +3820,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek rasio utang terhadap ekuitas dan kelancaran kas jangka pendek.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 18D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 18D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi FCF di atas  Total Dividen Tunai berdasarkan evaluasi kesehatan neraca dan arus kas.</li>
+    <li>Terapkan langkah operasional: Cek rasio utang terhadap ekuitas dan kelancaran kas jangka pendek.</li>
+    <li>Verifikasi angka uji terhadap hasil Rasio FCF / Dividen sebesar 1,4× mengonfirmasi keamanan kelanjuta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3850,9 +3850,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Sintesis: Nilai Wajar · Uji Tekanan · FCF.</li>
-    <li>Menunjukkan rekomendasi akhir dan penutup buku 17 pada studi kasus numerik.</li>
+    <li>Rekomendasi akhir dan penutup Buku 17: Sintesis: Nilai Wajar · Uji Tekanan · FCF.</li>
     <li>Merangkum kesimpulan beli/tahan/jual lengkap beserta batas harga MoS.</li>
+    <li>Patokan hitung: Rekomendasi disiplin mensyaratkan harga masuk di bawah batas MoS 20% dan kesehatan kas terjaga.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3861,9 +3861,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tutup evaluasi dengan aturan peninjauan ulang setiap rilis laporan kuartalan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 18E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 18E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Sintesis: Nilai Wajar · Uji Tekanan · FCF berdasarkan rekomendasi akhir dan penutup buku 17.</li>
+    <li>Terapkan langkah operasional: Tutup evaluasi dengan aturan peninjauan ulang setiap rilis laporan kuartalan.</li>
+    <li>Verifikasi angka uji terhadap hasil Rekomendasi disiplin mensyaratkan harga masuk di bawah batas MoS.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
