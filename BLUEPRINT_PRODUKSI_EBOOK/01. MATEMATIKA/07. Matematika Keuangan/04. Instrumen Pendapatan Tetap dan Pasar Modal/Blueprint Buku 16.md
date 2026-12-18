@@ -1,284 +1,238 @@
 <h1>Yield, Imbal Hasil, dan Pengembalian Modal</h1>
 
-<h2>Daftar Bab Buku 16</h2>
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA / Rumpun 07. Matematika Keuangan / Cabang 04. Instrumen Pendapatan Tetap dan Pasar Modal / Blueprint Buku 16.</p>
 
-<p><strong>Batas Cakupan:</strong> yield, imbal hasil, dan pengembalian modal — yield rate, perbandingan alternatif investasi, serta imbal hasil riil dan nominal; return tertimbang uang serta tertimbang waktu menjadi milik Buku 20, NPV serta IRR menjadi milik Buku 19, duration dan imunisasi menjadi milik Buku 22 dan Buku 24, return saham beserta dividen menjadi milik Buku 17.</p>
+<p><strong>Sumber Utama Terverifikasi:</strong> <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
+
+<h2>Daftar Bab Buku 16</h2>
+<ol>
+  <li>Bab 1: Gagasan imbal hasil</li>
+  <li>Bab 2: Imbal hasil berjalan</li>
+  <li>Bab 3: Imbal hasil sampai jatuh tempo</li>
+  <li>Bab 4: Menaksir imbal hasil dengan interpolasi</li>
+  <li>Bab 5: Imbal hasil sampai pelunasan dini</li>
+  <li>Bab 6: Imbal hasil selama pemilikan</li>
+  <li>Bab 7: Imbal hasil total obligasi</li>
+  <li>Bab 8: Imbal hasil nominal dan real</li>
+  <li>Bab 9: Tabel perbandingan ukuran imbal</li>
+  <li>Bab 10: Imbal hasil dan risiko reinvestasi</li>
+  <li>Bab 11: Kesalahan umum imbal hasil</li>
+  <li>Bab 12: Latihan imbal hasil berjalan</li>
+  <li>Bab 13: Latihan imbal hasil jatuh tempo</li>
+  <li>Bab 14: Soal cerita memilih obligasi</li>
+  <li>Bab 15: Menaksir imbal hasil</li>
+  <li>Bab 16: Imbal hasil dan harga berlawanan arah</li>
+  <li>Bab 17: Gabungan jenis imbal hasil</li>
+  <li>Bab 18: Kajian kasus laporan imbal hasil reksa dana</li>
+</ol>
 
 <details>
 <summary><h2>Bab 1: Gagasan imbal hasil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui ukuran hasil investasi obligasi; Jenis ukuran; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan imbal hasil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Fondasi konsep yield, arus kas obligasi, status diskon/premi, dan satuan basis poin. Rujukan: <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Ukuran hasil investasi obligasi</h3></summary>
+  <summary><h3>A. Arus kas masuk dan pengertian yield</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ukuran hasil investasi obligasi secara tepat dalam rangkaian gagasan imbal hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ukuran hasil investasi obligasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenali yield sebagai pengukur tingkat pengembalian internal atas seluruh kas masuk investor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok ukuran hasil investasi obligasi dalam gagasan imbal hasil</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menganalisis komponen utama: y = IRR({-P, C_1..C_n, F}).</li>
+    <li>Menunjukkan arus kas masuk dan pengertian yield dalam konteks obligasi.</li>
+    <li>Mengenali yield sebagai pengukur tingkat pengembalian internal atas seluruh kas masuk investor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ukuran hasil investasi obligasi sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Unsur istilah yang menyusunnya (ukuran hasil investasi obligasi) diurai lebih dulu, sebab kekeliruan pada gagasan imbal hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>y = IRR({-P, C_1..C_n, F}) (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ukuran hasil investasi obligasi diringkas oleh pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Susun garis waktu dari t=0 (-P) sampai jatuh tempo (C_n+F) untuk menyusun persamaan NPV=0.</p>
   <ul>
-    <li>Berangkat dari definisi ukuran hasil investasi obligasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 1A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'y'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ukuran hasil investasi obligasi dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan pada ukuran hasil investasi obligasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>F=1.000, kupon 80/tahun, beli 950, n=5 memberi total kas 1.400 dan IRR 9,30%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ukuran hasil investasi obligasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ukuran hasil investasi obligasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji ulang garis waktu bila harga beli turun menjadi 920.</li>
+    <li>Ubah satu parameter utama pada 1A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan imbal hasil. Ruang subbab berikutnya ("Jenis ukuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada arus kas masuk dan pengertian yield tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ukuran hasil investasi obligasi meletakkan bekal bagi seluruh rangkaian gagasan imbal hasil. Ke depan, hasilnya diteruskan ke "Jenis ukuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ukuran hasil investasi obligasi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada ukuran hasil investasi obligasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan imbal hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hasil perhitungan di 1A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Jenis ukuran</h3></summary>
+  <summary><h3>B. Kupon tetap versus yield pasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jenis ukuran secara tepat dalam rangkaian gagasan imbal hasil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jenis ukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memisahkan bunga kontraktual pada sertifikat dari yield yang berubah tiap hari di pasar sekunder.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok jenis ukuran dalam gagasan imbal hasil</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Memastikan komponen utama: C = c · F (konstan), sedangkan y bergerak invers terhadap P.</li>
+    <li>Memetakan kupon tetap versus yield pasar dalam konteks obligasi.</li>
+    <li>Memisahkan bunga kontraktual pada sertifikat dari yield yang berubah tiap hari di pasar sekunder.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jenis ukuran, dibaca persis dalam pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Istilah penyusunnya — jenis ukuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan imbal hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>C = c · F (konstan), sedangkan y bergerak invers terhadap P (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jenis ukuran.</p>
+  <p>Bandingkan nilai kupon tahunan tetap C terhadap harga pasar mutakhir P.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jenis ukuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 1B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'C'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan imbal hasil yang memuat jenis ukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem amortisasi efektif bunga menurun lawan sliding pokok tetap diterapkan pada jenis ukuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Kupon 8% selalu membayar 80/tahun, namun harga turun ke 950 mengangkat yield pasar ke 9,30%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jenis ukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jenis ukuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Jelaskan alasan kupon tidak pernah berubah meskipun suku bunga bank sentral naik.</li>
+    <li>Ubah satu parameter utama pada 1B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan imbal hasil. Ruang subbab sebelumnya ("Ukuran hasil investasi obligasi") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 1B hanya mencakup kupon tetap versus yield pasar; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ukuran hasil investasi obligasi" sebagai bekal masuk; tanpa bekal itu, jenis ukuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem persamaan Fisher: nominal = riil + inflasi secara gabungan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pemahaman 1B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
+  <summary><h3>C. Status diskon, par, dan premi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan imbal hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengklasifikasikan harga obligasi terhadap nominal F memakai perbandingan langsung c dan y.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam gagasan imbal hasil</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menjelaskan komponen utama: P &lt; F ⇔ y &gt; c; P = F ⇔ y = c; P &gt; F ⇔ y &lt; c.</li>
+    <li>Menyelaraskan status diskon, par, dan premi dalam konteks obligasi.</li>
+    <li>Mengklasifikasikan harga obligasi terhadap nominal F memakai perbandingan langsung c dan y.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada gagasan imbal hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P di bawah  F ⇔ y di atas  c; P = F ⇔ y = c; P di atas  F ⇔ y di bawah  c (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Hitung selisih (P - F) terlebih dahulu guna menetapkan jenis obligasi.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 1C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'P &lt; F ⇔ y &gt; c; P'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan imbal hasil yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Fisher: nominal = riil + inflasi secara gabungan diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada c=8%: harga 950 (diskon, y=9,30%); harga 1.000 (par, y=8%); harga 1.050 (premi, y=6,79%).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan status obligasi kupon 6% yang ditawarkan seharga 985.</li>
+    <li>Ubah satu parameter utama pada 1C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan imbal hasil. Ruang subbab sebelumnya ("Jenis ukuran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada status diskon, par, dan premi guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jenis ukuran" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Temuan kuantitatif 1C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Pendapatan kupon dan capital gain</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan imbal hasil. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan imbal hasil.</p>
+  <p>Memecah return satu periode menjadi arus kas tunai berjalan serta perubahan nilai modal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan imbal hasil</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; kerangka kerja terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menunjukkan komponen utama: Return = (C + ΔP) / P_awal.</li>
+    <li>Memvalidasi pendapatan kupon dan capital gain dalam konteks obligasi.</li>
+    <li>Memecah return satu periode menjadi arus kas tunai berjalan serta perubahan nilai modal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Keuangan — anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan imbal hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Return = (C + ΔP) / P_awal (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pisahkan C/P_awal sebagai income yield dan (P_akhir - P_awal)/P_awal sebagai price return.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 1D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Return'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan imbal hasil diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem persamaan Fisher: nominal = riil + inflasi secara gabungan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Beli 950, terima kupon 80, akhir tahun 975 menghasilkan porsi kupon 8,42% ditambah capital gain 2,63%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung price return jika harga akhir justru melemah ke 930.</li>
+    <li>Ubah satu parameter utama pada 1D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan imbal hasil. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 1D menyasar pendapatan kupon dan capital gain dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung imbal hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan gagasan imbal hasil dengan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 1D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung imbal hasil</h3></summary>
+  <summary><h3>E. Satuan basis poin (bps)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung imbal hasil secara tepat dalam rangkaian gagasan imbal hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung imbal hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membaca perubahan yield kecil secara presisi memakai konversi 1% = 100 basis poin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung imbal hasil dalam gagasan imbal hasil</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Memetakan komponen utama: 1 bps = 0,01% = 0,0001.</li>
+    <li>Mengaitkan satuan basis poin (bps) dalam konteks obligasi.</li>
+    <li>Membaca perubahan yield kecil secara presisi memakai konversi 1% = 100 basis poin.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung imbal hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung imbal hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan imbal hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>1 bps = 0,01% = 0,0001 (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung imbal hasil diringkas oleh pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Kalikan selisih desimal Δy dengan 10.000 untuk melaporkannya dalam satuan bps.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menghitung imbal hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 1E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus '1 bps'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung imbal hasil dari awal sampai akhir: rumusan soal, penerapan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik pada latihan menghitung imbal hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pergeseran yield dari 7,45% ke 8,20% setara kenaikan 75 bps (+0,0075).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung imbal hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung imbal hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Konversikan spread 1,35% ke basis poin.</li>
+    <li>Ubah satu parameter utama pada 1E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan imbal hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada satuan basis poin (bps) dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung imbal hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung imbal hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung imbal hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan imbal hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa harga yang dipakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian gagasan imbal hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa harga yang dipakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam gagasan imbal hasil</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; kerangka kerja terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa harga yang dipakai, dibaca persis dalam pakem cabang Matematika Keuangan: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Unsur istilah yang menyusunnya (memeriksa harga yang dipakai) diurai lebih dulu, sebab kekeliruan pada gagasan imbal hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa harga yang dipakai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa harga yang dipakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan imbal hasil yang memuat memeriksa harga yang dipakai: diketahui dan ditanyakan ditulis lebih dulu, pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) diterapkan pada memeriksa harga yang dipakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa harga yang dipakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa harga yang dipakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan imbal hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung imbal hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan imbal hasil untuk dipakai pada bab berikutnya, "Imbal hasil berjalan". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa harga yang dipakai ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 1E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
@@ -287,229 +241,210 @@
 <details>
 <summary><h2>Bab 2: Imbal hasil berjalan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui kupon dibagi harga pasar; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan imbal hasil berjalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pengukuran current yield (CY) pada berbagai tingkat harga beserta batas penggunaannya. Rujukan: <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Kupon dibagi harga pasar</h3></summary>
+  <summary><h3>A. Formula current yield dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kupon dibagi harga pasar secara tepat dalam rangkaian imbal hasil berjalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kupon dibagi harga pasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung pendapatan kupon tahunan dibagi harga bersih pasar saat ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kupon dibagi harga pasar dalam imbal hasil berjalan</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dimensi hitung terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menyelaraskan komponen utama: CY = C_tahunan / P_bersih.</li>
+    <li>Membedakan formula current yield dasar dalam konteks obligasi.</li>
+    <li>Menghitung pendapatan kupon tahunan dibagi harga bersih pasar saat ini.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kupon dibagi harga pasar, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — kupon dibagi harga pasar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil berjalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>CY = C_tahunan / P_bersih (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kupon dibagi harga pasar.</p>
+  <p>Bagi kupon tahunan (bukan per semester) dengan harga bersih pasar tanpa bunga akrual.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kupon dibagi harga pasar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 2A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'CY'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil berjalan yang memuat kupon dibagi harga pasar: diketahui dan ditanyakan ditulis lebih dulu, pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus diterapkan pada kupon dibagi harga pasar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Obligasi kupon 8% seharga 950 menghasilkan CY = 80 / 950 = 8,42%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kupon dibagi harga pasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kupon dibagi harga pasar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung CY untuk obligasi nominal 1.000 kupon 6,5% pada harga 980.</li>
+    <li>Ubah satu parameter utama pada 2A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil berjalan. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada formula current yield dasar tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kupon dibagi harga pasar meletakkan bekal bagi seluruh rangkaian imbal hasil berjalan. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Hasil perhitungan di 2A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. CY pada diskon versus premi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian imbal hasil berjalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memverifikasi bahwa CY melampaui kupon saat diskon dan tertinggal saat premi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam imbal hasil berjalan</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; kerangka kerja terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Memvalidasi komponen utama: Diskon: CY &gt; c; Premi: CY &lt; c.</li>
+    <li>Menguraikan cy pada diskon versus premi dalam konteks obligasi.</li>
+    <li>Memverifikasi bahwa CY melampaui kupon saat diskon dan tertinggal saat premi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil berjalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Diskon: CY di atas  c; Premi: CY di bawah  c (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung CY di kedua sisi par untuk melihat efek penyebut P.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 2B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Diskon: CY &gt; c; Premi: CY &lt; c'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kupon 8%: harga 950 memberi CY 8,42%, sedangkan harga 1.050 menurunkan CY ke 7,62%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Cari kisaran harga jika investor menginginkan CY minimal 7% pada kupon 60.</li>
+    <li>Ubah satu parameter utama pada 2B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil berjalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kupon dibagi harga pasar") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 2B hanya mencakup cy pada diskon versus premi; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kupon dibagi harga pasar" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil berjalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pemahaman 2B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Keterbatasan mengabaikan jatuh tempo</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian imbal hasil berjalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan celah CY yang buta terhadap keuntungan diskon atau kerugian premi saat penebusan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam imbal hasil berjalan</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengaitkan komponen utama: Bias = YTM - CY ≈ (F - P) / (n · P).</li>
+    <li>Menganalisis keterbatasan mengabaikan jatuh tempo dalam konteks obligasi.</li>
+    <li>Menunjukkan celah CY yang buta terhadap keuntungan diskon atau kerugian premi saat penebusan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil berjalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bias = YTM - CY ≈ (F - P) / (n · P) (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Uji selisih CY terhadap YTM agar tidak keliru memilih obligasi premi tinggi.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 2C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Bias'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada P=950 tenor 5 tahun, CY (8,42%) melewatkan tambahan modal 50 hingga tertinggal dari YTM (9,30%).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tunjukkan mengapa CY menipu investor pada obligasi premi yang segera jatuh tempo 1 tahun.</li>
+    <li>Ubah satu parameter utama pada 2C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam imbal hasil berjalan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada keterbatasan mengabaikan jatuh tempo guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil berjalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Temuan kuantitatif 2C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Perbandingan CY dan bunga deposito</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian imbal hasil berjalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyandingkan arus kas tahunan obligasi terhadap deposito berjangka.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam imbal hasil berjalan</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); kerangka kerja terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Membedakan komponen utama: Spread_kas = CY - i_deposito.</li>
+    <li>Memastikan perbandingan cy dan bunga deposito dalam konteks obligasi.</li>
+    <li>Menyandingkan arus kas tahunan obligasi terhadap deposito berjangka.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Keuangan — perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil berjalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Spread_kas = CY - i_deposito (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Perhatikan bahwa pokok deposito kembali utuh 100%, sedangkan harga obligasi berfluktuasi.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 2D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Spread_kas'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil berjalan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem persamaan Fisher: nominal = riil + inflasi secara gabungan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Obligasi ber-CY 8,42% menawarkan arus kupon lebih tinggi 92 bps dibanding deposito 7,50% namun membawa risiko pasar.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tuliskan dua risiko tambahan obligasi korporasi di luar perbandingan kupon.</li>
+    <li>Ubah satu parameter utama pada 2D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam imbal hasil berjalan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 2D menyasar perbandingan cy dan bunga deposito dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil berjalan dengan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bagian 2D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa harga yang dipakai</h3></summary>
+  <summary><h3>E. Konvergensi CY ke YTM pada tenor panjang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian imbal hasil berjalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa harga yang dipakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan sebab selisih CY dan YTM menyempit drastis saat n sangat besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam imbal hasil berjalan</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menguraikan komponen utama: lim_{n→∞} YTM = CY.</li>
+    <li>Menjelaskan konvergensi cy ke ytm pada tenor panjang dalam konteks obligasi.</li>
+    <li>Menjelaskan sebab selisih CY dan YTM menyempit drastis saat n sangat besar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa harga yang dipakai sebagaimana dirumuskan pakem cabang Matematika Keuangan: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Istilah penyusunnya — memeriksa harga yang dipakai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil berjalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>lim_{n→∞} YTM = CY (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa harga yang dipakai diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Amati bagaimana nilai sekarang pelunasan pokok F·v^n mengecil menuju nol pada tenor puluhan tahun.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa harga yang dipakai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 2E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'lim_{n→∞} YTM'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa harga yang dipakai dari awal sampai akhir: rumusan soal, penerapan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap pada memeriksa harga yang dipakai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Selisih YTM−CY di n=5 adalah 0,87%, namun di n=30 selisih tersebut menyusut tajam di bawah 0,15%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa harga yang dipakai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa harga yang dipakai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Buktikan hal serupa pada obligasi abadi (perpetuity konsol).</li>
+    <li>Ubah satu parameter utama pada 2E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil berjalan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada konvergensi cy ke ytm pada tenor panjang dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal imbal hasil berjalan untuk dipakai pada bab berikutnya, "Imbal hasil sampai jatuh tempo". Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa harga yang dipakai sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa harga yang dipakai rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil berjalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 2E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
@@ -518,229 +453,210 @@
 <details>
 <summary><h2>Bab 3: Imbal hasil sampai jatuh tempo</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui tingkat yang menyamakan harga; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan imbal hasil sampai jatuh tempo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Konsep formal YTM tahunan, semesteran (BEY), obligasi tanpa kupon, serta tiga asumsi ketatnya. Rujukan: <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Tingkat yang menyamakan harga</h3></summary>
+  <summary><h3>A. YTM sebagai tingkat diskonto keseimbangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tingkat yang menyamakan harga secara tepat dalam rangkaian imbal hasil sampai jatuh tempo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tingkat yang menyamakan harga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan YTM sebagai akar tunggal persamaan nilai sekarang obligasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tingkat yang menyamakan harga dalam imbal hasil sampai jatuh tempo</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menganalisis komponen utama: P = C · a_{n,y} + F · (1 + y)^{-n}.</li>
+    <li>Menunjukkan ytm sebagai tingkat diskonto keseimbangan dalam konteks obligasi.</li>
+    <li>Menetapkan YTM sebagai akar tunggal persamaan nilai sekarang obligasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tingkat yang menyamakan harga dipahami mengikuti pakem cabang Matematika Keuangan — amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — tingkat yang menyamakan harga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil sampai jatuh tempo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P = C · a_{n,y} + F · (1 + y)^{-n} (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tingkat yang menyamakan harga bertumpu pada pakem cabang ini: durasi Macaulay dan convexity, imunisasi Redington. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Samakan sisi kiri (harga pasar P) dengan nilai sekarang seluruh kupon dan nominal.</p>
   <ul>
-    <li>Tulis ulang soal tingkat yang menyamakan harga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 3A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'P'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil sampai jatuh tempo diambil kasus yang memuat tingkat yang menyamakan harga, lalu tingkat yang menyamakan harga dikerjakan mengikuti pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Untuk P=950, C=80, F=1.000, n=5, akar unik persamaan berada tepat pada y = 9,30%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tingkat yang menyamakan harga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tingkat yang menyamakan harga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan mengapa tidak ada rumus aljabar tertutup untuk YTM ketika n &gt; 2.</li>
+    <li>Ubah satu parameter utama pada 3A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil sampai jatuh tempo dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada ytm sebagai tingkat diskonto keseimbangan tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tingkat yang menyamakan harga meletakkan bekal bagi seluruh rangkaian imbal hasil sampai jatuh tempo. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil sampai jatuh tempo dengan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Hasil perhitungan di 3A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Penyelesaian YTM kupon tahunan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian imbal hasil sampai jatuh tempo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung YTM obligasi pembayaran kupon satu kali per tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam imbal hasil sampai jatuh tempo</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Memastikan komponen utama: f(y) = C · a_{n,y} + F · v^n - P = 0.</li>
+    <li>Memetakan penyelesaian ytm kupon tahunan dalam konteks obligasi.</li>
+    <li>Menghitung YTM obligasi pembayaran kupon satu kali per tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil sampai jatuh tempo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>f(y) = C · a_{n,y} + F · v^n - P = 0 (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Substitusikan nilai tebakan y lalu perbaiki hingga galat harga |f(y)| &lt; 0,01.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 3B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'f(y)'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Substitusi balik y=9,30% mengembalikan harga 950,00 tanpa selisih.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Selesaikan YTM obligasi 4 tahun kupon 7% pada harga 1.030.</li>
+    <li>Ubah satu parameter utama pada 3B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil sampai jatuh tempo. Ruang subbab sebelumnya ("Tingkat yang menyamakan harga") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 3B hanya mencakup penyelesaian ytm kupon tahunan; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tingkat yang menyamakan harga" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil sampai jatuh tempo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pemahaman 3B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Kupon semesteran dan bond equivalent yield</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian imbal hasil sampai jatuh tempo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengonversi yield enam bulanan menjadi standar tahunan BEY.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam imbal hasil sampai jatuh tempo</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menjelaskan komponen utama: BEY = 2 · y_s ;  EAR = (1 + y_s)^2 - 1.</li>
+    <li>Menyelaraskan kupon semesteran dan bond equivalent yield dalam konteks obligasi.</li>
+    <li>Mengonversi yield enam bulanan menjadi standar tahunan BEY.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Keuangan — NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil sampai jatuh tempo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>BEY = 2 · y_s ;  EAR = (1 + y_s)^2 - 1 (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan periode 2n dan kupon C/2, lalu gandakan yield semesteran yang ditemukan.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 3C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'BEY'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil sampai jatuh tempo diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem persamaan Fisher: nominal = riil + inflasi secara gabungan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Obligasi 5 tahun kupon 6% semesteran harga 940 memberi y_s=3,73%, BEY=7,46%, EAR=7,60%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung EAR bagi obligasi yang memiliki BEY tepat 8,00%.</li>
+    <li>Ubah satu parameter utama pada 3C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil sampai jatuh tempo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada kupon semesteran dan bond equivalent yield guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil sampai jatuh tempo dengan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Temuan kuantitatif 3C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Obligasi tanpa kupon (zero-coupon)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian imbal hasil sampai jatuh tempo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung YTM secara analitik langsung tanpa iterasi pada instrumen diskon murni.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam imbal hasil sampai jatuh tempo</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; kerangka kerja terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menunjukkan komponen utama: y_zcb = (F / P)^{1/n} - 1.</li>
+    <li>Memvalidasi obligasi tanpa kupon (zero-coupon) dalam konteks obligasi.</li>
+    <li>Menghitung YTM secara analitik langsung tanpa iterasi pada instrumen diskon murni.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Keuangan: durasi Macaulay dan convexity, imunisasi Redington. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada imbal hasil sampai jatuh tempo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>y_zcb = (F / P)^{1/n} - 1 (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ambil akar pangkat n dari rasio nominal terhadap harga beli lalu kurangi 1.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 3D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'y_zcb'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Zero-coupon nominal 1.000 dijual 747,26 tenor 5 tahun menghasilkan y = 6,00%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tentukan harga wajar zero-coupon 3 tahun bila target yield pasar 7%.</li>
+    <li>Ubah satu parameter utama pada 3D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil sampai jatuh tempo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 3D menyasar obligasi tanpa kupon (zero-coupon) dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil sampai jatuh tempo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 3D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Tiga asumsi utama di balik YTM</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian imbal hasil sampai jatuh tempo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengidentifikasi syarat wajib agar investor benar-benar meraih angka YTM tercetak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam imbal hasil sampai jatuh tempo</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Memetakan komponen utama: 1) Hold to maturity; 2) Tanpa gagal bayar; 3) Reinvestasi = y.</li>
+    <li>Mengaitkan tiga asumsi utama di balik ytm dalam konteks obligasi.</li>
+    <li>Mengidentifikasi syarat wajib agar investor benar-benar meraih angka YTM tercetak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil sampai jatuh tempo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>1) Hold to maturity; 2) Tanpa gagal bayar; 3) Reinvestasi = y (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa ketiga syarat sebelum menyamakan YTM proyeksi dengan return aktual.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 3E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus '1) Hold to maturity; 2) Tanpa gagal bayar; 3) Reinvestasi'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika reinvestasi kupon 80/tahun hanya 6% (bukan 8%), return aktual meleset turun menjadi 7,73%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan asumsi mana yang paling sering dilanggar dalam kondisi suku bunga bergejolak.</li>
+    <li>Ubah satu parameter utama pada 3E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil sampai jatuh tempo. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada tiga asumsi utama di balik ytm dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal imbal hasil sampai jatuh tempo untuk dipakai pada bab berikutnya, "Menaksir imbal hasil dengan interpolasi". Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 3E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
@@ -749,278 +665,210 @@
 <details>
 <summary><h2>Bab 4: Menaksir imbal hasil dengan interpolasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir imbal hasil dengan interpolasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Metode pendekatan cepat, pengurungan dua harga, interpolasi linear, dan evaluasi galat numerik. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Taksiran cepat approximate YTM</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menaksir imbal hasil dengan interpolasi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir imbal hasil dengan interpolasi.</p>
+  <p>Memperoleh tebakan awal YTM dalam satu baris hitung aritmetika.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menaksir imbal hasil dengan interpolasi</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menyelaraskan komponen utama: y_est = [C + (F - P)/n] / [(F + P)/2].</li>
+    <li>Membedakan taksiran cepat approximate ytm dalam konteks obligasi.</li>
+    <li>Memperoleh tebakan awal YTM dalam satu baris hitung aritmetika.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Keuangan: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir imbal hasil dengan interpolasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>y_est = [C + (F - P)/n] / [(F + P)/2] (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tambahkan amortisasi diskon tahunan rata-rata ke kupon lalu bagi dengan harga tengah.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 4A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'y_est'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>P=950, F=1.000, C=80, n=5 menghasilkan y_est = 90 / 975 = 9,23% (eksak 9,30%).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Taksir YTM cepat untuk obligasi premi P=1.040, C=70, n=4.</li>
+    <li>Ubah satu parameter utama pada 4A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir imbal hasil dengan interpolasi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada taksiran cepat approximate ytm tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menaksir imbal hasil dengan interpolasi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir imbal hasil dengan interpolasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hasil perhitungan di 4A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menentukan dua suku bunga pengurung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menaksir imbal hasil dengan interpolasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengurung YTM eksak di antara tebakan rendah dan tebakan tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menaksir imbal hasil dengan interpolasi</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; kerangka kerja terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Memvalidasi komponen utama: P(y_L) &gt; P_pasar &gt; P(y_H).</li>
+    <li>Menguraikan menentukan dua suku bunga pengurung dalam konteks obligasi.</li>
+    <li>Mengurung YTM eksak di antara tebakan rendah dan tebakan tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Keuangan — NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menaksir imbal hasil dengan interpolasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(y_L) di atas  P_pasar di atas  P(y_H) (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: persamaan Fisher: nominal = riil + inflasi secara gabungan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung harga pada dua tingkat bunga berdekatan (jarak 0,5%–1%) yang mengapit P_pasar.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 4B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'P(y_L) &gt; P_pasar &gt; P(y_H)'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir imbal hasil dengan interpolasi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Uji 9% memberi 961,10 (&gt;950) dan uji 10% memberi 924,18 (&lt;950), jadi YTM berada di antara 9%–10%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tentukan dua angka pengurung berjarak 50 bps untuk P=970, c=8%, n=5.</li>
+    <li>Ubah satu parameter utama pada 4B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir imbal hasil dengan interpolasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 4B hanya mencakup menentukan dua suku bunga pengurung; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan menaksir imbal hasil dengan interpolasi dengan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Pemahaman 4B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Rumus interpolasi linear dua titik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir imbal hasil dengan interpolasi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir imbal hasil dengan interpolasi.</p>
+  <p>Mempersempit nilai YTM menggunakan perbandingan jarak linear antar harga.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir imbal hasil dengan interpolasi</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dimensi hitung terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mengaitkan komponen utama: y ≈ y_L + (y_H - y_L) · [P(y_L) - P] / [P(y_L) - P(y_H)].</li>
+    <li>Menganalisis rumus interpolasi linear dua titik dalam konteks obligasi.</li>
+    <li>Mempersempit nilai YTM menggunakan perbandingan jarak linear antar harga.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir imbal hasil dengan interpolasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>y ≈ y_L + (y_H - y_L) · [P(y_L) - P] / [P(y_L) - P(y_H)] (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung rasio jarak harga lalu kalikan dengan lebar selang bunga (y_H - y_L).</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 4C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'y ≈ y_L + (y_H - y_L) · [P(y_L) - P] / [P(y_L) - P(y_H)]'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dari (9%; 961,10) dan (10%; 924,18), interpolasi menuju 950 memberi taksiran ≈ 9,29%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan mengapa interpolasi linear sedikit melebih-lebihkan y akibat kelengkungan harga.</li>
+    <li>Ubah satu parameter utama pada 4C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir imbal hasil dengan interpolasi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada rumus interpolasi linear dua titik guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir imbal hasil dengan interpolasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Temuan kuantitatif 4C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mengukur galat aproksimasi (bps)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir imbal hasil dengan interpolasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung selisih basis poin antara aproksimasi, interpolasi, dan akar eksak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir imbal hasil dengan interpolasi</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; kerangka kerja terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Membedakan komponen utama: Galat = |y_taksiran - y_eksak| × 10.000 bps.</li>
+    <li>Memastikan mengukur galat aproksimasi (bps) dalam konteks obligasi.</li>
+    <li>Menghitung selisih basis poin antara aproksimasi, interpolasi, dan akar eksak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir imbal hasil dengan interpolasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Galat = |y_taksiran - y_eksak| × 10.000 bps (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan akurasi rumus cepat terhadap interpolasi pada satu soal sama.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 4D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Galat'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Galat approximate YTM (9,23%) terhadap eksak (9,30%) adalah 6,46 bps.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Kapan galat 10 bps masih dapat diterima dalam saringan portofolio?</li>
+    <li>Ubah satu parameter utama pada 4D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir imbal hasil dengan interpolasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 4D menyasar mengukur galat aproksimasi (bps) dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung imbal hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir imbal hasil dengan interpolasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 4D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung imbal hasil</h3></summary>
+  <summary><h3>E. Iterasi bagi dua (bisection) terkontrol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung imbal hasil secara tepat dalam rangkaian menaksir imbal hasil dengan interpolasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung imbal hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjamin ketelitian empat desimal memakai algoritma pembagian selang berulang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung imbal hasil dalam menaksir imbal hasil dengan interpolasi</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menguraikan komponen utama: y_mid = (y_L + y_H) / 2.</li>
+    <li>Menjelaskan iterasi bagi dua (bisection) terkontrol dalam konteks obligasi.</li>
+    <li>Menjamin ketelitian empat desimal memakai algoritma pembagian selang berulang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung imbal hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Unsur istilah yang menyusunnya (latihan menghitung imbal hasil) diurai lebih dulu, sebab kekeliruan pada menaksir imbal hasil dengan interpolasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>y_mid = (y_L + y_H) / 2 (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung imbal hasil diringkas oleh pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ulangi pemilihan separuh selang yang mengurung P hingga lebar selang &lt; 0,0001.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menghitung imbal hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 4E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'y_mid'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung imbal hasil dari awal sampai akhir: rumusan soal, penerapan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap pada latihan menghitung imbal hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Selang awal [9%, 10%] menyempit presisi ke 9,30% dalam 14 iterasi bagi dua.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung imbal hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung imbal hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Terapkan 3 iterasi pertama secara manual untuk mengonfirmasi konvergensi.</li>
+    <li>Ubah satu parameter utama pada 4E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir imbal hasil dengan interpolasi. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada iterasi bagi dua (bisection) terkontrol dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung imbal hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung imbal hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung imbal hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir imbal hasil dengan interpolasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa harga yang dipakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian menaksir imbal hasil dengan interpolasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa harga yang dipakai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam menaksir imbal hasil dengan interpolasi</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; kerangka kerja terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa harga yang dipakai sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa harga yang dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir imbal hasil dengan interpolasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa harga yang dipakai diringkas oleh pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa harga yang dipakai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa harga yang dipakai dari awal sampai akhir: rumusan soal, penerapan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i pada memeriksa harga yang dipakai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa harga yang dipakai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa harga yang dipakai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir imbal hasil dengan interpolasi. Ruang subbab sebelumnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung imbal hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir imbal hasil dengan interpolasi untuk dipakai pada bab berikutnya, "Imbal hasil sampai pelunasan dini". Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa harga yang dipakai sebagai bahan mentahnya.</p>
+  <p>Konsep 4E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
@@ -1029,229 +877,210 @@
 <details>
 <summary><h2>Bab 5: Imbal hasil sampai pelunasan dini</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan imbal hasil sampai pelunasan dini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Penilaian obligasi callable melalui yield to call (YTC), yield to worst (YTW), dan risiko reinvestasi tebusan. Rujukan: <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Mekanisme klausul callable</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian imbal hasil sampai pelunasan dini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami insentif penerbit melunasi obligasi lebih awal ketika suku bunga turun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam imbal hasil sampai pelunasan dini</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menganalisis komponen utama: Call exercised jika YTM_pasar &lt; c_kupon.</li>
+    <li>Menunjukkan mekanisme klausul callable dalam konteks obligasi.</li>
+    <li>Memahami insentif penerbit melunasi obligasi lebih awal ketika suku bunga turun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil sampai pelunasan dini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Call exercised jika YTM_pasar di bawah  c_kupon (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Periksa jadwal call protection dan call price C_call pada prospektus emisi.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 5A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Call exercised jika YTM_pasar &lt; c_kupon'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil sampai pelunasan dini yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Obligasi kupon 8% dengan hak call di t=3 seharga 1.020 berpeluang ditebus saat bunga pasar jatuh ke 5%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa penerbit biasanya memberi premi 2% di atas nominal saat menebus dini?</li>
+    <li>Ubah satu parameter utama pada 5A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam imbal hasil sampai pelunasan dini. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada mekanisme klausul callable tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian imbal hasil sampai pelunasan dini. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Hasil perhitungan di 5A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghitung yield to call (YTC)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian imbal hasil sampai pelunasan dini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyesuaikan rumus IRR dengan horizon call n_c dan harga tebus C_call.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam imbal hasil sampai pelunasan dini</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Memastikan komponen utama: P = C · a_{n_c, ytc} + C_call · (1 + ytc)^{-n_c}.</li>
+    <li>Memetakan menghitung yield to call (ytc) dalam konteks obligasi.</li>
+    <li>Menyesuaikan rumus IRR dengan horizon call n_c dan harga tebus C_call.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil sampai pelunasan dini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P = C · a_{n_c, ytc} + C_call · (1 + ytc)^{-n_c} (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Ganti F dengan C_call dan n dengan n_c lalu selesaikan secara numerik.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 5B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'P'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil sampai pelunasan dini yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Harga 1.050, kupon 80, call t=3 di 1.020 menghasilkan YTC = 6,73%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung YTC baru bila call price diturunkan menjadi par 1.000.</li>
+    <li>Ubah satu parameter utama pada 5B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil sampai pelunasan dini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 5B hanya mencakup menghitung yield to call (ytc); perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Fisher: nominal = riil + inflasi secara gabungan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pemahaman 5B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Kapan YTC mengalahkan relevansi YTM</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian imbal hasil sampai pelunasan dini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendeteksi situasi premi harga yang membuat obligasi rawan ditebus dini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam imbal hasil sampai pelunasan dini</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menjelaskan komponen utama: P &gt; C_call ⇒ YTC &lt; YTM.</li>
+    <li>Menyelaraskan kapan ytc mengalahkan relevansi ytm dalam konteks obligasi.</li>
+    <li>Mendeteksi situasi premi harga yang membuat obligasi rawan ditebus dini.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Keuangan: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil sampai pelunasan dini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P di atas  C_call ⇒ YTC di bawah  YTM (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan langsung kedua angka yield setiap kali obligasi diperdagangkan di atas par.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 5C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'P &gt; C_call ⇒ YTC &lt; YTM'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada P=1.050, YTC (6,73%) jauh di bawah YTM (6,79%), sehingga YTC menjadi ukuran realistis.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bandingkan risiko investor obligasi callable versus non-callable saat bunga anjlok.</li>
+    <li>Ubah satu parameter utama pada 5C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil sampai pelunasan dini. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada kapan ytc mengalahkan relevansi ytm guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem durasi Macaulay dan convexity, imunisasi Redington; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Temuan kuantitatif 5C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Konsep konservatif yield to worst</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian imbal hasil sampai pelunasan dini. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam imbal hasil sampai pelunasan dini.</p>
+  <p>Mengambil nilai return terendah dari seluruh skenario pelunasan kontraktual.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam imbal hasil sampai pelunasan dini</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; kerangka kerja terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menunjukkan komponen utama: YTW = min(YTM, YTC_1, YTC_2, ...).</li>
+    <li>Memvalidasi konsep konservatif yield to worst dalam konteks obligasi.</li>
+    <li>Mengambil nilai return terendah dari seluruh skenario pelunasan kontraktual.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Keuangan — Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil sampai pelunasan dini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>YTW = min(YTM, YTC_1, YTC_2, ...) (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung YTM serta seluruh YTC pada tanggal call tersedia lalu pilih nilai terkecil.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 5D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'YTW'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil sampai pelunasan dini diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem amortisasi efektif bunga menurun lawan sliding pokok tetap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Membandingkan YTM (6,79%) dan YTC (6,73%) menetapkan YTW = 6,73%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tambahkan skenario call ke-2 di t=4 seharga 1.010 dan perbarui YTW.</li>
+    <li>Ubah satu parameter utama pada 5D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil sampai pelunasan dini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 5D menyasar konsep konservatif yield to worst dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil sampai pelunasan dini dengan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 5D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa harga yang dipakai</h3></summary>
+  <summary><h3>E. Dampak reinvestasi pasca-tebusan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian imbal hasil sampai pelunasan dini. Pada akhir subbab, pembaca sanggup membedakan memeriksa harga yang dipakai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam imbal hasil sampai pelunasan dini.</p>
+  <p>Menghitung kehilangan pendapatan bunga bila dana call ditempatkan pada suku bunga rendah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam imbal hasil sampai pelunasan dini</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Memetakan komponen utama: ΔC_tahunan = C_lama - C_call · y_baru.</li>
+    <li>Mengaitkan dampak reinvestasi pasca-tebusan dalam konteks obligasi.</li>
+    <li>Menghitung kehilangan pendapatan bunga bila dana call ditempatkan pada suku bunga rendah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa harga yang dipakai, dibaca persis dalam pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Pembaca dikenalkan pada kosakata pokoknya — memeriksa harga yang dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil sampai pelunasan dini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ΔC_tahunan = C_lama - C_call · y_baru (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa harga yang dipakai.</p>
+  <p>Kalikan uang tebusan dengan yield instrumen pengganti di pasar saat itu.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa harga yang dipakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 5E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'ΔC_tahunan'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil sampai pelunasan dini yang memuat memeriksa harga yang dipakai: diketahui dan ditanyakan ditulis lebih dulu, pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi diterapkan pada memeriksa harga yang dipakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Tebusan 1.020 yang dibelikan obligasi baru 5% menurunkan kupon tahunan dari 80 menjadi 51 (turun 36%).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa harga yang dipakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa harga yang dipakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Sebutkan satu strategi melindungi arus kas dari risiko call.</li>
+    <li>Ubah satu parameter utama pada 5E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil sampai pelunasan dini. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada dampak reinvestasi pasca-tebusan dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal imbal hasil sampai pelunasan dini untuk dipakai pada bab berikutnya, "Imbal hasil selama pemilikan". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa harga yang dipakai ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Fisher: nominal = riil + inflasi secara gabungan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 5E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
@@ -1260,223 +1089,210 @@
 <details>
 <summary><h2>Bab 6: Imbal hasil selama pemilikan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan imbal hasil selama pemilikan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Pengukuran holding period return (HPR), annualisasi majemuk, dan perbedaan terhadap YTM. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>; <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. HPR satu periode kepemilikan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian imbal hasil selama pemilikan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam imbal hasil selama pemilikan.</p>
+  <p>Menghitung total imbal hasil kas masuk dan perubahan harga selama masa simpan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam imbal hasil selama pemilikan</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dimensi hitung terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menyelaraskan komponen utama: HPR = [C_diterima + (P_jual - P_beli)] / P_beli.</li>
+    <li>Membedakan hpr satu periode kepemilikan dalam konteks obligasi.</li>
+    <li>Menghitung total imbal hasil kas masuk dan perubahan harga selama masa simpan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Keuangan — perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil selama pemilikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>HPR = [C_diterima + (P_jual - P_beli)] / P_beli (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Masukkan seluruh kupon yang diterima selama periode ditambah selisih harga jual-beli.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 6A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'HPR'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil selama pemilikan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem persamaan Fisher: nominal = riil + inflasi secara gabungan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Beli 950, terima kupon 80, jual 975 memberi HPR = (80 + 25) / 950 = 11,05%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung HPR bila harga jual turun menjadi 935.</li>
+    <li>Ubah satu parameter utama pada 6A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil selama pemilikan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada hpr satu periode kepemilikan tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian imbal hasil selama pemilikan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil selama pemilikan dengan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Hasil perhitungan di 6A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Annualisasi majemuk HPR parsial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian imbal hasil selama pemilikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengubah return jangka pendek t bulan menjadi tingkat tahunan efektif yang sebanding.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam imbal hasil selama pemilikan</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; kerangka kerja terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Memvalidasi komponen utama: HPY_tahunan = (1 + HPR)^{12/t} - 1.</li>
+    <li>Menguraikan annualisasi majemuk hpr parsial dalam konteks obligasi.</li>
+    <li>Mengubah return jangka pendek t bulan menjadi tingkat tahunan efektif yang sebanding.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada imbal hasil selama pemilikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>HPY_tahunan = (1 + HPR)^{12/t} - 1 (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pangkatkan faktor pertumbuhan dengan (12/t) untuk mencerminkan bunga majemuk.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 6B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'HPY_tahunan'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem durasi Macaulay dan convexity, imunisasi Redington pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Imbal hasil 3% selama 3 bulan setara tingkat tahunan efektif (1,03)^4 - 1 = 12,55%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Annualisasikan HPR 4,2% yang dicapai dalam waktu 6 bulan.</li>
+    <li>Ubah satu parameter utama pada 6B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil selama pemilikan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 6B hanya mencakup annualisasi majemuk hpr parsial; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Pemahaman 6B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Bias perbandingan HPR vs disetahunkan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian imbal hasil selama pemilikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencegah kesalahan menyandingkan return beda panjang horizon secara mentah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam imbal hasil selama pemilikan</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dimensi hitung terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengaitkan komponen utama: Selalu seragamkan horizon ke 12 bulan sebelum meranking instrumen.</li>
+    <li>Menganalisis bias perbandingan hpr vs disetahunkan dalam konteks obligasi.</li>
+    <li>Mencegah kesalahan menyandingkan return beda panjang horizon secara mentah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Keuangan — suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil selama pemilikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Selalu seragamkan horizon ke 12 bulan sebelum meranking instrumen (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ubah seluruh HPR parsial ke satuan tahunan efektif sebelum membandingkan.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 6C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Selalu seragamkan horizon ke 12 bulan sebelum meranking instrumen'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil selama pemilikan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Return 5% dalam 6 bulan tampak kecil dibanding 9% tahunan, padahal annualisasi majemuknya 10,25%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Kapan annualisasi HPR jangka sangat pendek (misal 7 hari) justru menyesatkan?</li>
+    <li>Ubah satu parameter utama pada 6C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil selama pemilikan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada bias perbandingan hpr vs disetahunkan guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil selama pemilikan dengan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Temuan kuantitatif 6C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Sensitivitas harga pada penjualan dini</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian imbal hasil selama pemilikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguraikan dampak guncangan yield terhadap HPR ketika investor keluar sebelum jatuh tempo.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam imbal hasil selama pemilikan</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; kerangka kerja terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Membedakan komponen utama: ΔP ≈ P_awal · (-D_mod · Δy).</li>
+    <li>Memastikan sensitivitas harga pada penjualan dini dalam konteks obligasi.</li>
+    <li>Menguraikan dampak guncangan yield terhadap HPR ketika investor keluar sebelum jatuh tempo.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Keuangan — nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada imbal hasil selama pemilikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ΔP ≈ P_awal · (-D_mod · Δy) (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: durasi Macaulay dan convexity, imunisasi Redington. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tunjukkan bahwa horizon makin pendek memperbesar dominasi risiko harga terhadap kupon.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 6D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'ΔP ≈ P_awal · (-D_mod · Δy)'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil selama pemilikan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika obligasi 5 tahun kupon 8% (par) terkena kenaikan yield +100 bps di awal tahun, harga jatuh ke 961,10.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bandingkan HPR 1 tahun bila yield turun -100 bps ke 7%.</li>
+    <li>Ubah satu parameter utama pada 6D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil selama pemilikan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 6D menyasar sensitivitas harga pada penjualan dini dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung imbal hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil selama pemilikan dengan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bagian 6D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung imbal hasil</h3></summary>
+  <summary><h3>E. Kesetaraan HPY dan YTM pada kurva stabil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung imbal hasil secara tepat dalam rangkaian imbal hasil selama pemilikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung imbal hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan HPY menyamai YTM ketika harga obligasi bergerak sepanjang kurva yield konstan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung imbal hasil dalam imbal hasil selama pemilikan</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menguraikan komponen utama: y_beli = y_jual ⇒ HPY = YTM.</li>
+    <li>Menjelaskan kesetaraan hpy dan ytm pada kurva stabil dalam konteks obligasi.</li>
+    <li>Membuktikan HPY menyamai YTM ketika harga obligasi bergerak sepanjang kurva yield konstan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung imbal hasil, dibaca persis dalam pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Istilah penyusunnya — latihan menghitung imbal hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil selama pemilikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>y_beli = y_jual ⇒ HPY = YTM (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung imbal hasil.</p>
+  <p>Hitung harga jual teoritis di t=1 menggunakan suku bunga pembelian yang tidak berubah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung imbal hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 6E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'y_beli'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil selama pemilikan yang memuat latihan menghitung imbal hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Fisher: nominal = riil + inflasi secara gabungan diterapkan pada latihan menghitung imbal hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Obligasi par 1.000 kupon 8% yang dilepas kembali di par 1.000 sesudah setahun mencatat HPY tepat 8,00%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung imbal hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung imbal hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Cek kebenaran aturan ini untuk obligasi diskon 950 yang dipegang 1 tahun pada y tetap.</li>
+    <li>Ubah satu parameter utama pada 6E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil selama pemilikan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada kesetaraan hpy dan ytm pada kurva stabil dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung imbal hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal imbal hasil selama pemilikan untuk dipakai pada bab berikutnya, "Imbal hasil total obligasi". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung imbal hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (durasi Macaulay dan convexity, imunisasi Redington); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 6E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
@@ -1485,282 +1301,210 @@
 <details>
 <summary><h2>Bab 7: Imbal hasil total obligasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui kupon dan perubahan harga; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan imbal hasil total obligasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Analisis realized compound yield (RCY) dengan suku bunga reinvestasi eksplisit. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>; <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>.</p>
 
   <details>
-  <summary><h3>A. Kupon dan perubahan harga</h3></summary>
+  <summary><h3>A. Tiga komponen kekayaan akhir</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kupon dan perubahan harga secara tepat dalam rangkaian imbal hasil total obligasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kupon dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memilah total dana akhir investor menjadi pokok, kupon nominal, dan bunga atas kupon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kupon dalam imbal hasil total obligasi</li>
-    <li>Pokok perubahan harga pada subbab ini</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dimensi hitung terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menganalisis komponen utama: Total FV = Σ C_t + Bunga_reinvestasi + P_jual.</li>
+    <li>Menunjukkan tiga komponen kekayaan akhir dalam konteks obligasi.</li>
+    <li>Memilah total dana akhir investor menjadi pokok, kupon nominal, dan bunga atas kupon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kupon dan perubahan harga sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Unsur istilah yang menyusunnya (kupon; perubahan harga) diurai lebih dulu, sebab kekeliruan pada imbal hasil total obligasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Total FV = Σ C_t + Bunga_reinvestasi + P_jual (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kupon dan perubahan harga diringkas oleh pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan porsi bunga atas bunga terhadap jumlah kupon polos.</p>
   <ul>
-    <li>Berangkat dari definisi kupon dan perubahan harga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 7A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Total FV'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kupon dari awal sampai akhir: rumusan soal, penerapan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik pada kupon dan perubahan harga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada par 1.000 (kupon 8%, 5 tahun, reinvestasi 6%): kupon 400, bunga atas kupon 50,97, nominal 1.000.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kupon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kupon dan perubahan harga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung bagian persentase bunga atas kupon dari total keuntungan 5 tahun.</li>
+    <li>Ubah satu parameter utama pada 7A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam imbal hasil total obligasi. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada tiga komponen kekayaan akhir tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kupon dan perubahan harga meletakkan bekal bagi seluruh rangkaian imbal hasil total obligasi. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kupon dan perubahan harga sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kupon dan perubahan harga rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil total obligasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hasil perhitungan di 7A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Akumulasi kupon dengan anuitas masa depan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian imbal hasil total obligasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung nilai seluruh kupon yang diinvestasikan ulang pada suku bunga pasar r.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam imbal hasil total obligasi</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; kerangka kerja terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Memastikan komponen utama: FV_kupon = C · s_{n, r} = C · [(1+r)^n - 1] / r.</li>
+    <li>Memetakan akumulasi kupon dengan anuitas masa depan dalam konteks obligasi.</li>
+    <li>Menghitung nilai seluruh kupon yang diinvestasikan ulang pada suku bunga pasar r.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil total obligasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>FV_kupon = C · s_{n, r} = C · [(1+r)^n - 1] / r (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan tingkat reinvestasi r (bukan c atau y) di faktor s_{n,r}.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 7B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'FV_kupon'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem durasi Macaulay dan convexity, imunisasi Redington pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Lima kupon tahunan 80 yang diinvestasikan kembali pada 6% tumbuh menjadi 450,97.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung ulang FV kupon jika bunga reinvestasi naik menjadi 8%.</li>
+    <li>Ubah satu parameter utama pada 7B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil total obligasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kupon dan perubahan harga") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 7B hanya mencakup akumulasi kupon dengan anuitas masa depan; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kupon dan perubahan harga" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil total obligasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pemahaman 7B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Rumus realized compound yield (RCY)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian imbal hasil total obligasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan tingkat pertumbuhan majemuk tahunan riil dari investasi obligasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam imbal hasil total obligasi</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; dimensi hitung terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menjelaskan komponen utama: RCY = (Total FV / P_beli)^{1/n} - 1.</li>
+    <li>Menyelaraskan rumus realized compound yield (rcy) dalam konteks obligasi.</li>
+    <li>Menentukan tingkat pertumbuhan majemuk tahunan riil dari investasi obligasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Keuangan — obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil total obligasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>RCY = (Total FV / P_beli)^{1/n} - 1 (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Jumlahkan FV_kupon dengan harga jual/nominal lalu tarik akar pangkat n.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 7C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'RCY'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil total obligasi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Modal 1.000 yang tumbuh ke 1.450,97 dalam 5 tahun memberi RCY = 7,73%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji apa yang terjadi pada RCY bila seluruh kupon hanya disimpan tanpa bunga (r=0%).</li>
+    <li>Ubah satu parameter utama pada 7C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam imbal hasil total obligasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada rumus realized compound yield (rcy) guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil total obligasi dengan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Temuan kuantitatif 7C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. RCY saat r di bawah dan di atas YTM</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian imbal hasil total obligasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan arah pergeseran RCY terhadap perubahan kondisi pasar reinvestasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam imbal hasil total obligasi</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; kerangka kerja terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menunjukkan komponen utama: r &lt; YTM ⇒ RCY &lt; YTM;  r &gt; YTM ⇒ RCY &gt; YTM.</li>
+    <li>Memvalidasi rcy saat r di bawah dan di atas ytm dalam konteks obligasi.</li>
+    <li>Membuktikan arah pergeseran RCY terhadap perubahan kondisi pasar reinvestasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil total obligasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>r di bawah  YTM ⇒ RCY di bawah  YTM;  r di atas  YTM ⇒ RCY di atas  YTM (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Evaluasi rentang skenario r untuk mengukur ketahanan proyeksi imbal hasil.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 7D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'r &lt; YTM ⇒ RCY &lt; YTM;  r &gt; YTM ⇒ RCY &gt; YTM'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil total obligasi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Ketika r=6% di bawah YTM=8%, RCY turun ke 7,73% — meleset 27,13 bps.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan nilai RCY jika r = 10% pada obligasi par 8% 5 tahun.</li>
+    <li>Ubah satu parameter utama pada 7D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil total obligasi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 7D menyasar rcy saat r di bawah dan di atas ytm dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung imbal hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem durasi Macaulay dan convexity, imunisasi Redington dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 7D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung imbal hasil</h3></summary>
+  <summary><h3>E. Dominasi reinvestasi pada tenor panjang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung imbal hasil secara tepat dalam rangkaian imbal hasil total obligasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menghitung imbal hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggambarkan lonjakan peran bunga atas bunga ketika jatuh tempo memanjang 20–30 tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung imbal hasil dalam imbal hasil total obligasi</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dimensi hitung terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Memetakan komponen utama: Porsi_reinv naik tajam seiring n dan c.</li>
+    <li>Mengaitkan dominasi reinvestasi pada tenor panjang dalam konteks obligasi.</li>
+    <li>Menggambarkan lonjakan peran bunga atas bunga ketika jatuh tempo memanjang 20–30 tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung imbal hasil, dibaca persis dalam pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Unsur istilah yang menyusunnya (latihan menghitung imbal hasil) diurai lebih dulu, sebab kekeliruan pada imbal hasil total obligasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Porsi_reinv naik tajam seiring n dan c (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung imbal hasil.</p>
+  <p>Bandingkan rasio (FV_kupon - nC) / (FV_kupon + F - P) antara n=5 dan n=20.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung imbal hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 7E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Porsi_reinv naik tajam seiring n dan c'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil total obligasi yang memuat latihan menghitung imbal hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik diterapkan pada latihan menghitung imbal hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada kupon 8% reinvestasi 8% selama 20 tahun, bunga atas bunga melampaui separuh total keuntungan.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung imbal hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung imbal hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa obligasi kupon rendah lebih kebal terhadap gejolak bunga reinvestasi?</li>
+    <li>Ubah satu parameter utama pada 7E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil total obligasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada dominasi reinvestasi pada tenor panjang dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menghitung imbal hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem amortisasi efektif bunga menurun lawan sliding pokok tetap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung imbal hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa harga yang dipakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian imbal hasil total obligasi. Pada akhir subbab, pembaca sanggup membedakan memeriksa harga yang dipakai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam imbal hasil total obligasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam imbal hasil total obligasi</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; kerangka kerja terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa harga yang dipakai dipahami mengikuti pakem cabang Matematika Keuangan — obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa harga yang dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil total obligasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa harga yang dipakai bertumpu pada pakem cabang ini: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa harga yang dipakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil total obligasi diambil kasus yang memuat memeriksa harga yang dipakai, lalu memeriksa harga yang dipakai dikerjakan mengikuti pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa harga yang dipakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harga yang dipakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil total obligasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung imbal hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal imbal hasil total obligasi untuk dipakai pada bab berikutnya, "Imbal hasil nominal dan real". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil total obligasi dengan pakem durasi Macaulay dan convexity, imunisasi Redington; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa harga yang dipakai, kekeliruan khas pembaca adalah tertukar antara memeriksa harga yang dipakai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 7E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
@@ -1769,223 +1513,210 @@
 <details>
 <summary><h2>Bab 8: Imbal hasil nominal dan real</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan imbal hasil nominal dan real sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Hubungan Fisher antara return nominal, inflasi, pajak, serta daya beli investor. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Persamaan Fisher eksak dan cepat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian imbal hasil nominal dan real. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam imbal hasil nominal dan real.</p>
+  <p>Mengonversi imbal hasil nominal menjadi tingkat pertumbuhan daya beli riil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam imbal hasil nominal dan real</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dimensi hitung terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menyelaraskan komponen utama: 1 + r_real = (1 + r_nom) / (1 + π).</li>
+    <li>Membedakan persamaan fisher eksak dan cepat dalam konteks obligasi.</li>
+    <li>Mengonversi imbal hasil nominal menjadi tingkat pertumbuhan daya beli riil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada imbal hasil nominal dan real umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>1 + r_real = (1 + r_nom) / (1 + π) (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bagi faktor nominal dengan faktor inflasi sebelum mengurangkan 1.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 8A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus '1 + r_real'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>r_nom=8,5% dan inflasi π=3,2% memberi Fisher eksak 5,14% (pendekatan linear 5,30%).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung r_real eksak jika r_nom=7% dan inflasi π=4,5%.</li>
+    <li>Ubah satu parameter utama pada 8A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam imbal hasil nominal dan real. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada persamaan fisher eksak dan cepat tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian imbal hasil nominal dan real. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem durasi Macaulay dan convexity, imunisasi Redington; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Hasil perhitungan di 8A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Penggerusan pokok oleh inflasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian imbal hasil nominal dan real. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengukur nilai daya beli uang pokok ketika diterima kembali di masa depan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam imbal hasil nominal dan real</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; kerangka kerja terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Memvalidasi komponen utama: Daya_beli = F / (1 + π)^n.</li>
+    <li>Menguraikan penggerusan pokok oleh inflasi dalam konteks obligasi.</li>
+    <li>Mengukur nilai daya beli uang pokok ketika diterima kembali di masa depan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada imbal hasil nominal dan real umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Daya_beli = F / (1 + π)^n (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: amortisasi efektif bunga menurun lawan sliding pokok tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Diskontokan nominal jatuh tempo dengan laju inflasi tahunan rata-rata.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 8B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Daya_beli'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil nominal dan real yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pokok 1.000 pada inflasi 3,2%/tahun hanya bernilai daya beli 854,28 setelah 5 tahun.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa persen penurunan daya beli pokok pada inflasi 5% selama 10 tahun?</li>
+    <li>Ubah satu parameter utama pada 8B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil nominal dan real. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 8B hanya mencakup penggerusan pokok oleh inflasi; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pemahaman 8B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Return bersih pascapajak dan inflasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian imbal hasil nominal dan real. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam imbal hasil nominal dan real.</p>
+  <p>Menggabungkan potongan pajak penghasilan bunga dengan laju inflasi tahunan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam imbal hasil nominal dan real</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dimensi hitung terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengaitkan komponen utama: r_net,real = [1 + r_nom(1 - τ)] / (1 + π) - 1.</li>
+    <li>Menganalisis return bersih pascapajak dan inflasi dalam konteks obligasi.</li>
+    <li>Menggabungkan potongan pajak penghasilan bunga dengan laju inflasi tahunan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Keuangan — persamaan Fisher: nominal = riil + inflasi secara gabungan. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil nominal dan real. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>r_net,real = [1 + r_nom(1 - τ)] / (1 + π) - 1 (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Potong pajak terlebih dahulu atas return nominal lalu sesuaikan terhadap inflasi.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 8C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'r_net,real'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil nominal dan real diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem durasi Macaulay dan convexity, imunisasi Redington sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pajak 15% atas 8,5% menyisakan 7,225%, lalu dibagi inflasi 3,2% menghasilkan 3,90% riil.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung return riil bersih jika pajak naik ke 20% dengan inflasi tetap.</li>
+    <li>Ubah satu parameter utama pada 8C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil nominal dan real dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada return bersih pascapajak dan inflasi guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil nominal dan real dengan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Temuan kuantitatif 8C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Obligasi terindeks inflasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian imbal hasil nominal dan real. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami mekanisme perlindungan daya beli melalui penyesuaian nominal terhadap indeks harga.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam imbal hasil nominal dan real</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; kerangka kerja terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Membedakan komponen utama: r_nom ≈ r_riil,kontrak + π_aktual.</li>
+    <li>Memastikan obligasi terindeks inflasi dalam konteks obligasi.</li>
+    <li>Memahami mekanisme perlindungan daya beli melalui penyesuaian nominal terhadap indeks harga.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Keuangan — persamaan Fisher: nominal = riil + inflasi secara gabungan. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil nominal dan real, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>r_nom ≈ r_riil,kontrak + π_aktual (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: durasi Macaulay dan convexity, imunisasi Redington. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan real yield obligasi terindeks dengan selisih yield nominal dikurangi ekspektasi inflasi.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 8D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'r_nom ≈ r_riil,kontrak + π_aktual'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil nominal dan real diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Real yield 2,5% menjamin daya beli tetap tumbuh 2,5%/tahun walaupun inflasi melonjak ke 7%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apa itu breakeven inflation rate dalam pasar obligasi pemerintah?</li>
+    <li>Ubah satu parameter utama pada 8D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil nominal dan real dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 8D menyasar obligasi terindeks inflasi dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil nominal dan real dengan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bagian 8D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa harga yang dipakai</h3></summary>
+  <summary><h3>E. Batas bias pendekatan linear</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian imbal hasil nominal dan real. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa harga yang dipakai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengukur besar kesalahan rumus cepat r_nom - π pada lingkungan inflasi tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam imbal hasil nominal dan real</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menguraikan komponen utama: Bias = π · r_real.</li>
+    <li>Menjelaskan batas bias pendekatan linear dalam konteks obligasi.</li>
+    <li>Mengukur besar kesalahan rumus cepat r_nom - π pada lingkungan inflasi tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa harga yang dipakai dipahami mengikuti pakem cabang Matematika Keuangan — persamaan Fisher: nominal = riil + inflasi secara gabungan. Unsur istilah yang menyusunnya (memeriksa harga yang dipakai) diurai lebih dulu, sebab kekeliruan pada imbal hasil nominal dan real umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bias = π · r_real (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa harga yang dipakai bertumpu pada pakem cabang ini: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan selalu persamaan Fisher eksak saat inflasi atau bunga menembus dua digit.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa harga yang dipakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 8E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Bias'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi imbal hasil nominal dan real diambil kasus yang memuat memeriksa harga yang dipakai, lalu memeriksa harga yang dipakai dikerjakan mengikuti pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada r_nom=15% dan π=10%, pendekatan linear (5,00%) meleset +45 bps dari nilai eksak (4,55%).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa harga yang dipakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harga yang dipakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Buktikan secara aljabar bahwa selisih r_nom - π - r_real tepat sama dengan π · r_real.</li>
+    <li>Ubah satu parameter utama pada 8E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil nominal dan real dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada batas bias pendekatan linear dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal imbal hasil nominal dan real untuk dipakai pada bab berikutnya, "Tabel perbandingan ukuran imbal". Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan imbal hasil nominal dan real dengan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa harga yang dipakai, kekeliruan khas pembaca adalah tertukar antara memeriksa harga yang dipakai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 8E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
@@ -1994,232 +1725,210 @@
 <details>
 <summary><h2>Bab 9: Tabel perbandingan ukuran imbal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui kolom ukuran; Kolom rumus; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel perbandingan ukuran imbal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sintesis lima ukuran imbal hasil utama beserta urutan baku pada diskon, par, dan premi. Rujukan: <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Kolom ukuran</h3></summary>
+  <summary><h3>A. Matriks lima metrik yield utama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom ukuran secara tepat dalam rangkaian tabel perbandingan ukuran imbal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom ukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memetakan rumus, fokus horizon, dan risiko utama tiap ukuran yield.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom ukuran dalam tabel perbandingan ukuran imbal</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menganalisis komponen utama: c (kontrak), CY (kas/P), YTM (IRR penuh), YTC (call), RCY (riil).</li>
+    <li>Menunjukkan matriks lima metrik yield utama dalam konteks obligasi.</li>
+    <li>Memetakan rumus, fokus horizon, dan risiko utama tiap ukuran yield.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom ukuran sebagaimana dirumuskan pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Pembaca dikenalkan pada kosakata pokoknya — kolom ukuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan ukuran imbal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>c (kontrak), CY (kas/P), YTM (IRR penuh), YTC (call), RCY (riil) (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom ukuran diringkas oleh pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pasangkan tiap ukuran dengan pertanyaan keputusan yang dijawabnya.</p>
   <ul>
-    <li>Berangkat dari definisi kolom ukuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 9A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'c (kontrak), CY (kas/P), YTM (IRR penuh), YTC (call), RCY (riil)'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom ukuran dari awal sampai akhir: rumusan soal, penerapan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik pada kolom ukuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Contoh diskon 950: c=8%, CY=8,42%, YTM=9,30%, sementara obligasi callable punya YTC tersendiri.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom ukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom ukuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Isi kolom 'risiko terabaikan' untuk metrik CY dan YTM.</li>
+    <li>Ubah satu parameter utama pada 9A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan ukuran imbal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom rumus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada matriks lima metrik yield utama tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom ukuran meletakkan bekal bagi seluruh rangkaian tabel perbandingan ukuran imbal. Ke depan, hasilnya diteruskan ke "Kolom rumus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom ukuran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom ukuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel perbandingan ukuran imbal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hasil perhitungan di 9A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom rumus</h3></summary>
+  <summary><h3>B. Urutan hierarki obligasi diskon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom rumus secara tepat dalam rangkaian tabel perbandingan ukuran imbal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom rumus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memastikan posisi relatif ketiga ukuran dasar ketika P &lt; F.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom rumus dalam tabel perbandingan ukuran imbal</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; kerangka kerja terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Memastikan komponen utama: Kupon &lt; CY &lt; YTM.</li>
+    <li>Memetakan urutan hierarki obligasi diskon dalam konteks obligasi.</li>
+    <li>Memastikan posisi relatif ketiga ukuran dasar ketika P &lt; F.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom rumus sebagaimana dirumuskan pakem cabang Matematika Keuangan: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Istilah penyusunnya — kolom rumus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel perbandingan ukuran imbal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kupon di bawah  CY di bawah  YTM (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom rumus diringkas oleh pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa urutan logis sebagai uji kewajaran setiap selesai berhitung.</p>
   <ul>
-    <li>Berangkat dari definisi kolom rumus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 9B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Kupon &lt; CY &lt; YTM'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom rumus dari awal sampai akhir: rumusan soal, penerapan pakem durasi Macaulay dan convexity, imunisasi Redington pada kolom rumus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Harga 950, c=8%: urutan sah adalah 8,00% &lt; 8,42% &lt; 9,30%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom rumus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom rumus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Temukan letak kesalahan bila hitungan diskon menampilkan YTM &lt; CY.</li>
+    <li>Ubah satu parameter utama pada 9B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel perbandingan ukuran imbal. Ruang subbab sebelumnya ("Kolom ukuran") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 9B hanya mencakup urutan hierarki obligasi diskon; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom ukuran" sebagai bekal masuk; tanpa bekal itu, kolom rumus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom rumus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom rumus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel perbandingan ukuran imbal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pemahaman 9B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>C. Urutan hierarki obligasi premi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel perbandingan ukuran imbal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memverifikasi kebalikan urutan yield ketika obligasi dibeli di atas par.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel perbandingan ukuran imbal</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; dimensi hitung terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menjelaskan komponen utama: YTM &lt; CY &lt; Kupon.</li>
+    <li>Menyelaraskan urutan hierarki obligasi premi dalam konteks obligasi.</li>
+    <li>Memverifikasi kebalikan urutan yield ketika obligasi dibeli di atas par.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Matematika Keuangan — durasi Macaulay dan convexity, imunisasi Redington. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan ukuran imbal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>YTM di bawah  CY di bawah  Kupon (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: persamaan Fisher: nominal = riil + inflasi secara gabungan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan urutan premi untuk menangkap galat tanda negatif capital loss.</p>
   <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 9C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'YTM &lt; CY &lt; Kupon'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan ukuran imbal diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Harga 1.050, c=8%: urutan sah adalah 6,79% &lt; 7,62% &lt; 8,00%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tambahkan posisi YTC bila premi melampaui harga tebus dini.</li>
+    <li>Ubah satu parameter utama pada 9C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan ukuran imbal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom rumus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada urutan hierarki obligasi premi guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom rumus" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan tabel perbandingan ukuran imbal dengan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh pengisian, kekeliruan khas pembaca adalah tertukar antara contoh pengisian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Temuan kuantitatif 9C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Titik temu saat harga sama par</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel perbandingan ukuran imbal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan kesetaraan metrik saat obligasi dibeli tepat sebesar nominal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel perbandingan ukuran imbal</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; kerangka kerja terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menunjukkan komponen utama: P = F ⇒ c = CY = YTM.</li>
+    <li>Memvalidasi titik temu saat harga sama par dalam konteks obligasi.</li>
+    <li>Menunjukkan kesetaraan metrik saat obligasi dibeli tepat sebesar nominal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Keuangan — durasi Macaulay dan convexity, imunisasi Redington. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan ukuran imbal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P = F ⇒ c = CY = YTM (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: persamaan Fisher: nominal = riil + inflasi secara gabungan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Verifikasi bahwa diskon/premi nol melenyapkan seluruh komponen capital gain/loss.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 9D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'P'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan ukuran imbal diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Obligasi 1.000 kupon 8% pada harga 1.000 memiliki c = CY = YTM = 8,00%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apakah RCY juga otomatis sama dengan 8% pada par jika reinvestasi hanya 6%?</li>
+    <li>Ubah satu parameter utama pada 9D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel perbandingan ukuran imbal. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 9D menyasar titik temu saat harga sama par dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan tabel perbandingan ukuran imbal dengan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 9D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Memilih metrik sesuai profil investor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tabel perbandingan ukuran imbal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyelaraskan ukuran yield dengan kebutuhan likuiditas dan masa simpan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam tabel perbandingan ukuran imbal</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Memetakan komponen utama: Trader → HPR; Pendapatan → CY; Tahan penuh → YTM/YTW.</li>
+    <li>Mengaitkan memilih metrik sesuai profil investor dalam konteks obligasi.</li>
+    <li>Menyelaraskan ukuran yield dengan kebutuhan likuiditas dan masa simpan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Keuangan: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan ukuran imbal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Trader → HPR; Pendapatan → CY; Tahan penuh → YTM/YTW (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Tentukan metrik utama sebelum menilai kelayakan satu efek.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 9E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Trader → HPR; Pendapatan → CY; Tahan penuh → YTM/YTW'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel perbandingan ukuran imbal yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Investor pensiunan yang butuh kas rutin tetap mengawasi CY sambil memastikan YTW tetap positif.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Metrik mana paling pas untuk mengevaluasi dana cadangan pendidikan 5 tahun?</li>
+    <li>Ubah satu parameter utama pada 9E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel perbandingan ukuran imbal. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada memilih metrik sesuai profil investor dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel perbandingan ukuran imbal untuk dipakai pada bab berikutnya, "Imbal hasil dan risiko reinvestasi". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 9E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
@@ -2228,275 +1937,210 @@
 <details>
 <summary><h2>Bab 10: Imbal hasil dan risiko reinvestasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan imbal hasil dan risiko reinvestasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Analisis trade-off antara risiko reinvestasi kupon dan risiko harga pasar. Rujukan: <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Mekanisme risiko reinvestasi kupon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian imbal hasil dan risiko reinvestasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menilai kerentanan hasil akhir akibat keharusan memutar kembali kupon di bunga rendah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam imbal hasil dan risiko reinvestasi</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menyelaraskan komponen utama: ΔFV = C · (s_{n, y} - s_{n, r}).</li>
+    <li>Membedakan mekanisme risiko reinvestasi kupon dalam konteks obligasi.</li>
+    <li>Menilai kerentanan hasil akhir akibat keharusan memutar kembali kupon di bunga rendah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil dan risiko reinvestasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ΔFV = C · (s_{n, y} - s_{n, r}) (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung selisih nilai akhir kupon antara asumsi tetap di y vs turun ke r.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 10A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'ΔFV'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Penurunan reinvestasi dari 8% ke 6% memangkas saldo kupon 5 tahun sebesar 18,36.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Ukur kerugian reinvestasi serupa bila n = 10 tahun.</li>
+    <li>Ubah satu parameter utama pada 10A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil dan risiko reinvestasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada mekanisme risiko reinvestasi kupon tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian imbal hasil dan risiko reinvestasi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil dan risiko reinvestasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hasil perhitungan di 10A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Keunggulan zero-coupon bebas reinvestasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian imbal hasil dan risiko reinvestasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan hilangnya ketidakpastian arus kas antara pada instrumen tanpa kupon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam imbal hasil dan risiko reinvestasi</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; kerangka kerja terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Memvalidasi komponen utama: Arus kas antara = 0 ⇒ Risiko reinvestasi = 0.</li>
+    <li>Menguraikan keunggulan zero-coupon bebas reinvestasi dalam konteks obligasi.</li>
+    <li>Menunjukkan hilangnya ketidakpastian arus kas antara pada instrumen tanpa kupon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada imbal hasil dan risiko reinvestasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Arus kas antara = 0 ⇒ Risiko reinvestasi = 0 (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Gunakan zero-coupon untuk mencocokkan liabilitas tunggal masa depan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 10B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Arus kas antara'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil dan risiko reinvestasi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Zero-coupon 5 tahun harga 747,26 mengunci pasti 6,00% bila ditahan sampai jatuh tempo.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa zero-coupon justru memiliki risiko harga pasar sangat tinggi?</li>
+    <li>Ubah satu parameter utama pada 10B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil dan risiko reinvestasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 10B hanya mencakup keunggulan zero-coupon bebas reinvestasi; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pemahaman 10B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Trade-off harga versus reinvestasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian imbal hasil dan risiko reinvestasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan saling hapus kedua risiko ketika suku bunga bergeser.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam imbal hasil dan risiko reinvestasi</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dimensi hitung terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengaitkan komponen utama: y ↑ ⇒ Harga ↓ &amp; Reinvestasi ↑.</li>
+    <li>Menganalisis trade-off harga versus reinvestasi dalam konteks obligasi.</li>
+    <li>Menjelaskan saling hapus kedua risiko ketika suku bunga bergeser.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil dan risiko reinvestasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>y ↑ ⇒ Harga ↓ &amp; Reinvestasi ↑ (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan arah kedua komponen terhadap horizon investasi H.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 10C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'y ↑ ⇒ Harga ↓ &amp; Reinvestasi ↑'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kenaikan yield menekan harga obligasi hari ini, namun memperbesar bunga atas kupon yang masuk esok.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Pada horizon sangat pendek (H=1 bulan), risiko mana yang mendominasi?</li>
+    <li>Ubah satu parameter utama pada 10C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil dan risiko reinvestasi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada trade-off harga versus reinvestasi guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Temuan kuantitatif 10C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Pengaruh besaran kupon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian imbal hasil dan risiko reinvestasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan kupon tinggi memperbesar porsi kas yang terpapar reinvestasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam imbal hasil dan risiko reinvestasi</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; kerangka kerja terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Membedakan komponen utama: c tinggi ⇒ Risiko reinvestasi tinggi, Risiko harga rendah.</li>
+    <li>Memastikan pengaruh besaran kupon dalam konteks obligasi.</li>
+    <li>Membuktikan kupon tinggi memperbesar porsi kas yang terpapar reinvestasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil dan risiko reinvestasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>c tinggi ⇒ Risiko reinvestasi tinggi, Risiko harga rendah (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan obligasi kupon 12% terhadap kupon 4% pada tenor sama.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 10D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'c tinggi ⇒ Risiko reinvestasi tinggi, Risiko harga rendah'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Obligasi kupon 12% mengembalikan lebih banyak kas di awal dibanding kupon 4%, meningkatkan paparan bunga ulang.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Instrumen mana yang dipilih bila Anda yakin suku bunga segera turun tajam?</li>
+    <li>Ubah satu parameter utama pada 10D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil dan risiko reinvestasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 10D menyasar pengaruh besaran kupon dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung imbal hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil dan risiko reinvestasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 10D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung imbal hasil</h3></summary>
+  <summary><h3>E. Jembatan menuju durasi dan imunisasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung imbal hasil secara tepat dalam rangkaian imbal hasil dan risiko reinvestasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menghitung imbal hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyiapkan konsep horizon seimbang di mana kedua risiko saling meniadakan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung imbal hasil dalam imbal hasil dan risiko reinvestasi</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; dimensi hitung terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menguraikan komponen utama: H = D_Macaulay ⇒ Netralisasi guncangan kecil.</li>
+    <li>Menjelaskan jembatan menuju durasi dan imunisasi dalam konteks obligasi.</li>
+    <li>Menyiapkan konsep horizon seimbang di mana kedua risiko saling meniadakan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung imbal hasil, dibaca persis dalam pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Istilah penyusunnya — latihan menghitung imbal hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil dan risiko reinvestasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>H = D_Macaulay ⇒ Netralisasi guncangan kecil (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung imbal hasil.</p>
+  <p>Catat titik keseimbangan ini sebagai pengantar langsung ke Buku 19–22.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung imbal hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 10E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'H'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil dan risiko reinvestasi yang memuat latihan menghitung imbal hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem amortisasi efektif bunga menurun lawan sliding pokok tetap diterapkan pada latihan menghitung imbal hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Obligasi kupon 8% 5 tahun memiliki durasi Macaulay sekitar 4,31 tahun — lebih pendek dari tenornya.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung imbal hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung imbal hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Jelaskan arti praktis angka 4,31 tahun bagi pengelola dana pensiun.</li>
+    <li>Ubah satu parameter utama pada 10E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil dan risiko reinvestasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada jembatan menuju durasi dan imunisasi dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung imbal hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung imbal hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa harga yang dipakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian imbal hasil dan risiko reinvestasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa harga yang dipakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam imbal hasil dan risiko reinvestasi</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); kerangka kerja terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa harga yang dipakai sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa harga yang dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil dan risiko reinvestasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa harga yang dipakai diringkas oleh pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa harga yang dipakai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa harga yang dipakai dari awal sampai akhir: rumusan soal, penerapan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel pada memeriksa harga yang dipakai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa harga yang dipakai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa harga yang dipakai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil dan risiko reinvestasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung imbal hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal imbal hasil dan risiko reinvestasi untuk dipakai pada bab berikutnya, "Kesalahan umum imbal hasil". Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa harga yang dipakai sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa harga yang dipakai rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil dan risiko reinvestasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 10E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
@@ -2505,227 +2149,251 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum imbal hasil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui mencampur harga bersih dan kotor; Salah frekuensi kupon; Lupa waktu jatuh tempo; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum imbal hasil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Enam kekeliruan paling lazim dalam perhitungan yield, konversi periode, harga kotor, rata-rata return, dan pajak. Rujukan: <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Mencampur harga bersih dan kotor</h3></summary>
+  <summary><h3>A. Menyamakan kupon dengan imbal hasil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur harga bersih dan kotor secara tepat dalam rangkaian kesalahan umum imbal hasil. Pada akhir subbab, pembaca sanggup membedakan mencampur harga bersih dari kotor dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum imbal hasil.</p>
+  <p>Meluruskan anggapan keliru bahwa kupon tercetak adalah return bersih pembeli.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencampur harga bersih dalam kesalahan umum imbal hasil</li>
-    <li>Pokok kotor pada subbab ini</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dimensi hitung terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menganalisis komponen utama: Salah: YTM = c saat P ≠ F.</li>
+    <li>Menunjukkan menyamakan kupon dengan imbal hasil dalam konteks obligasi.</li>
+    <li>Meluruskan anggapan keliru bahwa kupon tercetak adalah return bersih pembeli.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencampur harga bersih dan kotor dipahami mengikuti pakem cabang Matematika Keuangan — perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Unsur istilah yang menyusunnya (mencampur harga bersih; kotor) diurai lebih dulu, sebab kekeliruan pada kesalahan umum imbal hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Salah: YTM = c saat P ≠ F (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencampur harga bersih dan kotor bertumpu pada pakem cabang ini: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa harga pasar bersih terlebih dahulu sebelum mengutip angka return.</p>
   <ul>
-    <li>Tulis ulang soal mencampur harga bersih dan kotor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 11A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Salah: YTM'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum imbal hasil diambil kasus yang memuat mencampur harga bersih, lalu mencampur harga bersih dan kotor dikerjakan mengikuti pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pembeli obligasi kupon 8% di harga 1.050 hanya meraih YTM 6,79%, bukan 8%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencampur harga bersih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencampur harga bersih dan kotor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Berapa potensi salah taksir yield jika harga beli sebenarnya 1.100?</li>
+    <li>Ubah satu parameter utama pada 11A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum imbal hasil. Ruang subbab berikutnya ("Salah frekuensi kupon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada menyamakan kupon dengan imbal hasil tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencampur harga bersih dan kotor meletakkan bekal bagi seluruh rangkaian kesalahan umum imbal hasil. Ke depan, hasilnya diteruskan ke "Salah frekuensi kupon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan kesalahan umum imbal hasil dengan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Hasil perhitungan di 11A mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah frekuensi kupon</h3></summary>
+  <summary><h3>B. Menyamakan BEY dengan EAR</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah frekuensi kupon secara tepat dalam rangkaian kesalahan umum imbal hasil. Pada akhir subbab, pembaca sanggup membedakan salah frekuensi kupon dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum imbal hasil.</p>
+  <p>Memisahkan konvensi kuotasi nominal semesteran dari hasil majemuk efektif setahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah frekuensi kupon dalam kesalahan umum imbal hasil</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; kerangka kerja terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Memastikan komponen utama: EAR = (1 + BEY/2)^2 - 1 &gt; BEY.</li>
+    <li>Memetakan menyamakan bey dengan ear dalam konteks obligasi.</li>
+    <li>Memisahkan konvensi kuotasi nominal semesteran dari hasil majemuk efektif setahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah frekuensi kupon sebagaimana dirumuskan pakem cabang Matematika Keuangan: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Pembaca dikenalkan pada kosakata pokoknya — salah frekuensi kupon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum imbal hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EAR = (1 + BEY/2)^2 - 1 di atas  BEY (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah frekuensi kupon diringkas oleh pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Konversikan BEY ke EAR saat membandingkan kupon semesteran dengan tahunan.</p>
   <ul>
-    <li>Berangkat dari definisi salah frekuensi kupon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 11B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'EAR'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah frekuensi kupon dari awal sampai akhir: rumusan soal, penerapan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel pada salah frekuensi kupon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>BEY 7,46% sesungguhnya setara EAR 7,60% (lebih tinggi 13,91 bps).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah frekuensi kupon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah frekuensi kupon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung selisih bps antara BEY 10% dan EAR ekuivalennya.</li>
+    <li>Ubah satu parameter utama pada 11B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum imbal hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencampur harga bersih dan kotor") dan subbab berikutnya ("Lupa waktu jatuh tempo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 11B hanya mencakup menyamakan bey dengan ear; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur harga bersih dan kotor" sebagai bekal masuk; tanpa bekal itu, salah frekuensi kupon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa waktu jatuh tempo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah frekuensi kupon sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah frekuensi kupon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum imbal hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pemahaman 11B melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Lupa waktu jatuh tempo</h3></summary>
+  <summary><h3>C. Melupakan bunga akrual (clean vs dirty)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa waktu jatuh tempo secara tepat dalam rangkaian kesalahan umum imbal hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lupa waktu jatuh tempo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencegah salah bayar dengan membedakan harga kuotasi bersih dan harga penyelesaian kotor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa waktu jatuh tempo dalam kesalahan umum imbal hasil</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; dimensi hitung terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menjelaskan komponen utama: P_kotor = P_bersih + Bunga_akrual.</li>
+    <li>Menyelaraskan melupakan bunga akrual (clean vs dirty) dalam konteks obligasi.</li>
+    <li>Mencegah salah bayar dengan membedakan harga kuotasi bersih dan harga penyelesaian kotor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa waktu jatuh tempo, dibaca persis dalam pakem cabang Matematika Keuangan: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Pembaca dikenalkan pada kosakata pokoknya — lupa waktu jatuh tempo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum imbal hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P_kotor = P_bersih + Bunga_akrual (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa waktu jatuh tempo.</p>
+  <p>Hitung proporsi hari berjalan t/T sejak tanggal kupon terakhir.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa waktu jatuh tempo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 11C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'P_kotor'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum imbal hasil yang memuat lupa waktu jatuh tempo: diketahui dan ditanyakan ditulis lebih dulu, pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus diterapkan pada lupa waktu jatuh tempo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada kupon semesteran 40 di hari ke-90 dari 180 hari, pembeli wajib menambah bunga akrual 20 ke harga bersih.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa waktu jatuh tempo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa waktu jatuh tempo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Siapa yang menerima kupon penuh 40 pada akhir semester tersebut?</li>
+    <li>Ubah satu parameter utama pada 11C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum imbal hasil. Ruang subbab sebelumnya ("Salah frekuensi kupon") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada melupakan bunga akrual (clean vs dirty) guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah frekuensi kupon" sebagai bekal masuk; tanpa bekal itu, lupa waktu jatuh tempo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem amortisasi efektif bunga menurun lawan sliding pokok tetap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Temuan kuantitatif 11C dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Bias rata-rata aritmetika return</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum imbal hasil. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum imbal hasil.</p>
+  <p>Menunjukkan mengapa rata-rata geometrik wajib dipakai untuk kinerja majemuk.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum imbal hasil</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; kerangka kerja terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menunjukkan komponen utama: R_geom = [Π(1 + r_t)]^{1/n} - 1 ≤ R_arit.</li>
+    <li>Memvalidasi bias rata-rata aritmetika return dalam konteks obligasi.</li>
+    <li>Menunjukkan mengapa rata-rata geometrik wajib dipakai untuk kinerja majemuk.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Matematika Keuangan — durasi Macaulay dan convexity, imunisasi Redington. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum imbal hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R_geom = [Π(1 + r_t)]^{1/n} - 1 ≤ R_arit (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: persamaan Fisher: nominal = riil + inflasi secara gabungan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung selalu faktor perkalian (1 + r_t) saat return berfluktuasi naik-turun.</p>
   <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 11D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'R_geom'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum imbal hasil diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Return +20%, -15%, +10% memberi aritmetika 5,00%, tetapi geometrik sebenarnya 3,91%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Buktikan rugi -50% diikuti untung +50% tidak kembali ke modal awal.</li>
+    <li>Ubah satu parameter utama pada 11D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum imbal hasil. Ruang subbab sebelumnya ("Lupa waktu jatuh tempo") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 11D menyasar bias rata-rata aritmetika return dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa waktu jatuh tempo" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan kesalahan umum imbal hasil dengan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cara memperbaiki, kekeliruan khas pembaca adalah tertukar antara cara memperbaiki dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 11D menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa harga yang dipakai</h3></summary>
+  <summary><h3>E. Salah banding bebas pajak vs kena pajak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian kesalahan umum imbal hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa harga yang dipakai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenalkan penyetaraan equivalent taxable yield untuk perbandingan adil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam kesalahan umum imbal hasil</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dimensi hitung terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Memetakan komponen utama: ETY = y_bebas / (1 - τ).</li>
+    <li>Mengaitkan salah banding bebas pajak vs kena pajak dalam konteks obligasi.</li>
+    <li>Mengenalkan penyetaraan equivalent taxable yield untuk perbandingan adil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa harga yang dipakai sebagaimana dirumuskan pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Pembaca dikenalkan pada kosakata pokoknya — memeriksa harga yang dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum imbal hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ETY = y_bebas / (1 - τ) (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa harga yang dipakai diringkas oleh pakem cabang berikut: durasi Macaulay dan convexity, imunisasi Redington. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bagi yield instrumen bebas pajak dengan (1 - tarif pajak marginal investor).</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa harga yang dipakai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 11E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'ETY'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa harga yang dipakai dari awal sampai akhir: rumusan soal, penerapan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus pada memeriksa harga yang dipakai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Obligasi daerah bebas pajak 6,0% bagi wajib pajak tarif 20% setara obligasi kena pajak 7,50%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa harga yang dipakai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa harga yang dipakai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung ETY bila tarif pajak investor naik menjadi 30%.</li>
+    <li>Ubah satu parameter utama pada 11E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum imbal hasil. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada salah banding bebas pajak vs kena pajak dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum imbal hasil untuk dipakai pada bab berikutnya, "Latihan imbal hasil berjalan". Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa harga yang dipakai sebagai bahan mentahnya.</p>
+  <p>Konsep 11E menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Mengabaikan biaya transaksi dan pajak kupon</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghindari overestimasi imbal hasil akibat melupakan komisi broker dan withholding tax.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menyelaraskan komponen utama: y_bersih &lt; y_kotor.</li>
+    <li>Membedakan mengabaikan biaya transaksi dan pajak kupon dalam konteks obligasi.</li>
+    <li>Menghindari overestimasi imbal hasil akibat melupakan komisi broker dan withholding tax.</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>y_bersih di bawah  y_kotor (Broverman, 2017).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Masukkan komisi ke harga beli total dan potong pajak atas tiap arus kupon.</p>
+  <ul>
+    <li>Tentukan parameter 11F sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'y_bersih &lt; y_kotor'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Komisi beli 0,5% pada obligasi jangka 1 tahun langsung memangkas imbal hasil efektif sekitar 50 bps.</p>
+  <ul>
+    <li>Susun daftar periksa tiga potongan biaya sebelum menghitung net yield.</li>
+    <li>Ubah satu parameter utama pada 11F dan amati arah pergeseran hasilnya.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis dibatasi khusus pada mengabaikan biaya transaksi dan pajak kupon tanpa memasukkan instrumen derivatif eksotik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Hasil perhitungan di 11F mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
@@ -2734,229 +2402,210 @@
 <details>
 <summary><h2>Bab 12: Latihan imbal hasil berjalan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui soal sederhana; Soal pembanding; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan imbal hasil berjalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kumpulan soal terarah perhitungan CY, target harga beli, dampak komisi, dan audit jawaban. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal sederhana</h3></summary>
+  <summary><h3>A. Latihan CY diskon 5 tahun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sederhana secara tepat dalam rangkaian latihan imbal hasil berjalan. Pada akhir subbab, pembaca sanggup membedakan soal sederhana dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan imbal hasil berjalan.</p>
+  <p>Menghitung CY saat P = 950 dan kupon tahunan 80.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal sederhana dalam latihan imbal hasil berjalan</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Memvalidasi komponen utama: CY = 80 / 950.</li>
+    <li>Menguraikan latihan cy diskon 5 tahun dalam konteks obligasi.</li>
+    <li>Menghitung CY saat P = 950 dan kupon tahunan 80.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal sederhana sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Pembaca dikenalkan pada kosakata pokoknya — soal sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan imbal hasil berjalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>CY = 80 / 950 (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal sederhana diringkas oleh pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bagi kupon dengan harga beli bersih dan nyatakan dalam dua desimal persen.</p>
   <ul>
-    <li>Berangkat dari definisi soal sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 12A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'CY'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal sederhana dari awal sampai akhir: rumusan soal, penerapan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) pada soal sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Hasil: CY = 8,42%, lebih tinggi 0,42% dari kupon nominal.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Ulangi untuk harga diskon 900.</li>
+    <li>Ubah satu parameter utama pada 12A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan imbal hasil berjalan. Ruang subbab berikutnya ("Soal pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 12A hanya mencakup latihan cy diskon 5 tahun; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal sederhana meletakkan bekal bagi seluruh rangkaian latihan imbal hasil berjalan. Ke depan, hasilnya diteruskan ke "Soal pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal sederhana sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal sederhana rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan imbal hasil berjalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pemahaman 12A melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal pembanding</h3></summary>
+  <summary><h3>B. Latihan CY premi kupon tinggi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pembanding secara tepat dalam rangkaian latihan imbal hasil berjalan. Pada akhir subbab, pembaca sanggup membedakan soal pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan imbal hasil berjalan.</p>
+  <p>Menghitung CY saat P = 1.050 dan kupon tahunan 80.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal pembanding dalam latihan imbal hasil berjalan</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; kerangka kerja terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengaitkan komponen utama: CY = 80 / 1.050.</li>
+    <li>Menganalisis latihan cy premi kupon tinggi dalam konteks obligasi.</li>
+    <li>Menghitung CY saat P = 1.050 dan kupon tahunan 80.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal pembanding, dibaca persis dalam pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Pembaca dikenalkan pada kosakata pokoknya — soal pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan imbal hasil berjalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>CY = 80 / 1.050 (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal pembanding.</p>
+  <p>Amati bagaimana harga premi menekan arus kupon per rupiah modal.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 12B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'CY'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan imbal hasil berjalan yang memuat soal pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) diterapkan pada soal pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Hasil: CY = 7,62%, turun 0,38% di bawah kupon.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan CY pada harga premi 1.120.</li>
+    <li>Ubah satu parameter utama pada 12B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan imbal hasil berjalan. Ruang subbab sebelumnya ("Soal sederhana") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada latihan cy premi kupon tinggi guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sederhana" sebagai bekal masuk; tanpa bekal itu, soal pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Temuan kuantitatif 12B dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Harga maksimum untuk target CY</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan imbal hasil berjalan. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan imbal hasil berjalan.</p>
+  <p>Menentukan plafon harga beli agar investor meraih CY yang diinginkan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan imbal hasil berjalan</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dimensi hitung terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Membedakan komponen utama: P_maks = C / CY_target.</li>
+    <li>Memastikan harga maksimum untuk target cy dalam konteks obligasi.</li>
+    <li>Menentukan plafon harga beli agar investor meraih CY yang diinginkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Matematika Keuangan: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan imbal hasil berjalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P_maks = C / CY_target (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
+  <p>Bagi kupon tahunan dengan persentase CY minimum sasaran.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 12C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'P_maks'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan imbal hasil berjalan yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Fisher: nominal = riil + inflasi secara gabungan diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Untuk kupon 80 dan sasaran CY 8,5%, harga beli tertinggi adalah 80 / 0,085 = 941,18.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung P_maks bagi kupon 75 jika sasaran CY adalah 8%.</li>
+    <li>Ubah satu parameter utama pada 12C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan imbal hasil berjalan. Ruang subbab sebelumnya ("Soal pembanding") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 12C menyasar harga maksimum untuk target cy dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pembanding" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Bagian 12C menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Dampak komisi pada CY efektif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan imbal hasil berjalan. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan imbal hasil berjalan.</p>
+  <p>Memasukkan biaya pialang ke penyebut rumus current yield.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan imbal hasil berjalan</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; kerangka kerja terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menguraikan komponen utama: CY_eff = C / (P + Komisi).</li>
+    <li>Menjelaskan dampak komisi pada cy efektif dalam konteks obligasi.</li>
+    <li>Memasukkan biaya pialang ke penyebut rumus current yield.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan imbal hasil berjalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>CY_eff = C / (P + Komisi) (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
+  <p>Tambahkan komisi tetap ke harga bersih sebelum pembagian.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 12D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'CY_eff'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan imbal hasil berjalan yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Komisi 5 di atas harga 950 menurunkan CY dari 8,42% menjadi 80 / 955 = 8,38%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung penurunan CY bila komisi sebesar 1% dari harga beli.</li>
+    <li>Ubah satu parameter utama pada 12D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan imbal hasil berjalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada dampak komisi pada cy efektif dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 12D menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Rekapitulasi audit Bab 12</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan imbal hasil berjalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memverifikasi urutan konsistensi hasil latihan A–D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam latihan imbal hasil berjalan</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; dimensi hitung terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menganalisis komponen utama: CY(900) &gt; CY(950) &gt; c &gt; CY(1.050).</li>
+    <li>Menunjukkan rekapitulasi audit bab 12 dalam konteks obligasi.</li>
+    <li>Memverifikasi urutan konsistensi hasil latihan A–D.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Keuangan: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada latihan imbal hasil berjalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>CY(900) di atas  CY(950) di atas  c di atas  CY(1.050) (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Periksa kewajaran seluruh hasil desimal terhadap nilai par.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 12E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'CY(900) &gt; CY(950) &gt; c &gt; CY(1.050)'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan imbal hasil berjalan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Audit Bab 12: 8,42% (diskon) &gt; 8,00% (par) &gt; 7,62% (premi) — konsisten.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke latihan YTM pada Bab 13.</li>
+    <li>Ubah satu parameter utama pada 12E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan imbal hasil berjalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada rekapitulasi audit bab 12 tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan imbal hasil berjalan untuk dipakai pada bab berikutnya, "Latihan imbal hasil jatuh tempo". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Hasil perhitungan di 12E mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
@@ -2965,278 +2614,210 @@
 <details>
 <summary><h2>Bab 13: Latihan imbal hasil jatuh tempo</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui soal kupon tahunan; Soal semesteran; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan imbal hasil jatuh tempo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan langkah demi langkah YTM tahunan, semesteran, zero-coupon, dan YTC. Rujukan: <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>; <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal kupon tahunan</h3></summary>
+  <summary><h3>A. Latihan YTM tahunan &amp; interpolasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kupon tahunan secara tepat dalam rangkaian latihan imbal hasil jatuh tempo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal kupon tahunan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencari YTM obligasi 5 tahun kupon 8% pada harga 950.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal kupon tahunan dalam latihan imbal hasil jatuh tempo</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Memastikan komponen utama: 950 = 80·a_{5,y} + 1.000·v^5.</li>
+    <li>Memetakan latihan ytm tahunan &amp; interpolasi dalam konteks obligasi.</li>
+    <li>Mencari YTM obligasi 5 tahun kupon 8% pada harga 950.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal kupon tahunan, dibaca persis dalam pakem cabang Matematika Keuangan: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Pembaca dikenalkan pada kosakata pokoknya — soal kupon tahunan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan imbal hasil jatuh tempo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>950 = 80·a_{5,y} + 1.000·v^5 (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal kupon tahunan.</p>
+  <p>Kurung harga dengan dua tebakan lalu selesaikan interpolasi linear.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal kupon tahunan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 13A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus '950'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan imbal hasil jatuh tempo yang memuat soal kupon tahunan: diketahui dan ditanyakan ditulis lebih dulu, pakem amortisasi efektif bunga menurun lawan sliding pokok tetap diterapkan pada soal kupon tahunan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Akar eksak jatuh pada y = 9,30% (substitusi balik tepat 950,00).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal kupon tahunan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal kupon tahunan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Ulangi untuk obligasi 4 tahun kupon 8% harga 960.</li>
+    <li>Ubah satu parameter utama pada 13A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan imbal hasil jatuh tempo dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal semesteran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 13A hanya mencakup latihan ytm tahunan &amp; interpolasi; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kupon tahunan meletakkan bekal bagi seluruh rangkaian latihan imbal hasil jatuh tempo. Ke depan, hasilnya diteruskan ke "Soal semesteran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal kupon tahunan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pemahaman 13A melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal semesteran</h3></summary>
+  <summary><h3>B. Latihan BEY dan EAR semesteran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal semesteran secara tepat dalam rangkaian latihan imbal hasil jatuh tempo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal semesteran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung BEY untuk obligasi 5 tahun kupon 6% semesteran harga 940.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal semesteran dalam latihan imbal hasil jatuh tempo</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; kerangka kerja terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menjelaskan komponen utama: 940 = 30·a_{10, y_s} + 1.000·(1+y_s)^{-10}.</li>
+    <li>Menyelaraskan latihan bey dan ear semesteran dalam konteks obligasi.</li>
+    <li>Menghitung BEY untuk obligasi 5 tahun kupon 6% semesteran harga 940.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal semesteran, dibaca persis dalam pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Unsur istilah yang menyusunnya (soal semesteran) diurai lebih dulu, sebab kekeliruan pada latihan imbal hasil jatuh tempo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>940 = 30·a_{10, y_s} + 1.000·(1+y_s)^{-10} (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal semesteran.</p>
+  <p>Selesaikan y_s lalu hitung 2·y_s dan (1+y_s)^2 - 1.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal semesteran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 13B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus '940'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan imbal hasil jatuh tempo yang memuat soal semesteran: diketahui dan ditanyakan ditulis lebih dulu, pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) diterapkan pada soal semesteran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Diperoleh BEY = 7,46% dan EAR = 7,60%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal semesteran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal semesteran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan harga jika BEY pasar bergeser naik menjadi 8%.</li>
+    <li>Ubah satu parameter utama pada 13B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan imbal hasil jatuh tempo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal kupon tahunan") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada latihan bey dan ear semesteran guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kupon tahunan" sebagai bekal masuk; tanpa bekal itu, soal semesteran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem durasi Macaulay dan convexity, imunisasi Redington dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal semesteran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Temuan kuantitatif 13B dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Latihan zero-coupon 5 tahun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan imbal hasil jatuh tempo. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan imbal hasil jatuh tempo.</p>
+  <p>Menghitung YTM langsung tanpa iterasi pada instrumen diskon murni.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan imbal hasil jatuh tempo</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menunjukkan komponen utama: y = (1.000 / 747,26)^{1/5} - 1.</li>
+    <li>Memvalidasi latihan zero-coupon 5 tahun dalam konteks obligasi.</li>
+    <li>Menghitung YTM langsung tanpa iterasi pada instrumen diskon murni.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Keuangan — persamaan Fisher: nominal = riil + inflasi secara gabungan. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan imbal hasil jatuh tempo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>y = (1.000 / 747,26)^{1/5} - 1 (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan pangkat 0,2 pada kalkulator ilmiah lalu kurangi 1.</p>
   <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 13C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'y'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan imbal hasil jatuh tempo diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hasil eksak: y = 6,00% per tahun.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung YTM bila harga turun ke 680,58.</li>
+    <li>Ubah satu parameter utama pada 13C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan imbal hasil jatuh tempo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal semesteran") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 13C menyasar latihan zero-coupon 5 tahun dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal semesteran" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan latihan imbal hasil jatuh tempo dengan pakem durasi Macaulay dan convexity, imunisasi Redington; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 13C menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan YTC obligasi callable</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan imbal hasil jatuh tempo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan yield to call untuk tebusan di tahun ke-3 seharga 1.020.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan imbal hasil jatuh tempo</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Memetakan komponen utama: 1.050 = 80·a_{3, ytc} + 1.020·v^3.</li>
+    <li>Mengaitkan latihan ytc obligasi callable dalam konteks obligasi.</li>
+    <li>Menentukan yield to call untuk tebusan di tahun ke-3 seharga 1.020.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan imbal hasil jatuh tempo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>1.050 = 80·a_{3, ytc} + 1.020·v^3 (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
+  <p>Ganti nominal dan tenor dengan ketentuan call pertama.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 13D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus '1.050'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan imbal hasil jatuh tempo yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Hasil numerik tepat di YTC = 6,73%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bandingkan nilai tersebut terhadap YTM 5 tahunnya.</li>
+    <li>Ubah satu parameter utama pada 13D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan imbal hasil jatuh tempo. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada latihan ytc obligasi callable dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung imbal hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 13D menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung imbal hasil</h3></summary>
+  <summary><h3>E. Audit silang kunci Bab 13</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung imbal hasil secara tepat dalam rangkaian latihan imbal hasil jatuh tempo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung imbal hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan seluruh jawaban A–D mengembalikan harga pasar awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung imbal hasil dalam latihan imbal hasil jatuh tempo</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menyelaraskan komponen utama: |P(y_hasil) - P_pasar| &lt; 0,01.</li>
+    <li>Membedakan audit silang kunci bab 13 dalam konteks obligasi.</li>
+    <li>Memastikan seluruh jawaban A–D mengembalikan harga pasar awal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung imbal hasil, dibaca persis dalam pakem cabang Matematika Keuangan: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Unsur istilah yang menyusunnya (latihan menghitung imbal hasil) diurai lebih dulu, sebab kekeliruan pada latihan imbal hasil jatuh tempo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>|P(y_hasil) - P_pasar| di bawah  0,01 (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung imbal hasil.</p>
+  <p>Lakukan substitusi balik ke rumus harga untuk tiap latihan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung imbal hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 13E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus '|P(y_hasil) - P_pasar| &lt; 0,01'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan imbal hasil jatuh tempo yang memuat latihan menghitung imbal hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus diterapkan pada latihan menghitung imbal hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Keempat akar Bab 13 mengembalikan harga pasar asal dengan selisih kurang dari 1 sen.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung imbal hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung imbal hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke penerapan soal cerita pada Bab 14.</li>
+    <li>Ubah satu parameter utama pada 13E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan imbal hasil jatuh tempo. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada audit silang kunci bab 13 tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menghitung imbal hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung imbal hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa harga yang dipakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian latihan imbal hasil jatuh tempo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa harga yang dipakai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam latihan imbal hasil jatuh tempo</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; kerangka kerja terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa harga yang dipakai, dibaca persis dalam pakem cabang Matematika Keuangan: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa harga yang dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan imbal hasil jatuh tempo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: amortisasi efektif bunga menurun lawan sliding pokok tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa harga yang dipakai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa harga yang dipakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan imbal hasil jatuh tempo yang memuat memeriksa harga yang dipakai: diketahui dan ditanyakan ditulis lebih dulu, pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi diterapkan pada memeriksa harga yang dipakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa harga yang dipakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa harga yang dipakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan imbal hasil jatuh tempo. Ruang subbab sebelumnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung imbal hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan imbal hasil jatuh tempo untuk dipakai pada bab berikutnya, "Soal cerita memilih obligasi". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Hasil perhitungan di 13E mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
@@ -3245,235 +2826,210 @@
 <details>
 <summary><h2>Bab 14: Soal cerita memilih obligasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui membaca data; Menghitung imbal hasil; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita memilih obligasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Studi keputusan memilih obligasi diskon vs premi, callable, spread kredit, dan dampak pajak-inflasi. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>; <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Pilihan diskon vs premi pascapajak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita memilih obligasi. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita memilih obligasi.</p>
+  <p>Membandingkan dua obligasi dengan YTM kotor sama tetapi tarif pajak berbeda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam soal cerita memilih obligasi</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; dimensi hitung terkait: amortisasi efektif bunga menurun lawan sliding pokok tetap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Memvalidasi komponen utama: Pajak kupon 15% vs pajak capital gain 10%.</li>
+    <li>Menguraikan pilihan diskon vs premi pascapajak dalam konteks obligasi.</li>
+    <li>Membandingkan dua obligasi dengan YTM kotor sama tetapi tarif pajak berbeda.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita memilih obligasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pajak kupon 15% vs pajak capital gain 10% (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung arus kas bersih sesudah pajak untuk kedua alternatif.</p>
   <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 14A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Pajak kupon 15% vs pajak capital gain 10%'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Diskon 950 mengonversi sebagian return ke capital gain bertarif lebih rendah dibanding premi 1.050.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Susun perbandingan serupa bila tarif kedua jenis penghasilan disamakan 15%.</li>
+    <li>Ubah satu parameter utama pada 14A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita memilih obligasi. Ruang subbab berikutnya ("Menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 14A hanya mencakup pilihan diskon vs premi pascapajak; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita memilih obligasi. Ke depan, hasilnya diteruskan ke "Menghitung imbal hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca data rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita memilih obligasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pemahaman 14A melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung imbal hasil</h3></summary>
+  <summary><h3>B. Menilai obligasi callable saat suku bunga turun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung imbal hasil secara tepat dalam rangkaian soal cerita memilih obligasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung imbal hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghindari jebakan membeli obligasi premi tinggi yang segera ditarik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung imbal hasil dalam soal cerita memilih obligasi</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; kerangka kerja terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengaitkan komponen utama: Keputusan memakai YTW, bukan YTM.</li>
+    <li>Menganalisis menilai obligasi callable saat suku bunga turun dalam konteks obligasi.</li>
+    <li>Menghindari jebakan membeli obligasi premi tinggi yang segera ditarik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung imbal hasil dipahami mengikuti pakem cabang Matematika Keuangan — obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Istilah penyusunnya — menghitung imbal hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita memilih obligasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Keputusan memakai YTW, bukan YTM (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung imbal hasil bertumpu pada pakem cabang ini: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa tanggal call terdekat sebelum menghitung yield minimum.</p>
   <ul>
-    <li>Tulis ulang soal menghitung imbal hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 14B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Keputusan memakai YTW, bukan YTM'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita memilih obligasi diambil kasus yang memuat menghitung imbal hasil, lalu menghitung imbal hasil dikerjakan mengikuti pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada P=1.050, membandingkan YTM (6,79%) dan YTC (6,73%) menegaskan risiko turunnya imbal hasil.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung imbal hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung imbal hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan syarat pasar saat fitur callable merugikan pembeli.</li>
+    <li>Ubah satu parameter utama pada 14B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita memilih obligasi. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada menilai obligasi callable saat suku bunga turun guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung imbal hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan soal cerita memilih obligasi dengan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung imbal hasil, kekeliruan khas pembaca adalah tertukar antara menghitung imbal hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Temuan kuantitatif 14B dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Mengukur credit spread korporasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita memilih obligasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan premi risiko kredit di atas obligasi pemerintah bebas gagal bayar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita memilih obligasi</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; dimensi hitung terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Membedakan komponen utama: Spread = YTM_korp - YTM_SUN.</li>
+    <li>Memastikan mengukur credit spread korporasi dalam konteks obligasi.</li>
+    <li>Menentukan premi risiko kredit di atas obligasi pemerintah bebas gagal bayar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita memilih obligasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Spread = YTM_korp - YTM_SUN (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan surat utang negara bertenor setara sebagai tolok ukur.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 14C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Spread'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem durasi Macaulay dan convexity, imunisasi Redington pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Korporasi 8,8% terhadap SUN 7,0% memberi kompensasi credit spread 180 bps.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apakah spread 180 bps memadai untuk peringkat BBB pada tenor 10 tahun?</li>
+    <li>Ubah satu parameter utama pada 14C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita memilih obligasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung imbal hasil") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 14C menyasar mengukur credit spread korporasi dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung imbal hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem persamaan Fisher: nominal = riil + inflasi secara gabungan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita memilih obligasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Bagian 14C menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
+  <summary><h3>D. Imbal hasil bersih pascapajak &amp; inflasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita memilih obligasi. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita memilih obligasi.</p>
+  <p>Menguji apakah obligasi benar-benar memperkaya daya beli investor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam soal cerita memilih obligasi</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; kerangka kerja terkait: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menguraikan komponen utama: r_real,net = [1 + y(1-τ)]/(1+π) - 1.</li>
+    <li>Menjelaskan imbal hasil bersih pascapajak &amp; inflasi dalam konteks obligasi.</li>
+    <li>Menguji apakah obligasi benar-benar memperkaya daya beli investor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada soal cerita memilih obligasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>r_real,net = [1 + y(1-τ)]/(1+π) - 1 (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Urutkan pemotongan pajak terlebih dahulu baru inflasi.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 14D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'r_real,net'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>y=8,5%, τ=15%, π=3,2% menyisakan pertumbuhan daya beli riil 3,90%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tentukan laju inflasi titik impas di mana return riil bersih menjadi nol.</li>
+    <li>Ubah satu parameter utama pada 14D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita memilih obligasi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada imbal hasil bersih pascapajak &amp; inflasi dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem durasi Macaulay dan convexity, imunisasi Redington; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita memilih obligasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 14D menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa harga yang dipakai</h3></summary>
+  <summary><h3>E. Daftar periksa eksekusi pembelian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian soal cerita memilih obligasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa harga yang dipakai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum empat pemeriksaan wajib sebelum mengeksekusi order obligasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam soal cerita memilih obligasi</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menganalisis komponen utama: YTW · Peringkat · Likuiditas · Durasi.</li>
+    <li>Menunjukkan daftar periksa eksekusi pembelian dalam konteks obligasi.</li>
+    <li>Merangkum empat pemeriksaan wajib sebelum mengeksekusi order obligasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa harga yang dipakai, dibaca persis dalam pakem cabang Matematika Keuangan: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa harga yang dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita memilih obligasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>YTW · Peringkat · Likuiditas · Durasi (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa harga yang dipakai.</p>
+  <p>Periksa keempat faktor secara berurutan pada lembar ringkasan efek.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa harga yang dipakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 14E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'YTW · Peringkat · Likuiditas · Durasi'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita memilih obligasi yang memuat memeriksa harga yang dipakai: diketahui dan ditanyakan ditulis lebih dulu, pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) diterapkan pada memeriksa harga yang dipakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Saringan cepat mencegah pembelian obligasi tidak likuid yang tampak menarik hanya dari YTM kotor.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa harga yang dipakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa harga yang dipakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke teknik estimasi mental pada Bab 15.</li>
+    <li>Ubah satu parameter utama pada 14E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita memilih obligasi. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada daftar periksa eksekusi pembelian tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita memilih obligasi untuk dipakai pada bab berikutnya, "Menaksir imbal hasil". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa harga yang dipakai ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Fisher: nominal = riil + inflasi secara gabungan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hasil perhitungan di 14E mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
@@ -3482,229 +3038,210 @@
 <details>
 <summary><h2>Bab 15: Menaksir imbal hasil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir imbal hasil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Aturan praktis estimasi cepat, deteksi salah frekuensi, dan aproksimasi sensitivitas harga 100 bps. Rujukan: <a href="https://www.actexmadriver.com/samples/ACTEX_2FM-ACT-882216_sample_12-18-17.pdf">Broverman (2017)</a>; <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Aturan mental diskon dan tenor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir imbal hasil. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir imbal hasil.</p>
+  <p>Menaksir tambahan yield tahunan dari selisih harga terhadap nominal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir imbal hasil</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Memastikan komponen utama: Δy ≈ (F - P) / (n · P).</li>
+    <li>Memetakan aturan mental diskon dan tenor dalam konteks obligasi.</li>
+    <li>Menaksir tambahan yield tahunan dari selisih harga terhadap nominal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir imbal hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Δy ≈ (F - P) / (n · P) (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
+  <p>Bagi diskon dengan sisa tahun untuk memperkirakan kenaikan di atas kupon.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 15A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Δy ≈ (F - P) / (n · P)'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir imbal hasil yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Diskon 50 selama 5 tahun ≈ +10/tahun; 80+10 dibagi harga rata-rata 975 ≈ 9,23%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Gunakan aturan mental untuk F=1.000, P=960, c=7%, n=4.</li>
+    <li>Ubah satu parameter utama pada 15A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir imbal hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 15A hanya mencakup aturan mental diskon dan tenor; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir imbal hasil. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pemahaman 15A melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
+  <summary><h3>B. Menaksir BEY tanpa kalkulator finansial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir imbal hasil. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir imbal hasil.</p>
+  <p>Memanfaatkan aproksimasi tahunan sebagai saringan awal kupon semesteran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir imbal hasil</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; kerangka kerja terkait: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menjelaskan komponen utama: BEY_est ≈ y_est(tahunan).</li>
+    <li>Menyelaraskan menaksir bey tanpa kalkulator finansial dalam konteks obligasi.</li>
+    <li>Memanfaatkan aproksimasi tahunan sebagai saringan awal kupon semesteran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir imbal hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>BEY_est ≈ y_est(tahunan) (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Evaluasi kelayakan penawaran obligasi sebelum menghitung nilai eksak.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 15B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'BEY_est ≈ y_est(tahunan)'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Obligasi semesteran kupon 6% harga 940 langsung terestimasi di atas 7,4% tanpa kalkulator.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berapa selisih estimasi terhadap BEY eksak yang sudah dihitung di Bab 13B?</li>
+    <li>Ubah satu parameter utama pada 15B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir imbal hasil. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada menaksir bey tanpa kalkulator finansial guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kewajaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir imbal hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Temuan kuantitatif 15B dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Deteksi salah frekuensi pada kalkulator</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir imbal hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menangkap kesalahan lupa mengalikan yield semesteran dengan 2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir imbal hasil</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menunjukkan komponen utama: Bandingkan YTM terhadap CY dan kupon.</li>
+    <li>Memvalidasi deteksi salah frekuensi pada kalkulator dalam konteks obligasi.</li>
+    <li>Menangkap kesalahan lupa mengalikan yield semesteran dengan 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Keuangan — perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir imbal hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bandingkan YTM terhadap CY dan kupon (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Curigai angka yield yang jatuh separuh dari kupon pada harga dekat par.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 15C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Bandingkan YTM terhadap CY dan kupon'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir imbal hasil diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem durasi Macaulay dan convexity, imunisasi Redington sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hasil 4,67% pada obligasi kupon 6% harga 940 jelas adalah yield per semester (BEY = 9,34%).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Cek tanda bahaya serupa untuk pembayaran kupon kuartalan.</li>
+    <li>Ubah satu parameter utama pada 15C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir imbal hasil. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 15C menyasar deteksi salah frekuensi pada kalkulator dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan menaksir imbal hasil dengan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Bagian 15C menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Aproksimasi perubahan harga ±100 bps</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir imbal hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengestimasi volatilitas harga obligasi dari guncangan yield satu persen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir imbal hasil</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Memetakan komponen utama: ΔP/P ≈ -D_mod · Δy.</li>
+    <li>Mengaitkan aproksimasi perubahan harga ±100 bps dalam konteks obligasi.</li>
+    <li>Mengestimasi volatilitas harga obligasi dari guncangan yield satu persen.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Keuangan — cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir imbal hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ΔP/P ≈ -D_mod · Δy (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: durasi Macaulay dan convexity, imunisasi Redington. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Uji langsung perubahan harga di sekitar par untuk membangun intuisi risiko.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 15D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'ΔP/P ≈ -D_mod · Δy'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir imbal hasil diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Dari y=8% (1.000), +100 bps menekan harga ke 961,10 (-3,89%), -100 bps mengangkat ke 1.041,00 (+4,10%).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Perkirakan dampak bila yield naik hanya +25 bps.</li>
+    <li>Ubah satu parameter utama pada 15D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir imbal hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada aproksimasi perubahan harga ±100 bps dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung imbal hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan menaksir imbal hasil dengan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 15D menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung imbal hasil</h3></summary>
+  <summary><h3>E. Batas galat aturan praktis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung imbal hasil secara tepat dalam rangkaian menaksir imbal hasil. Pada akhir subbab, pembaca sanggup membedakan latihan menghitung imbal hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir imbal hasil.</p>
+  <p>Menandai kondisi di mana aproksimasi linear mulai kehilangan akurasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung imbal hasil dalam menaksir imbal hasil</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menyelaraskan komponen utama: Galat membesar pada Δy lebar &amp; n panjang.</li>
+    <li>Membedakan batas galat aturan praktis dalam konteks obligasi.</li>
+    <li>Menandai kondisi di mana aproksimasi linear mulai kehilangan akurasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung imbal hasil, dibaca persis dalam pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Unsur istilah yang menyusunnya (latihan menghitung imbal hasil) diurai lebih dulu, sebab kekeliruan pada menaksir imbal hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Galat membesar pada Δy lebar &amp; n panjang (Broverman, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung imbal hasil.</p>
+  <p>Gunakan perhitungan harga eksak pada obligasi 20–30 tahun atau guncangan &gt; 150 bps.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung imbal hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 15E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Galat membesar pada Δy lebar &amp; n panjang'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir imbal hasil yang memuat latihan menghitung imbal hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) diterapkan pada latihan menghitung imbal hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada tenor 30 tahun, guncangan +200 bps menghasilkan perbedaan nyata antara garis lurus dan kurva cembung.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung imbal hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung imbal hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke bukti invers dan konveksitas di Bab 16.</li>
+    <li>Ubah satu parameter utama pada 15E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir imbal hasil. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada batas galat aturan praktis tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung imbal hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir imbal hasil untuk dipakai pada bab berikutnya, "Imbal hasil dan harga berlawanan arah". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung imbal hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hasil perhitungan di 15E mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
@@ -3713,272 +3250,210 @@
 <details>
 <summary><h2>Bab 16: Imbal hasil dan harga berlawanan arah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan imbal hasil dan harga berlawanan arah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sifat invers harga-yield, asimetri kurva cembung, dan pengaruh tenor serta kupon. Rujukan: <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>; <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Bukti invers dP/dy &lt; 0</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian imbal hasil dan harga berlawanan arah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan mengapa tiap kenaikan tingkat diskonto selalu menekan harga.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam imbal hasil dan harga berlawanan arah</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Memvalidasi komponen utama: dP/dy = -Σ t · CF_t / (1 + y)^{t+1} &lt; 0.</li>
+    <li>Menguraikan bukti invers dp/dy &lt; 0 dalam konteks obligasi.</li>
+    <li>Menunjukkan mengapa tiap kenaikan tingkat diskonto selalu menekan harga.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Keuangan: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada imbal hasil dan harga berlawanan arah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>dP/dy = -Σ t · CF_t / (1 + y)^{t+1} di bawah  0 (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: amortisasi efektif bunga menurun lawan sliding pokok tetap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Amati bahwa seluruh arus kas positif sehingga turunannya pasti negatif.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 16A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'dP/dy'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada y=7%, P=1.041,00; y=8%, P=1.000,00; y=9%, P=961,10.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan intuisi ekonomi mengapa pembeli menuntut harga lebih murah saat yield pasar naik.</li>
+    <li>Ubah satu parameter utama pada 16A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil dan harga berlawanan arah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 16A hanya mencakup bukti invers dp/dy &lt; 0; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian imbal hasil dan harga berlawanan arah. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Pemahaman 16A melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Asimetri kenaikan vs penurunan harga</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian imbal hasil dan harga berlawanan arah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan keuntungan saat yield turun melampaui kerugian saat yield naik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam imbal hasil dan harga berlawanan arah</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; kerangka kerja terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mengaitkan komponen utama: P(y - Δy) - P(y) &gt; P(y) - P(y + Δy).</li>
+    <li>Menganalisis asimetri kenaikan vs penurunan harga dalam konteks obligasi.</li>
+    <li>Membuktikan keuntungan saat yield turun melampaui kerugian saat yield naik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Keuangan: durasi Macaulay dan convexity, imunisasi Redington. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil dan harga berlawanan arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P(y - Δy) - P(y) di atas  P(y) - P(y + Δy) (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Hitung selisih kedua perubahan untuk mengamati efek konveksitas positif.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 16B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'P(y - Δy) - P(y) &gt; P(y) - P(y + Δy)'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil dan harga berlawanan arah yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Fisher: nominal = riil + inflasi secara gabungan diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Kenaikan (+41,00) lebih besar daripada penurunan (-38,90) sebesar 2,11.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Uji apakah asimetri ini makin besar pada guncangan ±200 bps.</li>
+    <li>Ubah satu parameter utama pada 16B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam imbal hasil dan harga berlawanan arah. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada asimetri kenaikan vs penurunan harga guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Temuan kuantitatif 16B dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Sensitivitas tenor pendek vs panjang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian imbal hasil dan harga berlawanan arah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan kepekaan harga obligasi 2 tahun terhadap 10 tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam imbal hasil dan harga berlawanan arah</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dimensi hitung terkait: durasi Macaulay dan convexity, imunisasi Redington</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Membedakan komponen utama: Tenor ↑ ⇒ Sensitivitas harga ↑.</li>
+    <li>Memastikan sensitivitas tenor pendek vs panjang dalam konteks obligasi.</li>
+    <li>Membandingkan kepekaan harga obligasi 2 tahun terhadap 10 tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil dan harga berlawanan arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tenor ↑ ⇒ Sensitivitas harga ↑ (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Bandingkan penurunan persentase harga untuk kenaikan yield +100 bps.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 16C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Tenor ↑ ⇒ Sensitivitas harga ↑'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil dan harga berlawanan arah yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan Fisher: nominal = riil + inflasi secara gabungan diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada kupon 8% (+100 bps), obligasi 2 tahun turun ≈1,78%, sedangkan obligasi 10 tahun turun &gt;6,4%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mana yang lebih aman ditahan saat bank sentral diperkirakan menaikkan suku bunga?</li>
+    <li>Ubah satu parameter utama pada 16C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini imbal hasil dan harga berlawanan arah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 16C menyasar sensitivitas tenor pendek vs panjang dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 16C menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Sensitivitas kupon rendah vs tinggi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian imbal hasil dan harga berlawanan arah. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam imbal hasil dan harga berlawanan arah.</p>
+  <p>Menunjukkan mengapa obligasi kupon kecil lebih peka terhadap pergerakan yield.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam imbal hasil dan harga berlawanan arah</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; kerangka kerja terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menguraikan komponen utama: Kupon ↓ ⇒ Sensitivitas harga ↑.</li>
+    <li>Menjelaskan sensitivitas kupon rendah vs tinggi dalam konteks obligasi.</li>
+    <li>Menunjukkan mengapa obligasi kupon kecil lebih peka terhadap pergerakan yield.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam imbal hasil dan harga berlawanan arah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kupon ↓ ⇒ Sensitivitas harga ↑ (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan porsi nilai jatuh tempo di akhir tenor antara dua tingkat kupon.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 16D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Kupon ↓ ⇒ Sensitivitas harga ↑'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem amortisasi efektif bunga menurun lawan sliding pokok tetap pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Zero-coupon 5 tahun kehilangan nilai lebih dalam dibanding kupon 8% 5 tahun pada +100 bps.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Urutkan kepekaan harga: ZCB 10th, kupon 5% 10th, kupon 10% 10th.</li>
+    <li>Ubah satu parameter utama pada 16D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam imbal hasil dan harga berlawanan arah. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada sensitivitas kupon rendah vs tinggi dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung imbal hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem durasi Macaulay dan convexity, imunisasi Redington; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 16D menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung imbal hasil</h3></summary>
+  <summary><h3>E. Bentuk kurva harga-yield cembung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung imbal hasil secara tepat dalam rangkaian imbal hasil dan harga berlawanan arah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung imbal hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum geometri hubungan harga dan tingkat diskonto.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung imbal hasil dalam imbal hasil dan harga berlawanan arah</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dimensi hitung terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menganalisis komponen utama: d²P/dy² &gt; 0 (convexity positif).</li>
+    <li>Menunjukkan bentuk kurva harga-yield cembung dalam konteks obligasi.</li>
+    <li>Merangkum geometri hubungan harga dan tingkat diskonto.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung imbal hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung imbal hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil dan harga berlawanan arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>d²P/dy² di atas  0 (convexity positif) (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung imbal hasil diringkas oleh pakem cabang berikut: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Visualisasikan kelengkungan grafik ke arah titik asal (0,0).</p>
   <ul>
-    <li>Berangkat dari definisi latihan menghitung imbal hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 16E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'd²P/dy² &gt; 0 (convexity positif)'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung imbal hasil dari awal sampai akhir: rumusan soal, penerapan pakem durasi Macaulay dan convexity, imunisasi Redington pada latihan menghitung imbal hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kelengkungan ini memberi bantalan tambahan bagi investor obligasi non-callable saat suku bunga bergejolak.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung imbal hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung imbal hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke integrasi lintas ukuran yield pada Bab 17.</li>
+    <li>Ubah satu parameter utama pada 16E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil dan harga berlawanan arah. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada bentuk kurva harga-yield cembung tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung imbal hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung imbal hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung imbal hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam imbal hasil dan harga berlawanan arah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa harga yang dipakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian imbal hasil dan harga berlawanan arah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa harga yang dipakai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam imbal hasil dan harga berlawanan arah</li>
-    <li>Kerangka: durasi Macaulay dan convexity, imunisasi Redington; kerangka kerja terkait: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa harga yang dipakai, dibaca persis dalam pakem cabang Matematika Keuangan: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i. Pembaca dikenalkan pada kosakata pokoknya — memeriksa harga yang dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di imbal hasil dan harga berlawanan arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa harga yang dipakai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa harga yang dipakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang imbal hasil dan harga berlawanan arah yang memuat memeriksa harga yang dipakai: diketahui dan ditanyakan ditulis lebih dulu, pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask diterapkan pada memeriksa harga yang dipakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa harga yang dipakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa harga yang dipakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam imbal hasil dan harga berlawanan arah. Ruang subbab sebelumnya ("Latihan menghitung imbal hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung imbal hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal imbal hasil dan harga berlawanan arah untuk dipakai pada bab berikutnya, "Gabungan jenis imbal hasil". Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa harga yang dipakai ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan Fisher: nominal = riil + inflasi secara gabungan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hasil perhitungan di 16E mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
@@ -3987,235 +3462,210 @@
 <details>
 <summary><h2>Bab 17: Gabungan jenis imbal hasil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui membaca soal; Menghitung; Membandingkan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan jenis imbal hasil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Rantai konversi BEY → EAR → pascapajak → riil, portofolio dua obligasi, dan jembatan ke saham. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>; <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
+  <summary><h3>A. Rantai transformasi BEY ke return riil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan jenis imbal hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca soal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggabungkan konversi semesteran, pajak kupon, dan inflasi dalam satu alur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam gabungan jenis imbal hasil</li>
-    <li>Kerangka: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1); dimensi hitung terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Memastikan komponen utama: BEY → EAR → r_net → r_real.</li>
+    <li>Memetakan rantai transformasi bey ke return riil dalam konteks obligasi.</li>
+    <li>Menggabungkan konversi semesteran, pajak kupon, dan inflasi dalam satu alur.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca soal, dibaca persis dalam pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Istilah penyusunnya — membaca soal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan jenis imbal hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>BEY → EAR → r_net → r_real (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca soal.</p>
+  <p>Lakukan transformasi satu langkah tiap kali tanpa melompati tahap.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca soal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 17A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'BEY → EAR → r_net → r_real'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan jenis imbal hasil yang memuat membaca soal: diketahui dan ditanyakan ditulis lebih dulu, pakem suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel diterapkan pada membaca soal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>BEY 7,46% → EAR 7,60% → bersih (τ=15%) 6,46%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca soal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca soal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Selesaikan langkah terakhir bila inflasi tahunan sebesar 3,2%.</li>
+    <li>Ubah satu parameter utama pada 17A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan jenis imbal hasil. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 17A hanya mencakup rantai transformasi bey ke return riil; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan jenis imbal hasil. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca soal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pemahaman 17A melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Yield gabungan portofolio dua obligasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian gabungan jenis imbal hasil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan cash-flow yield portofolio terhadap rata-rata tertimbang YTM.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam gabungan jenis imbal hasil</li>
-    <li>Kerangka: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; kerangka kerja terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menjelaskan komponen utama: Σ P_i = Σ PV(arus kas portofolio, y_p).</li>
+    <li>Menyelaraskan yield gabungan portofolio dua obligasi dalam konteks obligasi.</li>
+    <li>Membandingkan cash-flow yield portofolio terhadap rata-rata tertimbang YTM.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada gabungan jenis imbal hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Σ P_i = Σ PV(arus kas portofolio, y_p) (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
+  <p>Jumlahkan seluruh arus kas masuk tiap tanggal lalu cari IRR gabungan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 17B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Σ P_i'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan jenis imbal hasil yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem durasi Macaulay dan convexity, imunisasi Redington diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Cash-flow yield portofolio memberi angka lebih akurat daripada rata-rata sederhana dua angka YTM.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Kapan rata-rata tertimbang YTM cukup dekat sebagai estimasi cepat?</li>
+    <li>Ubah satu parameter utama pada 17B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan jenis imbal hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Membandingkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada yield gabungan portofolio dua obligasi guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Temuan kuantitatif 17B dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Membandingkan</h3></summary>
+  <summary><h3>C. HPR + RCY pada penjualan tengah tenor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan secara tepat dalam rangkaian gabungan jenis imbal hasil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membandingkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mensimulasikan reinvestasi kupon 3 tahun diikuti penjualan pada yield baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membandingkan dalam gabungan jenis imbal hasil</li>
-    <li>Kerangka: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel; dimensi hitung terkait: nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menunjukkan komponen utama: Total FV = FV_kupon(3) + P_jual(t=3).</li>
+    <li>Memvalidasi hpr + rcy pada penjualan tengah tenor dalam konteks obligasi.</li>
+    <li>Mensimulasikan reinvestasi kupon 3 tahun diikuti penjualan pada yield baru.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan dipahami mengikuti pakem cabang Matematika Keuangan — persamaan Fisher: nominal = riil + inflasi secara gabungan. Unsur istilah yang menyusunnya (membandingkan) diurai lebih dulu, sebab kekeliruan pada gabungan jenis imbal hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Total FV = FV_kupon(3) + P_jual(t=3) (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan bertumpu pada pakem cabang ini: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung harga jual memakai sisa tenor 2 tahun dan yield pasar tahun ke-3.</p>
   <ul>
-    <li>Tulis ulang soal membandingkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 17C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Total FV'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan jenis imbal hasil diambil kasus yang memuat membandingkan, lalu membandingkan dikerjakan mengikuti pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika yield turun ke 7% di akhir tahun ke-3, keuntungan harga ikut mendongkrak RCY 3 tahun.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji skenario kebalikannya saat yield naik ke 10% pada t=3.</li>
+    <li>Ubah satu parameter utama pada 17C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan jenis imbal hasil. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 17C menyasar hpr + rcy pada penjualan tengah tenor dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, membandingkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan gabungan jenis imbal hasil dengan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan, kekeliruan khas pembaca adalah tertukar antara membandingkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Bagian 17C menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menentukan target yield nominal minimum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gabungan jenis imbal hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membalik rumus Fisher dan pajak untuk menetapkan batas bawah yield pembelian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gabungan jenis imbal hasil</li>
-    <li>Kerangka: persamaan Fisher: nominal = riil + inflasi secara gabungan; kerangka kerja terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Memetakan komponen utama: r_nom,min = [(1 + r_real)(1 + π) - 1] / (1 - τ).</li>
+    <li>Mengaitkan menentukan target yield nominal minimum dalam konteks obligasi.</li>
+    <li>Membalik rumus Fisher dan pajak untuk menetapkan batas bawah yield pembelian.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan jenis imbal hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>r_nom,min = [(1 + r_real)(1 + π) - 1] / (1 - τ) (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Masukkan sasaran daya beli riil investor untuk mencari yield kotor minimum.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 17D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'r_nom,min'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Menjaga return riil 3% pada inflasi 3,2% dan pajak 15% menuntut yield nominal ≈ 7,41%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung yield nominal minimum bila sasaran riil dinaikkan ke 4%.</li>
+    <li>Ubah satu parameter utama pada 17D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan jenis imbal hasil. Ruang subbab sebelumnya ("Membandingkan") dan subbab berikutnya ("Memeriksa harga yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada menentukan target yield nominal minimum dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa harga yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan jenis imbal hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 17D menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa harga yang dipakai</h3></summary>
+  <summary><h3>E. Peralihan dari obligasi ke penilaian saham</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa harga yang dipakai secara tepat dalam rangkaian gabungan jenis imbal hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa harga yang dipakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan perbedaan arus kas tetap kontraktual terhadap dividen variabel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa harga yang dipakai dalam gabungan jenis imbal hasil</li>
-    <li>Kerangka: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap; dimensi hitung terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menyelaraskan komponen utama: Obligasi: C, F pasti; Saham: D_t, P_t tidak pasti.</li>
+    <li>Membedakan peralihan dari obligasi ke penilaian saham dalam konteks obligasi.</li>
+    <li>Menegaskan perbedaan arus kas tetap kontraktual terhadap dividen variabel.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa harga yang dipakai sebagaimana dirumuskan pakem cabang Matematika Keuangan: persamaan Fisher: nominal = riil + inflasi secara gabungan. Pembaca dikenalkan pada kosakata pokoknya — memeriksa harga yang dipakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan jenis imbal hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Obligasi: C, F pasti; Saham: D_t, P_t tidak pasti (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa harga yang dipakai diringkas oleh pakem cabang berikut: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tandai berakhirnya cakupan yield pendapatan tetap menuju valuasi ekuitas.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa harga yang dipakai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 17E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Obligasi: C, F pasti; Saham: D_t, P_t tidak pasti'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa harga yang dipakai dari awal sampai akhir: rumusan soal, penerapan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1) pada memeriksa harga yang dipakai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Berbeda dari kupon tetap, dividen saham bisa berubah setiap tahun mengikuti laba perusahaan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa harga yang dipakai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa harga yang dipakai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke kajian kasus laporan reksa dana di Bab 18.</li>
+    <li>Ubah satu parameter utama pada 17E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan jenis imbal hasil. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada peralihan dari obligasi ke penilaian saham tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa harga yang dipakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan jenis imbal hasil untuk dipakai pada bab berikutnya, "Kajian kasus laporan imbal hasil reksa dana". Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem durasi Macaulay dan convexity, imunisasi Redington; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa harga yang dipakai sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa harga yang dipakai rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan jenis imbal hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hasil perhitungan di 17E mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
@@ -4224,229 +3674,210 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus laporan imbal hasil reksa dana</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Yield, Imbal Hasil, dan Pengembalian Modal" (Bidang Matematika, cabang Matematika Keuangan, kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal). Isi bab bergerak melalui membaca laporan; Menghitung; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus laporan imbal hasil reksa dana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Analisis lembar fakta reksa dana pendapatan tetap: return geometrik, expense ratio, dan uji tekanan NAV. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Bodie_Essentials_of_Investments_12e.pdf">Bodie, Kane, &amp; Marcus (2022)</a>; <a href="https://www.cfainstitute.org/sites/default/files/-/media/documents/study-session/2024-l1-los-t6.pdf">CFA Institute (2024)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca laporan</h3></summary>
+  <summary><h3>A. Membaca metrik fund fact sheet</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca laporan secara tepat dalam rangkaian kajian kasus laporan imbal hasil reksa dana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenali YTM portofolio, durasi rata-rata, dan expense ratio tahunan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca laporan dalam kajian kasus laporan imbal hasil reksa dana</li>
-    <li>Kerangka: perpetuitas bertumbuh PMT/(r-g) dan persamaan nilai tanggal fokus; dimensi hitung terkait: suku bunga efektif (1+j_m/m)^m - 1 dan Diskonto wesel</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Memvalidasi komponen utama: Net Yield ≈ YTM_portofolio - Expense_ratio.</li>
+    <li>Menguraikan membaca metrik fund fact sheet dalam konteks obligasi.</li>
+    <li>Mengenali YTM portofolio, durasi rata-rata, dan expense ratio tahunan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca laporan dipahami mengikuti pakem cabang Matematika Keuangan — persamaan Fisher: nominal = riil + inflasi secara gabungan. Unsur istilah yang menyusunnya (membaca laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus laporan imbal hasil reksa dana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Net Yield ≈ YTM_portofolio - Expense_ratio (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca laporan bertumpu pada pakem cabang ini: durasi Macaulay dan convexity, imunisasi Redington. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat tiga angka inti sebelum membandingkan dua reksa dana sejenis.</p>
   <ul>
-    <li>Tulis ulang soal membaca laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Tentukan parameter 18A sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Net Yield ≈ YTM_portofolio - Expense_ratio'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus laporan imbal hasil reksa dana diambil kasus yang memuat membaca laporan, lalu membaca laporan dikerjakan mengikuti pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Fact sheet dengan YTM 7,5%, durasi 4 tahun, dan biaya 1,2% menyisakan net yield sekitar 6,3%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa durasi wajib dibaca bersamaan dengan angka YTM?</li>
+    <li>Ubah satu parameter utama pada 18A dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus laporan imbal hasil reksa dana. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan materi 18A hanya mencakup membaca metrik fund fact sheet; perlakuan pajak kompleks negara lain diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca laporan meletakkan bekal bagi seluruh rangkaian kajian kasus laporan imbal hasil reksa dana. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Keuangan, subbab ini menempati simpul yang menghubungkan kajian kasus laporan imbal hasil reksa dana dengan pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Pemahaman 18A melengkapi peta menyeluruh hubungan harga dan return obligasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Aritmetika vs geometrik kinerja 3 tahun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus laporan imbal hasil reksa dana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan pentingnya memakai CAGR saat mengaudit laporan historis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam kajian kasus laporan imbal hasil reksa dana</li>
-    <li>Kerangka: amortisasi efektif bunga menurun lawan sliding pokok tetap; kerangka kerja terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengaitkan komponen utama: CAGR = [(1+r_1)(1+r_2)(1+r_3)]^{1/3} - 1.</li>
+    <li>Menganalisis aritmetika vs geometrik kinerja 3 tahun dalam konteks obligasi.</li>
+    <li>Membuktikan pentingnya memakai CAGR saat mengaudit laporan historis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada kajian kasus laporan imbal hasil reksa dana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>CAGR = [(1+r_1)(1+r_2)(1+r_3)]^{1/3} - 1 (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: persamaan Fisher: nominal = riil + inflasi secara gabungan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan hasil perkalian tahunan terhadap rata-rata penjumlahan sederhana.</p>
   <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 18B sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'CAGR'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Return +20%, -15%, +10% menghasilkan aritmetika 5,00% vs geometrik 3,91% (selisih 108,83 bps).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan sebab volatilitas tinggi selalu memperlebar selisih kedua rata-rata.</li>
+    <li>Ubah satu parameter utama pada 18B dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus laporan imbal hasil reksa dana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca laporan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan berhenti pada aritmetika vs geometrik kinerja 3 tahun guna menjaga ketajaman konsep inti bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca laporan" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus laporan imbal hasil reksa dana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Temuan kuantitatif 18B dipakai ulang pada sesi latihan dan kajian kasus penutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Dampak jangka panjang expense ratio</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus laporan imbal hasil reksa dana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung penggerusan nilai portofolio akibat potongan biaya kelolaan rutin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus laporan imbal hasil reksa dana</li>
-    <li>Kerangka: obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi; dimensi hitung terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Membedakan komponen utama: FV_net = Modal · (1 + r - f)^n.</li>
+    <li>Memastikan dampak jangka panjang expense ratio dalam konteks obligasi.</li>
+    <li>Menghitung penggerusan nilai portofolio akibat potongan biaya kelolaan rutin.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus laporan imbal hasil reksa dana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>FV_net = Modal · (1 + r - f)^n (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: amortisasi efektif bunga menurun lawan sliding pokok tetap. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Bandingkan akumulasi 10 tahun antara biaya 0,5% dan 1,5%.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Tentukan parameter 18C sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'FV_net'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus laporan imbal hasil reksa dana yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem obligasi: par, Diskon, premi; YTM = IRR asumsi reinvestasi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Selisih biaya 1%/tahun pada return kotor 7,5% memangkas nilai akhir 10 tahun hampir 9%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bandingkan efisiensi ETF indeks pasif terhadap reksa dana aktif berbiaya tinggi.</li>
+    <li>Ubah satu parameter utama pada 18C dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus laporan imbal hasil reksa dana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang lingkup 18C menyasar dampak jangka panjang expense ratio dengan asumsi penerbit bebas gagal bayar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Keuangan, pokok ini bertumpu pada pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Bagian 18C menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>D. Uji tekanan kenaikan yield +150 bps</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus laporan imbal hasil reksa dana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperkirakan penurunan sementara NAV dan pemulihannya lewat kupon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus laporan imbal hasil reksa dana</li>
-    <li>Kerangka: Gordon P = D1/(ke-g) dan margin laba-rugi kurs silang bid-ask; kerangka kerja terkait: persamaan Fisher: nominal = riil + inflasi secara gabungan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menguraikan komponen utama: ΔNAV/NAV ≈ -D_mod · (+0,015).</li>
+    <li>Menjelaskan uji tekanan kenaikan yield +150 bps dalam konteks obligasi.</li>
+    <li>Memperkirakan penurunan sementara NAV dan pemulihannya lewat kupon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Matematika Keuangan: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus laporan imbal hasil reksa dana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ΔNAV/NAV ≈ -D_mod · (+0,015) (CFA Institute, 2024).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung guncangan harga jangka pendek lalu bandingkan terhadap yield berjalan.</p>
   <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 18D sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'ΔNAV/NAV ≈ -D_mod · (+0,015)'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan Fisher: nominal = riil + inflasi secara gabungan pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada durasi 4 tahun, lonjakan yield +150 bps berpotensi menekan NAV sekitar 6% sebelum kupon baru memulihkannya.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berapa lama kupon bersih 6% menutup penurunan sementara 6% tersebut?</li>
+    <li>Ubah satu parameter utama pada 18D dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus laporan imbal hasil reksa dana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pembahasan terbatas pada uji tekanan kenaikan yield +150 bps dalam ranah pendapatan tetap berbunga tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem amortisasi efektif bunga menurun lawan sliding pokok tetap; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus laporan imbal hasil reksa dana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 18D menjadi pijakan langsung bagi analisis selanjutnya dalam Buku 16.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Rekomendasi akhir dan penutup Buku 16</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus laporan imbal hasil reksa dana. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus laporan imbal hasil reksa dana.</p>
+  <p>Menyintesis disiplin audit yield menjadi panduan evaluasi praktis investor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus laporan imbal hasil reksa dana</li>
-    <li>Kerangka: NPV lawan IRR, MWRR peka waktu lawan TWRR tautan geometrik; dimensi hitung terkait: anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menganalisis komponen utama: Audit 3 Pilar: YTW/RCY · Biaya Bersih · Durasi.</li>
+    <li>Menunjukkan rekomendasi akhir dan penutup buku 16 dalam konteks obligasi.</li>
+    <li>Menyintesis disiplin audit yield menjadi panduan evaluasi praktis investor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Keuangan: amortisasi efektif bunga menurun lawan sliding pokok tetap. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus laporan imbal hasil reksa dana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Audit 3 Pilar: YTW/RCY · Biaya Bersih · Durasi (Bodie, Kane, &amp; Marcus, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Terapkan ketiga pilar sebelum memilih obligasi individu maupun reksa dana.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Tentukan parameter 18E sesuai data kontrak obligasi.</li>
+    <li>Periksa tanda serta satuan keluaran rumus 'Audit 3 Pilar: YTW/RCY · Biaya Bersih · Durasi'.</li>
+    <li>Cocokkan angka terhadap posisi diskon, par, atau premi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem anuitas biasa, annuity due kali (1+r), anuitas tunda dua tahap pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Evaluasi terpadu menggabungkan ketepatan rumus, penyesuaian pajak/inflasi, serta kesadaran risiko reinvestasi.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tutup Buku 16 dan bersiap beralih ke Buku 17 (Saham dan Dividen).</li>
+    <li>Ubah satu parameter utama pada 18E dan amati arah pergeseran hasilnya.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus laporan imbal hasil reksa dana. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis dibatasi khusus pada rekomendasi akhir dan penutup buku 16 tanpa memasukkan instrumen derivatif eksotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 04. Instrumen Pendapatan Tetap dan Pasar Modal. Kedudukan subbab ini pada cabang Matematika Keuangan ditopang oleh pakem nilai masa depan FV = PV(1+r)^n dan bunga tunggal B = M.t.i; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus laporan imbal hasil reksa dana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem cost-of-carry F0 = S0 e^rT, paritas put-call, dan Black-Scholes N(d1), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hasil perhitungan di 18E mendukung keputusan praktis pada bab-bab lanjutan.</p>
 
   </details>
 
