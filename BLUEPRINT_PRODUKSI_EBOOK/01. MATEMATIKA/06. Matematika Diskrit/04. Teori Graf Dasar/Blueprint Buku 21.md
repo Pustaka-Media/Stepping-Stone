@@ -57,7 +57,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sifat hitung dodekahedron: n = 20, m = 30, derajat seragam d(v) = 3; setiap jalur Hamilton memakai 19 sisi, dan setiap siklus Hamilton memakai 20 sisi (menyisakan 10 sisi tak terpakai).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika 12 simpul berada di luar-tengah-dalam membentuk tiga cincin, siklus Hamilton meninggalkan tepat 1 sisi tak terpakai pada sebagian besar simpul (derajat 3 dikurangi 2 = 1). Latihan: Berapa sisi graf dodekahedron yang TIDAK dilewati oleh sebuah siklus Hamilton? Kunci: m - n = 30 - 20 = 10 sisi.</p>
+  <p>Contoh: Pada proyeksi datar 20 simpul yang tersusun sebagai tiga cincin (5 luar, 10 tengah, 5 dalam), setiap siklus Hamilton melewati seluruh 20 simpul dan meninggalkan tepat 1 sisi tak terpakai pada masing-masing simpul (derajat 3 dikurangi 2 = 1), sehingga total 20/2 = 10 sisi tidak terpakai. Latihan: Berapa sisi graf dodekahedron yang TIDAK dilewati oleh sebuah siklus Hamilton? Kunci: m - n = 30 - 20 = 10 sisi.</p>
   <h4>Batas Cakupan</h4>
   <p>Sejarah dan struktur dasar saja; sifat planaritas dodekahedron (V - E + F = 2) menjadi milik Buku 22.</p>
   <h4>Keterkaitan</h4>
@@ -495,7 +495,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk semua u != v dengan {u, v} not in E(G): deg(u) + deg(v) &gt;= n =&gt; G Hamiltonian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Misalkan G memiliki n = 5 simpul dengan barisan derajat (4, 3, 3, 2, 2), yaitu K_5 dikurangi dua sisi terpisah {a,b} dan {c,d} (atau {a,b} dan {b,c} sehingga ada simpul derajat 2 dan satu lagi 2). Jika dua sisi yang dihapus terpisah {a,b} dan {c,d}, maka derajat adalah (4, 3, 3, 3, 3) dan deg(a)+deg(b) = 3+3 = 6 &gt;= 5 (lolos Ore). Latihan: Pada graf n = 6, simpul u berderajat 2 tidak bertetangga dengan simpul v. Berapa derajat minimal v agar pasangan ini lolos syarat Ore? Kunci: deg(v) &gt;= 6 - 2 = 4.</p>
+  <p>Contoh: Misalkan G diperoleh dari K_5 dengan menghapus dua sisi yang berbagi satu simpul, yakni {a,b} dan {b,c}, sehingga barisan derajatnya (4, 4, 3, 3, 2) dengan deg(b) = 2, deg(a) = deg(c) = 3, dan deg(d) = deg(e) = 4. Graf ini gagal Teorema Dirac karena delta(G) = 2 &lt; 2,5, namun seluruh pasangan tak bertetangganya adalah {a,b} (jumlah 3 + 2 = 5 &gt;= 5) dan {b,c} (jumlah 2 + 3 = 5 &gt;= 5), sehingga lolos Teorema Ore. Latihan: Pada graf n = 6, simpul u berderajat 2 tidak bertetangga dengan simpul v. Berapa derajat minimal v agar pasangan ini lolos syarat Ore? Kunci: deg(v) &gt;= 6 - 2 = 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya untuk graf sederhana tak berarah; tidak menjamin keunikan siklus Hamilton.</p>
   <h4>Keterkaitan</h4>
@@ -1599,7 +1599,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Graf Platonik adalah graf rangka dari lima bangun ruang beraturan cembung: tetrahedron, kubus, oktahedron, dodekahedron, dan ikosahedron.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Fakta ringkas: kelima graf Platonik semuanya Hamiltonian; hanya oktahedron dan ikosahedron (derajat genap 4) yang sekaligus Eulerian.</p>
+  <p>Fakta ringkas: kelima graf Platonik semuanya Hamiltonian; hanya oktahedron (4-reguler, derajat genap) yang sekaligus Eulerian, sedangkan tetrahedron, kubus, dodekahedron (3-reguler), dan ikosahedron (5-reguler) bukan Eulerian.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Oktahedron berderajat 4 (genap) sehingga memiliki sirkuit Euler sekaligus siklus Hamilton. Dodekahedron berderajat 3 (ganjil) sehingga hanya Hamiltonian. Latihan: Graf klasik mana dari lima contoh di atas yang TIDAK Hamiltonian? Kunci: Graf Petersen (10 simpul, 15 sisi, 3-reguler).</p>
   <h4>Batas Cakupan</h4>
