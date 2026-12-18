@@ -444,7 +444,7 @@
 <h4>Poin bahasan</h4><ul><li>Momen kopel melompat nilai M(x) di x = a tanpa mengubah geser V(x).</li><li>M_0 berlawanan jarum jam memberi lompatan turun atau naik sesuai konvensi.</li><li>Suku sudut: M_0<x - a>^1; suku lendutan: M_0<x - a>^2/2.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>M_0<x - a>^0.</p>
 <h4>Rumus &amp; prosedur</h4><p>Cek lompatan diagram momen di x = a untuk memastikan tanda suku tepat.</p>
-<h4>Contoh &amp; latihan</h4><p>Bila balok tumpuan sederhana mendapat momen positif M_0 di tengah, ia menyumbang M_0<x - L/2>^1 pada EI*theta. Latihan: nilai suku M_0<x - 2>^0 di x = 1 m dan x = 2,5 m.</p>
+<h4>Contoh &amp; latihan</h4><p>Bila balok tumpuan sederhana mendapat momen positif M_0 di tengah, ia menyumbang M_0<x - L/2>^1 pada EI*theta. Latihan: nilai suku M_0<x - 2>^0 di x = 1 m dan x = 2,5 m (kunci: 0 dan M_0).</p>
 <h4>Batas Cakupan</h4><p>Berlaku pada momen kopel ideal titik.</p>
 <h4>Keterkaitan</h4><p>Terhubung dengan Bab 18.</p>
 <p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 3-3.</p>
@@ -636,7 +636,7 @@
 <h4>Poin bahasan</h4><ul><li>Faktor bentuk geser alpha (6/5 untuk persegi, 10/9 untuk bulat solid).</li><li>Kontribusi geser signifikan bila L/h < 5.</li><li>U_total = U_lentur + U_geser.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>G = modulus geser (MPa); A = luas penampang (mm^2); alpha = faktor geser.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tambahkan suku integral [alpha * V * (dV/dP) / (G*A)] dx pada hasil lentur.</p>
-<h4>Contoh &amp; latihan</h4><p>Kantilever persegi beban ujung P memiliki delta_total = PL^3/(3EI) + 6PL/(5GA). Latihan: hitung rasio delta_geser/delta_lentur bila L = 4h dan E/G = 2,6 (kunci: ~0,195 atau 19,5%).</p>
+<h4>Contoh &amp; latihan</h4><p>Kantilever persegi beban ujung P memiliki delta_total = PL^3/(3EI) + 6PL/(5GA). Latihan: hitung rasio delta_geser/delta_lentur bila L = 4h dan E/G = 2,6 (kunci: ~0,049 atau 4,9%).</p>
 <h4>Batas Cakupan</h4><p>Diperdalam khusus pada Bab 17 (balok pendek gemuk).</p>
 <h4>Keterkaitan</h4><p>Jembatan konseptual menuju teori Timoshenko.</p>
 <p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 4-7; PMC11913945 (2025).</p>
@@ -792,7 +792,7 @@
 <h4>Poin bahasan</h4><ul><li>Sambungan baut tipis berotasi mendekati sendi.</li><li>Tumpuan jepit sejati butuh pelat pengaku dan baut berjarak lebar.</li><li>Bila ragu, pakai model sendi-rol sebagai batas aman.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Rasio y_sendi / y_jepit = 4 (beban titik) atau 5 (beban merata).</p>
 <h4>Rumus &amp; prosedur</h4><p>Verifikasi kekakuan detail sambungan sebelum memakai rumus fixed-ended.</p>
-<h4>Contoh &amp; latihan</h4><p>Balok beban merata yang dihitung jepit memberi 2 mm, namun di lapangan sambungannya melendut 10 mm karena ternyata bekerja seperti sendi. Latihan: berapa kali lipat lendutan berubah bila beban titik tengah?</p>
+<h4>Contoh &amp; latihan</h4><p>Balok beban merata yang dihitung jepit memberi 2 mm, namun di lapangan sambungannya melendut 10 mm karena ternyata bekerja seperti sendi. Latihan: berapa kali lipat lendutan berubah bila beban titik tengah? (kunci: 4x lebih besar dibanding jepit-jepit).</p>
 <h4>Batas Cakupan</h4><p>Berlaku pada balok baja struktural dan rangka mesin.</p>
 <h4>Keterkaitan</h4><p>Mencegah salah asumsi Bab 4 dan 6.</p>
 <p><strong>Sumber:</strong> OptimalBeam (2026); AISC Steel Construction Manual.</p>
@@ -816,7 +816,7 @@
 <h4>Poin bahasan</h4><ul><li>theta = 0 hanya pasti di titik simetri beban.</li><li>Di x = a tak simetris, pakai theta_kiri = theta_kanan.</li><li>Patah sudut tidak mungkin terjadi pada balok kontinu.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Syarat kontinuitas C^1 (y dan y' kontinu).</p>
 <h4>Rumus &amp; prosedur</h4><p>Cek kembali apakah titik tempat Anda menyetel y' = 0 memang titik simetri penuh.</p>
-<h4>Contoh &amp; latihan</h4><p>Balok beban tunggal di a = L/3 memiliki kemiringan tidak nol di bawah beban; menyetel y'(L/3)=0 menghasilkan jawaban keliru. Latihan: di mana kemiringan nol pada balok jepit-jepit simetris?</p>
+<h4>Contoh &amp; latihan</h4><p>Balok beban tunggal di a = L/3 memiliki kemiringan tidak nol di bawah beban; menyetel y'(L/3)=0 menghasilkan jawaban keliru. Latihan: di mana kemiringan nol pada balok jepit-jepit simetris? (kunci: di kedua ujung jepit dan tepat di tengah bentang x = L/2).</p>
 <h4>Batas Cakupan</h4><p>Pengecualian hanya pada engsel internal (hinge).</p>
 <h4>Keterkaitan</h4><p>Memperkuat Bab 5.</p>
 <p><strong>Sumber:</strong> Gere & Goodno (2018), Sec. 9.3.</p>
@@ -892,7 +892,7 @@
 <h4>Poin bahasan</h4><ul><li>Ambil theta_total di koordinat bantalan kiri dan kanan.</li><li>Bandingkan dengan batas katalog.</li><li>Ganti ke bantalan self-aligning jika theta tak dapat diturunkan lagi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>theta_kiri, theta_kanan <= theta_izin,katalog.</p>
 <h4>Rumus &amp; prosedur</h4><p>Catat nilai theta kedua bantalan dalam lembar verifikasi poros.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika theta = 0,002 rad tak bisa diperkecil lagi karena batas ruang, mengganti bantalan deep groove ke spherical roller bearing menjaga sistem tetap andal. Latihan: mana yang lebih kaku menahan sudut, bantalan rol silindris atau self-aligning ball?</p>
+<h4>Contoh &amp; latihan</h4><p>Jika theta = 0,002 rad tak bisa diperkecil lagi karena batas ruang, mengganti bantalan deep groove ke spherical roller bearing menjaga sistem tetap andal. Latihan: mana yang lebih kaku menahan sudut, bantalan rol silindris atau self-aligning ball? (kunci: bantalan rol silindris, batas ~0,0005 rad vs self-aligning).</p>
 <h4>Batas Cakupan</h4><p>Perhitungan umur L10 bantalan di rumpun Elemen Mesin.</p>
 <h4>Keterkaitan</h4><p>Menyempurnakan Bab 8.</p>
 <p><strong>Sumber:</strong> SKF Rolling Bearings General Catalogue.</p>
@@ -932,7 +932,7 @@
 <h4>Poin bahasan</h4><ul><li>q = 12 N/mm, L = 3000 mm.</li><li>EI = 16x10^12 N*mm^2.</li><li>Cek terhadap batas 3,00 mm.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>y_rel = 5*q*L^4 / (384*E*I).</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung y_rel dan tentukan margin kekakuan = y_izin / y_rel.</p>
-<h4>Contoh &amp; latihan</h4><p>y_rel = 0,79 mm <= 3,00 mm (LULUS dengan margin 3,79x). Latihan: hitung y_rel bila beban merata naik menjadi 20 N/mm (kunci: 1,32 mm, melampaui batas!).</p>
+<h4>Contoh &amp; latihan</h4><p>y_rel = 0,79 mm <= 3,00 mm (LULUS dengan margin 3,79x). Latihan: hitung y_rel bila beban merata naik menjadi 20 N/mm (kunci: 1,32 mm, masih aman di bawah batas L/1000 = 3,00 mm dengan margin 2,27x).</p>
 <h4>Batas Cakupan</h4><p>Berat sendiri balok dianggap sudah tercakup dalam q = 12 N/mm.</p>
 <h4>Keterkaitan</h4><p>Dibandingkan dengan defleksi poros di Subbab 15C.</p>
 <p><strong>Sumber:</strong> CalcTree (2026); AISC Design Guide 3.</p>
@@ -1301,7 +1301,7 @@
 <h4>Poin bahasan</h4><ul><li>Pada t_B/A, jarak diukur ke titik B.</li><li>Pada segitiga siku-siku, jarak ke sudut lancip 2L/3 dan ke siku-siku L/3.</li><li>Tandai posisi titik berat langsung di sketsa.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>x_bar diukur dari titik deviasi B.</p>
 <h4>Rumus &amp; prosedur</h4><p>Selalu tuliskan 'ukur dari titik ...' sebelum mengalikan luas dengan x_bar.</p>
-<h4>Contoh &amp; latihan</h4><p>Mengukur jarak 1/3 L alih-alih 2/3 L pada kantilever beban ujung menghasilkan PL^3/(6EI), meleset tepat setengahnya. Latihan: jarak pusat berat trapesium?</p>
+<h4>Contoh &amp; latihan</h4><p>Mengukur jarak 1/3 L alih-alih 2/3 L pada kantilever beban ujung menghasilkan PL^3/(6EI), meleset tepat setengahnya. Latihan: hitung jarak pusat berat trapesium tinggi a dan b lebar L dari sisi b (kunci: x_bar = L*(2a + b) / (3*(a + b))).</p>
 <h4>Batas Cakupan</h4><p>Berlaku pada seluruh aplikasi luas momen.</p>
 <h4>Keterkaitan</h4><p>Pengingat verifikasi sebelum Bab 21.</p>
 <p><strong>Sumber:</strong> Beer et al. (2020), Sec. 9.6.</p>
