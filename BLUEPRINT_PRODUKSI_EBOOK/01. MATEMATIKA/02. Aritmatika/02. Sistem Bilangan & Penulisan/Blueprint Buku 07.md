@@ -153,7 +153,7 @@ Kunci jawaban: 4 × 1.000 + 2 × 100 + 8 = 4.208 lembar.</p>
 </details>
 <details>
 <summary><h2>Bab 2: Puluh ribuan dan ratus ribuan</h2></summary>
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 5 subbabnya: Mengelompokkan angka ribuan; Membaca bilangan; Menulis bilangan; Mengenal nol di tengah; Membandingkan dua bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan puluh ribuan dan ratus ribuan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 5 subbabnya: Mengelompokkan angka ribuan; Membaca bilangan; Menulis bilangan sampai ratus ribuan; Mengenal nol di tengah; Membandingkan dua bilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan puluh ribuan dan ratus ribuan sebagai benang merah bahasannya.</p>
 <details>
 <summary><h3>A. Mengelompokkan angka ribuan</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -175,10 +175,9 @@ Kunci jawaban: 37 | 416.</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pemisahan bilangan puluh ribuan dan ratus ribuan ke kelompok ribuan dan satuan. Tidak membahas cara membaca nama bilangan; hal itu dibahas pada subbab berikutnya.</p>
 <h4>Keterkaitan</h4>
-<p>Sebagai pembuka bab, subbab ini menyiapkan pengertian dasar yang dipakai seterusnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Membaca bilangan".  Rujukan silang susunan: subbab ini berada pada Buku 07, Bab 2; kelanjutan pokoknya dibaca pada Bab 3 buku ini.</p>
-<p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
+<p>Keterampilan memisahkan tiga digit dari kanan menjadi fondasi langsung untuk membaca bilangan lima hingga enam angka pada subbab 2B dan diperluas ke kelompok jutaan pada Bab 3. <strong>Sumber:</strong> Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), <em>Prealgebra 2e</em> (OpenStax), §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan khas subbab ini adalah membaca 36.405 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: bacalah bilangan 36.405, pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 36.405 dibaca tiga puluh enam ribu empat ratus lima.</p>
+<p>Kesalahan khas pada subbab ini adalah mengelompokkan digit dari kiri, misalnya memisahkan 36.405 menjadi 364 | 05 atau 37.416 menjadi 374 | 16. Pengelompokan harus selalu dihitung tiga digit dari kanan sehingga menghasilkan 36 | 405 dan 37 | 416.</p>
 </details>
 <details>
 <summary><h3>B. Membaca bilangan</h3></summary>
@@ -186,27 +185,20 @@ Kunci jawaban: 37 | 416.</p>
 <h4>Tujuan</h4>
 <p>Setelah mempelajari subbab Membaca bilangan dalam bab Puluh ribuan dan ratus ribuan (Buku 07, Bab 2), pembaca mampu menyelesaikan soal “bacalah bilangan 68.516” hingga memperoleh enam puluh delapan ribu lima ratus enam belas, dengan langkah yang sesuai pokok subbab ini.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Gagasan utama bab Puluh ribuan dan ratus ribuan ditinjau khusus lewat membaca bilangan</li>
-<li>Keterampilan menyelesaikan soal "bacalah bilangan 68.516" sampai memperoleh kunci enam puluh delapan ribu lima ratus enam belas</li>
-<li>Kebiasaan memeriksa jawaban pada pokok membaca bilangan dengan pengerjaan balik sebelum dinyatakan selesai</li>
-</ul>
+<ul><li>Menentukan batas kelompok ribuan dan satuan pada bilangan lima dan enam angka sebelum membacanya.</li><li>Menyebutkan nilai kelompok kiri diikuti kata “ribu”, lalu membaca kelompok tiga digit kanan secara utuh (misalnya 67.508 dibaca “enam puluh tujuh ribu lima ratus delapan”).</li><li>Membedakan pembacaan bilangan enam digit yang tidak memiliki nol di tengah dari kasus nol berderet yang dibahas pada subbab 2D.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sesudah ribuan, nilai tempat berlanjut ke puluh ribuan dan ratus ribuan; kelompok ribuan membantu membaca bilangan lima dan enam angka dengan memisahkan tiga angka dari kanan. Untuk subbab membaca bilangan, gambaran pemakaiannya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 67.505 dibaca enam puluh tujuh ribu lima ratus lima.</p>
+<p>Membaca bilangan lima dan enam angka dilakukan dengan memisahkan tiga digit dari kanan menjadi kelompok ribuan dan kelompok satuan, lalu menyebutkan nilai kelompok kiri diikuti kata “ribu” dan nilai kelompok kanan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Bagi bilangan menjadi kelompok ribuan di sebelah kiri dan kelompok tiga angka di sebelah kanan.
 2. Baca kelompok kiri sebagai banyaknya ribuan.
 3. Baca kelompok kanan sebagai ratusan, puluhan, dan satuan; jangan menyebut posisi yang bernilai nol.
 4. Gabungkan kedua bacaan dan periksa dengan menguraikan bilangan menurut nilai tempat.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh dan penyelesaian: Bacalah bilangan 67.508. Kelompok kiri, 67, dibaca enam puluh tujuh ribu; kelompok kanan, 508, dibaca lima ratus delapan. Jadi, 67.508 dibaca enam puluh tujuh ribu lima ratus delapan. Pemeriksaan: 67.000 + 500 + 8 = 67.508.
-Latihan: Bacalah bilangan 68.516.
-Kunci jawaban: Enam puluh delapan ribu lima ratus enam belas.</p>
+<p><strong>Contoh dan penyelesaian:</strong> Bacalah bilangan 67.518. Kelompok kiri 67 dibaca “enam puluh tujuh ribu” dan kelompok kanan 518 dibaca “lima ratus delapan belas”. Jadi, 67.518 dibaca “enam puluh tujuh ribu lima ratus delapan belas”.</p><p><strong>Latihan:</strong> Bacalah 432.619. <strong>Kunci jawaban:</strong> “empat ratus tiga puluh dua ribu enam ratus sembilan belas”.</p>
 <h4>Batas Cakupan</h4>
-<p>Yang dibahas tuntas di sini sebatas membaca bilangan; kelanjutannya pada "Menulis bilangan" dibiarkan untuk subbab sesudahnya.</p>
+<p>Cakupan dibatasi pada membaca bilangan lima dan enam angka (10.000 hingga 999.999) tanpa nol berderet yang kompleks. Penulisan angka dari kata-kata dan perbandingan dua bilangan dibahas pada subbab lain di Bab 2.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menyambung "Mengelompokkan angka ribuan" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menulis bilangan".  Rujukan silang susunan: subbab ini berada pada Buku 07, Bab 2; kelanjutan pokoknya dibaca pada Bab 3 buku ini.</p>
-<p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
+<p>Kemampuan membaca bilangan puluh ribuan dan ratus ribuan mendukung penulisan kembali dalam bentuk angka (subbab 2C) serta pembacaan bilangan dengan nol di tengah (subbab 2D). <strong>Sumber:</strong> Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), <em>Prealgebra 2e</em> (OpenStax), §1.1.</p>
 </details>
 <details>
 <summary><h3>C. Menulis bilangan sampai ratus ribuan</h3></summary>
@@ -238,13 +230,9 @@ Kunci jawaban: 70.902</p>
 <h4>Tujuan</h4>
 <p>Subbab Mengenal nol di tengah pada bab Puluh ribuan dan ratus ribuan melatih pembaca menyelesaikan “bacalah bilangan 50.616” sampai kunci lima puluh ribu enam ratus enam belas diperoleh lewat langkah subbab ini sendiri.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Inti bab Puluh ribuan dan ratus ribuan yang menjadi perhatian di sini ialah mengenal nol di tengah</li>
-<li>Keterampilan menyelesaikan soal "bacalah bilangan 50.616" sampai memperoleh kunci lima puluh ribu enam ratus enam belas</li>
-<li>Kebiasaan memeriksa jawaban pada pokok mengenal nol di tengah dengan menimbang kewajaran hasilnya terhadap soal</li>
-</ul>
+<ul><li>Mengidentifikasi posisi digit 0 di tempat ratusan, puluhan, atau satuan pada bilangan lima hingga enam angka (seperti 49.605 atau 40.308).</li><li>Memahami fungsi angka 0 sebagai penahan nilai tempat agar digit lain tidak bergeser saat bilangan dibaca.</li><li>Mencegah kekeliruan membaca angka nol di tengah dengan menyusun ulang bentuk panjangnya (40.000 + 9.000 + 600 + 5).</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Sesudah ribuan, nilai tempat berlanjut ke puluh ribuan dan ratus ribuan; kelompok ribuan membantu membaca bilangan lima dan enam angka dengan memisahkan tiga angka dari kanan. Dalam subbab mengenal nol di tengah pengertian tersebut dipakai seperti ini: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 49.605 dibaca empat puluh sembilan ribu enam ratus lima.</p>
+<p>Nol di tengah adalah angka 0 yang mengisi tempat ratusan, puluhan, atau satuan di antara digit bukan nol. Angka ini tidak diucapkan sebagai “nol”, tetapi menjaga agar digit di sebelah kirinya tetap menempati nilai tempat yang benar.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Pisahkan bilangan menjadi kelompok ribuan dan kelompok tiga angka di sebelah kanan.
 2. Tentukan posisi angka 0 dan nilai tempat yang kosong; jangan menghapus posisi tersebut.
@@ -255,10 +243,9 @@ Kunci jawaban: 70.902</p>
 Latihan: Bacalah bilangan 50.616.
 Kunci jawaban: Lima puluh ribu enam ratus enam belas.</p>
 <h4>Batas Cakupan</h4>
-<p>Wilayah subbab ini hanya nol di tengah. Materi "Membandingkan dua bilangan" sengaja ditunda ke subbab berikutnya.</p>
+<p>Cakupan difokuskan khusus pada bilangan lima dan enam angka yang memiliki satu atau lebih angka 0 di posisi tengah (ratusan, puluhan, atau satuan). Bilangan jutaan ke atas dengan kelompok nol penuh (“000”) dibahas pada Bab 3D.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menyambung "Menulis bilangan" yang sudah dikuasai pembaca. Penguasaan di sini memperlancar jalan menuju "Membandingkan dua bilangan".  Rujukan silang susunan: subbab ini berada pada Buku 07, Bab 2; kelanjutan pokoknya dibaca pada Bab 3 buku ini.</p>
-<p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
+<p>Pemahaman fungsi nol sebagai penahan tempat pada bilangan lima hingga enam angka menjadi bekal untuk menangani kelompok nol berderet (“000”) pada bilangan jutaan di Bab 3D dan menulis bilangan dari ucapan di Bab 5C. <strong>Sumber:</strong> Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), <em>Prealgebra 2e</em> (OpenStax), §1.1.</p>
 </details>
 <details>
 <summary><h3>E. Membandingkan dua bilangan</h3></summary>
@@ -315,8 +302,7 @@ Kunci jawaban: 4 | 208 | 036; kelompok juta, ribu, dan satuan.</p>
 <h4>Batas Cakupan</h4>
 <p>Mencakup pengelompokan digit dalam bilangan sampai jutaan dan penamaan kelompoknya. Tidak membahas pembacaan nama bilangan; hal itu dibahas pada subbab berikutnya.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini membuka rangkaian pembahasan babnya. Hasilnya menjadi modal untuk masuk ke "Membaca bilangan juta".  Rujukan silang susunan: subbab ini berada pada Buku 07, Bab 3; kelanjutan pokoknya dibaca pada Bab 4 buku ini.</p>
-<p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
+<p>Pengelompokan tiga digit pada bilangan jutaan memperluas aturan Bab 2A dan menjadi langkah awal sebelum membaca bilangan panjang multi-kelompok pada Bab 4. <strong>Sumber:</strong> Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), <em>Prealgebra 2e</em> (OpenStax), §1.1.</p>
 </details>
 <details>
 <summary><h3>B. Membaca bilangan juta</h3></summary>
@@ -324,11 +310,7 @@ Kunci jawaban: 4 | 208 | 036; kelompok juta, ribu, dan satuan.</p>
 <h4>Tujuan</h4>
 <p>Bekal dari subbab Membaca bilangan juta dalam bab Jutaan dan miliaran ialah kemampuan menyelesaikan soal “bacalah bilangan 5.271.250” hingga kunci lima juta dua ratus tujuh puluh satu ribu dua ratus lima puluh, dikerjakan runtut sesuai pokoknya.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Bahasan bab Jutaan dan miliaran dipersempit pada pokok membaca bilangan juta</li>
-<li>Keterampilan menyelesaikan soal "bacalah bilangan 5.271.250" sampai memperoleh kunci lima juta dua ratus tujuh puluh satu ribu dua ratus lima puluh</li>
-<li>Kebiasaan memeriksa jawaban pada pokok membaca bilangan juta dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
-</ul>
+<ul><li>Menyebutkan nama kelompok ketiga dari kanan sebagai “juta” dan kelompok kedua sebagai “ribu” pada bilangan tujuh hingga sembilan digit.</li><li>Menggabungkan pembacaan setiap kelompok tiga digit secara berurutan dari kiri ke kanan tanpa mengulang kata satuan kelompok.</li><li>Memastikan kelompok kanan yang kurang dari tiga digit tetap dibaca sesuai nilai tempatnya.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Bilangan besar dikelompokkan tiga angka dari kanan: kelompok satuan, ribu, juta, lalu miliar; nama kelompok disebut sekali setiap kelompok dibaca seperti bilangan tiga angka. Pada subbab membaca bilangan juta, ilustrasinya ialah: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 5.160.250 dibaca lima juta seratus enam puluh ribu dua ratus lima puluh.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -342,10 +324,9 @@ Kunci jawaban: 4 | 208 | 036; kelompok juta, ribu, dan satuan.</p>
 Latihan: Bacalah 5.271.250.
 Kunci jawaban: lima juta dua ratus tujuh puluh satu ribu dua ratus lima puluh.</p>
 <h4>Batas Cakupan</h4>
-<p>Yang dibahas tuntas di sini sebatas membaca bilangan juta; kelanjutannya pada "Menulis bilangan miliar" dibiarkan untuk subbab sesudahnya.</p>
+<p>Pembahasan dibatasi pada bilangan tujuh hingga sembilan angka (jutaan hingga ratus jutaan) dengan kelompok ribuan dan satuan terisi. Bilangan dengan kelompok bernilai nol penuh dan skala miliar dibahas pada subbab 3C dan 3D.</p>
 <h4>Keterkaitan</h4>
-<p>Sesudah "Mengelompokkan tiga angka", pembahasan bergerak selangkah lebih jauh. Sesudah ini pembaca akan memakai bekal tersebut pada "Menulis bilangan miliar".  Rujukan silang susunan: subbab ini berada pada Buku 07, Bab 3; kelanjutan pokoknya dibaca pada Bab 4 buku ini.</p>
-<p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
+<p>Pembacaan bilangan juta melengkapi kosakata skala yang dirangkum kembali bersama kata ribu dan miliar pada Bab 4B. <strong>Sumber:</strong> Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), <em>Prealgebra 2e</em> (OpenStax), §1.1.</p>
 </details>
 <details>
 <summary><h3>C. Menulis bilangan miliar</h3></summary>
@@ -393,7 +374,7 @@ Kunci jawaban: lima juta dua ratus tujuh puluh satu ribu dua ratus lima puluh.</
 <p>Menggunakan pengelompokan tiga digit pada bilangan besar dan membantu membaca bilangan yang memiliki kelompok kosong.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan khas subbab ini adalah membaca 3.370.250 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: bacalah bilangan 3.370.250, pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 3.370.250 dibaca tiga juta tiga ratus tujuh puluh ribu dua ratus lima puluh.</p>
+<p>Kesalahan umum pada subbab ini adalah mengabaikan atau tetap menyebutkan kelompok bernilai nol saat membaca 3.000.005, atau keliru menggeser nilai tempat 020 pada 7.020.006. Pastikan tiap kelompok tiga digit dipisahkan terlebih dahulu: 3 | 000 | 005 dibaca “tiga juta lima” dan 7 | 020 | 006 dibaca “tujuh juta dua puluh ribu enam”.</p>
 </details>
 <details>
 <summary><h3>E. Mengenal contoh jumlah penduduk</h3></summary>
@@ -442,7 +423,7 @@ Kunci jawaban: Kelompoknya 6 | 208 | 040. Bilangan itu dibaca enam juta dua ratu
 <p>Menggunakan keterampilan mengelompokkan dan membaca bilangan; keterampilan ini juga diperlukan saat memeriksa ketepatan pembacaan bilangan.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Pembaca kerap tergelincir pada subbab ini karena membaca 9.580.250 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Contoh subbab ini menunjukkan cara yang benar: Dimas di bengkel ayah menjumpai keadaan yang berkaitan dengan subbab ini: bacalah bilangan 9.580.250, pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 9.580.250 dibaca sembilan juta lima ratus delapan puluh ribu dua ratus lima puluh. Fokus subbab Menerapkan Kelompok tiga angka pada soal sehari-hari (Bab 3F, bab “Jutaan dan miliaran”) adalah menguji latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” dengan kunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada penentuan tandanya lewat latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh. Dalam rangkaian bab Jutaan dan miliaran, subbab ini menyambung “Mengenal contoh jumlah penduduk” dan mendahului “Memeriksa hasil pekerjaan tentang Kelompok tiga angka”, sehingga latihan “Putri di rumah nenek menjumpai keadaan serupa: bacalah bilangan 9.691.250” berkunci sembilan juta enam ratus sembilan puluh satu ribu dua ratus lima puluh menjadi penanda khasnya.</p>
+<p>Pembaca kerap membaca 2.034.015 atau 6.208.040 tanpa mengelompokkan tiga digit dari kanan sehingga angka nol di posisi ratusan ribu atau ratusan terlewat. Pisahkan lebih dulu menjadi 2 | 034 | 015 dan 6 | 208 | 040 sebelum menyebutkan nama tiap kelompok.</p>
 </details>
 <details>
 <summary><h3>G. Memeriksa hasil pekerjaan tentang Kelompok tiga angka</h3></summary>
@@ -472,18 +453,14 @@ Kunci jawaban: Pengelompokan yang benar adalah 8 | 305 | 070; kelompok ribuan ha
 </details>
 <details>
 <summary><h2>Bab 4: Membaca bilangan berpanjang banyak</h2></summary>
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 5 subbabnya: Memecah menjadi kelompok; Mengenal kata ribu, juta, miliar; Mengenal latihan membaca; Mengenal kesalahan lazim; Memeriksa hasil memecah menjadi kelompok. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca bilangan berpanjang banyak sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 5 subbabnya: Memecah menjadi kelompok; Mengenal kata ribu, juta, miliar; Membaca bilangan panjang dengan kelompok tiga angka; Mendeteksi dan memperbaiki kesalahan membaca bilangan; Memeriksa hasil memecah menjadi kelompok. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca bilangan berpanjang banyak sebagai benang merah bahasannya.</p>
 <details>
 <summary><h3>A. Memecah menjadi kelompok</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Pembaca dapat memecah bilangan 9.002.118.075 menjadi kelompok 9 | 002 | 118 | 075 dan menyebutkan nama kelompoknya dari kanan ke kiri.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Bahasan bab Membaca bilangan berpanjang banyak dipersempit pada pokok memecah menjadi kelompok</li>
-<li>Keterampilan menyelesaikan soal "bacalah bilangan 9.002.118.075" sampai memperoleh kunci sembilan miliar dua juta seratus delapan belas ribu tujuh puluh lima</li>
-<li>Kebiasaan memeriksa jawaban pada pokok memecah menjadi kelompok dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
-</ul>
+<ul><li>Membagi bilangan berpanjang tujuh hingga dua belas digit menjadi kelompok tiga angka dari kanan dengan tanda titik atau spasi tipis.</li><li>Memberi label nilai setiap kelompok (satuan, ribu, juta, miliar) di atas potongan angka sebelum mulai membaca.</li><li>Memastikan kelompok paling kiri boleh berisi satu, dua, atau tiga digit, sedangkan kelompok lainnya wajib tiga digit.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Kelompok bilangan dipisahkan dari kanan ke kiri dalam bagian yang masing-masing terdiri atas tiga digit. Nama kelompok dari kanan berturut-turut adalah satuan, ribu, juta, dan miliar. Kelompok di sebelah kiri dapat berisi satu, dua, atau tiga digit.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -498,8 +475,7 @@ Kunci jawaban: 7 | 015 | 204 | 006; satuan 006, ribu 204, juta 015, dan miliar 7
 <h4>Batas Cakupan</h4>
 <p>Mencakup pemecahan bilangan sampai miliar menjadi kelompok tiga digit dan penamaan kelompok. Tidak membahas cara membaca seluruh bilangan dalam kata-kata.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini membuka rangkaian pembahasan babnya. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengenal kata ribu, juta, miliar".  Rujukan silang susunan: subbab ini berada pada Buku 07, Bab 4; kelanjutan pokoknya dibaca pada Bab 5 buku ini.</p>
-<p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
+<p>Teknik memecah bilangan panjang ke dalam kelompok tiga angka mendukung pembacaan laporan dan tabel pada Bab 12 serta pemeriksaan nomor resmi pada Bab 13. <strong>Sumber:</strong> Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), <em>Prealgebra 2e</em> (OpenStax), §1.1.</p>
 </details>
 <details>
 <summary><h3>B. Mengenal kata ribu, juta, miliar</h3></summary>
@@ -507,11 +483,7 @@ Kunci jawaban: 7 | 015 | 204 | 006; satuan 006, ribu 204, juta 015, dan miliar 7
 <h4>Tujuan</h4>
 <p>Subbab Mengenal kata ribu, juta, miliar pada bab Membaca bilangan berpanjang banyak melatih pembaca menyelesaikan “bacalah bilangan 4.003.118.075” sampai kunci empat miliar tiga juta seratus delapan belas ribu tujuh puluh lima diperoleh lewat langkah subbab ini sendiri.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Inti bab Membaca bilangan berpanjang banyak yang menjadi perhatian di sini ialah mengenal kata ribu, juta, miliar</li>
-<li>Keterampilan menyelesaikan soal "bacalah bilangan 4.003.118.075" sampai memperoleh kunci empat miliar tiga juta seratus delapan belas ribu tujuh puluh lima</li>
-<li>Kebiasaan memeriksa jawaban pada pokok mengenal kata ribu, juta, miliar dengan menimbang kewajaran hasilnya terhadap soal</li>
-</ul>
+<ul><li>Mengaitkan setiap posisi kelompok tiga digit dari kanan ke kata skala “ribu” ($10^3$), “juta” ($10^6$), dan “miliar” ($10^9$).</li><li>Menghindari tertukarnya urutan skala juta dan miliar saat berhadapan dengan bilangan 10 hingga 12 digit.</li><li>Membaca tiap blok ratusan secara mandiri lalu menambahkan kata skala yang tepat kecuali untuk kelompok satuan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Membaca bilangan berpanjang banyak dikerjakan dengan memecahnya menjadi kelompok tiga angka dari kanan, membaca tiap kelompok, lalu menyebut nama kelompoknya (ribu, juta, miliar). Dalam subbab mengenal kata ribu, juta, miliar pengertian tersebut dipakai seperti ini: pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.003.007.075 dibaca empat miliar tiga juta tujuh ribu tujuh puluh lima.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -525,10 +497,9 @@ Kunci jawaban: 7 | 015 | 204 | 006; satuan 006, ribu 204, juta 015, dan miliar 7
 Latihan: Bacalah 4.003.118.075.
 Kunci jawaban: empat miliar tiga juta seratus delapan belas ribu tujuh puluh lima.</p>
 <h4>Batas Cakupan</h4>
-<p>Wilayah subbab ini hanya kata ribu, juta, miliar. Materi "Mengenal latihan membaca" sengaja ditunda ke subbab berikutnya.</p>
+<p>Cakupan terbatas pada pengenalan dan urutan skala baku Indonesia (ribu, juta, miliar) hingga 12 digit. Penggunaan istilah skala panjang atau notasi eksponen ilmiah ($10^n$) dibahas pada Bab 11.</p>
 <h4>Keterkaitan</h4>
-<p>Bekal dari "Memecah menjadi kelompok" dipakai lagi dan dikembangkan di sini. Sesudah ini pembaca akan memakai bekal tersebut pada "Mengenal latihan membaca".  Rujukan silang susunan: subbab ini berada pada Buku 07, Bab 4; kelanjutan pokoknya dibaca pada Bab 5 buku ini.</p>
-<p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
+<p>Penguasaan urutan kata ribu, juta, dan miliar menjadi prasyarat langsung untuk menandai kelompok saat menulis bilangan dari ucapan pada Bab 5B. <strong>Sumber:</strong> Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), <em>Prealgebra 2e</em> (OpenStax), §1.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Kekeliruan yang kerap muncul pada subbab ini ialah membaca 4.003.007.075 angka demi angka tanpa mengelompokkan tiga angka dari kanan. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bacalah bilangan 4.003.007.075, pecah menjadi kelompok tiga angka dari kanan, lalu baca tiap kelompok beserta nama kelompoknya: 4.003.007.075 dibaca empat miliar tiga juta tujuh ribu tujuh puluh lima.</p>
 </details>
@@ -608,31 +579,25 @@ Kunci jawaban: Kelompok 300 berada pada posisi ribuan, sedangkan kelompok satuan
 </details>
 <details>
 <summary><h2>Bab 5: Menulis bilangan dari ucapan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 6 subbabnya: Mendengar lalu menulis; Menandai kelompok; Menempatkan nol; Memeriksa hasil mendengar lalu menulis; Mengenal latihan bertingkat; Menerapkan Mendengar lalu menulis pada soal sehari-hari. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis bilangan dari ucapan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 6 subbabnya: Mendengar lalu menulis; Menandai kelompok; Menempatkan nol; Memeriksa hasil mendengar lalu menulis; Menulis bilangan dari ucapan dengan kelompok ribuan; Menerapkan Mendengar lalu menulis pada soal sehari-hari. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menulis bilangan dari ucapan sebagai benang merah bahasannya.</p>
 <details>
 <summary><h3>A. Mendengar lalu menulis</h3></summary>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
 <p>Subbab Mendengar lalu menulis pada bab Menulis bilangan dari ucapan melatih pembaca menyelesaikan “tuliskan bilangan dari ucapan 'sembilan ratus delapan ribu empat ratus'” sampai kunci 908.400 diperoleh lewat langkah subbab ini sendiri.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Inti bab Menulis bilangan dari ucapan yang menjadi perhatian di sini ialah mendengar lalu menulis</li>
-<li>Keterampilan menyelesaikan soal "tuliskan bilangan dari ucapan 'sembilan ratus delapan ribu empat ratus'" sampai memperoleh kunci 908.400</li>
-<li>Kebiasaan memeriksa jawaban pada pokok mendengar lalu menulis dengan menimbang kewajaran hasilnya terhadap soal</li>
-</ul>
+<ul><li>Mengubah ucapan bilangan ratusan ribu yang utuh menjadi pasangan angka kelompok ribuan dan kelompok satuan tanpa pola nol berderet yang rumit.</li><li>Memisahkan ucapan tepat pada kata kunci “ribu” untuk membedakan bagian kiri dan kanan.</li><li>Memeriksa kesesuaian jumlah digit akhir dengan nilai tempat yang diucapkan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Menulis bilangan dari ucapan dikerjakan dengan menandai kelompok yang disebut (juta, ribu), menulis angka tiap kelompok tiga digit, dan menempatkan nol pada kelompok atau posisi yang tidak disebut. Dalam subbab mendengar lalu menulis pengertian tersebut dipakai seperti ini: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: delapan ratus empat ribu delapan puluh ditulis 804.080.</p>
+<p>Mendengar lalu menulis adalah mengubah ucapan lisan bilangan ratusan ribu secara langsung menjadi lambang angka dengan memisahkan bagian yang disebut sebelum kata “ribu” sebagai kelompok kiri dan bagian sesudahnya sebagai kelompok kanan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Tandai bagian ucapan yang menyatakan ribuan dan bagian yang menyatakan satuan.
 2. Ubah setiap bagian menjadi angka; kelompok ribuan ditulis tanpa menghilangkan nilai tempatnya.
 3. Tulis kelompok satuan dengan tiga digit. Tambahkan nol di depan jika diperlukan agar kelompok itu berisi tiga digit.
 4. Gabungkan kelompok dengan titik sebagai pemisah ribuan, lalu baca kembali untuk memeriksa kecocokannya dengan ucapan.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh dan penyelesaian: Tuliskan bilangan dari ucapan “enam ratus dua ribu tiga puluh”. Kelompok ribuan adalah 602 dan kelompok satuan adalah 030. Jadi, bilangannya 602.030. Pembacaan kembali “enam ratus dua ribu tiga puluh” sesuai dengan ucapan.
-Latihan: Tuliskan bilangan dari ucapan “sembilan ratus delapan ribu empat ratus”.
-Kunci jawaban: 908.400.</p>
+<p><strong>Contoh dan penyelesaian:</strong> Tuliskan bilangan dari ucapan “dua ratus empat puluh enam ribu lima ratus tiga belas”. Bagian sebelum kata “ribu” adalah 246 dan bagian sesudahnya 513. Hasilnya 246.513.</p><p><strong>Latihan:</strong> Tuliskan bilangan dari ucapan “lima ratus tiga puluh dua ribu seratus delapan puluh empat”. <strong>Kunci jawaban:</strong> 532.184.</p>
 <h4>Batas Cakupan</h4>
-<p>Yang dibahas tuntas di sini sebatas mendengar lalu menulis; kelanjutannya pada "Menandai kelompok" dibiarkan untuk subbab sesudahnya.</p>
+<p>Cakupan terbatas pada konversi ucapan lisan menjadi angka dasar pada rentang ribuan hingga ratusan ribu dengan paling banyak satu nol penahan tempat. Penulisan bilangan multi-kelompok juta/miliar dengan kelompok kosong penuh dibahas pada subbab 5B dan 5C.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar bagi pembahasan Menandai kelompok.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
@@ -643,24 +608,18 @@ Kunci jawaban: 908.400.</p>
 <h4>Tujuan</h4>
 <p>Pada akhir subbab Menandai kelompok (Buku 07, Bab 5, bab Menulis bilangan dari ucapan), pembaca dapat menuntaskan soal “tuliskan bilangan dari ucapan 'empat ratus sembilan ribu lima ratus'” dan memperoleh 409.500 tanpa menyalin contoh.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Pengertian pokok bab Menulis bilangan dari ucapan difokuskan pada menandai kelompok</li>
-<li>Keterampilan menyelesaikan soal "tuliskan bilangan dari ucapan 'empat ratus sembilan ribu lima ratus'" sampai memperoleh kunci 409.500</li>
-<li>Kebiasaan memeriksa jawaban pada pokok menandai kelompok dengan mengulang langkah tandanya dari awal</li>
-</ul>
+<ul><li>Mendeteksi dan menandai seluruh kata kunci skala (“miliar”, “juta”, “ribu”) pada kalimat ucapan bilangan multi-kelompok.</li><li>Menyiapkan kotak tiga digit kosong di sebelah kanan setiap kata skala yang terdeteksi.</li><li>Memetakan angka yang disebut di depan tiap kata skala ke dalam kotak kelompoknya masing-masing.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Menulis bilangan dari ucapan dikerjakan dengan menandai kelompok yang disebut (juta, ribu), menulis angka tiap kelompok tiga digit, dan menempatkan nol pada kelompok atau posisi yang tidak disebut. Subbab menandai kelompok memperlihatkan pengertian itu lewat pengerjaan berikut: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tiga ratus lima ribu sembilan puluh ditulis 305.090.</p>
+<p>Menandai kelompok adalah memetakan setiap kata kunci skala (“miliar”, “juta”, “ribu”) dari ucapan bilangan multi-kelompok ke dalam urutan blok tiga digit yang berurutan dari kiri ke kanan sebelum angka lengkap disusun.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Tandai kata ribu untuk menentukan batas dua kelompok: kelompok ribuan dan kelompok satuan.
 2. Ubah bagian sebelum kata ribu menjadi kelompok ribuan.
 3. Ubah bagian setelah kata ribu menjadi kelompok satuan tiga digit; gunakan nol di depan bila kelompok itu kurang dari seratus.
 4. Tulis kedua kelompok berdampingan dengan titik pemisah ribuan, lalu baca kembali untuk memeriksa hasilnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh dan penyelesaian: Tuliskan bilangan dari ucapan “tiga ratus lima ribu sembilan puluh”. Bagian ribuan bernilai 305, sedangkan sembilan puluh ditulis 090 sebagai kelompok satuan. Hasilnya 305.090.
-Latihan: Tuliskan bilangan dari ucapan “empat ratus sembilan ribu lima ratus”.
-Kunci jawaban: 409.500.</p>
+<p><strong>Contoh dan penyelesaian:</strong> Tandai kelompok pada ucapan “tujuh miliar dua ratus empat belas juta tiga puluh ribu delapan ratus”. Kata kunci skalanya menghasilkan blok: miliar = 7 | juta = 214 | ribu = 030 | satuan = 800. Susunan angkanya 7.214.030.800.</p><p><strong>Latihan:</strong> Tandai kelompok dan tulis ucapan “dua miliar sembilan juta lima ratus ribu seratus”. <strong>Kunci jawaban:</strong> 2 | 009 | 500 | 100 atau 2.009.500.100.</p>
 <h4>Batas Cakupan</h4>
-<p>Yang dibahas tuntas di sini sebatas menandai kelompok; kelanjutannya pada "Menempatkan nol" dibiarkan untuk subbab sesudahnya.</p>
+<p>Cakupan difokuskan pada pemetaan dan penandaan batas kata kunci skala (“miliar”, “juta”, “ribu”) pada kalimat lisan. Teknik mengisi angka 0 atau 000 ke kelompok kosong dibahas tuntas pada subbab 5C.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melanjutkan Mendengar lalu menulis dan menyiapkan pembaca untuk Menempatkan nol.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
@@ -671,24 +630,18 @@ Kunci jawaban: 409.500.</p>
 <h4>Tujuan</h4>
 <p>Setelah mempelajari subbab Menempatkan nol dalam bab Menulis bilangan dari ucapan (Buku 07, Bab 5), pembaca mampu menyelesaikan soal “tuliskan bilangan dari ucapan 'tujuh ratus sembilan ribu enam ratus'” hingga memperoleh 709.600, dengan langkah yang sesuai pokok subbab ini.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Gagasan utama bab Menulis bilangan dari ucapan ditinjau khusus lewat menempatkan nol</li>
-<li>Keterampilan menyelesaikan soal "tuliskan bilangan dari ucapan 'tujuh ratus sembilan ribu enam ratus'" sampai memperoleh kunci 709.600</li>
-<li>Kebiasaan memeriksa jawaban pada pokok menempatkan nol dengan pengerjaan balik sebelum dinyatakan selesai</li>
-</ul>
+<ul><li>Menuliskan 0 sebagai penahan posisi kosong di dalam suatu kelompok tiga digit (misalnya “empat puluh lima” ditulis 045).</li><li>Menuliskan 000 untuk satu kelompok tiga digit yang tidak disebut sama sekali dalam ucapan (misalnya “empat juta lima puluh” ditulis 4.000.050).</li><li>Memverifikasi bahwa setiap kelompok di sebelah kanan kelompok paling kiri memiliki tepat tiga digit.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Menulis bilangan dari ucapan dikerjakan dengan menandai kelompok yang disebut (juta, ribu), menulis angka tiap kelompok tiga digit, dan menempatkan nol pada kelompok atau posisi yang tidak disebut. Untuk subbab menempatkan nol, gambaran pemakaiannya ialah: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: enam ratus enam ribu sembilan puluh ditulis 606.090.</p>
+<p>Menempatkan nol adalah aturan mengisi digit kosong dengan angka 0 pada posisi tunggal (seperti puluhan atau ratusan) atau dengan blok 000 pada satu kelompok tiga digit yang tidak disebutkan dalam ucapan.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Pisahkan ucapan pada kata ribu menjadi kelompok ribuan dan kelompok satuan.
 2. Tulis nilai kelompok ribuan sesuai ucapan.
 3. Tulis kelompok satuan dalam tiga posisi; isikan nol pada posisi yang tidak disebut, tanpa mengubah nilai angka yang disebut.
 4. Gabungkan kelompok dengan titik pemisah ribuan dan baca kembali untuk memeriksa letak setiap nol.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh dan penyelesaian: Tuliskan bilangan dari ucapan “enam ratus enam ribu sembilan puluh”. Kelompok ribuan adalah 606. Sembilan puluh menempati kelompok satuan sebagai 090, sehingga hasilnya 606.090.
-Latihan: Tuliskan bilangan dari ucapan “tujuh ratus sembilan ribu enam ratus”.
-Kunci jawaban: 709.600.</p>
+<p><strong>Contoh dan penyelesaian:</strong> Tuliskan ucapan “empat juta lima puluh”. Kelompok juta adalah 4, kelompok ribu kosong sehingga ditulis 000, dan kelompok satuan lima puluh ditulis 050. Hasilnya 4.000.050.</p><p><strong>Latihan:</strong> Tuliskan ucapan “sembilan juta dua belas”. <strong>Kunci jawaban:</strong> 9.000.012.</p>
 <h4>Batas Cakupan</h4>
-<p>Wilayah subbab ini hanya menempatkan nol. Materi "Memeriksa hasil mendengar lalu menulis" sengaja ditunda ke subbab berikutnya.</p>
+<p>Cakupan terbatas pada penyisipan digit 0 dan blok 000 sebagai penahan nilai tempat kosong pada bilangan hingga miliaran. Verifikasi dan koreksi tulisan siswa yang sudah jadi dibahas pada subbab 5D.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melanjutkan Menandai kelompok dan menyiapkan pembaca untuk Memeriksa hasil mendengar lalu menulis.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
@@ -701,24 +654,18 @@ Kunci jawaban: 709.600.</p>
 <h4>Tujuan</h4>
 <p>Bekal dari subbab Memeriksa hasil mendengar lalu menulis dalam bab Menulis bilangan dari ucapan ialah kemampuan menyelesaikan soal “tuliskan bilangan dari ucapan 'satu juta seribu tujuh ratus'” hingga kunci 1.001.700, dikerjakan runtut sesuai pokoknya.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Bahasan bab Menulis bilangan dari ucapan dipersempit pada pokok memeriksa hasil mendengar lalu menulis</li>
-<li>Keterampilan menyelesaikan soal "tuliskan bilangan dari ucapan 'satu juta seribu tujuh ratus'" sampai memperoleh kunci 1.001.700</li>
-<li>Kebiasaan memeriksa jawaban pada pokok memeriksa hasil mendengar lalu menulis dengan cara lain yang lebih sederhana sebelum jawaban ditulis</li>
-</ul>
+<ul><li>Membaca balik angka yang telah ditulis dari kiri ke kanan menggunakan aturan pengelompokan tiga digit.</li><li>Membandingkan bunyi pembacaan balik dengan ucapan asli untuk menemukan nol yang hilang atau berlebih.</li><li>Memperbaiki kesalahan penempatan nol pada contoh hasil tulisan siswa yang keliru.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Menulis bilangan dari ucapan dikerjakan dengan menandai kelompok yang disebut (juta, ribu), menulis angka tiap kelompok tiga digit, dan menempatkan nol pada kelompok atau posisi yang tidak disebut. Pada subbab memeriksa hasil mendengar lalu menulis, ilustrasinya ialah: tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: sembilan ratus tujuh ribu sepuluh ditulis 907.010.</p>
+<p>Memeriksa hasil mendengar lalu menulis adalah proses membaca balik lambang angka yang sudah ditulis menggunakan pemisahan tiga digit dari kanan untuk mendeteksi dan memperbaiki kehilangan atau kelebihan digit nol.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>1. Dengarkan atau baca ucapan sampai selesai, lalu tandai kelompok yang disebut, seperti juta, ribu, dan satuan.
 2. Ubah nilai tiap kelompok menjadi angka dan pertahankan urutannya dari kelompok terbesar ke terkecil.
 3. Isi posisi yang tidak disebut dengan nol; tulis setiap kelompok setelah kelompok pertama sebagai tiga digit.
 4. Baca bilangan yang terbentuk kembali. Pastikan nama kelompok dan nilai tempatnya cocok dengan ucapan semula.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh dan penyelesaian: Tuliskan bilangan dari ucapan “sembilan ratus tujuh ribu sepuluh”. Kelompok ribuan adalah 907 dan kelompok satuan sepuluh ditulis 010. Hasilnya 907.010. Jika dibaca kembali, hasilnya “sembilan ratus tujuh ribu sepuluh”.
-Latihan: Tuliskan bilangan dari ucapan “satu juta seribu tujuh ratus”.
-Kunci jawaban: 1.001.700.</p>
+<p><strong>Contoh dan penyelesaian:</strong> Seorang siswa menulis “enam ratus lima ribu dua puluh” sebagai 605.20. Pembacaan balik menunjukkan jumlah digitnya hanya lima. Kelompok satuan harus tiga digit (020), sehingga perbaikan yang benar adalah 605.020.</p><p><strong>Latihan:</strong> Periksa tulisan 8.400.5 untuk ucapan “delapan juta empat ratus ribu lima”. <strong>Kunci jawaban:</strong> Salah; kelompok satuan harus 005 sehingga penulisan yang benar adalah 8.400.005.</p>
 <h4>Batas Cakupan</h4>
-<p>Wilayah subbab ini hanya memeriksa hasil. Materi "Mengenal latihan bertingkat" sengaja ditunda ke subbab berikutnya.</p>
+<p>Cakupan difokuskan pada audit atau pembacaan balik hasil tulisan bilangan untuk mengoreksi kekurangan atau kelebihan digit nol. Latihan kontekstual multi-langkah dalam soal cerita disajikan pada subbab 5F.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melanjutkan Menempatkan nol dan menyiapkan pembaca untuk Menulis bilangan dari ucapan dengan kelompok ribuan.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
@@ -772,12 +719,12 @@ Kunci jawaban: 2.007.080 kali.</p>
 <p>Subbab ini menerapkan penulisan bilangan dari ucapan dalam konteks sehari-hari dan menjadi bekal untuk membandingkan bilangan besar.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan khas subbab ini adalah menghilangkan nol pada posisi yang tidak disebut dalam ucapan. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: Bima di perpustakaan kecil menjumpai keadaan yang berkaitan dengan subbab ini: tuliskan bilangan dari ucapan 'tujuh ratus sembilan ribu dua puluh', tandai kelompok ribuannya, tulis tiap kelompok tiga digit dan tempatkan nol pada posisi yang tidak disebut: tujuh ratus sembilan ribu dua puluh ditulis 709.020. Pada subbab Menerapkan Mendengar lalu menulis pada soal sehari-hari (Bab 5F, bab “Menulis bilangan dari ucapan”), pembaca diajak menelaah latihan “Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'” hingga memperoleh 802.900, lalu menimbang kembali langkahnya khusus untuk konteks subbab ini. Penekanan lain subbab ini terletak pada aturan tandanya lewat latihan “Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'” berkunci 802.900. Dalam rangkaian bab Menulis bilangan dari ucapan, subbab ini menyambung “Mengenal latihan bertingkat” dan mendahului bab berikutnya, sehingga latihan “Lala di toko buku menjumpai keadaan serupa: tuliskan bilangan dari ucapan 'delapan ratus dua ribu sembilan ratus'” berkunci 802.900 menjadi penanda khasnya.</p>
+<p>Kesalahan umum pada subbab ini adalah menghilangkan angka nol pada posisi yang tidak terdengar, misalnya menulis “tujuh ratus sembilan ribu dua puluh” sebagai 709.20 alih-alih 709.020. Lengkapi setiap kelompok tiga digit dengan nol di depan sebelum menggabungkannya.</p>
 </details>
 </details>
 <details>
 <summary><h2>Bab 6: Membandingkan bilangan besar</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 5 subbabnya: Menghitung banyak angka dulu; Membandingkan angka paling kiri; Memakai tanda; Mengurutkan tiga bilangan; Memeriksa hasil menghitung banyak angka dulu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan bilangan besar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 5 subbabnya: Menghitung banyak angka dulu; Membandingkan angka paling kiri; Menggunakan tanda perbandingan; Mengurutkan tiga bilangan; Memeriksa hasil menghitung banyak angka dulu. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan bilangan besar sebagai benang merah bahasannya.</p>
 <details>
 <summary><h3>A. Menghitung banyak angka dulu</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -810,11 +757,7 @@ Kunci jawaban: 8.500 memiliki empat digit dan 12.000 memiliki lima digit, jadi 8
 <h4>Tujuan</h4>
 <p>Setelah mempelajari subbab Membandingkan angka paling kiri dalam bab Membandingkan bilangan besar (Buku 07, Bab 6), pembaca mampu menyelesaikan soal “bandingkan 301.100 dan 308.900” hingga memperoleh 301.100 lebih kecil dari 308.900, dengan langkah yang sesuai pokok subbab ini.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Gagasan utama bab Membandingkan bilangan besar ditinjau khusus lewat membandingkan angka paling kiri</li>
-<li>Keterampilan menyelesaikan soal "bandingkan 301.100 dan 308.900" sampai memperoleh kunci 301.100 lebih kecil dari 308.900</li>
-<li>Kebiasaan memeriksa jawaban pada pokok membandingkan angka paling kiri dengan pengerjaan balik sebelum dinyatakan selesai</li>
-</ul>
+<ul><li>Menyusun kedua bilangan yang memiliki jumlah digit sama secara sejajar berdasarkan nilai tempatnya.</li><li>Membandingkan digit demi digit mulai dari posisi paling kiri hingga menemukan pasangan digit pertama yang berbeda.</li><li>Menentukan hubungan lebih besar atau lebih kecil langsung dari perbedaan pertama tanpa perlu memeriksa digit di sebelah kanannya.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Membandingkan bilangan besar dimulai dari banyak angka: bilangan yang lebih banyak angkanya lebih besar; bila sama banyak, bandingkan angka dari paling kiri ke kanan. Untuk subbab membandingkan angka paling kiri, gambaran pemakaiannya ialah: banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 201.750 lebih kecil dari 208.250.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -824,12 +767,12 @@ Kunci jawaban: 8.500 memiliki empat digit dan 12.000 memiliki lima digit, jadi 8
 Latihan: Bandingkan 301.100 dan 308.900.
 Kunci jawaban: 301.100 lebih kecil dari 308.900.</p>
 <h4>Batas Cakupan</h4>
-<p>Yang dibahas tuntas di sini sebatas membandingkan angka paling kiri; kelanjutannya pada "Memakai tanda" dibiarkan untuk subbab sesudahnya.</p>
+<p>Cakupan dibatasi pada perbandingan tepat dua bilangan bulat cacah dengan banyak digit yang sama. Pengurutan tiga bilangan atau lebih dibahas pada subbab 6D dan Bab 7.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini melanjutkan Menghitung banyak angka dulu dan menyiapkan pembaca untuk Menggunakan tanda perbandingan.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Jebakan utama subbab ini ialah membandingkan angka paling kanan lebih dulu pada bilangan besar. Cara yang benar diperlihatkan contoh subbab ini: bandingkan 208.250 dan 201.750, banyak angka sama, bandingkan dari angka paling kiri sampai berbeda pada kelompok ribuan: 201.750 lebih kecil dari 208.250.</p>
+<p>Kesalahan yang sering terjadi adalah membandingkan digit dari kanan atau berhenti pada digit yang sama. Pada 214.600 dan 219.300 (serta 301.100 dan 308.900), kedua bilangan memiliki enam digit; geser perbandingan dari kiri sampai menemukan perbedaan pertama di tempat ribuan (4 &lt; 9 dan 1 &lt; 8).</p>
 </details>
 <details>
 <summary><h3>C. Menggunakan tanda perbandingan</h3></summary>
@@ -917,11 +860,7 @@ kunci: Pernyataan itu salah. Angka pertama yang berbeda dari kiri adalah 4 dan 5
 <h4>Tujuan</h4>
 <p>Setelah mempelajari subbab Mengurutkan bilangan secara naik dalam bab Mengurutkan bilangan besar (Buku 07, Bab 7), pembaca mampu menyelesaikan soal “urutkan 709.000, 702.000, 700.900 dari terkecil” hingga memperoleh 700.900, 702.000, 709.000, dengan langkah yang sesuai pokok subbab ini.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Gagasan utama bab Mengurutkan bilangan besar ditinjau khusus lewat mengurutkan bilangan secara naik</li>
-<li>Keterampilan menyelesaikan soal "urutkan 709.000, 702.000, 700.900 dari terkecil" sampai memperoleh kunci 700.900, 702.000, 709.000</li>
-<li>Kebiasaan memeriksa jawaban pada pokok mengurutkan bilangan secara naik dengan pengerjaan balik sebelum dinyatakan selesai</li>
-</ul>
+<ul><li>Mengelompokkan sekumpulan bilangan besar berdasarkan banyak digitnya sebelum membandingkan nilai angkanya.</li><li>Menyusun bilangan dengan banyak digit paling sedikit lebih dahulu untuk urutan naik, atau sebaliknya untuk urutan turun.</li><li>Memverifikasi arah urutan pada setiap pasangan bilangan yang bersebelahan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Mengurutkan bilangan besar memakai perbandingan berpasangan: periksa banyak angka lebih dulu, lalu angka paling kiri, sampai seluruh bilangan tersusun naik atau turun. Untuk subbab mengurutkan bilangan secara naik, gambaran pemakaiannya ialah: bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 602.750, 605.090, 609.250.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -931,7 +870,7 @@ kunci: Pernyataan itu salah. Angka pertama yang berbeda dari kiri adalah 4 dan 5
 Latihan: Urutkan 709.000, 702.000, dan 700.900 dari terkecil.
 Kunci jawaban: 700.900, 702.000, 709.000.</p>
 <h4>Batas Cakupan</h4>
-<p>Yang dibahas tuntas di sini sebatas urutan naik; kelanjutannya pada "Mengurutkan bilangan secara turun" dibiarkan untuk subbab sesudahnya.</p>
+<p>Cakupan dibatasi pada penyusunan urutan naik (terkecil ke terbesar) bilangan bulat besar dengan variasi jumlah digit dan nilai tempat. Penyusunan urutan turun dan aplikasi tabel dibahas pada subbab berikutnya di Bab 7.</p>
 <h4>Keterkaitan</h4>
 <p>Subbab ini menjadi dasar bagi pembahasan Mengurutkan bilangan secara turun.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
@@ -985,7 +924,7 @@ Kunci jawaban: 718.010, 716.300, 715.200, 712.500, 710.950.</p>
 <p>Mengembangkan keterampilan membandingkan bilangan; pemahaman ini menjadi bekal untuk menentukan bilangan di antara dua bilangan.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Kekeliruan yang kerap muncul pada subbab ini ialah mengurutkan bilangan besar hanya dari angka satuannya. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: urutkan 403.750, 405.020, 402.250 dari terkecil, bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 402.250, 403.750, 405.020.</p>
+<p>Kesalahan umum saat mengurutkan lima bilangan sekaligus seperti 602.450, 600.800, 605.020, 601.300, dan 604.090 adalah membandingkan digit satuan atau melewatkan satu bilangan di tengah daftar. Bandingkan nilai tempat dari kiri secara sistematis lalu hitung kembali agar kelima bilangan lengkap terurut.</p>
 </details>
 <details>
 <summary><h3>D. Mengenal bilangan di antara</h3></summary>
@@ -1060,7 +999,7 @@ Kunci jawaban: Rp640.000, Rp641.000, Rp646.500.</p>
 <p>Menerapkan perbandingan nilai tempat dalam konteks; keterampilan ini juga digunakan saat memeriksa urutan bilangan.</p>
 <p><strong>Sumber: </strong>Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), Prealgebra 2e, §1.1.</p>
 <h4>Kesalahan umum</h4>
-<p>Pembaca kerap tergelincir pada subbab ini karena mengurutkan bilangan besar hanya dari angka satuannya. Contoh subbab ini menunjukkan cara yang benar: Andi di bengkel ayah menjumpai keadaan yang berkaitan dengan subbab ini: urutkan 505.750, 505.050, 505.250 dari terkecil, bandingkan banyak angka lalu angka paling kiri tiap bilangan: urutannya 505.050, 505.250, 505.750. Khusus subbab Menerapkan Urutan naik pada soal sehari-hari (Bab 7F, bab “Mengurutkan bilangan besar”), penekanannya terletak pada latihan “Nia di warung ibu menjumpai keadaan serupa: urutkan 609.000, 605.000, 600.500 dari terkecil” yang kunci akhirnya 600.500, 605.000, 609.000; penekanan ini membedakannya dari subbab lain dalam bab yang sama. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “Nia di warung ibu menjumpai keadaan serupa: urutkan 609.000, 605.000, 600.500 dari terkecil” berkunci 600.500, 605.000, 609.000. Dalam rangkaian bab Mengurutkan bilangan besar, subbab ini menyambung “Mengenal konteks data penduduk” dan mendahului “Memeriksa hasil pekerjaan tentang Urutan naik”, sehingga latihan “Nia di warung ibu menjumpai keadaan serupa: urutkan 609.000, 605.000, 600.500 dari terkecil” berkunci 600.500, 605.000, 609.000 menjadi penanda khasnya.</p>
+<p>Pembaca kerap terkecoh oleh bagian ratusan atau menukar arah urutan naik dan turun saat mengurutkan Rp725.000, Rp702.500, dan Rp720.000 (atau Rp640.000, Rp646.500, dan Rp641.000). Periksa kesamaan digit puluh ribuan terlebih dahulu baru bandingkan tempat ribuan untuk menyusun urutan dari nilai terkecil.</p>
 </details>
 <details>
 <summary><h3>G. Memeriksa hasil pekerjaan tentang Urutan naik</h3></summary>
@@ -1090,7 +1029,7 @@ Kunci jawaban: Pasangan kedua salah karena 449.900 lebih kecil daripada 450.200.
 </details>
 <details>
 <summary><h2>Bab 8: Pembulatan ke ribuan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 6 subbabnya: Mengenal aturan pembulatan; Mengenal contoh pembulatan; Mengenal pengaruh pada jumlah; Memeriksa hasil aturan pembulatan; Mengenal konteks laporan; Menerapkan Aturan pembulatan pada soal sehari-hari. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan ke ribuan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berada dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 6 subbabnya: Mengenal aturan pembulatan; Mengenal contoh pembulatan; Mengenal pengaruh pada jumlah; Memeriksa hasil aturan pembulatan; Membulatkan jumlah laporan ke ribuan terdekat; Menaksir jumlah dalam situasi sehari-hari. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan ke ribuan sebagai benang merah bahasannya.</p>
 <details>
 <summary><h3>A. Mengenal aturan pembulatan</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -1115,7 +1054,7 @@ Kunci jawaban: Angka ratusannya 3, sehingga angka ribuan tetap. Hasilnya 12.000.
 <p>Bertumpu pada pemahaman nilai tempat dan menjadi dasar penerapan aturan pembulatan.</p>
 <p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Pembaca kerap tergelincir pada subbab ini karena membulatkan 5.240 tanpa melihat angka tepat di kanan tempat ribuan. Contoh subbab ini menunjukkan cara yang benar: bulatkan 5.240 ke ribuan terdekat, lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000.</p>
+<p>Kesalahan umum adalah melihat angka puluhan atau satuan, bukan digit ratusan tepat di kanan tempat ribuan. Pada 7.684, digit ratusannya 6 (minimal 5) sehingga naik menjadi 8.000; pada 12.349, digit ratusannya 3 (kurang dari 5) sehingga tetap 12.000.</p>
 </details>
 <details>
 <summary><h3>B. Mengenal contoh pembulatan</h3></summary>
@@ -1139,7 +1078,7 @@ Kunci jawaban: Angka ratusannya 3, sehingga angka ribuan tetap. Hasilnya 12.000.
 <p>Menerapkan aturan pembulatan ke ribuan dan menjadi dasar untuk mempelajari pengaruh pembulatan terhadap jumlah.</p>
 <p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Kekeliruan yang kerap muncul pada subbab ini ialah membulatkan 8.350 tanpa melihat angka tepat di kanan tempat ribuan. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bulatkan 8.350 ke ribuan terdekat, lihat angka tepat di kanan tempat ribuan: angka itu menentukan naik atau tetap; hasil pembulatannya 8.000.</p>
+<p>Kesalahan yang kerap muncul adalah membulatkan angka ribuan ke atas padahal digit ratusannya di bawah 5, atau sebaliknya lupa menaikkan ribuan saat digit ratusannya 5 ke atas. Pada 6.281 digit ratusannya 2 sehingga tetap 6.000, sedangkan pada 12.760 digit ratusannya 7 sehingga naik menjadi 13.000.</p>
 </details>
 <details>
 <summary><h3>C. Mengenal pengaruh pada jumlah</h3></summary>
@@ -1238,7 +1177,7 @@ Kunci jawaban: Jumlah persis: 5.340 pengunjung. Angka ratusannya 3, jadi taksira
 </details>
 <details>
 <summary><h2>Bab 9: Pembulatan ke jutaan</h2></summary>
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 5 subbabnya: Mengenal aturan pembulatan; Mengenal contoh; Mengenal pengaruh pada laporan; Memeriksa; Mengenal konteks statistik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan ke jutaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 5 subbabnya: Aturan pembulatan ke jutaan terdekat; Contoh pembulatan ke jutaan; Mengenal pengaruh pada laporan; Memeriksa hasil pembulatan ke jutaan; Pembulatan ke Jutaan dalam Konteks Statistik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pembulatan ke jutaan sebagai benang merah bahasannya.</p>
 <details>
 <summary><h3>A. Aturan pembulatan ke jutaan terdekat</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -1263,7 +1202,7 @@ Kunci jawaban: Angka ratus ribuannya 6, jadi angka jutaan naik satu. Hasilnya 13
 <p>Menjadi dasar untuk latihan pembulatan ke jutaan pada subbab berikutnya.</p>
 <p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Kekeliruan yang kerap muncul pada subbab ini ialah membulatkan 4.560.000 tanpa melihat angka tepat di kanan tempat jutaan. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: bulatkan 4.560.000 ke jutaan terdekat, lihat angka tepat di kanan tempat jutaan: angka itu menentukan naik atau tetap; hasil pembulatannya 5.000.000.</p>
+<p>Pembaca sering salah memeriksa digit di tempat puluh ribuan, bukan tempat ratus ribuan yang berada tepat di kanan jutaan. Pada 7.420.000, digit ratus ribuannya 4 sehingga tetap 7.000.000; pada 12.650.000, digit ratus ribuannya 6 sehingga naik menjadi 13.000.000.</p>
 </details>
 <details>
 <summary><h3>B. Contoh pembulatan ke jutaan</h3></summary>
@@ -1372,11 +1311,7 @@ Kunci jawaban: Bagian setelah 3.000.000 adalah 420.000, kurang dari 500.000. Jad
 <h4>Tujuan</h4>
 <p>Pada akhir subbab Menaksir jumlah (Buku 07, Bab 10, bab Taksiran dengan pembulatan), pembaca dapat menuntaskan soal “taksir jumlah 6.266 + 7.340 dengan membulatkan ke ribuan terdekat” dan memperoleh 13.000 tanpa menyalin contoh.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Pengertian pokok bab Taksiran dengan pembulatan difokuskan pada menaksir jumlah</li>
-<li>Keterampilan menyelesaikan soal "taksir jumlah 6.266 + 7.340 dengan membulatkan ke ribuan terdekat" sampai memperoleh kunci 13.000</li>
-<li>Kebiasaan memeriksa jawaban pada pokok menaksir jumlah dengan mengulang langkah tandanya dari awal</li>
-</ul>
+<ul><li>Membulatkan masing-masing suku penjumlahan ke nilai tempat target (ribuan atau ratusan terdekat) sebelum melakukan operasi.</li><li>Menjumlahkan bilangan bulat hasil pembulatan secara cepat untuk memperoleh taksiran.</li><li>Menyatakan hasil taksiran menggunakan tanda hampir sama dengan (≈) agar dibedakan dari hasil eksak.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Taksiran diperoleh dengan membulatkan tiap bilangan lebih dulu ke nilai tempat tertentu, lalu mengerjakan operasi pada hasil pembulatan; kewajarannya dinilai dengan membandingkan terhadap hasil sebenarnya. Subbab menaksir jumlah memperlihatkan pengertian itu lewat pengerjaan berikut: 3.959 dibulatkan menjadi 4.000 dan 6.267 menjadi 6.000; taksiran jumlahnya 10.000, dekat dengan hasil sebenarnya 10.226.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1386,10 +1321,9 @@ Kunci jawaban: Bagian setelah 3.000.000 adalah 420.000, kurang dari 500.000. Jad
 Latihan: Taksir 6.266 + 7.340 dengan membulatkan setiap bilangan ke ribuan terdekat.
 Kunci jawaban: 6.266 menjadi 6.000 dan 7.340 menjadi 7.000. Taksiran jumlahnya 13.000. Jumlah sebenarnya 13.606, sehingga taksiran tersebut masuk akal.</p>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan berhenti pada menaksir jumlah; pokok "Menaksir selisih" menjadi urusan subbab sesudahnya dan tidak dibahas ulang di sini.</p>
+<p>Cakupan dibatasi pada penaksiran hasil penjumlahan dua atau lebih bilangan bulat besar melalui pembulatan ke nilai tempat yang sama (misalnya ribuan terdekat). Penaksiran selisih dan perkalian dibahas di luar subbab ini.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini membuka rangkaian pembahasan babnya. Penguasaan di sini memperlancar jalan menuju "Menaksir selisih".  Rujukan silang susunan: subbab ini berada pada Buku 07, Bab 10; kelanjutan pokoknya dibaca pada Bab 11 buku ini.</p>
-<p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
+<p>Penaksiran jumlah mengandalkan aturan pembulatan ke ribuan dan jutaan dari Bab 8 dan Bab 9, lalu diterapkan kembali saat memeriksa kewajaran hasil pada soal cerita di Bab 17. <strong>Sumber:</strong> Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), <em>Prealgebra 2e</em> (OpenStax), §1.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan khas subbab ini adalah menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: taksir jumlah 3.959 + 6.267 dengan membulatkan ke ribuan terdekat, 3.959 dibulatkan menjadi 4.000 dan 6.267 menjadi 6.000; taksiran jumlahnya 10.000, dekat dengan hasil sebenarnya 10.226.</p>
 </details>
@@ -1465,7 +1399,7 @@ Kunci jawaban: 12.477 dibulatkan menjadi 12.000 dan 9.340 menjadi 9.000, sehingg
 <p>Meneruskan penilaian kewajaran taksiran dan menyiapkan pembaca untuk memeriksa hasil menaksir jumlah.</p>
 <p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Kekeliruan yang kerap muncul pada subbab ini ialah menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Pada contoh subbab ini kekeliruan itu dicegah lewat pengerjaan: taksir jumlah 4.137 + 8.356 dengan membulatkan ke ribuan terdekat, 4.137 dibulatkan menjadi 4.000 dan 8.356 menjadi 8.000; taksiran jumlahnya 12.000, dekat dengan hasil sebenarnya 12.493.</p>
+<p>Kesalahan utama pada subbab ini adalah memilih tingkat pembulatan yang tidak sesuai dengan permintaan laporan, misalnya menyerahkan taksiran ratusan 6.100 untuk 3.482 + 2.617 padahal laporan meminta ribuan terdekat (6.000). Selalu cocokkan posisi pembulatan dengan satuan ketelitian yang diminta.</p>
 </details>
 <details>
 <summary><h3>E. Memeriksa hasil menaksir jumlah</h3></summary>
@@ -1514,7 +1448,7 @@ Kunci jawaban: Pernyataan benar. Setiap 3.490 dibulatkan menjadi 3.000, sehingga
 <p>Menerapkan taksiran pada konteks sehari-hari dan menjadi konteks untuk pemeriksaan hasil pekerjaan pada subbab berikutnya.</p>
 <p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Jebakan utama subbab ini ialah menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Cara yang benar diperlihatkan contoh subbab ini: Nia di kebun sekolah menjumpai keadaan yang berkaitan dengan subbab ini: taksir jumlah 2.411 + 9.178 dengan membulatkan ke ribuan terdekat, 2.411 dibulatkan menjadi 2.000 dan 9.178 menjadi 9.000; taksiran jumlahnya 11.000, dekat dengan hasil sebenarnya 11.589. Fokus subbab Menerapkan Menaksir jumlah pada soal sehari-hari (Bab 10F, bab “Taksiran dengan pembulatan”) adalah menguji latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” dengan kunci 9.000; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada pemilihan operasinya lewat latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Memeriksa hasil menaksir jumlah” dan mendahului “Memeriksa hasil pekerjaan tentang Menaksir jumlah”, sehingga latihan “Fajar di kebun sekolah menjumpai keadaan serupa: taksir jumlah 5.899 + 3.340 dengan membulatkan ke ribuan terdekat” berkunci 9.000 menjadi penanda khasnya.</p>
+<p>Kesalahan yang sering terjadi adalah menjumlahkan angka persis lebih dulu lalu membulatkannya dengan cara yang tidak konsisten, atau salah membulatkan suku kedua. Pada kasus perpustakaan 6.248 + 2.581, bulatkan tiap suku ke ribuan terdekat menjadi 6.000 + 3.000 = 9.000 sebelum menjumlahkan.</p>
 </details>
 <details>
 <summary><h3>G. Memeriksa hasil pekerjaan tentang Menaksir jumlah</h3></summary>
@@ -1538,7 +1472,7 @@ Kunci jawaban: Pernyataan benar. Setiap 3.490 dibulatkan menjadi 3.000, sehingga
 <p>Menggunakan konteks penaksiran sehari-hari dari subbab sebelumnya untuk memeriksa langkah dan hasil taksiran, sekaligus menutup rangkaian materi pada bab ini.</p>
 <p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Pembaca kerap tergelincir pada subbab ini karena menghitung hasil persis lalu menyebutnya taksiran tanpa membulatkan lebih dulu. Contoh subbab ini menunjukkan cara yang benar: periksa pengerjaan siswa berikut tentang pokok subbab ini: taksir jumlah 5.548 + 1.445 dengan membulatkan ke ribuan terdekat, 5.548 dibulatkan menjadi 6.000 dan 1.445 menjadi 1.000; taksiran jumlahnya 7.000, dekat dengan hasil sebenarnya 6.993. Berbeda dari subbab tetangganya, subbab Memeriksa hasil pekerjaan tentang Menaksir jumlah (Bab 10G, bab “Taksiran dengan pembulatan”) menutup pembahasan lewat latihan “periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat” yang berakhir pada 11.000, sehingga capaian subbab ini terukur jelas. Penekanan lain subbab ini terletak pada pemeriksaan baliknya lewat latihan “periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat” berkunci 11.000. Dalam rangkaian bab Taksiran dengan pembulatan, subbab ini menyambung “Menerapkan Menaksir jumlah pada soal sehari-hari” dan mendahului bab berikutnya, sehingga latihan “periksa pengerjaan siswa berikut: taksir jumlah 7.211 + 4.340 dengan membulatkan ke ribuan terdekat” berkunci 11.000 menjadi penanda khasnya.</p>
+<p>Saat memeriksa jawaban siswa seperti 5.786 + 2.341 ≈ 9.000, kesalahan umum adalah langsung mempercayai hasil akhir tanpa membulatkan ulang tiap suku. Verifikasi setiap pembulatan: 5.786 → 6.000 dan 2.341 → 2.000, sehingga jumlah yang benar adalah 8.000.</p>
 </details>
 </details>
 <details>
@@ -1866,7 +1800,7 @@ Kunci jawaban: 2.825 kg</p>
 </details>
 <details>
 <summary><h2>Bab 13: Bilangan pada dokumen resmi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 5 subbabnya: Mengenal nomor identitas; Mengenal kode pos; Mengenal nomor rekening; Membaca kelompok angka; Mengenal kesalahan lazim. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan pada dokumen resmi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merupakan satu rangkaian bahasan dalam buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 5 subbabnya: Mengenal nomor identitas; Mengenal kode pos; Mengenal nomor rekening; Membaca kelompok angka; Memeriksa Kesalahan Pembacaan Kelompok Angka. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bilangan pada dokumen resmi sebagai benang merah bahasannya.</p>
 <details>
 <summary><h3>A. Mengenal nomor identitas</h3></summary>
 <p><strong>Brief:</strong></p>
@@ -2233,7 +2167,7 @@ Kunci jawaban: Dua angka penting pertama 7 dan 3; digit berikutnya 6, sehingga 3
 <p>Hasil pembulatan menjadi pendekatan yang dapat diperiksa kewajarannya terhadap nilai asal.</p>
 <p><strong>Sumber: </strong>Flowers et al. (2019), Chemistry 2e, §1.5; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Pembaca kerap tergelincir pada subbab ini karena menuliskan hasil pengukuran dengan angka melebihi ketelitian alatnya. Contoh subbab ini menunjukkan cara yang benar: bulatkan hasil pengukuran 9.169 gram ke ribuan terdekat dan nilai kewajarannya, angka ratusan menentukan pembulatan ke ribuan: hasilnya 9.000 gram; nilai itu wajar karena dekat dengan 9.169 gram.</p>
+<p>Pembaca kerap menuliskan hasil pembulatan pengukuran melebihi ketelitian ribuan atau salah menilai batas tengah 500 gram. Pada 12.680 gram sisa 680 gram sekurang-kurangnya 500 gram sehingga menjadi 13.000 gram; pada 10.455 gram sisa 455 gram kurang dari 500 gram sehingga tetap 10.000 gram.</p>
 </details>
 <details>
 <summary><h3>C. Menjumlah angka penting</h3></summary>
@@ -2283,7 +2217,7 @@ Kunci jawaban: 5,28 + 2,1 = 7,38 m; dibulatkan menjadi satu tempat desimal, yait
 <p>Subbab ini menggunakan aturan pembulatan untuk memeriksa apakah hasil yang dilaporkan sesuai dengan nilai asal.</p>
 <p><strong>Sumber: </strong>Flowers et al. (2019), Chemistry 2e, §1.5; Thompson &amp; Taylor (2008), NIST SP 811, Appendix B.7.</p>
 <h4>Kesalahan umum</h4>
-<p>Kesalahan khas subbab ini adalah menuliskan hasil pengukuran dengan angka melebihi ketelitian alatnya. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: bulatkan hasil pengukuran 7.326 gram ke ribuan terdekat dan nilai kewajarannya, angka ratusan menentukan pembulatan ke ribuan: hasilnya 7.000 gram; nilai itu wajar karena dekat dengan 7.326 gram. Fokus subbab Menilai kewajaran (Bab 15D, bab “Ketelitian angka”) adalah menguji latihan “bulatkan hasil pengukuran 8.546 gram ke ribuan terdekat” dengan kunci 9.000 gram; hasil itu kemudian dipakai sebagai tolok ukur penguasaan subbab ini. Penekanan lain subbab ini terletak pada urutan langkahnya lewat latihan “bulatkan hasil pengukuran 8.546 gram ke ribuan terdekat” berkunci 9.000 gram. Dalam rangkaian bab Ketelitian angka, subbab ini menyambung “Menjumlah angka penting” dan mendahului “Menulis hasil akhir”, sehingga latihan “bulatkan hasil pengukuran 8.546 gram ke ribuan terdekat” berkunci 9.000 gram menjadi penanda khasnya.</p>
+<p>Kesalahan umum saat menilai kewajaran adalah menerima hasil pembulatan tanpa menghitung jaraknya terhadap dua kelipatan ribuan terdekat. Pada 7.326 gram, jaraknya 326 gram dari 7.000 gram dan 674 gram dari 8.000 gram, sehingga pembulatan ke 7.000 gram wajar.</p>
 </details>
 <details>
 <summary><h3>E. Menulis hasil akhir</h3></summary>
@@ -2508,11 +2442,7 @@ Kunci jawaban: Gunakan 375.600 jiwa dan 362.900 jiwa; data luas tidak diperlukan
 <h4>Tujuan</h4>
 <p>Pada akhir subbab Menghitung selisih (Buku 07, Bab 17, bab Soal cerita bilangan besar), pembaca dapat menuntaskan soal “penduduk kota pertama 824.000 jiwa dan kota kedua 604.200 jiwa; berapa selisih penduduknya” dan memperoleh 219.800 jiwa tanpa menyalin contoh.</p>
 <h4>Poin bahasan</h4>
-<ul>
-<li>Pengertian pokok bab Soal cerita bilangan besar difokuskan pada menghitung selisih</li>
-<li>Keterampilan menyelesaikan soal "penduduk kota pertama 824.000 jiwa dan kota kedua 604.200 jiwa; berapa selisih penduduknya" sampai memperoleh kunci 219.800 jiwa</li>
-<li>Kebiasaan memeriksa jawaban pada pokok menghitung selisih dengan mengulang langkah tandanya dari awal</li>
-</ul>
+<ul><li>Memilih dua nilai bilangan besar yang relevan dari soal cerita lalu menempatkan nilai yang lebih besar sebagai bilangan yang dikurangi.</li><li>Mengurangkan kedua bilangan dengan nilai tempat sejajar, termasuk menangani peminjaman melewati angka nol.</li><li>Memeriksa kebenaran selisih dengan menjumlahkan kembali hasil selisih dan bilangan pengurang.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Soal cerita bilangan besar diselesaikan dengan memilih data yang dipakai dari bacaan, menulis operasi yang sesuai, menghitung, lalu memeriksa dan menulis kesimpulan. Subbab menghitung selisih memperlihatkan pengertian itu lewat pengerjaan berikut: pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 812.250 − 715.000 = 97.250 jiwa.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -2522,10 +2452,9 @@ Kunci jawaban: Gunakan 375.600 jiwa dan 362.900 jiwa; data luas tidak diperlukan
 Latihan: Penduduk kota pertama 824.000 jiwa dan kota kedua 604.200 jiwa. Berapa selisih penduduknya?
 Kunci jawaban: 824.000 − 604.200 = 219.800. Selisih penduduknya 219.800 jiwa.</p>
 <h4>Batas Cakupan</h4>
-<p>Yang dibahas tuntas di sini sebatas menghitung selisih; kelanjutannya pada "Menaksir total" dibiarkan untuk subbab sesudahnya.</p>
+<p>Cakupan dibatasi pada perhitungan selisih eksak antara dua bilangan bulat besar dalam konteks soal cerita satu langkah. Penaksiran total dan soal cerita multi-tahap dibahas pada subbab selanjutnya di Bab 17.</p>
 <h4>Keterkaitan</h4>
-<p>Subbab ini menyambung "Memilih data yang dipakai" yang sudah dikuasai pembaca. Hasilnya menjadi modal untuk masuk ke "Menaksir total".  Rujukan silang susunan: subbab ini berada pada Buku 07, Bab 17; kelanjutan pokoknya dibaca pada Bab 18 buku ini.</p>
-<p><strong>Sumber: </strong>Marecek et al. (2020), Prealgebra 2e, §1.1; Badan Pengembangan dan Pembinaan Bahasa (2022), EYD V, bagian G.5.</p>
+<p>Perhitungan selisih bilangan besar melatih ketelitian nilai tempat yang sudah dibangun sejak Bab 1 hingga Bab 6 serta mendukung pengujian pemahaman terpadu pada Bab 18. <strong>Sumber:</strong> Marecek, L., Anthony-Smith, M., &amp; Mathis, A. H. (2020), <em>Prealgebra 2e</em> (OpenStax), §1.1.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan khas subbab ini adalah memakai data lain dari bacaan yang tidak ditanyakan soal cerita. Cara menghindarinya ialah mencermati pengerjaan contoh subbab ini: penduduk kota pertama 715.000 jiwa dan kota kedua 812.250 jiwa; berapa selisih penduduknya, pilih data penduduk kedua kota dari bacaan, lalu kurangkan: 812.250 − 715.000 = 97.250 jiwa.</p>
 </details>
@@ -2635,7 +2564,7 @@ Kunci jawaban: Rp1.450.000 + Rp650.000 = Rp2.100.000. Total harga lemari dan kur
 </details>
 <details>
 <summary><h2>Bab 18: Menguji membaca dan menulis bilangan</h2></summary>
-<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 7 subbabnya: Mengenal soal cepat; Membaca tabel; Mengenal soal cerita; Memeriksa jawaban; Menjelaskan strategi; Menerapkan Soal cepat pada soal sehari-hari; Memeriksa hasil pekerjaan tentang Soal cepat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji membaca dan menulis bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Ruang lingkup bab ini adalah bagian dari buku "Membaca dan Menulis Bilangan Besar" (Bidang Matematika, cabang Aritmatika, kelompok 02. Sistem Bilangan &amp; Penulisan). Isi bab bergerak melalui seluruh 7 subbabnya: Membaca bilangan berjuta; Membaca tabel; Mengenal soal cerita; Memeriksa jawaban; Menjelaskan strategi; Menerapkan Soal cepat pada soal sehari-hari; Memeriksa hasil pekerjaan tentang Soal cepat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji membaca dan menulis bilangan sebagai benang merah bahasannya.</p>
 <details>
 <summary><h3>A. Membaca bilangan berjuta</h3></summary>
 <p><strong>Brief:</strong></p>
