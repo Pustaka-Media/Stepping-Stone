@@ -42,9 +42,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Nilai Aset = Ekuitas Sendiri + Pinjaman Margin.</li>
-    <li>Menunjukkan pengertian membeli saham secara margin pada studi kasus numerik.</li>
+    <li>Pengertian membeli saham secara margin: Nilai Aset = Ekuitas Sendiri + Pinjaman Margin.</li>
     <li>Memahami penggunaan dana sendiri ditambah pinjaman pialang untuk memperbesar posisi.</li>
+    <li>Patokan hitung: Membeli 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -53,9 +53,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat saldo pinjaman tetap sebagai kewajiban yang tidak ikut turun saat harga saham melemah.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 1A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 1A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Nilai Aset = Ekuitas Sendiri + Pinjaman Margin berdasarkan pengertian membeli saham secara margin.</li>
+    <li>Terapkan langkah operasional: Catat saldo pinjaman tetap sebagai kewajiban yang tidak ikut turun saat harga saham melemah.</li>
+    <li>Verifikasi angka uji terhadap hasil Membeli 1.000 lembar @100 (aset 100.000) dengan modal 50.000 mema.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -83,9 +83,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Ekuitas = (n · P) - Pinjaman.</li>
-    <li>Memetakan anatomi neraca akun margin pada studi kasus numerik.</li>
+    <li>Anatomi neraca akun margin: Ekuitas = (n · P) - Pinjaman.</li>
     <li>Menyusun neraca ringkas aset, utang, dan ekuitas pada setiap perubahan harga pasar.</li>
+    <li>Patokan hitung: Pada harga 120: aset 120.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -94,9 +94,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perbarui sisi aset dan ekuitas setiap hari mengikuti harga penutupan pasar.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 1B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 1B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Ekuitas = berdasarkan anatomi neraca akun margin.</li>
+    <li>Terapkan langkah operasional: Perbarui sisi aset dan ekuitas setiap hari mengikuti harga penutupan pasar.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada harga 120.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -124,9 +124,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: Margin = Ekuitas / Nilai Pasar = (nP - L) / (nP).</li>
-    <li>Menyelaraskan konsep rasio margin aktual pada studi kasus numerik.</li>
+    <li>Konsep rasio margin aktual: Margin = Ekuitas / Nilai Pasar = (nP - L) / (nP).</li>
     <li>Mengukur proporsi ekuitas bersih terhadap total nilai pasar saham di akun.</li>
+    <li>Patokan hitung: Pada nP=100.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -135,9 +135,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pantau penurunan persentase margin ketika harga terkoreksi.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 1C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 1C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Margin = Ekuitas / Nilai Pasar = berdasarkan konsep rasio margin aktual.</li>
+    <li>Terapkan langkah operasional: Pantau penurunan persentase margin ketika harga terkoreksi.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada nP=100.000 dan L=50.000, margin awal adalah 50%; saat P=80,.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -165,9 +165,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: Faktor leverage = 1 / IM.</li>
-    <li>Memvalidasi efek ungkitan (leverage) simetris pada studi kasus numerik.</li>
+    <li>Efek ungkitan (leverage) simetris: Faktor leverage = 1 / IM.</li>
     <li>Membuktikan margin melipatgandakan persentase keuntungan sekaligus kerugian.</li>
+    <li>Patokan hitung: Dengan IM=50% (leverage 2×): aset +20% memberi ROE +40,00%, aset -20% memberi -40,00%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -176,9 +176,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan perubahan harga aset dengan faktor leverage untuk estimasi awal ROE.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 1D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 1D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Faktor leverage = 1 / IM berdasarkan efek ungkitan (leverage) simetris.</li>
+    <li>Terapkan langkah operasional: Kalikan perubahan harga aset dengan faktor leverage untuk estimasi awal ROE.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan IM=50% (leverage 2×).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -206,9 +206,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Laba Bersih = Δ(nP) - (L · i_margin).</li>
-    <li>Mengaitkan biaya bunga pinjaman margin pada studi kasus numerik.</li>
+    <li>Biaya bunga pinjaman margin: Laba Bersih = Δ(nP) - (L · i_margin).</li>
     <li>Memasukkan bunga pinjaman broker ke dalam perhitungan return bersih investor.</li>
+    <li>Patokan hitung: Pada bunga margin 8% (4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -217,9 +217,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan potensi kenaikan saham melampaui biaya bunga tahunan pinjaman.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 1E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 1E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Laba Bersih = Δ berdasarkan biaya bunga pinjaman margin.</li>
+    <li>Terapkan langkah operasional: Pastikan potensi kenaikan saham melampaui biaya bunga tahunan pinjaman.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada bunga margin 8% (4.000/tahun), kenaikan saham +20% memberi R.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -254,9 +254,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Ekuitas_0 ≥ IM × Nilai Pembelian.</li>
-    <li>Membedakan initial margin (im) sebagai syarat masuk pada studi kasus numerik.</li>
+    <li>Initial margin (IM) sebagai syarat masuk: Ekuitas_0 ≥ IM × Nilai Pembelian.</li>
     <li>Menetapkan persentase minimum ekuitas sendiri saat membeli aset baru.</li>
+    <li>Patokan hitung: Pada pembelian 100.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -265,9 +265,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa batas IM regulasi maupun ketentuan lebih ketat dari broker.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 2A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 2A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Ekuitas_0 ≥ IM × Nilai Pembelian berdasarkan initial margin (im) sebagai syarat masuk.</li>
+    <li>Terapkan langkah operasional: Periksa batas IM regulasi maupun ketentuan lebih ketat dari broker.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada pembelian 100.000 dengan IM=50%, investor wajib menyetor min.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -295,9 +295,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: Margin Aktual ≥ MM.</li>
-    <li>Menguraikan maintenance margin (mm) sebagai bantalan aman pada studi kasus numerik.</li>
+    <li>Maintenance margin (MM) sebagai bantalan aman: Margin Aktual ≥ MM.</li>
     <li>Menentukan batas bawah ekuitas agar akun tidak terkena panggilan margin.</li>
+    <li>Patokan hitung: Dengan MM=30% atas posisi 100.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -306,9 +306,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan selalu aturan MM &lt; IM agar terdapat ruang gerak fluktuasi harga.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 2B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 2B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Margin Aktual ≥ MM berdasarkan maintenance margin (mm) sebagai bantalan aman.</li>
+    <li>Terapkan langkah operasional: Gunakan selalu aturan MM &lt; IM agar terdapat ruang gerak fluktuasi harga.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan MM=30% atas posisi 100.000 (L=50.000), akun aman selama ek.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -336,9 +336,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: Selisih (IM - MM) menyerap volatilitas awal.</li>
-    <li>Menganalisis mengapa mm lebih rendah dari im pada studi kasus numerik.</li>
+    <li>Mengapa MM lebih rendah dari IM: Selisih (IM - MM) menyerap volatilitas awal.</li>
     <li>Menjelaskan ruang fluktuasi alami pasar harian agar margin call tidak terjadi seketika.</li>
+    <li>Patokan hitung: Broker menetapkan MM 30%–35% pada saham volatil agar risiko gagal bayar pinjaman terkendali.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -347,9 +347,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan posisi berisiko tinggi (MM lebih besar) terhadap blue-chip.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 2C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 2C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Selisih berdasarkan mengapa mm lebih rendah dari im.</li>
+    <li>Terapkan langkah operasional: Bandingkan posisi berisiko tinggi (MM lebih besar) terhadap blue-chip.</li>
+    <li>Verifikasi angka uji terhadap hasil Broker menetapkan MM 30%–35% pada saham volatil agar risiko gagal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -377,9 +377,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: L_t = L_0(1 + i_margin · t).</li>
-    <li>Memastikan menghitung margin pada akun dengan bunga berjalan pada studi kasus numerik.</li>
+    <li>Menghitung margin pada akun dengan bunga berjalan: L_t = L_0(1 + i_margin · t).</li>
     <li>Menambahkan bunga terakrual ke saldo pinjaman L sebelum menghitung rasio margin.</li>
+    <li>Patokan hitung: Pinjaman 50.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -388,9 +388,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sertakan bunga harian pada posisi margin yang ditahan berbulan-bulan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 2D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 2D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi L_t = L_0 berdasarkan menghitung margin pada akun dengan bunga berjalan.</li>
+    <li>Terapkan langkah operasional: Sertakan bunga harian pada posisi margin yang ditahan berbulan-bulan.</li>
+    <li>Verifikasi angka uji terhadap hasil Pinjaman 50.000 selama 6 bulan pada 8% menjadi 52.000, memperketa.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -418,9 +418,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Pantau harian setiap penutupan bursa.</li>
-    <li>Menjelaskan ringkasan kepatuhan harian akun pada studi kasus numerik.</li>
+    <li>Ringkasan kepatuhan harian akun: Pantau harian setiap penutupan bursa.</li>
     <li>Memantau tiga indikator utama: ekuitas, daya beli tersisa, dan jarak ke MM.</li>
+    <li>Patokan hitung: Pengecekan rutin mencegah likuidasi paksa saat harga terkoreksi cepat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -429,9 +429,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Siapkan kas cadangan di luar akun margin untuk keadaan darurat.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 2E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 2E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Pantau harian setiap penutupan bursa berdasarkan ringkasan kepatuhan harian akun.</li>
+    <li>Terapkan langkah operasional: Siapkan kas cadangan di luar akun margin untuk keadaan darurat.</li>
+    <li>Verifikasi angka uji terhadap hasil Pengecekan rutin mencegah likuidasi paksa saat harga terkoreksi c.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -466,9 +466,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: P_call = L / [n · (1 - MM)].</li>
-    <li>Menunjukkan rumus harga pemicu margin call pada studi kasus numerik.</li>
+    <li>Rumus harga pemicu margin call: P_call = L / [n · (1 - MM)].</li>
     <li>Menghitung harga saham tepat saat rasio margin jatuh menyentuh MM.</li>
+    <li>Patokan hitung: Untuk L=50.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -477,9 +477,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Masukkan jumlah lembar n, total pinjaman L, dan batas pemeliharaan MM.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 3A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 3A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_call = L / [n · berdasarkan rumus harga pemicu margin call.</li>
+    <li>Terapkan langkah operasional: Masukkan jumlah lembar n, total pinjaman L, dan batas pemeliharaan MM.</li>
+    <li>Verifikasi angka uji terhadap hasil Untuk L=50.000, n=1.000, MM=30%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -507,9 +507,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Jarak jatuh = (P_0 - P_call) / P_0.</li>
-    <li>Memetakan penurunan persen sebelum margin call pada studi kasus numerik.</li>
+    <li>Penurunan persen sebelum margin call: Jarak jatuh = (P_0 - P_call) / P_0.</li>
     <li>Mengukur berapa persen harga boleh jatuh dari titik beli sebelum panggilan aktif.</li>
+    <li>Patokan hitung: Dari P_0=100 ke P_call=71,43, saham hanya butuh turun 28,57% untuk memicu margin call.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -518,9 +518,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan jarak tersebut dengan volatilitas harian saham.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 3B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 3B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Jarak jatuh = berdasarkan penurunan persen sebelum margin call.</li>
+    <li>Terapkan langkah operasional: Bandingkan jarak tersebut dengan volatilitas harian saham.</li>
+    <li>Verifikasi angka uji terhadap hasil Dari P_0=100 ke P_call=71,43, saham hanya butuh turun 28,57% untu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -548,9 +548,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: Kas_setor = (MM · nP) - (nP - L).</li>
-    <li>Menyelaraskan menghitung setoran kas penutup margin call pada studi kasus numerik.</li>
+    <li>Menghitung setoran kas penutup margin call: Kas_setor = (MM · nP) - (nP - L).</li>
     <li>Menentukan tambahan uang tunai agar rasio margin kembali ke tingkat aman (MM atau IM).</li>
+    <li>Patokan hitung: Jika harga jatuh ke 65 (nP=65.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -559,9 +559,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kurangkan ekuitas saat ini dari ekuitas minimum yang diminta broker.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 3C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 3C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Kas_setor = berdasarkan menghitung setoran kas penutup margin call.</li>
+    <li>Terapkan langkah operasional: Kurangkan ekuitas saat ini dari ekuitas minimum yang diminta broker.</li>
+    <li>Verifikasi angka uji terhadap hasil Jika harga jatuh ke 65 (nP=65.000, ekuitas 15.000) dan MM=30% (bu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -589,9 +589,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: Penjualan mengurangi nP dan L dalam jumlah sama.</li>
-    <li>Memvalidasi menutup call dengan menjual sebagian saham pada studi kasus numerik.</li>
+    <li>Menutup call dengan menjual sebagian saham: Penjualan mengurangi nP dan L dalam jumlah sama.</li>
     <li>Menghitung jumlah saham yang dijual untuk melunasi utang dan menaikkan rasio.</li>
+    <li>Patokan hitung: Menjual 150 lembar @65 (9.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -600,9 +600,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan opsi jual sebagian hanya saat kas tambahan tidak tersedia.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 3D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 3D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Penjualan mengurangi nP dan L dalam jumlah sama berdasarkan menutup call dengan menjual sebagian saham.</li>
+    <li>Terapkan langkah operasional: Gunakan opsi jual sebagian hanya saat kas tambahan tidak tersedia.</li>
+    <li>Verifikasi angka uji terhadap hasil Menjual 150 lembar @65 (9.750) memangkas utang ke 40.250 sehingga.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -630,9 +630,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Force sell berjalan pada harga pasar tersedia.</li>
-    <li>Mengaitkan mekanisme force sell (likuidasi paksa) pada studi kasus numerik.</li>
+    <li>Mekanisme force sell (likuidasi paksa): Force sell berjalan pada harga pasar tersedia.</li>
     <li>Memahami hak broker melikuidasi posisi secara otomatis bila panggilan tidak dipenuhi.</li>
+    <li>Patokan hitung: Dalam kejatuhan tajam pasar, eksekusi force sell dapat menyisakan utang negatif jika harga melompati batas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -641,9 +641,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hindari memakai margin penuh tanpa rencana batas rugi (stop loss).</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 3E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 3E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Force sell berjalan pada harga pasar tersedia berdasarkan mekanisme force sell (likuidasi paksa).</li>
+    <li>Terapkan langkah operasional: Hindari memakai margin penuh tanpa rencana batas rugi (stop loss).</li>
+    <li>Verifikasi angka uji terhadap hasil Dalam kejatuhan tajam pasar, eksekusi force sell dapat menyisakan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -678,9 +678,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: ROE = (nP_1 - nP_0) / Ekuitas_0.</li>
-    <li>Membedakan roe margin tanpa bunga dan dividen pada studi kasus numerik.</li>
+    <li>ROE margin tanpa bunga dan dividen: ROE = (nP_1 - nP_0) / Ekuitas_0.</li>
     <li>Menghitung rasio keuntungan harga bersih terhadap modal awal sendiri.</li>
+    <li>Patokan hitung: Aset naik 100.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -689,9 +689,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan penyebut selalu modal sendiri, bukan total nilai pembelian.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 4A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 4A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi ROE = berdasarkan roe margin tanpa bunga dan dividen.</li>
+    <li>Terapkan langkah operasional: Pastikan penyebut selalu modal sendiri, bukan total nilai pembelian.</li>
+    <li>Verifikasi angka uji terhadap hasil Aset naik 100.000 → 120.000 dengan modal 50.000 menghasilkan ROE.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -719,9 +719,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: ROE_net = [Δ(nP) + Dividen - Bunga] / Ekuitas_0.</li>
-    <li>Menguraikan memasukkan bunga pinjaman dan dividen pada studi kasus numerik.</li>
+    <li>Memasukkan bunga pinjaman dan dividen: ROE_net = [Δ(nP) + Dividen - Bunga] / Ekuitas_0.</li>
     <li>Menyempurnakan rumus return bersih dengan arus dividen masuk dan biaya bunga keluar.</li>
+    <li>Patokan hitung: ΔP=20.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -730,9 +730,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kurangkan beban bunga tahunan dari total keuntungan harga ditambah dividen.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 4B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 4B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi ROE_net = [Δ berdasarkan memasukkan bunga pinjaman dan dividen.</li>
+    <li>Terapkan langkah operasional: Kurangkan beban bunga tahunan dari total keuntungan harga ditambah dividen.</li>
+    <li>Verifikasi angka uji terhadap hasil ΔP=20.000, dividen 0, bunga 4.000 (8%×50.000) memberi ROE bersih.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -760,9 +760,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: r_aset,impas = (L / nP_0) · i_margin.</li>
-    <li>Menganalisis titik impas return margin pada studi kasus numerik.</li>
+    <li>Titik impas return margin: r_aset,impas = (L / nP_0) · i_margin.</li>
     <li>Menentukan persentase kenaikan harga minimum untuk menutup biaya bunga broker.</li>
+    <li>Patokan hitung: Dengan porsi pinjaman 50% dan bunga margin 8%, saham wajib naik minimal 4,0% agar impas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -771,9 +771,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan porsi pinjaman dengan suku bunga margin.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 4C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 4C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi r_aset,impas = berdasarkan titik impas return margin.</li>
+    <li>Terapkan langkah operasional: Kalikan porsi pinjaman dengan suku bunga margin.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan porsi pinjaman 50% dan bunga margin 8%, saham wajib naik m.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -801,9 +801,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: Stagnan: tunai 0%, margin rugi bunga.</li>
-    <li>Memastikan perbandingan return tunai vs margin 3 skenario pada studi kasus numerik.</li>
+    <li>Perbandingan return tunai vs margin 3 skenario: Stagnan: tunai 0%, margin rugi bunga.</li>
     <li>Menyajikan tabel dampak margin pada skenario naik, stagnan, dan turun.</li>
+    <li>Patokan hitung: Pada harga tetap 100, pembeli tunai impas 0% sedangkan pengguna margin rugi -8% dari modal sendiri.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -812,9 +812,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Amati bagaimana biaya bunga tetap menggerus modal saat pasar datar.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 4D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 4D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Stagnan: tunai 0%, margin rugi bunga berdasarkan perbandingan return tunai vs margin 3 skenario.</li>
+    <li>Terapkan langkah operasional: Amati bagaimana biaya bunga tetap menggerus modal saat pasar datar.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada harga tetap 100, pembeli tunai impas 0% sedangkan pengguna m.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -842,9 +842,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Bab 1–4 (Margin) → Bab 5–10 (Valuta Asing).</li>
-    <li>Menjelaskan jembatan ke pembahasan valuta asing pada studi kasus numerik.</li>
+    <li>Jembatan ke pembahasan valuta asing: Bab 1–4 (Margin) → Bab 5–10 (Valuta Asing).</li>
     <li>Menandai transisi dari risiko leverage domestik menuju risiko nilai tukar lintas negara.</li>
+    <li>Patokan hitung: Membeli saham luar negeri secara margin memadukan risiko harga, bunga broker, dan kurs.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -853,9 +853,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat bahwa gabungan keduanya menghasilkan risiko ganda pada Bab 17.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 4E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 4E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Bab 1–4 berdasarkan jembatan ke pembahasan valuta asing.</li>
+    <li>Terapkan langkah operasional: Catat bahwa gabungan keduanya menghasilkan risiko ganda pada Bab 17.</li>
+    <li>Verifikasi angka uji terhadap hasil Membeli saham luar negeri secara margin memadukan risiko harga, b.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -890,9 +890,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: USD/IDR = 15.000 berarti 1 USD = 15.000 IDR.</li>
-    <li>Menunjukkan notasi base currency dan quote currency pada studi kasus numerik.</li>
+    <li>Notasi base currency dan quote currency: USD/IDR = 15.000 berarti 1 USD = 15.000 IDR.</li>
     <li>Membaca kuotasi X/Y sebagai harga 1 unit mata uang X dalam satuan Y.</li>
+    <li>Patokan hitung: Kenaikan USD/IDR dari 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -901,9 +901,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perhatikan selalu mata uang mana yang menjadi penyebut satuan 1 unit.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 5A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 5A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi USD/IDR = 15.000 berarti 1 USD = 15.000 IDR berdasarkan notasi base currency dan quote currency.</li>
+    <li>Terapkan langkah operasional: Perhatikan selalu mata uang mana yang menjadi penyebut satuan 1 unit.</li>
+    <li>Verifikasi angka uji terhadap hasil Kenaikan USD/IDR dari 15.000 ke 15.300 berarti USD menguat dan ID.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -931,9 +931,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Bid &lt; Mid &lt; Ask.</li>
-    <li>Memetakan kurs beli (bid) dan kurs jual (ask) pada studi kasus numerik.</li>
+    <li>Kurs beli (bid) dan kurs jual (ask): Bid di bawah  Mid di bawah  Ask.</li>
     <li>Membedakan harga saat bank membeli mata uang asing dan saat bank menjualnya.</li>
+    <li>Patokan hitung: Kuotasi 14.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -942,9 +942,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ingat prinsip praktis: bank selalu membeli murah dan menjual mahal terhadap nasabah.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 5B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 5B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Bid di bawah  Mid di bawah  Ask berdasarkan kurs beli (bid) dan kurs jual (ask).</li>
+    <li>Terapkan langkah operasional: Ingat prinsip praktis: bank selalu membeli murah dan menjual mahal terhadap nasabah.</li>
+    <li>Verifikasi angka uji terhadap hasil Kuotasi 14.950 / 15.050.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -972,9 +972,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: F &gt; S (forward premium); F &lt; S (forward discount).</li>
-    <li>Menyelaraskan kurs spot versus kurs forward pada studi kasus numerik.</li>
+    <li>Kurs spot versus kurs forward: F di atas  S (forward premium); F di bawah  S (forward discount).</li>
     <li>Memisahkan harga penyelesaian segera (T+2) dari harga kontrak masa depan terkunci.</li>
+    <li>Patokan hitung: Dengan S=15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -983,9 +983,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan kurs forward untuk mengunci arus kas ekspor-impor masa depan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 5C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 5C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi F di atas  S berdasarkan kurs spot versus kurs forward.</li>
+    <li>Terapkan langkah operasional: Gunakan kurs forward untuk mengunci arus kas ekspor-impor masa depan.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan S=15.000 dan bunga domestik lebih tinggi, forward 1 tahun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1013,9 +1013,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: %Δ_asing = (S_1 - S_0) / S_0.</li>
-    <li>Memvalidasi menghitung persen apresiasi &amp; depresiasi pada studi kasus numerik.</li>
+    <li>Menghitung persen apresiasi &amp; depresiasi: %Δ_asing = (S_1 - S_0) / S_0.</li>
     <li>Menghindari kekeliruan membalik basis persentase saat mata uang berubah.</li>
+    <li>Patokan hitung: USD/IDR bergerak 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1024,9 +1024,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu pakai basis S_0 (kurs awal) dalam kuotasi direct domestik.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 5D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 5D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi %Δ_asing = berdasarkan menghitung persen apresiasi &amp; depresiasi.</li>
+    <li>Terapkan langkah operasional: Selalu pakai basis S_0 (kurs awal) dalam kuotasi direct domestik.</li>
+    <li>Verifikasi angka uji terhadap hasil USD/IDR bergerak 15.000 → 15.750.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1054,9 +1054,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Utang valas naik saat mata uang lokal melemah.</li>
-    <li>Mengaitkan peta risiko transaksi mata uang pada studi kasus numerik.</li>
+    <li>Peta risiko transaksi mata uang: Utang valas naik saat mata uang lokal melemah.</li>
     <li>Mengenali dampak fluktuasi kurs terhadap nilai impor, utang valas, dan portofolio asing.</li>
+    <li>Patokan hitung: Importir dengan kewajiban USD 100.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1065,9 +1065,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pahami sumber eksposur sebelum masuk ke konversi kurs silang Bab 6.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 5E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 5E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Utang valas naik saat mata uang lokal melemah berdasarkan peta risiko transaksi mata uang.</li>
+    <li>Terapkan langkah operasional: Pahami sumber eksposur sebelum masuk ke konversi kurs silang Bab 6.</li>
+    <li>Verifikasi angka uji terhadap hasil Importir dengan kewajiban USD 100.000 menanggung tambahan biaya R.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1102,9 +1102,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Asing → Lokal: × S ;  Lokal → Asing: ÷ S.</li>
-    <li>Membedakan konversi satu arah direct dan inverse pada studi kasus numerik.</li>
+    <li>Konversi satu arah direct dan inverse: Asing → Lokal: × S ;  Lokal → Asing: ÷ S.</li>
     <li>Menentukan kapan harus mengalikan dan kapan membagi dengan nilai kurs.</li>
+    <li>Patokan hitung: Menukar Rp150.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1113,9 +1113,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu tulis unit mata uang agar pembilang dan penyebut saling mencoret.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 6A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 6A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Asing → Lokal: × S ;  Lokal → Asing: ÷ S berdasarkan konversi satu arah direct dan inverse.</li>
+    <li>Terapkan langkah operasional: Selalu tulis unit mata uang agar pembilang dan penyebut saling mencoret.</li>
+    <li>Verifikasi angka uji terhadap hasil Menukar Rp150.000.000 pada kurs USD/IDR 15.000 menghasilkan tepat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1143,9 +1143,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: EUR/IDR = (EUR/USD) × (USD/IDR).</li>
-    <li>Menguraikan menghitung kurs silang (cross rate) pada studi kasus numerik.</li>
+    <li>Menghitung kurs silang (cross rate): EUR/IDR = (EUR/USD) × (USD/IDR).</li>
     <li>Menurunkan kurs dua mata uang non-USD melalui mata uang perantara USD.</li>
+    <li>Patokan hitung: EUR/USD = 1,10 dan USD/IDR = 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1154,9 +1154,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun pecahan unit sehingga USD saling membatalkan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 6B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 6B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi EUR/IDR = berdasarkan menghitung kurs silang (cross rate).</li>
+    <li>Terapkan langkah operasional: Susun pecahan unit sehingga USD saling membatalkan.</li>
+    <li>Verifikasi angka uji terhadap hasil EUR/USD = 1,10 dan USD/IDR = 15.000 menghasilkan kurs silang EUR/.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1184,9 +1184,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: Ask_silang = Ask_1 × Ask_2 ; Bid_silang = Bid_1 × Bid_2.</li>
-    <li>Menganalisis kurs silang melibatkan bid-ask pada studi kasus numerik.</li>
+    <li>Kurs silang melibatkan bid-ask: Ask_silang = Ask_1 × Ask_2 ; Bid_silang = Bid_1 × Bid_2.</li>
     <li>Menghitung rentang bid dan ask yang lebih lebar akibat penggabungan dua spread.</li>
+    <li>Patokan hitung: Konversi dua tahap melalui USD umumnya lebih mahal daripada kuotasi langsung antarmata uang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1195,9 +1195,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Waspadai biaya konversi ganda saat menukar melalui mata uang perantara.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 6C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 6C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Ask_silang = Ask_1 × Ask_2 ; Bid_silang = Bid_1 × Bid_2 berdasarkan kurs silang melibatkan bid-ask.</li>
+    <li>Terapkan langkah operasional: Waspadai biaya konversi ganda saat menukar melalui mata uang perantara.</li>
+    <li>Verifikasi angka uji terhadap hasil Konversi dua tahap melalui USD umumnya lebih mahal daripada kuota.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1225,9 +1225,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: Spread% = (Ask - Bid) / Mid.</li>
-    <li>Memastikan menghitung biaya persentase spread pada studi kasus numerik.</li>
+    <li>Menghitung biaya persentase spread: Spread% = (Ask - Bid) / Mid.</li>
     <li>Mengukur besarnya biaya implisit dari jarak bid dan ask terhadap kurs tengah.</li>
+    <li>Patokan hitung: Pada 14.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1236,9 +1236,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan kurs tengah Mid = (Bid + Ask)/2 sebagai penyebut.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 6D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 6D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Spread% = berdasarkan menghitung biaya persentase spread.</li>
+    <li>Terapkan langkah operasional: Gunakan kurs tengah Mid = (Bid + Ask)/2 sebagai penyebut.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada 14.950/15.050 (Mid 15.000), spread adalah 100 atau 0,67%..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1266,9 +1266,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Modal_akhir = Modal_awal × (Bid / Ask).</li>
-    <li>Menjelaskan rekonsiliasi nilai konversi dua arah pada studi kasus numerik.</li>
+    <li>Rekonsiliasi nilai konversi dua arah: Modal_akhir = Modal_awal × (Bid / Ask).</li>
     <li>Membuktikan bahwa konversi bolak-balik selalu menyisakan kerugian sebesar spread.</li>
+    <li>Patokan hitung: Menukar 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1277,9 +1277,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan uji bolak-balik untuk mengecek kejujuran kuotasi penukar uang.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 6E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 6E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Modal_akhir = Modal_awal × berdasarkan rekonsiliasi nilai konversi dua arah.</li>
+    <li>Terapkan langkah operasional: Gunakan uji bolak-balik untuk mengecek kejujuran kuotasi penukar uang.</li>
+    <li>Verifikasi angka uji terhadap hasil Menukar 15.050.000 IDR → 1.000 USD → 14.950.000 IDR menyusutkan d.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1314,9 +1314,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: 1 + r_dom,valas = (1 + r_asing) × (S_1 / S_0).</li>
-    <li>Menunjukkan return domestik dari aset valas pada studi kasus numerik.</li>
+    <li>Return domestik dari aset valas: 1 + r_dom,valas = (1 + r_asing) × (S_1 / S_0).</li>
     <li>Menggabungkan imbal hasil bunga mata uang asing dengan perubahan kurs.</li>
+    <li>Patokan hitung: Deposito USD 4% saat USD menguat 5% memberi return rupiah (1,04×1,05)-1 = 9,20%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1325,9 +1325,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan kedua faktor pertumbuhan secara majemuk, bukan sekadar dijumlah.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 7A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 7A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi 1 + r_dom,valas = berdasarkan return domestik dari aset valas.</li>
+    <li>Terapkan langkah operasional: Kalikan kedua faktor pertumbuhan secara majemuk, bukan sekadar dijumlah.</li>
+    <li>Verifikasi angka uji terhadap hasil Deposito USD 4% saat USD menguat 5% memberi return rupiah (1,04×1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1355,9 +1355,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Bias perkalian = r_asing × %ΔS.</li>
-    <li>Memetakan pendekatan cepat r_asing + %δs pada studi kasus numerik.</li>
+    <li>Pendekatan cepat r_asing + %ΔS: Bias perkalian = r_asing × %ΔS.</li>
     <li>Menggunakan penjumlahan sederhana sebagai saringan mental dan mengukur biasnya.</li>
+    <li>Patokan hitung: Pada r_asing=4% dan %ΔS=5%, pendekatan 9,00% meleset 20 bps dari nilai eksak 9,20%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1366,9 +1366,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan selalu bentuk eksak bila suku bunga atau kurs bergerak tajam.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 7B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 7B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Bias perkalian = r_asing × %ΔS berdasarkan pendekatan cepat r_asing + %δs.</li>
+    <li>Terapkan langkah operasional: Gunakan selalu bentuk eksak bila suku bunga atau kurs bergerak tajam.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada r_asing=4% dan %ΔS=5%, pendekatan 9,00% meleset 20 bps dari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1396,9 +1396,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: S_1/S_0 = (1 + r_dom) / (1 + r_asing).</li>
-    <li>Menyelaraskan titik impas pergerakan kurs pada studi kasus numerik.</li>
+    <li>Titik impas pergerakan kurs: S_1/S_0 = (1 + r_dom) / (1 + r_asing).</li>
     <li>Mencari berapa persen mata uang asing boleh melemah sebelum return valas kalah dari domestik.</li>
+    <li>Patokan hitung: Deposito USD 4% vs IDR 6% impas bila USD menguat sekitar 1,92% selama setahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1407,9 +1407,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan suku bunga kedua mata uang untuk menentukan kurs impas.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 7C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 7C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi S_1/S_0 = berdasarkan titik impas pergerakan kurs.</li>
+    <li>Terapkan langkah operasional: Bandingkan suku bunga kedua mata uang untuk menentukan kurs impas.</li>
+    <li>Verifikasi angka uji terhadap hasil Deposito USD 4% vs IDR 6% impas bila USD menguat sekitar 1,92% se.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1437,9 +1437,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: FV_dom = M_0 · (1 + r_asing)^n · (S_n / S_0).</li>
-    <li>Memvalidasi efek bunga majemuk multi-tahun pada studi kasus numerik.</li>
+    <li>Efek bunga majemuk multi-tahun: FV_dom = M_0 · (1 + r_asing)^n · (S_n / S_0).</li>
     <li>Memodelkan akumulasi aset valas selama n tahun dengan skenario kurs majemuk.</li>
+    <li>Patokan hitung: Modal 150 juta di deposito USD 4% selama 3 tahun dengan kurs akhir 16.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1448,9 +1448,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Proyeksikan saldo dalam mata uang asal dulu baru konversikan ke rupiah di t=n.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 7D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 7D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi FV_dom = M_0 · berdasarkan efek bunga majemuk multi-tahun.</li>
+    <li>Terapkan langkah operasional: Proyeksikan saldo dalam mata uang asal dulu baru konversikan ke rupiah di t=n.</li>
+    <li>Verifikasi angka uji terhadap hasil Modal 150 juta di deposito USD 4% selama 3 tahun dengan kurs akhi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1478,9 +1478,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Terkunci via kontrak forward → tanpa risiko kurs.</li>
-    <li>Mengaitkan pengantar arbitrase tanpa risiko pada studi kasus numerik.</li>
+    <li>Pengantar arbitrase tanpa risiko: Terkunci via kontrak forward → tanpa risiko kurs.</li>
     <li>Menyiapkan intuisi kesetaraan return terlindung untuk paritas suku bunga Bab 8.</li>
+    <li>Patokan hitung: Bila return valas terlindung lebih besar dari domestik, peluang arbitrase langsung terbuka.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1489,9 +1489,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ganti S_1 ketidakpastian dengan kurs forward F terkunci.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 7E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 7E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Terkunci via kontrak forward → tanpa risiko kurs berdasarkan pengantar arbitrase tanpa risiko.</li>
+    <li>Terapkan langkah operasional: Ganti S_1 ketidakpastian dengan kurs forward F terkunci.</li>
+    <li>Verifikasi angka uji terhadap hasil Bila return valas terlindung lebih besar dari domestik, peluang a.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1526,9 +1526,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: F = S_0 · [(1 + r_dom) / (1 + r_asing)].</li>
-    <li>Membedakan persamaan covered interest rate parity (cip) pada studi kasus numerik.</li>
+    <li>Persamaan Covered Interest Rate Parity (CIP): F = S_0 · [(1 + r_dom) / (1 + r_asing)].</li>
     <li>Menurunkan hubungan keseimbangan antara kurs spot, kurs forward, dan kedua suku bunga.</li>
+    <li>Patokan hitung: Dengan S_0=15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1537,9 +1537,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan konvensi kuotasi selaras: bunga mata uang pembilang di atas.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 8A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 8A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi F = S_0 · [ berdasarkan persamaan covered interest rate parity (cip).</li>
+    <li>Terapkan langkah operasional: Pastikan konvensi kuotasi selaras: bunga mata uang pembilang di atas.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan S_0=15.000, r_dom=6%, r_asing=4% (1 tahun), kurs forward w.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1567,9 +1567,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: (F - S_0) / S_0 ≈ r_dom - r_asing.</li>
-    <li>Menguraikan premi dan diskon forward pada studi kasus numerik.</li>
+    <li>Premi dan diskon forward: (F - S_0) / S_0 ≈ r_dom - r_asing.</li>
     <li>Menghubungkan selisih forward-spot dengan diferensial suku bunga kedua negara.</li>
+    <li>Patokan hitung: Premi forward USD/IDR sekitar +1,92%, mencerminkan selisih bunga +2% IDR atas USD.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1578,9 +1578,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mata uang berbunga lebih tinggi selalu diperdagangkan diskon di pasar forward.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 8B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 8B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi  berdasarkan premi dan diskon forward.</li>
+    <li>Terapkan langkah operasional: Mata uang berbunga lebih tinggi selalu diperdagangkan diskon di pasar forward.</li>
+    <li>Verifikasi angka uji terhadap hasil Premi forward USD/IDR sekitar +1,92%, mencerminkan selisih bunga.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1608,9 +1608,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: r_covered = (1 + r_asing) · (F / S_0) - 1 = r_dom.</li>
-    <li>Menganalisis uji return terlindung (covered return) pada studi kasus numerik.</li>
+    <li>Uji return terlindung (covered return): r_covered = (1 + r_asing) · (F / S_0) - 1 = r_dom.</li>
     <li>Membuktikan return valas yang dikunci forward tepat menyamai suku bunga domestik.</li>
+    <li>Patokan hitung: Dengan F=15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1619,9 +1619,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusikan kurs forward pasar untuk mengecek kesetaraan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 8C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 8C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi r_covered = berdasarkan uji return terlindung (covered return).</li>
+    <li>Terapkan langkah operasional: Substitusikan kurs forward pasar untuk mengecek kesetaraan.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan F=15.288,46, return terlindung = (1,04 × 15.288,46/15.000).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1649,9 +1649,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: Pinjam → Spot → Deposito → Jual Forward.</li>
-    <li>Memastikan mekanisme arbitrase suku bunga tertutup pada studi kasus numerik.</li>
+    <li>Mekanisme arbitrase suku bunga tertutup: Pinjam → Spot → Deposito → Jual Forward.</li>
     <li>Menjelaskan langkah pinjam murah, konversi spot, simpan mahal, dan kunci forward.</li>
+    <li>Patokan hitung: Bila F terlalu tinggi (15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1660,9 +1660,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan seluruh transaksi dikunci serentak di t=0 untuk menghilangkan risiko pasar.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 8D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 8D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Pinjam → Spot → Deposito → Jual Forward berdasarkan mekanisme arbitrase suku bunga tertutup.</li>
+    <li>Terapkan langkah operasional: Pastikan seluruh transaksi dikunci serentak di t=0 untuk menghilangkan risiko pasar.</li>
+    <li>Verifikasi angka uji terhadap hasil Bila F terlalu tinggi (15.600 &gt; 15.288), pelaku pasar menjual USD.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1690,9 +1690,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: CIP mengikat kontrak; UIP berupa ekspektasi.</li>
-    <li>Menjelaskan covered vs uncovered parity (uip) pada studi kasus numerik.</li>
+    <li>Covered vs uncovered parity (UIP): CIP mengikat kontrak; UIP berupa ekspektasi.</li>
     <li>Membedakan hubungan pasti berbasis kontrak forward dari prediksi kurs spot masa depan.</li>
+    <li>Patokan hitung: Strategi carry trade bertaruh melanggar UIP namun tidak memiliki perlindungan forward.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1701,9 +1701,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jangan mencampur kepastian CIP dengan ramalan E(S_1) yang penuh risiko.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 8E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 8E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi CIP mengikat kontrak; UIP berupa ekspektasi berdasarkan covered vs uncovered parity (uip).</li>
+    <li>Terapkan langkah operasional: Jangan mencampur kepastian CIP dengan ramalan E(S_1) yang penuh risiko.</li>
+    <li>Verifikasi angka uji terhadap hasil Strategi carry trade bertaruh melanggar UIP namun tidak memiliki.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1738,9 +1738,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Laba ≈ (r_tinggi - r_rendah) + %ΔS.</li>
-    <li>Menunjukkan mekanisme carry trade dasar pada studi kasus numerik.</li>
+    <li>Mekanisme carry trade dasar: Laba ≈ (r_tinggi - r_rendah) + %ΔS.</li>
     <li>Meminjam di mata uang berbunga rendah untuk ditempatkan di mata uang berbunga tinggi.</li>
+    <li>Patokan hitung: Pinjam JPY 1%, investasikan di IDR 6%: selisih bunga kotor +5%/tahun sebelum pergerakan kurs.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1749,9 +1749,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ukur margin bunga positif terhadap risiko pelemahan kurs mata uang sasaran.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 9A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 9A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Laba ≈ berdasarkan mekanisme carry trade dasar.</li>
+    <li>Terapkan langkah operasional: Ukur margin bunga positif terhadap risiko pelemahan kurs mata uang sasaran.</li>
+    <li>Verifikasi angka uji terhadap hasil Pinjam JPY 1%, investasikan di IDR 6%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1779,9 +1779,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Kerugian kurs dalam satu pekan bisa menghapus bunga setahun.</li>
-    <li>Memetakan risiko pembalikan kurs mendadak pada studi kasus numerik.</li>
+    <li>Risiko pembalikan kurs mendadak: Kerugian kurs dalam satu pekan bisa menghapus bunga setahun.</li>
     <li>Menjelaskan sifat 'naik tangga, turun lift' pada posisi carry trade tanpa lindung nilai.</li>
+    <li>Patokan hitung: Penguatan mendadak JPY 10% langsung membuat peminjam merugi bersih sekitar -5% meski bunga positif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1790,9 +1790,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Waspadai gejolak sentimen risiko global (risk-off) yang memicu penutupan massal.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 9B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 9B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Kerugian kurs dalam satu pekan bisa menghapus bunga setahun berdasarkan risiko pembalikan kurs mendadak.</li>
+    <li>Terapkan langkah operasional: Waspadai gejolak sentimen risiko global (risk-off) yang memicu penutupan massal.</li>
+    <li>Verifikasi angka uji terhadap hasil Penguatan mendadak JPY 10% langsung membuat peminjam merugi bersi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1820,9 +1820,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: Biaya_hedge ≈ r_tinggi - r_rendah.</li>
-    <li>Menyelaraskan biaya lindung nilai (hedging cost) pada studi kasus numerik.</li>
+    <li>Biaya lindung nilai (hedging cost): Biaya_hedge ≈ r_tinggi - r_rendah.</li>
     <li>Membuktikan forward hedge pada mata uang berbunga tinggi memakan habis diferensial bunga.</li>
+    <li>Patokan hitung: Menutup risiko kurs USD/IDR 1 tahun lewat forward membutuhkan biaya sekitar 1,92%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1831,9 +1831,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan biaya kontrak forward terhadap eksposur kerugian yang dihindari.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 9C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 9C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Biaya_hedge ≈ r_tinggi - r_rendah berdasarkan biaya lindung nilai (hedging cost).</li>
+    <li>Terapkan langkah operasional: Bandingkan biaya kontrak forward terhadap eksposur kerugian yang dihindari.</li>
+    <li>Verifikasi angka uji terhadap hasil Menutup risiko kurs USD/IDR 1 tahun lewat forward membutuhkan bia.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1861,9 +1861,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: i_riil,IDR = (1 + i_USD)(1 + %ΔUSD/IDR) - 1.</li>
-    <li>Memvalidasi menghitung bunga silang efektif pinjaman valas pada studi kasus numerik.</li>
+    <li>Menghitung bunga silang efektif pinjaman valas: i_riil,IDR = (1 + i_USD)(1 + %ΔUSD/IDR) - 1.</li>
     <li>Mengukur biaya riil utang USD bagi perusahaan berpendapatan rupiah.</li>
+    <li>Patokan hitung: Utang USD berbunga 5% saat rupiah melemah 6%/tahun sebenarnya berbiaya efektif 11,30% dalam rupiah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1872,9 +1872,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gabungkan kupon pinjaman valas dengan proyeksi pelemahan tahunan mata uang lokal.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 9D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 9D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi i_riil,IDR = berdasarkan menghitung bunga silang efektif pinjaman valas.</li>
+    <li>Terapkan langkah operasional: Gabungkan kupon pinjaman valas dengan proyeksi pelemahan tahunan mata uang lokal.</li>
+    <li>Verifikasi angka uji terhadap hasil Utang USD berbunga 5% saat rupiah melemah 6%/tahun sebenarnya ber.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1902,9 +1902,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Pendapatan USD ↔ Utang USD.</li>
-    <li>Mengaitkan strategi pencocokan mata uang alami pada studi kasus numerik.</li>
+    <li>Strategi pencocokan mata uang alami: Pendapatan USD ↔ Utang USD.</li>
     <li>Menyelaraskan mata uang utang dengan mata uang pendapatan usaha (natural hedge).</li>
+    <li>Patokan hitung: Eksportir berpendapatan USD yang meminjam dalam USD otomatis terlindung dari gejolak USD/IDR.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1913,9 +1913,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kurangi kebutuhan kontrak derivatif mahal lewat kecocokan arus kas operasional.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 9E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 9E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Pendapatan USD ↔ Utang USD berdasarkan strategi pencocokan mata uang alami.</li>
+    <li>Terapkan langkah operasional: Kurangi kebutuhan kontrak derivatif mahal lewat kecocokan arus kas operasional.</li>
+    <li>Verifikasi angka uji terhadap hasil Eksportir berpendapatan USD yang meminjam dalam USD otomatis terl.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1950,9 +1950,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Forward = Spot + Forward Points.</li>
-    <li>Membedakan anatomi tabel kuotasi fx profesional pada studi kasus numerik.</li>
+    <li>Anatomi tabel kuotasi FX profesional: Forward = Spot + Forward Points.</li>
     <li>Mengenali kolom pasangan, bid, ask, spread, dan titik forward.</li>
+    <li>Patokan hitung: USD/IDR spot 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1961,9 +1961,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perhatikan skala desimalforward points agar tidak salah penempatan nol.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 10A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 10A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Forward = Spot + Forward Points berdasarkan anatomi tabel kuotasi fx profesional.</li>
+    <li>Terapkan langkah operasional: Perhatikan skala desimalforward points agar tidak salah penempatan nol.</li>
+    <li>Verifikasi angka uji terhadap hasil USD/IDR spot 15.000 dengan forward points +288,46 menghasilkan fo.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1991,9 +1991,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: Diferensial bunga mencerminkan diferensial inflasi.</li>
-    <li>Menguraikan menyandingkan suku bunga antarnegara pada studi kasus numerik.</li>
+    <li>Menyandingkan suku bunga antarnegara: Diferensial bunga mencerminkan diferensial inflasi.</li>
     <li>Menyusun tabel perbandingan bunga bebas risiko dan premi inflasi berbagai mata uang.</li>
+    <li>Patokan hitung: IDR 6%, USD 4%, EUR 3%, JPY 1% memetakan urutan besar forward points tiap pasangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2002,9 +2002,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan tenor setara (misal 3 bulan atau 1 tahun) di seluruh kolom.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 10B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 10B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Diferensial bunga mencerminkan diferensial inflasi berdasarkan menyandingkan suku bunga antarnegara.</li>
+    <li>Terapkan langkah operasional: Gunakan tenor setara (misal 3 bulan atau 1 tahun) di seluruh kolom.</li>
+    <li>Verifikasi angka uji terhadap hasil IDR 6%, USD 4%, EUR 3%, JPY 1% memetakan urutan besar forward poi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2032,9 +2032,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: Selisih F_pasar - F_CIP ≤ batas spread.</li>
-    <li>Menganalisis uji cepat konsistensi cip pada tabel pada studi kasus numerik.</li>
+    <li>Uji cepat konsistensi CIP pada tabel: Selisih F_pasar - F_CIP ≤ batas spread.</li>
     <li>Memeriksa apakah seluruh baris forward selaras dengan rumus CIP.</li>
+    <li>Patokan hitung: Dengan S=15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2043,9 +2043,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tandai penyimpangan mencolok untuk mendeteksi kesalahan input tabel.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 10C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 10C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Selisih F_pasar - F_CIP ≤ batas spread berdasarkan uji cepat konsistensi cip pada tabel.</li>
+    <li>Terapkan langkah operasional: Tandai penyimpangan mencolok untuk mendeteksi kesalahan input tabel.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan S=15.000, r_d=6%, r_f=4%, nilai teoritis berada di 15.288,.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2073,9 +2073,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: K(A/B) × K(B/A) = 1 ; K(A/C) = K(A/B) × K(B/C).</li>
-    <li>Memastikan mengonversi matriks kurs silang 3×3 pada studi kasus numerik.</li>
+    <li>Mengonversi matriks kurs silang 3×3: K(A/B) × K(B/A) = 1 ; K(A/C) = K(A/B) × K(B/C).</li>
     <li>Melengkapi tabel konversi timbal balik IDR, USD, dan EUR tanpa kehilangan simetri.</li>
+    <li>Patokan hitung: EUR/USD 1,10 × USD/IDR 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2084,9 +2084,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan perkalian diagonal sebagai uji audit internal tabel.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 10D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 10D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi K berdasarkan mengonversi matriks kurs silang 3×3.</li>
+    <li>Terapkan langkah operasional: Lakukan perkalian diagonal sebagai uji audit internal tabel.</li>
+    <li>Verifikasi angka uji terhadap hasil EUR/USD 1,10 × USD/IDR 15.000 = EUR/IDR 16.500 dan kebalikannya 1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2114,9 +2114,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Hindari order pasar saat likuiditas tipis.</li>
-    <li>Menjelaskan panduan membaca kuotasi saat volatil pada studi kasus numerik.</li>
+    <li>Panduan membaca kuotasi saat volatil: Hindari order pasar saat likuiditas tipis.</li>
     <li>Mewaspadai pelebaran mendadak spread bid-ask saat rilis data makro atau jam bursa sepi.</li>
+    <li>Patokan hitung: Spread yang normalnya 0,2% bisa melebar melampaui 1% ketika bank sentral mengumumkan suku bunga.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2125,9 +2125,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan limit order untuk mengunci batas kurs transaksi.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 10E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 10E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Hindari order pasar saat likuiditas tipis berdasarkan panduan membaca kuotasi saat volatil.</li>
+    <li>Terapkan langkah operasional: Gunakan limit order untuk mengunci batas kurs transaksi.</li>
+    <li>Verifikasi angka uji terhadap hasil Spread yang normalnya 0,2% bisa melebar melampaui 1% ketika bank.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2162,9 +2162,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Tulis unit eksplisit: (IDR/USD) × USD = IDR.</li>
-    <li>Menunjukkan salah arah kali atau bagi kurs pada studi kasus numerik.</li>
+    <li>Salah arah kali atau bagi kurs: Tulis unit eksplisit: (IDR/USD) × USD = IDR.</li>
     <li>Memeriksa satuan unit mata uang agar konversi tidak terbalik.</li>
+    <li>Patokan hitung: Mengalikan Rp15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2173,9 +2173,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan uji kewajaran besaran (USD selalu bernilai ribuan rupiah).</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Tulis unit eksplisit: berdasarkan salah arah kali atau bagi kurs.</li>
+    <li>Terapkan langkah operasional: Lakukan uji kewajaran besaran (USD selalu bernilai ribuan rupiah).</li>
+    <li>Verifikasi angka uji terhadap hasil Mengalikan Rp15.000 dengan 15.000 memberi angka tak masuk akal; s.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2203,9 +2203,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Nasabah beli di Ask; Nasabah jual di Bid.</li>
-    <li>Memetakan menukar posisi bid dan ask nasabah pada studi kasus numerik.</li>
+    <li>Menukar posisi bid dan ask nasabah: Nasabah beli di Ask; Nasabah jual di Bid.</li>
     <li>Menghindari bias menghitung transaksi memakai harga terbaik bagi bank.</li>
+    <li>Patokan hitung: Menghitung nilai tukar jual USD nasabah memakai ask 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2214,9 +2214,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ingat pihak bank selalu mengambil sisi harga yang menguntungkan bagi mereka.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Nasabah beli di Ask; Nasabah jual di Bid berdasarkan menukar posisi bid dan ask nasabah.</li>
+    <li>Terapkan langkah operasional: Ingat pihak bank selalu mengambil sisi harga yang menguntungkan bagi mereka.</li>
+    <li>Verifikasi angka uji terhadap hasil Menghitung nilai tukar jual USD nasabah memakai ask 15.050 melebi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2244,9 +2244,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: Bandingkan i_riil,IDR, bukan i_valas nominal.</li>
-    <li>Menyelaraskan mengira bunga asing rendah otomatis murah pada studi kasus numerik.</li>
+    <li>Mengira bunga asing rendah otomatis murah: Bandingkan i_riil,IDR, bukan i_valas nominal.</li>
     <li>Mengoreksi jebakan meminjam valas tanpa menambahkan proyeksi pelemahan kurs lokal.</li>
+    <li>Patokan hitung: Utang USD 5% terasa murah di atas kertas namun melampaui 11% dalam rupiah saat kurs melemah 6%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2255,9 +2255,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu sertakan skenario depresiasi +3% hingga +6%/tahun pada uji utang valas.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Bandingkan i_riil,IDR, bukan i_valas nominal berdasarkan mengira bunga asing rendah otomatis murah.</li>
+    <li>Terapkan langkah operasional: Selalu sertakan skenario depresiasi +3% hingga +6%/tahun pada uji utang valas.</li>
+    <li>Verifikasi angka uji terhadap hasil Utang USD 5% terasa murah di atas kertas namun melampaui 11% dala.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2285,9 +2285,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: Benar: (1 + r_f)(1 + %ΔS) - 1.</li>
-    <li>Memvalidasi menjumlahkan bunga dan %δs tanpa faktor silang pada studi kasus numerik.</li>
+    <li>Menjumlahkan bunga dan %ΔS tanpa faktor silang: Benar: (1 + r_f)(1 + %ΔS) - 1.</li>
     <li>Mencegah galat perkalian (r_f × %ΔS) pada return aset berfluktuasi tinggi.</li>
+    <li>Patokan hitung: Pada r_f=8% dan %ΔS=10%, penjumlahan 18% kurang catat 80 bps dari eksak 18,80%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2296,9 +2296,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pakai bentuk perkalian lengkap terutama saat salah satu angka &gt; 5%.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Benar: berdasarkan menjumlahkan bunga dan %δs tanpa faktor silang.</li>
+    <li>Terapkan langkah operasional: Pakai bentuk perkalian lengkap terutama saat salah satu angka &gt; 5%.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada r_f=8% dan %ΔS=10%, penjumlahan 18% kurang catat 80 bps dari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2326,9 +2326,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Untuk X/Y: F = S · (1+r_Y)/(1+r_X).</li>
-    <li>Mengaitkan membalik pembilang dan penyebut pada cip pada studi kasus numerik.</li>
+    <li>Membalik pembilang dan penyebut pada CIP: Untuk X/Y: F = S · (1+r_Y)/(1+r_X).</li>
     <li>Memastikan suku bunga mata uang yang dihitung nilainya berada di pembilang.</li>
+    <li>Patokan hitung: Jika USD/IDR dihitung memakai (1+r_USD)/(1+r_IDR), kurs forward justru tampak lebih rendah dari spot (keliru!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2337,9 +2337,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa apakah mata uang berbunga lebih tinggi mendapat diskon forward.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Untuk X/Y: F = S · berdasarkan membalik pembilang dan penyebut pada cip.</li>
+    <li>Terapkan langkah operasional: Periksa apakah mata uang berbunga lebih tinggi mendapat diskon forward.</li>
+    <li>Verifikasi angka uji terhadap hasil Jika USD/IDR dihitung memakai (1+r_USD)/(1+r_IDR), kurs forward j.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2367,9 +2367,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Biaya total = spread masuk + spread keluar.</li>
-    <li>Membedakan mengabaikan biaya spread berlapis pada studi kasus numerik.</li>
+    <li>Mengabaikan biaya spread berlapis: Biaya total = spread masuk + spread keluar.</li>
     <li>Menyadari penggerusan return akibat konversi dua arah lewat mata uang perantara.</li>
+    <li>Patokan hitung: Konversi IDR→USD→EUR→USD→IDR bisa memakan biaya total di atas 2%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2378,9 +2378,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih jalur konversi langsung atau platform ber-spread ketat.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 11F dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 11F konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Biaya total = spread masuk + spread keluar berdasarkan mengabaikan biaya spread berlapis.</li>
+    <li>Terapkan langkah operasional: Pilih jalur konversi langsung atau platform ber-spread ketat.</li>
+    <li>Verifikasi angka uji terhadap hasil Konversi IDR→USD→EUR→USD→IDR bisa memakan biaya total di atas 2%..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2415,9 +2415,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: Aset 100.000 = Pinjaman 50.000 + Ekuitas 50.000.</li>
-    <li>Menguraikan latihan neraca dan rasio margin awal pada studi kasus numerik.</li>
+    <li>Latihan neraca dan rasio margin awal: Aset 100.000 = Pinjaman 50.000 + Ekuitas 50.000.</li>
     <li>Menyusun neraca pembelian 1.000 lembar @100 dengan IM=50%.</li>
+    <li>Patokan hitung: Di harga 85: aset 85.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2426,9 +2426,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ubah harga saham ke 85 lalu hitung rasio margin baru.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 12A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 12A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Aset 100.000 = Pinjaman 50.000 + Ekuitas 50.000 berdasarkan latihan neraca dan rasio margin awal.</li>
+    <li>Terapkan langkah operasional: Ubah harga saham ke 85 lalu hitung rasio margin baru.</li>
+    <li>Verifikasi angka uji terhadap hasil Di harga 85.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2456,9 +2456,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: P_call = 50.000 / [1.000 · 0,70].</li>
-    <li>Menganalisis latihan harga pemicu margin call pada studi kasus numerik.</li>
+    <li>Latihan harga pemicu margin call: P_call = 50.000 / [1.000 · 0,70].</li>
     <li>Menghitung P_call untuk akun A pada MM=30%.</li>
+    <li>Patokan hitung: Hasil eksak: P_call = 71,43 (uji balik: ekuitas 21.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2467,9 +2467,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusi balik P_call ke rumus ekuitas/aset untuk membuktikan rasio tepat 30%.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 12B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 12B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi P_call = 50.000 / [1.000 · 0,70] berdasarkan latihan harga pemicu margin call.</li>
+    <li>Terapkan langkah operasional: Substitusi balik P_call ke rumus ekuitas/aset untuk membuktikan rasio tepat 30%.</li>
+    <li>Verifikasi angka uji terhadap hasil Hasil eksak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2497,9 +2497,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: Kas = 0,30(65.000) - (65.000 - 50.000).</li>
-    <li>Memastikan latihan setoran kas pemulihan call pada studi kasus numerik.</li>
+    <li>Latihan setoran kas pemulihan call: Kas = 0,30(65.000) - (65.000 - 50.000).</li>
     <li>Menghitung kas masuk wajib bila harga jatuh ke 65 pada MM=30%.</li>
+    <li>Patokan hitung: Ekuitas saat ini 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2508,9 +2508,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan rasio margin baru setelah setoran tepat kembali ke 30%.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 12C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 12C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Kas = 0,30 berdasarkan latihan setoran kas pemulihan call.</li>
+    <li>Terapkan langkah operasional: Pastikan rasio margin baru setelah setoran tepat kembali ke 30%.</li>
+    <li>Verifikasi angka uji terhadap hasil Ekuitas saat ini 15.000, dibutuhkan 19.500 → wajib setor 4.500 tu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2538,9 +2538,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: ROE = [Δ(nP) - 4.000] / 50.000.</li>
-    <li>Menjelaskan latihan roe bersih dengan bunga 8% pada studi kasus numerik.</li>
+    <li>Latihan ROE bersih dengan bunga 8%: ROE = [Δ(nP) - 4.000] / 50.000.</li>
     <li>Menghitung return tahunan pada skenario harga naik ke 120 dan turun ke 80.</li>
+    <li>Patokan hitung: Naik ke 120: ROE = +32,00%; Turun ke 80: ROE = -48,00%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2549,9 +2549,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan kedua skenario terhadap investasi tunai tanpa margin.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 12D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 12D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi ROE = [Δ berdasarkan latihan roe bersih dengan bunga 8%.</li>
+    <li>Terapkan langkah operasional: Bandingkan kedua skenario terhadap investasi tunai tanpa margin.</li>
+    <li>Verifikasi angka uji terhadap hasil Naik ke 120.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2579,9 +2579,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Aset = Utang + Ekuitas di setiap skenario.</li>
-    <li>Menunjukkan audit kunci bab 12 pada studi kasus numerik.</li>
+    <li>Audit kunci Bab 12: Aset = Utang + Ekuitas di setiap skenario.</li>
     <li>Memverifikasi seluruh keseimbangan neraca dan uji balik rasio margin.</li>
+    <li>Patokan hitung: Keempat soal Bab 12 terverifikasi penuh tanpa selisih pembulatan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2590,9 +2590,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan bunga dihitung dari saldo pinjaman L, bukan total pembelian.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 12E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 12E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Aset = Utang + Ekuitas di setiap skenario berdasarkan audit kunci bab 12.</li>
+    <li>Terapkan langkah operasional: Pastikan bunga dihitung dari saldo pinjaman L, bukan total pembelian.</li>
+    <li>Verifikasi angka uji terhadap hasil Keempat soal Bab 12 terverifikasi penuh tanpa selisih pembulatan..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2627,9 +2627,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Beli di 15.050; Jual di 14.950.</li>
-    <li>Memetakan latihan konversi bid-ask dan spread pada studi kasus numerik.</li>
+    <li>Latihan konversi bid-ask dan spread: Beli di 15.050; Jual di 14.950.</li>
     <li>Menghitung hasil tukar bolak-balik USD 10.000 pada 14.950/15.050.</li>
+    <li>Patokan hitung: Selisih bolak-balik Rp1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2638,9 +2638,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung biaya nominal rupiah serta persentase spread.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 13A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 13A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Beli di 15.050; Jual di 14.950 berdasarkan latihan konversi bid-ask dan spread.</li>
+    <li>Terapkan langkah operasional: Hitung biaya nominal rupiah serta persentase spread.</li>
+    <li>Verifikasi angka uji terhadap hasil Selisih bolak-balik Rp1.000.000 atau 0,67% dari nilai tengah..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2668,9 +2668,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: EUR/IDR = 1,10 × 15.000.</li>
-    <li>Menyelaraskan latihan kurs silang eur/idr pada studi kasus numerik.</li>
+    <li>Latihan kurs silang EUR/IDR: EUR/IDR = 1,10 × 15.000.</li>
     <li>Menurunkan EUR/IDR dari EUR/USD=1,10 dan USD/IDR=15.000.</li>
+    <li>Patokan hitung: Kurs silang 16.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2679,9 +2679,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan kedua kurs lalu tukar Rp33.000.000 ke EUR.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 13B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 13B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi EUR/IDR = 1,10 × 15.000 berdasarkan latihan kurs silang eur/idr.</li>
+    <li>Terapkan langkah operasional: Kalikan kedua kurs lalu tukar Rp33.</li>
+    <li>Verifikasi angka uji terhadap hasil Kurs silang 16.500,00; Rp33.000.000 tepat menghasilkan EUR 2.000..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2709,9 +2709,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: (1,04 × 1,05) - 1.</li>
-    <li>Memvalidasi latihan return rupiah deposito usd pada studi kasus numerik.</li>
+    <li>Latihan return rupiah deposito USD: (1,04 × 1,05) - 1.</li>
     <li>Menghitung return efektif dari deposito USD 4% saat USD naik 5%.</li>
+    <li>Patokan hitung: Return rupiah eksak 9,20% (unggul +3,20% dibanding deposito lokal).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2720,9 +2720,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan terhadap hasil deposito rupiah 6%.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 13C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 13C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi  berdasarkan latihan return rupiah deposito usd.</li>
+    <li>Terapkan langkah operasional: Bandingkan terhadap hasil deposito rupiah 6%.</li>
+    <li>Verifikasi angka uji terhadap hasil Return rupiah eksak 9,20% (unggul +3,20% dibanding deposito lokal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2750,9 +2750,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: F = 15.000 × (1,06 / 1,04).</li>
-    <li>Mengaitkan latihan kurs forward cip 1 tahun pada studi kasus numerik.</li>
+    <li>Latihan kurs forward CIP 1 tahun: F = 15.000 × (1,06 / 1,04).</li>
     <li>Menghitung F dari S_0=15.000, r_IDR=6%, r_USD=4%.</li>
+    <li>Patokan hitung: Forward wajar F = 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2761,9 +2761,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji return terlindung guna membuktikan ketiadaan arbitrase.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 13D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 13D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi F = 15.000 × berdasarkan latihan kurs forward cip 1 tahun.</li>
+    <li>Terapkan langkah operasional: Uji return terlindung guna membuktikan ketiadaan arbitrase.</li>
+    <li>Verifikasi angka uji terhadap hasil Forward wajar F = 15.288,46 dan return terlindung tepat 6,00%..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2791,9 +2791,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Uji balik bolak-balik seluruh angka konversi.</li>
-    <li>Membedakan audit kunci bab 13 pada studi kasus numerik.</li>
+    <li>Audit kunci Bab 13: Uji balik bolak-balik seluruh angka konversi.</li>
     <li>Memastikan keselarasan unit mata uang dan konsistensi CIP pada A–D.</li>
+    <li>Patokan hitung: Audit Bab 13 lolos: EUR/IDR=16.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2802,9 +2802,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek agar diskon/premi forward searah diferensial bunga.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 13E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 13E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Uji balik bolak-balik seluruh angka konversi berdasarkan audit kunci bab 13.</li>
+    <li>Terapkan langkah operasional: Cek agar diskon/premi forward searah diferensial bunga.</li>
+    <li>Verifikasi angka uji terhadap hasil Audit Bab 13 lolos.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2839,9 +2839,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: Bandingkan biaya terkunci vs skenario depresiasi +5%.</li>
-    <li>Menguraikan pembayaran tagihan impor 90 hari lagi pada studi kasus numerik.</li>
+    <li>Pembayaran tagihan impor 90 hari lagi: Bandingkan biaya terkunci vs skenario depresiasi +5%.</li>
     <li>Membandingkan opsi tanpa hedge vs kunci forward untuk tagihan USD 100.000.</li>
+    <li>Patokan hitung: Mengunci forward di 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2850,9 +2850,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung kepastian anggaran arus kas untuk manajemen.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 14A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 14A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Bandingkan biaya terkunci vs skenario depresiasi +5% berdasarkan pembayaran tagihan impor 90 hari lagi.</li>
+    <li>Terapkan langkah operasional: Hitung kepastian anggaran arus kas untuk manajemen.</li>
+    <li>Verifikasi angka uji terhadap hasil Mengunci forward di 15.100 mematok tagihan Rp1,51 miliar dan meli.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2880,9 +2880,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: i_riil = (1,05)(1+%ΔS) - 1.</li>
-    <li>Menganalisis menghitung biaya riil pinjaman usd perusahaan pada studi kasus numerik.</li>
+    <li>Menghitung biaya riil pinjaman USD perusahaan: i_riil = (1,05)(1+%ΔS) - 1.</li>
     <li>Mengevaluasi utang modal kerja USD 5% dibanding IDR 9% saat rupiah berisiko melemah.</li>
+    <li>Patokan hitung: Rupiah hanya perlu melemah 3,81%/tahun agar utang USD 5% sama mahalnya dengan IDR 9%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2891,9 +2891,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari titik impas depresiasi di mana kedua utang sama mahalnya.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 14B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 14B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi i_riil = berdasarkan menghitung biaya riil pinjaman usd perusahaan.</li>
+    <li>Terapkan langkah operasional: Cari titik impas depresiasi di mana kedua utang sama mahalnya.</li>
+    <li>Verifikasi angka uji terhadap hasil Rupiah hanya perlu melemah 3,81%/tahun agar utang USD 5% sama mah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2921,9 +2921,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: r_IDR = (1 + r_saham,USD)(1 + %ΔS) - 1.</li>
-    <li>Memastikan investasi saham as bagi investor indonesia pada studi kasus numerik.</li>
+    <li>Investasi saham AS bagi investor Indonesia: r_IDR = (1 + r_saham,USD)(1 + %ΔS) - 1.</li>
     <li>Menggabungkan imbal hasil saham USD dengan perubahan kurs USD/IDR.</li>
+    <li>Patokan hitung: Saham AS naik +10% sementara USD menguat +4% menghasilkan return rupiah +14,40%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2932,9 +2932,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pisahkan sumber keuntungan dari performa emiten vs gerak kurs.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 14C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 14C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi r_IDR = berdasarkan investasi saham as bagi investor indonesia.</li>
+    <li>Terapkan langkah operasional: Pisahkan sumber keuntungan dari performa emiten vs gerak kurs.</li>
+    <li>Verifikasi angka uji terhadap hasil Saham AS naik +10% sementara USD menguat +4% menghasilkan return.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2962,9 +2962,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Biaya_total = Kurs_tengah × (1 + markup).</li>
-    <li>Menjelaskan perjalanan luar negeri &amp; biaya kartu kredit pada studi kasus numerik.</li>
+    <li>Perjalanan luar negeri &amp; biaya kartu kredit: Biaya_total = Kurs_tengah × (1 + markup).</li>
     <li>Menghitung beban total transaksi valas dengan markup bank 2% di atas kurs tengah.</li>
+    <li>Patokan hitung: Markup 2% atas tagihan USD 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2973,9 +2973,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan penukaran di bank lokal vs tarik tunai di ATM negara tujuan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 14D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 14D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Biaya_total = Kurs_tengah × berdasarkan perjalanan luar negeri &amp; biaya kartu kredit.</li>
+    <li>Terapkan langkah operasional: Bandingkan penukaran di bank lokal vs tarik tunai di ATM negara tujuan.</li>
+    <li>Verifikasi angka uji terhadap hasil Markup 2% atas tagihan USD 2.000 pada kurs 15.000 menambah biaya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3003,9 +3003,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Identifikasi → Uji ±5% → Hedge.</li>
-    <li>Menunjukkan daftar periksa eksposur luar negeri pada studi kasus numerik.</li>
+    <li>Daftar periksa eksposur luar negeri: Identifikasi → Uji ±5% → Hedge.</li>
     <li>Menyusun tiga langkah mitigasi: identifikasi mata uang, hitung sensitivitas, dan tentukan batas hedge.</li>
+    <li>Patokan hitung: Eksposur terukur memudahkan manajemen menentukan porsi hedging 50%–100%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3014,9 +3014,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan aturan konsisten untuk menjaga stabilitas arus kas.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 14E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 14E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Identifikasi → Uji ±5% → Hedge berdasarkan daftar periksa eksposur luar negeri.</li>
+    <li>Terapkan langkah operasional: Terapkan aturan konsisten untuk menjaga stabilitas arus kas.</li>
+    <li>Verifikasi angka uji terhadap hasil Eksposur terukur memudahkan manajemen menentukan porsi hedging 50.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3051,9 +3051,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Spread% ≈ (Ask - Bid) / Spot_bulat.</li>
-    <li>Memetakan aturan mental persen spread pada studi kasus numerik.</li>
+    <li>Aturan mental persen spread: Spread% ≈ (Ask - Bid) / Spot_bulat.</li>
     <li>Menaksir biaya tersembunyi dari selisih harga beli-jual terhadap angka bulat kurs.</li>
+    <li>Patokan hitung: Jika jarak bid-ask adalah Rp75 pada kurs 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3062,9 +3062,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan patokan cepat Rp150/USD ≈ 1% pada kurs 15.000.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 15A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 15A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Spread% ≈ berdasarkan aturan mental persen spread.</li>
+    <li>Terapkan langkah operasional: Gunakan patokan cepat Rp150/USD ≈ 1% pada kurs 15.</li>
+    <li>Verifikasi angka uji terhadap hasil Jika jarak bid-ask adalah Rp75 pada kurs 15.000, biaya spread sat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3092,9 +3092,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: ΔF ≈ S_0 · (r_d - r_f).</li>
-    <li>Menyelaraskan menaksir forward points dari selisih bunga pada studi kasus numerik.</li>
+    <li>Menaksir forward points dari selisih bunga: ΔF ≈ S_0 · (r_d - r_f).</li>
     <li>Memperkirakan kurs forward 1 tahun tanpa kalkulator.</li>
+    <li>Patokan hitung: Selisih 2% atas 15.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3103,9 +3103,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan kurs spot dengan selisih persen suku bunga.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 15B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 15B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi ΔF ≈ S_0 · berdasarkan menaksir forward points dari selisih bunga.</li>
+    <li>Terapkan langkah operasional: Kalikan kurs spot dengan selisih persen suku bunga.</li>
+    <li>Verifikasi angka uji terhadap hasil Selisih 2% atas 15.000 langsung menaksir tambahan +300 (sekitar 1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3133,9 +3133,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: Total_biaya = Komisi + (P_nominal × Spread%/2).</li>
-    <li>Memvalidasi membandingkan dua penyedia layanan fx pada studi kasus numerik.</li>
+    <li>Membandingkan dua penyedia layanan FX: Total_biaya = Komisi + (P_nominal × Spread%/2).</li>
     <li>Menggabungkan komisi tetap dan spread tersembunyi ke satu angka biaya total.</li>
+    <li>Patokan hitung: Platform ber-komisi nol tetapi spread 1% lebih mahal bagi transfer besar dibanding komisi tetap Rp100.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3144,9 +3144,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji nilai transaksi kecil vs besar untuk menemukan pemenang biaya.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 15C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 15C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Total_biaya = Komisi + berdasarkan membandingkan dua penyedia layanan fx.</li>
+    <li>Terapkan langkah operasional: Uji nilai transaksi kecil vs besar untuk menemukan pemenang biaya.</li>
+    <li>Verifikasi angka uji terhadap hasil Platform ber-komisi nol tetapi spread 1% lebih mahal bagi transfe.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3174,9 +3174,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Markup = |Kurs_ditawarkan - Kurs_tengah| / Kurs_tengah.</li>
-    <li>Mengaitkan deteksi markup tersembunyi pada 'bebas komisi' pada studi kasus numerik.</li>
+    <li>Deteksi markup tersembunyi pada 'bebas komisi': Markup = |Kurs_ditawarkan - Kurs_tengah| / Kurs_tengah.</li>
     <li>Mengecek selisih kuotasi penyedia terhadap kurs tengah resmi pasar.</li>
+    <li>Patokan hitung: Layanan '0% komisi' yang memakai kurs 14.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3185,9 +3185,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu bandingkan harga bersih akhir yang diterima dalam mata uang tujuan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 15D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 15D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Markup = |Kurs_ditawarkan - Kurs_tengah| / Kurs_tengah berdasarkan deteksi markup tersembunyi pada 'bebas komisi'.</li>
+    <li>Terapkan langkah operasional: Selalu bandingkan harga bersih akhir yang diterima dalam mata uang tujuan.</li>
+    <li>Verifikasi angka uji terhadap hasil Layanan '0% komisi' yang memakai kurs 14.700 saat kurs tengah 15..</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3215,9 +3215,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Gunakan rumus eksak saat selisih bunga &gt; 5%.</li>
-    <li>Membedakan kalibrasi aturan cepat terhadap eksak pada studi kasus numerik.</li>
+    <li>Kalibrasi aturan cepat terhadap eksak: Gunakan rumus eksak saat selisih bunga di atas  5%.</li>
     <li>Mencatat batas galat aturan aproksimasi pada negara inflasi tinggi.</li>
+    <li>Patokan hitung: Pada selisih bunga 10%, pendekatan linear meleset nyata dari rasio CIP eksak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3226,9 +3226,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung ulang dengan (1+r_d)/(1+r_f) untuk mata uang bergejolak.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 15E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 15E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Gunakan rumus eksak saat selisih bunga di atas  5% berdasarkan kalibrasi aturan cepat terhadap eksak.</li>
+    <li>Terapkan langkah operasional: Hitung ulang dengan (1+r_d)/(1+r_f) untuk mata uang bergejolak.</li>
+    <li>Verifikasi angka uji terhadap hasil Pada selisih bunga 10%, pendekatan linear meleset nyata dari rasi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3263,9 +3263,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: σ_margin = σ_aset / IM.</li>
-    <li>Menguraikan volatilitas berlipat pada ekuitas ber-margin pada studi kasus numerik.</li>
+    <li>Volatilitas berlipat pada ekuitas ber-margin: σ_margin = σ_aset / IM.</li>
     <li>Membuktikan deviasi standar return ekuitas membesar sebesar faktor leverage.</li>
+    <li>Patokan hitung: Aset ber-volatilitas 15%/tahun menjadi 30%/tahun bila didanai 50% margin.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3274,9 +3274,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perhitungkan bahwa leverage 2× menggandakan risiko statistik portofolio.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 16A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 16A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi σ_margin = σ_aset / IM berdasarkan volatilitas berlipat pada ekuitas ber-margin.</li>
+    <li>Terapkan langkah operasional: Perhitungkan bahwa leverage 2× menggandakan risiko statistik portofolio.</li>
+    <li>Verifikasi angka uji terhadap hasil Aset ber-volatilitas 15%/tahun menjadi 30%/tahun bila didanai 50%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3304,9 +3304,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: Eksekusi stop loss tidak dijamin tepat di titik pemicu.</li>
-    <li>Menganalisis risiko gap-down melewati harga stop loss pada studi kasus numerik.</li>
+    <li>Risiko gap-down melewati harga stop loss: Eksekusi stop loss tidak dijamin tepat di titik pemicu.</li>
     <li>Memahami bahaya pembukaan harga loncat turun akibat berita negatif semalam.</li>
+    <li>Patokan hitung: Bila saham langsung dibuka turun -25% melewati batas P_call, kerugian ekuitas membesar seketika.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3315,9 +3315,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hindari memegang posisi margin penuh menjelang rilis laporan kinerja penting.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 16B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 16B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Eksekusi stop loss tidak dijamin tepat di titik pemicu berdasarkan risiko gap-down melewati harga stop loss.</li>
+    <li>Terapkan langkah operasional: Hindari memegang posisi margin penuh menjelang rilis laporan kinerja penting.</li>
+    <li>Verifikasi angka uji terhadap hasil Bila saham langsung dibuka turun -25% melewati batas P_call, keru.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3345,9 +3345,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: i_margin floating menekan margin keuntungan.</li>
-    <li>Memastikan risiko kenaikan suku bunga margin pada studi kasus numerik.</li>
+    <li>Risiko kenaikan suku bunga margin: i_margin floating menekan margin keuntungan.</li>
     <li>Mengukur efek lonjakan bunga pinjaman broker terhadap keuntungan bersih.</li>
+    <li>Patokan hitung: Kenaikan bunga margin dari 8% ke 12% langsung menggerus tambahan 4% dari porsi pinjaman tiap tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3356,9 +3356,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pantau syarat perubahan suku bunga broker di perjanjian akun.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 16C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 16C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi i_margin floating menekan margin keuntungan berdasarkan risiko kenaikan suku bunga margin.</li>
+    <li>Terapkan langkah operasional: Pantau syarat perubahan suku bunga broker di perjanjian akun.</li>
+    <li>Verifikasi angka uji terhadap hasil Kenaikan bunga margin dari 8% ke 12% langsung menggerus tambahan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3386,9 +3386,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Menambah utang saat rugi mempercepat margin call.</li>
-    <li>Menjelaskan psikologi dan jebakan averaging down pada studi kasus numerik.</li>
+    <li>Psikologi dan jebakan averaging down: Menambah utang saat rugi mempercepat margin call.</li>
     <li>Menunjukkan bahaya menambah pinjaman margin saat saham terus jatuh.</li>
+    <li>Patokan hitung: Membeli lagi saham yang jatuh dengan sisa margin menaikkan eksposur di arah tren turun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3397,9 +3397,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Patuhi batas kerugian maksimum sebelum memasuki transaksi.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 16D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 16D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Menambah utang saat rugi mempercepat margin call berdasarkan psikologi dan jebakan averaging down.</li>
+    <li>Terapkan langkah operasional: Patuhi batas kerugian maksimum sebelum memasuki transaksi.</li>
+    <li>Verifikasi angka uji terhadap hasil Membeli lagi saham yang jatuh dengan sisa margin menaikkan ekspos.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3427,9 +3427,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Siapkan kas cadangan dan batasi leverage moderat.</li>
-    <li>Menunjukkan aturan batas aman penggunaan leverage pada studi kasus numerik.</li>
+    <li>Aturan batas aman penggunaan leverage: Siapkan kas cadangan dan batasi leverage moderat.</li>
     <li>Merangkum rasio aman cadangan kas agar terhindar dari likuidasi paksa.</li>
+    <li>Patokan hitung: Menjaga rasio margin aktual jauh di atas MM memberi ketenangan menghadapi koreksi normal pasar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3438,9 +3438,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tutup pemahaman risiko murni sebelum menggabungkan margin dan FX di Bab 17.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 16E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 16E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Siapkan kas cadangan dan batasi leverage moderat berdasarkan aturan batas aman penggunaan leverage.</li>
+    <li>Terapkan langkah operasional: Tutup pemahaman risiko murni sebelum menggabungkan margin dan FX di Bab 17.</li>
+    <li>Verifikasi angka uji terhadap hasil Menjaga rasio margin aktual jauh di atas MM memberi ketenangan me.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3475,9 +3475,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: ROE_IDR = (1 + ROE_margin,USD)(S_1/S_0) - 1.</li>
-    <li>Memetakan membeli saham asing memakai margin pada studi kasus numerik.</li>
+    <li>Membeli saham asing memakai margin: ROE_IDR = (1 + ROE_margin,USD)(S_1/S_0) - 1.</li>
     <li>Menggabungkan rumus ROE margin dengan konversi kurs pada awal dan akhir investasi.</li>
+    <li>Patokan hitung: ROE margin USD +20% saat USD menguat +4% melonjak ke +24,8% dalam rupiah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3486,9 +3486,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pantau tiga sumber risiko simultan: harga saham, bunga broker, dan kurs.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 17A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 17A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi ROE_IDR = berdasarkan membeli saham asing memakai margin.</li>
+    <li>Terapkan langkah operasional: Pantau tiga sumber risiko simultan: harga saham, bunga broker, dan kurs.</li>
+    <li>Verifikasi angka uji terhadap hasil ROE margin USD +20% saat USD menguat +4% melonjak ke +24,8% dalam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3516,9 +3516,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: Nilai kolateral lokal tergerus dari dua sisi.</li>
-    <li>Menyelaraskan margin call ganda saat aset dan kurs turun pada studi kasus numerik.</li>
+    <li>Margin call ganda saat aset dan kurs turun: Nilai kolateral lokal tergerus dari dua sisi.</li>
     <li>Menunjukkan kondisi terburuk ketika harga saham dan nilai tukar melemah bersamaan.</li>
+    <li>Patokan hitung: Penurunan saham -15% dan kurs -8% memangkas nilai kolateral domestik hampir -22% sekaligus.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3527,9 +3527,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ukur margin call dalam mata uang pinjaman yang digunakan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 17B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 17B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Nilai kolateral lokal tergerus dari dua sisi berdasarkan margin call ganda saat aset dan kurs turun.</li>
+    <li>Terapkan langkah operasional: Ukur margin call dalam mata uang pinjaman yang digunakan.</li>
+    <li>Verifikasi angka uji terhadap hasil Penurunan saham -15% dan kurs -8% memangkas nilai kolateral domes.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3557,9 +3557,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: Leverage 3×: +5% bunga menjadi +15%, -10% kurs menjadi -30%.</li>
-    <li>Memvalidasi carry trade ber-leverage margin pada studi kasus numerik.</li>
+    <li>Carry trade ber-leverage margin: Leverage 3×: +5% bunga menjadi +15%, -10% kurs menjadi -30%.</li>
     <li>Menjelaskan perbesaran margin bunga maupun risiko kejatuhan kurs pada carry trade.</li>
+    <li>Patokan hitung: Satu pekan gejolak mata uang dapat melikuidasi posisi carry trade ber-leverage tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3568,9 +3568,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Waspadai panggilan margin otomatis saat nilai tukar berbalik cepat.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 17C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 17C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Leverage 3×: +5% bunga menjadi +15%, -10% kurs menjadi -30% berdasarkan carry trade ber-leverage margin.</li>
+    <li>Terapkan langkah operasional: Waspadai panggilan margin otomatis saat nilai tukar berbalik cepat.</li>
+    <li>Verifikasi angka uji terhadap hasil Satu pekan gejolak mata uang dapat melikuidasi posisi carry trade.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3598,9 +3598,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Hedging menyisakan murni risiko harga saham &amp; bunga.</li>
-    <li>Mengaitkan menutup risiko kurs dengan forward pada akun margin pada studi kasus numerik.</li>
+    <li>Menutup risiko kurs dengan forward pada akun margin: Hedging menyisakan murni risiko harga saham &amp; bunga.</li>
     <li>Memanfaatkan kontrak forward guna menghilangkan komponen %ΔS dari persamaan ROE.</li>
+    <li>Patokan hitung: Mengunci nilai tukar membuat investor hanya fokus memantau kinerja fundamental emiten asing.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3609,9 +3609,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung biaya forward terlebih dahulu agar margin keuntungan tetap positif.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 17D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 17D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Hedging menyisakan murni risiko harga saham &amp; bunga berdasarkan menutup risiko kurs dengan forward pada akun margin.</li>
+    <li>Terapkan langkah operasional: Hitung biaya forward terlebih dahulu agar margin keuntungan tetap positif.</li>
+    <li>Verifikasi angka uji terhadap hasil Mengunci nilai tukar membuat investor hanya fokus memantau kinerj.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3639,9 +3639,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Yield (B16) · Saham (B17) · Margin &amp; FX (B18).</li>
-    <li>Membedakan rekapitulasi lintas buku cabang 04 pada studi kasus numerik.</li>
+    <li>Rekapitulasi lintas buku cabang 04: Yield (B16) · Saham (B17) · Margin &amp; FX (B18).</li>
     <li>Menyambungkan seluruh pengetahuan Buku 16, 17, dan 18 menjadi satu keahlian utuh.</li>
+    <li>Patokan hitung: Ketiga buku membekali kemampuan menilai obligasi, ekuitas, leverage, dan kurs secara terpadu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3650,9 +3650,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tinjau keterkaitan nilai waktu uang di seluruh instrumen pasar modal.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 17E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 17E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Yield berdasarkan rekapitulasi lintas buku cabang 04.</li>
+    <li>Terapkan langkah operasional: Tinjau keterkaitan nilai waktu uang di seluruh instrumen pasar modal.</li>
+    <li>Verifikasi angka uji terhadap hasil Ketiga buku membekali kemampuan menilai obligasi, ekuitas, levera.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3687,9 +3687,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memvalidasi elemen pokok: S_0 = 15.000; r_IDR = 6%; r_USD = 4%.</li>
-    <li>Menguraikan spesifikasi kontrak dan jadwal pembayaran pada studi kasus numerik.</li>
+    <li>Spesifikasi kontrak dan jadwal pembayaran: S_0 = 15.000; r_IDR = 6%; r_USD = 4%.</li>
     <li>Mendokumentasikan nilai tagihan USD 100.000, jatuh tempo 1 tahun, dan kurs spot 15.000.</li>
+    <li>Patokan hitung: Dengan harga jual lokal tetap Rp1,70 miliar, batas kurs impas operasional adalah 17.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3698,9 +3698,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tetapkan target biaya rupiah maksimum guna menjaga margin penjualan.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 18A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 18A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi S_0 = 15.000; r_IDR = 6%; r_USD = 4% berdasarkan spesifikasi kontrak dan jadwal pembayaran.</li>
+    <li>Terapkan langkah operasional: Tetapkan target biaya rupiah maksimum guna menjaga margin penjualan.</li>
+    <li>Verifikasi angka uji terhadap hasil Dengan harga jual lokal tetap Rp1,70 miliar, batas kurs impas ope.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3728,9 +3728,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Mengaitkan elemen pokok: Laba = Pendapatan - (100.000 × S_1).</li>
-    <li>Menganalisis skenario tanpa hedge pada tiga kondisi kurs pada studi kasus numerik.</li>
+    <li>Skenario tanpa hedge pada tiga kondisi kurs: Laba = Pendapatan - (100.000 × S_1).</li>
     <li>Menguji laba rugi importir saat kurs turun (14.500), tetap (15.000), dan naik (16.500).</li>
+    <li>Patokan hitung: Jika USD melonjak ke 16.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3739,9 +3739,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi kerentanan arus kas pada skenario terburuk.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 18B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 18B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Laba = Pendapatan - berdasarkan skenario tanpa hedge pada tiga kondisi kurs.</li>
+    <li>Terapkan langkah operasional: Evaluasi kerentanan arus kas pada skenario terburuk.</li>
+    <li>Verifikasi angka uji terhadap hasil Jika USD melonjak ke 16.500, laba kotor menyusut drastis dari Rp2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3769,9 +3769,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membedakan elemen pokok: F = 15.288,46 → Tagihan terkunci.</li>
-    <li>Memastikan skenario kunci forward cip pada studi kasus numerik.</li>
+    <li>Skenario kunci forward CIP: F = 15.288,46 → Tagihan terkunci.</li>
     <li>Mengunci kepastian biaya memakai kontrak forward 1 tahun wajar.</li>
+    <li>Patokan hitung: Kontrak forward mengunci biaya Rp1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3780,9 +3780,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan laba pasti terkunci terhadap variasi skenario tanpa hedge.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 18C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 18C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi F = 15.288,46 → Tagihan terkunci berdasarkan skenario kunci forward cip.</li>
+    <li>Terapkan langkah operasional: Bandingkan laba pasti terkunci terhadap variasi skenario tanpa hedge.</li>
+    <li>Verifikasi angka uji terhadap hasil Kontrak forward mengunci biaya Rp1.528,85 juta sehingga mengamank.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3810,9 +3810,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menguraikan elemen pokok: Total biaya = Nilai Forward + Bunga lokal.</li>
-    <li>Menjelaskan skenario pembiayaan modal kerja (margin/pinjaman) pada studi kasus numerik.</li>
+    <li>Skenario pembiayaan modal kerja (margin/pinjaman): Total biaya = Nilai Forward + Bunga lokal.</li>
     <li>Menambahkan bunga pinjaman 6% jika importir belum memiliki kas penuh di t=0.</li>
+    <li>Patokan hitung: Jika mendanai lewat pinjaman domestik, pastikan perputaran penjualan barang lebih cepat dari jatuh tempo.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3821,9 +3821,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa apakah laba bersih tetap memadai setelah beban bunga.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 18D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 18D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Total biaya = Nilai Forward + Bunga lokal berdasarkan skenario pembiayaan modal kerja (margin/pinjaman).</li>
+    <li>Terapkan langkah operasional: Periksa apakah laba bersih tetap memadai setelah beban bunga.</li>
+    <li>Verifikasi angka uji terhadap hasil Jika mendanai lewat pinjaman domestik, pastikan perputaran penjua.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3851,9 +3851,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menganalisis elemen pokok: Keputusan: Kunci minimal 70% eksposur USD.</li>
-    <li>Menunjukkan rekomendasi akhir manajemen risiko impor pada studi kasus numerik.</li>
+    <li>Rekomendasi akhir manajemen risiko impor: Keputusan: Kunci minimal 70% eksposur USD.</li>
     <li>Menyajikan keputusan akhir terpadu: hedging bertahap, disiplin anggaran, dan batas kurs.</li>
+    <li>Patokan hitung: Strategi lindung nilai menjaga stabilitas operasional perusahaan di tengah ketidakpastian kurs.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3862,9 +3862,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lanjutkan evaluasi selisih jual-beli secara mendalam di Bab 19.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 18E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 18E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Keputusan: Kunci minimal 70% eksposur USD berdasarkan rekomendasi akhir manajemen risiko impor.</li>
+    <li>Terapkan langkah operasional: Lanjutkan evaluasi selisih jual-beli secara mendalam di Bab 19.</li>
+    <li>Verifikasi angka uji terhadap hasil Strategi lindung nilai menjaga stabilitas operasional perusahaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3899,9 +3899,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan elemen pokok: Biaya satu arah ≈ 0,5 × (Ask - Bid).</li>
-    <li>Memetakan anatomi biaya implisit spread pada studi kasus numerik.</li>
+    <li>Anatomi biaya implisit spread: Biaya satu arah ≈ 0,5 × (Ask - Bid).</li>
     <li>Menguraikan bagaimana broker memperoleh imbalan dari jarak bid-ask tanpa menulis kata komisi.</li>
+    <li>Patokan hitung: Jarak Rp100/USD setara biaya implisit Rp50/USD dari kurs tengah untuk tiap arah transaksi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3910,9 +3910,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung biaya rupiah sebenarnya pada setiap ukuran transaksi.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 19A dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 19A konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Biaya satu arah ≈ 0,5 × berdasarkan anatomi biaya implisit spread.</li>
+    <li>Terapkan langkah operasional: Hitung biaya rupiah sebenarnya pada setiap ukuran transaksi.</li>
+    <li>Verifikasi angka uji terhadap hasil Jarak Rp100/USD setara biaya implisit Rp50/USD dari kurs tengah u.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3940,9 +3940,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menjelaskan elemen pokok: Total biaya = Spread + Biaya kawat (wire fee).</li>
-    <li>Menyelaraskan perbandingan biaya bank konvensional vs digital pada studi kasus numerik.</li>
+    <li>Perbandingan biaya bank konvensional vs digital: Total biaya = Spread + Biaya kawat (wire fee).</li>
     <li>Menyandingkan struktur spread bank tradisional terhadap penyedia FX modern.</li>
+    <li>Patokan hitung: Spread bank konvensional 1,0% memakan Rp15 juta per Rp1,5 miliar, dibanding penyedia ketat 0,25% (Rp3,75 juta).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3951,9 +3951,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan ambang volume di mana negosiasi kurs khusus bank mulai tersedia.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 19B dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 19B konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Total biaya = Spread + Biaya kawat berdasarkan perbandingan biaya bank konvensional vs digital.</li>
+    <li>Terapkan langkah operasional: Tentukan ambang volume di mana negosiasi kurs khusus bank mulai tersedia.</li>
+    <li>Verifikasi angka uji terhadap hasil Spread bank konvensional 1,0% memakan Rp15 juta per Rp1,5 miliar,.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3981,9 +3981,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menunjukkan elemen pokok: Volume tukar = |Ekspor_USD - Impor_USD|.</li>
-    <li>Memvalidasi dampak netting arus kas masuk dan keluar pada studi kasus numerik.</li>
+    <li>Dampak netting arus kas masuk dan keluar: Volume tukar = |Ekspor_USD - Impor_USD|.</li>
     <li>Mengurangi kebutuhan konversi dengan saling memotong tagihan ekspor dan impor bermata uang sama.</li>
+    <li>Patokan hitung: Netting USD 80.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3992,9 +3992,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Simpan penerimaan USD di rekening valas untuk membayar kewajiban USD berikutnya.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 19C dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 19C konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Volume tukar = |Ekspor_USD - Impor_USD| berdasarkan dampak netting arus kas masuk dan keluar.</li>
+    <li>Terapkan langkah operasional: Simpan penerimaan USD di rekening valas untuk membayar kewajiban USD berikutnya.</li>
+    <li>Verifikasi angka uji terhadap hasil Netting USD 80.000 dari ekspor dan impor USD 100.000 memangkas vo.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -4022,9 +4022,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memetakan elemen pokok: Cari jalur langsung dengan likuiditas tertinggi.</li>
-    <li>Mengaitkan menghindari biaya konversi berlapis pada studi kasus numerik.</li>
+    <li>Menghindari biaya konversi berlapis: Cari jalur langsung dengan likuiditas tertinggi.</li>
     <li>Mencegah perpindahan antar tiga mata uang yang menggandakan potongan spread.</li>
+    <li>Patokan hitung: Menghindari konversi berputar menghemat 0,4%–0,8% di setiap siklus pembayaran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4033,9 +4033,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji perbandingan harga akhir antara jalur langsung dan melalui USD.</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 19D dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 19D konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Cari jalur langsung dengan likuiditas tertinggi berdasarkan menghindari biaya konversi berlapis.</li>
+    <li>Terapkan langkah operasional: Uji perbandingan harga akhir antara jalur langsung dan melalui USD.</li>
+    <li>Verifikasi angka uji terhadap hasil Menghindari konversi berputar menghemat 0,4%–0,8% di setiap siklu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -4063,9 +4063,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menyelaraskan elemen pokok: Margin · FX · CIP · Efisiensi Spread.</li>
-    <li>Membedakan rekapitulasi akhir dan penutup buku 18 pada studi kasus numerik.</li>
+    <li>Rekapitulasi akhir dan penutup Buku 18: Margin · FX · CIP · Efisiensi Spread.</li>
     <li>Menyintesis penguasaan margin, FX, paritas bunga, dan efisiensi biaya konversi.</li>
+    <li>Patokan hitung: Pemahaman gabungan ini menyiapkan pembaca melangkah ke cabang 05 (Arus Kas Umum, Portofolio, dan Imunisasi).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -4074,9 +4074,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tandai tuntasnya cabang 04 (Instrumen Pendapatan Tetap dan Pasar Modal).</p>
   <ul>
-    <li>Tetapkan seluruh parameter input 19E dari data pasar atau kontrak.</li>
-    <li>Pastikan satuan persen dan periode waktu pada 19E konsisten.</li>
-    <li>Lakukan uji kewajaran tanda serta besaran keluaran.</li>
+    <li>Susun ekspresi Margin · FX · CIP · Efisiensi Spread berdasarkan rekapitulasi akhir dan penutup buku 18.</li>
+    <li>Terapkan langkah operasional: Tandai tuntasnya cabang 04 (Instrumen Pendapatan Tetap dan Pasar Modal).</li>
+    <li>Verifikasi angka uji terhadap hasil Pemahaman gabungan ini menyiapkan pembaca melangkah ke cabang 05.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
