@@ -1839,7 +1839,7 @@
   <h4>Tujuan</h4>
   <p>Menghitung nilai n_H dan K_0,5 dari regresi linear log[v₀/(V_max−v₀)] versus log[S].</p>
   <h4>Poin bahasan</h4>
-  <p>Persamaan Hill: v₀ = V_max[S]^{n_H} / (K_0,5^{n_H} + [S]^{n_H}); n_H > 1 kooperativitas positif, n_H = 1 nonkooperatif, n_H < 1 kooperativitas negatif (Hill, 1910; Berg et al. ed. 9, Bab 8).</p>
+  <p>Persamaan Hill: v₀ = V_max[S]^{n_H} / (K_0,5^{n_H} + [S]^{n_H}); n_H > 1 kooperativitas positif, n_H = 1 nonkooperatif, n_H < 1 kooperativitas negatif Sumber: Berg et al., Biochemistry ed. 9 (2019), Bab 8; Hill (1910).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Koefisien Hill (n_H), plot Hill, K_0,5.</p>
   <h4>Rumus &amp; prosedur</h4>
