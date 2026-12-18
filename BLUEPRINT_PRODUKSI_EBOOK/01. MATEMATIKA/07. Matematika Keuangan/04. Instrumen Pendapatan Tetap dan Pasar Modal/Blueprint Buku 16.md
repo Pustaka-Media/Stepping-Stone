@@ -52,9 +52,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun garis waktu dari t=0 (-P) sampai jatuh tempo (C_n+F) untuk menyusun persamaan NPV=0.</p>
   <ul>
-    <li>Susun ekspresi y = IRR berdasarkan arus kas masuk dan pengertian yield.</li>
-    <li>Terapkan langkah operasional: Susun garis waktu dari t=0 (-P) sampai jatuh tempo (C_n+F) untuk menyusun persamaan NPV=0.</li>
-    <li>Verifikasi angka uji terhadap hasil F=1.000, kupon 80/tahun, beli 950, n=5 memberi total kas 1.400 da.</li>
+    <li>Gunakan relasi y = IRR({-P, C_1..C_n, F}) sebagai dasar analisis pada arus kas masuk dan pengertian yield.</li>
+    <li>Jalankan prosedur: Susun garis waktu dari t=0 (-P) sampai jatuh tempo (C_n+F) untuk menyusun persamaan NPV=0.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: F=1.000, kupon 80/tahun, beli 950, n=5 memberi total kas 1.400 dan IRR 9,30%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -93,9 +93,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan nilai kupon tahunan tetap C terhadap harga pasar mutakhir P.</p>
   <ul>
-    <li>Susun ekspresi C = c · F berdasarkan kupon tetap versus yield pasar.</li>
-    <li>Terapkan langkah operasional: Bandingkan nilai kupon tahunan tetap C terhadap harga pasar mutakhir P.</li>
-    <li>Verifikasi angka uji terhadap hasil Kupon 8% selalu membayar 80/tahun, namun harga turun ke 950 menga.</li>
+    <li>Gunakan relasi C = c · F (konstan), sedangkan y bergerak invers terhadap P sebagai dasar analisis pada kupon tetap versus yield pasar.</li>
+    <li>Jalankan prosedur: Bandingkan nilai kupon tahunan tetap C terhadap harga pasar mutakhir P.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Kupon 8% selalu membayar 80/tahun, namun harga turun ke 950 mengangkat yield pasar ke 9,30%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -134,9 +134,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung selisih (P - F) terlebih dahulu guna menetapkan jenis obligasi.</p>
   <ul>
-    <li>Susun ekspresi P di bawah  F ⇔ y di atas  c; P = F ⇔ y = c; P di atas  F ⇔ y di bawah  c berdasarkan status diskon, par, dan premi.</li>
-    <li>Terapkan langkah operasional: Hitung selisih (P - F) terlebih dahulu guna menetapkan jenis obligasi.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada c=8%.</li>
+    <li>Gunakan relasi P di bawah  F ⇔ y di atas  c; P = F ⇔ y = c; P di atas  F ⇔ y di bawah  c sebagai dasar analisis pada status diskon, par, dan premi.</li>
+    <li>Jalankan prosedur: Hitung selisih (P - F) terlebih dahulu guna menetapkan jenis obligasi.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada c=8%: harga 950 (diskon, y=9,30%); harga 1.000 (par, y=8%); harga 1.050 (premi, y=6,79%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -175,9 +175,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pisahkan C/P_awal sebagai income yield dan (P_akhir - P_awal)/P_awal sebagai price return.</p>
   <ul>
-    <li>Susun ekspresi Return = berdasarkan pendapatan kupon dan capital gain.</li>
-    <li>Terapkan langkah operasional: Pisahkan C/P_awal sebagai income yield dan (P_akhir - P_awal)/P_awal sebagai price return.</li>
-    <li>Verifikasi angka uji terhadap hasil Beli 950, terima kupon 80, akhir tahun 975 menghasilkan porsi kup.</li>
+    <li>Gunakan relasi Return = (C + ΔP) / P_awal sebagai dasar analisis pada pendapatan kupon dan capital gain.</li>
+    <li>Jalankan prosedur: Pisahkan C/P_awal sebagai income yield dan (P_akhir - P_awal)/P_awal sebagai price return.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Beli 950, terima kupon 80, akhir tahun 975 menghasilkan porsi kupon 8,42% ditambah capital gain 2,63%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -216,9 +216,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan selisih desimal Δy dengan 10.000 untuk melaporkannya dalam satuan bps.</p>
   <ul>
-    <li>Susun ekspresi 1 bps = 0,01% = 0,0001 berdasarkan satuan basis poin (bps).</li>
-    <li>Terapkan langkah operasional: Kalikan selisih desimal Δy dengan 10.</li>
-    <li>Verifikasi angka uji terhadap hasil Pergeseran yield dari 7,45% ke 8,20% setara kenaikan 75 bps (+0,0.</li>
+    <li>Gunakan relasi 1 bps = 0,01% = 0,0001 sebagai dasar analisis pada satuan basis poin (bps).</li>
+    <li>Jalankan prosedur: Kalikan selisih desimal Δy dengan 10.000 untuk melaporkannya dalam satuan bps.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pergeseran yield dari 7,45% ke 8,20% setara kenaikan 75 bps (+0,0075).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -264,9 +264,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bagi kupon tahunan (bukan per semester) dengan harga bersih pasar tanpa bunga akrual.</p>
   <ul>
-    <li>Susun ekspresi CY = C_tahunan / P_bersih berdasarkan formula current yield dasar.</li>
-    <li>Terapkan langkah operasional: Bagi kupon tahunan (bukan per semester) dengan harga bersih pasar tanpa bunga akrual.</li>
-    <li>Verifikasi angka uji terhadap hasil Obligasi kupon 8% seharga 950 menghasilkan CY = 80 / 950 = 8,42%..</li>
+    <li>Gunakan relasi CY = C_tahunan / P_bersih sebagai dasar analisis pada formula current yield dasar.</li>
+    <li>Jalankan prosedur: Bagi kupon tahunan (bukan per semester) dengan harga bersih pasar tanpa bunga akrual.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Obligasi kupon 8% seharga 950 menghasilkan CY = 80 / 950 = 8,42%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -305,9 +305,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung CY di kedua sisi par untuk melihat efek penyebut P.</p>
   <ul>
-    <li>Susun ekspresi Diskon: CY di atas  c; Premi: CY di bawah  c berdasarkan cy pada diskon versus premi.</li>
-    <li>Terapkan langkah operasional: Hitung CY di kedua sisi par untuk melihat efek penyebut P.</li>
-    <li>Verifikasi angka uji terhadap hasil Kupon 8%.</li>
+    <li>Gunakan relasi Diskon: CY di atas  c; Premi: CY di bawah  c sebagai dasar analisis pada cy pada diskon versus premi.</li>
+    <li>Jalankan prosedur: Hitung CY di kedua sisi par untuk melihat efek penyebut P.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Kupon 8%: harga 950 memberi CY 8,42%, sedangkan harga 1.050 menurunkan CY ke 7,62%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -346,9 +346,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji selisih CY terhadap YTM agar tidak keliru memilih obligasi premi tinggi.</p>
   <ul>
-    <li>Susun ekspresi Bias = YTM - CY ≈ berdasarkan keterbatasan mengabaikan jatuh tempo.</li>
-    <li>Terapkan langkah operasional: Uji selisih CY terhadap YTM agar tidak keliru memilih obligasi premi tinggi.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada P=950 tenor 5 tahun, CY (8,42%) melewatkan tambahan modal 50.</li>
+    <li>Gunakan relasi Bias = YTM - CY ≈ (F - P) / (n · P) sebagai dasar analisis pada keterbatasan mengabaikan jatuh tempo.</li>
+    <li>Jalankan prosedur: Uji selisih CY terhadap YTM agar tidak keliru memilih obligasi premi tinggi.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada P=950 tenor 5 tahun, CY (8,42%) melewatkan tambahan modal 50 hingga tertinggal dari YTM (9,30%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -387,9 +387,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perhatikan bahwa pokok deposito kembali utuh 100%, sedangkan harga obligasi berfluktuasi.</p>
   <ul>
-    <li>Susun ekspresi Spread_kas = CY - i_deposito berdasarkan perbandingan cy dan bunga deposito.</li>
-    <li>Terapkan langkah operasional: Perhatikan bahwa pokok deposito kembali utuh 100%, sedangkan harga obligasi berfluktuasi.</li>
-    <li>Verifikasi angka uji terhadap hasil Obligasi ber-CY 8,42% menawarkan arus kupon lebih tinggi 92 bps d.</li>
+    <li>Gunakan relasi Spread_kas = CY - i_deposito sebagai dasar analisis pada perbandingan cy dan bunga deposito.</li>
+    <li>Jalankan prosedur: Perhatikan bahwa pokok deposito kembali utuh 100%, sedangkan harga obligasi berfluktuasi.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Obligasi ber-CY 8,42% menawarkan arus kupon lebih tinggi 92 bps dibanding deposito 7,50% namun membawa risiko pasar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -428,9 +428,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Amati bagaimana nilai sekarang pelunasan pokok F·v^n mengecil menuju nol pada tenor puluhan tahun.</p>
   <ul>
-    <li>Susun ekspresi lim_{n→∞} YTM = CY berdasarkan konvergensi cy ke ytm pada tenor panjang.</li>
-    <li>Terapkan langkah operasional: Amati bagaimana nilai sekarang pelunasan pokok F·v^n mengecil menuju nol pada tenor puluhan tahun.</li>
-    <li>Verifikasi angka uji terhadap hasil Selisih YTM−CY di n=5 adalah 0,87%, namun di n=30 selisih tersebu.</li>
+    <li>Gunakan relasi lim_{n→∞} YTM = CY sebagai dasar analisis pada konvergensi cy ke ytm pada tenor panjang.</li>
+    <li>Jalankan prosedur: Amati bagaimana nilai sekarang pelunasan pokok F·v^n mengecil menuju nol pada tenor puluhan tahun.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Selisih YTM−CY di n=5 adalah 0,87%, namun di n=30 selisih tersebut menyusut tajam di bawah 0,15%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -476,9 +476,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Samakan sisi kiri (harga pasar P) dengan nilai sekarang seluruh kupon dan nominal.</p>
   <ul>
-    <li>Susun ekspresi P = C · a_{n,y} + F · berdasarkan ytm sebagai tingkat diskonto keseimbangan.</li>
-    <li>Terapkan langkah operasional: Samakan sisi kiri (harga pasar P) dengan nilai sekarang seluruh kupon dan nominal.</li>
-    <li>Verifikasi angka uji terhadap hasil Untuk P=950, C=80, F=1.000, n=5, akar unik persamaan berada tepat.</li>
+    <li>Gunakan relasi P = C · a_{n,y} + F · (1 + y)^{-n} sebagai dasar analisis pada ytm sebagai tingkat diskonto keseimbangan.</li>
+    <li>Jalankan prosedur: Samakan sisi kiri (harga pasar P) dengan nilai sekarang seluruh kupon dan nominal.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Untuk P=950, C=80, F=1.000, n=5, akar unik persamaan berada tepat pada y = 9,30%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -517,9 +517,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Substitusikan nilai tebakan y lalu perbaiki hingga galat harga |f(y)| &lt; 0,01.</p>
   <ul>
-    <li>Susun ekspresi f berdasarkan penyelesaian ytm kupon tahunan.</li>
-    <li>Terapkan langkah operasional: Substitusikan nilai tebakan y lalu perbaiki hingga galat harga |f(y)| &lt; 0,01.</li>
-    <li>Verifikasi angka uji terhadap hasil Substitusi balik y=9,30% mengembalikan harga 950,00 tanpa selisih.</li>
+    <li>Gunakan relasi f(y) = C · a_{n,y} + F · v^n - P = 0 sebagai dasar analisis pada penyelesaian ytm kupon tahunan.</li>
+    <li>Jalankan prosedur: Substitusikan nilai tebakan y lalu perbaiki hingga galat harga |f(y)| &lt; 0,01.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Substitusi balik y=9,30% mengembalikan harga 950,00 tanpa selisih.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -558,9 +558,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan periode 2n dan kupon C/2, lalu gandakan yield semesteran yang ditemukan.</p>
   <ul>
-    <li>Susun ekspresi BEY = 2 · y_s ;  EAR = berdasarkan kupon semesteran dan bond equivalent yield.</li>
-    <li>Terapkan langkah operasional: Gunakan periode 2n dan kupon C/2, lalu gandakan yield semesteran yang ditemukan.</li>
-    <li>Verifikasi angka uji terhadap hasil Obligasi 5 tahun kupon 6% semesteran harga 940 memberi y_s=3,73%,.</li>
+    <li>Gunakan relasi BEY = 2 · y_s ;  EAR = (1 + y_s)^2 - 1 sebagai dasar analisis pada kupon semesteran dan bond equivalent yield.</li>
+    <li>Jalankan prosedur: Gunakan periode 2n dan kupon C/2, lalu gandakan yield semesteran yang ditemukan.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Obligasi 5 tahun kupon 6% semesteran harga 940 memberi y_s=3,73%, BEY=7,46%, EAR=7,60%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -599,9 +599,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ambil akar pangkat n dari rasio nominal terhadap harga beli lalu kurangi 1.</p>
   <ul>
-    <li>Susun ekspresi y_zcb = berdasarkan obligasi tanpa kupon (zero-coupon).</li>
-    <li>Terapkan langkah operasional: Ambil akar pangkat n dari rasio nominal terhadap harga beli lalu kurangi 1.</li>
-    <li>Verifikasi angka uji terhadap hasil Zero-coupon nominal 1.000 dijual 747,26 tenor 5 tahun menghasilka.</li>
+    <li>Gunakan relasi y_zcb = (F / P)^{1/n} - 1 sebagai dasar analisis pada obligasi tanpa kupon (zero-coupon).</li>
+    <li>Jalankan prosedur: Ambil akar pangkat n dari rasio nominal terhadap harga beli lalu kurangi 1.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Zero-coupon nominal 1.000 dijual 747,26 tenor 5 tahun menghasilkan y = 6,00%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -640,9 +640,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa ketiga syarat sebelum menyamakan YTM proyeksi dengan return aktual.</p>
   <ul>
-    <li>Susun ekspresi 1) Hold to maturity; 2) Tanpa gagal bayar; 3) Reinvestasi = y berdasarkan tiga asumsi utama di balik ytm.</li>
-    <li>Terapkan langkah operasional: Periksa ketiga syarat sebelum menyamakan YTM proyeksi dengan return aktual.</li>
-    <li>Verifikasi angka uji terhadap hasil Jika reinvestasi kupon 80/tahun hanya 6% (bukan 8%), return aktua.</li>
+    <li>Gunakan relasi 1) Hold to maturity; 2) Tanpa gagal bayar; 3) Reinvestasi = y sebagai dasar analisis pada tiga asumsi utama di balik ytm.</li>
+    <li>Jalankan prosedur: Periksa ketiga syarat sebelum menyamakan YTM proyeksi dengan return aktual.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Jika reinvestasi kupon 80/tahun hanya 6% (bukan 8%), return aktual meleset turun menjadi 7,73%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -688,9 +688,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tambahkan amortisasi diskon tahunan rata-rata ke kupon lalu bagi dengan harga tengah.</p>
   <ul>
-    <li>Susun ekspresi y_est = [C + berdasarkan taksiran cepat approximate ytm.</li>
-    <li>Terapkan langkah operasional: Tambahkan amortisasi diskon tahunan rata-rata ke kupon lalu bagi dengan harga tengah.</li>
-    <li>Verifikasi angka uji terhadap hasil P=950, F=1.000, C=80, n=5 menghasilkan y_est = 90 / 975 = 9,23% (.</li>
+    <li>Gunakan relasi y_est = [C + (F - P)/n] / [(F + P)/2] sebagai dasar analisis pada taksiran cepat approximate ytm.</li>
+    <li>Jalankan prosedur: Tambahkan amortisasi diskon tahunan rata-rata ke kupon lalu bagi dengan harga tengah.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: P=950, F=1.000, C=80, n=5 menghasilkan y_est = 90 / 975 = 9,23% (eksak 9,30%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -729,9 +729,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung harga pada dua tingkat bunga berdekatan (jarak 0,5%–1%) yang mengapit P_pasar.</p>
   <ul>
-    <li>Susun ekspresi P berdasarkan menentukan dua suku bunga pengurung.</li>
-    <li>Terapkan langkah operasional: Hitung harga pada dua tingkat bunga berdekatan (jarak 0,5%–1%) yang mengapit P_pasar.</li>
-    <li>Verifikasi angka uji terhadap hasil Uji 9% memberi 961,10 (&gt;950) dan uji 10% memberi 924,18 (&lt;950), j.</li>
+    <li>Gunakan relasi P(y_L) di atas  P_pasar di atas  P(y_H) sebagai dasar analisis pada menentukan dua suku bunga pengurung.</li>
+    <li>Jalankan prosedur: Hitung harga pada dua tingkat bunga berdekatan (jarak 0,5%–1%) yang mengapit P_pasar.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Uji 9% memberi 961,10 (&gt;950) dan uji 10% memberi 924,18 (&lt;950), jadi YTM berada di antara 9%–10%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -770,9 +770,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung rasio jarak harga lalu kalikan dengan lebar selang bunga (y_H - y_L).</p>
   <ul>
-    <li>Susun ekspresi y ≈ y_L + berdasarkan rumus interpolasi linear dua titik.</li>
-    <li>Terapkan langkah operasional: Hitung rasio jarak harga lalu kalikan dengan lebar selang bunga (y_H - y_L).</li>
-    <li>Verifikasi angka uji terhadap hasil Dari (9%; 961,10) dan (10%; 924,18), interpolasi menuju 950 membe.</li>
+    <li>Gunakan relasi y ≈ y_L + (y_H - y_L) · [P(y_L) - P] / [P(y_L) - P(y_H)] sebagai dasar analisis pada rumus interpolasi linear dua titik.</li>
+    <li>Jalankan prosedur: Hitung rasio jarak harga lalu kalikan dengan lebar selang bunga (y_H - y_L).</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Dari (9%; 961,10) dan (10%; 924,18), interpolasi menuju 950 memberi taksiran ≈ 9,29%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -811,9 +811,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan akurasi rumus cepat terhadap interpolasi pada satu soal sama.</p>
   <ul>
-    <li>Susun ekspresi Galat = |y_taksiran - y_eksak| × 10.000 bps berdasarkan mengukur galat aproksimasi (bps).</li>
-    <li>Terapkan langkah operasional: Bandingkan akurasi rumus cepat terhadap interpolasi pada satu soal sama.</li>
-    <li>Verifikasi angka uji terhadap hasil Galat approximate YTM (9,23%) terhadap eksak (9,30%) adalah 6,46.</li>
+    <li>Gunakan relasi Galat = |y_taksiran - y_eksak| × 10.000 bps sebagai dasar analisis pada mengukur galat aproksimasi (bps).</li>
+    <li>Jalankan prosedur: Bandingkan akurasi rumus cepat terhadap interpolasi pada satu soal sama.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Galat approximate YTM (9,23%) terhadap eksak (9,30%) adalah 6,46 bps.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -852,9 +852,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ulangi pemilihan separuh selang yang mengurung P hingga lebar selang &lt; 0,0001.</p>
   <ul>
-    <li>Susun ekspresi y_mid = berdasarkan iterasi bagi dua (bisection) terkontrol.</li>
-    <li>Terapkan langkah operasional: Ulangi pemilihan separuh selang yang mengurung P hingga lebar selang &lt; 0,0001.</li>
-    <li>Verifikasi angka uji terhadap hasil Selang awal [9%, 10%] menyempit presisi ke 9,30% dalam 14 iterasi.</li>
+    <li>Gunakan relasi y_mid = (y_L + y_H) / 2 sebagai dasar analisis pada iterasi bagi dua (bisection) terkontrol.</li>
+    <li>Jalankan prosedur: Ulangi pemilihan separuh selang yang mengurung P hingga lebar selang &lt; 0,0001.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Selang awal [9%, 10%] menyempit presisi ke 9,30% dalam 14 iterasi bagi dua.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -900,9 +900,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa jadwal call protection dan call price C_call pada prospektus emisi.</p>
   <ul>
-    <li>Susun ekspresi Call exercised jika YTM_pasar di bawah  c_kupon berdasarkan mekanisme klausul callable.</li>
-    <li>Terapkan langkah operasional: Periksa jadwal call protection dan call price C_call pada prospektus emisi.</li>
-    <li>Verifikasi angka uji terhadap hasil Obligasi kupon 8% dengan hak call di t=3 seharga 1.020 berpeluang.</li>
+    <li>Gunakan relasi Call exercised jika YTM_pasar di bawah  c_kupon sebagai dasar analisis pada mekanisme klausul callable.</li>
+    <li>Jalankan prosedur: Periksa jadwal call protection dan call price C_call pada prospektus emisi.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Obligasi kupon 8% dengan hak call di t=3 seharga 1.020 berpeluang ditebus saat bunga pasar jatuh ke 5%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -941,9 +941,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ganti F dengan C_call dan n dengan n_c lalu selesaikan secara numerik.</p>
   <ul>
-    <li>Susun ekspresi P = C · a_{n_c, ytc} + C_call · berdasarkan menghitung yield to call (ytc).</li>
-    <li>Terapkan langkah operasional: Ganti F dengan C_call dan n dengan n_c lalu selesaikan secara numerik.</li>
-    <li>Verifikasi angka uji terhadap hasil Harga 1.050, kupon 80, call t=3 di 1.020 menghasilkan YTC = 6,73%.</li>
+    <li>Gunakan relasi P = C · a_{n_c, ytc} + C_call · (1 + ytc)^{-n_c} sebagai dasar analisis pada menghitung yield to call (ytc).</li>
+    <li>Jalankan prosedur: Ganti F dengan C_call dan n dengan n_c lalu selesaikan secara numerik.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Harga 1.050, kupon 80, call t=3 di 1.020 menghasilkan YTC = 6,73%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -982,9 +982,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan langsung kedua angka yield setiap kali obligasi diperdagangkan di atas par.</p>
   <ul>
-    <li>Susun ekspresi P di atas  C_call ⇒ YTC di bawah  YTM berdasarkan kapan ytc mengalahkan relevansi ytm.</li>
-    <li>Terapkan langkah operasional: Bandingkan langsung kedua angka yield setiap kali obligasi diperdagangkan di atas par.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada P=1.050, YTC (6,73%) jauh di bawah YTM (6,79%), sehingga YTC.</li>
+    <li>Gunakan relasi P di atas  C_call ⇒ YTC di bawah  YTM sebagai dasar analisis pada kapan ytc mengalahkan relevansi ytm.</li>
+    <li>Jalankan prosedur: Bandingkan langsung kedua angka yield setiap kali obligasi diperdagangkan di atas par.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada P=1.050, YTC (6,73%) jauh di bawah YTM (6,79%), sehingga YTC menjadi ukuran realistis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1023,9 +1023,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung YTM serta seluruh YTC pada tanggal call tersedia lalu pilih nilai terkecil.</p>
   <ul>
-    <li>Susun ekspresi YTW = min berdasarkan konsep konservatif yield to worst.</li>
-    <li>Terapkan langkah operasional: Hitung YTM serta seluruh YTC pada tanggal call tersedia lalu pilih nilai terkecil.</li>
-    <li>Verifikasi angka uji terhadap hasil Membandingkan YTM (6,79%) dan YTC (6,73%) menetapkan YTW = 6,73%..</li>
+    <li>Gunakan relasi YTW = min(YTM, YTC_1, YTC_2, ...) sebagai dasar analisis pada konsep konservatif yield to worst.</li>
+    <li>Jalankan prosedur: Hitung YTM serta seluruh YTC pada tanggal call tersedia lalu pilih nilai terkecil.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Membandingkan YTM (6,79%) dan YTC (6,73%) menetapkan YTW = 6,73%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1064,9 +1064,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan uang tebusan dengan yield instrumen pengganti di pasar saat itu.</p>
   <ul>
-    <li>Susun ekspresi ΔC_tahunan = C_lama - C_call · y_baru berdasarkan dampak reinvestasi pasca-tebusan.</li>
-    <li>Terapkan langkah operasional: Kalikan uang tebusan dengan yield instrumen pengganti di pasar saat itu.</li>
-    <li>Verifikasi angka uji terhadap hasil Tebusan 1.020 yang dibelikan obligasi baru 5% menurunkan kupon ta.</li>
+    <li>Gunakan relasi ΔC_tahunan = C_lama - C_call · y_baru sebagai dasar analisis pada dampak reinvestasi pasca-tebusan.</li>
+    <li>Jalankan prosedur: Kalikan uang tebusan dengan yield instrumen pengganti di pasar saat itu.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Tebusan 1.020 yang dibelikan obligasi baru 5% menurunkan kupon tahunan dari 80 menjadi 51 (turun 36%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1112,9 +1112,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Masukkan seluruh kupon yang diterima selama periode ditambah selisih harga jual-beli.</p>
   <ul>
-    <li>Susun ekspresi HPR = [C_diterima + berdasarkan hpr satu periode kepemilikan.</li>
-    <li>Terapkan langkah operasional: Masukkan seluruh kupon yang diterima selama periode ditambah selisih harga jual-beli.</li>
-    <li>Verifikasi angka uji terhadap hasil Beli 950, terima kupon 80, jual 975 memberi HPR = (80 + 25) / 950.</li>
+    <li>Gunakan relasi HPR = [C_diterima + (P_jual - P_beli)] / P_beli sebagai dasar analisis pada hpr satu periode kepemilikan.</li>
+    <li>Jalankan prosedur: Masukkan seluruh kupon yang diterima selama periode ditambah selisih harga jual-beli.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Beli 950, terima kupon 80, jual 975 memberi HPR = (80 + 25) / 950 = 11,05%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1153,9 +1153,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pangkatkan faktor pertumbuhan dengan (12/t) untuk mencerminkan bunga majemuk.</p>
   <ul>
-    <li>Susun ekspresi HPY_tahunan = berdasarkan annualisasi majemuk hpr parsial.</li>
-    <li>Terapkan langkah operasional: Pangkatkan faktor pertumbuhan dengan (12/t) untuk mencerminkan bunga majemuk.</li>
-    <li>Verifikasi angka uji terhadap hasil Imbal hasil 3% selama 3 bulan setara tingkat tahunan efektif (1,0.</li>
+    <li>Gunakan relasi HPY_tahunan = (1 + HPR)^{12/t} - 1 sebagai dasar analisis pada annualisasi majemuk hpr parsial.</li>
+    <li>Jalankan prosedur: Pangkatkan faktor pertumbuhan dengan (12/t) untuk mencerminkan bunga majemuk.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Imbal hasil 3% selama 3 bulan setara tingkat tahunan efektif (1,03)^4 - 1 = 12,55%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1194,9 +1194,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ubah seluruh HPR parsial ke satuan tahunan efektif sebelum membandingkan.</p>
   <ul>
-    <li>Susun ekspresi Selalu seragamkan horizon ke 12 bulan sebelum meranking instrumen berdasarkan bias perbandingan hpr vs disetahunkan.</li>
-    <li>Terapkan langkah operasional: Ubah seluruh HPR parsial ke satuan tahunan efektif sebelum membandingkan.</li>
-    <li>Verifikasi angka uji terhadap hasil Return 5% dalam 6 bulan tampak kecil dibanding 9% tahunan, padaha.</li>
+    <li>Gunakan relasi Selalu seragamkan horizon ke 12 bulan sebelum meranking instrumen sebagai dasar analisis pada bias perbandingan hpr vs disetahunkan.</li>
+    <li>Jalankan prosedur: Ubah seluruh HPR parsial ke satuan tahunan efektif sebelum membandingkan.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Return 5% dalam 6 bulan tampak kecil dibanding 9% tahunan, padahal annualisasi majemuknya 10,25%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1235,9 +1235,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tunjukkan bahwa horizon makin pendek memperbesar dominasi risiko harga terhadap kupon.</p>
   <ul>
-    <li>Susun ekspresi ΔP ≈ P_awal · berdasarkan sensitivitas harga pada penjualan dini.</li>
-    <li>Terapkan langkah operasional: Tunjukkan bahwa horizon makin pendek memperbesar dominasi risiko harga terhadap kupon.</li>
-    <li>Verifikasi angka uji terhadap hasil Jika obligasi 5 tahun kupon 8% (par) terkena kenaikan yield +100.</li>
+    <li>Gunakan relasi ΔP ≈ P_awal · (-D_mod · Δy) sebagai dasar analisis pada sensitivitas harga pada penjualan dini.</li>
+    <li>Jalankan prosedur: Tunjukkan bahwa horizon makin pendek memperbesar dominasi risiko harga terhadap kupon.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Jika obligasi 5 tahun kupon 8% (par) terkena kenaikan yield +100 bps di awal tahun, harga jatuh ke 961,10.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1276,9 +1276,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung harga jual teoritis di t=1 menggunakan suku bunga pembelian yang tidak berubah.</p>
   <ul>
-    <li>Susun ekspresi y_beli = y_jual ⇒ HPY = YTM berdasarkan kesetaraan hpy dan ytm pada kurva stabil.</li>
-    <li>Terapkan langkah operasional: Hitung harga jual teoritis di t=1 menggunakan suku bunga pembelian yang tidak berubah.</li>
-    <li>Verifikasi angka uji terhadap hasil Obligasi par 1.000 kupon 8% yang dilepas kembali di par 1.000 ses.</li>
+    <li>Gunakan relasi y_beli = y_jual ⇒ HPY = YTM sebagai dasar analisis pada kesetaraan hpy dan ytm pada kurva stabil.</li>
+    <li>Jalankan prosedur: Hitung harga jual teoritis di t=1 menggunakan suku bunga pembelian yang tidak berubah.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Obligasi par 1.000 kupon 8% yang dilepas kembali di par 1.000 sesudah setahun mencatat HPY tepat 8,00%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1324,9 +1324,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan porsi bunga atas bunga terhadap jumlah kupon polos.</p>
   <ul>
-    <li>Susun ekspresi Total FV = Σ C_t + Bunga_reinvestasi + P_jual berdasarkan tiga komponen kekayaan akhir.</li>
-    <li>Terapkan langkah operasional: Bandingkan porsi bunga atas bunga terhadap jumlah kupon polos.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada par 1.000 (kupon 8%, 5 tahun, reinvestasi 6%).</li>
+    <li>Gunakan relasi Total FV = Σ C_t + Bunga_reinvestasi + P_jual sebagai dasar analisis pada tiga komponen kekayaan akhir.</li>
+    <li>Jalankan prosedur: Bandingkan porsi bunga atas bunga terhadap jumlah kupon polos.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada par 1.000 (kupon 8%, 5 tahun, reinvestasi 6%): kupon 400, bunga atas kupon 50,97, nominal 1.000.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1365,9 +1365,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan tingkat reinvestasi r (bukan c atau y) di faktor s_{n,r}.</p>
   <ul>
-    <li>Susun ekspresi FV_kupon = C · s_{n, r} = C · [ berdasarkan akumulasi kupon dengan anuitas masa depan.</li>
-    <li>Terapkan langkah operasional: Gunakan tingkat reinvestasi r (bukan c atau y) di faktor s_{n,r}.</li>
-    <li>Verifikasi angka uji terhadap hasil Lima kupon tahunan 80 yang diinvestasikan kembali pada 6% tumbuh.</li>
+    <li>Gunakan relasi FV_kupon = C · s_{n, r} = C · [(1+r)^n - 1] / r sebagai dasar analisis pada akumulasi kupon dengan anuitas masa depan.</li>
+    <li>Jalankan prosedur: Gunakan tingkat reinvestasi r (bukan c atau y) di faktor s_{n,r}.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Lima kupon tahunan 80 yang diinvestasikan kembali pada 6% tumbuh menjadi 450,97.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1406,9 +1406,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlahkan FV_kupon dengan harga jual/nominal lalu tarik akar pangkat n.</p>
   <ul>
-    <li>Susun ekspresi RCY = berdasarkan rumus realized compound yield (rcy).</li>
-    <li>Terapkan langkah operasional: Jumlahkan FV_kupon dengan harga jual/nominal lalu tarik akar pangkat n.</li>
-    <li>Verifikasi angka uji terhadap hasil Modal 1.000 yang tumbuh ke 1.450,97 dalam 5 tahun memberi RCY = 7.</li>
+    <li>Gunakan relasi RCY = (Total FV / P_beli)^{1/n} - 1 sebagai dasar analisis pada rumus realized compound yield (rcy).</li>
+    <li>Jalankan prosedur: Jumlahkan FV_kupon dengan harga jual/nominal lalu tarik akar pangkat n.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Modal 1.000 yang tumbuh ke 1.450,97 dalam 5 tahun memberi RCY = 7,73%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1447,9 +1447,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi rentang skenario r untuk mengukur ketahanan proyeksi imbal hasil.</p>
   <ul>
-    <li>Susun ekspresi r di bawah  YTM ⇒ RCY di bawah  YTM;  r di atas  YTM ⇒ RCY di atas  YTM berdasarkan rcy saat r di bawah dan di atas ytm.</li>
-    <li>Terapkan langkah operasional: Evaluasi rentang skenario r untuk mengukur ketahanan proyeksi imbal hasil.</li>
-    <li>Verifikasi angka uji terhadap hasil Ketika r=6% di bawah YTM=8%, RCY turun ke 7,73% — meleset 27,13 b.</li>
+    <li>Gunakan relasi r di bawah  YTM ⇒ RCY di bawah  YTM;  r di atas  YTM ⇒ RCY di atas  YTM sebagai dasar analisis pada rcy saat r di bawah dan di atas ytm.</li>
+    <li>Jalankan prosedur: Evaluasi rentang skenario r untuk mengukur ketahanan proyeksi imbal hasil.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Ketika r=6% di bawah YTM=8%, RCY turun ke 7,73% — meleset 27,13 bps.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1488,9 +1488,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan rasio (FV_kupon - nC) / (FV_kupon + F - P) antara n=5 dan n=20.</p>
   <ul>
-    <li>Susun ekspresi Porsi_reinv naik tajam seiring n dan c berdasarkan dominasi reinvestasi pada tenor panjang.</li>
-    <li>Terapkan langkah operasional: Bandingkan rasio (FV_kupon - nC) / (FV_kupon + F - P) antara n=5 dan n=20.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada kupon 8% reinvestasi 8% selama 20 tahun, bunga atas bunga me.</li>
+    <li>Gunakan relasi Porsi_reinv naik tajam seiring n dan c sebagai dasar analisis pada dominasi reinvestasi pada tenor panjang.</li>
+    <li>Jalankan prosedur: Bandingkan rasio (FV_kupon - nC) / (FV_kupon + F - P) antara n=5 dan n=20.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada kupon 8% reinvestasi 8% selama 20 tahun, bunga atas bunga melampaui separuh total keuntungan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1536,9 +1536,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bagi faktor nominal dengan faktor inflasi sebelum mengurangkan 1.</p>
   <ul>
-    <li>Susun ekspresi 1 + r_real = berdasarkan persamaan fisher eksak dan cepat.</li>
-    <li>Terapkan langkah operasional: Bagi faktor nominal dengan faktor inflasi sebelum mengurangkan 1.</li>
-    <li>Verifikasi angka uji terhadap hasil r_nom=8,5% dan inflasi π=3,2% memberi Fisher eksak 5,14% (pendeka.</li>
+    <li>Gunakan relasi 1 + r_real = (1 + r_nom) / (1 + π) sebagai dasar analisis pada persamaan fisher eksak dan cepat.</li>
+    <li>Jalankan prosedur: Bagi faktor nominal dengan faktor inflasi sebelum mengurangkan 1.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: r_nom=8,5% dan inflasi π=3,2% memberi Fisher eksak 5,14% (pendekatan linear 5,30%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1577,9 +1577,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Diskontokan nominal jatuh tempo dengan laju inflasi tahunan rata-rata.</p>
   <ul>
-    <li>Susun ekspresi Daya_beli = F / berdasarkan penggerusan pokok oleh inflasi.</li>
-    <li>Terapkan langkah operasional: Diskontokan nominal jatuh tempo dengan laju inflasi tahunan rata-rata.</li>
-    <li>Verifikasi angka uji terhadap hasil Pokok 1.000 pada inflasi 3,2%/tahun hanya bernilai daya beli 854,.</li>
+    <li>Gunakan relasi Daya_beli = F / (1 + π)^n sebagai dasar analisis pada penggerusan pokok oleh inflasi.</li>
+    <li>Jalankan prosedur: Diskontokan nominal jatuh tempo dengan laju inflasi tahunan rata-rata.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pokok 1.000 pada inflasi 3,2%/tahun hanya bernilai daya beli 854,28 setelah 5 tahun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1618,9 +1618,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Potong pajak terlebih dahulu atas return nominal lalu sesuaikan terhadap inflasi.</p>
   <ul>
-    <li>Susun ekspresi r_net,real = [1 + r_nom berdasarkan return bersih pascapajak dan inflasi.</li>
-    <li>Terapkan langkah operasional: Potong pajak terlebih dahulu atas return nominal lalu sesuaikan terhadap inflasi.</li>
-    <li>Verifikasi angka uji terhadap hasil Pajak 15% atas 8,5% menyisakan 7,225%, lalu dibagi inflasi 3,2% m.</li>
+    <li>Gunakan relasi r_net,real = [1 + r_nom(1 - τ)] / (1 + π) - 1 sebagai dasar analisis pada return bersih pascapajak dan inflasi.</li>
+    <li>Jalankan prosedur: Potong pajak terlebih dahulu atas return nominal lalu sesuaikan terhadap inflasi.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pajak 15% atas 8,5% menyisakan 7,225%, lalu dibagi inflasi 3,2% menghasilkan 3,90% riil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1659,9 +1659,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan real yield obligasi terindeks dengan selisih yield nominal dikurangi ekspektasi inflasi.</p>
   <ul>
-    <li>Susun ekspresi r_nom ≈ r_riil,kontrak + π_aktual berdasarkan obligasi terindeks inflasi.</li>
-    <li>Terapkan langkah operasional: Bandingkan real yield obligasi terindeks dengan selisih yield nominal dikurangi ekspektasi inflasi.</li>
-    <li>Verifikasi angka uji terhadap hasil Real yield 2,5% menjamin daya beli tetap tumbuh 2,5%/tahun walaup.</li>
+    <li>Gunakan relasi r_nom ≈ r_riil,kontrak + π_aktual sebagai dasar analisis pada obligasi terindeks inflasi.</li>
+    <li>Jalankan prosedur: Bandingkan real yield obligasi terindeks dengan selisih yield nominal dikurangi ekspektasi inflasi.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Real yield 2,5% menjamin daya beli tetap tumbuh 2,5%/tahun walaupun inflasi melonjak ke 7%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1700,9 +1700,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan selalu persamaan Fisher eksak saat inflasi atau bunga menembus dua digit.</p>
   <ul>
-    <li>Susun ekspresi Bias = π · r_real berdasarkan batas bias pendekatan linear.</li>
-    <li>Terapkan langkah operasional: Gunakan selalu persamaan Fisher eksak saat inflasi atau bunga menembus dua digit.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada r_nom=15% dan π=10%, pendekatan linear (5,00%) meleset +45 b.</li>
+    <li>Gunakan relasi Bias = π · r_real sebagai dasar analisis pada batas bias pendekatan linear.</li>
+    <li>Jalankan prosedur: Gunakan selalu persamaan Fisher eksak saat inflasi atau bunga menembus dua digit.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada r_nom=15% dan π=10%, pendekatan linear (5,00%) meleset +45 bps dari nilai eksak (4,55%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1748,9 +1748,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pasangkan tiap ukuran dengan pertanyaan keputusan yang dijawabnya.</p>
   <ul>
-    <li>Susun ekspresi c berdasarkan matriks lima metrik yield utama.</li>
-    <li>Terapkan langkah operasional: Pasangkan tiap ukuran dengan pertanyaan keputusan yang dijawabnya.</li>
-    <li>Verifikasi angka uji terhadap hasil Contoh diskon 950.</li>
+    <li>Gunakan relasi c (kontrak), CY (kas/P), YTM (IRR penuh), YTC (call), RCY (riil) sebagai dasar analisis pada matriks lima metrik yield utama.</li>
+    <li>Jalankan prosedur: Pasangkan tiap ukuran dengan pertanyaan keputusan yang dijawabnya.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Contoh diskon 950: c=8%, CY=8,42%, YTM=9,30%, sementara obligasi callable punya YTC tersendiri.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1789,9 +1789,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa urutan logis sebagai uji kewajaran setiap selesai berhitung.</p>
   <ul>
-    <li>Susun ekspresi Kupon di bawah  CY di bawah  YTM berdasarkan urutan hierarki obligasi diskon.</li>
-    <li>Terapkan langkah operasional: Periksa urutan logis sebagai uji kewajaran setiap selesai berhitung.</li>
-    <li>Verifikasi angka uji terhadap hasil Harga 950, c=8%.</li>
+    <li>Gunakan relasi Kupon di bawah  CY di bawah  YTM sebagai dasar analisis pada urutan hierarki obligasi diskon.</li>
+    <li>Jalankan prosedur: Periksa urutan logis sebagai uji kewajaran setiap selesai berhitung.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Harga 950, c=8%: urutan sah adalah 8,00% &lt; 8,42% &lt; 9,30%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1830,9 +1830,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan urutan premi untuk menangkap galat tanda negatif capital loss.</p>
   <ul>
-    <li>Susun ekspresi YTM di bawah  CY di bawah  Kupon berdasarkan urutan hierarki obligasi premi.</li>
-    <li>Terapkan langkah operasional: Gunakan urutan premi untuk menangkap galat tanda negatif capital loss.</li>
-    <li>Verifikasi angka uji terhadap hasil Harga 1.050, c=8%.</li>
+    <li>Gunakan relasi YTM di bawah  CY di bawah  Kupon sebagai dasar analisis pada urutan hierarki obligasi premi.</li>
+    <li>Jalankan prosedur: Gunakan urutan premi untuk menangkap galat tanda negatif capital loss.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Harga 1.050, c=8%: urutan sah adalah 6,79% &lt; 7,62% &lt; 8,00%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1871,9 +1871,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi bahwa diskon/premi nol melenyapkan seluruh komponen capital gain/loss.</p>
   <ul>
-    <li>Susun ekspresi P = F ⇒ c = CY = YTM berdasarkan titik temu saat harga sama par.</li>
-    <li>Terapkan langkah operasional: Verifikasi bahwa diskon/premi nol melenyapkan seluruh komponen capital gain/loss.</li>
-    <li>Verifikasi angka uji terhadap hasil Obligasi 1.000 kupon 8% pada harga 1.000 memiliki c = CY = YTM =.</li>
+    <li>Gunakan relasi P = F ⇒ c = CY = YTM sebagai dasar analisis pada titik temu saat harga sama par.</li>
+    <li>Jalankan prosedur: Verifikasi bahwa diskon/premi nol melenyapkan seluruh komponen capital gain/loss.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Obligasi 1.000 kupon 8% pada harga 1.000 memiliki c = CY = YTM = 8,00%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1912,9 +1912,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tentukan metrik utama sebelum menilai kelayakan satu efek.</p>
   <ul>
-    <li>Susun ekspresi Trader → HPR; Pendapatan → CY; Tahan penuh → YTM/YTW berdasarkan memilih metrik sesuai profil investor.</li>
-    <li>Terapkan langkah operasional: Tentukan metrik utama sebelum menilai kelayakan satu efek.</li>
-    <li>Verifikasi angka uji terhadap hasil Investor pensiunan yang butuh kas rutin tetap mengawasi CY sambil.</li>
+    <li>Gunakan relasi Trader → HPR; Pendapatan → CY; Tahan penuh → YTM/YTW sebagai dasar analisis pada memilih metrik sesuai profil investor.</li>
+    <li>Jalankan prosedur: Tentukan metrik utama sebelum menilai kelayakan satu efek.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Investor pensiunan yang butuh kas rutin tetap mengawasi CY sambil memastikan YTW tetap positif.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -1960,9 +1960,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung selisih nilai akhir kupon antara asumsi tetap di y vs turun ke r.</p>
   <ul>
-    <li>Susun ekspresi ΔFV = C · berdasarkan mekanisme risiko reinvestasi kupon.</li>
-    <li>Terapkan langkah operasional: Hitung selisih nilai akhir kupon antara asumsi tetap di y vs turun ke r.</li>
-    <li>Verifikasi angka uji terhadap hasil Penurunan reinvestasi dari 8% ke 6% memangkas saldo kupon 5 tahun.</li>
+    <li>Gunakan relasi ΔFV = C · (s_{n, y} - s_{n, r}) sebagai dasar analisis pada mekanisme risiko reinvestasi kupon.</li>
+    <li>Jalankan prosedur: Hitung selisih nilai akhir kupon antara asumsi tetap di y vs turun ke r.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Penurunan reinvestasi dari 8% ke 6% memangkas saldo kupon 5 tahun sebesar 18,36.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2001,9 +2001,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan zero-coupon untuk mencocokkan liabilitas tunggal masa depan.</p>
   <ul>
-    <li>Susun ekspresi Arus kas antara = 0 ⇒ Risiko reinvestasi = 0 berdasarkan keunggulan zero-coupon bebas reinvestasi.</li>
-    <li>Terapkan langkah operasional: Gunakan zero-coupon untuk mencocokkan liabilitas tunggal masa depan.</li>
-    <li>Verifikasi angka uji terhadap hasil Zero-coupon 5 tahun harga 747,26 mengunci pasti 6,00% bila ditaha.</li>
+    <li>Gunakan relasi Arus kas antara = 0 ⇒ Risiko reinvestasi = 0 sebagai dasar analisis pada keunggulan zero-coupon bebas reinvestasi.</li>
+    <li>Jalankan prosedur: Gunakan zero-coupon untuk mencocokkan liabilitas tunggal masa depan.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Zero-coupon 5 tahun harga 747,26 mengunci pasti 6,00% bila ditahan sampai jatuh tempo.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2042,9 +2042,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan arah kedua komponen terhadap horizon investasi H.</p>
   <ul>
-    <li>Susun ekspresi y ↑ ⇒ Harga ↓ &amp; Reinvestasi ↑ berdasarkan trade-off harga versus reinvestasi.</li>
-    <li>Terapkan langkah operasional: Bandingkan arah kedua komponen terhadap horizon investasi H.</li>
-    <li>Verifikasi angka uji terhadap hasil Kenaikan yield menekan harga obligasi hari ini, namun memperbesar.</li>
+    <li>Gunakan relasi y ↑ ⇒ Harga ↓ &amp; Reinvestasi ↑ sebagai dasar analisis pada trade-off harga versus reinvestasi.</li>
+    <li>Jalankan prosedur: Bandingkan arah kedua komponen terhadap horizon investasi H.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Kenaikan yield menekan harga obligasi hari ini, namun memperbesar bunga atas kupon yang masuk esok.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2083,9 +2083,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan obligasi kupon 12% terhadap kupon 4% pada tenor sama.</p>
   <ul>
-    <li>Susun ekspresi c tinggi ⇒ Risiko reinvestasi tinggi, Risiko harga rendah berdasarkan pengaruh besaran kupon.</li>
-    <li>Terapkan langkah operasional: Bandingkan obligasi kupon 12% terhadap kupon 4% pada tenor sama.</li>
-    <li>Verifikasi angka uji terhadap hasil Obligasi kupon 12% mengembalikan lebih banyak kas di awal dibandi.</li>
+    <li>Gunakan relasi c tinggi ⇒ Risiko reinvestasi tinggi, Risiko harga rendah sebagai dasar analisis pada pengaruh besaran kupon.</li>
+    <li>Jalankan prosedur: Bandingkan obligasi kupon 12% terhadap kupon 4% pada tenor sama.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Obligasi kupon 12% mengembalikan lebih banyak kas di awal dibanding kupon 4%, meningkatkan paparan bunga ulang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2124,9 +2124,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat titik keseimbangan ini sebagai pengantar langsung ke Buku 19–22.</p>
   <ul>
-    <li>Susun ekspresi H = D_Macaulay ⇒ Netralisasi guncangan kecil berdasarkan jembatan menuju durasi dan imunisasi.</li>
-    <li>Terapkan langkah operasional: Catat titik keseimbangan ini sebagai pengantar langsung ke Buku 19–22.</li>
-    <li>Verifikasi angka uji terhadap hasil Obligasi kupon 8% 5 tahun memiliki durasi Macaulay sekitar 4,31 t.</li>
+    <li>Gunakan relasi H = D_Macaulay ⇒ Netralisasi guncangan kecil sebagai dasar analisis pada jembatan menuju durasi dan imunisasi.</li>
+    <li>Jalankan prosedur: Catat titik keseimbangan ini sebagai pengantar langsung ke Buku 19–22.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Obligasi kupon 8% 5 tahun memiliki durasi Macaulay sekitar 4,31 tahun — lebih pendek dari tenornya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2172,9 +2172,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa harga pasar bersih terlebih dahulu sebelum mengutip angka return.</p>
   <ul>
-    <li>Susun ekspresi Salah: YTM = c saat P ≠ F berdasarkan menyamakan kupon dengan imbal hasil.</li>
-    <li>Terapkan langkah operasional: Periksa harga pasar bersih terlebih dahulu sebelum mengutip angka return.</li>
-    <li>Verifikasi angka uji terhadap hasil Pembeli obligasi kupon 8% di harga 1.050 hanya meraih YTM 6,79%,.</li>
+    <li>Gunakan relasi Salah: YTM = c saat P ≠ F sebagai dasar analisis pada menyamakan kupon dengan imbal hasil.</li>
+    <li>Jalankan prosedur: Periksa harga pasar bersih terlebih dahulu sebelum mengutip angka return.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pembeli obligasi kupon 8% di harga 1.050 hanya meraih YTM 6,79%, bukan 8%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2213,9 +2213,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konversikan BEY ke EAR saat membandingkan kupon semesteran dengan tahunan.</p>
   <ul>
-    <li>Susun ekspresi EAR = berdasarkan menyamakan bey dengan ear.</li>
-    <li>Terapkan langkah operasional: Konversikan BEY ke EAR saat membandingkan kupon semesteran dengan tahunan.</li>
-    <li>Verifikasi angka uji terhadap hasil BEY 7,46% sesungguhnya setara EAR 7,60% (lebih tinggi 13,91 bps)..</li>
+    <li>Gunakan relasi EAR = (1 + BEY/2)^2 - 1 di atas  BEY sebagai dasar analisis pada menyamakan bey dengan ear.</li>
+    <li>Jalankan prosedur: Konversikan BEY ke EAR saat membandingkan kupon semesteran dengan tahunan.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: BEY 7,46% sesungguhnya setara EAR 7,60% (lebih tinggi 13,91 bps).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2254,9 +2254,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung proporsi hari berjalan t/T sejak tanggal kupon terakhir.</p>
   <ul>
-    <li>Susun ekspresi P_kotor = P_bersih + Bunga_akrual berdasarkan melupakan bunga akrual (clean vs dirty).</li>
-    <li>Terapkan langkah operasional: Hitung proporsi hari berjalan t/T sejak tanggal kupon terakhir.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada kupon semesteran 40 di hari ke-90 dari 180 hari, pembeli waj.</li>
+    <li>Gunakan relasi P_kotor = P_bersih + Bunga_akrual sebagai dasar analisis pada melupakan bunga akrual (clean vs dirty).</li>
+    <li>Jalankan prosedur: Hitung proporsi hari berjalan t/T sejak tanggal kupon terakhir.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada kupon semesteran 40 di hari ke-90 dari 180 hari, pembeli wajib menambah bunga akrual 20 ke harga bersih.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2295,9 +2295,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung selalu faktor perkalian (1 + r_t) saat return berfluktuasi naik-turun.</p>
   <ul>
-    <li>Susun ekspresi R_geom = [Π berdasarkan bias rata-rata aritmetika return.</li>
-    <li>Terapkan langkah operasional: Hitung selalu faktor perkalian (1 + r_t) saat return berfluktuasi naik-turun.</li>
-    <li>Verifikasi angka uji terhadap hasil Return +20%, -15%, +10% memberi aritmetika 5,00%, tetapi geometri.</li>
+    <li>Gunakan relasi R_geom = [Π(1 + r_t)]^{1/n} - 1 ≤ R_arit sebagai dasar analisis pada bias rata-rata aritmetika return.</li>
+    <li>Jalankan prosedur: Hitung selalu faktor perkalian (1 + r_t) saat return berfluktuasi naik-turun.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Return +20%, -15%, +10% memberi aritmetika 5,00%, tetapi geometrik sebenarnya 3,91%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2336,9 +2336,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bagi yield instrumen bebas pajak dengan (1 - tarif pajak marginal investor).</p>
   <ul>
-    <li>Susun ekspresi ETY = y_bebas / berdasarkan salah banding bebas pajak vs kena pajak.</li>
-    <li>Terapkan langkah operasional: Bagi yield instrumen bebas pajak dengan (1 - tarif pajak marginal investor).</li>
-    <li>Verifikasi angka uji terhadap hasil Obligasi daerah bebas pajak 6,0% bagi wajib pajak tarif 20% setar.</li>
+    <li>Gunakan relasi ETY = y_bebas / (1 - τ) sebagai dasar analisis pada salah banding bebas pajak vs kena pajak.</li>
+    <li>Jalankan prosedur: Bagi yield instrumen bebas pajak dengan (1 - tarif pajak marginal investor).</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Obligasi daerah bebas pajak 6,0% bagi wajib pajak tarif 20% setara obligasi kena pajak 7,50%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2377,9 +2377,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Masukkan komisi ke harga beli total dan potong pajak atas tiap arus kupon.</p>
   <ul>
-    <li>Susun ekspresi y_bersih di bawah  y_kotor berdasarkan mengabaikan biaya transaksi dan pajak kupon.</li>
-    <li>Terapkan langkah operasional: Masukkan komisi ke harga beli total dan potong pajak atas tiap arus kupon.</li>
-    <li>Verifikasi angka uji terhadap hasil Komisi beli 0,5% pada obligasi jangka 1 tahun langsung memangkas.</li>
+    <li>Gunakan relasi y_bersih di bawah  y_kotor sebagai dasar analisis pada mengabaikan biaya transaksi dan pajak kupon.</li>
+    <li>Jalankan prosedur: Masukkan komisi ke harga beli total dan potong pajak atas tiap arus kupon.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Komisi beli 0,5% pada obligasi jangka 1 tahun langsung memangkas imbal hasil efektif sekitar 50 bps.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2425,9 +2425,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bagi kupon dengan harga beli bersih dan nyatakan dalam dua desimal persen.</p>
   <ul>
-    <li>Susun ekspresi CY = 80 / 950 berdasarkan latihan cy diskon 5 tahun.</li>
-    <li>Terapkan langkah operasional: Bagi kupon dengan harga beli bersih dan nyatakan dalam dua desimal persen.</li>
-    <li>Verifikasi angka uji terhadap hasil Hasil.</li>
+    <li>Gunakan relasi CY = 80 / 950 sebagai dasar analisis pada latihan cy diskon 5 tahun.</li>
+    <li>Jalankan prosedur: Bagi kupon dengan harga beli bersih dan nyatakan dalam dua desimal persen.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Hasil: CY = 8,42%, lebih tinggi 0,42% dari kupon nominal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2466,9 +2466,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Amati bagaimana harga premi menekan arus kupon per rupiah modal.</p>
   <ul>
-    <li>Susun ekspresi CY = 80 / 1.050 berdasarkan latihan cy premi kupon tinggi.</li>
-    <li>Terapkan langkah operasional: Amati bagaimana harga premi menekan arus kupon per rupiah modal.</li>
-    <li>Verifikasi angka uji terhadap hasil Hasil.</li>
+    <li>Gunakan relasi CY = 80 / 1.050 sebagai dasar analisis pada latihan cy premi kupon tinggi.</li>
+    <li>Jalankan prosedur: Amati bagaimana harga premi menekan arus kupon per rupiah modal.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Hasil: CY = 7,62%, turun 0,38% di bawah kupon.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2507,9 +2507,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bagi kupon tahunan dengan persentase CY minimum sasaran.</p>
   <ul>
-    <li>Susun ekspresi P_maks = C / CY_target berdasarkan harga maksimum untuk target cy.</li>
-    <li>Terapkan langkah operasional: Bagi kupon tahunan dengan persentase CY minimum sasaran.</li>
-    <li>Verifikasi angka uji terhadap hasil Untuk kupon 80 dan sasaran CY 8,5%, harga beli tertinggi adalah 8.</li>
+    <li>Gunakan relasi P_maks = C / CY_target sebagai dasar analisis pada harga maksimum untuk target cy.</li>
+    <li>Jalankan prosedur: Bagi kupon tahunan dengan persentase CY minimum sasaran.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Untuk kupon 80 dan sasaran CY 8,5%, harga beli tertinggi adalah 80 / 0,085 = 941,18.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2548,9 +2548,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tambahkan komisi tetap ke harga bersih sebelum pembagian.</p>
   <ul>
-    <li>Susun ekspresi CY_eff = C / berdasarkan dampak komisi pada cy efektif.</li>
-    <li>Terapkan langkah operasional: Tambahkan komisi tetap ke harga bersih sebelum pembagian.</li>
-    <li>Verifikasi angka uji terhadap hasil Komisi 5 di atas harga 950 menurunkan CY dari 8,42% menjadi 80 /.</li>
+    <li>Gunakan relasi CY_eff = C / (P + Komisi) sebagai dasar analisis pada dampak komisi pada cy efektif.</li>
+    <li>Jalankan prosedur: Tambahkan komisi tetap ke harga bersih sebelum pembagian.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Komisi 5 di atas harga 950 menurunkan CY dari 8,42% menjadi 80 / 955 = 8,38%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2589,9 +2589,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa kewajaran seluruh hasil desimal terhadap nilai par.</p>
   <ul>
-    <li>Susun ekspresi CY berdasarkan rekapitulasi audit bab 12.</li>
-    <li>Terapkan langkah operasional: Periksa kewajaran seluruh hasil desimal terhadap nilai par.</li>
-    <li>Verifikasi angka uji terhadap hasil Audit Bab 12.</li>
+    <li>Gunakan relasi CY(900) di atas  CY(950) di atas  c di atas  CY(1.050) sebagai dasar analisis pada rekapitulasi audit bab 12.</li>
+    <li>Jalankan prosedur: Periksa kewajaran seluruh hasil desimal terhadap nilai par.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Audit Bab 12: 8,42% (diskon) &gt; 8,00% (par) &gt; 7,62% (premi) — konsisten.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2637,9 +2637,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kurung harga dengan dua tebakan lalu selesaikan interpolasi linear.</p>
   <ul>
-    <li>Susun ekspresi 950 = 80·a_{5,y} + 1.000·v^5 berdasarkan latihan ytm tahunan &amp; interpolasi.</li>
-    <li>Terapkan langkah operasional: Kurung harga dengan dua tebakan lalu selesaikan interpolasi linear.</li>
-    <li>Verifikasi angka uji terhadap hasil Akar eksak jatuh pada y = 9,30% (substitusi balik tepat 950,00)..</li>
+    <li>Gunakan relasi 950 = 80·a_{5,y} + 1.000·v^5 sebagai dasar analisis pada latihan ytm tahunan &amp; interpolasi.</li>
+    <li>Jalankan prosedur: Kurung harga dengan dua tebakan lalu selesaikan interpolasi linear.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Akar eksak jatuh pada y = 9,30% (substitusi balik tepat 950,00).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2678,9 +2678,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selesaikan y_s lalu hitung 2·y_s dan (1+y_s)^2 - 1.</p>
   <ul>
-    <li>Susun ekspresi 940 = 30·a_{10, y_s} + 1.000· berdasarkan latihan bey dan ear semesteran.</li>
-    <li>Terapkan langkah operasional: Selesaikan y_s lalu hitung 2·y_s dan (1+y_s)^2 - 1.</li>
-    <li>Verifikasi angka uji terhadap hasil Diperoleh BEY = 7,46% dan EAR = 7,60%..</li>
+    <li>Gunakan relasi 940 = 30·a_{10, y_s} + 1.000·(1+y_s)^{-10} sebagai dasar analisis pada latihan bey dan ear semesteran.</li>
+    <li>Jalankan prosedur: Selesaikan y_s lalu hitung 2·y_s dan (1+y_s)^2 - 1.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Diperoleh BEY = 7,46% dan EAR = 7,60%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2719,9 +2719,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan pangkat 0,2 pada kalkulator ilmiah lalu kurangi 1.</p>
   <ul>
-    <li>Susun ekspresi y = berdasarkan latihan zero-coupon 5 tahun.</li>
-    <li>Terapkan langkah operasional: Gunakan pangkat 0,2 pada kalkulator ilmiah lalu kurangi 1.</li>
-    <li>Verifikasi angka uji terhadap hasil Hasil eksak.</li>
+    <li>Gunakan relasi y = (1.000 / 747,26)^{1/5} - 1 sebagai dasar analisis pada latihan zero-coupon 5 tahun.</li>
+    <li>Jalankan prosedur: Gunakan pangkat 0,2 pada kalkulator ilmiah lalu kurangi 1.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Hasil eksak: y = 6,00% per tahun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2760,9 +2760,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ganti nominal dan tenor dengan ketentuan call pertama.</p>
   <ul>
-    <li>Susun ekspresi 1.050 = 80·a_{3, ytc} + 1.020·v^3 berdasarkan latihan ytc obligasi callable.</li>
-    <li>Terapkan langkah operasional: Ganti nominal dan tenor dengan ketentuan call pertama.</li>
-    <li>Verifikasi angka uji terhadap hasil Hasil numerik tepat di YTC = 6,73%..</li>
+    <li>Gunakan relasi 1.050 = 80·a_{3, ytc} + 1.020·v^3 sebagai dasar analisis pada latihan ytc obligasi callable.</li>
+    <li>Jalankan prosedur: Ganti nominal dan tenor dengan ketentuan call pertama.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Hasil numerik tepat di YTC = 6,73%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2801,9 +2801,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan substitusi balik ke rumus harga untuk tiap latihan.</p>
   <ul>
-    <li>Susun ekspresi |P berdasarkan audit silang kunci bab 13.</li>
-    <li>Terapkan langkah operasional: Lakukan substitusi balik ke rumus harga untuk tiap latihan.</li>
-    <li>Verifikasi angka uji terhadap hasil Keempat akar Bab 13 mengembalikan harga pasar asal dengan selisih.</li>
+    <li>Gunakan relasi |P(y_hasil) - P_pasar| di bawah  0,01 sebagai dasar analisis pada audit silang kunci bab 13.</li>
+    <li>Jalankan prosedur: Lakukan substitusi balik ke rumus harga untuk tiap latihan.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Keempat akar Bab 13 mengembalikan harga pasar asal dengan selisih kurang dari 1 sen.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2849,9 +2849,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung arus kas bersih sesudah pajak untuk kedua alternatif.</p>
   <ul>
-    <li>Susun ekspresi Pajak kupon 15% vs pajak capital gain 10% berdasarkan pilihan diskon vs premi pascapajak.</li>
-    <li>Terapkan langkah operasional: Hitung arus kas bersih sesudah pajak untuk kedua alternatif.</li>
-    <li>Verifikasi angka uji terhadap hasil Diskon 950 mengonversi sebagian return ke capital gain bertarif l.</li>
+    <li>Gunakan relasi Pajak kupon 15% vs pajak capital gain 10% sebagai dasar analisis pada pilihan diskon vs premi pascapajak.</li>
+    <li>Jalankan prosedur: Hitung arus kas bersih sesudah pajak untuk kedua alternatif.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Diskon 950 mengonversi sebagian return ke capital gain bertarif lebih rendah dibanding premi 1.050.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2890,9 +2890,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa tanggal call terdekat sebelum menghitung yield minimum.</p>
   <ul>
-    <li>Susun ekspresi Keputusan memakai YTW, bukan YTM berdasarkan menilai obligasi callable saat suku bunga turun.</li>
-    <li>Terapkan langkah operasional: Periksa tanggal call terdekat sebelum menghitung yield minimum.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada P=1.050, membandingkan YTM (6,79%) dan YTC (6,73%) menegaska.</li>
+    <li>Gunakan relasi Keputusan memakai YTW, bukan YTM sebagai dasar analisis pada menilai obligasi callable saat suku bunga turun.</li>
+    <li>Jalankan prosedur: Periksa tanggal call terdekat sebelum menghitung yield minimum.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada P=1.050, membandingkan YTM (6,79%) dan YTC (6,73%) menegaskan risiko turunnya imbal hasil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2931,9 +2931,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan surat utang negara bertenor setara sebagai tolok ukur.</p>
   <ul>
-    <li>Susun ekspresi Spread = YTM_korp - YTM_SUN berdasarkan mengukur credit spread korporasi.</li>
-    <li>Terapkan langkah operasional: Gunakan surat utang negara bertenor setara sebagai tolok ukur.</li>
-    <li>Verifikasi angka uji terhadap hasil Korporasi 8,8% terhadap SUN 7,0% memberi kompensasi credit spread.</li>
+    <li>Gunakan relasi Spread = YTM_korp - YTM_SUN sebagai dasar analisis pada mengukur credit spread korporasi.</li>
+    <li>Jalankan prosedur: Gunakan surat utang negara bertenor setara sebagai tolok ukur.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Korporasi 8,8% terhadap SUN 7,0% memberi kompensasi credit spread 180 bps.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -2972,9 +2972,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutkan pemotongan pajak terlebih dahulu baru inflasi.</p>
   <ul>
-    <li>Susun ekspresi r_real,net = [1 + y berdasarkan imbal hasil bersih pascapajak &amp; inflasi.</li>
-    <li>Terapkan langkah operasional: Urutkan pemotongan pajak terlebih dahulu baru inflasi.</li>
-    <li>Verifikasi angka uji terhadap hasil y=8,5%, τ=15%, π=3,2% menyisakan pertumbuhan daya beli riil 3,90%.</li>
+    <li>Gunakan relasi r_real,net = [1 + y(1-τ)]/(1+π) - 1 sebagai dasar analisis pada imbal hasil bersih pascapajak &amp; inflasi.</li>
+    <li>Jalankan prosedur: Urutkan pemotongan pajak terlebih dahulu baru inflasi.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: y=8,5%, τ=15%, π=3,2% menyisakan pertumbuhan daya beli riil 3,90%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3013,9 +3013,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa keempat faktor secara berurutan pada lembar ringkasan efek.</p>
   <ul>
-    <li>Susun ekspresi YTW · Peringkat · Likuiditas · Durasi berdasarkan daftar periksa eksekusi pembelian.</li>
-    <li>Terapkan langkah operasional: Periksa keempat faktor secara berurutan pada lembar ringkasan efek.</li>
-    <li>Verifikasi angka uji terhadap hasil Saringan cepat mencegah pembelian obligasi tidak likuid yang tamp.</li>
+    <li>Gunakan relasi YTW · Peringkat · Likuiditas · Durasi sebagai dasar analisis pada daftar periksa eksekusi pembelian.</li>
+    <li>Jalankan prosedur: Periksa keempat faktor secara berurutan pada lembar ringkasan efek.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Saringan cepat mencegah pembelian obligasi tidak likuid yang tampak menarik hanya dari YTM kotor.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3061,9 +3061,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bagi diskon dengan sisa tahun untuk memperkirakan kenaikan di atas kupon.</p>
   <ul>
-    <li>Susun ekspresi Δy ≈ berdasarkan aturan mental diskon dan tenor.</li>
-    <li>Terapkan langkah operasional: Bagi diskon dengan sisa tahun untuk memperkirakan kenaikan di atas kupon.</li>
-    <li>Verifikasi angka uji terhadap hasil Diskon 50 selama 5 tahun ≈ +10/tahun; 80+10 dibagi harga rata-rat.</li>
+    <li>Gunakan relasi Δy ≈ (F - P) / (n · P) sebagai dasar analisis pada aturan mental diskon dan tenor.</li>
+    <li>Jalankan prosedur: Bagi diskon dengan sisa tahun untuk memperkirakan kenaikan di atas kupon.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Diskon 50 selama 5 tahun ≈ +10/tahun; 80+10 dibagi harga rata-rata 975 ≈ 9,23%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3102,9 +3102,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi kelayakan penawaran obligasi sebelum menghitung nilai eksak.</p>
   <ul>
-    <li>Susun ekspresi BEY_est ≈ y_est berdasarkan menaksir bey tanpa kalkulator finansial.</li>
-    <li>Terapkan langkah operasional: Evaluasi kelayakan penawaran obligasi sebelum menghitung nilai eksak.</li>
-    <li>Verifikasi angka uji terhadap hasil Obligasi semesteran kupon 6% harga 940 langsung terestimasi di at.</li>
+    <li>Gunakan relasi BEY_est ≈ y_est(tahunan) sebagai dasar analisis pada menaksir bey tanpa kalkulator finansial.</li>
+    <li>Jalankan prosedur: Evaluasi kelayakan penawaran obligasi sebelum menghitung nilai eksak.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Obligasi semesteran kupon 6% harga 940 langsung terestimasi di atas 7,4% tanpa kalkulator.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3143,9 +3143,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Curigai angka yield yang jatuh separuh dari kupon pada harga dekat par.</p>
   <ul>
-    <li>Susun ekspresi Bandingkan YTM terhadap CY dan kupon berdasarkan deteksi salah frekuensi pada kalkulator.</li>
-    <li>Terapkan langkah operasional: Curigai angka yield yang jatuh separuh dari kupon pada harga dekat par.</li>
-    <li>Verifikasi angka uji terhadap hasil Hasil 4,67% pada obligasi kupon 6% harga 940 jelas adalah yield p.</li>
+    <li>Gunakan relasi Bandingkan YTM terhadap CY dan kupon sebagai dasar analisis pada deteksi salah frekuensi pada kalkulator.</li>
+    <li>Jalankan prosedur: Curigai angka yield yang jatuh separuh dari kupon pada harga dekat par.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Hasil 4,67% pada obligasi kupon 6% harga 940 jelas adalah yield per semester (BEY = 9,34%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3184,9 +3184,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji langsung perubahan harga di sekitar par untuk membangun intuisi risiko.</p>
   <ul>
-    <li>Susun ekspresi ΔP/P ≈ -D_mod · Δy berdasarkan aproksimasi perubahan harga ±100 bps.</li>
-    <li>Terapkan langkah operasional: Uji langsung perubahan harga di sekitar par untuk membangun intuisi risiko.</li>
-    <li>Verifikasi angka uji terhadap hasil Dari y=8% (1.000), +100 bps menekan harga ke 961,10 (-3,89%), -10.</li>
+    <li>Gunakan relasi ΔP/P ≈ -D_mod · Δy sebagai dasar analisis pada aproksimasi perubahan harga ±100 bps.</li>
+    <li>Jalankan prosedur: Uji langsung perubahan harga di sekitar par untuk membangun intuisi risiko.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Dari y=8% (1.000), +100 bps menekan harga ke 961,10 (-3,89%), -100 bps mengangkat ke 1.041,00 (+4,10%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3225,9 +3225,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan perhitungan harga eksak pada obligasi 20–30 tahun atau guncangan &gt; 150 bps.</p>
   <ul>
-    <li>Susun ekspresi Galat membesar pada Δy lebar &amp; n panjang berdasarkan batas galat aturan praktis.</li>
-    <li>Terapkan langkah operasional: Gunakan perhitungan harga eksak pada obligasi 20–30 tahun atau guncangan &gt; 150 bps.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada tenor 30 tahun, guncangan +200 bps menghasilkan perbedaan ny.</li>
+    <li>Gunakan relasi Galat membesar pada Δy lebar &amp; n panjang sebagai dasar analisis pada batas galat aturan praktis.</li>
+    <li>Jalankan prosedur: Gunakan perhitungan harga eksak pada obligasi 20–30 tahun atau guncangan &gt; 150 bps.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada tenor 30 tahun, guncangan +200 bps menghasilkan perbedaan nyata antara garis lurus dan kurva cembung.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3273,9 +3273,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Amati bahwa seluruh arus kas positif sehingga turunannya pasti negatif.</p>
   <ul>
-    <li>Susun ekspresi dP/dy = -Σ t · CF_t / berdasarkan bukti invers dp/dy &lt; 0.</li>
-    <li>Terapkan langkah operasional: Amati bahwa seluruh arus kas positif sehingga turunannya pasti negatif.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada y=7%, P=1.041,00; y=8%, P=1.000,00; y=9%, P=961,10..</li>
+    <li>Gunakan relasi dP/dy = -Σ t · CF_t / (1 + y)^{t+1} di bawah  0 sebagai dasar analisis pada bukti invers dp/dy &lt; 0.</li>
+    <li>Jalankan prosedur: Amati bahwa seluruh arus kas positif sehingga turunannya pasti negatif.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada y=7%, P=1.041,00; y=8%, P=1.000,00; y=9%, P=961,10.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3314,9 +3314,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung selisih kedua perubahan untuk mengamati efek konveksitas positif.</p>
   <ul>
-    <li>Susun ekspresi P berdasarkan asimetri kenaikan vs penurunan harga.</li>
-    <li>Terapkan langkah operasional: Hitung selisih kedua perubahan untuk mengamati efek konveksitas positif.</li>
-    <li>Verifikasi angka uji terhadap hasil Kenaikan (+41,00) lebih besar daripada penurunan (-38,90) sebesar.</li>
+    <li>Gunakan relasi P(y - Δy) - P(y) di atas  P(y) - P(y + Δy) sebagai dasar analisis pada asimetri kenaikan vs penurunan harga.</li>
+    <li>Jalankan prosedur: Hitung selisih kedua perubahan untuk mengamati efek konveksitas positif.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Kenaikan (+41,00) lebih besar daripada penurunan (-38,90) sebesar 2,11.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3355,9 +3355,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan penurunan persentase harga untuk kenaikan yield +100 bps.</p>
   <ul>
-    <li>Susun ekspresi Tenor ↑ ⇒ Sensitivitas harga ↑ berdasarkan sensitivitas tenor pendek vs panjang.</li>
-    <li>Terapkan langkah operasional: Bandingkan penurunan persentase harga untuk kenaikan yield +100 bps.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada kupon 8% (+100 bps), obligasi 2 tahun turun ≈1,78%, sedangka.</li>
+    <li>Gunakan relasi Tenor ↑ ⇒ Sensitivitas harga ↑ sebagai dasar analisis pada sensitivitas tenor pendek vs panjang.</li>
+    <li>Jalankan prosedur: Bandingkan penurunan persentase harga untuk kenaikan yield +100 bps.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada kupon 8% (+100 bps), obligasi 2 tahun turun ≈1,78%, sedangkan obligasi 10 tahun turun &gt;6,4%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3396,9 +3396,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan porsi nilai jatuh tempo di akhir tenor antara dua tingkat kupon.</p>
   <ul>
-    <li>Susun ekspresi Kupon ↓ ⇒ Sensitivitas harga ↑ berdasarkan sensitivitas kupon rendah vs tinggi.</li>
-    <li>Terapkan langkah operasional: Bandingkan porsi nilai jatuh tempo di akhir tenor antara dua tingkat kupon.</li>
-    <li>Verifikasi angka uji terhadap hasil Zero-coupon 5 tahun kehilangan nilai lebih dalam dibanding kupon.</li>
+    <li>Gunakan relasi Kupon ↓ ⇒ Sensitivitas harga ↑ sebagai dasar analisis pada sensitivitas kupon rendah vs tinggi.</li>
+    <li>Jalankan prosedur: Bandingkan porsi nilai jatuh tempo di akhir tenor antara dua tingkat kupon.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Zero-coupon 5 tahun kehilangan nilai lebih dalam dibanding kupon 8% 5 tahun pada +100 bps.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3437,9 +3437,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Visualisasikan kelengkungan grafik ke arah titik asal (0,0).</p>
   <ul>
-    <li>Susun ekspresi d²P/dy² di atas  0 berdasarkan bentuk kurva harga-yield cembung.</li>
-    <li>Terapkan langkah operasional: Visualisasikan kelengkungan grafik ke arah titik asal (0,0).</li>
-    <li>Verifikasi angka uji terhadap hasil Kelengkungan ini memberi bantalan tambahan bagi investor obligasi.</li>
+    <li>Gunakan relasi d²P/dy² di atas  0 (convexity positif) sebagai dasar analisis pada bentuk kurva harga-yield cembung.</li>
+    <li>Jalankan prosedur: Visualisasikan kelengkungan grafik ke arah titik asal (0,0).</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Kelengkungan ini memberi bantalan tambahan bagi investor obligasi non-callable saat suku bunga bergejolak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3485,9 +3485,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan transformasi satu langkah tiap kali tanpa melompati tahap.</p>
   <ul>
-    <li>Susun ekspresi BEY → EAR → r_net → r_real berdasarkan rantai transformasi bey ke return riil.</li>
-    <li>Terapkan langkah operasional: Lakukan transformasi satu langkah tiap kali tanpa melompati tahap.</li>
-    <li>Verifikasi angka uji terhadap hasil BEY 7,46% → EAR 7,60% → bersih (τ=15%) 6,46%..</li>
+    <li>Gunakan relasi BEY → EAR → r_net → r_real sebagai dasar analisis pada rantai transformasi bey ke return riil.</li>
+    <li>Jalankan prosedur: Lakukan transformasi satu langkah tiap kali tanpa melompati tahap.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: BEY 7,46% → EAR 7,60% → bersih (τ=15%) 6,46%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3526,9 +3526,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlahkan seluruh arus kas masuk tiap tanggal lalu cari IRR gabungan.</p>
   <ul>
-    <li>Susun ekspresi Σ P_i = Σ PV berdasarkan yield gabungan portofolio dua obligasi.</li>
-    <li>Terapkan langkah operasional: Jumlahkan seluruh arus kas masuk tiap tanggal lalu cari IRR gabungan.</li>
-    <li>Verifikasi angka uji terhadap hasil Cash-flow yield portofolio memberi angka lebih akurat daripada ra.</li>
+    <li>Gunakan relasi Σ P_i = Σ PV(arus kas portofolio, y_p) sebagai dasar analisis pada yield gabungan portofolio dua obligasi.</li>
+    <li>Jalankan prosedur: Jumlahkan seluruh arus kas masuk tiap tanggal lalu cari IRR gabungan.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Cash-flow yield portofolio memberi angka lebih akurat daripada rata-rata sederhana dua angka YTM.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3567,9 +3567,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung harga jual memakai sisa tenor 2 tahun dan yield pasar tahun ke-3.</p>
   <ul>
-    <li>Susun ekspresi Total FV = FV_kupon berdasarkan hpr + rcy pada penjualan tengah tenor.</li>
-    <li>Terapkan langkah operasional: Hitung harga jual memakai sisa tenor 2 tahun dan yield pasar tahun ke-3.</li>
-    <li>Verifikasi angka uji terhadap hasil Jika yield turun ke 7% di akhir tahun ke-3, keuntungan harga ikut.</li>
+    <li>Gunakan relasi Total FV = FV_kupon(3) + P_jual(t=3) sebagai dasar analisis pada hpr + rcy pada penjualan tengah tenor.</li>
+    <li>Jalankan prosedur: Hitung harga jual memakai sisa tenor 2 tahun dan yield pasar tahun ke-3.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Jika yield turun ke 7% di akhir tahun ke-3, keuntungan harga ikut mendongkrak RCY 3 tahun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3608,9 +3608,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Masukkan sasaran daya beli riil investor untuk mencari yield kotor minimum.</p>
   <ul>
-    <li>Susun ekspresi r_nom,min = [ berdasarkan menentukan target yield nominal minimum.</li>
-    <li>Terapkan langkah operasional: Masukkan sasaran daya beli riil investor untuk mencari yield kotor minimum.</li>
-    <li>Verifikasi angka uji terhadap hasil Menjaga return riil 3% pada inflasi 3,2% dan pajak 15% menuntut y.</li>
+    <li>Gunakan relasi r_nom,min = [(1 + r_real)(1 + π) - 1] / (1 - τ) sebagai dasar analisis pada menentukan target yield nominal minimum.</li>
+    <li>Jalankan prosedur: Masukkan sasaran daya beli riil investor untuk mencari yield kotor minimum.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Menjaga return riil 3% pada inflasi 3,2% dan pajak 15% menuntut yield nominal ≈ 7,41%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3649,9 +3649,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tandai berakhirnya cakupan yield pendapatan tetap menuju valuasi ekuitas.</p>
   <ul>
-    <li>Susun ekspresi Obligasi: C, F pasti; Saham: D_t, P_t tidak pasti berdasarkan peralihan dari obligasi ke penilaian saham.</li>
-    <li>Terapkan langkah operasional: Tandai berakhirnya cakupan yield pendapatan tetap menuju valuasi ekuitas.</li>
-    <li>Verifikasi angka uji terhadap hasil Berbeda dari kupon tetap, dividen saham bisa berubah setiap tahun.</li>
+    <li>Gunakan relasi Obligasi: C, F pasti; Saham: D_t, P_t tidak pasti sebagai dasar analisis pada peralihan dari obligasi ke penilaian saham.</li>
+    <li>Jalankan prosedur: Tandai berakhirnya cakupan yield pendapatan tetap menuju valuasi ekuitas.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Berbeda dari kupon tetap, dividen saham bisa berubah setiap tahun mengikuti laba perusahaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3697,9 +3697,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Catat tiga angka inti sebelum membandingkan dua reksa dana sejenis.</p>
   <ul>
-    <li>Susun ekspresi Net Yield ≈ YTM_portofolio - Expense_ratio berdasarkan membaca metrik fund fact sheet.</li>
-    <li>Terapkan langkah operasional: Catat tiga angka inti sebelum membandingkan dua reksa dana sejenis.</li>
-    <li>Verifikasi angka uji terhadap hasil Fact sheet dengan YTM 7,5%, durasi 4 tahun, dan biaya 1,2% menyis.</li>
+    <li>Gunakan relasi Net Yield ≈ YTM_portofolio - Expense_ratio sebagai dasar analisis pada membaca metrik fund fact sheet.</li>
+    <li>Jalankan prosedur: Catat tiga angka inti sebelum membandingkan dua reksa dana sejenis.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Fact sheet dengan YTM 7,5%, durasi 4 tahun, dan biaya 1,2% menyisakan net yield sekitar 6,3%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3738,9 +3738,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan hasil perkalian tahunan terhadap rata-rata penjumlahan sederhana.</p>
   <ul>
-    <li>Susun ekspresi CAGR = [ berdasarkan aritmetika vs geometrik kinerja 3 tahun.</li>
-    <li>Terapkan langkah operasional: Bandingkan hasil perkalian tahunan terhadap rata-rata penjumlahan sederhana.</li>
-    <li>Verifikasi angka uji terhadap hasil Return +20%, -15%, +10% menghasilkan aritmetika 5,00% vs geometri.</li>
+    <li>Gunakan relasi CAGR = [(1+r_1)(1+r_2)(1+r_3)]^{1/3} - 1 sebagai dasar analisis pada aritmetika vs geometrik kinerja 3 tahun.</li>
+    <li>Jalankan prosedur: Bandingkan hasil perkalian tahunan terhadap rata-rata penjumlahan sederhana.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Return +20%, -15%, +10% menghasilkan aritmetika 5,00% vs geometrik 3,91% (selisih 108,83 bps).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3779,9 +3779,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan akumulasi 10 tahun antara biaya 0,5% dan 1,5%.</p>
   <ul>
-    <li>Susun ekspresi FV_net = Modal · berdasarkan dampak jangka panjang expense ratio.</li>
-    <li>Terapkan langkah operasional: Bandingkan akumulasi 10 tahun antara biaya 0,5% dan 1,5%.</li>
-    <li>Verifikasi angka uji terhadap hasil Selisih biaya 1%/tahun pada return kotor 7,5% memangkas nilai akh.</li>
+    <li>Gunakan relasi FV_net = Modal · (1 + r - f)^n sebagai dasar analisis pada dampak jangka panjang expense ratio.</li>
+    <li>Jalankan prosedur: Bandingkan akumulasi 10 tahun antara biaya 0,5% dan 1,5%.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Selisih biaya 1%/tahun pada return kotor 7,5% memangkas nilai akhir 10 tahun hampir 9%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3820,9 +3820,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung guncangan harga jangka pendek lalu bandingkan terhadap yield berjalan.</p>
   <ul>
-    <li>Susun ekspresi ΔNAV/NAV ≈ -D_mod · berdasarkan uji tekanan kenaikan yield +150 bps.</li>
-    <li>Terapkan langkah operasional: Hitung guncangan harga jangka pendek lalu bandingkan terhadap yield berjalan.</li>
-    <li>Verifikasi angka uji terhadap hasil Pada durasi 4 tahun, lonjakan yield +150 bps berpotensi menekan N.</li>
+    <li>Gunakan relasi ΔNAV/NAV ≈ -D_mod · (+0,015) sebagai dasar analisis pada uji tekanan kenaikan yield +150 bps.</li>
+    <li>Jalankan prosedur: Hitung guncangan harga jangka pendek lalu bandingkan terhadap yield berjalan.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Pada durasi 4 tahun, lonjakan yield +150 bps berpotensi menekan NAV sekitar 6% sebelum kupon baru memulihkannya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3861,9 +3861,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan ketiga pilar sebelum memilih obligasi individu maupun reksa dana.</p>
   <ul>
-    <li>Susun ekspresi Audit 3 Pilar: YTW/RCY · Biaya Bersih · Durasi berdasarkan rekomendasi akhir dan penutup buku 16.</li>
-    <li>Terapkan langkah operasional: Terapkan ketiga pilar sebelum memilih obligasi individu maupun reksa dana.</li>
-    <li>Verifikasi angka uji terhadap hasil Evaluasi terpadu menggabungkan ketepatan rumus, penyesuaian pajak.</li>
+    <li>Gunakan relasi Audit 3 Pilar: YTW/RCY · Biaya Bersih · Durasi sebagai dasar analisis pada rekomendasi akhir dan penutup buku 16.</li>
+    <li>Jalankan prosedur: Terapkan ketiga pilar sebelum memilih obligasi individu maupun reksa dana.</li>
+    <li>Uji silang hasil perhitungan dengan contoh rujukan: Evaluasi terpadu menggabungkan ketepatan rumus, penyesuaian pajak/inflasi, serta kesadaran risiko reinvestasi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
