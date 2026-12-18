@@ -1252,7 +1252,7 @@
   <h4>Poin bahasan</h4><p>Pemetaan himpunan Center(G) ke Center(H); pemetaan simpul ber-eksentrisitas maksimum (periphery) ke periphery; penggabungan dengan derajat sebagai sidik jari simpul.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika f: V(G) → V(H) adalah isomorfisme, maka ecc_H(f(v)) = ecc_G(v) untuk setiap v ∈ V(G).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis pasangan sidik jari (deg(v), ecc(v)) untuk setiap simpul G dan H; pasangkan hanya simpul dengan pasangan angka identik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada pohon P₅ yang diberi 1 cabang pendek di simpul 2, dua simpul berderajat 1 di kiri dan satu simpul berderajat 1 di kanan sama-sama berderajat 1, tetapi eksentrisitasnya berbeda (2 vs 3)! Sidik jari (deg, ecc) langsung memisahkan keduanya. Latihan: gunakan sidik jari (deg, ecc) untuk menyusun bijeksi pada dua pohon berorde 6.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pohon P₅ (1–2–3–4–5) yang diberi 1 cabang pendek di simpul tengah 3 (sisi {3,6}), simpul daun 6 dan simpul daun 1 sama-sama berderajat 1, tetapi eksentrisitasnya berbeda: ecc(6) = 3 sedangkan ecc(1) = ecc(5) = 4! Sidik jari (deg, ecc) langsung memisahkan simpul 6 dari {1, 5}. Sidik jari (deg, ecc) langsung memisahkan keduanya. Latihan: gunakan sidik jari (deg, ecc) untuk menyusun bijeksi pada dua pohon berorde 6.</p>
   <h4>Batas Cakupan</h4><p>Efektif untuk graf berdiameter ≥ 2; pada graf lengkap semua pasangan sama (n−1, 1).</p>
   <h4>Keterkaitan</h4><p>Menggabungkan Bab 3C (constraint propagation) dengan Bab 11A (eksentrisitas). Rujukan: West (2001), Bab 1 &amp; Bab 4; Rosen (2019), Seksi 10.3–10.4.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan eksentrisitas antar-simpul daun pada pohon bercabang.</p>
