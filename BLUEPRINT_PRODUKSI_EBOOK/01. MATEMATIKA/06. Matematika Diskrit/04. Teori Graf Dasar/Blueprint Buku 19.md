@@ -168,7 +168,7 @@
   <h4>Poin bahasan</h4><p>Tahap 1: cek |V| dan |E|. Tahap 2: cek barisan derajat. Tahap 3: cek jumlah komponen dan siklus kecil. Tahap 4: kelompokkan simpul berdasarkan derajat dan profil tetangga.</p>
   <h4>Definisi &amp; notasi</h4><p>Banyaknya permutasi naif adalah n!; pengelompokan kelas simpul (n₁, n₂, …, n_k) memangkasnya menjadi n₁!·n₂!·…·n_k!.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis tabel partisi simpul untuk G dan H berdasarkan (derajat, derajat tetangga); pasangkan hanya simpul yang berasal dari kelompok identik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada graf 6 simpul berbarisan (4, 3, 2, 2, 1, 1), alih-alih 6! = 720 permutasi, hanya tersisa 1!·1!·2!·2! = 4 kandidat bijeksi. Latihan: hitung reduksi kandidat permutasi untuk graf 7 simpul berbarisan (4, 3, 3, 2, 2, 1, 1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf 6 simpul berbarisan (5, 3, 2, 2, 1, 1), alih-alih 6! = 720 permutasi, hanya tersisa 1!·1!·2!·2! = 4 kandidat bijeksi. Latihan: hitung reduksi kandidat permutasi untuk graf 7 simpul berbarisan (4, 3, 3, 2, 2, 1, 1).</p>
   <h4>Batas Cakupan</h4><p>Pendekatan manual praktis untuk graf kecil (n ≤ 8).</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan seluruh invarian Bab 2 ke dalam alur kerja nyata. Rujukan: Rosen (2019), Seksi 10.3; West (2001), Bab 1.</p>
   <h4>Kesalahan umum</h4><p>Langsung mencoba seluruh permutasi secara acak tanpa mengelompokkan berdasarkan derajat terlebih dahulu.</p>
