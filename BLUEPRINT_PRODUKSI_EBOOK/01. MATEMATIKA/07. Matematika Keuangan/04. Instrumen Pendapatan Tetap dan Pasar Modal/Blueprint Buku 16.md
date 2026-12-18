@@ -43,7 +43,7 @@
   <ul>
     <li>Arus kas masuk dan pengertian yield: y = IRR({-P, C_1..C_n, F}).</li>
     <li>Mengenali yield sebagai pengukur tingkat pengembalian internal atas seluruh kas masuk investor.</li>
-    <li>Patokan hitung: F=1.</li>
+    <li>Contoh acuan: F=1.000, kupon 80/tahun, beli 950, n=5 memberi total kas 1.400 dan IRR 9,30%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -84,7 +84,7 @@
   <ul>
     <li>Kupon tetap versus yield pasar: C = c · F (konstan), sedangkan y bergerak invers terhadap P.</li>
     <li>Memisahkan bunga kontraktual pada sertifikat dari yield yang berubah tiap hari di pasar sekunder.</li>
-    <li>Patokan hitung: Kupon 8% selalu membayar 80/tahun, namun harga turun ke 950 mengangkat yield pasar ke 9,30%.</li>
+    <li>Contoh acuan: Kupon 8% selalu membayar 80/tahun, namun harga turun ke 950 mengangkat yield pasar ke 9,30%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -125,7 +125,7 @@
   <ul>
     <li>Status diskon, par, dan premi: P di bawah  F ⇔ y di atas  c; P = F ⇔ y = c; P di atas  F ⇔ y di bawah  c.</li>
     <li>Mengklasifikasikan harga obligasi terhadap nominal F memakai perbandingan langsung c dan y.</li>
-    <li>Patokan hitung: Pada c=8%: harga 950 (diskon, y=9,30%); harga 1.</li>
+    <li>Contoh acuan: Pada c=8%: harga 950 (diskon, y=9,30%); harga 1.000 (par, y=8%); harga 1.050 (premi, y=6,79%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -166,7 +166,7 @@
   <ul>
     <li>Pendapatan kupon dan capital gain: Return = (C + ΔP) / P_awal.</li>
     <li>Memecah return satu periode menjadi arus kas tunai berjalan serta perubahan nilai modal.</li>
-    <li>Patokan hitung: Beli 950, terima kupon 80, akhir tahun 975 menghasilkan porsi kupon 8,42% ditambah capital gain 2,63%.</li>
+    <li>Contoh acuan: Beli 950, terima kupon 80, akhir tahun 975 menghasilkan porsi kupon 8,42% ditambah capital gain 2,63%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -207,7 +207,7 @@
   <ul>
     <li>Satuan basis poin (bps): 1 bps = 0,01% = 0,0001.</li>
     <li>Membaca perubahan yield kecil secara presisi memakai konversi 1% = 100 basis poin.</li>
-    <li>Patokan hitung: Pergeseran yield dari 7,45% ke 8,20% setara kenaikan 75 bps (+0,0075).</li>
+    <li>Contoh acuan: Pergeseran yield dari 7,45% ke 8,20% setara kenaikan 75 bps (+0,0075).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -255,7 +255,7 @@
   <ul>
     <li>Formula current yield dasar: CY = C_tahunan / P_bersih.</li>
     <li>Menghitung pendapatan kupon tahunan dibagi harga bersih pasar saat ini.</li>
-    <li>Patokan hitung: Obligasi kupon 8% seharga 950 menghasilkan CY = 80 / 950 = 8,42%.</li>
+    <li>Contoh acuan: Obligasi kupon 8% seharga 950 menghasilkan CY = 80 / 950 = 8,42%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -296,7 +296,7 @@
   <ul>
     <li>CY pada diskon versus premi: Diskon: CY di atas  c; Premi: CY di bawah  c.</li>
     <li>Memverifikasi bahwa CY melampaui kupon saat diskon dan tertinggal saat premi.</li>
-    <li>Patokan hitung: Kupon 8%: harga 950 memberi CY 8,42%, sedangkan harga 1.</li>
+    <li>Contoh acuan: Kupon 8%: harga 950 memberi CY 8,42%, sedangkan harga 1.050 menurunkan CY ke 7,62%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -337,7 +337,7 @@
   <ul>
     <li>Keterbatasan mengabaikan jatuh tempo: Bias = YTM - CY ≈ (F - P) / (n · P).</li>
     <li>Menunjukkan celah CY yang buta terhadap keuntungan diskon atau kerugian premi saat penebusan.</li>
-    <li>Patokan hitung: Pada P=950 tenor 5 tahun, CY (8,42%) melewatkan tambahan modal 50 hingga tertinggal dari YTM (9,30%).</li>
+    <li>Contoh acuan: Pada P=950 tenor 5 tahun, CY (8,42%) melewatkan tambahan modal 50 hingga tertinggal dari YTM (9,30%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -378,7 +378,7 @@
   <ul>
     <li>Perbandingan CY dan bunga deposito: Spread_kas = CY - i_deposito.</li>
     <li>Menyandingkan arus kas tahunan obligasi terhadap deposito berjangka.</li>
-    <li>Patokan hitung: Obligasi ber-CY 8,42% menawarkan arus kupon lebih tinggi 92 bps dibanding deposito 7,50% namun membawa risiko pasar.</li>
+    <li>Contoh acuan: Obligasi ber-CY 8,42% menawarkan arus kupon lebih tinggi 92 bps dibanding deposito 7,50% namun membawa risiko pasar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -419,7 +419,7 @@
   <ul>
     <li>Konvergensi CY ke YTM pada tenor panjang: lim_{n→∞} YTM = CY.</li>
     <li>Menjelaskan sebab selisih CY dan YTM menyempit drastis saat n sangat besar.</li>
-    <li>Patokan hitung: Selisih YTM−CY di n=5 adalah 0,87%, namun di n=30 selisih tersebut menyusut tajam di bawah 0,15%.</li>
+    <li>Contoh acuan: Selisih YTM−CY di n=5 adalah 0,87%, namun di n=30 selisih tersebut menyusut tajam di bawah 0,15%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -467,7 +467,7 @@
   <ul>
     <li>YTM sebagai tingkat diskonto keseimbangan: P = C · a_{n,y} + F · (1 + y)^{-n}.</li>
     <li>Menetapkan YTM sebagai akar tunggal persamaan nilai sekarang obligasi.</li>
-    <li>Patokan hitung: Untuk P=950, C=80, F=1.</li>
+    <li>Contoh acuan: Untuk P=950, C=80, F=1.000, n=5, akar unik persamaan berada tepat pada y = 9,30%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -508,7 +508,7 @@
   <ul>
     <li>Penyelesaian YTM kupon tahunan: f(y) = C · a_{n,y} + F · v^n - P = 0.</li>
     <li>Menghitung YTM obligasi pembayaran kupon satu kali per tahun.</li>
-    <li>Patokan hitung: Substitusi balik y=9,30% mengembalikan harga 950,00 tanpa selisih.</li>
+    <li>Contoh acuan: Substitusi balik y=9,30% mengembalikan harga 950,00 tanpa selisih.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -549,7 +549,7 @@
   <ul>
     <li>Kupon semesteran dan bond equivalent yield: BEY = 2 · y_s ;  EAR = (1 + y_s)^2 - 1.</li>
     <li>Mengonversi yield enam bulanan menjadi standar tahunan BEY.</li>
-    <li>Patokan hitung: Obligasi 5 tahun kupon 6% semesteran harga 940 memberi y_s=3,73%, BEY=7,46%, EAR=7,60%.</li>
+    <li>Contoh acuan: Obligasi 5 tahun kupon 6% semesteran harga 940 memberi y_s=3,73%, BEY=7,46%, EAR=7,60%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -590,7 +590,7 @@
   <ul>
     <li>Obligasi tanpa kupon (zero-coupon): y_zcb = (F / P)^{1/n} - 1.</li>
     <li>Menghitung YTM secara analitik langsung tanpa iterasi pada instrumen diskon murni.</li>
-    <li>Patokan hitung: Zero-coupon nominal 1.</li>
+    <li>Contoh acuan: Zero-coupon nominal 1.000 dijual 747,26 tenor 5 tahun menghasilkan y = 6,00%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -631,7 +631,7 @@
   <ul>
     <li>Tiga asumsi utama di balik YTM: 1) Hold to maturity; 2) Tanpa gagal bayar; 3) Reinvestasi = y.</li>
     <li>Mengidentifikasi syarat wajib agar investor benar-benar meraih angka YTM tercetak.</li>
-    <li>Patokan hitung: Jika reinvestasi kupon 80/tahun hanya 6% (bukan 8%), return aktual meleset turun menjadi 7,73%.</li>
+    <li>Contoh acuan: Jika reinvestasi kupon 80/tahun hanya 6% (bukan 8%), return aktual meleset turun menjadi 7,73%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -679,7 +679,7 @@
   <ul>
     <li>Taksiran cepat approximate YTM: y_est = [C + (F - P)/n] / [(F + P)/2].</li>
     <li>Memperoleh tebakan awal YTM dalam satu baris hitung aritmetika.</li>
-    <li>Patokan hitung: P=950, F=1.</li>
+    <li>Contoh acuan: P=950, F=1.000, C=80, n=5 menghasilkan y_est = 90 / 975 = 9,23% (eksak 9,30%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -720,7 +720,7 @@
   <ul>
     <li>Menentukan dua suku bunga pengurung: P(y_L) di atas  P_pasar di atas  P(y_H).</li>
     <li>Mengurung YTM eksak di antara tebakan rendah dan tebakan tinggi.</li>
-    <li>Patokan hitung: Uji 9% memberi 961,10 (&gt;950) dan uji 10% memberi 924,18 (&lt;950), jadi YTM berada di antara 9%–10%.</li>
+    <li>Contoh acuan: Uji 9% memberi 961,10 (&gt;950) dan uji 10% memberi 924,18 (&lt;950), jadi YTM berada di antara 9%–10%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -761,7 +761,7 @@
   <ul>
     <li>Rumus interpolasi linear dua titik: y ≈ y_L + (y_H - y_L) · [P(y_L) - P] / [P(y_L) - P(y_H)].</li>
     <li>Mempersempit nilai YTM menggunakan perbandingan jarak linear antar harga.</li>
-    <li>Patokan hitung: Dari (9%; 961,10) dan (10%; 924,18), interpolasi menuju 950 memberi taksiran ≈ 9,29%.</li>
+    <li>Contoh acuan: Dari (9%; 961,10) dan (10%; 924,18), interpolasi menuju 950 memberi taksiran ≈ 9,29%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -802,7 +802,7 @@
   <ul>
     <li>Mengukur galat aproksimasi (bps): Galat = |y_taksiran - y_eksak| × 10.000 bps.</li>
     <li>Menghitung selisih basis poin antara aproksimasi, interpolasi, dan akar eksak.</li>
-    <li>Patokan hitung: Galat approximate YTM (9,23%) terhadap eksak (9,30%) adalah 6,46 bps.</li>
+    <li>Contoh acuan: Galat approximate YTM (9,23%) terhadap eksak (9,30%) adalah 6,46 bps.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -843,7 +843,7 @@
   <ul>
     <li>Iterasi bagi dua (bisection) terkontrol: y_mid = (y_L + y_H) / 2.</li>
     <li>Menjamin ketelitian empat desimal memakai algoritma pembagian selang berulang.</li>
-    <li>Patokan hitung: Selang awal [9%, 10%] menyempit presisi ke 9,30% dalam 14 iterasi bagi dua.</li>
+    <li>Contoh acuan: Selang awal [9%, 10%] menyempit presisi ke 9,30% dalam 14 iterasi bagi dua.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -891,7 +891,7 @@
   <ul>
     <li>Mekanisme klausul callable: Call exercised jika YTM_pasar di bawah  c_kupon.</li>
     <li>Memahami insentif penerbit melunasi obligasi lebih awal ketika suku bunga turun.</li>
-    <li>Patokan hitung: Obligasi kupon 8% dengan hak call di t=3 seharga 1.</li>
+    <li>Contoh acuan: Obligasi kupon 8% dengan hak call di t=3 seharga 1.020 berpeluang ditebus saat bunga pasar jatuh ke 5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -932,7 +932,7 @@
   <ul>
     <li>Menghitung yield to call (YTC): P = C · a_{n_c, ytc} + C_call · (1 + ytc)^{-n_c}.</li>
     <li>Menyesuaikan rumus IRR dengan horizon call n_c dan harga tebus C_call.</li>
-    <li>Patokan hitung: Harga 1.</li>
+    <li>Contoh acuan: Harga 1.050, kupon 80, call t=3 di 1.020 menghasilkan YTC = 6,73%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -973,7 +973,7 @@
   <ul>
     <li>Kapan YTC mengalahkan relevansi YTM: P di atas  C_call ⇒ YTC di bawah  YTM.</li>
     <li>Mendeteksi situasi premi harga yang membuat obligasi rawan ditebus dini.</li>
-    <li>Patokan hitung: Pada P=1.</li>
+    <li>Contoh acuan: Pada P=1.050, YTC (6,73%) jauh di bawah YTM (6,79%), sehingga YTC menjadi ukuran realistis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1014,7 +1014,7 @@
   <ul>
     <li>Konsep konservatif yield to worst: YTW = min(YTM, YTC_1, YTC_2, ...).</li>
     <li>Mengambil nilai return terendah dari seluruh skenario pelunasan kontraktual.</li>
-    <li>Patokan hitung: Membandingkan YTM (6,79%) dan YTC (6,73%) menetapkan YTW = 6,73%.</li>
+    <li>Contoh acuan: Membandingkan YTM (6,79%) dan YTC (6,73%) menetapkan YTW = 6,73%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1055,7 +1055,7 @@
   <ul>
     <li>Dampak reinvestasi pasca-tebusan: ΔC_tahunan = C_lama - C_call · y_baru.</li>
     <li>Menghitung kehilangan pendapatan bunga bila dana call ditempatkan pada suku bunga rendah.</li>
-    <li>Patokan hitung: Tebusan 1.</li>
+    <li>Contoh acuan: Tebusan 1.020 yang dibelikan obligasi baru 5% menurunkan kupon tahunan dari 80 menjadi 51 (turun 36%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1103,7 +1103,7 @@
   <ul>
     <li>HPR satu periode kepemilikan: HPR = [C_diterima + (P_jual - P_beli)] / P_beli.</li>
     <li>Menghitung total imbal hasil kas masuk dan perubahan harga selama masa simpan.</li>
-    <li>Patokan hitung: Beli 950, terima kupon 80, jual 975 memberi HPR = (80 + 25) / 950 = 11,05%.</li>
+    <li>Contoh acuan: Beli 950, terima kupon 80, jual 975 memberi HPR = (80 + 25) / 950 = 11,05%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1144,7 +1144,7 @@
   <ul>
     <li>Annualisasi majemuk HPR parsial: HPY_tahunan = (1 + HPR)^{12/t} - 1.</li>
     <li>Mengubah return jangka pendek t bulan menjadi tingkat tahunan efektif yang sebanding.</li>
-    <li>Patokan hitung: Imbal hasil 3% selama 3 bulan setara tingkat tahunan efektif (1,03)^4 - 1 = 12,55%.</li>
+    <li>Contoh acuan: Imbal hasil 3% selama 3 bulan setara tingkat tahunan efektif (1,03)^4 - 1 = 12,55%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1185,7 +1185,7 @@
   <ul>
     <li>Bias perbandingan HPR vs disetahunkan: Selalu seragamkan horizon ke 12 bulan sebelum meranking instrumen.</li>
     <li>Mencegah kesalahan menyandingkan return beda panjang horizon secara mentah.</li>
-    <li>Patokan hitung: Return 5% dalam 6 bulan tampak kecil dibanding 9% tahunan, padahal annualisasi majemuknya 10,25%.</li>
+    <li>Contoh acuan: Return 5% dalam 6 bulan tampak kecil dibanding 9% tahunan, padahal annualisasi majemuknya 10,25%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1226,7 +1226,7 @@
   <ul>
     <li>Sensitivitas harga pada penjualan dini: ΔP ≈ P_awal · (-D_mod · Δy).</li>
     <li>Menguraikan dampak guncangan yield terhadap HPR ketika investor keluar sebelum jatuh tempo.</li>
-    <li>Patokan hitung: Jika obligasi 5 tahun kupon 8% (par) terkena kenaikan yield +100 bps di awal tahun, harga jatuh ke 961,10.</li>
+    <li>Contoh acuan: Jika obligasi 5 tahun kupon 8% (par) terkena kenaikan yield +100 bps di awal tahun, harga jatuh ke 961,10.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1267,7 +1267,7 @@
   <ul>
     <li>Kesetaraan HPY dan YTM pada kurva stabil: y_beli = y_jual ⇒ HPY = YTM.</li>
     <li>Membuktikan HPY menyamai YTM ketika harga obligasi bergerak sepanjang kurva yield konstan.</li>
-    <li>Patokan hitung: Obligasi par 1.</li>
+    <li>Contoh acuan: Obligasi par 1.000 kupon 8% yang dilepas kembali di par 1.000 sesudah setahun mencatat HPY tepat 8,00%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1315,7 +1315,7 @@
   <ul>
     <li>Tiga komponen kekayaan akhir: Total FV = Σ C_t + Bunga_reinvestasi + P_jual.</li>
     <li>Memilah total dana akhir investor menjadi pokok, kupon nominal, dan bunga atas kupon.</li>
-    <li>Patokan hitung: Pada par 1.</li>
+    <li>Contoh acuan: Pada par 1.000 (kupon 8%, 5 tahun, reinvestasi 6%): kupon 400, bunga atas kupon 50,97, nominal 1.000.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1356,7 +1356,7 @@
   <ul>
     <li>Akumulasi kupon dengan anuitas masa depan: FV_kupon = C · s_{n, r} = C · [(1+r)^n - 1] / r.</li>
     <li>Menghitung nilai seluruh kupon yang diinvestasikan ulang pada suku bunga pasar r.</li>
-    <li>Patokan hitung: Lima kupon tahunan 80 yang diinvestasikan kembali pada 6% tumbuh menjadi 450,97.</li>
+    <li>Contoh acuan: Lima kupon tahunan 80 yang diinvestasikan kembali pada 6% tumbuh menjadi 450,97.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1397,7 +1397,7 @@
   <ul>
     <li>Rumus realized compound yield (RCY): RCY = (Total FV / P_beli)^{1/n} - 1.</li>
     <li>Menentukan tingkat pertumbuhan majemuk tahunan riil dari investasi obligasi.</li>
-    <li>Patokan hitung: Modal 1.</li>
+    <li>Contoh acuan: Modal 1.000 yang tumbuh ke 1.450,97 dalam 5 tahun memberi RCY = 7,73%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1438,7 +1438,7 @@
   <ul>
     <li>RCY saat r di bawah dan di atas YTM: r di bawah  YTM ⇒ RCY di bawah  YTM;  r di atas  YTM ⇒ RCY di atas  YTM.</li>
     <li>Membuktikan arah pergeseran RCY terhadap perubahan kondisi pasar reinvestasi.</li>
-    <li>Patokan hitung: Ketika r=6% di bawah YTM=8%, RCY turun ke 7,73% — meleset 27,13 bps.</li>
+    <li>Contoh acuan: Ketika r=6% di bawah YTM=8%, RCY turun ke 7,73% — meleset 27,13 bps.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1479,7 +1479,7 @@
   <ul>
     <li>Dominasi reinvestasi pada tenor panjang: Porsi_reinv naik tajam seiring n dan c.</li>
     <li>Menggambarkan lonjakan peran bunga atas bunga ketika jatuh tempo memanjang 20–30 tahun.</li>
-    <li>Patokan hitung: Pada kupon 8% reinvestasi 8% selama 20 tahun, bunga atas bunga melampaui separuh total keuntungan.</li>
+    <li>Contoh acuan: Pada kupon 8% reinvestasi 8% selama 20 tahun, bunga atas bunga melampaui separuh total keuntungan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1527,7 +1527,7 @@
   <ul>
     <li>Persamaan Fisher eksak dan cepat: 1 + r_real = (1 + r_nom) / (1 + π).</li>
     <li>Mengonversi imbal hasil nominal menjadi tingkat pertumbuhan daya beli riil.</li>
-    <li>Patokan hitung: r_nom=8,5% dan inflasi π=3,2% memberi Fisher eksak 5,14% (pendekatan linear 5,30%).</li>
+    <li>Contoh acuan: r_nom=8,5% dan inflasi π=3,2% memberi Fisher eksak 5,14% (pendekatan linear 5,30%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1568,7 +1568,7 @@
   <ul>
     <li>Penggerusan pokok oleh inflasi: Daya_beli = F / (1 + π)^n.</li>
     <li>Mengukur nilai daya beli uang pokok ketika diterima kembali di masa depan.</li>
-    <li>Patokan hitung: Pokok 1.</li>
+    <li>Contoh acuan: Pokok 1.000 pada inflasi 3,2%/tahun hanya bernilai daya beli 854,28 setelah 5 tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1609,7 +1609,7 @@
   <ul>
     <li>Return bersih pascapajak dan inflasi: r_net,real = [1 + r_nom(1 - τ)] / (1 + π) - 1.</li>
     <li>Menggabungkan potongan pajak penghasilan bunga dengan laju inflasi tahunan.</li>
-    <li>Patokan hitung: Pajak 15% atas 8,5% menyisakan 7,225%, lalu dibagi inflasi 3,2% menghasilkan 3,90% riil.</li>
+    <li>Contoh acuan: Pajak 15% atas 8,5% menyisakan 7,225%, lalu dibagi inflasi 3,2% menghasilkan 3,90% riil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1650,7 +1650,7 @@
   <ul>
     <li>Obligasi terindeks inflasi: r_nom ≈ r_riil,kontrak + π_aktual.</li>
     <li>Memahami mekanisme perlindungan daya beli melalui penyesuaian nominal terhadap indeks harga.</li>
-    <li>Patokan hitung: Real yield 2,5% menjamin daya beli tetap tumbuh 2,5%/tahun walaupun inflasi melonjak ke 7%.</li>
+    <li>Contoh acuan: Real yield 2,5% menjamin daya beli tetap tumbuh 2,5%/tahun walaupun inflasi melonjak ke 7%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1691,7 +1691,7 @@
   <ul>
     <li>Batas bias pendekatan linear: Bias = π · r_real.</li>
     <li>Mengukur besar kesalahan rumus cepat r_nom - π pada lingkungan inflasi tinggi.</li>
-    <li>Patokan hitung: Pada r_nom=15% dan π=10%, pendekatan linear (5,00%) meleset +45 bps dari nilai eksak (4,55%).</li>
+    <li>Contoh acuan: Pada r_nom=15% dan π=10%, pendekatan linear (5,00%) meleset +45 bps dari nilai eksak (4,55%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1739,7 +1739,7 @@
   <ul>
     <li>Matriks lima metrik yield utama: c (kontrak), CY (kas/P), YTM (IRR penuh), YTC (call), RCY (riil).</li>
     <li>Memetakan rumus, fokus horizon, dan risiko utama tiap ukuran yield.</li>
-    <li>Patokan hitung: Contoh diskon 950: c=8%, CY=8,42%, YTM=9,30%, sementara obligasi callable punya YTC tersendiri.</li>
+    <li>Contoh acuan: Contoh diskon 950: c=8%, CY=8,42%, YTM=9,30%, sementara obligasi callable punya YTC tersendiri.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1780,7 +1780,7 @@
   <ul>
     <li>Urutan hierarki obligasi diskon: Kupon di bawah  CY di bawah  YTM.</li>
     <li>Memastikan posisi relatif ketiga ukuran dasar ketika P &lt; F.</li>
-    <li>Patokan hitung: Harga 950, c=8%: urutan sah adalah 8,00% &lt; 8,42% &lt; 9,30%.</li>
+    <li>Contoh acuan: Harga 950, c=8%: urutan sah adalah 8,00% &lt; 8,42% &lt; 9,30%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1821,7 +1821,7 @@
   <ul>
     <li>Urutan hierarki obligasi premi: YTM di bawah  CY di bawah  Kupon.</li>
     <li>Memverifikasi kebalikan urutan yield ketika obligasi dibeli di atas par.</li>
-    <li>Patokan hitung: Harga 1.</li>
+    <li>Contoh acuan: Harga 1.050, c=8%: urutan sah adalah 6,79% &lt; 7,62% &lt; 8,00%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1862,7 +1862,7 @@
   <ul>
     <li>Titik temu saat harga sama par: P = F ⇒ c = CY = YTM.</li>
     <li>Menunjukkan kesetaraan metrik saat obligasi dibeli tepat sebesar nominal.</li>
-    <li>Patokan hitung: Obligasi 1.</li>
+    <li>Contoh acuan: Obligasi 1.000 kupon 8% pada harga 1.000 memiliki c = CY = YTM = 8,00%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1903,7 +1903,7 @@
   <ul>
     <li>Memilih metrik sesuai profil investor: Trader → HPR; Pendapatan → CY; Tahan penuh → YTM/YTW.</li>
     <li>Menyelaraskan ukuran yield dengan kebutuhan likuiditas dan masa simpan.</li>
-    <li>Patokan hitung: Investor pensiunan yang butuh kas rutin tetap mengawasi CY sambil memastikan YTW tetap positif.</li>
+    <li>Contoh acuan: Investor pensiunan yang butuh kas rutin tetap mengawasi CY sambil memastikan YTW tetap positif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1951,7 +1951,7 @@
   <ul>
     <li>Mekanisme risiko reinvestasi kupon: ΔFV = C · (s_{n, y} - s_{n, r}).</li>
     <li>Menilai kerentanan hasil akhir akibat keharusan memutar kembali kupon di bunga rendah.</li>
-    <li>Patokan hitung: Penurunan reinvestasi dari 8% ke 6% memangkas saldo kupon 5 tahun sebesar 18,36.</li>
+    <li>Contoh acuan: Penurunan reinvestasi dari 8% ke 6% memangkas saldo kupon 5 tahun sebesar 18,36.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1992,7 +1992,7 @@
   <ul>
     <li>Keunggulan zero-coupon bebas reinvestasi: Arus kas antara = 0 ⇒ Risiko reinvestasi = 0.</li>
     <li>Menunjukkan hilangnya ketidakpastian arus kas antara pada instrumen tanpa kupon.</li>
-    <li>Patokan hitung: Zero-coupon 5 tahun harga 747,26 mengunci pasti 6,00% bila ditahan sampai jatuh tempo.</li>
+    <li>Contoh acuan: Zero-coupon 5 tahun harga 747,26 mengunci pasti 6,00% bila ditahan sampai jatuh tempo.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2033,7 +2033,7 @@
   <ul>
     <li>Trade-off harga versus reinvestasi: y ↑ ⇒ Harga ↓ &amp; Reinvestasi ↑.</li>
     <li>Menjelaskan saling hapus kedua risiko ketika suku bunga bergeser.</li>
-    <li>Patokan hitung: Kenaikan yield menekan harga obligasi hari ini, namun memperbesar bunga atas kupon yang masuk esok.</li>
+    <li>Contoh acuan: Kenaikan yield menekan harga obligasi hari ini, namun memperbesar bunga atas kupon yang masuk esok.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2074,7 +2074,7 @@
   <ul>
     <li>Pengaruh besaran kupon: c tinggi ⇒ Risiko reinvestasi tinggi, Risiko harga rendah.</li>
     <li>Membuktikan kupon tinggi memperbesar porsi kas yang terpapar reinvestasi.</li>
-    <li>Patokan hitung: Obligasi kupon 12% mengembalikan lebih banyak kas di awal dibanding kupon 4%, meningkatkan paparan bunga ulang.</li>
+    <li>Contoh acuan: Obligasi kupon 12% mengembalikan lebih banyak kas di awal dibanding kupon 4%, meningkatkan paparan bunga ulang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2115,7 +2115,7 @@
   <ul>
     <li>Jembatan menuju durasi dan imunisasi: H = D_Macaulay ⇒ Netralisasi guncangan kecil.</li>
     <li>Menyiapkan konsep horizon seimbang di mana kedua risiko saling meniadakan.</li>
-    <li>Patokan hitung: Obligasi kupon 8% 5 tahun memiliki durasi Macaulay sekitar 4,31 tahun — lebih pendek dari tenornya.</li>
+    <li>Contoh acuan: Obligasi kupon 8% 5 tahun memiliki durasi Macaulay sekitar 4,31 tahun — lebih pendek dari tenornya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2163,7 +2163,7 @@
   <ul>
     <li>Menyamakan kupon dengan imbal hasil: Salah: YTM = c saat P ≠ F.</li>
     <li>Meluruskan anggapan keliru bahwa kupon tercetak adalah return bersih pembeli.</li>
-    <li>Patokan hitung: Pembeli obligasi kupon 8% di harga 1.</li>
+    <li>Contoh acuan: Pembeli obligasi kupon 8% di harga 1.050 hanya meraih YTM 6,79%, bukan 8%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2204,7 +2204,7 @@
   <ul>
     <li>Menyamakan BEY dengan EAR: EAR = (1 + BEY/2)^2 - 1 di atas  BEY.</li>
     <li>Memisahkan konvensi kuotasi nominal semesteran dari hasil majemuk efektif setahun.</li>
-    <li>Patokan hitung: BEY 7,46% sesungguhnya setara EAR 7,60% (lebih tinggi 13,91 bps).</li>
+    <li>Contoh acuan: BEY 7,46% sesungguhnya setara EAR 7,60% (lebih tinggi 13,91 bps).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2245,7 +2245,7 @@
   <ul>
     <li>Melupakan bunga akrual (clean vs dirty): P_kotor = P_bersih + Bunga_akrual.</li>
     <li>Mencegah salah bayar dengan membedakan harga kuotasi bersih dan harga penyelesaian kotor.</li>
-    <li>Patokan hitung: Pada kupon semesteran 40 di hari ke-90 dari 180 hari, pembeli wajib menambah bunga akrual 20 ke harga bersih.</li>
+    <li>Contoh acuan: Pada kupon semesteran 40 di hari ke-90 dari 180 hari, pembeli wajib menambah bunga akrual 20 ke harga bersih.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2286,7 +2286,7 @@
   <ul>
     <li>Bias rata-rata aritmetika return: R_geom = [Π(1 + r_t)]^{1/n} - 1 ≤ R_arit.</li>
     <li>Menunjukkan mengapa rata-rata geometrik wajib dipakai untuk kinerja majemuk.</li>
-    <li>Patokan hitung: Return +20%, -15%, +10% memberi aritmetika 5,00%, tetapi geometrik sebenarnya 3,91%.</li>
+    <li>Contoh acuan: Return +20%, -15%, +10% memberi aritmetika 5,00%, tetapi geometrik sebenarnya 3,91%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2327,7 +2327,7 @@
   <ul>
     <li>Salah banding bebas pajak vs kena pajak: ETY = y_bebas / (1 - τ).</li>
     <li>Mengenalkan penyetaraan equivalent taxable yield untuk perbandingan adil.</li>
-    <li>Patokan hitung: Obligasi daerah bebas pajak 6,0% bagi wajib pajak tarif 20% setara obligasi kena pajak 7,50%.</li>
+    <li>Contoh acuan: Obligasi daerah bebas pajak 6,0% bagi wajib pajak tarif 20% setara obligasi kena pajak 7,50%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2368,7 +2368,7 @@
   <ul>
     <li>Mengabaikan biaya transaksi dan pajak kupon: y_bersih di bawah  y_kotor.</li>
     <li>Menghindari overestimasi imbal hasil akibat melupakan komisi broker dan withholding tax.</li>
-    <li>Patokan hitung: Komisi beli 0,5% pada obligasi jangka 1 tahun langsung memangkas imbal hasil efektif sekitar 50 bps.</li>
+    <li>Contoh acuan: Komisi beli 0,5% pada obligasi jangka 1 tahun langsung memangkas imbal hasil efektif sekitar 50 bps.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2416,7 +2416,7 @@
   <ul>
     <li>Latihan CY diskon 5 tahun: CY = 80 / 950.</li>
     <li>Menghitung CY saat P = 950 dan kupon tahunan 80.</li>
-    <li>Patokan hitung: Hasil: CY = 8,42%, lebih tinggi 0,42% dari kupon nominal.</li>
+    <li>Contoh acuan: Hasil: CY = 8,42%, lebih tinggi 0,42% dari kupon nominal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2457,7 +2457,7 @@
   <ul>
     <li>Latihan CY premi kupon tinggi: CY = 80 / 1.050.</li>
     <li>Menghitung CY saat P = 1.050 dan kupon tahunan 80.</li>
-    <li>Patokan hitung: Hasil: CY = 7,62%, turun 0,38% di bawah kupon.</li>
+    <li>Contoh acuan: Hasil: CY = 7,62%, turun 0,38% di bawah kupon.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2498,7 +2498,7 @@
   <ul>
     <li>Harga maksimum untuk target CY: P_maks = C / CY_target.</li>
     <li>Menentukan plafon harga beli agar investor meraih CY yang diinginkan.</li>
-    <li>Patokan hitung: Untuk kupon 80 dan sasaran CY 8,5%, harga beli tertinggi adalah 80 / 0,085 = 941,18.</li>
+    <li>Contoh acuan: Untuk kupon 80 dan sasaran CY 8,5%, harga beli tertinggi adalah 80 / 0,085 = 941,18.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2539,7 +2539,7 @@
   <ul>
     <li>Dampak komisi pada CY efektif: CY_eff = C / (P + Komisi).</li>
     <li>Memasukkan biaya pialang ke penyebut rumus current yield.</li>
-    <li>Patokan hitung: Komisi 5 di atas harga 950 menurunkan CY dari 8,42% menjadi 80 / 955 = 8,38%.</li>
+    <li>Contoh acuan: Komisi 5 di atas harga 950 menurunkan CY dari 8,42% menjadi 80 / 955 = 8,38%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2580,7 +2580,7 @@
   <ul>
     <li>Rekapitulasi audit Bab 12: CY(900) di atas  CY(950) di atas  c di atas  CY(1.050).</li>
     <li>Memverifikasi urutan konsistensi hasil latihan A–D.</li>
-    <li>Patokan hitung: Audit Bab 12: 8,42% (diskon) &gt; 8,00% (par) &gt; 7,62% (premi) — konsisten.</li>
+    <li>Contoh acuan: Audit Bab 12: 8,42% (diskon) &gt; 8,00% (par) &gt; 7,62% (premi) — konsisten.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2628,7 +2628,7 @@
   <ul>
     <li>Latihan YTM tahunan &amp; interpolasi: 950 = 80·a_{5,y} + 1.000·v^5.</li>
     <li>Mencari YTM obligasi 5 tahun kupon 8% pada harga 950.</li>
-    <li>Patokan hitung: Akar eksak jatuh pada y = 9,30% (substitusi balik tepat 950,00).</li>
+    <li>Contoh acuan: Akar eksak jatuh pada y = 9,30% (substitusi balik tepat 950,00).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2669,7 +2669,7 @@
   <ul>
     <li>Latihan BEY dan EAR semesteran: 940 = 30·a_{10, y_s} + 1.000·(1+y_s)^{-10}.</li>
     <li>Menghitung BEY untuk obligasi 5 tahun kupon 6% semesteran harga 940.</li>
-    <li>Patokan hitung: Diperoleh BEY = 7,46% dan EAR = 7,60%.</li>
+    <li>Contoh acuan: Diperoleh BEY = 7,46% dan EAR = 7,60%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2710,7 +2710,7 @@
   <ul>
     <li>Latihan zero-coupon 5 tahun: y = (1.000 / 747,26)^{1/5} - 1.</li>
     <li>Menghitung YTM langsung tanpa iterasi pada instrumen diskon murni.</li>
-    <li>Patokan hitung: Hasil eksak: y = 6,00% per tahun.</li>
+    <li>Contoh acuan: Hasil eksak: y = 6,00% per tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2751,7 +2751,7 @@
   <ul>
     <li>Latihan YTC obligasi callable: 1.050 = 80·a_{3, ytc} + 1.020·v^3.</li>
     <li>Menentukan yield to call untuk tebusan di tahun ke-3 seharga 1.020.</li>
-    <li>Patokan hitung: Hasil numerik tepat di YTC = 6,73%.</li>
+    <li>Contoh acuan: Hasil numerik tepat di YTC = 6,73%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2792,7 +2792,7 @@
   <ul>
     <li>Audit silang kunci Bab 13: |P(y_hasil) - P_pasar| di bawah  0,01.</li>
     <li>Memastikan seluruh jawaban A–D mengembalikan harga pasar awal.</li>
-    <li>Patokan hitung: Keempat akar Bab 13 mengembalikan harga pasar asal dengan selisih kurang dari 1 sen.</li>
+    <li>Contoh acuan: Keempat akar Bab 13 mengembalikan harga pasar asal dengan selisih kurang dari 1 sen.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2840,7 +2840,7 @@
   <ul>
     <li>Pilihan diskon vs premi pascapajak: Pajak kupon 15% vs pajak capital gain 10%.</li>
     <li>Membandingkan dua obligasi dengan YTM kotor sama tetapi tarif pajak berbeda.</li>
-    <li>Patokan hitung: Diskon 950 mengonversi sebagian return ke capital gain bertarif lebih rendah dibanding premi 1.</li>
+    <li>Contoh acuan: Diskon 950 mengonversi sebagian return ke capital gain bertarif lebih rendah dibanding premi 1.050.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2881,7 +2881,7 @@
   <ul>
     <li>Menilai obligasi callable saat suku bunga turun: Keputusan memakai YTW, bukan YTM.</li>
     <li>Menghindari jebakan membeli obligasi premi tinggi yang segera ditarik.</li>
-    <li>Patokan hitung: Pada P=1.</li>
+    <li>Contoh acuan: Pada P=1.050, membandingkan YTM (6,79%) dan YTC (6,73%) menegaskan risiko turunnya imbal hasil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2922,7 +2922,7 @@
   <ul>
     <li>Mengukur credit spread korporasi: Spread = YTM_korp - YTM_SUN.</li>
     <li>Menentukan premi risiko kredit di atas obligasi pemerintah bebas gagal bayar.</li>
-    <li>Patokan hitung: Korporasi 8,8% terhadap SUN 7,0% memberi kompensasi credit spread 180 bps.</li>
+    <li>Contoh acuan: Korporasi 8,8% terhadap SUN 7,0% memberi kompensasi credit spread 180 bps.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2944,7 +2944,7 @@
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup 14C menyasar mengukur credit spread korporasi dengan asumsi penerbit bebas gagal bayar.</p>
+  <p>Ruang lingkup 14C dibatasi pada pengukuran spread nominal di atas obligasi pemerintah bebas gagal bayar untuk tenor setara, tanpa memodelkan probabilitas gagal bayar (PD) maupun recovery rate.</p>
 
   <h4>Keterkaitan</h4>
   <p>Bagian 14C menyambungkan intuisi matematis menuju evaluasi portofolio riil.</p>
@@ -2963,7 +2963,7 @@
   <ul>
     <li>Imbal hasil bersih pascapajak &amp; inflasi: r_real,net = [1 + y(1-τ)]/(1+π) - 1.</li>
     <li>Menguji apakah obligasi benar-benar memperkaya daya beli investor.</li>
-    <li>Patokan hitung: y=8,5%, τ=15%, π=3,2% menyisakan pertumbuhan daya beli riil 3,90%.</li>
+    <li>Contoh acuan: y=8,5%, τ=15%, π=3,2% menyisakan pertumbuhan daya beli riil 3,90%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3004,7 +3004,7 @@
   <ul>
     <li>Daftar periksa eksekusi pembelian: YTW · Peringkat · Likuiditas · Durasi.</li>
     <li>Merangkum empat pemeriksaan wajib sebelum mengeksekusi order obligasi.</li>
-    <li>Patokan hitung: Saringan cepat mencegah pembelian obligasi tidak likuid yang tampak menarik hanya dari YTM kotor.</li>
+    <li>Contoh acuan: Saringan cepat mencegah pembelian obligasi tidak likuid yang tampak menarik hanya dari YTM kotor.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3052,7 +3052,7 @@
   <ul>
     <li>Aturan mental diskon dan tenor: Δy ≈ (F - P) / (n · P).</li>
     <li>Menaksir tambahan yield tahunan dari selisih harga terhadap nominal.</li>
-    <li>Patokan hitung: Diskon 50 selama 5 tahun ≈ +10/tahun; 80+10 dibagi harga rata-rata 975 ≈ 9,23%.</li>
+    <li>Contoh acuan: Diskon 50 selama 5 tahun ≈ +10/tahun; 80+10 dibagi harga rata-rata 975 ≈ 9,23%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3093,7 +3093,7 @@
   <ul>
     <li>Menaksir BEY tanpa kalkulator finansial: BEY_est ≈ y_est(tahunan).</li>
     <li>Memanfaatkan aproksimasi tahunan sebagai saringan awal kupon semesteran.</li>
-    <li>Patokan hitung: Obligasi semesteran kupon 6% harga 940 langsung terestimasi di atas 7,4% tanpa kalkulator.</li>
+    <li>Contoh acuan: Obligasi semesteran kupon 6% harga 940 langsung terestimasi di atas 7,4% tanpa kalkulator.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3134,7 +3134,7 @@
   <ul>
     <li>Deteksi salah frekuensi pada kalkulator: Bandingkan YTM terhadap CY dan kupon.</li>
     <li>Menangkap kesalahan lupa mengalikan yield semesteran dengan 2.</li>
-    <li>Patokan hitung: Hasil 4,67% pada obligasi kupon 6% harga 940 jelas adalah yield per semester (BEY = 9,34%).</li>
+    <li>Contoh acuan: Hasil 4,67% pada obligasi kupon 6% harga 940 jelas adalah yield per semester (BEY = 9,34%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3175,7 +3175,7 @@
   <ul>
     <li>Aproksimasi perubahan harga ±100 bps: ΔP/P ≈ -D_mod · Δy.</li>
     <li>Mengestimasi volatilitas harga obligasi dari guncangan yield satu persen.</li>
-    <li>Patokan hitung: Dari y=8% (1.</li>
+    <li>Contoh acuan: Dari y=8% (1.000), +100 bps menekan harga ke 961,10 (-3,89%), -100 bps mengangkat ke 1.041,00 (+4,10%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3216,7 +3216,7 @@
   <ul>
     <li>Batas galat aturan praktis: Galat membesar pada Δy lebar &amp; n panjang.</li>
     <li>Menandai kondisi di mana aproksimasi linear mulai kehilangan akurasi.</li>
-    <li>Patokan hitung: Pada tenor 30 tahun, guncangan +200 bps menghasilkan perbedaan nyata antara garis lurus dan kurva cembung.</li>
+    <li>Contoh acuan: Pada tenor 30 tahun, guncangan +200 bps menghasilkan perbedaan nyata antara garis lurus dan kurva cembung.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3264,7 +3264,7 @@
   <ul>
     <li>Bukti invers dP/dy &lt; 0: dP/dy = -Σ t · CF_t / (1 + y)^{t+1} di bawah  0.</li>
     <li>Menunjukkan mengapa tiap kenaikan tingkat diskonto selalu menekan harga.</li>
-    <li>Patokan hitung: Pada y=7%, P=1.</li>
+    <li>Contoh acuan: Pada y=7%, P=1.041,00; y=8%, P=1.000,00; y=9%, P=961,10.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3305,7 +3305,7 @@
   <ul>
     <li>Asimetri kenaikan vs penurunan harga: P(y - Δy) - P(y) di atas  P(y) - P(y + Δy).</li>
     <li>Membuktikan keuntungan saat yield turun melampaui kerugian saat yield naik.</li>
-    <li>Patokan hitung: Kenaikan (+41,00) lebih besar daripada penurunan (-38,90) sebesar 2,11.</li>
+    <li>Contoh acuan: Kenaikan (+41,00) lebih besar daripada penurunan (-38,90) sebesar 2,11.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3346,7 +3346,7 @@
   <ul>
     <li>Sensitivitas tenor pendek vs panjang: Tenor ↑ ⇒ Sensitivitas harga ↑.</li>
     <li>Membandingkan kepekaan harga obligasi 2 tahun terhadap 10 tahun.</li>
-    <li>Patokan hitung: Pada kupon 8% (+100 bps), obligasi 2 tahun turun ≈1,78%, sedangkan obligasi 10 tahun turun &gt;6,4%.</li>
+    <li>Contoh acuan: Pada kupon 8% (+100 bps), obligasi 2 tahun turun ≈1,78%, sedangkan obligasi 10 tahun turun &gt;6,4%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3387,7 +3387,7 @@
   <ul>
     <li>Sensitivitas kupon rendah vs tinggi: Kupon ↓ ⇒ Sensitivitas harga ↑.</li>
     <li>Menunjukkan mengapa obligasi kupon kecil lebih peka terhadap pergerakan yield.</li>
-    <li>Patokan hitung: Zero-coupon 5 tahun kehilangan nilai lebih dalam dibanding kupon 8% 5 tahun pada +100 bps.</li>
+    <li>Contoh acuan: Zero-coupon 5 tahun kehilangan nilai lebih dalam dibanding kupon 8% 5 tahun pada +100 bps.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3428,7 +3428,7 @@
   <ul>
     <li>Bentuk kurva harga-yield cembung: d²P/dy² di atas  0 (convexity positif).</li>
     <li>Merangkum geometri hubungan harga dan tingkat diskonto.</li>
-    <li>Patokan hitung: Kelengkungan ini memberi bantalan tambahan bagi investor obligasi non-callable saat suku bunga bergejolak.</li>
+    <li>Contoh acuan: Kelengkungan ini memberi bantalan tambahan bagi investor obligasi non-callable saat suku bunga bergejolak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3476,7 +3476,7 @@
   <ul>
     <li>Rantai transformasi BEY ke return riil: BEY → EAR → r_net → r_real.</li>
     <li>Menggabungkan konversi semesteran, pajak kupon, dan inflasi dalam satu alur.</li>
-    <li>Patokan hitung: BEY 7,46% → EAR 7,60% → bersih (τ=15%) 6,46%.</li>
+    <li>Contoh acuan: BEY 7,46% → EAR 7,60% → bersih (τ=15%) 6,46%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3517,7 +3517,7 @@
   <ul>
     <li>Yield gabungan portofolio dua obligasi: Σ P_i = Σ PV(arus kas portofolio, y_p).</li>
     <li>Membandingkan cash-flow yield portofolio terhadap rata-rata tertimbang YTM.</li>
-    <li>Patokan hitung: Cash-flow yield portofolio memberi angka lebih akurat daripada rata-rata sederhana dua angka YTM.</li>
+    <li>Contoh acuan: Cash-flow yield portofolio memberi angka lebih akurat daripada rata-rata sederhana dua angka YTM.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3558,7 +3558,7 @@
   <ul>
     <li>HPR + RCY pada penjualan tengah tenor: Total FV = FV_kupon(3) + P_jual(t=3).</li>
     <li>Mensimulasikan reinvestasi kupon 3 tahun diikuti penjualan pada yield baru.</li>
-    <li>Patokan hitung: Jika yield turun ke 7% di akhir tahun ke-3, keuntungan harga ikut mendongkrak RCY 3 tahun.</li>
+    <li>Contoh acuan: Jika yield turun ke 7% di akhir tahun ke-3, keuntungan harga ikut mendongkrak RCY 3 tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3599,7 +3599,7 @@
   <ul>
     <li>Menentukan target yield nominal minimum: r_nom,min = [(1 + r_real)(1 + π) - 1] / (1 - τ).</li>
     <li>Membalik rumus Fisher dan pajak untuk menetapkan batas bawah yield pembelian.</li>
-    <li>Patokan hitung: Menjaga return riil 3% pada inflasi 3,2% dan pajak 15% menuntut yield nominal ≈ 7,41%.</li>
+    <li>Contoh acuan: Menjaga return riil 3% pada inflasi 3,2% dan pajak 15% menuntut yield nominal ≈ 7,41%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3640,7 +3640,7 @@
   <ul>
     <li>Peralihan dari obligasi ke penilaian saham: Obligasi: C, F pasti; Saham: D_t, P_t tidak pasti.</li>
     <li>Menegaskan perbedaan arus kas tetap kontraktual terhadap dividen variabel.</li>
-    <li>Patokan hitung: Berbeda dari kupon tetap, dividen saham bisa berubah setiap tahun mengikuti laba perusahaan.</li>
+    <li>Contoh acuan: Berbeda dari kupon tetap, dividen saham bisa berubah setiap tahun mengikuti laba perusahaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3688,7 +3688,7 @@
   <ul>
     <li>Membaca metrik fund fact sheet: Net Yield ≈ YTM_portofolio - Expense_ratio.</li>
     <li>Mengenali YTM portofolio, durasi rata-rata, dan expense ratio tahunan.</li>
-    <li>Patokan hitung: Fact sheet dengan YTM 7,5%, durasi 4 tahun, dan biaya 1,2% menyisakan net yield sekitar 6,3%.</li>
+    <li>Contoh acuan: Fact sheet dengan YTM 7,5%, durasi 4 tahun, dan biaya 1,2% menyisakan net yield sekitar 6,3%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3729,7 +3729,7 @@
   <ul>
     <li>Aritmetika vs geometrik kinerja 3 tahun: CAGR = [(1+r_1)(1+r_2)(1+r_3)]^{1/3} - 1.</li>
     <li>Membuktikan pentingnya memakai CAGR saat mengaudit laporan historis.</li>
-    <li>Patokan hitung: Return +20%, -15%, +10% menghasilkan aritmetika 5,00% vs geometrik 3,91% (selisih 108,83 bps).</li>
+    <li>Contoh acuan: Return +20%, -15%, +10% menghasilkan aritmetika 5,00% vs geometrik 3,91% (selisih 108,83 bps).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3770,7 +3770,7 @@
   <ul>
     <li>Dampak jangka panjang expense ratio: FV_net = Modal · (1 + r - f)^n.</li>
     <li>Menghitung penggerusan nilai portofolio akibat potongan biaya kelolaan rutin.</li>
-    <li>Patokan hitung: Selisih biaya 1%/tahun pada return kotor 7,5% memangkas nilai akhir 10 tahun hampir 9%.</li>
+    <li>Contoh acuan: Selisih biaya 1%/tahun pada return kotor 7,5% memangkas nilai akhir 10 tahun hampir 9%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3811,7 +3811,7 @@
   <ul>
     <li>Uji tekanan kenaikan yield +150 bps: ΔNAV/NAV ≈ -D_mod · (+0,015).</li>
     <li>Memperkirakan penurunan sementara NAV dan pemulihannya lewat kupon.</li>
-    <li>Patokan hitung: Pada durasi 4 tahun, lonjakan yield +150 bps berpotensi menekan NAV sekitar 6% sebelum kupon baru memulihkannya.</li>
+    <li>Contoh acuan: Pada durasi 4 tahun, lonjakan yield +150 bps berpotensi menekan NAV sekitar 6% sebelum kupon baru memulihkannya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3852,7 +3852,7 @@
   <ul>
     <li>Rekomendasi akhir dan penutup Buku 16: Audit 3 Pilar: YTW/RCY · Biaya Bersih · Durasi.</li>
     <li>Menyintesis disiplin audit yield menjadi panduan evaluasi praktis investor.</li>
-    <li>Patokan hitung: Evaluasi terpadu menggabungkan ketepatan rumus, penyesuaian pajak/inflasi, serta kesadaran risiko reinvestasi.</li>
+    <li>Contoh acuan: Evaluasi terpadu menggabungkan ketepatan rumus, penyesuaian pajak/inflasi, serta kesadaran risiko reinvestasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
