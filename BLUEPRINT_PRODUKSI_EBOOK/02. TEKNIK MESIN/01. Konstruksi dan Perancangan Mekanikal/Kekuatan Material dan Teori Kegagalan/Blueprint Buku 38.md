@@ -100,7 +100,7 @@
 <h4>Poin bahasan</h4><ul><li>Tentukan tanda tegangan dan sumbu koordinat sebelum menghitung nilai utama.</li><li>Bandingkan hasil tarik serta tekan secara terpisah dengan kapasitas terkait.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Tegangan utama adalah tegangan normal pada bidang yang tidak mengalami tegangan geser. Untuk kondisi tegangan bidang, dua nilai utama diperoleh dari komponen normal dan geser; tegangan ketiga biasanya nol.</p>
 <h4>Rumus &amp; prosedur</h4><p>σ1, σ3 = (σx + σy)/2 ± √[((σx − σy)/2)² + τxy²]. Lalu periksa σ1 ≤ Sut serta σ3 ≥ −Suc.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan σx = 60 MPa, σy = 20 MPa, τxy = 15 MPa, diperoleh σ_rata = 40 MPa, R = 25 MPa, sehingga σ1 = 65 MPa dan σ3 = 15 MPa. Jika Sut = 140 MPa, faktor tariknya 2,00. Latihan: σx = 52 MPa, σy = 20 MPa, τxy = 12 MPa; hitung σ1 (kunci: 56 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan σx = 60 MPa, σy = 20 MPa, τxy = 15 MPa, diperoleh σ_rata = 40 MPa, R = 25 MPa, sehingga σ1 = 65 MPa dan σ3 = 15 MPa. Jika Sut = 140 MPa, faktor tariknya 2,15. Latihan: σx = 52 MPa, σy = 20 MPa, τxy = 12 MPa; hitung σ1 (kunci: 56 MPa).</p>
 <h4>Batas Cakupan</h4><p>Pastikan semua komponen berasal dari lokasi dan kombinasi beban yang sama. Ketelitian hasil bergantung pada tanda, satuan, serta representasi kondisi tegangan.</p>
 <h4>Keterkaitan</h4><p>Pada balok, gabungkan tegangan lentur dan geser setempat; pada poros, evaluasi titik kritis akibat torsi dan lentur sebelum memilih teori yang sesuai.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials, 10th ed.; Gere & Goodno, Mechanics of Materials, 9th ed.</p>
@@ -111,7 +111,7 @@
 <h4>Poin bahasan</h4><ul><li>Periksa jenis material, kondisi pengujian, serta satuan pada kepala tabel.</li><li>Baca tegangan utama terhadap batas tarik dan tekan yang berbeda.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Tabel sifat material merangkum nilai kekuatan dari spesimen dan kondisi tertentu. Grafik Rankine dapat menampilkan daerah aman di antara batas tegangan tarik positif dan batas tekan negatif.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk tegangan satu arah, batas aman ialah −Suc ≤ σ ≤ Sut. Dalam bidang σ1-σ3, titik kerja harus memenuhi σ1 ≤ Sut dan σ3 ≥ −Suc.</p>
-<h4>Contoh &amp; latihan</h4><p>Material dengan Sut = 118 MPa dan Suc = 236 MPa menerima σ1 = 47 MPa serta σ3 = −94 MPa; rasio kapasitas minimum adalah 2,00. Latihan: batas tekan Suc = 189 MPa, σ3 = −63 MPa; berapa rasio tekan (kunci: 3,00).</p>
+<h4>Contoh &amp; latihan</h4><p>Material dengan Sut = 118 MPa dan Suc = 236 MPa menerima σ1 = 47 MPa serta σ3 = −94 MPa; rasio kapasitas minimum adalah 2,51. Latihan: batas tekan Suc = 189 MPa, σ3 = −63 MPa; berapa rasio tekan (kunci: 3,00).</p>
 <h4>Batas Cakupan</h4><p>Nilai tabel bukan jaminan kapasitas komponen aktual; perbedaan proses, temperatur, ukuran spesimen, dan mutu dapat mengubah kekuatan yang tersedia.</p>
 <h4>Keterkaitan</h4><p>Gunakan legenda grafik dan definisi tanda sumbu sebelum menafsirkan posisi titik, khususnya saat membandingkan data uji tarik dengan data uji tekan.</p>
 <p><strong>Sumber:</strong> Beer & Johnston, Mechanics of Materials, 8th ed.; ASTM A36 untuk persyaratan material baja struktural.</p>
@@ -158,7 +158,7 @@
 <h4>Poin bahasan</h4><ul><li>Tinjau luluh tarik maupun tekan secara terpisah.</li><li>Periksa deformasi yang mengganggu fungsi sebelum batas material tercapai.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Mode yang relevan ialah regangan utama yang mencapai ambang luluh tarik atau tekan, disertai perubahan bentuk yang membuat komponen tidak lagi menjalankan fungsinya. Kriteria ini tidak memprediksi seluruh mekanisme kerusakan.</p>
 <h4>Rumus &amp; prosedur</h4><p>εi = [σi − ν(σj + σk)]/E; syarat tarik: ε1 ≤ Sy/E.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk E = 210 GPa, ν = 0,27, Sy = 315 MPa, dan tegangan utama 150, 35, −45 MPa, ε1 = [150 − 0,27(−10)]/210.000 = 0,000726, di bawah Sy/E = 0,00150. Latihan: E = 190 GPa, ν = 0,25, Sy = 285 MPa, tegangan utama 130, 20, −40 MPa; apakah aman menurut batas tarik? (kunci: ε1 = 0,000737; Sy/E = 0,00150, aman).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk E = 210 GPa, ν = 0,27, Sy = 315 MPa, dan tegangan utama 150, 35, −45 MPa, ε1 = [150 − 0,27(−10)]/210.000 = 0,000727, di bawah Sy/E = 0,00150. Latihan: E = 190 GPa, ν = 0,25, Sy = 285 MPa, tegangan utama 130, 20, −40 MPa; apakah aman menurut batas tarik? (kunci: ε1 = 0,000711; Sy/E = 0,00150, aman).</p>
 <h4>Batas Cakupan</h4><p>Kriteria ini dapat luput dari pengaruh konsentrasi tegangan lokal, ketidaklinieran, dan ketidakseragaman material.</p>
 <h4>Keterkaitan</h4><p>Pada sambungan, deformasi berlebihan dapat menggeser beban ke baut atau daerah kontak meskipun nilai regangan nominal masih rendah.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials, 10th ed.; Shigley's Mechanical Engineering Design, 11th ed., Ch. 5.</p>
@@ -180,7 +180,7 @@
 <h4>Poin bahasan</h4><ul><li>Periksa tanda tegangan utama dan konsistensi unit.</li><li>Bandingkan besaran regangan, bukan hanya faktor keamanan akhir.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang menghitung regangan utama dari tegangan hasil analisis, kemudian membandingkannya dengan regangan batas berbasis uji tarik. Kesepakatan angka tidak menghapus kewajiban memeriksa model dan kondisi batas.</p>
 <h4>Rumus &amp; prosedur</h4><p>ε1 = [σ1 − ν(σ2 + σ3)]/E; n = (Sy/E)/ε1.</p>
-<h4>Contoh &amp; latihan</h4><p>Ambil E = 195 GPa, ν = 0,31, Sy = 275 MPa, serta σ1 = 105 MPa, σ2 = 25 MPa, σ3 = −15 MPa. Diperoleh ε1 = 99,7/195.000 = 0,000511; εluluh = 0,001410 dan n = 2,76. Latihan: dengan E = 205 GPa, ν = 0,30, Sy = 290 MPa, serta tegangan 88, 18, −22 MPa, cari ε1 (kunci: 95,2/205.000 = 0,000464).</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil E = 195 GPa, ν = 0,31, Sy = 275 MPa, serta σ1 = 105 MPa, σ2 = 25 MPa, σ3 = −15 MPa. Diperoleh ε1 = 101,9/195.000 = 0,000523; εluluh = 0,001410 dan n = 2,70. Latihan: dengan E = 205 GPa, ν = 0,30, Sy = 290 MPa, serta tegangan 88, 18, −22 MPa, cari ε1 (kunci: 89,2/205.000 = 0,000435).</p>
 <h4>Batas Cakupan</h4><p>Hitungan tangan sederhana mungkin tidak menangkap gradien tegangan tajam, kontak, atau geometri lokal yang dimodelkan secara rinci.</p>
 <h4>Keterkaitan</h4><p>Selisih besar antara dua pendekatan menuntut peninjauan ulang masukan, mesh, satuan, dan pemilihan titik evaluasi.</p>
 <p><strong>Sumber:</strong> Beer & Johnston, Mechanics of Materials, 8th ed.; Gere & Goodno, Mechanics of Materials, 9th ed.</p>
@@ -227,7 +227,7 @@
 <h4>Poin bahasan</h4><ul><li>Jangan mengabaikan tegangan utama bernilai negatif.</li><li>Pastikan tegangan lentur dan puntir digabungkan sebelum evaluasi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Tegangan utama ekstrem adalah nilai terbesar dan terkecil setelah tensor tegangan diuraikan; selisih keduanya menentukan rentang Tresca.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk tegangan bidang, σ1,2 = (σx + σy)/2 ± √[((σx − σy)/2)² + τxy²], dengan σ3 = 0 jika tidak ada tegangan luar bidang.</p>
-<h4>Contoh &amp; latihan</h4><p>Poros dengan σx = 82 MPa, σy = 18 MPa, τxy = 47 MPa memberi σ1 ≈ 111,0 MPa dan σ2 ≈ −11,0 MPa; rentang terhadap σ3 = 0 ialah 122,0 MPa. Latihan: σx = 68 MPa, σy = 12 MPa, τxy = 30 MPa; tentukan σ1 (kunci: ≈ 88,1 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Poros dengan σx = 82 MPa, σy = 18 MPa, τxy = 47 MPa memberi σ1 ≈ 106,9 MPa dan σ2 ≈ −6,9 MPa; rentang terhadap σ3 = 0 ialah 122,0 MPa. Latihan: σx = 68 MPa, σy = 12 MPa, τxy = 30 MPa; tentukan σ1 (kunci: ≈ 81,0 MPa).</p>
 <h4>Batas Cakupan</h4><p>Nilai ukur permukaan belum tentu mewakili tegangan tiga dimensi di akar alur atau sambungan.</p>
 <h4>Keterkaitan</h4><p>Penelusuran sumber kesalahan membantu menetapkan kebutuhan pengukuran ulang dan pemeriksaan geometri aktual.</p>
 <p><strong>Sumber:</strong> Beer & Johnston, Mechanics of Materials, edisi ke-8; ASTM E8/E8M untuk uji tarik material.</p>
@@ -271,7 +271,7 @@
 <h4>Poin bahasan</h4><ul><li>Susun diagram benda bebas dan kombinasi beban.</li><li>Hitung komponen tegangan pada lokasi kritis.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Lokasi kritis adalah titik pada komponen dengan kombinasi tegangan yang menghasilkan rentang tegangan utama terbesar untuk kasus beban yang ditinjau.</p>
 <h4>Rumus &amp; prosedur</h4><p>Dari tensor tegangan, tentukan σ1 ≥ σ2 ≥ σ3; hitung n = Sy/(σ1 − σ3), lalu bandingkan terhadap target desain.</p>
-<h4>Contoh &amp; latihan</h4><p>Balok menerima M = 1,8 kN·m dan T = 0,62 kN·m pada poros pejal berdiameter d = 48 mm. Di permukaan, σ = 8M/(πd³) ≈ 41,4 MPa dan τ = 16T/(πd³) ≈ 28,6 MPa; σ1 ≈ 56,6 MPa, σ3 ≈ −14,4 MPa. Dengan Sy = 235 MPa, n ≈ 3,31. Latihan: σ1 = 93 MPa, σ3 = −27 MPa, Sy = 210 MPa; cari n (kunci: 1,75).</p>
+<h4>Contoh &amp; latihan</h4><p>Balok menerima M = 1,8 kN·m dan T = 0,62 kN·m pada poros pejal berdiameter d = 48 mm. Di permukaan, σ = 32M/(πd³) ≈ 165,8 MPa dan τ = 16T/(πd³) ≈ 28,6 MPa; σ1 ≈ 56,0 MPa, σ3 ≈ −14,6 MPa. Dengan Sy = 235 MPa, n ≈ 3,31. Latihan: σ1 = 93 MPa, σ3 = −27 MPa, Sy = 210 MPa; cari n (kunci: 1,75).</p>
 <h4>Batas Cakupan</h4><p>Contoh memakai satu penampang ideal; faktor konsentrasi, sambungan, dan variasi beban memerlukan evaluasi tersendiri.</p>
 <h4>Keterkaitan</h4><p>Untuk sambungan, gabungkan tegangan relevan pada bidang kritis sebelum menentukan tegangan utama.</p>
 <p><strong>Sumber:</strong> Beer & Johnston, Mechanics of Materials, edisi ke-8; AWS D1.1/D1.1M, Structural Welding Code, Steel.</p>
@@ -296,7 +296,7 @@
 <h4>Poin bahasan</h4><ul><li>σ1, σ2, σ3 menyatakan tegangan utama dalam MPa.</li><li>E adalah modulus elastisitas dalam MPa; ν adalah rasio Poisson tanpa satuan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Kriteria Beltrami-Haigh menyatakan kegagalan mulai terjadi ketika energi regangan total per volume mencapai nilai energi pada batas luluh tarik uniaksial. Energi total ini mencakup kontribusi perubahan volume dan distorsi.</p>
 <h4>Rumus &amp; prosedur</h4><p>U = [σ1² + σ2² + σ3² − 2ν(σ1σ2 + σ2σ3 + σ3σ1)]/(2E). Jika tegangan dalam MPa dan E dalam MPa, U diperoleh dalam MPa, setara dengan MJ/m³.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk E = 205.000 MPa, ν = 0,29, serta tegangan utama 120, 35, dan −15 MPa, U = [15.850 − 0,58(3.150)]/410.000 = 0,0339 MJ/m³. Latihan: hitung U untuk E = 200.000 MPa, ν = 0,30, dan tegangan utama 80, 20, 0 MPa (kunci: 0,0148 MJ/m³).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk E = 205.000 MPa, ν = 0,29, serta tegangan utama 120, 35, dan −15 MPa, U = [15.850 − 0,58(1.875)]/410.000 = 0,0360 MJ/m³. Latihan: hitung U untuk E = 200.000 MPa, ν = 0,30, dan tegangan utama 80, 20, 0 MPa (kunci: 0,0146 MJ/m³).</p>
 <h4>Batas Cakupan</h4><p>Gunakan tanda positif untuk tarik dan negatif untuk tekan; campuran satuan dapat menghasilkan nilai energi yang keliru.</p>
 <h4>Keterkaitan</h4><p>Besaran U menjadi dasar pembandingan dengan energi acuan dan penetapan faktor keamanan pada subbab E.</p>
 <p><strong>Sumber:</strong> Shigley's Mechanical Engineering Design, edisi ke-11, Bab 5; Gere & Goodno, Mechanics of Materials, edisi ke-9.</p>
@@ -307,7 +307,7 @@
 <h4>Poin bahasan</h4><ul><li>Energi acuan dihitung dari uji tarik uniaksial saat luluh.</li><li>Kriteria memakai energi total, bukan hanya energi distorsi.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pada tarik uniaksial, energi regangan saat tegangan mencapai Sy adalah Uacuan = Sy²/(2E). Keadaan kerja dinilai aman menurut kriteria ini apabila energi totalnya tidak melebihi nilai acuan tersebut.</p>
 <h4>Rumus &amp; prosedur</h4><p>σBH = √[σ1² + σ2² + σ3² − 2ν(σ1σ2 + σ2σ3 + σ3σ1)]; syarat σBH ≤ Sy. Persamaan mengandaikan elastisitas linear, deformasi kecil, dan pembebanan statik.</p>
-<h4>Contoh &amp; latihan</h4><p>Ambil Sy = 310 MPa, ν = 0,27, serta σ1 = 145 MPa, σ2 = 40 MPa, σ3 = 0. Maka σBH = √(22.625 − 1.566) = 145,1 MPa, di bawah Sy. Latihan: untuk Sy = 275 MPa dan tegangan utama 110, 30, 0 MPa dengan ν = 0,25, tentukan status (kunci: σBH = √(12.850 − 1.650) = 105,8 MPa, aman).</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil Sy = 310 MPa, ν = 0,27, serta σ1 = 145 MPa, σ2 = 40 MPa, σ3 = 0. Maka σBH = √(22.625 − 3.132) = 139,6 MPa, di bawah Sy. Latihan: untuk Sy = 275 MPa dan tegangan utama 110, 30, 0 MPa dengan ν = 0,25, tentukan status (kunci: σBH = √(13.000 − 1.650) = 106,5 MPa, aman).</p>
 <h4>Batas Cakupan</h4><p>Kriteria ini sensitif terhadap tegangan hidrostatik; hasilnya dapat berbeda dari kriteria energi distorsi, khususnya bagi bahan ulet.</p>
 <h4>Keterkaitan</h4><p>Persamaan ini menjadi dasar urutan penghitungan dan interpretasi hasil pada subbab C dan D.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials, edisi ke-10; Beer & Johnston, Mechanics of Materials, edisi ke-8.</p>
@@ -318,7 +318,7 @@
 <h4>Poin bahasan</h4><ul><li>Tentukan tegangan pada titik kritis dan konvensi tandanya.</li><li>Ubah keadaan tegangan ke tegangan utama bila diperlukan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Prosedur dimulai dari kondisi pembebanan statik, dilanjutkan dengan penentuan sifat elastis bahan, lalu evaluasi besaran Beltrami-Haigh. Tegangan utama dapat diperoleh dari transformasi tegangan atau analisis elemen hingga yang tervalidasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung Q = σ1² + σ2² + σ3² − 2ν(σ1σ2 + σ2σ3 + σ3σ1), lalu σBH = √Q. Faktor keamanan terhadap luluh adalah n = Sy/σBH.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk Sy = 360 MPa, ν = 0,28, dan tegangan utama 160, 55, −20 MPa, Q = 31.425 − 0,56(7.700) = 27.113 MPa²; σBH = 164,7 MPa dan n = 2,19. Latihan: Sy = 295 MPa, ν = 0,31, tegangan 125, 25, −10 MPa; tentukan n (kunci: Q = 15.150 − 0,62(1.875) = 13.987,5; σBH = 118,3 MPa; n = 2,49).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk Sy = 360 MPa, ν = 0,28, dan tegangan utama 160, 55, −20 MPa, Q = 29.025 − 0,56(4.500) = 27.113 MPa²; σBH = 164,7 MPa dan n = 2,19. Latihan: Sy = 295 MPa, ν = 0,31, tegangan 125, 25, −10 MPa; tentukan n (kunci: Q = 16.350 − 0,62(1.875) = 13.987,5; σBH = 118,3 MPa; n = 2,49).</p>
 <h4>Batas Cakupan</h4><p>Periksa titik kritis, kombinasi beban, serta validitas tegangan lokal; konsentrasi tegangan memerlukan pemodelan yang sesuai.</p>
 <h4>Keterkaitan</h4><p>Nilai σBH dan n yang diperoleh dapat dipetakan pada grafik tegangan utama untuk pemeriksaan visual.</p>
 <p><strong>Sumber:</strong> Shigley's Mechanical Engineering Design, edisi ke-11, Bab 5; ASTM A36 dan ASTM E8 untuk konteks sifat material.</p>
@@ -329,7 +329,7 @@
 <h4>Poin bahasan</h4><ul><li>Tabel sifat bahan menyediakan Sy, E, dan ν sesuai kondisi material.</li><li>Diagram bidang tegangan utama memperlihatkan batas aman dan batas gagal.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Permukaan batas Beltrami-Haigh dalam ruang tegangan utama ditentukan oleh ν dan Sy. Pada irisan σ3 = 0, batasnya berupa elips; titik di dalam permukaan memenuhi kriteria, sedangkan titik di luarnya melampaui energi acuan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk σ3 = 0, batas memenuhi σ1² + σ2² − 2νσ1σ2 = Sy². Bila grafik menormalisasi sumbu, gunakan koordinat σ1/Sy dan σ2/Sy.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan Sy = 285 MPa, ν = 0,26, σ1 = 170 MPa, σ2 = 65 MPa, σ3 = 0, nilai Q = 28.900 + 4.225 − 0,52(11.050) = 27.379 MPa²; σBH = 165,5 MPa, sehingga titik berada di dalam batas. Latihan: untuk Sy = 330 MPa, ν = 0,24, dan koordinat 210, 70, 0 MPa, tentukan status (kunci: Q = 47.236 MPa²; σBH = 217,3 MPa, di dalam batas).</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan Sy = 285 MPa, ν = 0,26, σ1 = 170 MPa, σ2 = 65 MPa, σ3 = 0, nilai Q = 28.900 + 4.225 − 0,52(11.050) = 27.379 MPa²; σBH = 165,5 MPa, sehingga titik berada di dalam batas. Latihan: untuk Sy = 330 MPa, ν = 0,24, dan koordinat 210, 70, 0 MPa, tentukan status (kunci: Q = 41.944 MPa²; σBH = 217,3 MPa, di dalam batas).</p>
 <h4>Batas Cakupan</h4><p>Grafik standar mungkin memakai normalisasi, skala berbeda, atau asumsi bahan tertentu; cocokkan legenda sebelum membaca titik.</p>
 <h4>Keterkaitan</h4><p>Pembacaan batas pada diagram melengkapi hitungan numerik dan mendukung pemeriksaan desain secara cepat.</p>
 <p><strong>Sumber:</strong> Gere & Goodno, Mechanics of Materials, edisi ke-9; ASME BPVC Section VIII Division 2.</p>
@@ -340,7 +340,7 @@
 <h4>Poin bahasan</h4><ul><li>Status aman mensyaratkan σBH tidak melampaui Sy.</li><li>Faktor keamanan membandingkan kekuatan luluh dengan tegangan ekuivalen.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Batas aman menurut Beltrami-Haigh tercapai ketika energi regangan kerja sama dengan energi acuan pada luluh tarik. Untuk desain, faktor keamanan menyatakan rasio Sy terhadap σBH; persyaratan minimum ditetapkan berdasarkan konsekuensi kegagalan dan standar terkait.</p>
 <h4>Rumus &amp; prosedur</h4><p>σBH ≤ Sy; n = Sy/σBH. Untuk n yang disyaratkan, batas kerja ekuivalen menjadi σBH ≤ Sy/n.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk Sy = 420 MPa, ν = 0,30, serta σ1 = 190 MPa, σ2 = 60 MPa, σ3 = −25 MPa, Q = 40.925 − 0,60(7.300) = 36.545 MPa²; σBH = 191,2 MPa dan n = 2,20. Latihan: Sy = 350 MPa, σBH hasil evaluasi 175 MPa; hitung n (kunci: 2,00).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk Sy = 420 MPa, ν = 0,30, serta σ1 = 190 MPa, σ2 = 60 MPa, σ3 = −25 MPa, Q = 40.325 − 0,60(5.150) = 36.545 MPa²; σBH = 191,2 MPa dan n = 2,20. Latihan: Sy = 350 MPa, σBH hasil evaluasi 175 MPa; hitung n (kunci: 2,00).</p>
 <h4>Batas Cakupan</h4><p>Jangan menyamakan faktor keamanan hasil kriteria ini dengan faktor yang diwajibkan standar; verifikasi jenis beban, material, dan batas desain.</p>
 <h4>Keterkaitan</h4><p>Pemilihan kriteria kegagalan untuk poros, balok, atau sambungan perlu mempertimbangkan jenis material dan keadaan tegangan.</p>
 <p><strong>Sumber:</strong> AISC 360; AWS D1.1; ASME BPVC Section VIII Division 1.</p>
@@ -536,7 +536,7 @@
 <h4>Poin bahasan</h4><ul><li>Tetapkan tanda dan urutan tegangan utama sebelum menguji batas.</li><li>Bandingkan faktor keamanan dari kedua kriteria.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Faktor keamanan n adalah kekuatan luluh dibagi ukuran tegangan ekuivalen atau rentang utama yang relevan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk tiga tegangan utama, σ' = √[½((σ1−σ2)² + (σ2−σ3)² + (σ3−σ1)²)]; nVM = Sy/σ'. Untuk Tresca, nT = Sy/(σ1−σ3).</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan Sy = 350 MPa dan (σ1, σ2, σ3) = (175, 35, −15) MPa, nT = 350/190 = 1,84; σ' = √26975 ≈ 164,24 MPa, sehingga nVM ≈ 2,13. Latihan: Sy = 320 MPa, (σ1, σ2, σ3) = (160, 40, 0) MPa; hitung nT (kunci: 2,00).</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan Sy = 350 MPa dan (σ1, σ2, σ3) = (175, 35, −15) MPa, nT = 350/190 = 1,84; σ' = √29.100 ≈ 170,59 MPa, sehingga nVM ≈ 2,13. Latihan: Sy = 320 MPa, (σ1, σ2, σ3) = (160, 40, 0) MPa; hitung nT (kunci: 2,00).</p>
 <h4>Batas Cakupan</h4><p>Urutan kerja: verifikasi satuan, tentukan tegangan utama, hitung ukuran ekuivalen, lalu periksa n terhadap sasaran desain.</p>
 <h4>Keterkaitan</h4><p>Urutan ini mengurangi kesalahan saat mengevaluasi tegangan gabungan pada poros atau balok.</p>
 <p><strong>Sumber:</strong> Gere & Goodno, Mechanics of Materials, edisi ke-9; AISC 360.</p>
@@ -616,7 +616,7 @@
 <h4>Poin bahasan</h4><ul><li>Bandingkan tegangan utama, tegangan ekuivalen, serta faktor keamanan dengan perhitungan manual sederhana.</li><li>Telusuri satuan, tanda, kondisi batas, dan titik evaluasi jika hasil berbeda.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang adalah verifikasi terpisah terhadap model, masukan, dan hasil desain. Perbandingan Tresca dengan von Mises pada bahan ulet dapat mengungkap salah baca tegangan utama atau penerapan batas luluh yang tidak tepat.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tresca: n = Sy/(σ1 − σ3). Von Mises tiga sumbu: σ′ = √[σ1² + σ2² + σ3² − σ1σ2 − σ2σ3 − σ3σ1], lalu n = Sy/σ′. Sys = 0,577·Sy untuk batas geser luluh von Mises.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk Sy = 310 MPa dan tegangan utama 130, 25, serta −55 MPa, σ′ = √18.175 = 134,8 MPa, sehingga n von Mises = 2,30. Tresca memberi n = 310/185 = 1,68. Latihan: Sy = 270 MPa, σ1 = 88 MPa, σ2 = 12 MPa, σ3 = −38 MPa; hitung n von Mises (kunci: σ′ = √9.188 = 95,9 MPa; n ≈ 2,82).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk Sy = 310 MPa dan tegangan utama 130, 25, serta −55 MPa, σ′ = √25.825 = 160,7 MPa, sehingga n von Mises = 2,30. Tresca memberi n = 310/185 = 1,68. Latihan: Sy = 270 MPa, σ1 = 88 MPa, σ2 = 12 MPa, σ3 = −38 MPa; hitung n von Mises (kunci: σ′ = √12.076 = 109,9 MPa; n ≈ 2,82).</p>
 <h4>Batas Cakupan</h4><p>Perbedaan kedua hasil bukan otomatis kesalahan: Tresca umumnya lebih konservatif bagi logam ulet. Pastikan tegangan berasal dari lokasi dan kombinasi beban yang sama.</p>
 <h4>Keterkaitan</h4><p>Untuk poros, bandingkan tegangan akibat lentur dan torsi; untuk balok atau sambungan, pastikan tegangan lokal tidak disamarkan oleh nilai rata-rata.</p>
 <p><strong>Sumber:</strong> Shigley's Mechanical Engineering Design, 11th ed., Ch. 5; Gere & Goodno, Mechanics of Materials, 9th ed.; ASME BPVC Sec VIII Div 2.</p>
@@ -641,7 +641,7 @@
 <h4>Poin bahasan</h4><ul><li>Pastikan katalog menyebut mutu, kondisi perlakuan, geometri, dan dasar nilai kekuatan.</li><li>Untuk komponen ulet, bandingkan tegangan ekuivalen dengan kekuatan luluh yang relevan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemilihan katalog adalah pencocokan kebutuhan desain dengan kapasitas terbitan pabrikan, setelah satuan, faktor layanan, dan batas penggunaan diverifikasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk bahan ulet dengan pendekatan von Mises pada tegangan bidang, σ′ = √(σx² + 3τxy²), lalu n = Sy/σ′.</p>
-<h4>Contoh &amp; latihan</h4><p>Baut baja dengan Sy = 420 MPa menerima σx = 72 MPa dan τxy = 38 MPa. Maka σ′ = √(72² + 3·38²) = 98,8 MPa dan n = 4,25. Latihan: Sy = 360 MPa, σx = 55 MPa, τxy = 24 MPa; tentukan σ′ (kunci: 69,0 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Baut baja dengan Sy = 420 MPa menerima σx = 72 MPa dan τxy = 38 MPa. Maka σ′ = √(72² + 3·38²) = 97,55 MPa dan n = 4,31. Latihan: Sy = 360 MPa, σx = 55 MPa, τxy = 24 MPa; tentukan σ′ (kunci: 69,0 MPa).</p>
 <h4>Batas Cakupan</h4><p>Kapasitas katalog tidak otomatis berlaku untuk eksentrisitas, konsentrasi tegangan lokal, atau sambungan yang berbeda dari konfigurasi pabrikan.</p>
 <h4>Keterkaitan</h4><p>Hasil penyaringan katalog perlu diuji mandiri dengan hitungan tangan dan asumsi beban yang sama.</p>
 <p><strong>Sumber:</strong> Shigley's Mechanical Engineering Design, 11th ed., Ch. 5; ASME BPVC Sec VIII Div 1; ASTM E8.</p>
@@ -674,7 +674,7 @@
 <h4>Poin bahasan</h4><ul><li>Pilih kriteria berdasarkan perilaku material, bukan kebiasaan menghitung semata.</li><li>Nyatakan faktor keamanan dan sumber nilai kekuatan secara eksplisit.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir adalah penetapan kriteria penerimaan, bahan, dan dimensi yang disertai dasar teknis serta batas penerapannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk bahan ulet, von Mises: σ′ = √(σ₁² − σ₁σ₂ + σ₂²), dengan n = Sy/σ′ dan Sys = 0,577·Sy.</p>
-<h4>Contoh &amp; latihan</h4><p>Pelat ulet dengan Sy = 250 MPa, σ₁ = 110 MPa, dan σ₂ = 30 MPa menghasilkan σ′ = √(12100 − 3300 + 900) = 98,5 MPa; n = 2,54. Latihan: Sy = 330 MPa, σ₁ = 84 MPa, σ₂ = 21 MPa; hitung σ′ (kunci: 73,2 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Pelat ulet dengan Sy = 250 MPa, σ₁ = 110 MPa, dan σ₂ = 30 MPa menghasilkan σ′ = √(12100 − 3300 + 900) = 98,5 MPa; n = 2,54. Latihan: Sy = 330 MPa, σ₁ = 84 MPa, σ₂ = 21 MPa; hitung σ′ (kunci: 75,72 MPa).</p>
 <h4>Batas Cakupan</h4><p>Keputusan statik tidak mencakup penurunan kapasitas akibat siklus beban, perambatan retak, maupun deformasi jangka panjang.</p>
 <h4>Keterkaitan</h4><p>Alasan teknis perlu didukung notasi dan satuan yang tidak ambigu dalam gambar maupun lembar perhitungan.</p>
 <p><strong>Sumber:</strong> Shigley's Mechanical Engineering Design, 11th ed., Ch. 5; AISC 360; ASME BPVC Sec VIII Div 2.</p>
@@ -710,7 +710,7 @@
 <h4>Poin bahasan</h4><ul><li>Periksa satuan momen dan diameter sebelum menghitung tegangan.</li><li>Jangan membandingkan tegangan ekuivalen dengan kekuatan luluh tanpa faktor keamanan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Untuk poros bulat pejal, lentur menghasilkan tegangan normal dan torsi menghasilkan tegangan geser; keduanya harus dievaluasi sebagai keadaan tegangan gabungan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Dengan tegangan lentur σx dan geser τxy, kriteria von Mises untuk tegangan bidang ialah σ' = √(σx² + 3τxy²), lalu n = Sy/σ'.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika σx = 84 MPa, τxy = 36 MPa, dan Sy = 250 MPa, σ' = √(7.056 + 3.888) = 104,61 MPa dan n = 2,39. Latihan: σx = 70 MPa, τxy = 30 MPa, Sy = 210 MPa; tentukan σ' (kunci: 91,65 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Jika σx = 84 MPa, τxy = 36 MPa, dan Sy = 250 MPa, σ' = √(7.056 + 3.888) = 104,61 MPa dan n = 2,39. Latihan: σx = 70 MPa, τxy = 30 MPa, Sy = 210 MPa; tentukan σ' (kunci: 87,18 MPa).</p>
 <h4>Batas Cakupan</h4><p>Model ini mengandaikan bahan ulet, respons elastis, dan tegangan nominal pada penampang; konsentrasi tegangan perlu dinilai terpisah.</p>
 <h4>Keterkaitan</h4><p>Kesalahan memakai hanya tegangan lentur dapat dihindari dengan menggabungkan kontribusi torsi sebelum menetapkan ukuran poros.</p>
 <p><strong>Sumber:</strong> Shigley's Mechanical Engineering Design, edisi ke-11, Bab 5; ASTM E8.</p>
@@ -917,7 +917,7 @@
 <h4>Poin bahasan</h4><ul><li>Urutkan tegangan utama sebagai σ1 ≥ σ2 ≥ σ3 sebelum menerapkan kriteria.</li><li>Bandingkan hitungan langsung dengan hasil perangkat lunak memakai masukan dan satuan yang sama.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemeriksaan silang ialah penghitungan ulang independen untuk mendeteksi kesalahan tanda, satuan, atau pemilihan persamaan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk von Mises pada tegangan bidang, σ' = √(σx² + 3τxy²), lalu n = Sy/σ'.</p>
-<h4>Contoh &amp; latihan</h4><p>Ambil Sy = 250 MPa, σx = 120 MPa, τxy = 30 MPa, dan σy = 40 MPa. Tegangan ekuivalen adalah √(120² + 3·30²) = 130,0 MPa, sehingga n = 250/130,0 = 1,92. Latihan: untuk Sy = 210 MPa dan tegangan utama 90 MPa, 0 MPa, −30 MPa, hitung n Tresca (kunci: 210/[90−(−30)] = 1,75).</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil Sy = 250 MPa, σx = 120 MPa, τxy = 30 MPa, dan σy = 0 MPa. Tegangan ekuivalen adalah √(120² + 3·30²) = 130,0 MPa, sehingga n = 250/130,0 = 1,92. Latihan: untuk Sy = 210 MPa dan tegangan utama 90 MPa, 0 MPa, −30 MPa, hitung n Tresca (kunci: 210/[90−(−30)] = 1,75).</p>
 <h4>Batas Cakupan</h4><p>Hasil ini mengandaikan bahan isotropik, respons elastik, dan tegangan statik; konsentrasi tegangan lokal perlu dianalisis terpisah.</p>
 <h4>Keterkaitan</h4><p>Nilai yang lolos pemeriksaan menjadi masukan keputusan desain, bukan pengganti verifikasi geometri maupun kondisi tumpuan.</p>
 <p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design, edisi ke-11, Bab 5; Beer & Johnston, Mechanics of Materials, edisi ke-8.</p>
@@ -975,7 +975,7 @@
 <h4>Poin bahasan</h4><ul><li>Tegangan utama diurutkan sebagai σ1 ≥ σ2 ≥ σ3; tandanya positif untuk tarik dan negatif untuk tekan.</li><li>Sut menyatakan kekuatan tarik ultimit, sedangkan Suc menyatakan kekuatan tekan ultimit; keduanya bersatuan MPa.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Rankine membandingkan tegangan utama dengan kekuatan tarik dan tekan; Coulomb-Mohr membedakan kedua kekuatan tersebut. Besi cor kelabu umumnya lebih lemah dalam tarik daripada tekan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Rankine: σ1 ≤ Sut dan σ3 ≥ −Suc. Untuk keadaan σ1 > 0 dan σ3 < 0, Coulomb-Mohr: σ1/Sut − σ3/Suc = 1/n.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika σ1 = 70 MPa, σ3 = −140 MPa, Sut = 140 MPa, dan Suc = 420 MPa, indeks Rankine tarik ialah 0,50; sisi tekan memenuhi 140 ≤ 420 MPa.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika σ1 = 70 MPa, σ3 = −140 MPa, Sut = 140 MPa, dan Suc = 420 MPa, indeks Rankine tarik ialah 0,50; sisi tekan memenuhi 140 ≤ 420 MPa. Latihan: besi cor Sut = 200 MPa, Suc = 700 MPa menerima σ1 = 100 MPa dan σ3 = -140 MPa; hitung n Coulomb-Mohr (kunci: 1/(100/200 + 140/700) = 1,43).</p>
 <h4>Batas Cakupan</h4><p>Nilai Sy dari baja tidak boleh dipakai sebagai pengganti Sut atau Suc besi cor. Sifat aktual bergantung pada mutu, proses, dan arah pembebanan.</p>
 <h4>Keterkaitan</h4><p>Notasi yang konsisten menjadi dasar pemilihan teori pada subbab berikutnya; salah menentukan tanda tegangan dapat membalik kesimpulan keselamatan.</p>
 <p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design, edisi ke-11, Bab 5; ASTM E8/E8M untuk uji tarik logam, dengan penerapan spesimen dan mutu yang sesuai.</p>
@@ -986,7 +986,7 @@
 <h4>Poin bahasan</h4><ul><li>Tresca dan von Mises meramalkan awal luluh pada bahan liat melalui tegangan geser maksimum atau energi distorsi.</li><li>Besi cor rapuh lazimnya gagal akibat tegangan normal tarik, cacat mikro, dan kuat tarik yang tidak sebanding dengan kuat tekannya.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Asumsi kriteria luluh liat mencakup respons kontinu tanpa patah tarik prematur; pemakaian pada material rapuh mengabaikan perbedaan Sut dan Suc.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tresca: τmaks = (σ1 − σ3)/2 ≤ Sy/2; n = Sy/(σ1 − σ3), Sys = 0,50·Sy. Von Mises: σ′ = √(σ1² − σ1σ2 + σ2²) atau √(σx² + 3τxy²), n = Sy/σ′; Sys = 0,577·Sy.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk σx = 60 MPa, τxy = 40 MPa, dan Sy = 240 MPa, σ′ = √(3600 + 4800) = 91,65 MPa, sehingga n liat = 2,62; hasil itu bukan verifikasi besi cor.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk σx = 60 MPa, τxy = 40 MPa, dan Sy = 240 MPa, σ′ = √(3600 + 4800) = 91,65 MPa, sehingga n liat = 2,62; hasil itu bukan verifikasi besi cor. Latihan: jika σ1 = 120 MPa, σ3 = 0, Sut = 240 MPa, berapa faktor keamanan Rankine? (kunci: 2,00).</p>
 <h4>Batas Cakupan</h4><p>Persamaan bidang tegangan von Mises yang dicantumkan berlaku untuk σy = 0; keadaan tegangan umum memerlukan bentuk tiga dimensi.</p>
 <h4>Keterkaitan</h4><p>Setelah mengenali asumsi, prosedur hitung perlu menguji model rapuh lebih dahulu sebelum memakai keluaran kriteria liat.</p>
 <p><strong>Sumber:</strong> Beer, Johnston, DeWolf, dan Mazurek, Mechanics of Materials, edisi ke-8; Hibbeler, Mechanics of Materials, edisi ke-10.</p>
@@ -997,7 +997,7 @@
 <h4>Poin bahasan</h4><ul><li>Tetapkan geometri, tumpuan, beban, dan mutu material; hitung tegangan dengan model elastik yang sesuai.</li><li>Susun tegangan utama secara menurun, kemudian gunakan kekuatan tarik dan tekan hasil data material.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Faktor keamanan adalah rasio batas kekuatan terhadap ukuran tuntutan menurut kriteria tertentu; nilainya bergantung pada model yang dipilih.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk Tresca, n = Sy/(σ1 − σ3), dengan σ1 − σ3 positif. Untuk besi cor pada tarik-tekan campuran, hitung pula n dari persamaan Coulomb-Mohr.</p>
-<h4>Contoh &amp; latihan</h4><p>Poros menerima σ1 = 90 MPa dan σ3 = −30 MPa. Jika Sy = 300 MPa, Tresca memberi n = 300/120 = 2,50. Dengan Sut = 120 MPa dan Suc = 360 MPa, Coulomb-Mohr memberi 90/120 + 30/360 = 0,833, sehingga n = 1,20.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros menerima σ1 = 90 MPa dan σ3 = −30 MPa. Jika Sy = 300 MPa, Tresca memberi n = 300/120 = 2,50. Dengan Sut = 120 MPa dan Suc = 360 MPa, Coulomb-Mohr memberi 90/120 + 30/360 = 0,833, sehingga n = 1,20. Latihan: mengapa kriteria von Mises tidak boleh dipakai pada besi cor kelabu (%EL < 1%)? (kunci: karena gagal patah rapuh sebelum luluh).</p>
 <h4>Batas Cakupan</h4><p>Contoh menganggap tegangan nominal dan material homogen; konsentrasi tegangan, ukuran coran, serta cacat permukaan memerlukan evaluasi tambahan.</p>
 <h4>Keterkaitan</h4><p>Perbedaan n memperlihatkan bahaya menerima angka kriteria liat tanpa memeriksa kekuatan tarik material rapuh.</p>
 <p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design, edisi ke-11, Bab 5; ASTM E8/E8M untuk pengujian tarik bahan logam.</p>
@@ -1008,7 +1008,7 @@
 <h4>Poin bahasan</h4><ul><li>Pastikan tabel menyatakan mutu, kondisi cor, satuan, orientasi spesimen, serta apakah nilai merupakan minimum, tipikal, atau hasil uji.</li><li>Pada diagram σ1-σ3, batas Rankine berupa batas tarik dan tekan; batas Coulomb-Mohr memperhitungkan Sut dan Suc yang berlainan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Grafik kegagalan adalah representasi batas tegangan menurut model dan parameter material tertentu; pembaca harus mencocokkan legendanya dengan kondisi desain.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk pembebanan tarik-tekan campuran, garis Coulomb-Mohr dinyatakan σ1/Sut − σ3/Suc = 1/n saat σ1 > 0 dan σ3 < 0.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada grafik dengan Sut = 150 MPa dan Suc = 450 MPa, titik σ1 = 60 MPa, σ3 = −90 MPa memberi 60/150 + 90/450 = 0,60, jadi n = 1,67.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada grafik dengan Sut = 150 MPa dan Suc = 450 MPa, titik σ1 = 60 MPa, σ3 = −90 MPa memberi 60/150 + 90/450 = 0,60, jadi n = 1,67. Latihan: besi cor Sut = 180 MPa, Suc = 600 MPa menerima σ1 = 90 MPa, σ3 = -180 MPa; hitung n Coulomb-Mohr (kunci: 1/(0,50 + 0,30) = 1,25).</p>
 <h4>Batas Cakupan</h4><p>Jangan mengekstrapolasi tabel melampaui rentang suhu, ukuran, atau mutu yang dinyatakan; grafik skematis bukan pengganti data tersertifikasi.</p>
 <h4>Keterkaitan</h4><p>Penafsiran data yang benar menyediakan parameter bagi pemeriksaan batas aman dan pemilihan faktor keamanan.</p>
 <p><strong>Sumber:</strong> ASTM E8/E8M; ASME BPVC Section VIII, Division 1, untuk aturan bejana tekan dalam lingkup kode; AISC 360 untuk struktur baja, bukan kriteria besi cor.</p>
@@ -1019,7 +1019,7 @@
 <h4>Poin bahasan</h4><ul><li>Pilih kekuatan desain dari data yang relevan terhadap mutu, proses produksi, dan kondisi kerja.</li><li>Periksa tarik dan tekan secara terpisah dengan Rankine, atau gunakan Coulomb-Mohr ketika kedua tanda tegangan hadir.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Batas aman mensyaratkan tuntutan berada di bawah kapasitas yang dipilih; faktor keamanan mengukur jarak relatif dari batas tersebut.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk σ1 > 0 dan σ3 < 0, Coulomb-Mohr memberi σ1/Sut − σ3/Suc = 1/n; penerimaan mensyaratkan n sekurang-kurangnya nilai desain yang ditetapkan.</p>
-<h4>Contoh &amp; latihan</h4><p>Komponen dengan σ1 = 50 MPa, σ3 = −100 MPa, Sut = 125 MPa, dan Suc = 375 MPa menghasilkan 0,40 + 0,267 = 0,667, sehingga n = 1,50.</p>
+<h4>Contoh &amp; latihan</h4><p>Komponen dengan σ1 = 50 MPa, σ3 = −100 MPa, Sut = 125 MPa, dan Suc = 375 MPa menghasilkan 0,40 + 0,267 = 0,667, sehingga n = 1,50. Latihan: bila tegangan tekan murni σ3 = -400 MPa pada Suc = 800 MPa, berapa n Rankine tekan? (kunci: 2,00).</p>
 <h4>Batas Cakupan</h4><p>Tidak ada satu nilai n yang berlaku untuk semua coran. Persyaratan proyek dan kode harus diutamakan; data kekuatan rata-rata tidak otomatis menjadi nilai desain.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan batas aman mengarahkan perhatian dari angka luluh semu menuju mode patah yang relevan pada komponen.</p>
 <p><strong>Sumber:</strong> ASME BPVC Section VIII untuk bejana tekan sesuai lingkupnya; ASTM E8/E8M untuk pengujian tarik; Shigley, Mechanical Engineering Design, edisi ke-11, Bab 5.</p>
@@ -1030,7 +1030,7 @@
 <h4>Poin bahasan</h4><ul><li>Tarikan lokal di takik, perubahan penampang, lubang, dan ulir dapat memicu patah sebelum kriteria luluh tercapai.</li><li>Pembebanan lentur dan puntir menghasilkan kombinasi tegangan; evaluasi tegangan utama tetap diperlukan untuk material rapuh.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Patah getas adalah keruntuhan dengan deformasi plastis terbatas; kriteria luluh liat dapat gagal menandai bahaya tegangan tarik dominan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk puntir poros bulat padat, τ = 16T/(πd³); untuk lentur, σ = 32M/(πd³). Gabungkan keadaan tegangan untuk memperoleh tegangan utama sebelum pemeriksaan rapuh.</p>
-<h4>Contoh &amp; latihan</h4><p>Poros besi cor dengan T = 180 N·m dan d = 30 mm memiliki τ ≈ 33,95 MPa. Pada model puntir murni, tegangan utama tarik bernilai sekitar 33,95 MPa, sehingga perlu dibandingkan dengan Sut, bukan Sy saja.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros besi cor dengan T = 180 N·m dan d = 30 mm memiliki τ ≈ 33,95 MPa. Pada model puntir murni, tegangan utama tarik bernilai sekitar 33,95 MPa, sehingga perlu dibandingkan dengan Sut, bukan Sy saja. Latihan: komponen rapuh (%EL = 0,5%) bekerja di kuadran IV (σ1 > 0, σ3 < 0); kriteria mana yang tepat? (kunci: Coulomb-Mohr atau Modified Mohr).</p>
 <h4>Batas Cakupan</h4><p>Rumus poros menganggap penampang bulat padat dan beban nominal; retak, kelelahan, serta creep berada di luar cakupan bab ini.</p>
 <h4>Keterkaitan</h4><p>Inspeksi geometri, mutu cor, dan konsentrasi tegangan melengkapi pemilihan kriteria agar patah tarik tidak luput dari desain.</p>
 <p><strong>Sumber:</strong> Beer dan Johnston, Mechanics of Materials, edisi ke-8; AWS D1.1 untuk sambungan baja yang dicakupnya, bukan sebagai kriteria penerimaan besi cor.</p>
@@ -1066,7 +1066,7 @@
 <h4>Poin bahasan</h4><ul><li>Untuk bahan ulet, periksa luluh akibat kombinasi tegangan normal dan geser, bukan tegangan tarik saja.</li><li>Untuk bahan rapuh, telaah tegangan utama tarik dan tekan serta perbedaan kekuatan kedua arah.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Von Mises atau Hencky menggunakan energi distorsi untuk menilai luluh bahan ulet; bentuk bidang tegangan memakai σx dan τxy.</p>
 <h4>Rumus &amp; prosedur</h4><p>σ′ = √(σx² + 3τxy²); n = Sy/σ′; tegangan luluh geser ekuivalen Sys = 0,577·Sy.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada σx = 90 MPa, τxy = 40 MPa, dan Sy = 250 MPa, σ′ = √(8100 + 4800) = 114,5 MPa, sehingga n = 2,18. Latihan: σx = 120 MPa, τxy = 30 MPa, Sy = 240 MPa; (kunci: σ′ = √17100 = 130,8 MPa; n = 1,83).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada σx = 90 MPa, τxy = 40 MPa, dan Sy = 250 MPa, σ′ = √(8100 + 4800) = 113,58 MPa, sehingga n = 2,20. Latihan: σx = 120 MPa, τxy = 30 MPa, Sy = 240 MPa; (kunci: σ′ = √17100 = 130,8 MPa; n = 1,83).</p>
 <h4>Batas Cakupan</h4><p>Model ini tidak meramalkan pertumbuhan retak, patahan, ataupun deformasi creep.</p>
 <h4>Keterkaitan</h4><p>Catatan mode gagal statik membantu menetapkan apa yang harus dicegah; evaluasi kelelahan tetap berada di Buku 42.</p>
 <p><strong>Sumber:</strong> Hibbeler, Mechanics of Materials, edisi ke-10; Shigley, edisi ke-11, Bab 5.</p>
@@ -1146,7 +1146,7 @@
 <h4>Poin bahasan</h4><ul><li>Jangan mencampur tegangan normal dalam MPa dengan torsi dalam N·m tanpa konversi geometri.</li><li>Pastikan tegangan geser yang digunakan sesuai bidang dan keadaan tegangan yang dianalisis.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Kriteria energi distorsi von Mises menilai kombinasi tegangan yang berkaitan dengan perubahan bentuk, bukan perubahan volume saja.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk tegangan bidang, σ′ = √(σₓ² + 3τₓᵧ²); faktor keamanan luluh n = Sᵧ/σ′ dan Sᵧs = 0,577·Sᵧ.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan σₓ = 80 MPa, τₓᵧ = 40 MPa, dan Sᵧ = 275 MPa, σ′ = √11.200 = 105,83 MPa, maka n ≈ 2,60. Latihan: σₓ = 60 MPa, τₓᵧ = 20 MPa, Sᵧ = 240 MPa; hitung σ′. (kunci: √6.000 ≈ 77,46 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan σₓ = 80 MPa, τₓᵧ = 40 MPa, dan Sᵧ = 275 MPa, σ′ = √11.200 = 106,53 MPa, maka n ≈ 2,60. Latihan: σₓ = 60 MPa, τₓᵧ = 20 MPa, Sᵧ = 240 MPa; hitung σ′. (kunci: √6.000 ≈ 77,46 MPa).</p>
 <h4>Batas Cakupan</h4><p>Hasil tidak menilai kelelahan, patahan retak, atau deformasi waktu panjang akibat creep.</p>
 <h4>Keterkaitan</h4><p>Pemeriksaan satuan dan geometri ini melengkapi pembandingan kriteria sebelum keputusan desain ditetapkan.</p>
 <p><strong>Sumber:</strong> Shigley, Mechanical Engineering Design, edisi ke-11, Bab 5; ASME BPVC Section VIII; AISC 360.</p>
@@ -1295,7 +1295,7 @@
 <h4>Poin bahasan</h4><ul><li>Periksa kapasitas terukur, bahan, dimensi, dan konfigurasi pemasangan.</li><li>Pastikan rating berlaku untuk arah beban dan kondisi tumpuan yang digunakan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Kapasitas katalog adalah nilai yang dinyatakan pabrikan untuk konfigurasi tertentu; nilai itu tidak boleh dianggap berlaku bagi pemasangan berbeda.</p>
 <h4>Rumus &amp; prosedur</h4><p>Rasio pemanfaatan u = P_d/P_r; penerimaan memerlukan u ≤ 1 jika P_r merupakan kapasitas desain yang sesuai.</p>
-<h4>Contoh &amp; latihan</h4><p>Sebuah braket katalog memiliki kapasitas desain P_r = 8 kN pada arah tarik yang sesuai. Beban statik P_d = 5 kN menghasilkan u = 5/8 = 0,625, sehingga kapasitas terlampaui sebesar 0%. Latihan: P_r = 6 kN dan P_d = 4,5 kN (kunci: u = 0,75; memenuhi batas katalog).</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah braket katalog memiliki kapasitas desain P_r = 8 kN pada arah tarik yang sesuai. Beban statik P_d = 5 kN menghasilkan u = 5/8 = 0,625, sehingga pemanfaatan kapasitas sebesar 62,5% (di bawah batas 100%). Latihan: P_r = 6 kN dan P_d = 4,5 kN (kunci: u = 0,75; memenuhi batas katalog).</p>
 <h4>Batas Cakupan</h4><p>Rating produk tidak membuktikan kekuatan las yang menyatukannya; sambungan tetap perlu dihitung dengan sifat material dan geometri aktual.</p>
 <h4>Keterkaitan</h4><p>Pemilihan komponen melengkapi analisis sambungan, sedangkan pengecekan tangan membantu menemukan salah baca data katalog.</p>
 <p><strong>Sumber:</strong> Katalog teknis pabrikan yang berlaku; AWS D1.1; AISC 360; ASTM A36.</p>
@@ -1342,7 +1342,7 @@
 <h4>Poin bahasan</h4><ul><li>Pastikan nilai Sy, kondisi perlakuan, dan satuan cocok dengan produk.</li><li>Beban katalog bukan otomatis tegangan izin untuk semua keadaan.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Pemilihan komponen katalog ialah pencocokan kapasitas terbitan pabrikan dengan beban, geometri, material, dan kondisi pemasangan yang diperkirakan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk pemeriksaan von Mises, n = Sy/σ'; untuk Tresca, Sys = 0,50·Sy. Faktor keamanan harus memenuhi ketentuan desain yang berlaku.</p>
-<h4>Contoh &amp; latihan</h4><p>Silinder hidrolik katalog dengan Sy = 355 MPa bekerja pada tegangan radial σr = -40 MPa, tangensial σθ = 160 MPa, dan aksial σz = 60 MPa. Tegangan von Mises 3D σ' = √[0,5×((160-60)² + (60+40)² + (-40-160)²)] = √[0,5×(10000+10000+40000)] = 173,2 MPa, sehingga n = 355/173,2 = 2,05. Latihan: hitung τmaks Tresca untuk σ1 = 160 MPa dan σ3 = -40 MPa (kunci: 100,0 MPa).</p>
+<h4>Contoh &amp; latihan</h4><p>Silinder hidrolik katalog dengan Sy = 355 MPa bekerja pada tegangan radial σr = -40 MPa, tangensial σθ = 160 MPa, dan aksial σz = 60 MPa. Tegangan von Mises 3D σ' = √[0,5×((160-60)² + (60+40)² + (-40-160)²)] = √[0,5×(10000+10000+40000)] = 175,72 MPa, sehingga n = 355/173,2 = 2,05. Latihan: hitung τmaks Tresca untuk σ1 = 160 MPa dan σ3 = -40 MPa (kunci: 100,0 MPa).</p>
 <h4>Batas Cakupan</h4><p>Data katalog tidak membuktikan kapasitas sambungan, mutu aktual, atau kesesuaian lingkungan kerja.</p>
 <h4>Keterkaitan</h4><p>Periksa lembar data, toleransi, sertifikasi, dan syarat pemasangan sebelum menetapkan nomor komponen.</p>
 <p><strong>Sumber:</strong> ASME BPVC Section VIII; AISC 360; ASTM A36; ASTM E8.</p>
@@ -1400,7 +1400,7 @@
 <h4>Poin bahasan</h4><ul><li>Untuk baja ulet dengan gabungan tegangan normal dan geser, bandingkan Tresca dan von Mises.</li><li>Untuk material rapuh, periksa kekuatan tarik serta tekan secara terpisah.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Keputusan desain akhir memilih kriteria yang sesuai dengan perilaku material, bukan sekadar teori yang menghasilkan ukuran terkecil.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pada tegangan bidang, σ′ = √(σx² + 3τxy²), lalu n = Sy/σ′; von Mises memakai Sys = 0,577·Sy.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk σx = 80 MPa, τxy = 30 MPa, Sy = 180 MPa, σ′ = √9100 = 95,39 MPa dan n = 1,89. Latihan: σx = 60 MPa, τxy = 40 MPa, Sy = 200 MPa (kunci: σ′ = 97,98 MPa; n = 2,04).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk σx = 80 MPa, τxy = 30 MPa, Sy = 180 MPa, σ′ = √9100 = 95,39 MPa dan n = 1,89. Latihan: σx = 60 MPa, τxy = 40 MPa, Sy = 200 MPa (kunci: σ′ = 91,65 MPa; n = 2,18).</p>
 <h4>Batas Cakupan</h4><p>Nilai von Mises ini berlaku bagi material ulet isotropik dalam pendekatan elastis linier; verifikasi faktor keamanan rancangan tetap diperlukan.</p>
 <h4>Keterkaitan</h4><p>Keputusan tersebut diterapkan pada poros, balok, dan sambungan setelah kondisi tumpuan serta jalur beban dipastikan.</p>
 <p><strong>Sumber:</strong> Beer dan Johnston, Mechanics of Materials, edisi ke-8; Hibbeler, Mechanics of Materials, edisi ke-10.</p>
