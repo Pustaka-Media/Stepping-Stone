@@ -2,4372 +2,3303 @@
 
 <h2>Daftar Bab Buku 25</h2>
 
-<p><strong>Batas Cakupan:</strong> pohon perentang dan penelusuran pohon — praorder, in-order, dan pascaorder; sifat dasar pohon menjadi milik Buku 24, penelusuran graf umum BFS serta DFS menjadi milik Buku 28, pemilihan pohon minimum menjadi milik Buku 26.</p>
+<p><strong>Batas Cakupan:</strong> pohon perentang (<em>spanning trees</em>), metode penghapusan siklus dan penambahan sisi bebas siklus, siklus dasar serta himpunan potong dasar beserta dualitasnya, rumus Cayley dan pengkodean Prüfer, penghitungan banyaknya pohon perentang melalui rekurensi hapus-kontraksi dan Teorema Matriks-Pohon Kirchhoff, pengakaran pohon, serta penelusuran pohon (praorder, <em>in-order</em>, dan pascaorder) berikut rekonstruksi pohon biner, pohon ekspresi, versi iteratif berbasis tumpukan, pemodelan jaringan pipa tak berbobot, dan kajian kasus struktur menu aplikasi. Sifat dasar pohon menjadi milik Buku 24; pemilihan pohon perentang minimum berbobot (Kruskal, Prim) menjadi milik Buku 26; serta penelusuran graf umum BFS dan DFS menjadi milik Buku 28.</p>
+
+<ul>
+  <li>Bab 1: Gagasan Pohon Perentang pada Graf Terhubung (5 subbab)</li>
+  <li>Bab 2: Membentuk Pohon Perentang dengan Penghapusan Siklus (6 subbab)</li>
+  <li>Bab 3: Eksistensi, Jumlah Sisi, dan Sifat Fundamental Pohon Perentang (5 subbab)</li>
+  <li>Bab 4: Pohon Perentang dan Siklus Dasar (Fundamental Cycles) (6 subbab)</li>
+  <li>Bab 5: Himpunan Potong Dasar (Fundamental Cutsets) dan Dualitasnya (5 subbab)</li>
+  <li>Bab 6: Rumus Cayley dan Pengkodean Prüfer (5 subbab)</li>
+  <li>Bab 7: Menghitung Banyak Pohon Perentang: Hapus-Kontraksi dan Kasus Dasar (6 subbab)</li>
+  <li>Bab 8: Teorema Matriks-Pohon Kirchhoff (Matrix-Tree Theorem) (5 subbab)</li>
+  <li>Bab 9: Pohon Perentang Berakar, Aras, dan Orientasi (6 subbab)</li>
+  <li>Bab 10: Penelusuran Praorder (Preorder Traversal) (5 subbab)</li>
+  <li>Bab 11: Penelusuran In-order (Inorder Traversal) (5 subbab)</li>
+  <li>Bab 12: Penelusuran Pascaorder (Postorder Traversal) (5 subbab)</li>
+  <li>Bab 13: Rekonstruksi Pohon Biner dari Pasangan Penelusuran (6 subbab)</li>
+  <li>Bab 14: Penelusuran pada Pohon Ekspresi dan Notasi Aritmetika (5 subbab)</li>
+  <li>Bab 15: Penelusuran Iteratif Berbasis Tumpukan dan Tabel Jejak (5 subbab)</li>
+  <li>Bab 16: Kesalahan Umum dalam Pohon Perentang dan Penelusuran (5 subbab)</li>
+  <li>Bab 17: Latihan Terstruktur Pohon Perentang, Prüfer, dan Penelusuran (6 subbab)</li>
+  <li>Bab 18: Pemodelan Jaringan Pipa dan Perbandingan Jumlah Perentang (5 subbab)</li>
+  <li>Bab 19: Kajian Kasus Struktur Menu Aplikasi dan Sintesis Buku 25 (5 subbab)</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Gagasan pohon perentang</h2></summary>
+<summary><h2>Bab 1: Gagasan Pohon Perentang pada Graf Terhubung</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui semua simpul terjangkau; Contoh kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan pohon perentang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka membangun intuisi pohon perentang sebagai kerangka penghubung paling hemat pada suatu graf terhubung yang memuat seluruh simpul tanpa membentuk satu pun siklus, serta menegaskan batas cakupan terhadap Buku 24, Buku 26, dan Buku 28 (Rosen, 2019; West, 2001).</p>
 
   <details>
-  <summary><h3>A. Semua simpul terjangkau</h3></summary>
+  <summary><h3>A. Motivasi Jaringan Minimal Tanpa Redundansi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan semua simpul terjangkau secara tepat dalam rangkaian gagasan pohon perentang. Pada akhir subbab, pembaca sanggup membedakan semua simpul terjangkau dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan pohon perentang.</p>
+  <p>Mengubah persoalan menjaga seluruh titik tetap terhubung dengan jumlah tautan sesedikit mungkin menjadi gagasan subgraf rentang bebas siklus. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok semua simpul terjangkau dalam gagasan pohon perentang</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Kebutuhan konektivitas penuh; bahaya siklus sebagai jalur ganda berlebih; contoh jaringan jalan dan kabel komunikasi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: semua simpul terjangkau dipahami mengikuti pakem cabang Matematika Diskrit — Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Istilah penyusunnya — semua simpul terjangkau — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pohon perentang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Graf terhubung sederhana $G=(V,E)$; subgraf rentang $T=(V,E_T)$ dengan $E_T\subseteq E$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada semua simpul terjangkau bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal semua simpul terjangkau dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Identifikasi semua simpul yang wajib terhubung, buang tautan berlebih yang hanya membentuk putaran tertutup, dan hentikan saat setiap pemutusan sisi akan memecah jaringan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pohon perentang diambil kasus yang memuat semua simpul terjangkau, lalu semua simpul terjangkau dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data semua simpul terjangkau dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga semua simpul terjangkau harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jaringan empat gedung berbentuk persegi $C_4$ ($4$ sisi) tetap menghubungkan keempat gedung cukup dengan $3$ sisi setelah satu sisi dihapus. Latihan: berapa sisi berlebih pada $K_4$?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pohon perentang. Ruang subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas graf tak berbobot; pemilihan pohon perentang berbobot minimum menjadi milik Buku 26.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, semua simpul terjangkau meletakkan bekal bagi seluruh rangkaian gagasan pohon perentang. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gagasan pohon perentang dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan definisi pohon dasar dari Buku 24 ke konteks subgraf di dalam graf umum.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada semua simpul terjangkau, kekeliruan khas pembaca adalah tertukar antara semua simpul terjangkau dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira jaringan tanpa siklus berarti sebagian simpul boleh terpisah, padahal syarat terhubung wajib terpenuhi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kecil</h3></summary>
+  <summary><h3>B. Definisi Formal Pohon Perentang (Spanning Tree)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian gagasan pohon perentang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merumuskan tiga syarat mutlak sebuah pohon perentang $T$ dari graf $G$: memuat seluruh simpul, terhubung, dan asiklik. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam gagasan pohon perentang</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Syarat $V(T)=V(G)$; sifat $E(T)\subseteq E(G)$; ketiadaan siklus sederhana; alasan graf tak terhubung tidak mempunyai pohon perentang tunggal.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kecil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — contoh kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pohon perentang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$T\subseteq G$ pohon perentang $\iff V(T)=V(G)$, $T$ terhubung, dan $T$ bebas siklus (ekuivalen: $T$ pohon dan $V(T)=V(G)$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kecil bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa tiga daftar centang berurutan: (1) hitung $|V(T)|=|V(G)|$, (2) verifikasi keterhubungan seluruh pasangan simpul, (3) pastikan $|E(T)|=|V(G)|-1$ dan tidak ada siklus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pohon perentang diambil kasus yang memuat contoh kecil, lalu contoh kecil dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada graf $K_4-e$ ($4$ simpul, $5$ sisi), subgraf $P_4$ yang melewati keempat simpul merupakan pohon perentang sah. Latihan: beri satu contoh subgraf rentang yang bukan pohon perentang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pohon perentang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Semua simpul terjangkau") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat umum pohon tanpa menempel pada graf induk telah dibahas pada Buku 24.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Semua simpul terjangkau" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gagasan pohon perentang dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan pohon perentang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan pohon perentang</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pohon perentang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pohon perentang diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pohon perentang. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gagasan pohon perentang dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi tolok ukur kebenaran bagi seluruh bab konstruksi dan penghitungan pohon perentang (Bab 2–8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menerima subgraf pohon kecil yang hanya mencakup $4$ dari $5$ simpul sebagai pohon perentang.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Subgraf Rentang versus Hutan Perentang (Spanning Forest)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan pohon perentang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan pohon perentang pada graf terhubung dari hutan perentang pada graf tak terhubung yang memiliki beberapa komponen. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan pohon perentang</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Graf dengan $c$ komponen terhubung; hutan perentang sebagai gabungan pohon perentang tiap komponen; jumlah sisi $|V|-c$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan pohon perentang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika $G$ mempunyai $c$ komponen terhubung, hutan perentang $F$ memenuhi $|E(F)|=|V(G)|-c$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pecah graf ke masing-masing komponen terhubung $G_1,\dots,G_c$, bangun pohon perentang $T_i$ untuk tiap $G_i$, lalu gabungkan menjadi $F=\bigsqcup_{i=1}^c T_i$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pohon perentang yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Graf $7$ simpul dengan dua komponen ($K_4$ dan $C_3$) memiliki hutan perentang berisi $(4-1)+(3-1)=5$ sisi. Latihan: hitung sisi hutan perentang untuk graf $10$ simpul ber-3 komponen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pohon perentang. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus utama buku tetap pohon perentang pada graf terhubung; hutan perentang hadir sebagai perluasan kasus tak terhubung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menelusuri urutan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri urutan secara tepat dalam rangkaian gagasan pohon perentang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menelusuri urutan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menelusuri urutan dalam gagasan pohon perentang</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menelusuri urutan dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (latihan menelusuri urutan) diurai lebih dulu, sebab kekeliruan pada gagasan pohon perentang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menelusuri urutan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menelusuri urutan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pohon perentang diambil kasus yang memuat latihan menelusuri urutan, lalu latihan menelusuri urutan dikerjakan mengikuti pakem relasi rekurens karakteristik: akar kembar memberi suku n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menelusuri urutan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menelusuri urutan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pohon perentang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gagasan pohon perentang dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjembatani konsep komponen terhubung dari Buku 19 ke teori pohon perentang.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menelusuri urutan, kekeliruan khas pembaca adalah tertukar antara latihan menelusuri urutan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menuliskan rumus $|E|=n-1$ untuk graf tak terhubung tanpa mengurangkan dengan banyak komponen $c$.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa akar dan anak</h3></summary>
+  <summary><h3>D. Perbedaan Pohon Perentang, Pohon Minimum, dan Penelusuran Graf</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian gagasan pohon perentang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa akar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menetapkan batas wilayah Buku 25 dengan tegas terhadap Buku 24 (sifat pohon), Buku 26 (pohon perentang minimum), dan Buku 28 (BFS/DFS graf umum). Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam gagasan pohon perentang</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pohon bebas tanpa bobot (Buku 25) vs bobot minimum Kruskal/Prim (Buku 26); penelusuran pohon berakar (Buku 25) vs BFS/DFS graf umum bersiklus (Buku 28).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa akar dan anak dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa akar; anak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pohon perentang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Peta cakupan: $T$ rentang tak berbobot (Buku 25); $\min w(T)$ (Buku 26); jelajah graf umum (Buku 28).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa akar dan anak bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa akar dan anak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Identifikasi apakah soal memberi bobot biaya sisi atau meminta traversal pohon berakar; bila menyangkut bobot minimum rujuk Buku 26, bila penjelajahan graf bersiklus rujuk Buku 28.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pohon perentang diambil kasus yang memuat memeriksa akar, lalu memeriksa akar dan anak dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa akar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa akar dan anak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Menghitung banyaknya pohon perentang $K_4$ ($16$ buah) adalah topik Buku 25; mencari pohon rentang termurah di jaringan jalan berjarak adalah topik Buku 26.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pohon perentang. Ruang subbab sebelumnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menjaga disiplin struktur kurikulum agar tidak tumpang tindih dengan buku tetangga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri urutan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan pohon perentang untuk dipakai pada bab berikutnya, "Pohon perentang dari graf". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gagasan pohon perentang dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi panduan navigasi pembaca di seluruh rumpun 05. Pohon, Algoritma, dan Optimasi Graf.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menyelesaikan soal Kruskal atau Prim di dalam bab tak berbobot Buku 25.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Mengenali dan Memverifikasi Pohon Perentang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih pembaca membedakan pohon perentang sah dari subgraf yang gagal salah satu dari tiga syarat (rentang, terhubung, asiklik). Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tiga kartu uji visual/daftar sisi; identifikasi syarat pertama yang dilanggar; perbaikan minimal agar menjadi pohon perentang.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar sisi $E_T\subseteq E$ disertai hitung $|V(T)|$ dan $|E(T)|$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk tiap kandidat subgraf, cek berurutan: apakah semua simpul termuat, apakah ada sisi asing di luar $E(G)$, apakah $|E_T|=|V|-1$, lalu cek ketiadaan siklus.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada graf $C_5$ ($5$ simpul, $5$ sisi), subgraf $4$ sisi yang membentuk $C_4$ plus $1$ simpul terisolasi gagal karena memuat siklus dan tidak terhubung meski $|E_T|=4$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Seluruh contoh memakai graf sederhana kecil berorde $4$ hingga $7$ simpul.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup pengantar visual menuju metode sistematis penghapusan siklus di Bab 2.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti memeriksa setelah melihat $|E_T|=|V|-1$ tanpa mengecek apakah subgraf tersebut terhubung.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Pohon perentang dari graf</h2></summary>
+<summary><h2>Bab 2: Membentuk Pohon Perentang dengan Penghapusan Siklus</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui memilih sisi berbentuk pohon; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pohon perentang dari graf sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengajarkan konstruksi pohon perentang secara langsung lewat metode pemutusan siklus satu per satu serta metode penambahan sisi bebas siklus, lengkap dengan pembuktian bahwa kedua arah berakhir pada pohon perentang sah (Rosen, 2019; West, 2001).</p>
 
   <details>
-  <summary><h3>A. Memilih sisi berbentuk pohon</h3></summary>
+  <summary><h3>A. Algoritme Penghapusan Sisi Siklus (Cycle-Breaking)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih sisi berbentuk pohon secara tepat dalam rangkaian pohon perentang dari graf. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih sisi berbentuk pohon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyajikan prosedur membangun pohon perentang dengan mencari siklus sederhana dan menghapus satu sisi di dalamnya secara berulang hingga graf asiklik. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih sisi berbentuk pohon dalam pohon perentang dari graf</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Invarian keterhubungan saat satu sisi siklus dihapus; syarat berhenti (tidak ada siklus tersisa); ketidakunikan hasil.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih sisi berbentuk pohon, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — memilih sisi berbentuk pohon — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon perentang dari graf. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika $e$ terletak pada sebuah siklus sederhana di graf terhubung $H$, maka $H-e$ tetap terhubung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih sisi berbentuk pohon.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih sisi berbentuk pohon, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Mulai dari $H\leftarrow G$. 2) Selama $H$ memuat siklus sederhana $C$, pilih satu sisi $e\in E(C)$ dan tetapkan $H\leftarrow H-e$. 3) Keluarkan $H$ saat siklus habis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pohon perentang dari graf yang memuat memilih sisi berbentuk pohon: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak diterapkan pada memilih sisi berbentuk pohon baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih sisi berbentuk pohon diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih sisi berbentuk pohon, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada graf rumah ($5$ simpul, $6$ sisi), hapus satu sisi segitiga lalu satu sisi siklus $4$ yang tersisa; diperoleh $4$ sisi yang pasti membentuk pohon perentang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pohon perentang dari graf dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada penghapusan siklus manual tanpa menerapkan bobot biaya (*reverse-delete* berbobot milik Buku 26).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih sisi berbentuk pohon meletakkan bekal bagi seluruh rangkaian pohon perentang dari graf. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi bukti konstruktif pertama bahwa setiap graf terhubung memuat pohon perentang (Bab 3A).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih sisi berbentuk pohon ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghapus sisi jembatan (yang tidak berada di dalam siklus mana pun) sehingga memutus graf menjadi dua komponen.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Mengapa Menghapus Sisi Siklus Menjaga Keterhubungan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pohon perentang dari graf. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pohon perentang dari graf.</p>
+  <p>Membuktikan secara tegas bahwa setiap pasangan simpul yang semula terhubung lewat sisi $e\in E(C)$ tetap memiliki jalur alternatif sepanjang sisa siklus $C-e$. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam pohon perentang dari graf</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Penggantian segmen $e=uv$ dengan lintasan $C-e$ dari $u$ ke $v$; perubahan *walk* menjadi lintasan sederhana.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon perentang dari graf. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$e\in E(C) \implies$ ada lintasan $P_{uv}=C-e$ di dalam $H-e$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ambil sebarang pasangan $x,y\in V$ dan satu lintasan $Q$ di $H$. Bila $Q$ tidak memuat $e$, ia tetap di $H-e$; bila $Q$ memuat $e$, ganti $e$ dengan $C-e$ untuk mendapat *walk* di $H-e$, lalu sederhanakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon perentang dari graf diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada segitiga $1-2-3-1$, jika sisi $1-3$ dihapus, setiap perjalanan lewat $1-3$ dialihkan ke $1-2-3$ tanpa memutus konektivitas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon perentang dari graf. Ruang subbab sebelumnya ("Memilih sisi berbentuk pohon") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk graf sederhana maupun graf majemuk tak berarah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih sisi berbentuk pohon" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pohon perentang dari graf dengan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi fondasi logika bagi Bab 2A dan konsep sisi bukan-jembatan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira penghapusan sisi siklus bisa meninggalkan salah satu ujungnya terisolasi (tidak mungkin karena derajat setiap simpul di siklus minimal $2$).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Metode Alternatif: Penambahan Sisi Tanpa Siklus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pohon perentang dari graf. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memperkenalkan konstruksi dari bawah ke atas (bottom-up): mulai dari graf kosong $(V,\emptyset)$ lalu tambahkan sisi $e\in E(G)$ satu per satu asalkan tidak menciptakan siklus. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pohon perentang dari graf</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Graf awal berisi $n$ komponen terisolasi; setiap sisi sah menyatukan tepat dua komponen berbeda; berhenti tepat saat $n-1$ sisi ditambahkan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon perentang dari graf. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penambahan sisi $uv$ menurunkan banyak komponen $c$ sebesar $1$ jika dan hanya jika $u$ dan $v$ berada di komponen berbeda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Inisialisasi $F=(V,\emptyset)$. Pindai sisi $e=uv\in E(G)$: jika $u$ dan $v$ belum terhubung di $F$, masukkan $e$ ke $F$; jika sudah terhubung, lewati. Hentikan saat $|E(F)|=n-1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada graf $K_4-e$ ($4$ simpul, $5$ sisi), pindai sisi berurutan dan terima $3$ sisi pertama yang menghubungkan komponen berbeda; tolak sisi ke-4 dan ke-5 yang menutup siklus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pohon perentang dari graf dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengurutkan sisi berdasarkan bobot; versi terurut bobot minimum adalah algoritme Kruskal di Buku 26.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menunjukkan dualitas antara memotong sisi berlebih (atas ke bawah) dan menumbuhkan kerangka (bawah ke atas).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pohon perentang dari graf. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasukkan sisi kedua yang ujungnya sudah satu komponen sehingga secara tak sengaja menciptakan siklus.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menghitung Banyak Sisi yang Wajib Dibuang (Bilangan Siklomatik)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pohon perentang dari graf. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pohon perentang dari graf.</p>
+  <p>Menurunkan jumlah tepat sisi yang harus dihapus dari graf terhubung $G$ untuk menghasilkan pohon perentang, yaitu $m - n + 1$. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pohon perentang dari graf</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Selisih $|E(G)|-(|V(G)|-1)$; kaitan dengan dimensi ruang siklus (rank nullitas); kasus umum $m-n+c$ untuk graf dengan $c$ komponen.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pohon perentang dari graf umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\nu(G)=|E(G)|-|V(G)|+1$ untuk graf terhubung; pada graf umum $\nu(G)=m-n+c$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung orde $n=|V(G)|$ dan ukuran $m=|E(G)|$. Selama graf terhubung, buang tepat $m-n+1$ sisi siklus untuk mencapai pohon perentang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon perentang dari graf diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada graf $K_5$ ($n=5, m=10$), setiap pohon perentang membuang tepat $10-5+1=6$ sisi. Latihan: berapa sisi dibuang dari graf jaringan pipa $6$ simpul dan $7$ sisi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon perentang dari graf. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas teori basis vektor ruang siklus $\mathbb{Z}_2$ secara abstrak; cukup intuisi hitungan sisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pohon perentang dari graf dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Langsung terhubung ke banyak siklus dasar di Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa menambahkan $+1$ sehingga menulis $m-n$ sisi (selalu kurang satu sisi).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa akar dan anak</h3></summary>
+  <summary><h3>E. Sisi Jembatan dan Sisi Wajib di Setiap Pohon Perentang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian pohon perentang dari graf. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa akar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengidentifikasi sisi jembatan (bridge/cut-edge) yang tidak pernah berada di dalam siklus mana pun sehingga wajib muncul di setiap pohon perentang. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam pohon perentang dari graf</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Pengertian jembatan; sifat $e$ jembatan $\iff e$ tidak termuat di siklus mana pun; akibat terhadap pemilihan pohon perentang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa akar dan anak, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — memeriksa akar; anak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon perentang dari graf. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika $e$ adalah jembatan pada graf terhubung $G$, maka $e\in E(T)$ untuk setiap pohon perentang $T$ dari $G$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa akar dan anak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa akar dan anak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa setiap sisi $e$: bila $G-e$ menjadi terputus, tandai $e$ sebagai sisi wajib yang tidak pernah boleh dihapus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pohon perentang dari graf yang memuat memeriksa akar: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi rekurens karakteristik: akar kembar memberi suku n diterapkan pada memeriksa akar dan anak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa akar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa akar dan anak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada graf barbel (dua segitiga $K_3$ dihubungkan satu sisi jembatan $b$), sisi $b$ wajib hadir di kesembilan ($3\times 3=9$) pohon perentangnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon perentang dari graf. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menyentuh jembatan hanya dalam konteks pohon perentang; algoritme deteksi jembatan umum DFS dibahas pada Buku 28.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pohon perentang dari graf untuk dipakai pada bab berikutnya, "Banyaknya pohon perentang". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi alat penyederhanaan hitung pada Bab 7 (perkalian komponen blok).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa akar dan anak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira semua sisi pada graf $2$-terhubung wajib hadir atau gagal mengenali jembatan tersembunyi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan Membandingkan Hasil Penghapusan Siklus Berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih pembaca menghasilkan minimal tiga pohon perentang berbeda dari satu graf kecil dengan memvariasikan urutan sisi yang dihapus. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Daftar sisi berurut; pencatatan sisi terhapus tiap langkah; verifikasi isomorfik vs berlabel berbeda.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua pohon perentang $T_1, T_2$ dianggap berbeda (berlabel) jika $E(T_1)\neq E(T_2)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan tiga percobaan penghapusan sisi siklus dengan pilihan sisi berbeda, verifikasi ketiganya terhubung dan berjumlah $n-1$ sisi, lalu bandingkan himpunan sisinya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada graf rumah ($5$ simpul, $6$ sisi), buang sisi yang berbeda sehingga memperoleh tiga pohon perentang dengan himpunan sisi berlainan. Latihan: pastikan apakah ketiganya termasuk pohon lintasan atau bercabang.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menuntut pencacahan seluruh pohon di sini; teknik pencacahan eksak dibahas di Bab 6–8.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Membuka kesadaran ketidakunikan pohon perentang sebelum masuk sifat fundamental Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap dua pohon perentang yang sama-sama berbentuk lintasan $P_5$ pasti sama walau memakai himpunan sisi berbeda.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Banyaknya pohon perentang</h2></summary>
+<summary><h2>Bab 3: Eksistensi, Jumlah Sisi, dan Sifat Fundamental Pohon Perentang</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui menghitung untuk graf kecil; Memeriksa hasil; Menyimpulkan; Membandingkan dua graf. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan banyaknya pohon perentang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum karakterisasi ekuivalen pohon perentang, teorema eksistensi universal bagi graf terhubung, sifat keunikan lintasan, serta akibat langsung dari penambahan satu sisi luar-pohon (Diestel, 2017; West, 2001).</p>
 
   <details>
-  <summary><h3>A. Menghitung untuk graf kecil</h3></summary>
+  <summary><h3>A. Teorema Eksistensi bagi Setiap Graf Terhubung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung untuk graf kecil secara tepat dalam rangkaian banyaknya pohon perentang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung untuk graf kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa setiap graf sederhana terhubung berhingga pasti memiliki paling sedikit satu pohon perentang. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung untuk graf kecil dalam banyaknya pohon perentang</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Arah maju (terhubung $\implies$ ada pohon perentang); arah balik (ada pohon perentang $\implies$ terhubung); prinsip ekstrem atau induksi penghapusan siklus.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung untuk graf kecil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menghitung untuk graf kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam banyaknya pohon perentang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Graf berhingga $G$ memiliki pohon perentang $\iff G$ terhubung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung untuk graf kecil bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung untuk graf kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan argumen subgraf rentang terhubung dengan jumlah sisi minimum: andaikan ia masih memuat siklus, hapus satu sisi siklus sehingga tetap terhubung tetapi lebih sedikit sisi (kontradiksi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi banyaknya pohon perentang diambil kasus yang memuat menghitung untuk graf kecil, lalu menghitung untuk graf kecil dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung untuk graf kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung untuk graf kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Karena $C_6$ terhubung, ia dijamin punya pohon perentang (tepatnya $6$ buah). Latihan: beri alasan mengapa graf $K_3\sqcup K_3$ tidak punya pohon perentang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam banyaknya pohon perentang. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada graf berhingga; graf tak berhingga memerlukan aksioma pemilihan (Lemma Zorn) di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung untuk graf kecil meletakkan bekal bagi seluruh rangkaian banyaknya pohon perentang. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan banyaknya pohon perentang dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyempurnakan konstruksi algoritmik Bab 2 menjadi pernyataan teorema formal.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung untuk graf kecil, kekeliruan khas pembaca adalah tertukar antara menghitung untuk graf kecil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira eksistensi berarti ketunggalan, padahal pohon perentang hanya tunggal bila $G$ sendiri sudah berupa pohon.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Empat Karakterisasi Ekuivalen Pohon Perentang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian banyaknya pohon perentang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyatukan empat cara berbeda mengenali pohon perentang di dalam graf terhubung $G$ berorde $n$. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam banyaknya pohon perentang</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Subgraf rentang yang: (1) terhubung & asiklik, (2) terhubung & $|E|=n-1$, (3) asiklik & $|E|=n-1$, (4) terhubung minimal terhadap penghapusan sisi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada banyaknya pohon perentang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk $T\subseteq G$ dengan $V(T)=V(G)$: keempat syarat saling menyiratkan secara penuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Saat memeriksa jawaban ujian, pilih dua syarat paling cepat dicek (misalnya hitung $|E_T|=n-1$ lalu cek keterhubungan) untuk menyimpulkan sah atau tidaknya $T$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi banyaknya pohon perentang diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada $n=5$, subgraf rentang $4$ sisi yang bebas siklus tidak perlu diuji lagi keterhubungannya karena otomatis terhubung.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam banyaknya pohon perentang. Ruang subbab sebelumnya ("Menghitung untuk graf kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian lengkap sifat dasar pohon umum dirujuk kembali ke Buku 24.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung untuk graf kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan banyaknya pohon perentang dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian banyaknya pohon perentang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam banyaknya pohon perentang</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di banyaknya pohon perentang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi banyaknya pohon perentang diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam banyaknya pohon perentang. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Membandingkan dua graf") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Membandingkan dua graf", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan banyaknya pohon perentang dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Membandingkan dua graf</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan dua graf secara tepat dalam rangkaian banyaknya pohon perentang. Pada akhir subbab, pembaca sanggup membedakan membandingkan dua graf dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam banyaknya pohon perentang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan dua graf dalam banyaknya pohon perentang</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membandingkan dua graf dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (membandingkan dua graf) diurai lebih dulu, sebab kekeliruan pada banyaknya pohon perentang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membandingkan dua graf bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membandingkan dua graf dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi banyaknya pohon perentang diambil kasus yang memuat membandingkan dua graf, lalu membandingkan dua graf dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membandingkan dua graf dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membandingkan dua graf harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam banyaknya pohon perentang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, membandingkan dua graf kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan banyaknya pohon perentang dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi alat bukti serbaguna di seluruh sisa bab pohon perentang.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada membandingkan dua graf, kekeliruan khas pembaca adalah tertukar antara membandingkan dua graf dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghitung $n-1$ sisi lalu melupakan syarat bahwa sisi-sisi tersebut harus bebas siklus (atau terhubung).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>C. Keunikan Lintasan antara Setiap Pasangan Simpul</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian banyaknya pohon perentang. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam banyaknya pohon perentang.</p>
+  <p>Membuktikan bahwa di dalam pohon perentang $T$, terdapat tepat satu lintasan sederhana antara setiap dua simpul berbeda $u$ dan $v$. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam banyaknya pohon perentang</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Eksistensi dari keterhubungan; ketunggalan dari ketiadaan siklus; akibat pada routing jaringan bebas putaran.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di banyaknya pohon perentang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\forall u,v\in V(T),\ \exists!\ P_{uv}\subseteq T$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Andaikan ada dua lintasan berbeda $P_1, P_2$ dari $u$ ke $v$. Pada titik pertama mereka berpisah hingga titik temu kembali berikutnya, gabungan dua ruas berbeda tersebut membentuk siklus sederhana (kontradiksi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi banyaknya pohon perentang diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika dua kantor dihubungkan oleh pohon perentang kabel, hanya ada satu rute paket unik antar kedua kantor tersebut sehingga tidak mungkin terjadi *broadcast storm*.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam banyaknya pohon perentang. Ruang subbab sebelumnya ("Membandingkan dua graf") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas rute terpendek berbobot (topik lintasan terpendek/Buku 27).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan dua graf" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal banyaknya pohon perentang untuk dipakai pada bab berikutnya, "Penelusuran praorder". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan banyaknya pohon perentang dengan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dipakai langsung untuk mendefinisikan siklus dasar saat satu sisi luar ditambahkan di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar *lintasan sederhana* dengan *walk*, padahal pada pohon kita tetap bisa berjalan bolak-balik pada sisi yang sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menambahkan Satu Sisi Non-Pohon (Branch vs Chord)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memisahkan himpunan sisi graf terhubung $G$ relatif terhadap pohon perentang $T$ menjadi sisi pohon (cabang/branch) dan sisi luar-pohon (tali/chord). Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Partisi $E(G)=E(T)\sqcup (E(G)\setminus E(T))$; jumlah cabang $n-1$; jumlah tali $m-n+1$; munculnya tepat satu siklus saat satu tali ditambahkan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk setiap $e=uv\in E(G)\setminus E(T)$, subgraf $T+e$ memuat tepat satu siklus sederhana $C_e=P_{uv}+e$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ambil satu sisi tali $e=uv$, temukan lintasan unik $P_{uv}$ di dalam $T$, lalu gabungkan $e$ untuk melihat siklus tunggal yang terbentuk.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $C_5$ dengan pohon perentang $P_5: 1-2-3-4-5$, tali $1-5$ menutup lintasan $1-2-3-4-5$ menjadi satu siklus tunggal $C_5$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menjaga istilah cabang dan tali tetap konsisten sepanjang Bab 4 dan Bab 5.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Merupakan jembatan langsung ke pembentukan siklus dasar (Bab 4) dan pertukaran sisi pohon.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menambahkan satu tali $e$ ke pohon perentang bisa menciptakan dua siklus terpisah sekaligus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kapan Pohon Perentang Bersifat Tunggal?</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan kriteria perlu dan cukup agar graf terhubung $G$ hanya mempunyai tepat satu pohon perentang: yaitu bila dan hanya bila $G$ sendiri sudah berupa pohon. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Jika ada satu siklus saja, setiap sisi di siklus itu dapat dibuang bergantian sehingga minimal ada $|E(C)|\ge 3$ pohon perentang berbeda.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\tau(G)=1 \iff G$ adalah pohon (untuk graf terhubung sederhana).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk menyangkal ketunggalan, cukup tunjukkan satu siklus sederhana $C$ dan hapus dua sisi berbeda $e_1, e_2\in E(C)$ secara bergantian.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Siklus $C_3$ memiliki tepat $3$ pohon perentang; graf terhubung $10$ simpul dengan $9$ sisi hanya memiliki tepat $1$ pohon perentang.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku jika graf memuat sisi ganda (dua sisi sejajar menghasilkan $2$ pohon perentang meski tanpa siklus panjang $\ge 3$).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan intuisi pertumbuhan nilai $\tau(G)$ sebelum bab pencacahan Bab 6–8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memperhitungkan sisi sejajar ketika ditanya kasus graf majemuk.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Penelusuran praorder</h2></summary>
+<summary><h2>Bab 4: Pohon Perentang dan Siklus Dasar (Fundamental Cycles)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui akar lebih dulu; Contoh kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penelusuran praorder sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkaji himpunan siklus dasar yang diinduksi oleh satu pohon perentang $T$, membuktikan sifat pertukaran sisi (*edge exchange*) antar pohon perentang, dan menunjukkan bahwa banyaknya siklus dasar selalu $m-n+1$ (Diestel, 2017; Bondy & Murty, 2008).</p>
 
   <details>
-  <summary><h3>A. Akar lebih dulu</h3></summary>
+  <summary><h3>A. Definisi Siklus Dasar terhadap Pohon Perentang T</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akar lebih dulu secara tepat dalam rangkaian penelusuran praorder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil akar lebih dulu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendefinisikan siklus dasar $C(T,e)$ sebagai siklus tunggal yang terbentuk ketika satu sisi tali $e\notin E(T)$ ditambahkan ke pohon perentang $T$. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok akar lebih dulu dalam penelusuran praorder</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Ketergantungan sistem siklus dasar pada pilihan pohon $T$; notasi $C(T,e)$; sifat bahwa $e$ hanya muncul di tepat satu siklus dasar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah akar lebih dulu, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — akar lebih dulu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penelusuran praorder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk setiap $e\in E(G)\setminus E(T)$, $C(T,e)$ adalah siklus unik di $T+e$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks akar lebih dulu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada akar lebih dulu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Daftarkan seluruh sisi tali di $E(G)\setminus E(T)$. Untuk tiap tali $e=uv$, telusuri lintasan unik $u\leadsto v$ di dalam $T$ lalu tutup dengan sisi $e$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penelusuran praorder yang memuat akar lebih dulu: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada akar lebih dulu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada akar lebih dulu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada akar lebih dulu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada graf rumah ($5$ simpul, $6$ sisi) dengan $T=\{0-1, 1-2, 2-3, 3-4\}$, dua tali adalah $0-3$ (siklus $0-1-2-3-0$) dan $2-4$ (siklus $2-3-4-2$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini penelusuran praorder dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada konstruksi daftar siklus dasar tanpa membahas aljabar biner ruang siklus penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, akar lebih dulu meletakkan bekal bagi seluruh rangkaian penelusuran praorder. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan konsep tali Bab 3D menuju operasi pertukaran sisi di Bab 4B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada akar lebih dulu ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (formula Euler V-E+F = 2, kromatik, pohon n-1 sisi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencantumkan sisi-sisi di luar $T+e$ (tali lain) ke dalam siklus dasar $C(T,e)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kecil</h3></summary>
+  <summary><h3>B. Operasi Pertukaran Sisi (T + e - f)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian penelusuran praorder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa jika $e\notin E(T)$ dan $f\in E(C(T,e))$, maka $T'=T+e-f$ kembali menjadi pohon perentang sah dari $G$. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam penelusuran praorder</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Mengapa memilih $f$ di luar $C(T,e)$ merusak keterhubungan; peran pertukaran sisi dalam menelusuri seluruh pohon perentang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kecil dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — contoh kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penelusuran praorder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$T+e-f$ pohon perentang $\iff f\in E(C(T,e))$ (termasuk kasus $f=e$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kecil bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tambahkan tali $e$ (terbentuk satu siklus tunggal $C$), lalu hapus sebarang satu sisi $f$ milik $C$; karena $f$ berada di siklus, keterhubungan terjaga dan siklus tunggal langsung lenyap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penelusuran praorder diambil kasus yang memuat contoh kecil, lalu contoh kecil dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada $T=\{0-1,1-2,2-3,3-4\}$ dengan tali $e=0-3$, siklus $0-1-2-3-0$ membolehkan kita membuang $0-1$, $1-2$, atau $2-3$, tetapi **bukan** $3-4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini penelusuran praorder dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Akar lebih dulu") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Versi berbobot dari operasi ini menjadi bukti kebenaran algoritme MST di Buku 26.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akar lebih dulu" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan penelusuran praorder dengan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar pembuktian sifat pertukaran matroid grafis pada kajian lanjutan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kecil, kekeliruan khas pembaca adalah tertukar antara contoh kecil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghapus sisi pohon $f$ yang tidak terletak pada siklus dasar $C(T,e)$ sehingga graf terbelah dua.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Mengukur Banyaknya Siklus Dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penelusuran praorder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan bahwa meskipun bentuk siklus dasar bergantung pada $T$, jumlah totalnya selalu invarian sebesar $m-n+1$ untuk graf terhubung. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penelusuran praorder</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Korespondensi $1$-ke-$1$ antara sisi tali dan siklus dasar; ketidakbergantungan jumlah pada pilihan $T$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran praorder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$|\{C(T,e):e\in E(G)\setminus E(T)\}| = |E(G)|-|V(G)|+1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung $m-n+1$ terlebih dahulu sebagai angka kontrol wajib sebelum mulai menuliskan daftar siklus dasar satu per satu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penelusuran praorder diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Graf jaringan pipa $6$ simpul dan $7$ sisi selalu mempunyai tepat $7-6+1=2$ siklus dasar bagi pohon perentang mana pun yang dipilih.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penelusuran praorder. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk graf dengan $c$ komponen, rumusnya menjadi $m-n+c$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan penelusuran praorder dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penelusuran praorder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penelusuran praorder</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran praorder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penelusuran praorder diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penelusuran praorder dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan penelusuran praorder dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menelusuri urutan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri urutan secara tepat dalam rangkaian penelusuran praorder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menelusuri urutan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menelusuri urutan dalam penelusuran praorder</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menelusuri urutan, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — latihan menelusuri urutan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran praorder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menelusuri urutan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menelusuri urutan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penelusuran praorder yang memuat latihan menelusuri urutan: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada latihan menelusuri urutan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menelusuri urutan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menelusuri urutan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penelusuran praorder dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa akar dan anak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian penelusuran praorder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa akar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam penelusuran praorder</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa akar dan anak sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — memeriksa akar; anak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran praorder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa akar dan anak diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa akar dan anak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa akar dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada memeriksa akar dan anak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa akar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa akar dan anak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penelusuran praorder. Ruang subbab sebelumnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri urutan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penelusuran praorder untuk dipakai pada bab berikutnya, "Penelusuran in-order". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa akar dan anak sebagai bahan mentahnya.</p>
+  <p>Menegaskan kembali bilangan siklomatik Bab 2D dalam konteks sistem siklus.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa akar dan anak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penelusuran praorder. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira semua siklus sederhana yang tampak di graf (misal $3$ siklus di graf rumah: dua kecil plus satu besar) termasuk dalam satu sistem siklus dasar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menyusun Siklus Lain melalui Beda Simetris</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan secara intuitif bahwa setiap siklus sederhana di luar daftar siklus dasar dapat dibangun dengan menggabungkan (XOR) beberapa siklus dasar. Rujukan: Diestel (2017).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pengertian beda simetris himpunan sisi $A\oplus B$; pencoretan sisi bersama yang muncul dua kali; contoh siklus luar graf rumah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$E(C_{\text{luar}})=E(C_1)\oplus E(C_2)$ ketika dua siklus berbagi satu ruas sisi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Identifikasi dua siklus dasar yang saling berbagi sisi, gabungkan seluruh sisinya, lalu buang sisi-sisi yang muncul ganda (genap).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada graf rumah ($C_1=0-1-2-3-0$ dan $C_2=2-3-4-2$), beda simetris keduanya mencoret sisi bersama $2-3$ dan menghasilkan siklus luar $0-1-2-4-3-0$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berupa demonstrasi kombinatorial langsung tanpa teori lapangan $\mathbb{F}_2$.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan mengapa sistem siklus dasar disebut 'basis' dalam literatur teori graf.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menghapus sisi bersama yang terhitung dua kali saat menggabungkan dua siklus dasar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sifat Pertukaran Dua Pohon Perentang Berbeda</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa jika $T_1$ dan $T_2$ adalah dua pohon perentang berbeda dari $G$, untuk setiap $e\in E(T_1)\setminus E(T_2)$ ada $f\in E(T_2)\setminus E(T_1)$ sehingga $T_1-e+f$ dan $T_2+e-f$ pohon perentang. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Transformasi langkah demi langkah dari $T_1$ ke $T_2$; jarak simetris antar pohon perentang.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selalu ada urutan pertukaran sisi tunggal yang membawa $T_1$ menuju $T_2$ melalui barisan pohon perentang valid.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih tali $e\in E(T_2)\setminus E(T_1)$; bentuk siklus $C(T_1,e)$; karena $T_2$ asiklik, pasti ada sisi $f\in C(T_1,e)$ yang tidak ada di $T_2$; tukar $T_1\leftarrow T_1+e-f$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $C_4$ dengan $T_1=C_4-e_1$ dan $T_2=C_4-e_2$, satu kali pertukaran langsung mengubah $T_1$ menjadi $T_2$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian versi kuat (pertukaran simultan dua arah) dibahas secara deskriptif saja.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan intuisi konektivitas ruang pohon perentang.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih $f\in C(T_1,e)\cap E(T_2)$ sehingga menjauhkan $T_1$ dari $T_2$ alih-alih mendekatkannya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan Daftar Siklus Dasar dan Pertukaran Sisi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan menyusun seluruh siklus dasar bagi graf $5$–$7$ simpul dan menguji tiga transaksi pertukaran sisi valid versus tidak valid. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pembuatan daftar cabang dan tali; penulisan $C(T,e)$; uji keabsahan $T+e-f$; audit salah pilih $f$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel audit empat kolom: tali $e$, siklus dasar $C(T,e)$, sisi keluar $f$, status sah/tidak sah.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu periksa dua syarat: $|\text{tali}|=m-n+1$ dan setiap sisi $f$ yang dikeluarkan benar-benar muncul di kolom $C(T,e)$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk graf $K_4$ ($4$ simpul, $6$ sisi) dengan bintang berpusat di simpul $1$, tuliskan seluruh $3$ siklus dasar (masing-masing berupa segitiga!) dan lakukan dua pertukaran sisi berurutan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada ketelitian daftar sisi tanpa bobot.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bahasan siklus dasar sebelum masuk dualnya (himpunan potong dasar) di Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan satu sisi tali sehingga jumlah siklus dasar yang ditulis kurang dari $m-n+1$.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Penelusuran in-order</h2></summary>
+<summary><h2>Bab 5: Himpunan Potong Dasar (Fundamental Cutsets) dan Dualitasnya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui kiri akar kanan; Contoh kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penelusuran in-order sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan pasangan dual dari siklus dasar—himpunan potong dasar yang dipicu oleh penghapusan satu sisi cabang pohon perentang—serta hubungan timbal balik keduanya (Bondy & Murty, 2008; West, 2001).</p>
 
   <details>
-  <summary><h3>A. Kiri akar kanan</h3></summary>
+  <summary><h3>A. Definisi Himpunan Potong Dasar (Fundamental Cutset)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kiri akar kanan secara tepat dalam rangkaian penelusuran in-order. Pada akhir subbab, pembaca sanggup membedakan kiri akar kanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penelusuran in-order.</p>
+  <p>Menjelaskan bahwa menghapus satu sisi cabang $f\in E(T)$ memecah $T$ menjadi tepat dua komponen simpul $(X, Y)$, dan seluruh sisi $G$ yang menyeberangi $X$ dan $Y$ membentuk himpunan potong dasar $D(T,f)$. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kiri akar kanan dalam penelusuran in-order</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Partisi simpul $V=X\sqcup Y$; keterlibatan sisi cabang $f$ sendiri ditambah sisi tali penyeberang; perbedaan dari *edge cut* umum.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kiri akar kanan sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — kiri akar kanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penelusuran in-order, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$D(T,f)=\{uv\in E(G): u\in X,\ v\in Y\}$ di mana $X,Y$ adalah dua komponen dari $T-f$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kiri akar kanan diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kiri akar kanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hapus satu cabang $f$ dari pohon $T$, catat anggota simpul kedua sisi yang terpisah ($X$ dan $Y$), lalu kumpulkan seluruh sisi asli di $G$ yang berujung satu di $X$ dan satu di $Y$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kiri akar kanan dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada kiri akar kanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kiri akar kanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kiri akar kanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada graf rumah dengan $T=\{0-1,1-2,2-3,3-4\}$ dan tali $\{0-3,2-4\}$, menghapus cabang $1-2$ memisahkan $X=\{0,1\}$ dan $Y=\{2,3,4\}$, sehingga $D(T,1-2)=\{1-2, 0-3\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini penelusuran in-order dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas *cutset* berdasar pohon perentang, bukan *min-cut* atau aliran jaringan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kiri akar kanan meletakkan bekal bagi seluruh rangkaian penelusuran in-order. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kiri akar kanan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kecil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian penelusuran in-order. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam penelusuran in-order</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kecil sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — contoh kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penelusuran in-order, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kecil diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kecil dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada contoh kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penelusuran in-order. Ruang subbab sebelumnya ("Kiri akar kanan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kiri akar kanan" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kecil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penelusuran in-order. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penelusuran in-order</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran in-order. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penelusuran in-order diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penelusuran in-order. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan penelusuran in-order dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Merupakan konsep kembar dari siklus dasar Bab 4A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melupakan memasukkan kembali cabang $f$ itu sendiri ke dalam daftar anggota himpunan potong dasar $D(T,f)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>B. Banyaknya Himpunan Potong Dasar Selalu n - 1</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penelusuran in-order. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan korespondensi $1$-ke-$1$ antara setiap sisi cabang $f\in E(T)$ dan himpunan potong dasar $D(T,f)$. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penelusuran in-order</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Jumlah cabang $|E(T)|=n-1$; perbandingan berdampingan $n-1$ potong dasar vs $m-n+1$ siklus dasar; total keduanya sama dengan $|E(G)|=m$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penelusuran in-order, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$|\{D(T,f):f\in E(T)\}| = n-1$ dan $(n-1)+(m-n+1)=m$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan angka kontrol $n-1$ saat menyusun seluruh himpunan potong dasar graf terhubung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penelusuran in-order diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada graf jaringan pipa $6$ simpul dan $7$ sisi, ada tepat $5$ himpunan potong dasar dan $2$ siklus dasar (total $5+2=7$ sisi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini penelusuran in-order dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pada graf dengan $c$ komponen, banyak potong dasar adalah $n-c$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan penelusuran in-order dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperjelas simetri ukuran antara basis siklus dan basis potong.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira himpunan potong dasar ditentukan oleh sisi tali alih-alih sisi cabang pohon.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa akar dan anak</h3></summary>
+  <summary><h3>C. Teorema Dualitas Siklus Dasar dan Potong Dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian penelusuran in-order. Pada akhir subbab, pembaca sanggup membedakan memeriksa akar dari anak dan memilih pendekatan yang tepat untuk masing-masing di dalam penelusuran in-order.</p>
+  <p>Membuktikan relasi dua arah yang indah: sebuah tali $e$ berada di dalam $D(T,f)$ jika dan hanya jika cabang $f$ berada di dalam $C(T,e)$. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam penelusuran in-order</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Tafsir geometris dua ujung tali $e=uv$ terpisah oleh $T-f$; implikasi langsung bagi pertukaran sisi sah $T+e-f$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa akar dan anak, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — memeriksa akar; anak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran in-order. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$e\in D(T,f) \iff f\in E(C(T,e))$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa akar dan anak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa akar dan anak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kedua pernyataan sama-sama menyatakan bahwa lintasan unik $u\leadsto v$ di dalam pohon $T$ wajib melewati sisi cabang $f$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penelusuran in-order yang memuat memeriksa akar: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada memeriksa akar dan anak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa akar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa akar dan anak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada graf rumah di atas, tali $0-3$ ada di $D(T,1-2)$, dan benar saja cabang $1-2$ ada di dalam siklus dasar $C(T,0-3)=0-1-2-3-0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penelusuran in-order. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan ortogonalitas ruang vektor $\mathbb{F}_2$ secara abstrak; fokus pada verifikasi langsung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penelusuran in-order untuk dipakai pada bab berikutnya, "Penelusuran pascaorder". Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memberi cara kedua memvalidasi daftar siklus dasar dan potong dasar secara silang.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap relasi ini berlaku untuk sembarang pasangan sisi, bukan khusus tali $e$ dan cabang $f$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menemukan Sisi Pengganti Saat Satu Kabel Putus</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan himpunan potong dasar untuk memulihkan pohon perentang secara cepat ketika satu cabang $f$ mengalami gangguan fisik. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Mengapa pengganti wajib berasal dari $D(T,f)\setminus\{f\}$; jika $D(T,f)=\{f\}$ maka $f$ adalah jembatan tanpa pengganti.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$T-f+e$ kembali menjadi pohon perentang $\iff e\in D(T,f)\setminus\{f\}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari seluruh tali yang menyeberangi belahan $(X,Y)$ akibat terputusnya $f$. Pilih salah satunya untuk menyambung kembali jaringan; jika kosong, jaringan memang tidak bisa dipulihkan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika cabang $1-2$ pada graf rumah putus, satu-satunya sisi pengganti yang sah adalah tali $0-3$ (karena $D(T,1-2)=\{1-2, 0-3\}$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pemilihan sisi pengganti *termurah* untuk pemulihan MST menjadi kajian Buku 26.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan nilai praktis himpunan potong dasar pada ketahanan jaringan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti cabang putus $f$ dengan tali yang kedua ujungnya berada pada sisi belahan $X$ yang sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Tabel Silang Siklus-Potong</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan menyusun matriks biner kecil ($e$ sebagai baris, $f$ sebagai kolom) yang menguji dualitas $e\in D(T,f)\iff f\in C(T,e)$. Rujukan: Bondy & Murty (2008).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Graf uji $K_4-e$ ($4$ simpul, $5$ sisi); penulisan $2$ siklus dasar dan $3$ potong dasar; audit konsistensi matriks.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks insidensi cabang-tali berukuran $(m-n+1)\times (n-1)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Isi matriks baris demi baris dari daftar $C(T,e)$, lalu periksa kolom demi kolom apakah himpunan $1$ pada tiap kolom tepat sama dengan $D(T,f)\setminus\{f\}$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $K_4-e$ (dengan $T$ berupa $P_4$), setiap baris dan kolom yang terisi $1$ wajib cocok persis antara dua metode.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Seluruh perhitungan bersifat tabel kecil tanpa aljabar matriks tingkat lanjut.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok struktur dasar sebelum memasuki bab pencacahan besar di Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menyusun dimensi baris dan kolom sehingga tertukar antara daftar tali dan cabang.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Penelusuran pascaorder</h2></summary>
+<summary><h2>Bab 6: Rumus Cayley dan Pengkodean Prüfer</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui anak dulu lalu akar; Contoh kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penelusuran pascaorder sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan salah satu hasil paling terkenal dalam kombinatorika—banyaknya pohon berlabel pada $n$ simpul adalah $n^{n-2}$ (Rumus Cayley)—beserta bukti bijektif elegan melalui pengkodean Prüfer (1918) (West, 2001; Rosen, 2019).</p>
 
   <details>
-  <summary><h3>A. Anak dulu lalu akar</h3></summary>
+  <summary><h3>A. Pernyataan Rumus Cayley dan Nilai Awal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan anak dulu lalu akar secara tepat dalam rangkaian penelusuran pascaorder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai anak dulu lalu akar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyatakan bahwa banyaknya pohon berlabel berbeda pada himpunan simpul $\{1,2,\dots,n\}$ (identik dengan $\tau(K_n)$) adalah $n^{n-2}$ untuk $n\ge 2$. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok anak dulu lalu akar dalam penelusuran pascaorder</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Perbedaan pohon berlabel vs tak berlabel (isomorfik); tabel $n=2,3,4,5$; pertumbuhan super-eksponensial.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti anak dulu lalu akar sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — anak dulu lalu akar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran pascaorder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\tau(K_n)=n^{n-2}$ untuk $n\ge 2$ (dengan konvensi $\tau(K_1)=1$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur anak dulu lalu akar diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi anak dulu lalu akar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Evaluasi langsung untuk nilai kecil: $n=2\to 1$, $n=3\to 3$, $n=4\to 16$, $n=5\to 125$, $n=6\to 1296$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus anak dulu lalu akar dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada anak dulu lalu akar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data anak dulu lalu akar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang anak dulu lalu akar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada $n=4$, ada $16$ pohon berlabel yang terdiri atas $4$ pohon bintang ($K_{1,3}$) dan $12$ pohon lintasan ($P_4$). Latihan: hitung $\tau(K_7)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penelusuran pascaorder. Ruang subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada pohon berlabel; pencacahan pohon tak berlabel (metode Pólya) berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, anak dulu lalu akar meletakkan bekal bagi seluruh rangkaian penelusuran pascaorder. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil anak dulu lalu akar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kecil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian penelusuran pascaorder. Pada akhir subbab, pembaca sanggup membedakan contoh kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penelusuran pascaorder.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam penelusuran pascaorder</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kecil, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — contoh kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran pascaorder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penelusuran pascaorder yang memuat contoh kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada contoh kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penelusuran pascaorder. Ruang subbab sebelumnya ("Anak dulu lalu akar") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Anak dulu lalu akar" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pembuka tiga bab pencacahan pohon perentang (Bab 6–8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira $n=4$ hanya memiliki $2$ pohon karena mencampurkan pohon berlabel dengan pohon tak berlabel.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Algoritme Pengkodean Prüfer (Pohon ke Barisan)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penelusuran pascaorder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun prosedur mengubah sebarang pohon berlabel $T$ pada $\{1,\dots,n\}$ menjadi barisan unik panjang $n-2$ dari alfabet $\{1,\dots,n\}$. Rujukan: Prüfer (1918).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penelusuran pascaorder</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Definisi daun berlabel terkecil; pencatatan tetangga tunggalnya; penghapusan berulang hingga tersisa tepat $2$ simpul.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Diskrit — permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada penelusuran pascaorder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pemetaan $\Phi: \mathcal{T}_n \to \{1,\dots,n\}^{n-2}$ menghasilkan barisan $(p_1,p_2,\dots,p_{n-2})$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ulangi sebanyak $n-2$ kali: cari daun $u$ dengan label angka terkecil, catat tetangga satu-satunya $v$ sebagai suku kode berikutnya, lalu hapus simpul $u$ dan sisi $uv$ dari pohon.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penelusuran pascaorder diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk pohon $6$ simpul dengan sisi $\{(1,4),(2,4),(3,4),(4,5),(5,6)\}$: hapus $1$ (catat $4$), hapus $2$ (catat $4$), hapus $3$ (catat $4$), hapus $4$ (catat $5$). Kode Prüfernya $[4,4,4,5]$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penelusuran pascaorder. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku untuk pohon berlabel sederhana dengan label terurut total $\{1,\dots,n\}$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan penelusuran pascaorder dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi separuh pertama bukti bijektif Rumus Cayley di Bab 6D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menuliskan label *daun yang dihapus* ke dalam kode alih-alih label *tetangganya*.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Algoritme Dekoding Prüfer (Barisan ke Pohon)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penelusuran pascaorder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membalikkan proses: merekonstruksi kembali satu pohon berlabel unik dari sebarang barisan $(p_1,\dots,p_{n-2})$. Rujukan: Prüfer (1918).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penelusuran pascaorder</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Sifat kunci: simpul $v$ muncul tepat $d_T(v)-1$ kali di dalam kode; simpul tak muncul di sisa kode adalah daun; penyambungan dua simpul terakhir.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penelusuran pascaorder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Frekuensi kemunculan $f(v)=d(v)-1$; daftar derajat awal $d(v)=1+f(v)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Hitung derajat awal tiap $v\in\{1,\dots,n\}$ dengan $d(v)=1+\text{jumlah kemunculan }v\text{ di kode}$. 2) Untuk tiap $x$ di kode: pilih simpul terkecil $u$ dengan $d(u)=1$, tambahkan sisi $(u,x)$, kurangi $d(u)$ dan $d(x)$ sebesar $1$. 3) Sambungkan dua simpul terakhir yang berderajat $1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penelusuran pascaorder yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dekoding kode $[4,4,1,5]$ ($n=6$): derajat awal $(2,1,1,3,2,1)$. Langkah: $(2,4), (3,4), (4,1), (1,5)$, lalu sisa $5,6\to (5,6)$. Hasil: $\{(1,4),(1,5),(2,4),(3,4),(5,6)\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penelusuran pascaorder. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Proses selalu dijamin tidak menghasilkan siklus bila derajat diperbarui dengan benar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi sifat bijeksi untuk membuktikan $\tau(K_n)=n^{n-2}$.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menambahkan sisi terakhir antara dua simpul tersisa yang berderajat $1$ sehingga hasil kurang satu sisi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>D. Bukti Bijektif dan Penghitungan Menurut Deret Derajat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian penelusuran pascaorder. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penelusuran pascaorder.</p>
+  <p>Menyimpulkan mengapa $\Phi$ bersifat bijeksi sekaligus menurunkan rumus multinomial banyaknya pohon berlabel dengan deret derajat $(d_1,\dots,d_n)$ tertentu. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam penelusuran pascaorder</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Pemulihan tepat $\Phi^{-1}(\Phi(T))=T$; banyak barisan panjang $n-2$ dengan frekuensi $d_i-1$; verifikasi $\sum(d_i-1)=n-2$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Diskrit — permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada penelusuran pascaorder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Banyak pohon berlabel dengan derajat $d_1,\dots,d_n$ adalah $\binom{n-2}{d_1-1,\ d_2-1,\ \dots,\ d_n-1}=\frac{(n-2)!}{\prod_{i=1}^n (d_i-1)!}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk menghitung pohon berlabel dengan derajat tertentu, periksa dulu $\sum d_i = 2n-2$ dan semua $d_i\ge 1$, lalu hitung koefisien multinomial dengan pembilang $(n-2)!$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penelusuran pascaorder diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Banyak pohon berlabel pada $5$ simpul di mana simpul $1$ berderajat $3$ dan sisanya $(1,1,1,2)$ adalah $\frac{3!}{2!0!0!0!1!}=3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penelusuran pascaorder. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan pembuktian induktif panjang dari setiap langkah invarian dekoding.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penelusuran pascaorder untuk dipakai pada bab berikutnya, "Merekonstruksi pohon". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan penelusuran pascaorder dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan teori graf dengan koefisien multinomial dari rumpun kombinatorika awal.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai $n!$ di pembilang alih-alih $(n-2)!$ atau menggunakan $d_i!$ alih-alih $(d_i-1)!$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Enkoding dan Dekoding Prüfer Bolak-Balik</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan memastikan penguasaan dua arah: mengonversi pohon ke kode Prüfer lalu mendekoding kembali untuk verifikasi mandiri. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tiga soal enkoding ($n=5,6,7$); dua soal dekoding; satu soal hitung jumlah pohon berderajat tertentu.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat lulus tiap soal: himpunan sisi hasil dekoding identik dengan pohon asal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu cetak ulang barisan derajat tersisa pada tiap langkah dekoding agar label daun terkecil tidak pernah terlewat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Enkoding pohon lintasan $1-2-3-4-5$ menghasilkan $[2,3,4]$; dekoding balik wajib memulihkan keempat sisi semula secara tepat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Dibatasi pada $n\le 7$ agar mudah dikerjakan manual tanpa salah tulis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup metode khusus $K_n$ sebelum beralih ke graf umum di Bab 7 dan Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih simpul berderajat $0$ (sudah terpakai) kembali sebagai daun saat dekoding.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Merekonstruksi pohon</h2></summary>
+<summary><h2>Bab 7: Menghitung Banyak Pohon Perentang: Hapus-Kontraksi dan Kasus Dasar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui dari dua hasil penelusuran; Contoh kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan merekonstruksi pohon sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengajarkan cara menghitung $\tau(G)$ pada graf umum kecil maupun berpola (siklus, bipartit lengkap, graf roda, gabungan blok) menggunakan rekurensi hapus-kontraksi sebelum beralih ke determinan Kirchhoff di Bab 8 (West, 2001; Bondy & Murty, 2008).</p>
 
   <details>
-  <summary><h3>A. Dari dua hasil penelusuran</h3></summary>
+  <summary><h3>A. Nilai Eksak pada Graf Pohon, Siklus, dan Bipartit Lengkap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dari dua hasil penelusuran secara tepat dalam rangkaian merekonstruksi pohon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dari dua hasil penelusuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengumpulkan rumus cepat $\tau(G)$ untuk keluarga graf sederhana yang paling sering muncul sebagai kasus uji. Rujukan: Klee & Stamps (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dari dua hasil penelusuran dalam merekonstruksi pohon</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Pohon ($\tau=1$); siklus $C_n$ ($\tau=n$); lengkap $K_n$ ($\tau=n^{n-2}$); bipartit lengkap $K_{m,n}$ ($\tau=m^{n-1}n^{m-1}$).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dari dua hasil penelusuran dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — dari dua hasil penelusuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di merekonstruksi pohon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\tau(T)=1$; $\tau(C_n)=n$; $\tau(K_n)=n^{n-2}$; $\tau(K_{m,n})=m^{n-1}n^{m-1}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dari dua hasil penelusuran bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dari dua hasil penelusuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Kenali keluarga graf terlebih dahulu sebelum menghitung manual; untuk $K_{m,n}$, pangkat $m$ selalu memakai $n-1$ dan pangkat $n$ memakai $m-1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi merekonstruksi pohon diambil kasus yang memuat dari dua hasil penelusuran, lalu dari dua hasil penelusuran dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dari dua hasil penelusuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dari dua hasil penelusuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk $K_{2,3}$: $\tau(K_{2,3})=2^{3-1}\cdot 3^{2-1}=2^2\cdot 3^1=12$. Latihan: hitung $\tau(K_{3,3})$ dan $\tau(C_8)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam merekonstruksi pohon. Ruang subbab berikutnya ("Contoh kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti rumus $K_{m,n}$ via matriks Laplacian dirujuk pada Klee & Stamps (2019) di Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dari dua hasil penelusuran meletakkan bekal bagi seluruh rangkaian merekonstruksi pohon. Ke depan, hasilnya diteruskan ke "Contoh kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan merekonstruksi pohon dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kecil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kecil secara tepat dalam rangkaian merekonstruksi pohon. Pada akhir subbab, pembaca sanggup membedakan contoh kecil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam merekonstruksi pohon.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kecil dalam merekonstruksi pohon</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kecil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (contoh kecil) diurai lebih dulu, sebab kekeliruan pada merekonstruksi pohon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kecil bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi merekonstruksi pohon diambil kasus yang memuat contoh kecil, lalu contoh kecil dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini merekonstruksi pohon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dari dua hasil penelusuran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dari dua hasil penelusuran" sebagai bekal masuk; tanpa bekal itu, contoh kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan merekonstruksi pohon dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian merekonstruksi pohon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam merekonstruksi pohon</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada merekonstruksi pohon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini merekonstruksi pohon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menjadi tolok ukur verifikasi cepat bagi hasil hapus-kontraksi dan Kirchhoff.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam merekonstruksi pohon. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menukar pangkat pada $K_{m,n}$ menjadi $m^{m-1}n^{n-1}$ sehingga gagal pada $m\neq n$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>B. Teorema Rekurensi Hapus-Kontraksi untuk tau(G)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian merekonstruksi pohon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan bahwa untuk setiap sisi bukan-gelung $e\in E(G)$, berlaku $\tau(G)=\tau(G-e)+\tau(G/e)$. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam merekonstruksi pohon</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Pemisahan pohon perentang $G$ menjadi yang tidak memuat $e$ ($\tau(G-e)$) dan yang memuat $e$ ($\tau(G/e)$); pentingnya **mempertahankan sisi ganda** saat kontraksi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam merekonstruksi pohon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\tau(G)=\tau(G-e)+\tau(G/e)$ (sisi paralel di $G/e$ **wajib** dipertahankan, hanya gelung yang dibuang).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pilih sisi $e$ berderajat tinggi atau yang paling cepat memecah siklus. Pada $G-e$, hapus $e$. Pada $G/e$, satukan kedua ujung $e$, buang gelung, namun **simpan semua sisi sejajar** yang muncul karena masing-masing memberi pohon berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada $K_4-e$ (5 sisi), pilih sisi diagonal $d$: $(K_4-e)-d = C_4$ ($\tau=4$), sedangkan $(K_4-e)/d$ adalah segitiga dengan dua sisi ganda ($\tau=4$). Total $\tau(K_4-e)=4+4=8$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam merekonstruksi pohon. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berbeda dari polinom kromatik di Buku 23 yang membuang sisi paralel, pencacahan pohon perentang wajib mempertahankan multiplisitas sisi paralel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menelusuri urutan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri urutan secara tepat dalam rangkaian merekonstruksi pohon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menelusuri urutan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menelusuri urutan dalam merekonstruksi pohon</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menelusuri urutan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — latihan menelusuri urutan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam merekonstruksi pohon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menelusuri urutan diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menelusuri urutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menelusuri urutan dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada latihan menelusuri urutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menelusuri urutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menelusuri urutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam merekonstruksi pohon. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menelusuri urutan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa akar dan anak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian merekonstruksi pohon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa akar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam merekonstruksi pohon</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa akar dan anak dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (memeriksa akar; anak) diurai lebih dulu, sebab kekeliruan pada merekonstruksi pohon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa akar dan anak bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa akar dan anak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi merekonstruksi pohon diambil kasus yang memuat memeriksa akar, lalu memeriksa akar dan anak dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa akar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa akar dan anak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini merekonstruksi pohon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri urutan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal merekonstruksi pohon untuk dipakai pada bab berikutnya, "Penelusuran pada pohon ekspresi". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan merekonstruksi pohon dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi alat manual terbaik untuk graf berorde kecil ($n\le 6$) dengan sedikit siklus.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa akar dan anak, kekeliruan khas pembaca adalah tertukar antara memeriksa akar dan anak, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyederhanakan sisi ganda menjadi satu sisi saat melakukan kontraksi $G/e$ sehingga hasilnya jauh lebih kecil dari sebenarnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Perkalian Antar-Blok pada Simpul Potong</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa jika graf terhubung $G$ tersusun dari dua subgraf $G_1$ dan $G_2$ yang bertemu tepat pada satu simpul potong $v$, maka $\tau(G)=\tau(G_1)\tau(G_2)$. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kebebasan memilih pohon perentang $T_1$ di $G_1$ dan $T_2$ di $G_2$; perluasan ke banyak blok dan jembatan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$G=G_1\cup_v G_2 \implies \tau(G)=\tau(G_1)\cdot \tau(G_2)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan graf pada setiap simpul potong maupun jembatan, hitung $\tau$ tiap blok secara mandiri, lalu kalikan seluruhnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Graf kupu-kupu (dua segitiga bertemu di satu titik) memiliki $\tau=3\cdot 3=9$. Graf barbel (dua segitiga dihubungkan jembatan) memiliki $\tau=3\cdot 1\cdot 3=9$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku bila dua blok berbagi dua simpul atau lebih (termasuk satu sisi bersama).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memangkas ukuran masalah secara drastis sebelum menerapkan hapus-kontraksi atau determinan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus perkalian $\tau(G_1)\tau(G_2)$ ketika dua siklus berbagi satu *sisi* bersama (seharusnya dikurangi irisan, contoh Bab 7D).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Dua Siklus Berbagi Satu Sisi (Metode Komplementer)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung secara cepat banyaknya pohon perentang pada graf dua siklus $C_p$ dan $C_q$ yang menempel sepanjang satu sisi bersama $e$. Rujukan: Diestel (2017).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rumus inklusi-eksklusi atau hapus-kontraksi pada sisi bersama $e$; verifikasi pada graf rumah dan jaringan pipa $6$ simpul.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $G$ terdiri atas $C_p$ dan $C_q$ yang berbagi tepat satu sisi $e$, maka $\tau(G)=pq-1$ (bukti hapus-kontraksi: $\tau(G-e)=p+q-2$ dan $\tau(G/e)=(p-1)(q-1)$, sehingga jumlahnya $pq-1$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih sisi bersama $e$: $G-e$ adalah satu siklus panjang $p+q-2$ ($\tau=p+q-2$); $G/e$ adalah dua siklus $C_{p-1}$ dan $C_{q-1}$ bertemu di satu titik ($\tau=(p-1)(q-1)$). Jumlahkan: $(p+q-2)+(pq-p-q+1)=pq-1$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Graf rumah ($C_4$ berbagi sisi dengan $C_3$): $\tau=4\cdot 3 - 1 = 11$. Graf jaringan pipa ($C_4$ berbagi sisi dengan $C_4$): $\tau=4\cdot 4 - 1 = 15$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Khusus dua siklus berbagi tepat satu sisi; bila berbagi $r$ sisi gunakan rumus rekurensi umum atau Matrix-Tree.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan keindahan penggabungan Bab 7B dan Bab 7C pada satu kasus populer.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\tau=p\cdot q$ dengan lupa mengurangkan $1$ kasus ketika kedua siklus sama-sama membuang sisi bersama $e$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Dampak Penambahan Sisi Ganda dan Gelung</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis pengaruh langsung sisi sejajar (multiedge) dan gelung (loop) terhadap jumlah pohon perentang $\tau(G)$. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Gelung tidak pernah bisa masuk pohon perentang (tidak mengubah $\tau$); menggandakan satu sisi sederhana mengalikan cabang pohon yang memakainya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $e$ adalah gelung, $\tau(G)=\tau(G-e)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buang seluruh gelung sejak awal tanpa mengubah hitungan; catat multiplisitas setiap pasangan simpul saat ada sisi sejajar.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika satu sisi pada $C_3$ digandakan menjadi dua jalur sejajar (total $4$ sisi), pohon yang memakai pasangan itu dihitung dua kali: $\tau=1+2+2=5$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada ketelitian definisi ketika muncul sisi sejajar dari operasi kontraksi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melindungi pembaca dari jebakan utama di Bab 7B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus sisi ganda sebelum menghitung $\tau(G/e)$ sehingga merusak jumlah pohon perentang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan Menghitung tau(G) secara Manual</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Kumpulan latihan bertingkat untuk menghitung $\tau(G)$ dengan memilih metode paling efisien (rumus langsung, dekomposisi blok, atau hapus-kontraksi). Rujukan: Bondy & Murty (2008).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Empat graf uji ($4$–$6$ simpul); pencatatan pohon rekursi hapus-kontraksi; verifikasi batas atas $\tau(G)\le \binom{m}{n-1}$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap jawaban wajib disertai pohon cabang hapus-kontraksi atau dekomposisi blok.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan batas kasar $\tau(G)\le \binom{m}{n-1}$ sebagai cek kewajaran hasil (nilai $\tau$ tidak pernah boleh melampaui kombinasi memilih $n-1$ sisi dari $m$).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $K_4-e$ ($n=4, m=5$), $\binom{5}{3}=10$ dan $\tau=8\le 10$ (selisih $2$ tepat sama dengan banyak subgraf segitiga di $K_4-e$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Graf berorde lebih besar ($\ge 6$ dan padat) diselesaikan dengan Teorema Kirchhoff di Bab 8.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan perbandingan efisiensi terhadap metode determinan di Bab 8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil hitung $\tau(G)$ yang lebih besar dari $\binom{m}{n-1}$ akibat salah jumlah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Penelusuran pada pohon ekspresi</h2></summary>
+<summary><h2>Bab 8: Teorema Matriks-Pohon Kirchhoff (Matrix-Tree Theorem)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui susunan operasi aritmetika; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penelusuran pada pohon ekspresi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan metode aljabar linear klasik Kirchhoff (1847) untuk menghitung banyaknya pohon perentang pada graf sembarang melalui determinan submatriks Laplacian tereduksi (Klee & Stamps, 2019; West, 2001).</p>
 
   <details>
-  <summary><h3>A. Susunan operasi aritmetika</h3></summary>
+  <summary><h3>A. Konstruksi Matriks Laplacian L(G)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan susunan operasi aritmetika secara tepat dalam rangkaian penelusuran pada pohon ekspresi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil susunan operasi aritmetika dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendefinisikan matriks Laplacian $L(G)=D(G)-A(G)$ berukuran $n\times n$ beserta sifat baris dan kolomnya yang selalu berjumlah nol. Rujukan: Kirchhoff (1847); Klee &amp; Stamps (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok susunan operasi aritmetika dalam penelusuran pada pohon ekspresi</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Entri diagonal = derajat simpul; entri luar-diagonal = $-1$ jika bertetangga (atau $-\mu$ jika $\mu$ sisi paralel) dan $0$ lainnya; sifat simetris.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti susunan operasi aritmetika sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — susunan operasi aritmetika — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penelusuran pada pohon ekspresi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$L_{ii}=d(v_i)$, $L_{ij}=-\mu(v_i,v_j)$ untuk $i\neq j$, dan $\sum_{j=1}^n L_{ij}=0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur susunan operasi aritmetika diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi susunan operasi aritmetika pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Buat matriks derajat diagonal $D$, kurangi dengan matriks ketetanggaan $A$, lalu periksa bahwa jumlah setiap baris dan setiap kolom sama persis dengan $0$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus susunan operasi aritmetika dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada susunan operasi aritmetika, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data susunan operasi aritmetika yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang susunan operasi aritmetika dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk $C_4$, matriks $L(C_4)$ memiliki diagonal utama $(2,2,2,2)$ dan entri $-1$ pada posisi bertetangga; jumlah tiap baris $2-1-1=0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini penelusuran pada pohon ekspresi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi graf sederhana tak berarah tanpa gelung; untuk graf berarah digunakan versi *in-degree/out-degree* di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, susunan operasi aritmetika meletakkan bekal bagi seluruh rangkaian penelusuran pada pohon ekspresi. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil susunan operasi aritmetika sebagai bahan mentahnya.</p>
+  <p>Menghubungkan representasi matriks dari Buku 18 langsung ke pencacahan pohon perentang.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada susunan operasi aritmetika rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penelusuran pada pohon ekspresi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa meletakkan tanda negatif pada entri luar-diagonal (menulis $D+A$ alih-alih $D-A$).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Pernyataan Resmi Teorema Matriks-Pohon Kirchhoff</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penelusuran pada pohon ekspresi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penelusuran pada pohon ekspresi.</p>
+  <p>Merumuskan bahwa nilai $\tau(G)$ sama dengan kofaktor mana pun $(-1)^{i+j}\det(L_{ij})$ dari matriks Laplacian $L(G)$. Rujukan: Klee & Stamps (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam penelusuran pada pohon ekspresi</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Penghapusan satu baris $i$ dan satu kolom $j$ (umumnya $i=j=n$); ketidaktergantungan terhadap pilihan baris/kolom; hasil $0$ otomatis untuk graf tak terhubung.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran pada pohon ekspresi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\tau(G)=(-1)^{i+j}\det(L(G)_{i,j})$ untuk sebarang $1\le i,j\le n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pilih indeks paling mudah (biasanya baris dan kolom dari simpul berderajat tertinggi agar sisa matriks lebih sederhana), hapus keduanya, lalu hitung determinan matriks $(n-1)\times (n-1)$ yang tersisa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penelusuran pada pohon ekspresi yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada $K_4-e$ (derajat simpul $3,2,3,2$), hapus baris dan kolom ke-1 (derajat $3$); determinan matriks $3\times 3$ sisa bernilai tepat $8$, cocok dengan hasil hapus-kontraksi Bab 7B.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penelusuran pada pohon ekspresi. Ruang subbab sebelumnya ("Susunan operasi aritmetika") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti menggunakan rumus Cauchy-Binet hanya dijelaskan secara konseptual (dirujuk ke Klee & Stamps, 2019).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Susunan operasi aritmetika" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penelusuran pada pohon ekspresi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penelusuran pada pohon ekspresi</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran pada pohon ekspresi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penelusuran pada pohon ekspresi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penelusuran pada pohon ekspresi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penelusuran pada pohon ekspresi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penelusuran pada pohon ekspresi</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penelusuran pada pohon ekspresi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penelusuran pada pohon ekspresi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa akar dan anak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian penelusuran pada pohon ekspresi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa akar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam penelusuran pada pohon ekspresi</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa akar dan anak sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (memeriksa akar; anak) diurai lebih dulu, sebab kekeliruan pada penelusuran pada pohon ekspresi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa akar dan anak diringkas oleh pakem cabang berikut: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa akar dan anak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa akar dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada memeriksa akar dan anak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa akar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa akar dan anak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penelusuran pada pohon ekspresi. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penelusuran pada pohon ekspresi untuk dipakai pada bab berikutnya, "Pohon perentang dan siklus". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa akar dan anak sebagai bahan mentahnya.</p>
+  <p>Menyediakan algoritme waktu polinomial ($O(n^3)$) yang jauh lebih cepat dari hapus-kontraksi eksponensial.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa akar dan anak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penelusuran pada pohon ekspresi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghitung determinan matriks $L(G)$ *penuh* ($n\times n$) yang pasti selalu bernilai $0$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Uji Validasi pada K_4 dan K_{2,3}</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendemonstrasikan perhitungan determinan Laplacian tereduksi secara lengkap langkah demi langkah untuk memverifikasi rumus Cayley dan $K_{m,n}$. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Operasi baris elementer; pemanfaatan simetri blok matriks; pencocokan angka dengan Bab 6A dan Bab 7A.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Determinan tereduksi $L(K_4)_{4,4}=\det\begin{pmatrix}3&-1&-1\\-1&3&-1\\-1&-1&3\end{pmatrix}=16$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan ekspansi kofaktor atau eliminasi Gauss (ingat: menambah kelipatan baris ke baris lain tidak mengubah determinan) hingga berbentuk segitiga atas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $L(K_4)_{4,4}$: jumlahkan baris $2$ dan $3$ ke baris $1$ menjadi $(1,1,1)$; eliminasi entri di bawah kolom $1$ untuk memperoleh determinan $1\cdot 4\cdot 4=16$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Seluruh aritmetika dipilih menggunakan bilangan bulat kecil agar mudah diikuti manual.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan secara langsung teorema aljabar linear dengan rumus kombinatorik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan faktor pengali atau tanda minus saat menukar dua baris dalam eliminasi Gauss.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menghitung Graf Rumah dan Verifikasi Silang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjalankan Kirchhoff pada graf rumah ($5$ simpul, $6$ sisi) sebagai uji silang terhadap rumus $pq-1=11$ dari Bab 7D. Rujukan: Klee & Stamps (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pembentukan $L(\text{rumah})$ berukuran $5\times 5$; pemangkasan menjadi $4\times 4$; perhitungan determinan bertahap.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai akhir $\tau(\text{rumah})=11$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun simpul terurut sehingga blok segitiga berada berdekatan, hapus baris-kolom simpul berderajat $3$, lalu hitung determinan $4\times 4$ dengan ekspansi baris paling banyak nol.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hasil determinan $11$ cocok tepat dengan $\tau(\text{rumah})=4\cdot 3-1=11$ dari Bab 7D.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada ketepatan langkah; untuk $n\ge 6$ pengguna disarankan memakai alat hitung matriks.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan kepercayaan pembaca melalui konsistensi dua jalur independen.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menuliskan tanda $-1$ pada satu entri matriks sehingga menghasilkan angka negatif atau jauh melenceng.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kelebihan dan Keterbatasan Praktis Teorema Kirchhoff</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan kapan sebaiknya memakai rumus khusus, hapus-kontraksi, atau Kirchhoff sesuai ukuran dan bentuk graf. Rujukan: Bondy & Murty (2008).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tabel keputusan: pohon/siklus/lengkap (rumus langsung), $n\le 5$ jarang (hapus-kontraksi), $n\ge 5$ padat atau umum (Kirchhoff).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kirchhoff: kompleksitas $O(n^3)$ melalui eliminasi Gauss; hapus-kontraksi naif: eksponensial dalam $|E|$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa dulu keberadaan simpul potong/jembatan untuk memecah blok, lalu pilih metode termurah untuk tiap blok.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk menghitung $\tau(K_{10})=10^8$, tidak ada yang sanggup menjalankan hapus-kontraksi manual, tetapi Kirchhoff langsung memberi jawaban pasti.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas penghitungan determinan berbobot atau metode *all-minors*.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok pencacahan pohon perentang (Bab 1–8) dan membuka blok penelusuran pohon berakar (Bab 9–15).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyusun determinan $7\times 7$ saat graf sebenarnya terdiri atas beberapa blok segitiga sederhana.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Pohon perentang dan siklus</h2></summary>
+<summary><h2>Bab 9: Pohon Perentang Berakar, Aras, dan Orientasi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui memutus siklus satu per satu; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pohon perentang dan siklus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjadi jembatan antara pohon perentang tak berarah dan algoritme penelusuran pohon (Bab 10–15) dengan menetapkan satu simpul sebagai akar sehingga muncul hierarki induk, anak, subpohon, aras, dan urutan anak kiri-kanan (Rosen, 2019; Knuth, 1997).</p>
 
   <details>
-  <summary><h3>A. Memutus siklus satu per satu</h3></summary>
+  <summary><h3>A. Mengakar Pohon Perentang pada Satu Simpul r</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memutus siklus satu per satu secara tepat dalam rangkaian pohon perentang dan siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memutus siklus satu per satu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan bagaimana memilih satu simpul $r\in V(T)$ secara otomatis mengarahkan seluruh sisi pohon menjauh dari akar berdasarkan jarak unik. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memutus siklus satu per satu dalam pohon perentang dan siklus</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Induksi orientasi dari $r$; perbedaan antara pohon bebas dan pohon berakar; banyaknya pilihan akar ($n$ pilihan).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memutus siklus satu per satu sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — memutus siklus satu per satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon perentang dan siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk setiap sisi $uv\in E(T)$, orientasikan $u\to v$ jika $d_T(r,u)+1=d_T(r,v)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memutus siklus satu per satu diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memutus siklus satu per satu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pilih simpul akar $r$, tempatkan di aras $0$, letakkan tetangga langsungnya di aras $1$, dan seterusnya mengikuti jarak unik $d_T(r,v)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memutus siklus satu per satu dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada memutus siklus satu per satu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memutus siklus satu per satu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memutus siklus satu per satu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pohon lintasan $1-2-3-4-5$ bila diakar pada simpul $3$ memiliki tinggi $2$ (dua cabang kiri-kanan), sedangkan bila diakar pada simpul $1$ memiliki tinggi $4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon perentang dan siklus. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat dasar pohon berakar telah diperkenalkan di Buku 24; di sini fokusnya adalah penyiapan urutan traversal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memutus siklus satu per satu meletakkan bekal bagi seluruh rangkaian pohon perentang dan siklus. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memutus siklus satu per satu sebagai bahan mentahnya.</p>
+  <p>Menjadi syarat mutlak sebelum menjalankan praorder, in-order, atau pascaorder.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menjalankan *in-order* pada pohon bebas tanpa menetapkan akar dan urutan anak terlebih dahulu.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Induk, Anak, Saudara, Daun, dan Subpohon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pohon perentang dan siklus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyegarkan terminologi struktural yang dipakai berulang pada spesifikasi rekursif penelusuran pohon. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam pohon perentang dan siklus</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Induk (*parent*), anak (*child*), saudara (*sibling*), simpul dalam (*internal node*), daun (*leaf*), subpohon berakar di $u$ ($T_u$).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pohon perentang dan siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap simpul $v\neq r$ mempunyai tepat satu induk; simpul tanpa anak adalah daun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Baca struktur hierarki dari atas ke bawah: $u$ disebut induk $v$ jika ada busur terarah $u\to v$; subpohon $T_u$ memuat $u$ dan seluruh keturunannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada pohon biner `A(B(D,E), C(-,F))`: `A` akar, `B` dan `C` anak `A`, `D,E,F` daun, serta subpohon $T_B$ berisi `{B,D,E}`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pohon perentang dan siklus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memutus siklus satu per satu") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulang latihan hitung tinggi/kedalaman umum milik Buku 24.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memutus siklus satu per satu" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Memastikan seluruh pseudokode dan penjelasan rekursif Bab 10–13 bebas ambiguitas istilah.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut akar berderajat $1$ pada pohon lintasan sebagai daun meski ia sedang dipilih sebagai akar.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Pohon Terurut (Ordered Tree) dan Pohon Biner</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pohon perentang dan siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa urutan anak kiri ke kanan mutlak diperlukan agar hasil penelusuran bersifat unik dan dapat direkonstruksi. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pohon perentang dan siklus</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pohon terurut umum vs pohon biner (*left child*, *right child*); kasus satu anak pada pohon biner (anak kiri $\neq$ anak kanan).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pohon perentang dan siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada pohon biner, setiap simpul $u$ memiliki pasangan terurut $(\text{kiri}(u), \text{kanan}(u))$ dengan tiap komponen boleh kosong (`None`).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu bedakan apakah satu anak tunggal berada di posisi kiri atau kanan saat menggambar pohon biner dan menyusun tabel anak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem relasi rekurens karakteristik: akar kembar memberi suku n pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada `A(B(D,E), C(-,F))`, simpul `C` tidak memiliki anak kiri tetapi memiliki anak kanan `F`; perbedaannya krusial bagi hasil *in-order*.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon perentang dan siklus. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pohon penyeimbang (AVL/Red-Black) yang merupakan materi Struktur Data lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menjadi prasyarat khusus bagi Bab 11 (*in-order*) dan Bab 13 (rekonstruksi).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar anak tunggal tepat di tengah bawah induk sehingga tidak jelas kiri atau kanan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menghindari Kebingungan dengan Graf Umum Berarah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pohon perentang dan siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mempertegas bahwa tidak mungkin terdapat siklus kembali atau sisi silang di dalam sebuah pohon berakar. Rujukan: Cormen et al. (2022).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pohon perentang dan siklus</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Ketiadaan sisi belakang (*back edge*) dan sisi silang (*cross edge*); akibatnya tidak diperlukan tanda `visited[]` saat menelusuri pohon murni.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pohon perentang dan siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap simpul dikunjungi masuk dan keluar tepat dari satu jalur unik dari akar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Saat menelusuri *pohon*, cukup bergerak dari induk ke anak secara rekursif; hanya pada graf umum bersiklus (Buku 28) array penanda kunjungan menjadi wajib.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon perentang dan siklus diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika kita menambahkan satu sisi $D\text{–}F$ ke pohon `A(B(D,E), C(-,F))`, graf itu tidak lagi berupa pohon sehingga penelusuran rekursif polos dapat berputar selamanya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon perentang dan siklus. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengecualian struktur pohon dengan pointer balik ke induk (*parent pointer*) tetap bebas siklus jika hanya turun ke anak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pohon perentang dan siklus dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mempertegas batas cakupan antara penelusuran pohon (Buku 25) dan BFS/DFS graf umum (Buku 28).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis aturan penelusuran pohon yang rumit dengan asumsi ada siklus.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Representasi Tabel Anak untuk Audit Manual</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pohon perentang dan siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyediakan format tabel baku (`Simpul | Kiri | Kanan` atau `Simpul | Daftar Anak`) guna memverifikasi penelusuran tanpa salah baca gambar. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam pohon perentang dan siklus</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Daftar anak berurut; penanda `-` untuk posisi kosong; kemudahan pemetaan langsung ke rekursi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada pohon perentang dan siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tabel `T[u] = (left, right)` untuk pohon biner.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: kaidah pencacahan penjumlahan dan perkalian bertingkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sebelum menjalankan penelusuran pada gambar pohon besar, salin terlebih dahulu seluruh hubungan ke tabel anak agar tidak ada cabang miring yang tertukar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon perentang dan siklus diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tabel pohon uji: `A:(B,C), B:(D,E), C:(-,F), D:(-,-), E:(-,-), F:(-,-)`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pohon perentang dan siklus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format difokuskan untuk keterbacaan manual dan audit akademik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pohon perentang dan siklus untuk dipakai pada bab berikutnya, "Pohon perentang berakar". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pohon perentang dan siklus dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan konsisten pada seluruh contoh penelusuran di Bab 10–15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan tanda `-` pada posisi kosong `C:(-,F)` sehingga `F` salah terbaca sebagai anak kiri.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan Mengakar Ulang Satu Pohon Perentang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan mengambil satu pohon perentang dari graf $C_5$ atau graf rumah, lalu mengakarnya pada dua simpul berbeda untuk membandingkan bentuk subpohon. Rujukan: West (2001).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penggambaran pohon berakar dari jarak $d(r,v)$; identifikasi induk-anak; pengamatan perubahan tinggi pohon.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Output berupa dua tabel anak berurut dari pohon bebas yang sama.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung jarak dari akar baru ke semua simpul, urutkan per aras $0,1,2,\dots$, lalu hubungkan setiap simpul ke tetangga uniknya pada aras sebelumnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mengakar pohon rumah pada simpul tengah `c` menghasilkan tinggi lebih kecil dibanding mengakarnya pada sudut jauh `a`.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengoptimalkan pencarian *center* pohon secara algoritmik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup persiapan sebelum masuk tiga bab utama traversal (praorder, in-order, pascaorder).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah himpunan sisi pohon perentang saat melakukan proses pengakaran ulang.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Pohon perentang berakar</h2></summary>
+<summary><h2>Bab 10: Penelusuran Praorder (Preorder Traversal)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui memilih akar perentang; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pohon perentang berakar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas tuntas penelusuran praorder (Akar → Kiri → Kanan), struktur rekursifnya, maknanya bagi struktur hierarki dan daftar isi, serta contoh penelusuran terverifikasi (Knuth, 1997; Rosen, 2019).</p>
 
   <details>
-  <summary><h3>A. Memilih akar perentang</h3></summary>
+  <summary><h3>A. Aturan Kunjungan Praorder: Akar-Kiri-Kanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih akar perentang secara tepat dalam rangkaian pohon perentang berakar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih akar perentang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendefinisikan praorder sebagai prosedur mengunjungi simpul akar terlebih dahulu, lalu menelusuri seluruh subpohon anak secara berurutan dari kiri ke kanan. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih akar perentang dalam pohon perentang berakar</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Urutan `Akar → Kiri → Kanan` (biner) atau `Akar → Anak_1 → Anak_2 → ... → Anak_k` (pohon terurut umum); sifat simpul pertama selalu akar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih akar perentang dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (memilih akar perentang) diurai lebih dulu, sebab kekeliruan pada pohon perentang berakar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>`Pre(T) = [r] + Pre(T_1) + Pre(T_2) + ... + Pre(T_k)`; basis `Pre(∅) = []`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih akar perentang bertumpu pada pakem cabang ini: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih akar perentang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Begitu memasuki simpul $u$, segera cetak/catat $u$. Selanjutnya panggil `Pre` untuk anak kiri hingga tuntas seluruh subpohonnya sebelum berpindah ke anak kanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon perentang berakar diambil kasus yang memuat memilih akar perentang, lalu memilih akar perentang dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih akar perentang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih akar perentang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada pohon biner `A(B(D,E), C(-,F))`, praorder menghasilkan urutan: `A, B, D, E, C, F`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon perentang berakar. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada urutan kunjungan simpul; penerapan tumpukan iteratif dibahas terpadu di Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih akar perentang meletakkan bekal bagi seluruh rangkaian pohon perentang berakar. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pohon perentang berakar dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi pola pertama dari tiga penelusuran klasik (bersama in-order Bab 11 dan pascaorder Bab 12).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memilih akar perentang, kekeliruan khas pembaca adalah tertukar antara memilih akar perentang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melompat ke `C` setelah `B` (mengunjungi per aras/BFS) alih-alih menuntaskan subpohon `D` dan `E` lebih dulu.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Penelusuran Praorder pada Pohon Terurut Umum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pohon perentang berakar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memperluas definisi praorder ke pohon berakar dengan jumlah anak tak terbatas (*rooted ordered tree*) seperti struktur folder dan menu aplikasi. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam pohon perentang berakar</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Loop atas seluruh daftar anak berurut; penulisan indentasi bertingkat (outline); kesesuaian dengan struktur daftar isi buku.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pohon perentang berakar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika $u$ memiliki anak berurut $(v_1,\dots,v_d)$, maka `Pre(u) = [u] + Pre(v_1) + ... + Pre(v_d)`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cetak nama simpul dengan indentasi sebesar kedalamannya, lalu lakukan rekursi pada anak pertama hingga anak terakhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pohon perentang berakar yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Struktur menu `Beranda -> (Produk -> (Buku, Modul), Kontak)` dicetak dalam praorder menjadi: `Beranda, Produk, Buku, Modul, Kontak`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon perentang berakar. Ruang subbab sebelumnya ("Memilih akar perentang") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berbeda dari in-order, praorder berlaku alami untuk pohon dengan derajat anak sembarang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih akar perentang" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan langsung pada kajian kasus struktur menu aplikasi di Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira praorder hanya berlaku pada pohon biner.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Ciri Khas dan Invarian Hasil Praorder</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pohon perentang berakar. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pohon perentang berakar.</p>
+  <p>Menunjukkan sifat struktural utama barisan praorder: setiap subpohon $T_u$ menempati satu blok bersambung (*contiguous subarray*) yang diawali oleh $u$. Rujukan: Cormen et al. (2022).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pohon perentang berakar</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Posisi akar di indeks pertama; blok bersambung anak-anak; kegunaan untuk menyalin (*cloning*) pohon.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada pohon perentang berakar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Di dalam `Pre(T)`, elemen pertama adalah $r$, diikuti utuh seluruh `Pre(T_kiri)`, lalu utuh seluruh `Pre(T_kanan)`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk memeriksa kebenaran hasil praorder, pastikan tidak ada simpul di luar subpohon `B` yang terselip di antara anggota `{B, D, E}`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pohon perentang berakar yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi rekurens karakteristik: akar kembar memberi suku n diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada `A, B, D, E, C, F`: blok `A` = seluruhnya; blok `B` = `[B, D, E]`; blok `C` = `[C, F]`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon perentang berakar. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak cukup sendirian untuk merekonstruksi pohon biner tanpa batas struktur atau in-order (Bab 13).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar pemotongan indeks pada algoritme rekonstruksi Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap elemen terakhir praorder selalu daun paling kanan (benar bila ada simpul, tetapi daun tersebut bisa berasal dari subpohon kiri bila anak kanan kosong).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Waktu Jalan dan Biaya Ruang Rekursi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pohon perentang berakar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis kompleksitas waktu $O(n)$ dan ruang tumpukan panggilan $O(h)$ pada penelusuran praorder pohon berorde $n$ dan tinggi $h$. Rujukan: Cormen et al. (2022).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pohon perentang berakar</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Setiap simpul dikunjungi tepat sekali; setiap sisi dilewati paling banyak dua kali (turun dan kembali); kasus terburuk $h=n-1$ (lintasan) vs terbaik $h=\lfloor\log_2 n\rfloor$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pohon perentang berakar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Waktu: $\Theta(n)$; Ruang tumpukan rekursi: $O(h)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung banyak pemanggilan fungsi rekursif (tepat $n$ panggilan untuk simpul nyata) dan kedalaman maksimum tumpukan panggilan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada pohon biner miring kanan $1000$ simpul, kedalaman rekursi mencapai $1000$; pada pohon seimbang $1023$ simpul, kedalaman hanya $10$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pohon perentang berakar. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis kompleksitas serupa juga berlaku bagi in-order dan pascaorder.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Memberi alasan efisiensi sebelum masuk variasi iteratif Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut kompleksitas waktu penelusuran pohon adalah $O(n^2)$ karena bingung dengan pemanggilan berulang subpohon.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri urutan</h3></summary>
+  <summary><h3>E. Latihan Pelacakan Praorder dan Penulisan Indentasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri urutan secara tepat dalam rangkaian pohon perentang berakar. Pada akhir subbab, pembaca sanggup membedakan latihan menelusuri urutan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pohon perentang berakar.</p>
+  <p>Latihan mengubah tiga pohon terurut/biner menjadi barisan praorder sekaligus representasi daftar bertingkat (*outline*). Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menelusuri urutan dalam pohon perentang berakar</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pohon biner tidak lengkap; pohon folder $8$ simpul; pemeriksaan blok kontigu tiap subpohon.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menelusuri urutan dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (latihan menelusuri urutan) diurai lebih dulu, sebab kekeliruan pada pohon perentang berakar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Output berupa daftar urutan simpul dan versi berindentasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menelusuri urutan bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menelusuri urutan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu tandai batas subpohon dengan tanda kurung `[B D E]` saat memeriksa ulang hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon perentang berakar diambil kasus yang memuat latihan menelusuri urutan, lalu latihan menelusuri urutan dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menelusuri urutan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menelusuri urutan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tentukan praorder dari pohon `R(A(X,Y), B(Z), C)` dan verifikasi blok `A`, `B`, `C` tidak saling bertumpang tindih.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon perentang berakar. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Semua latihan tetap pada pohon berakar bebas siklus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pohon perentang berakar dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup penelusuran praorder sebelum beralih ke penelusuran in-order di Bab 11.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa akar dan anak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian pohon perentang berakar. Pada akhir subbab, pembaca sanggup membedakan memeriksa akar dari anak dan memilih pendekatan yang tepat untuk masing-masing di dalam pohon perentang berakar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam pohon perentang berakar</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa akar dan anak dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa akar; anak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pohon perentang berakar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa akar dan anak bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa akar dan anak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pohon perentang berakar diambil kasus yang memuat memeriksa akar, lalu memeriksa akar dan anak dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa akar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa akar dan anak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pohon perentang berakar. Ruang subbab sebelumnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri urutan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pohon perentang berakar untuk dipakai pada bab berikutnya, "Tabel penelusuran". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan pohon perentang berakar dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memasukkan simpul dalam yang hanya punya satu anak ke hasil keluaran.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Tabel penelusuran</h2></summary>
+<summary><h2>Bab 11: Penelusuran In-order (Inorder Traversal)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui kolom jenis penelusuran; Kolom urutan kunjungan; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel penelusuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas penelusuran in-order (Kiri → Akar → Kanan) yang secara khas didefinisikan untuk pohon biner, perannya pada pohon pencarian biner (BST) untuk menghasilkan urutan terurut, serta konvensi perluasannya ke pohon terurut umum (Knuth, 1997; Cormen et al., 2022).</p>
 
   <details>
-  <summary><h3>A. Kolom jenis penelusuran</h3></summary>
+  <summary><h3>A. Aturan Kunjungan In-order: Kiri-Akar-Kanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom jenis penelusuran secara tepat dalam rangkaian tabel penelusuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom jenis penelusuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendefinisikan in-order pada pohon biner: telusuri subpohon kiri sampai tuntas, kunjungi akar, lalu telusuri subpohon kanan sampai tuntas. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom jenis penelusuran dalam tabel penelusuran</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Urutan `Kiri → Akar → Kanan`; keharusan membedakan anak kiri dan anak kanan; perilaku saat salah satu anak kosong.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom jenis penelusuran, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Istilah penyusunnya — kolom jenis penelusuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>`In(T) = In(T_kiri) + [r] + In(T_kanan)`; basis `In(∅) = []`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom jenis penelusuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom jenis penelusuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jangan mencetak simpul $u$ saat pertama kali tiba. Turun terlebih dahulu sejauh mungkin ke anak kiri; cetak $u$ tepat setelah kembali dari subpohon kiri, lalu turun ke subpohon kanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel penelusuran yang memuat kolom jenis penelusuran: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada kolom jenis penelusuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom jenis penelusuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom jenis penelusuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pohon biner `A(B(D,E), C(-,F))`, in-order menghasilkan urutan: `D, B, E, A, C, F`. Perhatikan `C` dicetak sebelum `F` karena `F` adalah anak *kanan* `C`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom urutan kunjungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Utamanya didefinisikan untuk pohon biner; konvensi pohon $k$-er umum disebut singkat di Bab 11C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom jenis penelusuran meletakkan bekal bagi seluruh rangkaian tabel penelusuran. Ke depan, hasilnya diteruskan ke "Kolom urutan kunjungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi praorder Bab 10 sebelum masuk pascaorder Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom jenis penelusuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencetak `F` sebelum `C` karena lupa memeriksa apakah `F` terletak di cabang kiri atau kanan dari `C`.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom urutan kunjungan</h3></summary>
+  <summary><h3>B. Properti Pengurutan pada Pohon Pencarian Biner (BST)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom urutan kunjungan secara tepat dalam rangkaian tabel penelusuran. Pada akhir subbab, pembaca sanggup membedakan kolom urutan kunjungan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel penelusuran.</p>
+  <p>Menunjukkan mengapa penelusuran in-order pada *Binary Search Tree* selalu menghasilkan barisan kunci terurut menaik tanpa pengurutan tambahan. Rujukan: Cormen et al. (2022).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom urutan kunjungan dalam tabel penelusuran</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Invarian BST (kunci kiri lebih kecil dari akar, kunci kanan lebih besar dari akar); bukti induktif terurutnya hasil `In(T)`; waktu linear $O(n)$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom urutan kunjungan sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (kolom urutan kunjungan) diurai lebih dulu, sebab kekeliruan pada tabel penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika setiap simpul memenuhi $\text{kunci}(T_{\text{kiri}})\le \text{kunci}(r)\le \text{kunci}(T_{\text{kanan}})$, maka `In(T)` terurut tak menurun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom urutan kunjungan diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom urutan kunjungan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk memvalidasi apakah suatu pohon biner adalah BST sah, jalankan in-order dan periksa apakah seluruh barisan keluaran strictly/non-decreasing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom urutan kunjungan dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada kolom urutan kunjungan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom urutan kunjungan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom urutan kunjungan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>BST dengan akar `50`, kiri `30(20,40)`, kanan `70(60,80)` menghasilkan in-order `20, 30, 40, 50, 60, 70, 80` (terurut sempurna).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel penelusuran. Ruang subbab sebelumnya ("Kolom jenis penelusuran") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas operasi sisip/hapus/rotasi BST yang merupakan materi Struktur Data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom jenis penelusuran" sebagai bekal masuk; tanpa bekal itu, kolom urutan kunjungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom urutan kunjungan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel penelusuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel penelusuran</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom urutan kunjungan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom urutan kunjungan" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem relasi rekurens karakteristik: akar kembar memberi suku n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel penelusuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel penelusuran</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel penelusuran yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperlihatkan aplikasi paling populer penelusuran in-order dalam ilmu komputer.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira praorder atau pascaorder pada BST juga menghasilkan urutan terurut.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa akar dan anak</h3></summary>
+  <summary><h3>C. In-order pada Pohon Terurut Umum (Konvensi Anak Pertama)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian tabel penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa akar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa in-order tidak sealami praorder/pascaorder pada pohon beranak lebih dari dua, serta konvensi Rosen (2019): anak pertama, akar, lalu sisa anak. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam tabel penelusuran</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Ketidakambiguan pada pohon biner vs perlunya kesepakatan di pohon umum; konvensi `T_1 → r → T_2 → ... → T_k`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa akar dan anak sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — memeriksa akar; anak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>`In(r) = In(T_1) + [r] + In(T_2) + ... + In(T_k)` (bila $r$ mempunyai minimal satu anak).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa akar dan anak diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa akar dan anak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Nyatakan konvensi yang dipakai di awal jawaban setiap kali soal meminta in-order pada pohon non-biner.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa akar dari awal sampai akhir: rumusan soal, penerapan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil pada memeriksa akar dan anak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa akar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa akar dan anak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada pohon umum `R(A, B, C)` dengan ketiga anak berupa daun, konvensi Rosen menghasilkan `A, R, B, C`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel penelusuran. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pada sisa buku, fokus in-order tetap pada pohon biner terurut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel penelusuran untuk dipakai pada bab berikutnya, "Kesalahan umum penelusuran". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa akar dan anak sebagai bahan mentahnya.</p>
+  <p>Mencegah salah tafsir bila pembaca menemui soal konvensi berbeda di buku teks lain.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan rumus biner pada pohon beranak tiga tanpa menuliskan konvensi pemisahan anak kiri dan kanan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ciri Blok Kontigu dan Posisi Pemisah Akar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan sifat penting barisan in-order: akar $r$ membagi barisan menjadi dua blok kiri dan kanan yang terpisah penuh. Rujukan: Knuth (1997).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Semua simpul di sebelah kiri $r$ dalam `In(T)` pasti berasal dari $T_{\text{kiri}}$; semua di sebelah kanan pasti dari $T_{\text{kanan}}$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>`In(T) = [seluruh simpul T_kiri] + [r] + [seluruh simpul T_kanan]`.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan posisi $r$ dalam `In(T)` sebagai pisau pemotong untuk menghitung jumlah tepat simpul di subpohon kiri dan subpohon kanan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada `D, B, E, A, C, F`, melihat akar `A` langsung membelah subpohon kiri `{D, B, E}` ($3$ simpul) dan subpohon kanan `{C, F}` ($2$ simpul).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Sifat ini mengasumsikan seluruh label simpul pohon bersifat unik (berbeda satu sama lain).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>menjadi landasan algoritme rekonstruksi pohon biner di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa label duplikat dapat merusak ketunggalan pemotongan posisi akar pada in-order.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan In-order pada Pohon Biner Tak Seimbang</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan melacak in-order pada pohon biner miring kiri, miring kanan, dan penuh untuk memantapkan kepekaan arah cabang. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tiga pohon biner berorde $6$–$8$; verifikasi sifat pemisah akar; pemeriksaan panjang keluaran sama dengan $n$.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel hasil memuat pohon, praorder pembanding, dan in-order.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Beri penanda titik kecil (bayangan) di tengah bawah setiap simpul: in-order mencetak simpul tepat saat garis penelusuran menyentuh sisi *bawah* simpul.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada pohon biner miring kanan `1(-, 2(-, 3(-, 4)))`, hasil in-order adalah `1, 2, 3, 4` (identik dengan praorder).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyertakan duplikasi label simpul.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan perbandingan tiga arah bersama pascaorder di Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pohon dengan bentuk miring berbeda selalu menghasilkan in-order yang berbeda.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum penelusuran</h2></summary>
+<summary><h2>Bab 12: Penelusuran Pascaorder (Postorder Traversal)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui tertukar urutan kiri kanan; Lupa mengunjungi akar; Salah membaca tingkat; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum penelusuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas penelusuran pascaorder (Kiri → Kanan → Akar) yang mengunjungi seluruh keturunan sebelum induknya, menjadikannya pilihan ideal untuk penghitungan agregat dari bawah ke atas, ukuran direktori, dan evaluasi ekspresi (Knuth, 1997; Rosen, 2019).</p>
 
   <details>
-  <summary><h3>A. Tertukar urutan kiri kanan</h3></summary>
+  <summary><h3>A. Aturan Kunjungan Pascaorder: Kiri-Kanan-Akar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tertukar urutan kiri kanan secara tepat dalam rangkaian kesalahan umum penelusuran. Pada akhir subbab, pembaca sanggup membedakan tertukar urutan kiri kanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum penelusuran.</p>
+  <p>Mendefinisikan pascaorder sebagai prosedur menyelesaikan seluruh subpohon anak dari kiri ke kanan sebelum mengunjungi simpul akar. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tertukar urutan kiri kanan dalam kesalahan umum penelusuran</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Urutan `Kiri → Kanan → Akar` (biner) atau `Anak_1 → ... → Anak_k → Akar` (pohon umum); sifat simpul terakhir selalu akar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tertukar urutan kiri kanan, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — tertukar urutan kiri kanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>`Post(T) = Post(T_1) + Post(T_2) + ... + Post(T_k) + [r]`; basis `Post(∅) = []`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tertukar urutan kiri kanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tertukar urutan kiri kanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tunda pencetakan simpul $u$ hingga seluruh pemanggilan rekursif anak-anaknya selesai dan kembali ke $u$, barulah cetak $u$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum penelusuran yang memuat tertukar urutan kiri kanan: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada tertukar urutan kiri kanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tertukar urutan kiri kanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tertukar urutan kiri kanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pohon biner `A(B(D,E), C(-,F))`, pascaorder menghasilkan urutan: `D, E, B, F, C, A`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum penelusuran. Ruang subbab berikutnya ("Lupa mengunjungi akar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penelusuran iteratif pascaorder dua tumpukan dibahas khusus di Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tertukar urutan kiri kanan meletakkan bekal bagi seluruh rangkaian kesalahan umum penelusuran. Ke depan, hasilnya diteruskan ke "Lupa mengunjungi akar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup trio penelusuran dasar (Bab 10, 11, 12).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tertukar urutan kiri kanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencetak `A` di tengah atau lupa memproses anak kanan `F` sebelum induknya `C`.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Lupa mengunjungi akar</h3></summary>
+  <summary><h3>B. Mengapa Pascaorder Alami untuk Operasi Bottom-Up</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa mengunjungi akar secara tepat dalam rangkaian kesalahan umum penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lupa mengunjungi akar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan kasus penggunaan praktis di mana nilai simpul induk bergantung pada hasil hitung seluruh anak-anaknya. Rujukan: Cormen et al. (2022).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa mengunjungi akar dalam kesalahan umum penelusuran</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menghitung ukuran total folder (*du*); menghapus struktur pohon di memori (*free*); menghitung tinggi dan banyak simpul tiap subpohon.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lupa mengunjungi akar dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — lupa mengunjungi akar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum penelusuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Contoh agregasi: $\text{ukuran}(u)=\text{size}(u)+\sum_{v\in\text{anak}(u)}\text{ukuran}(v)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lupa mengunjungi akar bertumpu pada pakem cabang ini: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lupa mengunjungi akar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Saat setiap anak selesai dihitung nilainya terlebih dahulu, cukup jumlahkan seluruh nilai anak ke simpul induk tanpa kunjungan ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum penelusuran diambil kasus yang memuat lupa mengunjungi akar, lalu lupa mengunjungi akar dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lupa mengunjungi akar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lupa mengunjungi akar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Folder `Dokumen` berisi `Tesis(10 MB)` dan `Data(25 MB)`: pascaorder mengunjungi `Tesis`, `Data`, lalu menjumlahkan `Dokumen = 35 MB`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum penelusuran. Ruang subbab sebelumnya ("Tertukar urutan kiri kanan") dan subbab berikutnya ("Salah membaca tingkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada logika dependensi urutan kunjungan, bukan sintaks sistem operasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tertukar urutan kiri kanan" sebagai bekal masuk; tanpa bekal itu, lupa mengunjungi akar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah membaca tingkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kesalahan umum penelusuran dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi landasan langsung bagi evaluasi pohon ekspresi aritmetika di Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada lupa mengunjungi akar, kekeliruan khas pembaca adalah tertukar antara lupa mengunjungi akar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai praorder untuk menghapus simpul induk dari memori terlebih dahulu sehingga kehilangan alamat anak-anaknya.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah membaca tingkat</h3></summary>
+  <summary><h3>C. Ciri Khas dan Invarian Hasil Pascaorder</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah membaca tingkat secara tepat dalam rangkaian kesalahan umum penelusuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah membaca tingkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahwa dalam `Post(T)`, seluruh subpohon $T_u$ menempati blok bersambung yang **diakhiri** oleh $u$, dan elemen paling akhir selalu akar utama $r$. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah membaca tingkat dalam kesalahan umum penelusuran</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Posisi akar di ujung kanan; pemisahan blok `Post(T_kiri)` dan `Post(T_kanan)` sebelum $r$; simetri cermin terhadap praorder.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah membaca tingkat sebagaimana dirumuskan pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — salah membaca tingkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum penelusuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>`Post(T) = Post(T_kiri) + Post(T_kanan) + [r]`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah membaca tingkat diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah membaca tingkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa ulang jawaban pascaorder dengan memverifikasi tiga hal: (1) panjang $=n$, (2) simpul terakhir $=r$, (3) setiap induk muncul *setelah* seluruh keturunannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah membaca tingkat dari awal sampai akhir: rumusan soal, penerapan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial pada salah membaca tingkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah membaca tingkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah membaca tingkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada `D, E, B, F, C, A`: `A` paling akhir; blok kiri `[D, E, B]` diakhiri `B`; blok kanan `[F, C]` diakhiri `C`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum penelusuran. Ruang subbab sebelumnya ("Lupa mengunjungi akar") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengamatan simetri cermin (`Post` adalah kebalikan dari `Akar-Kanan-Kiri`) sangat membantu saat membangun versi iteratif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa mengunjungi akar" sebagai bekal masuk; tanpa bekal itu, salah membaca tingkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah membaca tingkat sebagai bahan mentahnya.</p>
+  <p>Menjadi pasangan utama in-order untuk rekonstruksi pohon biner di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis `D, E, F, B, C, A` yang melanggar sifat blok bersambung subpohon `B`.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Perbandingan Ringkas Praorder, In-order, dan Pascaorder</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum penelusuran. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum penelusuran.</p>
+  <p>Menyajikan satu tabel rujukan cepat yang membandingkan posisi akar, urutan anak, posisi blok, dan kegunaan utama ketiga traversal. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum penelusuran</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Posisi akar (awal / tengah / akhir); contoh seragam pada `A(B(D,E), C(-,F))`; metode titik sentuh (Euler tour: kiri / bawah / kanan).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pra: `A B D E C F`; In: `D B E A C F`; Pasca: `D E B F C A`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bayangkan berjalan mengelilingi tepi luar pohon dari akar berlawanan arah jarum jam: cetak saat lewat **kiri** simpul (praorder), **bawah** (in-order), atau **kanan** (pascaorder).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum penelusuran yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Teknik keliling tepi luar (*Euler tour visual*) pada `A(B(D,E), C(-,F))` dalam satu lintasan langsung mengeluarkan ketiga barisan sekaligus tanpa salah satu pun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah membaca tingkat") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Catatan: metode *Euler tour visual* pada pohon tidak terkait dengan sirkuit Euler graf umum di Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah membaca tingkat" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyediakan alat verifikasi cepat bagi Bab 13, 14, dan 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar antara penelusuran pascaorder (`D,E,B,F,C,A`) dengan praorder terbalik (`F,C,E,D,B,A`).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Latihan Pascaorder dan Hitung Agregat Subpohon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum penelusuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Latihan menjalankan pascaorder sambil menghitung dua nilai agregat sekaligus (jumlah daun dan tinggi setiap simpul). Rujukan: Cormen et al. (2022).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum penelusuran</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pohon folder $7$ simpul; pohon biner $6$ simpul; cek posisi induk selalu di kanan anak.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tabel jejak pascaorder berisi: simpul, tinggi $h(u)$, dan banyak simpul $|T_u|$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tuliskan nilai agregat daun terlebih dahulu ($h=0$, $|T|=1$), lalu naik satu tingkat mengikuti urutan pascaorder.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum penelusuran diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada `A(B(D,E), C(-,F))`, diperoleh urutan pascaorder dengan ukuran subpohon: `D(1), E(1), B(3), F(1), C(2), A(6)`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum penelusuran. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Seluruh label simpul berbeda agar urutan mudah diaudit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum penelusuran untuk dipakai pada bab berikutnya, "Latihan praorder". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kesalahan umum penelusuran dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup trio penelusuran sebelum memasuki teknik rekonstruksi pohon biner di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung ukuran subpohon hanya dari anak langsung tanpa menyertakan cucu dan simpul itu sendiri.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan praorder</h2></summary>
+<summary><h2>Bab 13: Rekonstruksi Pohon Biner dari Pasangan Penelusuran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui soal kecil; Soal sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan praorder sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengajarkan algoritme rekursif memulihkan pohon biner unik dari pasangan `Praorder + In-order` maupun `Pascaorder + In-order`, serta membuktikan dengan contoh penyangkal mengapa `Praorder + Pascaorder` saja tidak selalu unik (Knuth, 1997; Rosen, 2019).</p>
 
   <details>
-  <summary><h3>A. Soal kecil</h3></summary>
+  <summary><h3>A. Syarat Label Unik dan Mengapa Satu Barisan Tidak Cukup</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kecil secara tepat dalam rangkaian latihan praorder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan dengan contoh sederhana bahwa satu barisan penelusuran saja (misal praorder `A, B`) dapat berasal dari beberapa pohon biner berbeda. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal kecil dalam latihan praorder</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Dua pohon untuk `Pre = [A, B]` (`B` kiri `A` vs `B` kanan `A`); pentingnya label simpul unik untuk pemecahan in-order.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal kecil, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — soal kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan praorder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika hanya diberikan `Pre(T)` tanpa `In(T)` maupun penanda posisi kosong (`null`), pohon biner berorde $n\ge 2$ tidak tunggal (sebanyak bilangan Catalan $C_n$!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk menyangkal ketunggalan, cukup gambar dua pohon biner berlabel berbeda yang sama-sama menghasilkan barisan masukan tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan praorder yang memuat soal kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada soal kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Barisan `Pre = [A, B]` dapat berasal dari `A(B, -)` maupun `A(-, B)`; kedua pohon ini memiliki `In` berbeda (`[B, A]` vs `[A, B]`).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan praorder dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bilangan Catalan hanya disebut singkat sebagai konteks banyak pohon biner.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kecil meletakkan bekal bagi seluruh rangkaian latihan praorder. Ke depan, hasilnya diteruskan ke "Soal sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membangun motivasi di balik pasangan penelusuran Bab 13B–13C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal kecil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira *satu* barisan in-order saja sudah cukup karena sifat pengurutan BST (padahal banyak BST berbeda berbagi in-order yang sama).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal sedang</h3></summary>
+  <summary><h3>B. Algoritme Rekonstruksi dari Praorder + In-order</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sedang secara tepat dalam rangkaian latihan praorder. Pada akhir subbab, pembaca sanggup membedakan soal sedang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan praorder.</p>
+  <p>Menurunkan langkah rekursif memulihkan pohon biner unik dari pasangan `Pre` dan `In` dengan label unik. Rujukan: Cormen et al. (2022).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal sedang dalam latihan praorder</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Elemen pertama `Pre` = akar $r$; cari $r$ di `In` untuk membelah `In_kiri` ($s$ elemen) dan `In_kanan`; potong $s$ elemen berikutnya di `Pre` sebagai `Pre_kiri`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal sedang sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — soal sedang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan praorder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika $|\text{In}_{\text{kiri}}|=s$, maka `Pre_kiri = Pre[1 : 1+s]` dan `Pre_kanan = Pre[1+s :]`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal sedang diringkas oleh pakem cabang berikut: kaidah pencacahan penjumlahan dan perkalian bertingkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal sedang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Ambil elemen pertama `Pre` sebagai akar $r$. 2) Temukan indeks $r$ di `In` untuk memisahkan `In_kiri` dan `In_kanan`. 3) Potong `Pre` sesuai panjang `In_kiri`. 4) Rekursi untuk anak kiri dan anak kanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal sedang dari awal sampai akhir: rumusan soal, penerapan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan pada soal sedang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal sedang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal sedang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dari `Pre = [A,B,D,E,C,F]` dan `In = [D,B,E,A,C,F]`: akar `A` membelah `In` menjadi kiri `[D,B,E]` ($3$) dan kanan `[C,F]` ($2$). Maka `Pre_kiri=[B,D,E]` dan `Pre_kanan=[C,F]`, tepat memulihkan `A(B(D,E), C(-,F))`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan praorder. Ruang subbab sebelumnya ("Soal kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku khusus pohon biner dengan seluruh label simpul berbeda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kecil" sebagai bekal masuk; tanpa bekal itu, soal sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal sedang sebagai bahan mentahnya.</p>
+  <p>Menjadi algoritme rekonstruksi paling populer dalam teori pohon dan wawancara algoritme.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah memotong panjang `Pre_kiri` (mengira pembagian di `Pre` dilakukan dengan mencari nilai `A` alih-alih menghitung panjang `In_kiri`).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Algoritme Rekonstruksi dari Pascaorder + In-order</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan praorder. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengadaptasi teknik yang sama untuk pasangan `Post` dan `In`: elemen *terakhir* `Post` adalah akar $r$. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan praorder</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Elemen terakhir `Post` = akar $r$; belah `In` di $r$ menjadi `In_kiri` ($s$ elemen) dan `In_kanan`; ambil $s$ elemen pertama `Post` sebagai `Post_kiri`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Diskrit — Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan praorder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>`Post_kiri = Post[0 : s]` dan `Post_kanan = Post[s : -1]`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Ambil elemen terakhir `Post` sebagai akar $r$. 2) Belah `In` di $r$ menjadi kiri ($s$) dan kanan. 3) Potong $s$ elemen pertama `Post` untuk kiri, sisanya (kecuali $r$) untuk kanan. 4) Rekursi hingga kosong.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan praorder diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari `Post = [D,E,B,F,C,A]` dan `In = [D,B,E,A,C,F]`: akar `A` membelah `In` menjadi $3$ kiri (`[D,B,E]`) dan $2$ kanan (`[C,F]`). Potong `Post`: kiri `[D,E,B]`, kanan `[F,C]`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan praorder. Ruang subbab sebelumnya ("Soal sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu lakukan uji balik dengan menjalankan `Post` dan `In` pada pohon hasil rekonstruksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan praorder dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi simetri cermin dengan Bab 13B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membuang elemen terakhir (akar $r$) dari `Post_kanan` sehingga memicu rekursi tak berujung.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Mengapa Praorder + Pascaorder Tidak Selalu Unik?</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan praorder. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa pasangan `Pre + Post` gagal membedakan anak tunggal kiri versus anak tunggal kanan pada pohon biner umum. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan praorder</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Contoh penyangkal terkecil `Pre = [A, B]`, `Post = [B, A]`; pengecualian unik ketika pohon bersifat **penuh/murni** (*full binary tree*, setiap simpul punya $0$ atau $2$ anak).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan praorder umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dua pohon berbeda `A(B, -)` dan `A(-, B)` sama-sama menghasilkan `Pre=[A,B]` dan `Post=[B,A]`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jika soal meminta pohon *biner penuh*, `Pre[1]` adalah akar subpohon kiri yang pasti ada, sehingga lokasinya di `Post` memisahkan blok kiri dan kanan secara unik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan praorder diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada `Pre = [A, B, C]` dan `Post = [B, C, A]`, jika disyaratkan pohon biner penuh, `A` wajib punya dua anak `B` dan `C` sehingga pohonnya tunggal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan praorder dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menjelaskan secara jernih syarat tambahan 'full binary tree' agar pembaca tidak terjebak klaim terlalu kuat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan praorder dengan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menajamkan pemahaman mengapa peran in-order sangat istimewa.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan `Pre + Post` selalu unik atau sebaliknya selalu gagal tanpa menyebut pengecualian pohon biner penuh.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri urutan</h3></summary>
+  <summary><h3>E. Validasi Pasangan Barisan yang Tidak Konsisten</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri urutan secara tepat dalam rangkaian latihan praorder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menelusuri urutan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengajarkan cara mendeteksi pasangan `Pre + In` palsu (tidak ada pohon biner mana pun yang menghasilkan kedua barisan sekaligus). Rujukan: Cormen et al. (2022).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menelusuri urutan dalam latihan praorder</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Ketidakcocokan himpunan simpul antara `Pre_kiri` dan `In_kiri`; perbedaan panjang barisan; elemen duplikat.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menelusuri urutan, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — latihan menelusuri urutan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan praorder. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Syarat konsistensi rekursif: himpunan elemen `Pre_kiri` wajib persis sama dengan himpunan elemen `In_kiri`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menelusuri urutan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menelusuri urutan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Di setiap langkah pemotongan rekursif, bandingkan `set(Pre_kiri) == set(In_kiri)` dan `set(Pre_kanan) == set(In_kanan)`. Bila tidak sama, segera laporkan pasangan tidak valid.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan praorder yang memuat latihan menelusuri urutan: diketahui dan ditanyakan ditulis lebih dulu, pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 diterapkan pada latihan menelusuri urutan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menelusuri urutan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menelusuri urutan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pasangan `Pre = [A, B, C]` dan `In = [C, B, A]` sah (`A(B(C,-),-)`), tetapi `Pre = [A, B, C]` dan `In = [B, C, A]`? Cek: akar `A`, kiri `[B,C]`, valid (`A(B(-,C),-)`). Sementara `Pre = [A, B, C]` dan `In = [C, A, B]` gagal karena `Pre_kiri=[B]` berbeda dengan `In_kiri=[C]`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan praorder. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada verifikasi konsistensi manual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghindarkan pembaca memaksa menggambar pohon dari data soal yang salah ketik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tidak memeriksa kesesuaian himpunan anggota `Pre_kiri` dan `In_kiri` saat memotong barisan.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa akar dan anak</h3></summary>
+  <summary><h3>F. Latihan Rekonstruksi Berdampingan dan Uji Balik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian latihan praorder. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa akar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Latihan dua kasus `Pre+In`, dua kasus `Post+In`, dan satu kasus audit pasangan tak valid beserta verifikasi akhir. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam latihan praorder</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; kerangka kerja terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pohon $6$–$8$ simpul; langkah pemotongan tertulis eksplisit; gambar/tabel anak hasil; uji balik seluruh barisan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa akar dan anak dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa akar; anak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan praorder, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Format langkah: `Akar | In_kiri / In_kanan | Pre_kiri / Pre_kanan`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa akar dan anak bertumpu pada pakem cabang ini: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa akar dan anak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu tutup setiap latihan rekonstruksi dengan membaca ulang `Pre`/`In`/`Post` dari pohon hasil Anda dan mencocokkannya satu per satu dengan soal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan praorder diambil kasus yang memuat memeriksa akar, lalu memeriksa akar dan anak dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa akar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa akar dan anak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Rekonstruksi pohon dari `Pre = [M, N, P, Q, R, S]` dan `In = [P, N, Q, M, R, S]`, lalu verifikasi hasilnya dengan pascaorder `[P, Q, N, S, R, M]`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan praorder. Ruang subbab sebelumnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Seluruh label berupa huruf berbeda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri urutan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan praorder untuk dipakai pada bab berikutnya, "Latihan pohon perentang". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan latihan praorder dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan penerapan pada pohon ekspresi di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan tabel anak tanpa melakukan uji balik ke barisan soal asal.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan pohon perentang</h2></summary>
+<summary><h2>Bab 14: Penelusuran pada Pohon Ekspresi dan Notasi Aritmetika</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui soal kecil; Soal sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan pohon perentang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengaitkan ketiga penelusuran pohon secara langsung dengan tiga notasi ekspresi aritmetika klasik: praorder → prefiks (Polandia), in-order → infiks (berkurung penuh), dan pascaorder → posfiks (Polandia terbalik / RPN) (Rosen, 2019; Knuth, 1997).</p>
 
   <details>
-  <summary><h3>A. Soal kecil</h3></summary>
+  <summary><h3>A. Membangun Pohon Ekspresi dari Rumus Aritmetika</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kecil secara tepat dalam rangkaian latihan pohon perentang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengajarkan cara mengubah ekspresi biner berkurung menjadi pohon berakar dengan operator pada simpul dalam dan operan (angka/variabel) pada daun. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal kecil dalam latihan pohon perentang</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; dimensi hitung terkait: relasi rekurens karakteristik: akar kembar memberi suku n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Simpul dalam = operator (`+`, `-`, `*`, `/`, `^`); daun = operan; prioritas operator menentukan siapa yang lebih dekat ke daun.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal kecil sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (soal kecil) diurai lebih dulu, sebab kekeliruan pada latihan pohon perentang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Operator dievaluasi paling akhir menjadi akar utama; operator berprioritas tinggi turun lebih dalam ke bawah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal kecil diringkas oleh pakem cabang berikut: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Temukan operator terakhir yang dievaluasi (paling luar dan prioritas terendah) sebagai akar, letakkan ekspresi kirinya sebagai subpohon kiri, ekspresi kanannya sebagai subpohon kanan, dan ulangi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal kecil dari awal sampai akhir: rumusan soal, penerapan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi pada soal kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ekspresi `(3 + 4) * (5 - 2)` memiliki akar `*`, anak kiri `+(3, 4)`, dan anak kanan `-(5, 2)`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan pohon perentang. Ruang subbab berikutnya ("Soal sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada operator biner standar tanpa fungsi majemuk atau operator uner rumit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kecil meletakkan bekal bagi seluruh rangkaian latihan pohon perentang. Ke depan, hasilnya diteruskan ke "Soal sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal kecil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal sedang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sedang secara tepat dalam rangkaian latihan pohon perentang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal sedang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal sedang dalam latihan pohon perentang</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal sedang sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (soal sedang) diurai lebih dulu, sebab kekeliruan pada latihan pohon perentang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal sedang diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal sedang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal sedang dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada soal sedang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal sedang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal sedang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan pohon perentang. Ruang subbab sebelumnya ("Soal kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kecil" sebagai bekal masuk; tanpa bekal itu, soal sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal sedang sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar penerjemahan tiga notasi di Bab 14B–14D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal sedang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan pohon perentang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Meletakkan tanda `+` sebagai akar untuk `(3 + 4) * (5 - 2)` padahal tanda kurung memaksa `*` dievaluasi terakhir.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>B. Praorder -> Notasi Prefiks (Polandia)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan pohon perentang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahwa membaca pohon ekspresi dalam praorder menghasilkan notasi prefiks yang bebas tanda kurung dan tidak ambigu. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan pohon perentang</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; dimensi hitung terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Operator mendahului kedua operannya; cara mengevaluasi prefiks dari kanan ke kiri memakai tumpukan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan pohon perentang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk `(3 + 4) * (5 - 2)`: prefiks adalah `* + 3 4 - 5 2`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jalankan praorder pada pohon ekspresi tanpa menulis tanda kurung apa pun; untuk evaluasi manual, pindai dari kanan ke kiri sambil menyimpan angka ke tumpukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Evaluasi `* + 3 4 - 5 2` dari kanan: push `2`, push `5`, `-` → `5 - 2 = 3`; push `4`, push `3`, `+` → `3 + 4 = 7`; `*` → `7 * 3 = 21`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan pohon perentang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ingat urutan pengurangan/pembagian saat memindai dari kanan: elemen *pertama* yang di-pop menjadi operan kiri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Memperlihatkan kegunaan nyata praorder pada perancangan bahasa seperti Lisp.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membalik urutan operan pada pengurangan (`2 - 5 = -3`) saat mengevaluasi prefiks dari kanan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>C. Pascaorder -> Notasi Posfiks (RPN)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan pohon perentang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahwa membaca pohon ekspresi dalam pascaorder menghasilkan notasi posfiks (*Reverse Polish Notation*) yang menjadi dasar kalkulator HP dan mesin tumpukan. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan pohon perentang</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; kerangka kerja terkait: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Operator mengikuti kedua operannya; evaluasi kiri ke kanan memakai tumpukan; ketiadaan kebutuhan tanda kurung.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan pohon perentang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk `(3 + 4) * (5 - 2)`: posfiks adalah `3 4 + 5 2 - *`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pindai ekspresi posfiks dari kiri ke kanan: jika angka, dorong ke tumpukan; jika operator, ambil dua angka teratas (`kanan = pop()`, `kiri = pop()`), hitung `kiri op kanan`, lalu dorong kembali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Evaluasi `3 4 + 5 2 - *`: `3,4,+ → 7`; `5,2,- → 3`; `7,3,* → 21`. Latihan: evaluasi `8 2 3 * + 4 -`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pohon perentang. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi semua operator bersifat biner sehingga aritas selalu $2$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Merupakan aplikasi paling klasik dari penelusuran pascaorder Bab 12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis `kiri = pop()` lebih dulu lalu `kanan = pop()`, yang membalik hasil pada operator tak komutatif `-` dan `/`.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa akar dan anak</h3></summary>
+  <summary><h3>D. In-order -> Notasi Infiks dan Perlunya Tanda Kurung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian latihan pohon perentang. Pada akhir subbab, pembaca sanggup membedakan memeriksa akar dari anak dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan pohon perentang.</p>
+  <p>Menjelaskan mengapa in-order polos tanpa tanda kurung dapat menjadi ambigu serta aturan mencetak tanda kurung penuh (*fully parenthesized infix*). Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam latihan pohon perentang</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>In-order polos dari `(3 + 4) * (5 - 2)` tampak seperti `3 + 4 * 5 - 2` (nilai $21$ vs $3 + 20 - 2 = 21$ kebetulan sama, tetapi `(3 + 4) * 5` vs `3 + 4 * 5` berbeda: $35$ vs $23$!).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa akar dan anak sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa akar; anak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan pohon perentang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Aturan cetak: sebelum `In(T_kiri)` cetak `(`, dan sesudah `In(T_kanan)` cetak `)` untuk setiap simpul operator dalam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa akar dan anak diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa akar dan anak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sisipkan tanda kurung buka saat turun ke subpohon kiri simpul operator dan tanda kurung tutup tepat setelah kembali dari subpohon kanannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa akar dari awal sampai akhir: rumusan soal, penerapan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 pada memeriksa akar dan anak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa akar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa akar dan anak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan aturan berkurung penuh, pohon ekspresi dari `(3 + 4) * (5 - 2)` menghasilkan `((3 + 4) * (5 - 2))` yang mempertahankan struktur asli.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan pohon perentang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas penyederhanaan tanda kurung minimal berbasis tabel prioritas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan pohon perentang untuk dipakai pada bab berikutnya, "Soal cerita jaringan pipa". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa akar dan anak sebagai bahan mentahnya.</p>
+  <p>Menutup keterkaitan tiga traversal terhadap notasi ekspresi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan tanda kurung saat membaca kembali in-order sehingga mengubah makna perhitungan operator.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Konversi Tiga Notasi dan Evaluasi Tumpukan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Latihan mengubah ekspresi infiks ke pohon, menuliskan prefiks/posfiks, lalu mengevaluasi keduanya menggunakan tabel tumpukan. Rujukan: Knuth (1997).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tiga ekspresi aritmetika dengan kombinasi `+`, `-`, `*`, `/`; verifikasi nilai ketiga bentuk selalu identik.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel evaluasi: `Token | Aksi | Isi Tumpukan`.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu cocokkan hasil evaluasi prefiks dan posfiks terhadap nilai asli ekspresi infiks untuk menangkap kesalahan urutan operan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Konversikan `((9 - 3) / 2) + (4 * 5)` ke pohon ekspresi, prefiks `+ / - 9 3 2 * 4 5`, posfiks `9 3 - 2 / 4 5 * +`, dan pastikan ketiganya bernilai $23$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Operan dibatasi bilangan bulat sederhana.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan latihan penelusuran berbasis tumpukan eksplisit di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tidak menjaga urutan operan `kiri / kanan` saat mengevaluasi pembagian.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal cerita jaringan pipa</h2></summary>
+<summary><h2>Bab 15: Penelusuran Iteratif Berbasis Tumpukan dan Tabel Jejak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui membaca data pipa; Menyusun perentang; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jaringan pipa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengubah rekursi penelusuran pohon menjadi algoritme iteratif eksplisit memakai struktur data tumpukan (stack) serta mengajarkan format tabel jejak agar pembaca dapat menelusuri pohon besar secara akurat tanpa salah lompat (Knuth, 1997; Cormen et al., 2022).</p>
 
   <details>
-  <summary><h3>A. Membaca data pipa</h3></summary>
+  <summary><h3>A. Mengapa Perlu Versi Iteratif (Tumpukan Eksplisit)?</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data pipa secara tepat dalam rangkaian soal cerita jaringan pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data pipa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan hubungan satu-ke-satu antara tumpukan panggilan sistem pada rekursi dan struktur data tumpukan manual saat mencegah *stack overflow*. Rujukan: Cormen et al. (2022).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data pipa dalam soal cerita jaringan pipa</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Keterbatasan kedalaman rekursi sistem pada pohon miring dalam; prinsip LIFO (*Last-In, First-Out*); simulasi status kunjungan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data pipa, dibaca persis dalam pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (membaca data pipa) diurai lebih dulu, sebab kekeliruan pada soal cerita jaringan pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Memori tetap $O(h)$ namun dialokasikan di memori heap (bukan call stack sistem terbatas).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data pipa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data pipa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Setiap kali algoritme rekursif memanggil dirinya sendiri untuk anak kanan atau kiri, kita cukup mendorong pointer simpul tersebut ke tumpukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jaringan pipa yang memuat membaca data pipa: diketahui dan ditanyakan ditulis lebih dulu, pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan diterapkan pada membaca data pipa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data pipa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data pipa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada pohon lintasan $100.000$ simpul, rekursi bawaan banyak bahasa gagal (*RecursionError*), sedangkan loop iteratif bertumpukan selesai mulus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jaringan pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun perentang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada konsep algoritme independen bahasa pemrograman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data pipa meletakkan bekal bagi seluruh rangkaian soal cerita jaringan pipa. Ke depan, hasilnya diteruskan ke "Menyusun perentang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun perentang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun perentang secara tepat dalam rangkaian soal cerita jaringan pipa. Pada akhir subbab, pembaca sanggup membedakan menyusun perentang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jaringan pipa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun perentang dalam soal cerita jaringan pipa</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun perentang dipahami mengikuti pakem cabang Matematika Diskrit — Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Istilah penyusunnya — menyusun perentang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jaringan pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun perentang bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun perentang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jaringan pipa diambil kasus yang memuat menyusun perentang, lalu menyusun perentang dikerjakan mengikuti pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun perentang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun perentang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jaringan pipa. Ruang subbab sebelumnya ("Membaca data pipa") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data pipa" sebagai bekal masuk; tanpa bekal itu, menyusun perentang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan soal cerita jaringan pipa dengan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan implementasi iteratif Bab 15B–15D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun perentang, kekeliruan khas pembaca adalah tertukar antara menyusun perentang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan antrean FIFO (queue) alih-alih tumpukan LIFO (stack) yang justru mengubah traversal menjadi penelusuran per aras (BFS).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa</h3></summary>
+  <summary><h3>B. Praorder Iteratif (Dorong Kanan Lebih Dulu)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita jaringan pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merumuskan prosedur praorder iteratif ringkas satu tumpukan dengan trik mendorong anak kanan lebih dulu agar anak kiri keluar pertama. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita jaringan pipa</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Inisialisasi `stack = [root]`; pop simpul $u$; cetak $u$; dorong `kanan(u)` lalu `kiri(u)` jika tidak kosong.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Matematika Diskrit — formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada soal cerita jaringan pipa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Urutan LIFO menjamin anak kiri berada di puncak tumpukan dan langsung diproses berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selama tumpukan tidak kosong: ambil puncak $u$, catat $u$ ke keluaran, dorong `kanan(u)` (jika ada), lalu dorong `kiri(u)` (jika ada).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jaringan pipa diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada `A(B(D,E), C(-,F))`: pop `A` (push `C, B`) → pop `B` (push `E, D`) → pop `D` → pop `E` → pop `C` (push `F`) → pop `F`. Hasil: `A, B, D, E, C, F`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jaringan pipa. Ruang subbab sebelumnya ("Menyusun perentang") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika `root` kosong, kembalikan daftar kosong tanpa memproses.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun perentang" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan soal cerita jaringan pipa dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memvalidasi hasil praorder Bab 10 melalui tabel jejak deterministik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa, kekeliruan khas pembaca adalah tertukar antara memeriksa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mendorong anak kiri terlebih dahulu lalu anak kanan, yang justru menghasilkan urutan `Akar-Kanan-Kiri`.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. In-order Iteratif dengan Penunjuk Berjalan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita jaringan pipa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menuliskan algoritme in-order iteratif memakai satu tumpukan dan satu penunjuk `curr` yang selalu menyelam ke cabang paling kiri terlebih dahulu. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita jaringan pipa</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Loop dalam menyelam kiri sambil mendorong ke tumpukan; pop dan cetak; geser `curr` ke anak kanan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita jaringan pipa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kondisi lanjut: `while curr is not None or stack:`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selama `curr` tidak kosong, dorong `curr` ke tumpukan dan set `curr = kiri(curr)`. Jika `curr` kosong, pop puncak $u$, cetak $u$, lalu set `curr = kanan(u)`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jaringan pipa yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem relasi rekurens karakteristik: akar kembar memberi suku n diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada `A(B(D,E), C(-,F))`: selam `A,B,D` → pop `D` → pop `B` (ke `E`) → push/pop `E` → pop `A` (ke `C`) → push/pop `C` (ke `F`) → push/pop `F`. Hasil: `D, B, E, A, C, F`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jaringan pipa. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jauh lebih tahan salah daripada menandai simpul secara manual di gambar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita jaringan pipa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam soal cerita jaringan pipa</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jaringan pipa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jaringan pipa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jaringan pipa untuk dipakai pada bab berikutnya, "Membandingkan banyak perentang". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menjelaskan secara operasional bagaimana mesin mengeksekusi penelusuran kiri-akar-kanan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita jaringan pipa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghentikan loop saat tumpukan kosong padahal `curr` masih menunjuk ke subpohon kanan akar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pascaorder Iteratif dengan Dua Tumpukan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyajikan trik paling bersih untuk pascaorder iteratif: jalankan modifikasi praorder (`Akar-Kanan-Kiri`) ke tumpukan kedua `S2`, lalu keluarkan seluruh isi `S2`. Rujukan: Cormen et al. (2022).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pengamatan bahwa kebalikan dari `Akar-Kanan-Kiri` persis sama dengan `Kiri-Kanan-Akar`; perbandingan dengan metode satu tumpukan + penanda `last_visited`.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>`Post(T) = reverse([Akar, Kanan, Kiri])`.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan `S1` (dorong `kiri` dulu lalu `kanan`): tiap kali pop $u$ dari `S1`, dorong $u$ ke `S2`. Setelah `S1` kosong, pop semua elemen dari `S2` sebagai urutan pascaorder akhir.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada `A(B(D,E), C(-,F))`: `S2` terisi `[A, C, F, B, E, D]`; membalik `S2` memberi `[D, E, B, F, C, A]` (tepat sama dengan Bab 12A).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Metode dua tumpukan memerlukan ruang $O(n)$ (bukan $O(h)$), tetapi sangat minim risiko salah logika saat penelusuran manual.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi ketiga traversal iteratif dengan cara yang mudah dihafal dan diaudit.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membalik urutan keluaran `S2` sehingga yang tertulis adalah `Akar-Kanan-Kiri`.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Format Tabel Jejak dan Latihan Audit</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memberi format baku tabel penelusuran tumpukan (`Langkah | Pop | Keluaran | Isi Tumpukan`) untuk mengaudit hasil eksekusi manual maupun kode program. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pencatatan puncak tumpukan konsisten (kiri=bawah, kanan=puncak); pemeriksaan panjang akhir keluaran $=n$; satu soal pelacakan tiap jenis traversal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan konsistensi: setiap simpul di pohon harus masuk ke tumpukan tepat sekali dan keluar tepat sekali.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis kondisi awal tumpukan di baris $0$, perbarui kolom keluaran dan tumpukan di setiap iterasi, dan hitung banyak baris pop wajib sama dengan $n$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Latihan: buat tabel jejak in-order iteratif pada pohon `M(K(J,L), N(-,P))` dan verifikasi hasilnya terurut `[J, K, L, M, N, P]`.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada audit penelusuran pohon tanpa memasuki kode spesifik bahasa.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok teori penelusuran sebelum memasuki bab kesalahan umum di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus elemen dari bagian *bawah* tumpukan saat tidak sengaja menggambar tumpukan sebagai antrean.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Membandingkan banyak perentang</h2></summary>
+<summary><h2>Bab 16: Kesalahan Umum dalam Pohon Perentang dan Penelusuran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui contoh pembanding; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan banyak perentang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghimpun seluruh kekeliruan yang paling sering muncul baik pada pohon perentang (pencacahan, kontraksi, siklus dasar) maupun pada penelusuran pohon (arah anak, rekonstruksi, tumpukan) dalam format pasangan salah versus perbaikan.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Salah Mengenali Pohon Perentang dan Hutan Perentang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian membandingkan banyak perentang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengaudit klaim keliru seperti menganggap subgraf $n-1$ sisi otomatis pohon perentang tanpa mengecek siklus atau keterhubungan. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam membandingkan banyak perentang</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Sisi terhubung vs terputus; menyertakan siklus kecil + simpul terisolasi; lupa mengurangkan jumlah komponen $c$ pada graf tak terhubung.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Matematika Diskrit — inklusi-eksklusi mengoreksi hitungan ganda himpunan. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan banyak perentang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Syarat wajib terverifikasi dua buah dari tiga (rentang + terhubung + $|E|=n-1$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: relasi rekurens karakteristik: akar kembar memberi suku n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu uji satu contoh penyangkal sederhana ($C_3\sqcup K_1$ yang memiliki $4$ simpul dan $3$ sisi namun bukan pohon perentang!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan banyak perentang diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pengerjaan salah: 'Subgraf $G$ ini memiliki $n-1=3$ sisi, jadi pasti pohon perentang.' Perbaikan: periksa apakah ada siklus ($C_3$) yang mengisolasi simpul ke-4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan banyak perentang. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada audit definisi dasar dari Bab 1 dan Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian membandingkan banyak perentang. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan banyak perentang dengan pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mencegah kesalahan paling awal saat siswa menghadapi soal verifikasi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima subgraf pohon yang hanya menyentuh sebagian simpul sebagai pohon perentang.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghapus Sisi Ganda Saat Kontraksi Hapus-Kontraksi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membandingkan banyak perentang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyoroti kesalahan klasik yang membuat nilai $\tau(G)$ selalu terlalu kecil saat menghitung dengan rekurensi $\tau(G-e)+\tau(G/e)$. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam membandingkan banyak perentang</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Perbedaan kontrak pencacahan pohon perentang (simpan sisi paralel) vs kontrak pewarnaan graf Buku 23 (buang sisi paralel).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan banyak perentang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Di $G/e$: gelung dibuang, sisi paralel **tetap dihitung sesuai multiplisitas**.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Saat mengontraksikan sisi $e$, beri label indeks unik pada setiap sisi asli sehingga dua sisi yang menjadi sejajar tetap terbaca sebagai dua pilihan berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kaidah pencacahan penjumlahan dan perkalian bertingkat pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada $C_3$, mengontraksikan satu sisi menghasilkan $2$ simpul dengan $2$ sisi paralel ($\tau=2$), bukan $K_2$ sederhana ($\tau=1$). Jika disederhanakan, didapat $1+1=2\neq 3$ (salah).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan banyak perentang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menyangkut kontraksi pada pencacahan pohon perentang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menegaskan peringatan utama dari Bab 7B dan Bab 7E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan kebiasaan penyederhanaan graf sederhana secara otomatis di tengah rekursi $\tau(G/e)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Kekeliruan Enkoding dan Dekoding Kode Prüfer</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membandingkan banyak perentang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengaudit tiga salah langkah tersering pada kode Prüfer: salah mencatat daun (bukan tetangga), salah memilih daun label *terbesar*, dan lupa menyambungkan dua simpul terakhir. Rujukan: Prüfer (1918).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membandingkan banyak perentang</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Uji cek cepat panjang kode ($n-2$), jumlah frekuensi ($\sum(d_i-1)=n-2$), dan jumlah sisi hasil ($n-1$).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Diskrit: inklusi-eksklusi mengoreksi hitungan ganda himpunan. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan banyak perentang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Panjang kode tepat $n-2$; selalu pilih daun berlabel **terkecil**.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Setelah selesai mendekoding, selalu hitung ulang derajat setiap simpul pada pohon hasil dan bandingkan dengan frekuensi kemunculan $+1$ di kode awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan banyak perentang yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bila kode $[4,4,4,5]$ salah didekoding dengan melupakan sisi penutup $(5,6)$, hasilnya hanya $4$ sisi (hutan dua komponen), bukan pohon $6$ simpul.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan banyak perentang. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dibatasi pada pohon berlabel $\{1,\dots,n\}$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem kaidah pencacahan penjumlahan dan perkalian bertingkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkuat akurasi Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus daun berderajat $1$ saat masih ada daun berlabel lebih kecil yang belum diproses.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Salah Posisi Anak dan Rekonstruksi Tanpa In-order</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian membandingkan banyak perentang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengumpulkan kekeliruan visual dan logika pada traversal: mengabaikan anak tunggal kiri/kanan, memotong `Pre_kiri` secara keliru, serta mengklaim `Pre+Post` selalu unik. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam membandingkan banyak perentang</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Posisi kosong `-` pada tabel anak; pemotongan panjang $s=|\text{In}_{\text{kiri}}|$; contoh penyangkal `Pre=[A,B], Post=[B,A]`.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada membandingkan banyak perentang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setiap kali muncul simpul beranak satu, wajib tentukan kiri atau kanan secara tegas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Audit hasil rekonstruksi dengan selalu menjalankan ulang `Pre`, `In`, dan `Post` pada gambar pohon hasil untuk mencocokkan dengan soal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan banyak perentang diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kaidah pencacahan penjumlahan dan perkalian bertingkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Klaim keliru: 'Dari `Pre=[A,B]` dan `Post=[B,A]`, pohonnya pasti `A(B,-)`.' Perbaikan: `A(-,B)` juga menghasilkan kedua barisan yang identik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan banyak perentang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada ketepatan pohon biner terurut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan banyak perentang dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menegaskan peringatan utama Bab 11–13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menilai posisi simpul pada gambar miring secara kira-kira tanpa memeriksa tabel anak.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri urutan</h3></summary>
+  <summary><h3>E. Latihan Audit Gabungan Dua Lembar Solusi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri urutan secara tepat dalam rangkaian membandingkan banyak perentang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menelusuri urutan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyediakan dua lembar pengerjaan simulasi yang masing-masing memuat tiga kesalahan halus (satu di Kirchhoff/hapus-kontraksi, satu di Prüfer, satu di traversal). Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menelusuri urutan dalam membandingkan banyak perentang</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Identifikasi baris pertama yang menyimpang; klasifikasi jenis kesalahan; penulisan langkah koreksi dan verifikasi ulang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menelusuri urutan sebagaimana dirumuskan pakem cabang Matematika Diskrit: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Istilah penyusunnya — latihan menelusuri urutan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan banyak perentang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Format audit: `Lokasi | Kesalahan | Dampak | Koreksi terverifikasi`.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menelusuri urutan diringkas oleh pakem cabang berikut: relasi rekurens karakteristik: akar kembar memberi suku n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menelusuri urutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kerjakan pemeriksaan satu per satu: cek ukuran matriks/baris terhapus, cek sisi ganda di $G/e$, cek derajat kode Prüfer, dan uji balik traversal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menelusuri urutan dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada latihan menelusuri urutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menelusuri urutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menelusuri urutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada lembar simulasi Kirchhoff $4\times 4$, temukan satu baris matriks $L(G)$ yang jumlah entri barisnya tidak bernilai $0$ karena lupa satu tanda minus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan banyak perentang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mandiri dan langsung siap dipakai sebagai bahan evaluasi akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menelusuri urutan sebagai bahan mentahnya.</p>
+  <p>Menyiapkan pembaca menghadapi latihan komprehensif di Bab 17.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa akar dan anak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian membandingkan banyak perentang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa akar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam membandingkan banyak perentang</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi; kerangka kerja terkait: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa akar dan anak dipahami mengikuti pakem cabang Matematika Diskrit — relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (memeriksa akar; anak) diurai lebih dulu, sebab kekeliruan pada membandingkan banyak perentang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa akar dan anak bertumpu pada pakem cabang ini: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa akar dan anak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan banyak perentang diambil kasus yang memuat memeriksa akar, lalu memeriksa akar dan anak dikerjakan mengikuti pakem jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa akar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa akar dan anak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membandingkan banyak perentang. Ruang subbab sebelumnya ("Latihan menelusuri urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri urutan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan banyak perentang untuk dipakai pada bab berikutnya, "Gabungan perentang dan penelusuran". Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan membandingkan banyak perentang dengan pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengganti angka jawaban akhir tanpa memperbaiki sumber kesalahan di langkah tengah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan perentang dan penelusuran</h2></summary>
+<summary><h2>Bab 17: Latihan Terstruktur Pohon Perentang, Prüfer, dan Penelusuran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui membaca graf; Menyusun; Menelusuri; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan perentang dan penelusuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan bank soal terpadu yang dirancang berjenjang—mulai dari pemutusan siklus dasar hingga rekonstruksi pohon dan evaluasi ekspresi—lengkap dengan strategi pemeriksaan mandiri pada tiap kelompok soal.</p>
 
   <details>
-  <summary><h3>A. Membaca graf</h3></summary>
+  <summary><h3>A. Latihan Konstruksi dan Siklus Dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca graf secara tepat dalam rangkaian gabungan perentang dan penelusuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca graf — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Seri soal membentuk beberapa pohon perentang berbeda dari satu graf, menentukan siklus dasar $C(T,e)$, serta memeriksa pertukaran sisi $T+e-f$. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca graf dalam gabungan perentang dan penelusuran</li>
-    <li>Kerangka: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Graf roda $W_4$; graf prisma $C_3\square K_2$; verifikasi jumlah tali $=m-n+1$ dan cabang $=n-1$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca graf sebagaimana dirumuskan pakem cabang Matematika Diskrit: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Unsur istilah yang menyusunnya (membaca graf) diurai lebih dulu, sebab kekeliruan pada gabungan perentang dan penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setiap pohon wajib diuji $|V|=n$, $|E|=n-1$, dan terhubung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca graf diringkas oleh pakem cabang berikut: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca graf pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pilih dua pohon perentang berbeda $T_1, T_2$ lalu temukan barisan pertukaran sisi tunggal yang membawa $T_1$ ke $T_2$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca graf dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada membaca graf, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca graf yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca graf dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada $W_4$ ($5$ simpul, $8$ sisi), setiap pohon perentang mempunyai $4$ cabang dan $4$ tali (jadi selalu ada tepat $4$ siklus dasar).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan perentang dan penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Seluruh soal tanpa bobot sisi (bobot minimum menjadi milik Buku 26).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca graf meletakkan bekal bagi seluruh rangkaian gabungan perentang dan penelusuran. Ke depan, hasilnya diteruskan ke "Menyusun", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca graf sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun secara tepat dalam rangkaian gabungan perentang dan penelusuran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun dalam gabungan perentang dan penelusuran</li>
-    <li>Kerangka: kaidah pencacahan penjumlahan dan perkalian bertingkat; kerangka kerja terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun, dibaca persis dalam pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Unsur istilah yang menyusunnya (menyusun) diurai lebih dulu, sebab kekeliruan pada gabungan perentang dan penelusuran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan perentang dan penelusuran yang memuat menyusun: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan diterapkan pada menyusun baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan perentang dan penelusuran. Ruang subbab sebelumnya ("Membaca graf") dan subbab berikutnya ("Menelusuri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca graf" sebagai bekal masuk; tanpa bekal itu, menyusun kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menelusuri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menguatkan penguasaan Bab 1–5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (permutasi siklis (n-1)! dan unsur sama terbagi faktorial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung siklus dasar tanpa memastikan $e$ benar-benar berada di luar pohon $T$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menelusuri</h3></summary>
+  <summary><h3>B. Latihan Hapus-Kontraksi dan Kirchhoff</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menelusuri secara tepat dalam rangkaian gabungan perentang dan penelusuran. Pada akhir subbab, pembaca sanggup membedakan menelusuri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan perentang dan penelusuran.</p>
+  <p>Seri soal menghitung $\tau(G)$ pada graf $4$–$6$ simpul menggunakan dua metode berbeda untuk uji silang. Rujukan: Klee & Stamps (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menelusuri dalam gabungan perentang dan penelusuran</li>
-    <li>Kerangka: inklusi-eksklusi mengoreksi hitungan ganda himpunan; dimensi hitung terkait: kaidah pencacahan penjumlahan dan perkalian bertingkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Uji silang `hapus-kontraksi == det(L_{n,n})`; graf kipas; dua siklus berbagi sisi; graf dengan satu sisi ganda.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menelusuri dipahami mengikuti pakem cabang Matematika Diskrit — permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Pembaca dikenalkan pada kosakata pokoknya — menelusuri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan perentang dan penelusuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Syarat tuntas: nilai dari kedua metode tepat sama dan tidak melebihi $\binom{m}{n-1}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menelusuri bertumpu pada pakem cabang ini: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menelusuri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selesaikan soal pertama dengan rumus blok/hapus-kontraksi, lalu tulis matriks $L(G)$ dan verifikasi ulang dengan determinan tereduksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan perentang dan penelusuran diambil kasus yang memuat menelusuri, lalu menelusuri dikerjakan mengikuti pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menelusuri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menelusuri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hitung $\tau(K_4-e)=8$, $\tau(\text{rumah})=11$, dan $\tau(\text{jaringan pipa 6 simpul})=15$ menggunakan kedua metode secara berdampingan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan perentang dan penelusuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Graf dibatasi berorde $\le 6$ agar determinan masih nyaman dihitung tangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun" sebagai bekal masuk; tanpa bekal itu, menelusuri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan perentang dan penelusuran dengan pakem Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguatkan penguasaan Bab 7–8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan syarat mempertahankan sisi paralel saat membandingkan dengan determinan Kirchhoff.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Latihan Kode Prüfer dan Deret Derajat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gabungan perentang dan penelusuran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Seri soal enkoding, dekoding, dan penghitungan pohon berlabel dengan syarat derajat khusus memakai rumus multinomial. Rujukan: Prüfer (1918).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gabungan perentang dan penelusuran</li>
-    <li>Kerangka: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; kerangka kerja terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Konversi bolak-balik $n=5,6,7$; syarat $\sum d_i = 2n-2$; verifikasi jumlah pohon bintang vs lintasan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan perentang dan penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rumus kontrol: $\sum_{d} \frac{(n-2)!}{\prod(d_i-1)!} = n^{n-2}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Dijkstra bobot taknegatif, Kruskal lawan Prim, dan Hall untuk penjodohan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk menghitung seluruh pohon berlabel $n=5$ menurut bentuknya, kelompokkan berdasarkan partisi derajat: $(4,1,1,1,1)$, $(3,2,1,1,1)$, dan $(2,2,2,1,1)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan perentang dan penelusuran diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada $n=5$: bintang $(4,1,1,1,1)$ ada $5$ buah; tipe $(3,2,1,1,1)$ ada $60$ buah; lintasan $(2,2,2,1,1)$ ada $60$ buah; total $5+60+60=125=5^3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan perentang dan penelusuran. Ruang subbab sebelumnya ("Menelusuri") dan subbab berikutnya ("Memeriksa akar dan anak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pohon tak berlabel (isomorfik).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menelusuri" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar dan anak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan gabungan perentang dan penelusuran dengan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguatkan penguasaan Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah mengalikan permutasi label simpul saat menghitung banyak pohon untuk satu pola derajat.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa akar dan anak</h3></summary>
+  <summary><h3>D. Latihan Trio Penelusuran pada Pohon Biner Beragam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar dan anak secara tepat dalam rangkaian gabungan perentang dan penelusuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa akar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Seri soal melacak praorder, in-order, dan pascaorder pada pohon penuh, pohon miring, dan pohon tidak seimbang. Rujukan: Knuth (1997).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam gabungan perentang dan penelusuran</li>
-    <li>Pokok anak pada subbab ini</li>
-    <li>Kerangka: permutasi siklis (n-1)! dan unsur sama terbagi faktorial; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pemeriksaan tiga invarian cepat: akar awal (pra), akar akhir (pasca), pemisah kiri-kanan (in).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa akar dan anak sebagaimana dirumuskan pakem cabang Matematika Diskrit: relasi rekurens karakteristik: akar kembar memberi suku n. Istilah penyusunnya — memeriksa akar; anak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan perentang dan penelusuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Keluaran berupa tiga baris urutan lengkap sepanjang $n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa akar dan anak diringkas oleh pakem cabang berikut: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa akar dan anak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan metode keliling tepi luar (*Euler tour visual*) untuk memperoleh ketiganya sekaligus, lalu cocokkan dengan definisi rekursif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa akar dari awal sampai akhir: rumusan soal, penerapan pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit pada memeriksa akar dan anak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa akar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa akar dan anak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bandingkan ketiga barisan pada pohon biner penuh $7$ simpul berlabel `1..7` yang tersusun terurut level demi level.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan perentang dan penelusuran. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Seluruh simpul diberi label berbeda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa akar dan anak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan perentang dan penelusuran untuk dipakai pada bab berikutnya, "Kajian kasus struktur menu aplikasi". Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem kaidah pencacahan penjumlahan dan perkalian bertingkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa akar dan anak sebagai bahan mentahnya.</p>
+  <p>Menguatkan penguasaan Bab 9–12.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan spasi atau salah menyalin urutan dua daun yang bersebelahan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Rekonstruksi dan Pohon Ekspresi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Seri soal membangun pohon unik dari pasangan `Pre+In` / `Post+In`, ditambah konversi dan evaluasi ekspresi prefiks serta posfiks. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rekonstruksi pohon $7$ simpul; deteksi satu pasangan palsu; konversi infiks berkurung ke prefiks/posfiks.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji balik wajib: hasil penelusuran pohon yang dibangun harus sama persis dengan masukan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan langkah rekonstruksi (indeks pemotongan) dari langkah evaluasi tumpukan agar mudah diaudit.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari `Post = [4, 2, +, 3, 5, -, *]` (contoh ekspresi), rekonstruksi pohonnya dan evaluasi menjadi $6\cdot(-2)=-12$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada operator biner standar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan penguasaan Bab 13–14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memperhitungkan bilangan negatif saat mengevaluasi selisih `3 - 5`.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan Iteratif Tumpukan dan Uji Waktu Mental</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Seri soal mengisi tabel jejak kosong untuk praorder, in-order, dan pascaorder dua tumpukan tanpa melihat kode rekursif. Rujukan: Cormen et al. (2022).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pelacakan isi tumpukan tiap langkah; perbandingan kedalaman maksimum tumpukan pada pohon seimbang vs pohon miring.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metrik: kedalaman maksimum `max_stack_size` yang harus selalu $\le h+1$ (atau $\le n$ untuk dua tumpukan).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat ukuran tumpukan di akhir tiap langkah untuk memastikan pohon seimbang memakai ruang jauh lebih hemat daripada pohon miring.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan `max_stack_size` in-order iteratif pada lintasan $7$ simpul miring kiri ($7$) terhadap pohon biner penuh $7$ simpul ($3$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Latihan tanpa keharusan menulis kode dalam bahasa tertentu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan penguasaan Bab 15 sebelum memasuki dua bab aplikasi (Bab 18 dan 19).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin isi tumpukan secara terbalik sehingga lupa posisi puncak.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus struktur menu aplikasi</h2></summary>
+<summary><h2>Bab 18: Pemodelan Jaringan Pipa dan Perbandingan Jumlah Perentang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pohon Perentang dan Penelusuran Pohon" (Bidang Matematika, cabang Matematika Diskrit, kelompok 05. Pohon, Algoritma, dan Optimasi Graf). Isi bab bergerak melalui membaca menu bertingkat; Menyusun pohon; Menelusuri; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus struktur menu aplikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan konsep pohon perentang pada persoalan cerita jaringan pipa air (tanpa bobot biaya) untuk menilai keandalan koneksi, menghitung jumlah alternatif pohon perentang, serta membandingkan pengaruh penambahan satu pipa cadangan terhadap nilai $\tau(G)$.</p>
 
   <details>
-  <summary><h3>A. Membaca menu bertingkat</h3></summary>
+  <summary><h3>A. Memodelkan Jaringan Pipa sebagai Graf Terhubung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca menu bertingkat secara tepat dalam rangkaian kajian kasus struktur menu aplikasi. Pada akhir subbab, pembaca sanggup membedakan membaca menu bertingkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus struktur menu aplikasi.</p>
+  <p>Mengubah denah simpul distribusi air (reservoir, pompa, rumah warga) dan pipa penghubung menjadi graf sederhana tak berarah. Rujukan: Rosen (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca menu bertingkat dalam kajian kasus struktur menu aplikasi</li>
-    <li>Kerangka: stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit; dimensi hitung terkait: inklusi-eksklusi mengoreksi hitungan ganda himpunan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Simpul = titik persimpangan/reservoir; sisi = ruas pipa; pohon perentang = konfigurasi katup terbuka minimal yang tetap melayani seluruh titik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca menu bertingkat, dibaca persis dalam pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — membaca menu bertingkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus struktur menu aplikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jumlah pipa minimal terbuka adalah $n-1$; jumlah pipa cadangan tertutup adalah $m-n+1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca menu bertingkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca menu bertingkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gambar simpul untuk setiap titik distribusi, tarik sisi untuk setiap pipa aktif, abaikan panjang/diameter untuk analisis topologis dasar (bobot biaya dibahas di Buku 26).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus struktur menu aplikasi yang memuat membaca menu bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem stars and bars C(n+k-1,k) dan prinsip sarang merpati langit-langit diterapkan pada membaca menu bertingkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca menu bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca menu bertingkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jaringan pipa $6$ simpul ($0,1,2,3,4,5$) dengan $7$ pipa `{0-1, 1-2, 2-3, 3-0, 1-4, 4-5, 5-2}` memiliki $5$ pipa aktif dan $2$ pipa cadangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus struktur menu aplikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun pohon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tekanan hidrolik, debit, dan biaya pipa minimum berada di luar cakupan Buku 25 (rujuk Buku 26 untuk biaya minimum).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca menu bertingkat meletakkan bekal bagi seluruh rangkaian kajian kasus struktur menu aplikasi. Ke depan, hasilnya diteruskan ke "Menyusun pohon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Diskrit, pokok ini bertumpu pada pakem relasi rekurens karakteristik: akar kembar memberi suku n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memenuhi langsung skenario soal cerita jaringan pipa dari rancangan awal Buku 25.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca menu bertingkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyertakan katup penutup sehingga sebagian simpul kehilangan pasokan air dari reservoir.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyusun pohon</h3></summary>
+  <summary><h3>B. Menghitung Banyak Alternatif Konfigurasi Pohon Perentang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun pohon secara tepat dalam rangkaian kajian kasus struktur menu aplikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun pohon tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung $\tau(G)$ pada jaringan pipa $6$ simpul di atas dengan dua metode (dua siklus berbagi sisi dan Kirchhoff) untuk mengukur fleksibilitas jaringan. Rujukan: Klee & Stamps (2019).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun pohon dalam kajian kasus struktur menu aplikasi</li>
-    <li>Kerangka: relasi rekurens karakteristik: akar kembar memberi suku n; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Dua siklus $C_4$ berbagi sisi `1-2`; rumus Bab 7D ($4\cdot 4-1=15$); validasi dengan determinan matriks Laplacian $5\times 5$.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun pohon sebagaimana dirumuskan pakem cabang Matematika Diskrit: formula Euler V-E+F = 2, kromatik, pohon n-1 sisi. Pembaca dikenalkan pada kosakata pokoknya — menyusun pohon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus struktur menu aplikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$\tau(\text{pipa6})=15$ konfigurasi pohon perentang berbeda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun pohon diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun pohon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bila satu pipa di dalam siklus rusak, jaringan masih dapat dialihkan ke salah satu konfigurasi alternatif dari daftar $15$ pohon tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun pohon dari awal sampai akhir: rumusan soal, penerapan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak pada menyusun pohon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun pohon yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun pohon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sisi `1-2` muncul di sebagian besar konfigurasi? Uji langsung: membuang `1-2` menyisakan satu siklus luar $C_6$ yang memiliki $6$ pohon perentang (jadi $15-6=9$ konfigurasi memakai `1-2`).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus struktur menu aplikasi. Ruang subbab sebelumnya ("Membaca menu bertingkat") dan subbab berikutnya ("Menelusuri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menghitung bobot biaya pembukaan katup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca menu bertingkat" sebagai bekal masuk; tanpa bekal itu, menyusun pohon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menelusuri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun pohon sebagai bahan mentahnya.</p>
+  <p>Memperlihatkan arti praktis perbandingan nilai $\tau(G)$ untuk keandalan (reliabilitas) topologi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun pohon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus struktur menu aplikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem permutasi siklis (n-1)! dan unsur sama terbagi faktorial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira seluruh $7$ pipa memiliki tingkat kekritisan yang sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menelusuri</h3></summary>
+  <summary><h3>C. Analisis Sensitivitas: Menambah Satu Pipa Cadangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menelusuri secara tepat dalam rangkaian kajian kasus struktur menu aplikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menelusuri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan kenaikan jumlah pohon perentang $\tau(G+e)$ ketika satu pipa penghubung baru ditambahkan di lokasi berbeda. Rujukan: West (2001).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menelusuri dalam kajian kasus struktur menu aplikasi</li>
-    <li>Kerangka: Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100; dimensi hitung terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menambah sisi paralel vs menambah sisi lintas dua siklus; efek jauh lebih besar bila pipa menutup siklus panjang atau menghubungkan titik terjauh.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menelusuri sebagaimana dirumuskan pakem cabang Matematika Diskrit: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Pembaca dikenalkan pada kosakata pokoknya — menelusuri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus struktur menu aplikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tambahan nilai $\tau(G+e)-\tau(G)=\tau((G+e)/e)$ mengikuti rekurensi hapus-kontraksi Bab 7B.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menelusuri diringkas oleh pakem cabang berikut: permutasi siklis (n-1)! dan unsur sama terbagi faktorial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menelusuri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk mengevaluasi di mana pipa cadangan paling meningkatkan redundansi, hitung $\tau(G/e)$ untuk tiap kandidat posisi $e$ tanpa harus membangun ulang graf dari nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menelusuri dari awal sampai akhir: rumusan soal, penerapan pakem formula Euler V-E+F = 2, kromatik, pohon n-1 sisi pada menelusuri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menelusuri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menelusuri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada jaringan $C_4$ ($\tau=4$), menambah satu diagonal mengubahnya menjadi $K_4-e$ ($\tau=8$, naik $+4$ atau $+100\%$!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus struktur menu aplikasi. Ruang subbab sebelumnya ("Menyusun pohon") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menilai redundansi topologis ($\tau$), belum mempertimbangkan anggaran biaya pemasangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun pohon" sebagai bekal masuk; tanpa bekal itu, menelusuri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menelusuri sebagai bahan mentahnya.</p>
+  <p>Menunjukkan bagaimana teori hapus-kontraksi langsung menjawab pertanyaan rekayasa jaringan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan pipa baru pada area yang sudah padat dan mengira dampaknya sama dengan menghubungkan dua titik terjauh.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Membandingkan Dua Topologi Jaringan Berjumlah Sisi Sama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus struktur menu aplikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan nilai $\tau(G)$ pada dua graf terhubung berbeda yang memiliki jumlah simpul $n$ dan jumlah sisi $m$ persis sama. Rujukan: Bondy & Murty (2008).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus struktur menu aplikasi</li>
-    <li>Kerangka: jumlah derajat graf = 2|E| dan matriks ketetanggaan-insidensi; kerangka kerja terkait: permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Perbandingan dua siklus terpisah di satu simpul (kupu-kupu, $n=5, m=6, \tau=9$) vs dua siklus berbagi sisi (graf rumah, $n=5, m=6, \tau=11$).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Diskrit — kaidah pencacahan penjumlahan dan perkalian bertingkat. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus struktur menu aplikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan $n=5, m=6$ yang sama: $\tau(\text{rumah})=11$ lebih tinggi dari $\tau(\text{kupu-kupu})=9$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun tabel pembanding: nama topologi, ada/tidaknya simpul potong, panjang siklus, nilai $\tau(G)$, dan persentase dari batas $\binom{m}{n-1}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus struktur menu aplikasi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Menara Hanoi T(n) = 2^n - 1 dan saringan prima hingga 100 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Meskipun sama-sama memakai $6$ pipa untuk $5$ titik, struktur graf rumah memberi $2$ alternatif cadangan lebih banyak dibanding struktur kupu-kupu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus struktur menu aplikasi. Ruang subbab sebelumnya ("Menelusuri") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada topologi kecil agar perbandingan mudah divisualisasikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menelusuri" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Diskrit, subbab ini menempati simpul yang menghubungkan kajian kasus struktur menu aplikasi dengan pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memenuhi pokok perbandingan banyak perentang antar-topologi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap graf dengan jumlah simpul dan sisi sama pasti memiliki banyak pohon perentang sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Latihan Perbandingan Keandalan dan Pemulihan Jaringan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus struktur menu aplikasi. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus struktur menu aplikasi.</p>
+  <p>Latihan mengambil jaringan pipa sederhana, mendeteksi sisi paling kritis (paling banyak muncul di pohon perentang), dan mengusulkan satu sisi pemulihan berbasis himpunan potong dasar. Rujukan: Diestel (2017).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus struktur menu aplikasi</li>
-    <li>Kerangka: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil; dimensi hitung terkait: permutasi siklis (n-1)! dan unsur sama terbagi faktorial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Hitung proporsi kehadiran tiap pipa; identifikasi pipa jembatan bila ada; rekomendasi satu perbaikan topologi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Diskrit: kaidah pencacahan penjumlahan dan perkalian bertingkat. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus struktur menu aplikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Laporan singkat memuat $\tau(G)$, daftar sisi jembatan, dan rasio $\tau(G)/\binom{m}{n-1}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Lintasan Euler: semua genap atau tepat dua ganjil; Königsberg Mustahil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan himpunan potong dasar (Bab 5D) untuk memastikan pipa pengganti yang Anda usulkan benar-benar menyeberangi komponen yang terputus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi mengoreksi hitungan ganda himpunan pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada graf jaringan $6$ simpul dengan $7$ sisi, bila pipa `0-1` pecah, hanya ada satu jalur alternatif di siklus kiri (`0-3-2-1`), sehingga `0-3`, `3-2`, dan `1-2` dapat mempertahankan konektivitas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus struktur menu aplikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tetap berada di dalam ranah graf tak berbobot.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 05. Pohon, Algoritma, dan Optimasi Graf. Kedudukan subbab ini pada cabang Matematika Diskrit ditopang oleh pakem permutasi P(n,r) urutan berarti, kombinasi C(n,r) tidak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menutup bab pemodelan jaringan pipa sebelum kajian kasus penutup struktur menu aplikasi di Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengusulkan penambahan pipa di luar himpunan potong yang gagal menyambung kembali titik terputus.</p>
 
   </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Kajian Kasus Struktur Menu Aplikasi dan Sintesis Buku 25</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup menyatukan pohon perentang dan penelusuran pohon dalam satu kajian kasus nyata—perancangan, pencetakan, dan pengauditan struktur menu aplikasi bertingkat—sekaligus merangkum peta jalan menuju Buku 26 (MST) dan Buku 28 (BFS/DFS).</p>
+
+  <details>
+  <summary><h3>A. Memodelkan Struktur Menu Aplikasi sebagai Pohon Terurut</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah hierarki navigasi aplikasi (Menu Utama → Submenu → Halaman Akhir) menjadi pohon berakar terurut dengan urutan tampilan kiri-ke-kanan yang bermakna. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Akar = `Beranda/Root`; simpul dalam = kategori menu; daun = halaman aksi; urutan anak = urutan tampil di bilah navigasi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pohon terurut umum $T$ dengan daftar anak berurut `anak[u]`.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan setiap halaman memiliki tepat satu jalur induk (*breadcrumb*) agar tetap berbentuk pohon; bila satu halaman ditautkan dari dua menu berbeda, catat sebagai pintasan luar-pohon (tali).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh struktur: `Root -> (Profil -> (Data Diri, Keamanan), Produk -> (Buku, Modul), Bantuan -> (FAQ, Kontak))` ($10$ simpul, $9$ sisi hierarki utama).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tautan lintas kategori (misal tautan `FAQ` di halaman `Profil`) tidak dimasukkan ke dalam pohon menu utama agar bebas siklus.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan konsep pengakaran pohon (Bab 9) dan batas pohon vs graf umum.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengizinkan dua induk langsung bagi satu simpul menu sehingga merusak keunikan jalur *breadcrumb*.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mencetak Peta Situs (Sitemap) dengan Praorder</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan penelusuran praorder untuk menghasilkan peta situs berindentasi dan daftar navigasi yang intuitif bagi pengguna. Rujukan: Knuth (1997).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Mengapa praorder cocok (kategori induk wajib muncul sebelum submenu di bawahnya); keluaran indentasi berdasarkan kedalaman.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keluaran `Pre(Root)`: `Root, Profil, Data Diri, Keamanan, Produk, Buku, Modul, Bantuan, FAQ, Kontak`.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan praorder iteratif dengan tumpukan (Bab 15B) untuk mengekspor seluruh menu menjadi berkas teks atau daftar HTML `<ul><li>`.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Setiap kali kedalaman bertambah $1$, tambah satu tingkat indentasi; pengguna langsung membaca `Profil` diikuti anaknya `Data Diri` dan `Keamanan`.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menunjukkan implementasi praktis langsung dari Bab 10B.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi tolok ukur banding terhadap pascaorder di Bab 19C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencetak halaman `Data Diri` sebelum nama kategori `Profil` muncul (kesalahan akibat memakai pascaorder untuk tampilan menu).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menghitung Notifikasi/Status Menu dari Bawah ke Atas (Pascaorder)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan penelusuran pascaorder untuk mengagregasi jumlah notifikasi belum terbaca atau izin akses aktif dari halaman daun naik ke kategori induk. Rujukan: Cormen et al. (2022).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Setiap halaman daun mempunyai angka notifikasi awal; kategori induk menampilkan jumlah total seluruh submenu di bawahnya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>`badge(u) = sum(badge(v) for v in anak(u))` untuk setiap simpul dalam $u$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan pascaorder sehingga saat sistem tiba di `Profil`, nilai `Data Diri` dan `Keamanan` sudah terhitung lengkap.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika `Data Diri = 1`, `Keamanan = 2`, `Buku = 0`, `Modul = 3`, `FAQ = 0`, `Kontak = 1`, maka pascaorder mengisi `Profil = 3`, `Produk = 3`, `Bantuan = 1`, dan `Root = 7`.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Operasi bersifat murni bottom-up dalam satu lintasan $O(n)$.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan manfaat pascaorder Bab 12B dengan kajian kasus akhir.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menjumlahkan badge dengan praorder satu lintasan (nilai anak belum tersedia saat induk dikunjungi).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Gabungan Pohon Perentang Tautan Aplikasi dan Penelusuran</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggabungkan kedua separuh buku: dari graf navigasi penuh yang memuat tautan pintasan bersiklus, bangun satu pohon perentang navigasi lalu jalankan penelusuran praorder dan pascaorder di atasnya. Rujukan: Rosen (2019).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemisahan sisi cabang (hierarki utama) dan tali (tautan pintasan); pengakaran pohon perentang di `Root`; pencegahan putaran saat crawler internal bekerja.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dari graf navigasi $(V, E)$ dengan $|E|=m$, dipilih $n-1$ sisi cabang sebagai pohon menu dan $m-n+1$ tautan sisanya diperlakukan sebagai pintasan silang.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Tentukan pohon perentang menu agar setiap halaman terjangkau dari `Root` tanpa putaran. 2) Jalankan praorder untuk mencetak *sitemap*. 3) Jalankan pascaorder untuk menghitung total metrik per kategori.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menambahkan $2$ tautan pintasan (`Data Diri ↔ Bantuan` dan `Buku ↔ FAQ`) ke pohon menu $10$ simpul menghasilkan $11$ sisi; memutus kedua tali mengembalikan struktur menu pohon unik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pencarian tautan terpendek atau penelusuran seluruh graf bersiklus penuh dirujuk ke Buku 27 dan Buku 28.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi sintesis menyeluruh antara separuh pertama buku (Bab 1–8) dan separuh kedua buku (Bab 9–15).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan penelusuran pohon polos di atas graf yang memuat pintasan tanpa memisahkan sisi tali terlebih dahulu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peta Jalan Kelanjutan: Menuju Buku 26 dan Buku 28</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum capaian inti Buku 25 dan menunjukkan secara jernih langkah belajar berikutnya di rumpun 05. Pohon, Algoritma, dan Optimasi Graf. Rujukan: Diestel (2017).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Ringkasan benang merah (pohon perentang, siklus/potong dasar, Cayley/Prüfer, Kirchhoff, praorder/in-order/pascaorder, rekonstruksi, pohon ekspresi); jembatan ke Buku 26 (MST) dan Buku 28 (BFS/DFS graf umum).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemetaan jelas: tak berbobot (Buku 25) → bobot minimum Kruskal/Prim (Buku 26) → penelusuran graf umum BFS/DFS (Buku 28).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan daftar centang penutup untuk memastikan seluruh teknik inti Buku 25 sudah terkuasai sebelum menambahkan bobot biaya pada Buku 26.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ketika proyek jaringan pipa di Bab 18 diberi harga rupiah per kilometer pipa dan Anda diminta mencari konfigurasi termurah, buka langsung **Buku 26**.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menjaga konsistensi batas cakupan seluruh rumpun 05.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup keseluruhan Blueprint Buku 25 secara rapi dan terarah.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan aturan penelusuran pohon murni dengan penelusuran graf umum bersiklus tanpa array `visited`.</p>
+
+  </details>
+
+</details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Bondy, J. A., &amp; Murty, U. S. R. (2008). <em>Graph Theory</em> (GTM 244). Springer. ISBN 978-1-84628-969-9. DOI: 10.1007/978-1-84628-970-5.</li>
+  <li>Cormen, T. H., Leiserson, C. E., Rivest, R. L., &amp; Stein, C. (2022). <em>Introduction to Algorithms</em> (4th ed.). MIT Press.</li>
+  <li>Diestel, R. (2017). <em>Graph Theory</em> (5th ed.). Springer Berlin Heidelberg. ISBN 978-3-662-53621-6. DOI: 10.1007/978-3-662-53622-3.</li>
+  <li>Kirchhoff, G. (1847). Ueber die Auflösung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Ströme geführt wird. <em>Annalen der Physik und Chemie</em>, 72, 497–508.</li>
+  <li>Klee, S., &amp; Stamps, M. T. (2019). Linear algebraic techniques for spanning tree enumeration. <em>arXiv:1903.04973</em>.</li>
+  <li>Knuth, D. E. (1997). <em>The Art of Computer Programming, Volume 1: Fundamental Algorithms</em> (3rd ed.). Addison-Wesley (Bagian 2.3.1 Traversing Binary Trees &amp; 2.3.2).</li>
+  <li>Prüfer, H. (1918). Neuer Beweis eines Satzes über Permutationen. <em>Archiv der Mathematik und Physik</em>, 27, 742–744.</li>
+  <li>Rosen, K. H. (2019). <em>Discrete Mathematics and Its Applications</em> (8th ed.). McGraw-Hill Education (Bagian 11.3 Tree Traversal &amp; 11.4 Spanning Trees).</li>
+  <li>West, D. B. (2001). <em>Introduction to Graph Theory</em> (2nd ed.). Prentice Hall.</li>
+</ul>
