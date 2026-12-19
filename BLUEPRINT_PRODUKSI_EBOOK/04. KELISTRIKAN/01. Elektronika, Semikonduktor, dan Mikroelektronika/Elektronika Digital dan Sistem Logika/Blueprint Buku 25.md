@@ -367,7 +367,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung rasio konversi eksak antara kapasitas SI (GB/TB) dan pelaporan sistem operasi berbasis IEC (GiB/TiB).</p>
   <h4>Poin bahasan</h4>
-  <p>Rumus rasio $(1000/1024)^k$; mengapa media 1 TB terbaca sekitar 931 GiB pada perangkat lunak berbasis biner; perbandingan galat 2,4% (Ki vs k), 4,86% (Mi vs M), 7,37% (Gi vs G), dan 9,95% (Ti vs T).</p>
+  <p>Rumus rasio $(1000/1024)^k$; mengapa media 1 TB terbaca sekitar 931 GiB pada perangkat lunak berbasis biner; selisih relatif terhadap SI ($\delta_k$): 2,34% (Ki vs k), 4,63% (Mi vs M), 6,87% (Gi vs G), dan 9,05% (Ti vs T).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio konversi tingkat $k$: $R_k = (1000 / 1024)^k$, dengan $k=1$ (kilo/kibi), $k=2$ (mega/mebi), $k=3$ (giga/gibi), $k=4$ (tera/tebi).</p>
   <h4>Rumus &amp; prosedur</h4>
