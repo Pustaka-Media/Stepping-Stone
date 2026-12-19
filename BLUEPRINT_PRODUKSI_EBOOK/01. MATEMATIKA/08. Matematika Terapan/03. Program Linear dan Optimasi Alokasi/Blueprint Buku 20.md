@@ -1046,7 +1046,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Dimensi persegi baru: $k = \max(m, n)$; jumlah entri semu $= |m - n|$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Matriks $3\times 4$ $M_{10A}$ ditambah 1 baris semu $[0,0,0,0]$ menjadi $4\times 4$. Optimum: P1→T2, P2→T1, P3→T3, Dummy→T4 ($Z^* = 31$).</li><li>Latihan: Jika ada 5 pekerja dan 3 tugas, apa yang ditambahkan? Kunci: 2 kolom semu bernilai nol.</li></ul>
+<ul><li>Contoh: Matriks $3\times 4$ $M_{10A}$: [12, 10, 14, 15]; [9, 13, 16, 11]; [15, 14, 12, 17], ditambah 1 baris semu $[0,0,0,0]$ menjadi $4\times 4$. Optimum: P1→T2 ($10$), P2→T1 ($9$), P3→T3 ($12$), Dummy→T4 ($0$) ($Z^* = 31$).</li><li>Latihan: Jika ada 5 pekerja dan 3 tugas, apa yang ditambahkan? Kunci: 2 kolom semu bernilai nol.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Penyeimbangan matriks dengan biaya menganggur nol.</p>
 <h4>Keterkaitan</h4>
@@ -1066,7 +1066,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$Z^* = \sum_{i \text{ nyata}} c_{i,\pi^*(i)}$ karena kontribusi `Dummy` bernilai $0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Matriks $4\times 3$ $M_{10B}$ ditambah 1 kolom semu. Optimum: P1→T1, P2→T3, P3→T2, P4→Dummy dengan $Z^* = 23$.</li><li>Latihan: Pada hasil $M_{10B}$, siapa yang siaga/tidak mendapat tugas? Kunci: Pekerja yang dipasangkan ke kolom `Dummy`.</li></ul>
+<ul><li>Contoh: Matriks $4\times 3$ $M_{10B}$: [7, 11, 10]; [12, 10, 8]; [9, 8, 13]; [14, 12, 15], ditambah 1 kolom semu [0; 0; 0; 0] menjadi $4\times 4$. Optimum: P1→T1 ($7$), P2→T3 ($8$), P3→T2 ($8$), P4→Dummy ($0$) dengan $Z^* = 23$.</li><li>Latihan: Pada hasil $M_{10B}$, siapa yang siaga/tidak mendapat tugas? Kunci: Pekerja yang dipasangkan ke kolom `Dummy`.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Kasus numerik $m > n$ dengan kolom semu.</p>
 <h4>Keterkaitan</h4>
@@ -1691,7 +1691,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Ringkasan KPI: $\text{Total Jarak} = D^*$ km; rata-rata per teknisi $= D^*/4$ km.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Rata-rata jarak tempuh optimal per teknisi $= 126/4 = 31.50$ km.</li><li>Latihan: Apa pemeriksaan akhir sebelum memo dikirim? Kunci: Pastikan setiap lokasi ditangani tepat satu teknisi.</li></ul>
+<ul><li>Contoh: Rata-rata jarak tempuh optimal per teknisi $= 126/4 = 31{,}50$ km.</li><li>Latihan: Apa pemeriksaan akhir sebelum memo dikirim? Kunci: Pastikan setiap lokasi ditangani tepat satu teknisi.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Dokumentasi memo lapangan Bab 15.</p>
 <h4>Keterkaitan</h4>
@@ -1716,7 +1716,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\Delta Z = Z_{\mathrm{base}} - Z^*$ dan $\bar{Z} = \frac{1}{n}\sum_{i=1}^n\sum_{j=1}^n c_{ij}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Pada matriks $M_{16}$: [120, 150, 110, 135]; [140, 115, 130, 125]; [130, 145, 105, 140]; [115, 135, 125, 110]. Penugasan optimal: P1→T1, P2→T2, P3→T3, P4→T4 dengan biaya minimum $Z^* = 450$. Rata-rata semua 24 permutasi $\bar{Z} = 2030/4 = 507.50$. Hemat rata-rata $= 57.50$.</li><li>Latihan: Hitung persentase penghematan terhadap rata-rata $\bar{Z}$! Kunci: $11{,}33\%$.</li></ul>
+<ul><li>Contoh: Pada matriks $M_{16}$: [120, 150, 110, 135]; [140, 115, 130, 125]; [130, 145, 105, 140]; [115, 135, 125, 110]. Penugasan optimal: P1→T1, P2→T2, P3→T3, P4→T4 dengan biaya minimum $Z^* = 450$. Rata-rata semua 24 permutasi $\bar{Z} = 2030/4 = 507{,}50$. Hemat rata-rata $= 57{,}50$.</li><li>Latihan: Hitung persentase penghematan terhadap rata-rata $\bar{Z}$! Kunci: $11{,}33\%$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pengukuran nilai tambah optimasi terhadap baseline.</p>
 <h4>Keterkaitan</h4>
@@ -1736,7 +1736,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika $\Delta Z > \bar{Z} - n\cdot c_{\min}$, maka klaim penghematan pasti mengandung galat hitung.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Pada $M_{16}$, $c_{\min}=105$ sehingga $4(105)=420 \le Z^*=450 \le \bar{Z}=507.50$.</li><li>Latihan: Mengapa klaim hemat $150$ dari $\bar{Z}$ pada $M_{16}$ pasti salah? Kunci: Karena batas bawah mutlak $420$ hanya berselisih $87{,}50$ dari $\bar{Z}=507{,}50$.</li></ul>
+<ul><li>Contoh: Pada $M_{16}$, $c_{\min}=105$ sehingga $4(105)=420 \le Z^*=450 \le \bar{Z}=507{,}50$.</li><li>Latihan: Mengapa klaim hemat $150$ dari $\bar{Z}$ pada $M_{16}$ pasti salah? Kunci: Karena batas bawah mutlak $420$ hanya berselisih $87{,}50$ dari $\bar{Z}=507{,}50$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Audit kewajaran angka penghematan.</p>
 <h4>Keterkaitan</h4>
@@ -1879,9 +1879,9 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Rata-rata permutasi $M_{17}$ adalah $\bar{Z} = \frac{1}{4}\sum\sum c_{ij}$.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>$\bar{Z}(M_{17}) = 246/4 = 61.50$.</p>
+<p>$\bar{Z}(M_{17}) = 246/4 = 61{,}50$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: $Z^* = 52 \le \bar{Z} = 61.50$ (konsisten).</li><li>Latihan: Hitung persentase penghematan terhadap $\bar{Z}$. Kunci: $15{,}45\%$.</li></ul>
+<ul><li>Contoh: $Z^* = 52 \le \bar{Z} = 61{,}50$ (konsisten).</li><li>Latihan: Hitung persentase penghematan terhadap $\bar{Z}$. Kunci: $15{,}45\%$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Audit terpadu hasil gabungan.</p>
 <h4>Keterkaitan</h4>
@@ -1901,7 +1901,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rekomendasi: terapkan $\pi^*$ dengan penghematan $\Delta Z$ per siklus.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Penerapan $\pi^*$ pada $M_{17}$ memberi biaya $52$, menghemat $9.50$ dibanding rata-rata.</li><li>Latihan: Kapan hasil ini harus dihitung ulang? Kunci: Bila ada pekerja absen, tugas baru, atau perubahan tarif biaya.</li></ul>
+<ul><li>Contoh: Penerapan $\pi^*$ pada $M_{17}$ memberi biaya $52$, menghemat $9{,}50$ dibanding rata-rata.</li><li>Latihan: Kapan hasil ini harus dihitung ulang? Kunci: Bila ada pekerja absen, tugas baru, atau perubahan tarif biaya.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Sintesis keputusan gabungan.</p>
 <h4>Keterkaitan</h4>
