@@ -1,5240 +1,1730 @@
-<h1>Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg</h1>
+<h1>Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman-Gerber-Soderberg</h1>
 
 <h2>Daftar Bab Buku 43</h2>
 
-<p><strong>Batas Cakupan:</strong> Kombinasi tegangan rata dan tegangan amplitudo; kriteria Goodman yang dimodifikasi, parabola Gerber, garis Soderberg, dan elips ASME; akumulasi kerusakan menurut aturan Palmgren–Miner; faktor keamanan pada pembebanan siklik dengan amplitudo berubah-ubah; pemilihan kriteria untuk material liat dan rapuh. TIDAK membahas kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)).</p>
+<p><strong>Batas Cakupan:</strong> Kombinasi tegangan rata-rata dan tegangan amplitudo pada satu siklus maupun blok bertingkat; kriteria Soderberg, Modified Goodman, parabola Gerber, Elips ASME, Morrow, Langer, SWT, Walker, serta adaptasi material rapuh dan tegangan geser; penerapan faktor konsentrasi tegangan lelah Kf dan Kfm; konversi tegangan ekivalen terbalik penuh; akumulasi kerusakan menurut aturan Palmgren-Miner, Miner elementer/Haibach, serta pendekatan kurva kerusakan Manson-Halford; dan studi kasus poros transmisi, baut pra-beban, serta pegas heliks. TIDAK mengulang penurunan faktor Marin (Buku 42), penurunan Kt/q (Buku 39), tekuk kolom (Buku 41), maupun mekanika retakan Paris/LEFM dan beban acak berbasis spektrum PSD (Buku 46).</p>
 
 <details>
-<summary><h2>Bab 1: Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban; Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban; Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban; Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Karakterisasi Siklus Tegangan Berfluktuasi dan Kuadran Tegangan Rata-Rata</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka memisahkan tegangan amplitudo dari tegangan rata-rata pada pembebanan amplitudo konstan serta memetakan posisinya pada bidang Haigh.</p>
   <details>
-  <summary><h3>A. Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Dekomposisi Tegangan Maksimum dan Minimum menjadi Rata-Rata dan Amplitudo</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah pasangan tegangan puncak dan lembah menjadi komponen statik dan dinamik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kombinasi Tegangan Rata-Rata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok tegangan Amplitudo pada Satu Siklus Beban pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: baris beban terdekat, baris beban terdekat, catatan kaki tabel</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung tegangan rata-rata, amplitudo, dan rentang dari riwayat beban sinusoidal tunggal.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Identifikasi tegangan puncak dan lembah dalam satu periode stabil.</li>
+    <li>Perbedaan komponen statik (midrange) dan komponen bolak-balik (alternating).</li>
+    <li>Konvensi tanda bahwa amplitudo selalu bernilai non-negatif.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — kombinasi Tegangan Rata-Rata; tegangan Amplitudo pada Satu Siklus Beban: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban yang memuat kombinasi Tegangan Rata-Rata: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kombinasi Tegangan Rata-Rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Ke depan, hasilnya diteruskan ke "Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>sigma_max dan sigma_min (MPa): tegangan maksimum dan minimum; sigma_m (MPa): tegangan rata-rata; sigma_a (MPa): amplitudo tegangan; Delta_sigma (MPa): rentang tegangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sigma_m = (sigma_max + sigma_min)/2, sigma_a = |sigma_max - sigma_min|/2, dan Delta_sigma = sigma_max - sigma_min.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: batang tarik mengalami sigma_max = 280 MPa dan sigma_min = 40 MPa. Diperoleh sigma_m = 160,0 MPa, sigma_a = 120,0 MPa, dan Delta_sigma = 240,0 MPa. Latihan: hitung ulang untuk sigma_max = 190 MPa dan sigma_min = -70 MPa (kunci: sigma_m = 60,0 MPa; sigma_a = 130,0 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk siklus uniaksial amplitudo konstan tanpa variasi frekuensi; perhitungan batas lelah dasar tetap merujuk Buku 42.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat dari Buku 42 tentang siklus dasar S-N dan menjadi input langsung bagi seluruh kriteria Bab 2 hingga Bab 9. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
+  <h4>Kesalahan umum</h4><p>Menulis sigma_a sebagai bilangan negatif ketika tegangan minimum lebih besar dalam tanda tekan; amplitudo selalu absolut.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Rasio Tegangan R dan Rasio Amplitudo A sebagai Indeks Bentuk Siklus</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan rasio tak berdimensi R dan A dengan tiga rezim pembebanan klasik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kombinasi Tegangan Rata-Rata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok tegangan Amplitudo pada Satu Siklus Beban pada subbab ini</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: batas suhu operasi, margin terhadap beban puncak, tegangan luluh material</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengklasifikasikan pembebanan sebagai terbalik penuh, berdenyut, atau fluktuatif tarik berdasarkan nilai R dan A.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Definisi rasio tegangan R dan rasio amplitudo A.</li>
+    <li>Kasus batas R = -1 (terbalik penuh), R = 0 (berdenyut tarik), dan R = 1 (statik murni).</li>
+    <li>Konversi timbal balik antara (R, A) dan (sigma_m, sigma_a).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — kombinasi Tegangan Rata-Rata; tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban yang memuat kombinasi Tegangan Rata-Rata: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kombinasi Tegangan Rata-Rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>R (-): rasio sigma_min/sigma_max; A (-): rasio sigma_a/sigma_m; tak berdimensi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>R = sigma_min/sigma_max, A = sigma_a/sigma_m = (1 - R)/(1 + R), dan sigma_a = sigma_m*(1 - R)/(1 + R) untuk R != -1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: siklus dengan sigma_max = 240 MPa dan sigma_min = 60 MPa memberi R = 0,250 dan A = 0,600. Cek rasio langsung sigma_a/sigma_m = 90/150 = 0,600. Latihan: tentukan R untuk sigma_max = 120 MPa dan sigma_min = -120 MPa (kunci: R = -1,000; A tak hingga).</p>
+  <h4>Batas Cakupan</h4><p>R tidak terdefinisi bila sigma_max = 0 (kompresi murni puncak nol); kasus tersebut dianalisis melalui nilai absolut atau Subbab 8A.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan hasil uji S-N standar (R = -1) pada Buku 42 dengan kondisi operasi nyata (R != -1) pada bab berikutnya. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Rezim Pembebanan Berdenyut Tarik, Fluktuatif Campuran, dan Statik Dominan</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan karakter fisik setiap rasio siklus pada komponen struktural mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Pada akhir subbab, pembaca sanggup membedakan kombinasi Tegangan Rata-Rata dari tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok tegangan Amplitudo pada Satu Siklus Beban pada subbab ini</li>
-    <li>Kegiatan pokok: melampirkan pola kegagalan tipikal untuk pengenalan lapangan</li>
-    <li>Data kunci: deformasi permanen, keausan berlebih, keausan berlebih</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali jenis siklus beban dari komponen nyata seperti gigi roda gigi, pegas, dan batang penghubung.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Karakteristik gigi roda gigi satu arah (R = 0).</li>
+    <li>Karakteristik pegas katup berpra-beban (0 < R < 1).</li>
+    <li>Transisi dari kelelahan dominan ke luluh statik saat A mendekati nol.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — kombinasi Tegangan Rata-Rata; tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kombinasi Tegangan Rata-Rata dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kombinasi Tegangan Rata-Rata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Rezim berdenyut tarik: sigma_min = 0, sehingga sigma_a = sigma_m = sigma_max/2; rezim beban statik dominan: A < 0,25.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila rasio A <= 0,25, lakukan verifikasi awal terhadap batas luluh Sy sebelum optimasi umur lelah karena mode kegagalan statik cenderung mendahului.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pegas katup bekerja antara sigma_min = 210 MPa dan sigma_max = 390 MPa. Diperoleh sigma_m = 300,0 MPa, sigma_a = 90,0 MPa, R = 0,538, dan A = 0,300, sehingga masih perlu evaluasi lelah sekaligus luluh. Latihan: cek rasio A untuk baut berpra-beban 400 hingga 440 MPa (kunci: A = 0,048).</p>
+  <h4>Batas Cakupan</h4><p>Belum menghitung faktor keamanan; fokus hanya pada pengenalan rezim tegangan dan prioritas pemeriksaan.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani klasifikasi fisik komponen ke studi kasus pegas dan baut pada Bab 14. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Struktur Bidang Haigh (Diagram Tegangan Rata-Rata vs Amplitudo)</h3></summary>
+  <p><strong>Catatan:</strong> Membaca sumbu koordinat, titik jangkar material, dan arti geometris setiap titik kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Pada akhir subbab, pembaca sanggup membedakan kombinasi Tegangan Rata-Rata dari tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok tegangan Amplitudo pada Satu Siklus Beban pada subbab ini</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: batas putaran katalog, alternatif merek setara, kapasitas beban dinamis</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memplot titik operasi (sigma_m, sigma_a) serta titik batas Se, Sy, dan Sut secara akurat pada diagram Haigh.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Sumbu horizontal sigma_m dan sumbu vertikal sigma_a.</li>
+    <li>Penempatan batas daya tahan terkoreksi Se pada sumbu vertikal.</li>
+    <li>Penempatan batas luluh Sy dan tarik ultimit Sut pada sumbu horizontal.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — kombinasi Tegangan Rata-Rata; tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kombinasi Tegangan Rata-Rata dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kombinasi Tegangan Rata-Rata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Diagram Haigh: grafik dua dimensi dengan sumbu absis sigma_m (MPa) dan ordinat sigma_a (MPa); Se (MPa): batas daya tahan terkoreksi Marin dari Buku 42; Sy (MPa): kuat luluh tarik; Sut (MPa): kuat tarik ultimit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan skala sumbu seragam, plot (0, Se), (Sy, 0), (Sut, 0), lalu plot titik kerja P(sigma_m, sigma_a) dan tarik garis beban dari titik asal (0, 0) melalui P.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja AISI 1045 cold-drawn memiliki Sut = 630 MPa, Sy = 530 MPa, dan Se = 225 MPa. Titik operasi sigma_max = 300 MPa, sigma_min = 100 MPa dipetakan ke P(sigma_m = 200,0, sigma_a = 100,0) MPa. Kemiringan garis beban r = sigma_a/sigma_m = 0,50. Latihan: tentukan kemiringan r untuk P(150, 225) MPa (kunci: r = 1,50).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kuadran pertama (sigma_m >= 0); kuadran kedua (tekan) dibahas khusus pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Menjadi kanvas geometris bersama untuk Bab 2 (Soderberg), Bab 3 (Goodman), Bab 4 (Gerber), Bab 5 (ASME/Morrow), dan Bab 6 (Langer). <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 3 & 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Arti Kemiringan Garis Beban r dan Kondisi Pembebanan Proporsional</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan garis beban dari titik asal sah dipakai untuk mengukur faktor keamanan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Pada akhir subbab, pembaca sanggup membedakan kombinasi Tegangan Rata-Rata dari tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok tegangan Amplitudo pada Satu Siklus Beban pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: rumus perkiraan kasar, keputusan terima atau hitung ulang, keputusan terima atau hitung ulang</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kemiringan garis beban dan membedakan skenario beban proporsional dari beban rata-rata konstan.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Persamaan garis beban proporsional sigma_a = r*sigma_m.</li>
+    <li>Skenario beban rata-rata tetap dengan amplitudo meningkat.</li>
+    <li>Skenario amplitudo tetap dengan tegangan rata-rata meningkat.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — kombinasi Tegangan Rata-Rata; tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban diambil kasus yang memuat kombinasi Tegangan Rata-Rata, lalu kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kombinasi Tegangan Rata-Rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara kombinasi Tegangan Rata-Rata dan tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>r = sigma_a/sigma_m (-): kemiringan garis beban; S_a dan S_m (MPa): koordinat titik potong garis beban dengan kurva batas kegagalan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk pembebanan proporsional, skala beban n menaikkan (sigma_m, sigma_a) secara serentak menjadi (n*sigma_m, n*sigma_a) sampai menyentuh kurva batas pada (S_m, S_a).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: titik P(120, 90) MPa memiliki kemiringan r = 0,750. Bila beban digandakan proporsional 1,6 kali, titik bergeser ke (192,0, 144,0) MPa dengan r tetap 0,750. Latihan: tentukan koordinat baru bila hanya sigma_a naik 50% (kunci: sigma_m = 120 MPa, sigma_a = 135 MPa, r = 1,125).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup lintasan beban non-proporsional multiasial yang menjadi cakupan buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan penurunan faktor keamanan n_f pada Bab 7. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>F. Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>F. Verifikasi Konsistensi Input Batas Daya Tahan Se dari Buku 42</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan bahwa nilai Se yang dimasukkan ke diagram Haigh telah terkoreksi faktor Marin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kombinasi Tegangan Rata-Rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok tegangan Amplitudo pada Satu Siklus Beban pada subbab ini</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, koreksi setempat yang sah, jejak kesalahan pada angka lain</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memvalidasi bahwa data material (Se, Sy, Sut) siap dipakai tanpa mencampur batas uji spesimen R.R. Moore dengan komponen nyata.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Perbedaan Se_prime spesimen uji dengan Se komponen terkoreksi.</li>
+    <li>Pencatatan faktor keandalan, ukuran, dan permukaan sebelum plotting.</li>
+    <li>Pemeriksaan satuan konsisten dalam MPa atau ksi.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (kombinasi Tegangan Rata-Rata; tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kombinasi Tegangan Rata-Rata dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kombinasi Tegangan Rata-Rata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban untuk dipakai pada bab berikutnya, "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kombinasi Tegangan Rata-Rata dan Tegangan Amplitudo pada Satu Siklus Beban. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Se_prime (MPa): batas daya tahan benda uji lentur berputar; Se = ka*kb*kc*kd*ke*Se_prime (MPa): batas daya tahan terkoreksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan semua koordinat pada diagram Haigh menggunakan satuan yang sama dan nilai Se telah melalui pengalian faktor Marin ka hingga ke sesuai Buku 42.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja dengan Sut = 700 MPa (Se_prime = 350 MPa) dan produk faktor Marin 0,62 menghasilkan Se = 217,0 MPa. Menggunakan 350 MPa secara keliru pada sumbu vertikal melebih-lebihkan batas lelah sebesar 61,3%. Latihan: hitung galat persen jika produk Marin 0,70 diabaikan (kunci: 42,9%).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang penurunan rumus faktor Marin ka hingga ke karena telah dituntaskan di Buku 42.</p>
+  <h4>Keterkaitan</h4><p>Menjadi gerbang pemeriksaan data sebelum memasuki Bab 2 hingga Bab 5. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
+  <h4>Kesalahan umum</h4><p>Memakai nilai Se_prime mentah sebagai sumbu vertikal diagram Haigh sehingga faktor keamanan tampak aman secara semu.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat; Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat; Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat; Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Kriteria Soderberg dan Batas Luluh sebagai Acuan Konservatif</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan persamaan garis Soderberg yang menghubungkan Se dengan Sy sehingga mencegah luluh sekaligus kegagalan lelah dalam satu persamaan linear.</p>
   <details>
-  <summary><h3>A. Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Persamaan Garis Soderberg pada Kuadran Pertama</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan bentuk normalisasi dan bentuk faktor keamanan garis Soderberg.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ukuran pasang dan suaian, ketersediaan suku cadang, kapasitas beban dinamis</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menulis dan menerapkan persamaan Soderberg untuk mengevaluasi keamanan komponen baja.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Bentuk garis lurus dari (0, Se) ke (Sy, 0).</li>
+    <li>Substitusi titik skala (n_f*sigma_m, n_f*sigma_a) untuk mencari faktor keamanan.</li>
+    <li>Alasan mengapa Soderberg tidak pernah melampaui batas luluh.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Ke depan, hasilnya diteruskan ke "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_f (-): faktor keamanan kelelahan Soderberg; Sy (MPa): kuat luluh tarik; Se (MPa): batas daya tahan terkoreksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sigma_a/Se + sigma_m/Sy = 1/n_f, sehingga n_f = 1 / (sigma_a/Se + sigma_m/Sy).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja dengan Se = 220 MPa, Sy = 380 MPa memikul sigma_a = 95 MPa dan sigma_m = 110 MPa. Nilai sigma_a/Se + sigma_m/Sy = 0,7213, memberi n_f = 1,386. Latihan: hitung n_f bila sigma_m turun ke 60 MPa (kunci: n_f = 1,696).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk material liat di kuadran pertama (sigma_m >= 0); terlalu konservatif bagi desain ringan berbiaya ketat.</p>
+  <h4>Keterkaitan</h4><p>Memakai titik plot Bab 1D dan menjadi pembanding paling konservatif terhadap Goodman pada Bab 3. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Bukti Geometris Mengapa Soderberg Selalu Berada di Bawah Garis Luluh</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan posisi relatif garis Soderberg terhadap garis Langer.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: rumus perkiraan kasar, rumus perkiraan kasar, pembanding dua kriteria</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan secara aljabar bahwa titik aman Soderberg selalu memenuhi sigma_a + sigma_m <= Sy.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kondisi tipikal Se < Sy pada baja rekayasa.</li>
+    <li>Ketidaksamaan sigma_a/Se >= sigma_a/Sy untuk setiap sigma_a >= 0.</li>
+    <li>Konsekuensi tanpa perlunya cek Langer terpisah pada Soderberg.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huber 1904 meletakkan dasar teori energi distorsi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Garis Langer: sigma_a + sigma_m = Sy (MPa); kondisi fisik baja karbon dan paduan: Se < Sy.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Karena Se < Sy, maka sigma_a/Sy + sigma_m/Sy <= sigma_a/Se + sigma_m/Sy <= 1, sehingga sigma_a + sigma_m <= Sy selalu terpenuhi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk Se = 200 MPa, Sy = 400 MPa, dan titik tepat pada garis Soderberg dengan sigma_m = 200 MPa, diperoleh sigma_a = 200*(1 - 200/400) = 100,0 MPa. Jumlah sigma_a + sigma_m = 300 MPa < 400 MPa (Sy). Latihan: uji untuk sigma_m = 320 MPa (kunci: sigma_a = 40 MPa, jumlah = 360 MPa < 400 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Tidak berlaku pada material getas yang tidak memiliki kuat luluh yang tegas.</p>
+  <h4>Keterkaitan</h4><p>Memberi dasar perbandingan geometris terhadap cek luluh siklus pertama pada Bab 6. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>C. Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Penentuan Dimensi Minimum Batang Berbasis Kriteria Soderberg</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan persamaan Soderberg secara balik untuk menghitung luas penampang atau diameter minimum.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Pada akhir subbab, pembaca sanggup membedakan diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, tanda tegangan terbalik, tanda tegangan terbalik</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung diameter poros atau luas batang tarik untuk mencapai target faktor keamanan Soderberg.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Ekspresi tegangan dalam fungsi gaya aksial atau momen lentur.</li>
+    <li>Isolasi parameter geometri penampang (A atau d^3).</li>
+    <li>Pembulatan dimensi ke ukuran standar pabrik.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat diambil kasus yang memuat diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>F_a, F_m (N): gaya amplitudo dan rata-rata; M_a, M_m (N.mm): momen lentur amplitudo dan rata-rata; d (mm): diameter poros bulat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk batang aksial: A_min = n_f*(F_a/Se + F_m/Sy). Untuk poros lentur bulat: d_min = [ (32*n_f/pi)*(M_a/Se + M_m/Sy) ]^(1/3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros lentur memikul M_a = 180 N.m (180.000 N.mm) dan M_m = 240 N.m (240.000 N.mm), Se = 210 MPa, Sy = 360 MPa, target n_f = 2,0. Nilai M_a/Se + M_m/Sy = 1.523,81 mm^3. Maka d_min = 31,43 mm, dibulatkan ke ukuran standar 32 mm. Latihan: hitung A_min batang tarik dengan F_a = 12 kN, F_m = 18 kN, n_f = 1,8 (kunci: A_min = 192,9 mm^2).</p>
+  <h4>Batas Cakupan</h4><p>Diasumsikan tidak ada konsentrasi tegangan (Kf = 1); integrasi Kf dibahas pada Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Memakai bentuk aljabar Bab 2A untuk aplikasi desain praktis sebelum diperbandingkan dengan Goodman pada Bab 3. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Analisis Sensitivitas Faktor Keamanan Soderberg terhadap Variasi Se dan Sy</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur perubahan n_f akibat toleransi proses manufaktur atau perlakuan panas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: kemudahan pasang dan ganti, alasan kandidat gugur, rekaman alasan teknis</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung seberapa besar penurunan n_f ketika Se atau Sy turun akibat variasi kualitas material.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Turunan parsial n_f terhadap Se dan terhadap Sy.</li>
+    <li>Identifikasi parameter dominan berdasarkan rasio sigma_a/Se vs sigma_m/Sy.</li>
+    <li>Prioritas kendali mutu (finishing permukaan vs kekuatan luluh).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat diambil kasus yang memuat diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir, lalu diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S_term = sigma_a/Se (-); M_term = sigma_m/Sy (-); bobot sensitivitas relatif terhadap masing-masing suku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila S_term >> M_term, peningkatan Se (misalnya poles permukaan) paling efektif menaikkan n_f; bila M_term >> S_term, pemilihan material ber-Sy lebih tinggi lebih dominan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sigma_a = 100 MPa, sigma_m = 180 MPa, Se = 250 MPa, Sy = 360 MPa, maka S_term = 0,400 dan M_term = 0,500, dengan n_f awal = 1,111. Jika Sy naik 20% menjadi 432 MPa, n_f naik ke 1,224 (+10,2%). Latihan: hitung kenaikan n_f jika Se yang naik 20% (kunci: n_f = 1,200; +8,0%).</p>
+  <h4>Batas Cakupan</h4><p>Analisis sensitivitas lokal linear berlaku di sekitar titik desain nominal.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan optimasi desain akhir pada Bab 19. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 3 & 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>E. Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Kapan Kriteria Soderberg Tepat Dipilih dan Kapan Dinilai Terlalu Konservatif</h3></summary>
+  <p><strong>Catatan:</strong> Panduan pemilihan berbasis risiko kegagalan dan regulasi keselamatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), lebar muka (mm), tegangan izin (MPa)</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memutuskan secara rasional apakah sebuah komponen kritis layak memakai Soderberg atau beralih ke Goodman/ASME.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Aplikasi berkonsekuensi katastropik (lifting lug, pengait kerekan, katup tekan).</li>
+    <li>Penalti bobot dan biaya akibat ukuran penampang berlebih.</li>
+    <li>Perbandingan historis standar industri yang beralih dari Soderberg ke Goodman.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi; simbol; dan Satuannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Penalti massa (%): selisih relatif massa batang hasil desain Soderberg terhadap Goodman pada beban identik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk dua desain poros lentur dengan panjang dan material sama, rasio massa m_Soderberg/m_Goodman = (d_Soderberg/d_Goodman)^2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan Se = 220 MPa, Sy = 350 MPa, Sut = 580 MPa, sigma_a = 80 MPa, sigma_m = 140 MPa, rasio beban Soderberg = 0,7636 dan Goodman = 0,6050. Rasio d^3 = 1,262, sehingga rasio massa poros bulat = 1,168 (+16,8% lebih berat). Latihan: bandingkan penalti massa untuk sigma_m = 40 MPa (kunci: sekitar +5,4%).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup optimasi biaya siklus hidup atau analisis keandalan probabilistik penuh.</p>
+  <h4>Keterkaitan</h4><p>Menutup kajian Soderberg dan membuka pembahasan Goodman pada Bab 3. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Pada akhir subbab, pembaca sanggup membedakan diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: batas tegangan izin, kondisi tumpuan ujung, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pembulatan ukuran ke standar, pemeriksaan satuan tiap langkah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat yang memuat diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat untuk dipakai pada bab berikutnya, "Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada diagram Batas Lelah Goodman yang Dimodifikasi untuk Material Liat: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises: energi distorsi menyamai uji tarik uniaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata; Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata; Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata; Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Kriteria Goodman yang Dimodifikasi untuk Material Liat</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan garis Goodman yang dimodifikasi dari Se ke Sut sebagai standar paling luas dalam perancangan elemen mesin di industri.</p>
   <details>
-  <summary><h3>A. Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Persamaan Garis Modified Goodman dan Makna Fisik Sut</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa Sut dipakai sebagai titik jangkar horizontal alih-alih Sy.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Pada akhir subbab, pembaca sanggup membedakan parabola Gerber dari kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk parabola Gerber</li>
-    <li>Pokok kedudukannya terhadap Data Uji Tegangan Rata-Rata pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: margin keamanan terpilih, penentu akhir suku cadang, perbandingan antar-kandidat</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan persamaan Modified Goodman dan menghitung faktor keamanan kelelahannya.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Garis lurus dari (0, Se) ke (Sut, 0).</li>
+    <li>Perbedaan Goodman klasik dan Modified Goodman.</li>
+    <li>Hubungan linear antara tegangan rata-rata tarik dan sisa kapasitas amplitudo.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — parabola Gerber; kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parabola Gerber dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parabola Gerber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Ke depan, hasilnya diteruskan ke "Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_f (-): faktor keamanan Modified Goodman; Sut (MPa): kuat tarik ultimit; Se (MPa): batas daya tahan terkoreksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sigma_a/Se + sigma_m/Sut = 1/n_f, sehingga n_f = 1 / (sigma_a/Se + sigma_m/Sut).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja AISI 1045 (Sut = 600 MPa, Se = 240 MPa) memikul sigma_a = 100 MPa dan sigma_m = 120 MPa. Diperoleh sigma_a/Se + sigma_m/Sut = 0,6167, maka n_f = 1,622. Latihan: hitung n_f bila Se = 200 MPa (kunci: n_f = 1,429).</p>
+  <h4>Batas Cakupan</h4><p>Modified Goodman wajib dipasangkan dengan pemeriksaan luluh Langer (Bab 6) karena garisnya dapat memotong di atas Sy.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembanding dari Soderberg Bab 2 dan menuju perhitungan dimensi serta persilangan garis luluh pada subbab berikutnya. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Perhitungan Titik Potong Modifikasi Goodman dengan Garis Luluh Langer</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan batas tepat saat kegagalan berpindah dari kelelahan menuju luluh statik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Pada akhir subbab, pembaca sanggup membedakan parabola Gerber dari kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk parabola Gerber</li>
-    <li>Pokok kedudukannya terhadap Data Uji Tegangan Rata-Rata pada subbab ini</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: diameter nominal (mm), tegangan izin (MPa), modul atau diametral pitch</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung koordinat titik potong (S_m,crit, S_a,crit) antara garis Goodman dan garis Langer.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Sistem dua persamaan linear dua variabel.</li>
+    <li>Penentuan kemiringan batas r_crit = S_a,crit / S_m,crit.</li>
+    <li>Interpretasi visual wilayah dominasi lelah vs wilayah dominasi luluh.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — parabola Gerber; kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata yang memuat parabola Gerber: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada parabola Gerber diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S_m,crit, S_a,crit (MPa): koordinat titik potong; r_crit (-): kemiringan garis beban kritis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan sigma_a/Se + sigma_m/Sut = 1 bersama sigma_a + sigma_m = Sy untuk memperoleh S_m,crit = (Sy - Se)*Sut / (Sut - Se) dan S_a,crit = Sy - S_m,crit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja dengan Sut = 600 MPa, Sy = 360 MPa, Se = 240 MPa memberi S_m,crit = (360-240)*600/(600-240) = 200,0 MPa dan S_a,crit = 160,0 MPa. Kemiringan batas r_crit = 0,80. Jika r < 0,80 maka luluh mengendalikan desain. Latihan: cari titik potong untuk Sut = 800, Sy = 550, Se = 300 MPa (kunci: S_m,crit = 400 MPa, S_a,crit = 150 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Hanya valid bila Se < Sy < Sut.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung ke Bab 6 mengenai verifikasi luluh siklus pertama. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>C. Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Rumus Desain Cepat Diameter Poros dan Luas Penampang dengan Modified Goodman</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah persamaan Goodman menjadi rumus ukuran minimum siap pakai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Pada akhir subbab, pembaca sanggup membedakan parabola Gerber dari kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk parabola Gerber</li>
-    <li>Pokok kedudukannya terhadap Data Uji Tegangan Rata-Rata pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: faktor beban aplikasi, distribusi beban tidak merata, rentang putaran operasi</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan dimensi penampang komponen untuk target umur tak terbatas pada n_f tertentu.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Penerapan untuk gaya aksial berfluktuasi.</li>
+    <li>Penerapan untuk lentur berfluktuasi tanpa torsi.</li>
+    <li>Pengecekan ulang dimensi akhir terhadap batas luluh.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — parabola Gerber; kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus parabola Gerber dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data parabola Gerber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>d_min (mm): diameter minimum poros bulat; A_min (mm^2): luas penampang minimum batang aksial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Poros lentur: d_min = [ (32*n_f/pi)*(M_a/Se + M_m/Sut) ]^(1/3). Batang aksial: A_min = n_f*(F_a/Se + F_m/Sut).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros lentur memikul M_a = 150 N.m dan M_m = 250 N.m dengan Se = 230 MPa, Sut = 620 MPa, target n_f = 1,8. Diperoleh M_a/Se + M_m/Sut = 1.055,40 mm^3, sehingga d_min = 26,85 mm (pilih 28 mm). Cek sigma_max pada d = 28 mm: 185,6 MPa. Latihan: hitung A_min untuk F_a = 20 kN, F_m = 30 kN, n_f = 1,5 (kunci: A_min = 203,0 mm^2).</p>
+  <h4>Batas Cakupan</h4><p>Khusus beban uniaksial tunggal tanpa konsentrasi tegangan; kombinasi lentur-torsi dibahas pada Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Subbab 2C dengan kriteria yang lebih ekonomis secara bobot. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Analisis Wilayah Aman dan Tidak Aman pada Diagram Goodman Berskala</h3></summary>
+  <p><strong>Catatan:</strong> Melakukan uji visual serta aljabar untuk beberapa kondisi operasi dalam satu komponen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok parabola Gerber tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk parabola Gerber</li>
-    <li>Pokok kedudukannya terhadap Data Uji Tegangan Rata-Rata pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, ukuran akhir siap gambar, pembulatan ukuran ke standar</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan kumpulan titik beban operasi dan mengidentifikasi titik yang melanggar selubung Goodman.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Aturan batas sigma_a/Se + sigma_m/Sut <= 1.</li>
+    <li>Pengaruh penambahan beban statik tambahan terhadap pergeseran titik kerja ke kanan.</li>
+    <li>Identifikasi titik kerja kritis di antara beberapa mode operasi.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — parabola Gerber; kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata diambil kasus yang memuat parabola Gerber, lalu parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data parabola Gerber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara parabola Gerber dan kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Indeks utilisasi U_G = sigma_a/Se + sigma_m/Sut (-); aman bila U_G <= 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung U_G untuk setiap kondisi beban i; titik dengan nilai U_G terbesar merupakan kondisi operasi penentu (governing load case).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan Se = 240 MPa dan Sut = 640 MPa, evaluasi Titik 1 (sigma_m=120, sigma_a=120) memberi U_G = 0,688 (aman), Titik 2 (200, 140) memberi U_G = 0,896 (aman, kritis), dan Titik 3 (280, 150) memberi U_G = 1,062 (gagal). Latihan: tentukan batas sigma_a maksimum pada sigma_m = 280 MPa agar U_G = 1 (kunci: 135,0 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memperhitungkan urutan terjadinya beban ketika ketiga kondisi muncul bergantian; dibahas pada Bab 15 hingga 17.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pengantar praktis bagi evaluasi spektrum bertingkat di paruh kedua buku. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 3 & 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>E. Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Goodman untuk Material Baja Kekuatan Tinggi dan Batas Keamanan Konservatifnya</h3></summary>
+  <p><strong>Catatan:</strong> Menguji tingkat konservatisme garis Goodman ketika membandingkannya dengan data uji baja paduan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai parabola Gerber — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk parabola Gerber</li>
-    <li>Pokok kedudukannya terhadap Data Uji Tegangan Rata-Rata pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: baris beban terdekat, satuan kepala kolom, catatan kaki tabel</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa garis Goodman tetap populer walaupun secara statistik lebih konservatif daripada Gerber pada baja liat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Posisi data uji baja paduan liat di atas garis Goodman.</li>
+    <li>Alasan keamanan akibat sebaran (scatter) data lelah eksperimental.</li>
+    <li>Risiko pada material berkekerasan sangat tinggi atau sensitif takik.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — parabola Gerber; kedudukannya terhadap Data Uji Tegangan Rata-Rata: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata diambil kasus yang memuat parabola Gerber, lalu parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data parabola Gerber dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata untuk dipakai pada bab berikutnya, "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan parabola Gerber dan Kedudukannya terhadap Data Uji Tegangan Rata-Rata dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Deviasi konservatisme: selisih relatif prediksi kekuatan amplitudo Goodman terhadap kurva rata-rata uji Gerber pada sigma_m yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan sigma_a,Goodman = Se*(1 - sigma_m/Sut) terhadap sigma_a,Gerber = Se*(1 - (sigma_m/Sut)^2) pada nilai rasio x = sigma_m/Sut yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada x = sigma_m/Sut = 0,40 dengan Se = 250 MPa, Goodman membatasi amplitudo pada 150,0 MPa sedangkan Gerber membolehkan 210,0 MPa (selisih 60,0 MPa atau 40,0% lebih tinggi). Latihan: hitung selisih persen pada x = 0,50 (kunci: +50,0%).</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan bersifat deterministik; distribusi probabilitas kegagalan dirujuk ke studi keandalan lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Langsung membuka pembahasan parabola Gerber pada Bab 4. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Catatan Kritis: Kapan Modified Goodman Tidak Boleh Dipakai Sendiri</h3></summary>
+  <p><strong>Catatan:</strong> Daftar cek kegagalan batas validitas garis Goodman pada kasus khusus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali situasi ketika Modified Goodman harus ditambah atau diganti dengan kriteria lain.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kondisi sigma_m tinggi yang melewati garis Langer.</li>
+    <li>Komponen dengan beban tekan murni (sigma_m < 0).</li>
+    <li>Kasus suhu tinggi di mana rangkak (creep) mulai mendominasi.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Suhu batas rangkak baja karbon umumnya mulai signifikan di atas sekitar 0,3 hingga 0,4 kali suhu leleh absolut (Kelvin).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Wajib lakukan dua cek paralel: (1) n_f Goodman dan (2) n_y Langer. Ambil n_min = min(n_f, n_y) sebagai faktor keamanan akhir komponen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja dengan Sut = 700 MPa, Sy = 400 MPa, Se = 280 MPa memikul sigma_m = 350 MPa dan sigma_a = 80 MPa. Goodman memberi n_f = 1,273 (tampak aman), tetapi Langer memberi n_y = 0,930 (luluh terjadi lebih dulu!). Latihan: tentukan sigma_m maksimum agar tidak luluh pada sigma_a = 80 MPa dengan n_y = 1,2 (kunci: sigma_m = 253,3 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Efek rangkak suhu tinggi di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat hubungan wajib Bab 3 ke Bab 6 (Langer) dan Bab 8 (kuadran tekan). <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan komponen aman hanya berdasarkan n_f Goodman tanpa menghitung faktor keamanan luluh siklus pertama n_y.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui garis Soderberg yang Konservatif dengan Acuan Kuat Luluh; Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh; Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh; Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Parabola Gerber dan Hubungannya dengan Data Uji Eksperimental</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan kurva kuadratik Gerber yang mengikuti kecenderungan rata-rata data eksperimen material liat pada tegangan rata-rata tarik.</p>
   <details>
-  <summary><h3>A. Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Persamaan Parabola Gerber dan Turunan Kuadratik Faktor Keamanan</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan bentuk implisit serta solusi eksplisit akar positif untuk n_f Gerber.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk garis Soderberg yang Konservatif dengan Acuan Kuat Luluh</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pencatatan hasil antara, pencatatan hasil antara</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan dan menghitung faktor keamanan parabola Gerber tanpa kesalahan tanda akar.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Persamaan garis lengkung sigma_a/Se + (sigma_m/Sut)^2 = 1.</li>
+    <li>Substitusi beban proporsional (n_f*sigma_m, n_f*sigma_a).</li>
+    <li>Penyelesaian persamaan kuadrat dalam n_f.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis Soderberg yang Konservatif dengan Acuan Kuat Luluh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis Soderberg yang Konservatif dengan Acuan Kuat Luluh diambil kasus yang memuat garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah, lalu garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Ke depan, hasilnya diteruskan ke "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan garis Soderberg yang Konservatif dengan Acuan Kuat Luluh dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_f (-): faktor keamanan Gerber; koefisien kuadrat B = sigma_a/Se dan A = (sigma_m/Sut)^2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan kuadrat: (sigma_m/Sut)^2 * n_f^2 + (sigma_a/Se) * n_f - 1 = 0. Solusi positif: n_f = 0,5 * (Sut/sigma_m)^2 * (sigma_a/Se) * [ -1 + sqrt(1 + (2*sigma_m*Se/(Sut*sigma_a))^2) ].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Sut = 600 MPa, Se = 240 MPa) memikul sigma_a = 100 MPa dan sigma_m = 120 MPa. Diperoleh A = (120/600)^2 = 0,0400, B = 100/240 = 0,4167. Akar positif 0,04*n^2 + 0,4167*n - 1 = 0 adalah n_f = 2,012. Bandingkan dengan Goodman: 1,622. Latihan: hitung n_f Gerber bila sigma_m = 180 MPa (kunci: n_f = 1,722).</p>
+  <h4>Batas Cakupan</h4><p>Valid pada sigma_m >= 0; karena suku sigma_m dikuadratkan, jangan langsung memasukkan sigma_m negatif tanpa kajian Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pembanding dari Modified Goodman Bab 3 ke kurva non-linear. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Kecocokan Kurva Gerber terhadap Sekumpulan Data Uji Baja Liat</h3></summary>
+  <p><strong>Catatan:</strong> Membahas alasan statistik mengapa Gerber menggambarkan nilai median (50%), bukan batas bawah aman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk garis Soderberg yang Konservatif dengan Acuan Kuat Luluh</li>
-    <li>Kegiatan pokok: memindahkan satuan kepala kolom ke lembar hitung</li>
-    <li>Data kunci: catatan kaki tabel, catatan kaki tabel, skala sumbu grafik</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan makna kurva median Gerber dari kurva desain konservatif Goodman.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Sebaran data eksperimen baja liat di sekitar parabola Gerber.</li>
+    <li>Implikasi probabilitas gagal 50% bila memakai Gerber tanpa faktor keamanan memadai.</li>
+    <li>Kapan desain berbasis rata-rata dapat diterima (analisis kegagalan forensik).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis Soderberg yang Konservatif dengan Acuan Kuat Luluh diambil kasus yang memuat garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel, lalu garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini garis Soderberg yang Konservatif dengan Acuan Kuat Luluh hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan garis Soderberg yang Konservatif dengan Acuan Kuat Luluh dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Kurva median: batas yang dilewati kira-kira separuh populasi spesimen uji pada kondisi tegangan serupa.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membandingkan deviasi terhadap data uji (sigma_m,i, sigma_a,i), hitung residu e_i = sigma_a,i/Se + (sigma_m,i/Sut)^2 - 1; residu mendekati nol menandakan kecocokan tinggi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tiga sampel uji baja (Se = 250 MPa, Sut = 600 MPa) gagal pada (150, 230), (150, 218), dan (150, 242) MPa. Prediksi Gerber pada sigma_m = 150 MPa adalah 234,38 MPa (rata-rata sampel = 230 MPa, galat hanya -4,38 MPa). Prediksi Goodman hanya 187,50 MPa (seluruh sampel gagal jauh di atas garis). Latihan: hitung residu e pada titik (150, 218) (kunci: e = -0,0655).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan analisis statistik Weibull atau kurva P-S-N untuk keandalan tinggi 99,9%.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan konteks statistik di balik pemilihan faktor keamanan pada Bab 7. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>C. Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Batas Potong Parabola Gerber dengan Garis Luluh Langer</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan wilayah kecil tegangan rata-rata tinggi tempat garis Langer memotong di bawah parabola Gerber.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk garis Soderberg yang Konservatif dengan Acuan Kuat Luluh</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: kriteria kekakuan, batas suhu operasi, tegangan luluh material</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung koordinat titik potong Gerber dengan Langer dan memastikan keamanan statik.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Persamaan gabungan sigma_a/Se + (sigma_m/Sut)^2 = 1 dan sigma_a + sigma_m = Sy.</li>
+    <li>Pengurangan aljabar menjadi persamaan kuadrat dalam sigma_m.</li>
+    <li>Perbandingan lebar zona potong Langer pada Gerber dibanding Goodman.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini garis Soderberg yang Konservatif dengan Acuan Kuat Luluh hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S_m,G (MPa): tegangan rata-rata di titik potong Gerber-Langer; r_G (-): kemiringan garis beban kritis Gerber.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusi sigma_a = Sy - sigma_m ke persamaan Gerber menghasilkan (1/Sut^2)*sigma_m^2 - (1/Se)*sigma_m + (Sy/Se - 1) = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja Sut = 600 MPa, Sy = 360 MPa, Se = 240 MPa. Persamaan menjadi sigma_m^2/360000 - sigma_m/240 + 0,5 = 0. Dikalikan 360.000: sigma_m^2 - 1500*sigma_m + 180000 = 0. Akar kecil yang berada di bawah Sy adalah S_m,G = 131,53 MPa, sehingga S_a,G = 228,47 MPa. Latihan: hitung r_G pada titik tersebut (kunci: r_G = 1,75).</p>
+  <h4>Batas Cakupan</h4><p>Wilayah potong Gerber dengan Langer jauh lebih lebar dibanding Goodman, sehingga pengecekan luluh menjadi mutlak.</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung ke prosedur ganda pada Bab 6. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Desain Dimensi Komponen Menggunakan Persamaan Gerber</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan ukuran penampang minimum pada pembebanan kombinasi tarik atau lentur.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk garis Soderberg yang Konservatif dengan Acuan Kuat Luluh</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: retak permukaan, panas berlebih, umur pakai tersisa</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan faktor keamanan target n_f ke persamaan Gerber untuk menghitung diameter poros bulat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pemetaan M_a dan M_m ke bentuk persamaan kubik dalam d^3.</li>
+    <li>Penggunaan faktor koreksi n_f*M_a dan n_f*M_m.</li>
+    <li>Verifikasi silang dengan n_y Langer.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>C_a = 32*n_f*M_a / (pi*Se) dan C_m = 32*n_f*M_m / (pi*Sut).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan menjadi (C_m/d^3)^2 + (C_a/d^3) = 1. Tetapkan Z = d^3, maka Z = 0,5*(C_a + sqrt(C_a^2 + 4*C_m^2)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: M_a = 150 N.m, M_m = 250 N.m, Se = 230 MPa, Sut = 620 MPa, n_f = 1,8. Diperoleh C_a = 11.957,4 mm^3 dan C_m = 7.393,0 mm^3. Maka Z = 15.486,6 mm^3, sehingga d_min = 24,93 mm. Latihan: bandingkan dengan d_min Goodman Bab 3C (kunci: Gerber lebih ramping sekitar 1,6 mm).</p>
+  <h4>Batas Cakupan</h4><p>Untuk desain industri umum tanpa uji komponen khusus, pastikan n_f Gerber lebih tinggi daripada n_f Goodman untuk mengimbangi sifat mediannya.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi rumus desain penampang dari Bab 2C dan 3C. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>E. Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Ketidaksesuaian Gerber untuk Material Rapuh dan Tegangan Rata-Rata Tekan</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan batas fisik dan matematis parabola Gerber.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Pada akhir subbab, pembaca sanggup membedakan garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam garis Soderberg yang Konservatif dengan Acuan Kuat Luluh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk garis Soderberg yang Konservatif dengan Acuan Kuat Luluh</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: alternatif merek setara, syarat pelumasan awal, kapasitas beban dinamis</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan dua jebakan utama jika persamaan Gerber diterapkan di luar wilayah validnya.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Sifat simetris parabola yang keliru memprediksi penurunan batas lelah pada sigma_m tekan.</li>
+    <li>Material rapuh yang lebih cocok pada model linear/modifikasi Goodman atau Smith-Watson-Topper.</li>
+    <li>Mengapa Gerber jarang tercantum pada kode desain struktural konservatif.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Simetri kuadratik: (-sigma_m/Sut)^2 = (+sigma_m/Sut)^2, bertentangan dengan bukti fisik bahwa tekan menghambat bukaan retak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Batasi penerapan persamaan Gerber secara ketat pada domain 0 <= sigma_m <= Sy untuk logam liat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika sigma_m = -200 MPa dimasukkan secara mentah ke rumus Gerber (Sut = 600 MPa, Se = 240 MPa), prediksi amplitudo batas turun menjadi 213,3 MPa, padahal secara eksperimental baja justru sanggup menahan minimal 240 MPa. Latihan: sebutkan batas bawah amplitudo konservatif di kuadran tekan (kunci: sigma_a = Se = 240 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Model khusus kuadran tekan dibahas lebih dalam pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Membuka jalan ke kriteria alternatif Bab 5 (ASME dan Morrow). <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 3 & 9, Wiley.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan tegangan rata-rata tekan bertanda negatif ke suku kuadrat parabola Gerber sehingga menghasilkan prediksi batas lelah yang keliru.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk garis Soderberg yang Konservatif dengan Acuan Kuat Luluh</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: pembanding dua kriteria, sumber selisih utama, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal garis Soderberg yang Konservatif dengan Acuan Kuat Luluh untuk dipakai pada bab berikutnya, "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada garis Soderberg yang Konservatif dengan Acuan Kuat Luluh: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis Soderberg yang Konservatif dengan Acuan Kuat Luluh. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem von Mises: energi distorsi menyamai uji tarik uniaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas; Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas; Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas; Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Kriteria Elips ASME dan Koreksi Morrow untuk Kelelahan Logam</h2></summary>
+<p><strong>Catatan:</strong> Memperkenalkan dua kurva non-linear populer: Elips ASME untuk perancangan poros resmi dan koreksi Morrow berbasis kekuatan patah sejati.</p>
   <details>
-  <summary><h3>A. Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Persamaan Elips ASME dan Faktor Keamanan Poros</h3></summary>
+  <p><strong>Catatan:</strong> Menguraikan kurva elips seperempat lingkaran yang menghubungkan Se dengan Sy.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Pada akhir subbab, pembaca sanggup membedakan elips ASME untuk Kombinasi Tegangan Rata-Rata dari amplitudo Sekilas: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk elips ASME untuk Kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok amplitudo Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: retak permukaan, jadwal pemeriksaan berkala, panas berlebih</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor keamanan Elips ASME untuk komponen poros liat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Persamaan (sigma_a/Se)^2 + (sigma_m/Sy)^2 = 1.</li>
+    <li>Karakter kombinasi antara kecocokan eksperimen dan jaminan anti-luluh.</li>
+    <li>Sejarah adopsi dalam kode ANSI/ASME B106.1M.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (elips ASME untuk Kombinasi Tegangan Rata-Rata; amplitudo Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas diambil kasus yang memuat elips ASME untuk Kombinasi Tegangan Rata-Rata, lalu elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data elips ASME untuk Kombinasi Tegangan Rata-Rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Ke depan, hasilnya diteruskan ke "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_f (-): faktor keamanan Elips ASME; Se (MPa): batas daya tahan terkoreksi; Sy (MPa): kuat luluh tarik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>n_f = 1 / sqrt( (sigma_a/Se)^2 + (sigma_m/Sy)^2 ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Se = 220 MPa, Sy = 380 MPa) memikul sigma_a = 95 MPa dan sigma_m = 110 MPa. Nilai (95/220)^2 + (110/380)^2 = 0,2703, memberi n_f = 1,924. Bandingkan dengan Soderberg Bab 2A (1,386). Latihan: hitung n_f Elips ASME jika sigma_m = 190 MPa (kunci: n_f = 1,514).</p>
+  <h4>Batas Cakupan</h4><p>Menjamin tidak terjadi luluh hanya jika garis beban melalui titik nol dan Se < Sy; pada tegangan rata-rata sangat tinggi kurva berimpit dekat Sy.</p>
+  <h4>Keterkaitan</h4><p>Memosisikan Elips ASME di antara Soderberg (Bab 2) dan Gerber (Bab 4). <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Posisi Relatif Elips ASME terhadap Garis Langer dan Soderberg</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa kelengkungan kuadran pertama elips terhadap segitiga aman Soderberg.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Pada akhir subbab, pembaca sanggup membedakan elips ASME untuk Kombinasi Tegangan Rata-Rata dari amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk elips ASME untuk Kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok amplitudo Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: syarat pelumasan awal, alasan kandidat gugur, syarat pelumasan awal</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menunjukkan bahwa Elips ASME selalu lebih longgar daripada Soderberg namun selalu aman terhadap luluh.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Ketidaksamaan sqrt(x^2 + y^2) <= x + y untuk x, y >= 0.</li>
+    <li>Verifikasi titik pada Elips ASME terhadap garis sigma_a + sigma_m = Sy.</li>
+    <li>Pengecualian geometris bila Se mendekati atau melampaui Sy.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (elips ASME untuk Kombinasi Tegangan Rata-Rata; amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan) diurai lebih dulu, sebab kekeliruan pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas yang memuat elips ASME untuk Kombinasi Tegangan Rata-Rata: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada elips ASME untuk Kombinasi Tegangan Rata-Rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Variabel ternormalisasi x = sigma_a/Se dan y = sigma_m/Sy.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk x, y >= 0 dengan x^2 + y^2 = 1 dan Se < Sy, periksa apakah maksimum fungsi sigma_a + sigma_m = Se*x + Sy*y melampaui Sy menggunakan ketidaksamaan Cauchy-Schwarz: nilai maksimumnya adalah sqrt(Se^2 + Sy^2) > Sy.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk Se = 220 MPa dan Sy = 380 MPa, nilai maksimum sigma_a + sigma_m di sepanjang Elips ASME adalah 439,1 MPa (> 380 MPa). Jadi Elips ASME tetap memotong sedikit di atas garis Langer! Latihan: hitung titik potong pada sigma_m = 300 MPa (kunci: sigma_a ASME = 135,1 MPa vs Langer = 80,0 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Ini menjadi alasan wajibnya pengecekan luluh paralel ketika desain memakai Elips ASME pada A sangat rendah.</p>
+  <h4>Keterkaitan</h4><p>Mempertegas kehati-hatian pembacaan Bab 5A dan langsung mengarah ke Bab 6. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap Elips ASME otomatis bebas luluh seperti Soderberg hanya karena penyebut horizontalnya memakai Sy.</p>
   </details>
-
   <details>
-  <summary><h3>C. Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Kriteria Morrow Berbasis Kekuatan Patah Sejati sigma_f_prime</h3></summary>
+  <p><strong>Catatan:</strong> Mengganti Sut dengan koefisien kekuatan lelah/patah sejati pada persamaan garis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai elips ASME untuk Kombinasi Tegangan Rata-Rata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk elips ASME untuk Kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok amplitudo Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: pemeriksaan orde besaran, sumber selisih utama, pembanding dua kriteria</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan persamaan Morrow untuk baja paduan berkekuatan tinggi maupun sedang.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Hubungan garis Morrow sigma_a/Se + sigma_m/sigma_f_prime = 1.</li>
+    <li>Perkiraan sigma_f_prime sekitar Sut + 345 MPa untuk baja.</li>
+    <li>Alasan mengapa Morrow lebih realistis untuk logam dengan keuletan tinggi.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (elips ASME untuk Kombinasi Tegangan Rata-Rata; amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elips ASME untuk Kombinasi Tegangan Rata-Rata dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elips ASME untuk Kombinasi Tegangan Rata-Rata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine tegangan normal maksimum untuk material getas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>sigma_f_prime (MPa): koefisien kekuatan lelah sejati (mendekati tegangan patah sejati sigma_f).</p>
+  <h4>Rumus &amp; prosedur</h4><p>n_f = 1 / ( sigma_a/Se + sigma_m/sigma_f_prime ). Untuk baja tanpa data uji tarik sejati, aproksimasi kasar sigma_f_prime ≈ Sut + 345 MPa (hanya valid sebagai estimasi awal).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Sut = 600 MPa, estimasi sigma_f_prime = 945 MPa, Se = 240 MPa) memikul sigma_a = 100 MPa dan sigma_m = 120 MPa. Diperoleh n_f Morrow = 1,839, sedikit lebih longgar dibanding Modified Goodman (1,622). Latihan: hitung n_f Morrow jika sigma_f_prime terukur = 900 MPa (kunci: n_f = 1,818).</p>
+  <h4>Batas Cakupan</h4><p>Jangan memakai aproksimasi +345 MPa untuk paduan aluminium, titanium, atau baja sangat getas.</p>
+  <h4>Keterkaitan</h4><p>Mengenalkan parameter regangan-umur yang lebih mendalam pada mata kuliah atau buku kelelahan lanjut. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>D. Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Perbandingan Empat Model untuk Baja Paduan Standar</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum angka faktor keamanan dari Soderberg, Goodman, ASME-Elliptic, Gerber, dan Morrow pada satu titik uji.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil elips ASME untuk Kombinasi Tegangan Rata-Rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk elips ASME untuk Kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok amplitudo Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: arah beban terbalik, baris tabel bergeser, satuan tertukar</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengurutkan keempat hingga kelima kriteria dari paling konservatif hingga paling longgar pada kasus numerik tunggal.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kalkulasi paralel satu set beban dan material.</li>
+    <li>Interpretasi visual rentang faktor keamanan.</li>
+    <li>Pemilihan model berdasarkan ketersediaan data material.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — elips ASME untuk Kombinasi Tegangan Rata-Rata; amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus elips ASME untuk Kombinasi Tegangan Rata-Rata dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data elips ASME untuk Kombinasi Tegangan Rata-Rata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Urutan tipikal pada R sedang: Soderberg <= Goodman <= ASME-Elliptic/Morrow <= Gerber (tergantung rasio r dan rasio Sy/Sut).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan kelima rumus pada (Se, Sy, Sut, sigma_f_prime, sigma_m, sigma_a) identik dan susun peringkat n_f beserta n_y Langer.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja AISI 4140 (Sut = 1000 MPa, Sy = 655 MPa, Se = 350 MPa, sigma_f_prime = 1345 MPa) dengan sigma_a = 150 MPa, sigma_m = 200 MPa. Soderberg: 1,363; Goodman: 1,591; ASME-Elliptic: 1,900; Morrow: 1,732; Gerber: 1,971. Latihan: cek n_y Langer (kunci: n_y = 1,871).</p>
+  <h4>Batas Cakupan</h4><p>Peringkat ASME-Elliptic terhadap Morrow dapat bertukar jika rasio Sy/Sut jauh berbeda.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan matriks perbandingan grafis dan keputusan desain pada Bab 7. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>E. Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Desain Penampang Poros Bulat Menggunakan Rumus Tertutup Elips ASME</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan bentuk eksplisit diameter poros untuk pembebanan lentur berfluktuasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai elips ASME untuk Kombinasi Tegangan Rata-Rata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk elips ASME untuk Kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok amplitudo Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, penentu akhir suku cadang, alasan kandidat gugur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung diameter minimum poros bulat dengan Elips ASME.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Substitusi tegangan lentur 32M/(pi*d^3).</li>
+    <li>Isolasi d^3 dengan akar kuadrat jumlah kuadrat.</li>
+    <li>Pembulatan ke ukuran katalog bantalan terdekat.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — elips ASME untuk Kombinasi Tegangan Rata-Rata; amplitudo Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas diambil kasus yang memuat elips ASME untuk Kombinasi Tegangan Rata-Rata, lalu elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data elips ASME untuk Kombinasi Tegangan Rata-Rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>d_min (mm): diameter minimum poros bulat; M_a, M_m (N.mm): momen lentur amplitudo dan rata-rata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>d_min = [ (32*n_f/pi) * sqrt( (M_a/Se)^2 + (M_m/Sy)^2 ) ]^(1/3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: M_a = 180 N.m, M_m = 240 N.m, Se = 210 MPa, Sy = 360 MPa, n_f = 2,0. Nilai sqrt((180000/210)^2+(240000/360)^2) = 1.085,9 mm^3, memberi d_min = 28,07 mm (pilih 28 mm). Bandingkan Soderberg Bab 2C (32 mm). Latihan: hitung pengurangan berat relatif 28 mm vs 32 mm (kunci: -23,4%).</p>
+  <h4>Batas Cakupan</h4><p>Hanya lentur murni tanpa torsi dan tanpa Kf; poros dengan torsi tetap dibahas pada Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok kriteria utama sebelum masuk ke analisis luluh siklus pertama di Bab 6. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil elips ASME untuk Kombinasi Tegangan Rata-Rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk elips ASME untuk Kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok amplitudo Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: putaran poros (rpm), diameter nominal (mm), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (elips ASME untuk Kombinasi Tegangan Rata-Rata; amplitudo Sekilas: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas diambil kasus yang memuat elips ASME untuk Kombinasi Tegangan Rata-Rata, lalu elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data elips ASME untuk Kombinasi Tegangan Rata-Rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai elips ASME untuk Kombinasi Tegangan Rata-Rata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk elips ASME untuk Kombinasi Tegangan Rata-Rata</li>
-    <li>Pokok amplitudo Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: asumsi beban statis ekivalen, batas tegangan izin, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — elips ASME untuk Kombinasi Tegangan Rata-Rata; amplitudo Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas diambil kasus yang memuat elips ASME untuk Kombinasi Tegangan Rata-Rata, lalu elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data elips ASME untuk Kombinasi Tegangan Rata-Rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas untuk dipakai pada bab berikutnya, "Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan elips ASME untuk Kombinasi Tegangan Rata-Rata dan Amplitudo Sekilas dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol; Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol; Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol; Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Pemeriksaan Luluh Siklus Pertama dengan Garis Langer</h2></summary>
+<p><strong>Catatan:</strong> Menjadikan pemeriksaan luluh statik sebagai gerbang keselamatan paralel pada setiap titik desain kelelahan.</p>
   <details>
-  <summary><h3>A. Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Persamaan Garis Langer dan Faktor Keamanan Luluh n_y</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah deformasi permanen pada siklus beban pertama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: baris tabel bergeser, tanda tegangan terbalik, satuan tertukar</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor keamanan luluh siklus pertama dari komponen tegangan rata-rata dan amplitudo.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Tegangan puncak sigma_max = sigma_m + sigma_a.</li>
+    <li>Persamaan garis lurus dari (0, Sy) ke (Sy, 0).</li>
+    <li>Aturan paralel n_akhir = min(n_f, n_y).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol yang memuat faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Ke depan, hasilnya diteruskan ke "Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises: energi distorsi menyamai uji tarik uniaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_y (-): faktor keamanan luluh siklus pertama; Sy (MPa): kuat luluh tarik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>n_y = Sy / (sigma_a + sigma_m) untuk sigma_m >= 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen baja (Sy = 420 MPa) bekerja dengan sigma_m = 240 MPa dan sigma_a = 110 MPa. Diperoleh n_y = 420 / (240 + 110) = 1,200. Bila beban puncak berpotensi naik 25%, luluh akan terjadi seketika pada siklus pertama. Latihan: hitung sigma_a maksimum jika sigma_m = 240 MPa dan n_y minimum = 1,5 (kunci: sigma_a = 40,0 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada batas luluh uniaksial tarik; kondisi multiaksial memakai von Mises ekivalen (Bab 13).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi setiap perhitungan Goodman (Bab 3), Gerber (Bab 4), dan ASME (Bab 5). <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Peta Dualitas Kegagalan: Wilayah Lelah vs Wilayah Luluh</h3></summary>
+  <p><strong>Catatan:</strong> Membagi bidang Haigh menjadi dua zona mode kegagalan dominan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: perbandingan antar-kandidat, rekaman alasan teknis, alasan kandidat gugur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan mode kegagalan yang akan terjadi lebih dahulu bila beban dinaikkan proporsional.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Garis batas kemiringan r_crit dari titik asal ke perpotongan kurva.</li>
+    <li>Ciri visual titik kerja di kiri-atas vs kanan-bawah r_crit.</li>
+    <li>Dampak fisik masing-masing mode kegagalan.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol diambil kasus yang memuat faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir, lalu faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>r_crit (-): kemiringan kritis garis beban tempat n_f = n_y.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila r = sigma_a/sigma_m > r_crit, maka n_f < n_y (kelelahan mengendalikan); bila r < r_crit, maka n_y < n_f (luluh mengendalikan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan Goodman (Sut = 640 MPa, Sy = 400 MPa, Se = 250 MPa), titik potong S_m,crit = (400-250)*640/(640-250) = 246,2 MPa, S_a,crit = 153,8 MPa, sehingga r_crit = 0,625. Titik P(300, 80) memiliki r = 0,267 < 0,625, jadi luluh mendahului lelah. Latihan: uji titik Q(150, 180) (kunci: r = 1,200, kelelahan mendahului luluh).</p>
+  <h4>Batas Cakupan</h4><p>Asumsi batas luluh tegas tanpa pengerasan regangan siklik.</p>
+  <h4>Keterkaitan</h4><p>Menjadi aturan klasifikasi otomatis dalam algoritma pemilihan kriteria di Bab 7. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>C. Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Peran Kekuatan Luluh Lokal pada Takik Tajam dan Reduksi Tegangan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan luluh lokal kecil pada dasar takik diperbolehkan dibanding luluh penampang penuh.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol</li>
-    <li>Kegiatan pokok: membetulkan lambang yang tertukar sebelum hitungan dimulai</li>
-    <li>Data kunci: tegangan izin (MPa), tegangan izin (MPa), kekasaran permukaan Ra (µm)</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan luluh mikro terlokalisasi dengan luluh global yang merusak fungsi komponen.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Penerapan Kf pada tegangan amplitudo dibanding tegangan rata-rata.</li>
+    <li>Pendekatan konservatif (Kf pada keduanya) vs pendekatan luluh lokal.</li>
+    <li>Redistribusi tegangan sisa tekan pasca-luluh awal.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol diambil kasus yang memuat faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, lalu faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Kf (-): faktor konsentrasi tegangan lelah (diambil dari Buku 39); Kfm (-): faktor untuk komponen rata-rata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pendekatan Dowling/Shigley untuk material liat: bila Kf*(sigma_a + sigma_m) <= Sy, maka Kfm = Kf. Bila melampaui Sy tetapi Kf*sigma_a < Sy, gunakan Kfm = (Sy - Kf*sigma_a)/sigma_m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: batang bertakik (Sy = 450 MPa, Kf = 1,8) mengalami sigma_a,nom = 100 MPa dan sigma_m,nom = 180 MPa. Cek 1,8*(100+180) = 504 MPa > 450 MPa. Maka Kfm = (450 - 180)/180 = 1,500 (turun dari 1,8 akibat luluh lokal). Latihan: hitung Kfm jika sigma_a,nom = 80 MPa dan sigma_m,nom = 200 MPa (kunci: Kfm = 1,53).</p>
+  <h4>Batas Cakupan</h4><p>Khusus material liat yang mampu mengalami redistribusi plastis; pada material rapuh gunakan Kf penuh.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan pendalaman Bab 10 mengenai penerapan Kf pada beban berfluktuasi. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Analisis Deformasi Plastis akibat Beban Puncak Sesaat (Overload)</h3></summary>
+  <p><strong>Catatan:</strong> Menilai konsekuensi satu kali kejutan beban tinggi terhadap status luluh komponen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: sifat material pada suhu kerja, beban kerja terukur, faktor beban aplikasi</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung margin keamanan terhadap kejadian overload operasi 20% hingga 50%.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Konsep faktor beban dinamis sesaat.</li>
+    <li>Pergeseran titik kerja sementara di atas garis Langer.</li>
+    <li>Keputusan penggantian komponen pasca-overload.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>k_ov (-): pengali beban puncak sesaat; sigma_ov = k_ov*(sigma_m + sigma_a) (MPa).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek n_y,ov = Sy / sigma_ov. Bila n_y,ov < 1, komponen berisiko mengalami deformasi permanen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen (Sy = 380 MPa) beroperasi pada sigma_m = 170 MPa dan sigma_a = 100 MPa (n_y normal = 1,407). Jika terjadi overload k_ov = 1,35, tegangan puncak melonjak ke 364,5 MPa dan n_y,ov turun ke 1,043 (masih aman tipis). Latihan: pada k_ov berapa luluh tepat dimulai? (kunci: k_ov = 1,407).</p>
+  <h4>Batas Cakupan</h4><p>Belum memodelkan efek perlambatan retak akibat tegangan sisa tekan pasca-overload (dibahas singkat di Bab 17).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan batas luluh dengan analisis kerusakan akibat lonjakan beban di Bab 17. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 3 & 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>E. Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Daftar Periksa Terpadu Pra-Desain untuk Beban Statik dan Siklik</h3></summary>
+  <p><strong>Catatan:</strong> Alur keputusan lima langkah sebelum mengunci ukuran akhir komponen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, pemilihan ukuran awal dari tabel, data beban dan putaran</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjalankan audit mandiri lengkap untuk satu kondisi pembebanan amplitudo konstan.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Input data material (Se, Sy, Sut) dan geometri.</li>
+    <li>Klasifikasi rasio R dan A.</li>
+    <li>Pengecekan paralel n_f dan n_y serta pemilihan nilai terkecil.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol untuk dipakai pada bab berikutnya, "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam faktor Keamanan Kelelahan pada Garis Beban dari Titik Nol. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_design (-): faktor keamanan desain minimum yang ditetapkan spesifikasi proyek.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terima desain hanya jika min(n_f, n_y) >= n_design dan toleransi dimensi telah memenuhi standar manufaktur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: target n_design = 1,60. Hasil kalkulasi memberi n_f Goodman = 1,85 dan n_y Langer = 1,48. Keputusan: TOLAK karena n_y < 1,60 walaupun n_f tampak aman. Solusi cepat: naikkan Sy material atau perbesar penampang minimal 1,081 kali untuk aksial. Latihan: tentukan rasio diameter minimum untuk poros lentur (kunci: d_baru/d_lama = 1,026).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk satu kondisi beban amplitudo konstan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi sebelum membandingkan seluruh garis beban secara geometris di Bab 7. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat; Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat; Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat; Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Perbandingan Geometris Garis Beban dan Faktor Keamanan dari Titik Nol</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan cara membaca faktor keamanan secara geometris melalui tiga lintasan pembebanan berbeda pada diagram Haigh.</p>
   <details>
-  <summary><h3>A. Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Skenario 1: Beban Proporsional (Garis Beban dari Titik Nol)</h3></summary>
+  <p><strong>Catatan:</strong> Kasus paling umum ketika beban rata-rata dan amplitudo berasal dari sumber gaya yang sama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Pada akhir subbab, pembaca sanggup membedakan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: kondisi tumpuan ujung, asumsi beban statis ekivalen, beban kerja terukur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor keamanan n_f dengan mempertahankan rasio r = sigma_a/sigma_m konstan.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Rasio jarak geometris OP_batas / OP.</li>
+    <li>Titik potong S_a = n_f*sigma_a dan S_m = n_f*sigma_m.</li>
+    <li>Aplikasi pada katup bertekanan 0 hingga P_max.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat diambil kasus yang memuat akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja, lalu akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Ke depan, hasilnya diteruskan ke "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>OP: panjang vektor dari (0,0) ke titik kerja (sigma_m, sigma_a); OP_batas: panjang vektor ke kurva kegagalan pada kemiringan r yang sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk Goodman: n_f = 1 / (sigma_a/Se + sigma_m/Sut), dengan S_m = n_f*sigma_m dan S_a = n_f*sigma_a.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Se = 240 MPa, Sut = 600 MPa) pada P(120, 100) MPa. Diperoleh n_f = 1,622, titik potong S_m = 194,6 MPa, S_a = 162,2 MPa. Cek panjang vektor: 1,622. Latihan: cek rasio S_a/S_m terhadap sigma_a/sigma_m (kunci: sama-sama 0,833).</p>
+  <h4>Batas Cakupan</h4><p>Khusus lintasan proporsional; tidak sah jika beban statik (misal berat sendiri) tetap konstan.</p>
+  <h4>Keterkaitan</h4><p>Mengeneralisasi perhitungan n_f dari Bab 2 hingga Bab 5. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Skenario 2: Tegangan Rata-Rata Konstan (Garis Beban Vertikal)</h3></summary>
+  <p><strong>Catatan:</strong> Kasus ketika komponen memikul beban mati tetap lalu amplitudo getaran dinaikkan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Pada akhir subbab, pembaca sanggup membedakan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemeriksaan defleksi atau kekakuan, ukuran akhir siap gambar</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor keamanan terhadap kenaikan amplitudo saja (n_a).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Lintasan vertikal ke atas dari titik kerja P(sigma_m, sigma_a).</li>
+    <li>Batas amplitudo diizinkan S_a pada sigma_m tetap.</li>
+    <li>Perbedaan signifikan antara n_a dan n_f proporsional.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat diambil kasus yang memuat akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah, lalu akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_a (-): faktor keamanan terhadap kenaikan amplitudo pada tegangan rata-rata tetap; S_a,max (MPa): batas ordinat kurva di absis sigma_m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk Goodman: S_a,max = Se*(1 - sigma_m/Sut), sehingga n_a = S_a,max / sigma_a.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: data sama dengan Subbab 7A (Se = 240, Sut = 600, sigma_m = 120, sigma_a = 100 MPa). Diperoleh S_a,max = 240*(1 - 120/600) = 192,0 MPa, sehingga n_a = 1,920 (lebih besar daripada n_f proporsional 1,622!). Latihan: hitung n_a jika sigma_m = 300 MPa (kunci: n_a = 1,200).</p>
+  <h4>Batas Cakupan</h4><p>Hanya sah bila sumber tegangan rata-rata (misal prategang baut atau berat mati) terbukti tidak ikut membesar.</p>
+  <h4>Keterkaitan</h4><p>Langsung dipakai pada analisis pegas dan baut pra-beban di Bab 14. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>C. Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Skenario 3: Amplitudo Konstan (Garis Beban Horizontal)</h3></summary>
+  <p><strong>Catatan:</strong> Kasus ketika getaran konstan tetapi beban rata-rata statik meningkat secara bertahap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: skala sumbu grafik, pembulatan ke arah aman, pembulatan ke arah aman</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor keamanan n_m terhadap lonjakan beban rata-rata.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Lintasan horizontal ke kanan dari titik kerja.</li>
+    <li>Batas tegangan rata-rata S_m,max pada sigma_a tetap.</li>
+    <li>Aplikasi pada jembatan dengan beban truk makin berat.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_m (-): faktor keamanan tegangan rata-rata pada amplitudo tetap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk Goodman: S_m,max = Sut*(1 - sigma_a/Se), sehingga n_m = S_m,max / sigma_m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: data sama dengan Subbab 7A (Se = 240, Sut = 600, sigma_m = 120, sigma_a = 100 MPa). Diperoleh S_m,max = 600*(1 - 100/240) = 350,0 MPa, sehingga n_m = 2,917. Latihan: hitung batas S_m,max Langer bila Sy = 360 MPa (kunci: S_m,max = 260 MPa, n_m,y = 2,167).</p>
+  <h4>Batas Cakupan</h4><p>Waspadai bahwa batas horizontal Langer sering memotong jauh sebelum S_m,max Goodman.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembanding ketiga skenario faktor keamanan pada satu titik kerja. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Skenario 4: Garis Beban Berawal dari Tegangan Pra-Beban (sigma_i, 0)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani baut atau pegas yang memiliki tegangan awal saat kondisi beban kerja nol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: faktor keamanan akibat gagal, margin terhadap beban puncak, batas defleksi fungsional</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menggambar garis beban yang bertitik awal di (sigma_i, 0), bukan (0, 0).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Definisi tegangan awal sigma_i saat komponen dirakit.</li>
+    <li>Perubahan sigma_m = sigma_i + sigma_a ketika beban kerja berdenyut dari nol.</li>
+    <li>Rumus n_f untuk kemiringan 45 derajat dari titik (sigma_i, 0).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>sigma_i (MPa): tegangan pra-beban awal; titik potong (S_m, S_a) memenuhi S_a = S_m - sigma_i.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk Modified Goodman dengan beban kerja berdenyut (sigma_min = sigma_i): n_f = Se*(Sut - sigma_i) / [ sigma_a*(Sut + Se) ].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pegas baja (Sut = 1200 MPa, Se = 300 MPa) memiliki tegangan pra-beban sigma_i = 250 MPa. Saat bekerja, sigma_max = 450 MPa (sigma_a = 100 MPa, sigma_m = 350 MPa). Diperoleh n_f = 300*(1200-250)/[100*(1200+300)] = 1,900. Latihan: hitung n_f proporsional biasa dari titik asal (kunci: n_f = 1,600, lebih konservatif).</p>
+  <h4>Batas Cakupan</h4><p>Persamaan khusus berlaku bila sigma_i tetap stabil dan tidak mengendur selama operasi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan matematis bagi studi kasus Bab 14. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur faktor keamanan pegas atau baut dari titik nol (0,0) tanpa membedakan apakah prategang ikut dikalikan faktor beban.</p>
   </details>
-
   <details>
-  <summary><h3>E. Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Perbandingan Keempat Skenario Faktor Keamanan dalam Satu Tabel Kasus</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum pengaruh lintasan beban terhadap angka n pada titik operasi identik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat</li>
-    <li>Kegiatan pokok: menjadwalkan pemeriksaan sebelum tanda awal muncul</li>
-    <li>Data kunci: deformasi permanen, umur pakai tersisa, jadwal pemeriksaan berkala</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih definisi faktor keamanan yang paling sesuai dengan mekanisme kenaikan beban di lapangan.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Matriks numerik perbandingan n_f, n_a, n_m, dan n_pra.</li>
+    <li>Aturan pelaporan wajib mencantumkan asumsi lintasan beban.</li>
+    <li>Pencegahan salah tafsir saat menyerahkan laporan desain.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Laporan faktor keamanan lengkap harus menyertakan nilai n, nama kriteria, dan asumsi lintasan beban.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung seluruh skenario yang relevan lalu nyatakan secara eksplisit skenario mana yang mencerminkan risiko fisik terbesar pada mesin.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk baja Se = 240, Sut = 600, Sy = 360, P(120, 100) MPa: n_f proporsional Goodman = 1,622, n_a vertikal = 1,920, n_m horizontal = 2,917, n_y Langer = 1,636. Nilai paling kecil adalah 1,622 (proporsional Goodman). Latihan: sebutkan asumsi yang wajib ditulis bila perancang memilih n_a = 1,920 (kunci: tegangan rata-rata 120 MPa dijamin konstan).</p>
+  <h4>Batas Cakupan</h4><p>Tidak berlaku untuk beban acak tak terduga dengan kedua komponen berubah tak berkorelasi.</p>
+  <h4>Keterkaitan</h4><p>Menutup analisis kuadran pertama dan beralih ke kuadran tekan di Bab 8. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 3 & 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>F. Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>F. Penentuan Kemiringan Garis Beban Minimum agar Bebas Kegagalan</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis perubahan rasio beban akibat modifikasi counterweight atau pegas pengimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: kelas toleransi komponen, kelas toleransi komponen, perkakas pemasangan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung seberapa besar pergeseran sigma_m yang diperlukan agar titik gagal kembali masuk wilayah aman.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Teknik perancangan counterweight untuk memindahkan titik kerja ke kiri.</li>
+    <li>Batasan ruang fisik dan berat tambahan.</li>
+    <li>Evaluasi ulang n_f dan n_y setelah pergeseran.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat diambil kasus yang memuat akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan, lalu akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat untuk dipakai pada bab berikutnya, "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan akumulasi Kerusakan menurut Aturan Palmgren-Miner untuk Blok Beban Bertingkat dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Delta_sigma_m (MPa): pengurangan tegangan rata-rata melalui penyeimbangan statik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk mencapai target n_f pada Modified Goodman tanpa mengubah sigma_a, butuh sigma_m,baru <= Sut*(1/n_f - sigma_a/Se).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen (Se = 240, Sut = 600) pada sigma_a = 150 MPa, sigma_m = 200 MPa hanya memiliki n_f = 1,043. Untuk menaikkan n_f ke 1,25 tanpa mengubah amplitudo, maka sigma_m,baru <= 600*(0,8 - 0,625) = 105,0 MPa (harus dikurangi 95,0 MPa). Latihan: hitung pengurangan yang diperlukan jika target n_f = 1,10 (kunci: 29,5 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Efek pengimbang statik tidak boleh memicu lonjakan inersia atau resonansi baru.</p>
+  <h4>Keterkaitan</h4><p>Mendukung opsi keputusan desain pada Bab 19. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai; Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai; Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai; Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Pengaruh Tegangan Rata-Rata Tekan dan Batas Validitas Kuadran Kedua</h2></summary>
+<p><strong>Catatan:</strong> Membahas mengapa tegangan rata-rata negatif cenderung melindungi komponen dari pertumbuhan retak serta batas luluh tekannya.</p>
   <details>
-  <summary><h3>A. Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Perilaku Fisik Tegangan Rata-Rata Tekan pada Inisiasi dan Penutupan Retak</h3></summary>
+  <p><strong>Catatan:</strong> Mekanisme fisis mengapa kuadran kedua lebih toleran terhadap beban siklik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrum Beban Kerja Bertingkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk spektrum Beban Kerja Bertingkat</li>
-    <li>Pokok penghitungan Fraksi Umur Terpakai pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: tegangan luluh material, tegangan luluh material, margin terhadap beban puncak</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan perbedaan efek tegangan rata-rata tarik dan tekan terhadap umur lelah logam.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Penutupan permukaan retak (crack closure) akibat tegangan tekan.</li>
+    <li>Peningkatan batas amplitudo pada R < -1.</li>
+    <li>Alasan mengapa model konservatif menjaga sigma_a = Se pada sigma_m < 0.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — spektrum Beban Kerja Bertingkat; penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai yang memuat spektrum Beban Kerja Bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrum Beban Kerja Bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Ke depan, hasilnya diteruskan ke "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman dan Faktor Keamanannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Kuadran kedua Haigh: wilayah sigma_m < 0 dan sigma_a >= 0; S_yc (MPa): kuat luluh tekan material.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan desain konservatif Shigley: untuk sigma_m < 0, gunakan kriteria sigma_a <= Se (garis mendatar) sampai menyentuh garis luluh tekan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Se = 260 MPa, Sy = 400 MPa) memikul sigma_max = 100 MPa dan sigma_min = -400 MPa. Diperoleh sigma_m = -150,0 MPa dan sigma_a = 250,0 MPa. Cek lelah konservatif: n_f = 260/250 = 1,040. Cek luluh tekan: n_yc = 400/|-400| = 1,000 (luluh tekan mengendalikan!). Latihan: hitung n_f jika garis Goodman diteruskan miring tanpa batas (kunci: hasil terlalu optimis dan berbahaya bila tak terverifikasi uji).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada komponen tidak langsing; bila komponen rentan tekuk, periksa kestabilan kolom dari Buku 41.</p>
+  <h4>Keterkaitan</h4><p>Mengambil prasyarat tekuk kolom Buku 41 dan melengkapi analisis kuadran pertama Bab 2 hingga Bab 6. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Garis Luluh Tekan Kuadran Kedua dan Risiko Deformasi Plastis</h3></summary>
+  <p><strong>Catatan:</strong> Membatasi sisi kiri diagram Haigh agar komponen tidak gepeng atau tekuk lokal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai spektrum Beban Kerja Bertingkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk spektrum Beban Kerja Bertingkat</li>
-    <li>Pokok penghitungan Fraksi Umur Terpakai pada subbab ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: retak permukaan, bunyi tidak normal, retak permukaan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memplot garis batas |sigma_m| + sigma_a = S_yc pada kuadran kedua.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Persamaan garis luluh tekan: -sigma_m + sigma_a = S_yc.</li>
+    <li>Perbedaan S_yc dan S_yt pada material tertentu.</li>
+    <li>Pemeriksaan paralel n_f vs n_yc.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — spektrum Beban Kerja Bertingkat; penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai diambil kasus yang memuat spektrum Beban Kerja Bertingkat, lalu spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data spektrum Beban Kerja Bertingkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah, kekeliruan khas pembaca adalah tertukar antara spektrum Beban Kerja Bertingkat dan penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S_yc (MPa): kuat luluh tekan (untuk baja liat umumnya dianggap S_yc ≈ Sy).</p>
+  <h4>Rumus &amp; prosedur</h4><p>n_yc = S_yc / (sigma_a - sigma_m) untuk sigma_m < 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (S_yc = 420 MPa, Se = 250 MPa) mengalami sigma_m = -200 MPa dan sigma_a = 180 MPa. Cek luluh tekan: n_yc = 420 / (180 - (-200)) = 1,105. Cek lelah: n_f = 250/180 = 1,389. Luluh tekan yang mengendalikan desain. Latihan: tentukan sigma_m tekan maksimum agar n_yc = 1,2 pada sigma_a = 150 MPa (kunci: sigma_m = -200 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Untuk besi cor dan material rapuh, kekuatan tekan jauh melampaui tarik sehingga batasnya berbeda (Subbab 9C).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi garis Langer kuadran pertama dari Bab 6. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>C. Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Pemodelan Tegangan Sisa Tekan dari Shot Peening dan Rolling</h3></summary>
+  <p><strong>Catatan:</strong> Memperlakukan tegangan sisa tekan permukaan seperti pergeseran sigma_m ke arah kiri.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrum Beban Kerja Bertingkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk spektrum Beban Kerja Bertingkat</li>
-    <li>Pokok penghitungan Fraksi Umur Terpakai pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: perkakas pemasangan, alasan kandidat gugur, syarat pelumasan awal</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung peningkatan faktor keamanan akibat penambahan tegangan sisa tekan terukur.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Konsep superposisi sigma_m,eff = sigma_m,aplikasi + sigma_res.</li>
+    <li>Metode shot peening, cold rolling, dan carburizing.</li>
+    <li>Risiko relaksasi tegangan sisa bila terjadi luluh lokal.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — spektrum Beban Kerja Bertingkat; penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrum Beban Kerja Bertingkat dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrum Beban Kerja Bertingkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huber 1904 meletakkan dasar teori energi distorsi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>sigma_res (MPa): tegangan sisa permukaan (bernilai negatif bila tekan); sigma_m,eff (MPa): tegangan rata-rata efektif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sigma_m,eff = sigma_m + sigma_res. Substitusikan sigma_m,eff ke rumus Modified Goodman (dengan batas bawah sigma_m,eff = 0 bila konservatif).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pegas daun (Se = 280 MPa, Sut = 1100 MPa) bekerja dengan sigma_m = 320 MPa dan sigma_a = 180 MPa (n_f awal = 1,071). Setelah shot peening menghasilkan sigma_res = -180 MPa, maka sigma_m,eff = 140 MPa dan n_f naik menjadi 1,298 (+21,2%). Latihan: hitung n_f bila sigma_res = -250 MPa (kunci: n_f = 1,415).</p>
+  <h4>Batas Cakupan</h4><p>Efek tegangan sisa hanya bertahan bila suhu operasi rendah dan tidak terjadi luluh bolak-balik yang merelaksasinya.</p>
+  <h4>Keterkaitan</h4><p>Menjadi opsi perlakuan permukaan dalam keputusan desain Bab 19. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 3 & 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>D. Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Analisis Kesalahan Ekstrapolasi Lurus Goodman ke Kuadran Tekan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahaya mengekstrapolasi garis lurus Goodman melampaui sumbu vertikal tanpa batas datar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil spektrum Beban Kerja Bertingkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk spektrum Beban Kerja Bertingkat</li>
-    <li>Pokok penghitungan Fraksi Umur Terpakai pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, pemeriksaan orde besaran, nama pemeriksa dan tanggal</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi mengapa garis lurus Goodman yang diperpanjang ke kiri terlalu optimis pada baja paduan tinggi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Bukti uji eksperimen yang cenderung mendatar atau melengkung landai di kuadran tekan.</li>
+    <li>Kepekaan terhadap cacat mikro dan geser internal pada beban tekan tinggi.</li>
+    <li>Rekomendasi standar desain untuk memotong garis di sigma_a = Se.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — spektrum Beban Kerja Bertingkat; penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrum Beban Kerja Bertingkat dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrum Beban Kerja Bertingkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Over-estimasi amplitudo: selisih nilai garis ekstrapolasi Se*(1 - sigma_m/Sut) terhadap garis datar Se.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selisih persen ekstrapolasi semu = (|sigma_m| / Sut) * 100%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada baja Sut = 800 MPa, Se = 320 MPa, dan sigma_m = -240 MPa, ekstrapolasi garis lurus Goodman memberi batas amplitudo 416,0 MPa (+30,0% di atas Se). Jika cacat permukaan ada, desain ini berisiko gagal dini. Latihan: berapa batas yang disarankan Shigley untuk desain konservatif? (kunci: 320,0 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Hanya material uji tertentu dengan sertifikasi khusus (seperti pegas katup teruji) yang boleh mengambil kredit kuadran tekan.</p>
+  <h4>Keterkaitan</h4><p>Mempertegas batas domain dari Subbab 3A. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil nilai n_f > 1 di kuadran tekan menggunakan ekstrapolasi miring Goodman pada komponen yang belum diuji kelelahan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Cek Cepat Kombinasi Beban Tekan Siklik dan Stabilitas Kolom</h3></summary>
+  <p><strong>Catatan:</strong> Integrasi aturan lelah kuadran tekan dengan beban tekuk kritis Euler/Johnson.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Pada akhir subbab, pembaca sanggup membedakan spektrum Beban Kerja Bertingkat dari penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk spektrum Beban Kerja Bertingkat</li>
-    <li>Pokok penghitungan Fraksi Umur Terpakai pada subbab ini</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, tanda tegangan terbalik, diameter dalam dan luar tertukar</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi apakah batang tekan langsing gagal lebih dulu karena lelah atau karena tekuk.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Perhitungan tegangan puncak tekan sigma_max,c = |sigma_min|.</li>
+    <li>Pembandingan terhadap tegangan kritis tekuk sigma_cr dari Buku 41.</li>
+    <li>Prioritas pengecekan untuk batang penggerak (connecting rod).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — spektrum Beban Kerja Bertingkat; penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrum Beban Kerja Bertingkat dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrum Beban Kerja Bertingkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Huber 1904 meletakkan dasar teori energi distorsi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_buckling = sigma_cr / |sigma_min| (-): faktor keamanan tekuk pada siklus tekan puncak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil faktor keamanan akhir batang tekan sebagai n_min = min(n_f, n_yc, n_buckling).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: batang penggerak memiliki Se = 240 MPa, S_yc = 400 MPa, sigma_cr tekuk = 260 MPa, memikul sigma_max = 60 MPa dan sigma_min = -220 MPa (sigma_m = -80 MPa, sigma_a = 140 MPa). Diperoleh n_f = 1,714, n_yc = 1,818, dan n_buckling = 1,182. Tekuk yang paling kritis! Latihan: hitung n_buckling jika penampang diperkaku sehingga sigma_cr = 380 MPa (kunci: n_buckling = 1,727).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup tekuk dinamik impak frekuensi tinggi.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan kembali konsep Buku 41 ke dalam alur cek kelelahan Buku 43. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok spektrum Beban Kerja Bertingkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk spektrum Beban Kerja Bertingkat</li>
-    <li>Pokok penghitungan Fraksi Umur Terpakai pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: syarat pembatal keputusan, margin keamanan terpilih, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (spektrum Beban Kerja Bertingkat; penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai yang memuat spektrum Beban Kerja Bertingkat: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada spektrum Beban Kerja Bertingkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises: energi distorsi menyamai uji tarik uniaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Pada akhir subbab, pembaca sanggup membedakan spektrum Beban Kerja Bertingkat dari penghitungan Fraksi Umur Terpakai: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk spektrum Beban Kerja Bertingkat</li>
-    <li>Pokok penghitungan Fraksi Umur Terpakai pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), sudut tekan (derajat), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (spektrum Beban Kerja Bertingkat; penghitungan Fraksi Umur Terpakai: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus spektrum Beban Kerja Bertingkat dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data spektrum Beban Kerja Bertingkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai untuk dipakai pada bab berikutnya, "Pemilihan Kriteria untuk Material Liat dan Material Rapuh". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai: Notasi, Simbol, dan Satuannya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam spektrum Beban Kerja Bertingkat dan Penghitungan Fraksi Umur Terpakai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Pemilihan Kriteria untuk Material Liat dan Material Rapuh</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui pemilihan Kriteria untuk Material Liat dan Material Rapuh; Pemilihan Kriteria untuk Material Liat dan Material Rapuh; Pemilihan Kriteria untuk Material Liat dan Material Rapuh; Pemilihan Kriteria untuk Material Liat dan Material Rapuh. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Kriteria Smith-Watson-Topper dan Pemilihan Model untuk Material Rapuh</h2></summary>
+<p><strong>Catatan:</strong> Memperluas cakupan kriteria ke parameter energi regangan-tegangan SWT serta modifikasi khusus untuk material rapuh seperti besi cor kelabu.</p>
   <details>
-  <summary><h3>A. Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Persamaan Parameter Smith-Watson-Topper (SWT) dan Bentuk Tegangan Ekivalen</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan tegangan puncak dan amplitudo dalam satu parameter perkalian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Kriteria untuk Material Liat dan Material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemilihan Kriteria untuk Material Liat dan Material Rapuh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pemilihan Kriteria untuk Material Liat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemilihan Kriteria untuk Material Liat</li>
-    <li>Pokok material Rapuh pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: catatan pada lembar hitung, sumber selisih utama, toleransi selisih persen</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung tegangan amplitudo terbalik ekivalen menggunakan rumus SWT.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Bentuk klasik SWT = sqrt(sigma_max * sigma_a).</li>
+    <li>Hubungan fisik dengan energi bukaan retak.</li>
+    <li>Syarat mutlak bahwa sigma_max harus positif.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Kriteria untuk Material Liat dan Material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — pemilihan Kriteria untuk Material Liat; material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan Kriteria untuk Material Liat dan Material Rapuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Kriteria untuk Material Liat dan Material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Kriteria untuk Material Liat dan Material Rapuh yang memuat pemilihan Kriteria untuk Material Liat: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Kriteria untuk Material Liat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pemilihan Kriteria untuk Material Liat dan Material Rapuh. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemilihan Kriteria untuk Material Liat dan Material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian pemilihan Kriteria untuk Material Liat dan Material Rapuh. Ke depan, hasilnya diteruskan ke "Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tresca: kegagalan saat tegangan geser maksimum tercapai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>sigma_ar,SWT (MPa): tegangan amplitudo terbalik penuh ekivalen menurut SWT; sigma_max = sigma_m + sigma_a.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sigma_ar,SWT = sqrt(sigma_max * sigma_a) untuk sigma_max > 0. Bila sigma_max <= 0, diasumsikan tidak ada kerusakan lelah tarik menurut model SWT.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: siklus berdenyut tarik sigma_max = 300 MPa dan sigma_min = 0 MPa (sigma_a = 150 MPa) menghasilkan sigma_ar,SWT = sqrt(300*150) = 212,13 MPa. Untuk komponen ber-Se = 240 MPa, faktor keamanan SWT adalah n_f = 240/212,13 = 1,131. Latihan: hitung sigma_ar,SWT untuk sigma_max = 280 MPa, sigma_min = 40 MPa (kunci: 183,30 MPa).</p>
+  <h4>Batas Cakupan</h4><p>SWT tidak cocok untuk material dengan kepekaan tekan kuat atau rasio R sangat negatif tanpa kalibrasi tambahan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi alternatif Morrow (Bab 5C) dan menuju konversi ekivalen pada Bab 11. <strong>Sumber:</strong> Smith, Watson, & Topper (1970), A Stress-Strain Function for the Fatigue of Metals, Journal of Materials, 5(4), 767-778.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Penerapan SWT untuk Paduan Aluminium dan Titanium Berkinerja Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa industri kedirgantaraan sering memilih SWT atau Walker dibanding Goodman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pemilihan Kriteria untuk Material Liat dan Material Rapuh. Pada akhir subbab, pembaca sanggup membedakan pemilihan Kriteria untuk Material Liat dari material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam pemilihan Kriteria untuk Material Liat dan Material Rapuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pemilihan Kriteria untuk Material Liat</li>
-    <li>Pokok material Rapuh pada subbab ini</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: baris tabel bergeser, baris tabel bergeser, daftar periksa satu halaman</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan tingkat ketelitian prediksi SWT terhadap Modified Goodman pada paduan aluminium 6061-T6 dan 7075-T6.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Sifat aluminium yang tidak memiliki batas daya tahan mendatar sejati.</li>
+    <li>Penggunaan kekuatan lelah terbatas S_f pada N siklus tertentu (dari Buku 42).</li>
+    <li>Evaluasi ketelitian pada R > 0 tinggi.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — pemilihan Kriteria untuk Material Liat; material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan Kriteria untuk Material Liat dan Material Rapuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Kriteria untuk Material Liat dan Material Rapuh diambil kasus yang memuat pemilihan Kriteria untuk Material Liat, lalu pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Kriteria untuk Material Liat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk pemilihan Kriteria untuk Material Liat dan Material Rapuh. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Kriteria untuk Material Liat dan Material Rapuh dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara pemilihan Kriteria untuk Material Liat dan material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S_f (MPa): kekuatan lelah aluminium pada siklus acuan (misal 5*10^8 siklus).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ganti Se dengan S_f(N) pada rumus Goodman atau bandingkan sigma_ar,SWT langsung terhadap S_f(N).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: aluminium 6061-T6 (Sut = 310 MPa, S_f = 96 MPa pada 5x10^8 siklus) mengalami sigma_max = 140 MPa dan sigma_min = 40 MPa (sigma_m = 90, sigma_a = 50 MPa). Goodman memberi n_f = 1,233. SWT memberi sigma_ar = 83,67 MPa dan n_f = 1,147. Latihan: hitung selisih persen prediksi n_f kedua model (kunci: sekitar 7,4%).</p>
+  <h4>Batas Cakupan</h4><p>Data S_f aluminium wajib dicantumkan bersama jumlah siklus acuan N.</p>
+  <h4>Keterkaitan</h4><p>Terhubung langsung dengan kurva S-N non-ferro pada Buku 42. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Kriteria Kelelahan untuk Material Rapuh (Besi Cor Kelabu)</h3></summary>
+  <p><strong>Catatan:</strong> Modifikasi garis batas lelah akibat asimetri kuat tarik vs kuat tekan yang sangat besar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pemilihan Kriteria untuk Material Liat dan Material Rapuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Kriteria untuk Material Liat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pemilihan Kriteria untuk Material Liat</li>
-    <li>Pokok material Rapuh pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: angka terpilih untuk gambar kerja, biaya dan ketersediaan, kemudahan pasang dan ganti</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan kriteria Goodman yang dimodifikasi dan Smith-Dolan untuk material rapuh.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Perbedaan perilaku besi cor kelabu terhadap baja liat (S_uc sekitar 3 hingga 4 kali S_ut).</li>
+    <li>Ketiadaan luluh sehingga garis Langer tidak digunakan.</li>
+    <li>Persamaan kuadran tarik dan kuadran tekan besi cor.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — pemilihan Kriteria untuk Material Liat; material Rapuh: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan Kriteria untuk Material Liat dan Material Rapuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemilihan Kriteria untuk Material Liat dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemilihan Kriteria untuk Material Liat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan Kriteria untuk Material Liat dan Material Rapuh hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S_ut (MPa): kuat tarik ultimit besi cor; S_uc (MPa): kuat tekan ultimit; S_e (MPa): batas daya tahan lentur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada sigma_m >= 0 (Shigley Bagian 6-15): sigma_a/Se + sigma_m/Sut = 1. Pada sigma_m < 0: perhatikan kecenderungan kenaikan garis menuju batas tekan yang jauh lebih tinggi daripada S_ut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: besi cor ASTM 30 (Sut = 214 MPa, Suc = 752 MPa, Se = 96 MPa) memikul sigma_a = 45 MPa dan sigma_m = 60 MPa. Dengan garis Goodman: n_f = 1 / (45/96 + 60/214) = 1,335. Latihan: tentukan batas sigma_a pada sigma_m = 100 MPa (kunci: 51,1 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Pada material rapuh selalu terapkan Kf penuh pada sigma_a maupun sigma_m (tanpa reduksi luluh lokal).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi batas cakupan material rapuh pada buku ini. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Kriteria Walker dengan Parameter Kepekaan Tegangan Rata-Rata gamma</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal parameter kalibrasi eksperimental yang menjembatani Goodman dan SWT.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Kriteria untuk Material Liat dan Material Rapuh: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pemilihan Kriteria untuk Material Liat dan Material Rapuh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pemilihan Kriteria untuk Material Liat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pemilihan Kriteria untuk Material Liat</li>
-    <li>Pokok material Rapuh pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: kekasaran permukaan Ra (µm), tegangan izin (MPa), putaran poros (rpm)</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memahami arti fisik eksponen gamma Walker dalam pemodelan kurva R != -1.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Bentuk persamaan sigma_ar = sigma_max^(1-gamma) * sigma_a^gamma.</li>
+    <li>Kasus khusus gamma = 0,5 yang tepat sama dengan SWT.</li>
+    <li>Keterkaitan gamma dengan kepekaan material terhadap tegangan rata-rata.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemilihan Kriteria untuk Material Liat dan Material Rapuh: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (pemilihan Kriteria untuk Material Liat; material Rapuh: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada pemilihan Kriteria untuk Material Liat dan Material Rapuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemilihan Kriteria untuk Material Liat dan Material Rapuh: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan Kriteria untuk Material Liat dan Material Rapuh yang memuat pemilihan Kriteria untuk Material Liat: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemilihan Kriteria untuk Material Liat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pemilihan Kriteria untuk Material Liat dan Material Rapuh. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pemilihan Kriteria untuk Material Liat dan Material Rapuh: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>gamma (-): parameter material empiris Walker (tipikal baja liat: 0,4 hingga 0,7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>sigma_ar = sigma_max^(1-gamma) * sigma_a^gamma = sigma_a * [ 2 / (1 - R) ]^(1-gamma).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk R = 0, sigma_a = 120 MPa (sigma_max = 240 MPa), dan gamma = 0,6: sigma_ar = 240^0,4 * 120^0,6 = 158,34 MPa. Bandingkan dengan gamma = 0,5 (SWT): 169,71 MPa. Latihan: hitung sigma_ar jika gamma = 0,7 (kunci: 147,7 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Nilai gamma harus diambil dari data eksperimen paduan spesifik, bukan ditebak sembarangan.</p>
+  <h4>Keterkaitan</h4><p>Memberikan wawasan lanjut bagi pembaca yang menggunakan perangkat lunak CAE. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Matriks Pemilihan Kriteria Berdasarkan Jenis Material dan Ketersediaan Data</h3></summary>
+  <p><strong>Catatan:</strong> Panduan ringkas memilih satu kriteria kerja yang tepat tanpa kebingungan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemilihan Kriteria untuk Material Liat dan Material Rapuh: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemilihan Kriteria untuk Material Liat dan Material Rapuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemilihan Kriteria untuk Material Liat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemilihan Kriteria untuk Material Liat</li>
-    <li>Pokok material Rapuh pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: faktor beban aplikasi, sifat material pada suhu kerja, sifat material pada suhu kerja</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih kriteria yang paling tepat dari enam opsi yang dibahas sepanjang Bab 2 hingga Bab 9.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pohon keputusan cepat: liat vs rapuh, baja vs aluminium.</li>
+    <li>Pengaruh ketersediaan data sigma_f_prime dan gamma.</li>
+    <li>Standar konservatif saat data uji komponen terbatas.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemilihan Kriteria untuk Material Liat dan Material Rapuh: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (pemilihan Kriteria untuk Material Liat; material Rapuh: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada pemilihan Kriteria untuk Material Liat dan Material Rapuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemilihan Kriteria untuk Material Liat dan Material Rapuh: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemilihan Kriteria untuk Material Liat dan Material Rapuh: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan Kriteria untuk Material Liat dan Material Rapuh diambil kasus yang memuat pemilihan Kriteria untuk Material Liat, lalu pemilihan Kriteria untuk Material Liat dan Material Rapuh: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemilihan Kriteria untuk Material Liat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemilihan Kriteria untuk Material Liat dan Material Rapuh: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan Kriteria untuk Material Liat dan Material Rapuh hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemilihan Kriteria untuk Material Liat dan Material Rapuh: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pemilihan Kriteria untuk Material Liat dan Material Rapuh: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemilihan Kriteria untuk Material Liat dan Material Rapuh untuk dipakai pada bab berikutnya, "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemilihan Kriteria untuk Material Liat dan Material Rapuh dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Pohon keputusan: baja liat umum -> Modified Goodman + Langer; kode poros -> ASME-Elliptic + Langer; analisis forensik rata-rata -> Gerber; aluminium -> SWT/Walker; besi cor -> Goodman tanpa Langer.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan sifat material dan tingkat risiko terlebih dahulu, lalu dokumentasikan alasan pemilihan model dalam laporan teknis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kasus pemilihan untuk poros transmisi industri dari baja AISI 1045 (risiko sedang, tanpa data uji komponen). Rekomendasi: Modified Goodman + Langer dengan target n_f >= 1,5. Kasus kedua: braket pesawat aluminium 7075-T6 dengan data uji multi-R tersedia -> rekomendasi: SWT/Walker. Latihan: tentukan pilihan untuk pengait kerekan baja kritis (kunci: Soderberg atau Goodman dengan faktor keamanan tinggi).</p>
+  <h4>Batas Cakupan</h4><p>Bukan pengganti aturan kode industri spesifik (ASME BPVC, DNV, atau Eurocode) bila proyek terikat regulasi.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian pertama buku (kriteria satu siklus) sebelum memasuki aplikasi takik dan beban gabungan di Bab 10 hingga Bab 14. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik; Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik; Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik; Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Penerapan Faktor Konsentrasi Tegangan Lelah pada Komponen Berfluktuasi</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan cara memasang Kf dan Kfm ke komponen tegangan amplitudo dan rata-rata sesuai pendekatan konservatif dan luluh lokal.</p>
   <details>
-  <summary><h3>A. Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>A. Perbedaan Penempatan Kf pada Komponen Dinamik dan Statik</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa semua teori sepakat mengalikan Kf pada sigma_a tetapi berbeda pendapat pada sigma_m.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: torsi terpasang (N·m), kekasaran permukaan Ra (µm), diameter nominal (mm)</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menulis tegangan lokal maksimum yang masuk ke diagram Haigh.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Penerapan universal sigma_a,lokal = Kf * sigma_a,nom.</li>
+    <li>Perbedaan Kfm untuk material liat vs rapuh.</li>
+    <li>Rujukan asal nilai Kf dari sensitivitas takik Buku 39.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Ke depan, hasilnya diteruskan ke "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>sigma_a,nom, sigma_m,nom (MPa): tegangan nominal; Kf (-): faktor konsentrasi tegangan lelah; Kfm (-): faktor untuk tegangan rata-rata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sigma_a = Kf * sigma_a,nom; sigma_m = Kfm * sigma_m,nom.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: batang baja bertakik (Kf = 1,75) memikul sigma_a,nom = 80 MPa dan sigma_m,nom = 110 MPa. Tegangan amplitudo lokal pasti sebesar 140,0 MPa. Jika material rapuh, sigma_m lokal = 192,5 MPa. Latihan: berapa sigma_a lokal jika Kf naik menjadi 2,10? (kunci: 168,0 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Penurunan geometri Kt dan kurva sensitivitas takik q tetap berada di Buku 39.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan input langsung dari Buku 39 ke dalam persamaan Bab 3 hingga Bab 5. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>B. Pendekatan Konservatif (Kfm = Kf) pada Material Liat dan Rapuh</h3></summary>
+  <p><strong>Catatan:</strong> Metode paling sederhana yang direkomendasikan Shigley untuk desain awal aman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: rentang putaran operasi, faktor beban aplikasi, sifat material pada suhu kerja</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan metode Kfm = Kf dan mengecek batas keamanannya.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Substitusi Kf ke kedua suku Goodman.</li>
+    <li>Kesederhanaan aljabar untuk iterasi cepat.</li>
+    <li>Dampak jika komponen justru berukuran terlalu besar.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik yang memuat pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_f,konservatif (-): faktor keamanan dengan Kf dipasang penuh pada sigma_a maupun sigma_m.</p>
+  <h4>Rumus &amp; prosedur</h4><p>n_f = 1 / [ Kf*(sigma_a,nom/Se + sigma_m,nom/Sut) ] untuk Modified Goodman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Se = 240 MPa, Sut = 600 MPa, Kf = 1,60) memikul sigma_a,nom = 70 MPa dan sigma_m,nom = 90 MPa. Tanpa Kf: n_f = 2,264. Dengan Kf penuh: n_f = 1,415. Latihan: hitung n_f konservatif jika Kf = 2,00 (kunci: n_f = 1,132).</p>
+  <h4>Batas Cakupan</h4><p>Untuk material liat dengan beban puncak mendekati luluh, metode ini mungkin terlalu konservatif sehingga dapat dibandingkan dengan Subbab 10C.</p>
+  <h4>Keterkaitan</h4><p>Menjadi batas bawah bagi evaluasi luluh lokal di subbab berikutnya. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>C. Aturan Tiga Kasus Dowling untuk Menentukan Kfm pada Material Liat</h3></summary>
+  <p><strong>Catatan:</strong> Metode fisik yang memperhitungkan redistribusi tegangan akibat luluh lokal di dasar takik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan defleksi atau kekakuan, pemeriksaan satuan tiap langkah</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih nilai Kfm tepat dari tiga rentang kondisi luluh.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kasus 1: elastis penuh (Kfm = Kf).</li>
+    <li>Kasus 2: luluh lokal sebagian (Kfm = (Sy - Kf*|sigma_a,nom|)/|sigma_m,nom|).</li>
+    <li>Kasus 3: luluh pada amplitudo saja (Kfm = 0).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik diambil kasus yang memuat pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah, lalu pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>sigma_max,lokal = Kf * (sigma_a,nom + sigma_m,nom) (MPa).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila Kf*(sigma_a + sigma_m) <= Sy, pakai Kfm = Kf. Bila Kf*(sigma_a + sigma_m) > Sy dan Kf*sigma_a < Sy, pakai Kfm = (Sy - Kf*sigma_a)/sigma_m. Bila Kf*sigma_a >= Sy, pakai Kfm = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja liat (Sy = 420 MPa, Kf = 2,0) mengalami sigma_a,nom = 120 MPa, sigma_m,nom = 140 MPa. Cek 2,0*(120+140) = 520 MPa > 420 MPa (terjadi luluh lokal). Cek 2,0*120 = 240 MPa < 420 MPa. Maka Kfm = (420 - 240)/140 = 1,286. Latihan: tentukan Kfm bila sigma_a,nom = 220 MPa (kunci: Kfm = 0).</p>
+  <h4>Batas Cakupan</h4><p>Khusus logam liat dengan keuletan memadai; dilarang diterapkan pada besi cor atau baja getas.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan rumus awal Subbab 6C. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>D. Perbandingan Hasil n_f antara Kfm = Kf, Kfm Dowling, dan Kfm = 1</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan spektrum faktor keamanan berdasarkan asumsi takik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: interpolasi antarbaris, skala sumbu grafik, pembulatan ke arah aman</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menilai seberapa besar perbedaan desain akibat pemilihan model Kfm.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pengujian satu kasus pelat berlubang dengan beban tarik berdenyut.</li>
+    <li>Mengapa Kfm = 1 (mengabaikan takik pada sigma_m) hanya boleh bila ada bukti luluh penuh.</li>
+    <li>Dokumentasi pilihan konservatif vs optimal.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik diambil kasus yang memuat pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel, lalu pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Rentang ketidakpastian pemodelan takik: selisih relatif antara n_f Kfm = Kf dan n_f Kfm Dowling.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ketiga nilai n_f pada titik operasi identik menggunakan Modified Goodman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Sut = 620 MPa, Sy = 420 MPa, Se = 240 MPa, Kf = 2,0) pada sigma_a,nom = 100 MPa, sigma_m,nom = 130 MPa. Kfm = 2,0: n_f = 0,798. Kfm Dowling = (420-200)/130 = 1,692: n_f = 0,842. Kfm = 1,0: n_f = 0,959. Latihan: periksa apakah ada indikasi gagal pada pendekatan Kfm = 2,0 (kunci: ya, n_f = 0,798 < 1).</p>
+  <h4>Batas Cakupan</h4><p>Saat ragu terhadap perilaku material nyata di lapangan, pilih pendekatan konservatif.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bagian verifikasi kritis sebelum studi kasus poros pada Bab 13. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>E. Takik Ganda dan Konsentrasi Tegangan pada Bahu Poros Berjari-Jari Kecil</h3></summary>
+  <p><strong>Catatan:</strong> Menangani lokasi kritis dengan beberapa fitur geometri berdekatan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik</li>
-    <li>Kegiatan pokok: merekam kriteria penentu, nilai kerja, dan margin tersisa</li>
-    <li>Data kunci: kriteria kekakuan, pencatatan angka penentu, faktor keamanan akibat gagal</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghindari kesalahan mengalikan dua nilai Kf berbeda secara serentak tanpa analisis interaksi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Prinsip jari-jari fillet bahu poros sebagai pengurang Kf utama.</li>
+    <li>Pemilihan satu lokasi kritis paling dominan untuk dianalisis.</li>
+    <li>Kapan fitur alur pasak (keyway) lebih kritis daripada fillet.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik diambil kasus yang memuat pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman, lalu pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Kf,bahu dan Kf,pasak: faktor konsentrasi tegangan lelah yang dievaluasi pada dua penampang berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung n_f terpisah pada setiap lokasi kritis (bahu dan alur pasak) dengan diameter lokal masing-masing, lalu ambil nilai minimumnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bahu poros d = 30 mm (Kf = 1,65, M_a = 120 N.m, M_m = 150 N.m) dan alur pasak d = 34 mm (Kf = 2,14, M_a = 100 N.m, M_m = 120 N.m). Tegangan nominal bahu: sigma_a = 45,3 MPa (lokal 74,7 MPa). Nominal pasak: sigma_a = 25,9 MPa (lokal 55,5 MPa). Bahu poros lebih kritis! Latihan: hitung ulang jika jari-jari bahu diperbesar sehingga Kf turun ke 1,35 (kunci: alur pasak menjadi penentu).</p>
+  <h4>Batas Cakupan</h4><p>Jika dua takik sangat berdekatan (jarak < 1 kali kedalaman takik), gunakan simulasi elemen hingga (FEA).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri poros ke keputusan revisi fillet pada Bab 19. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil Kf tertinggi dari satu titik dan menggabungkannya dengan momen lentur tertinggi dari titik poros yang berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>F. Perlakuan Khusus Komponen Berlubang dan Sambungan Baut pada Beban Tarik</h3></summary>
+  <p><strong>Catatan:</strong> Aplikasi Kfm pada pelat sambungan bertumpuk dengan konsentrasi lubang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: panas berlebih, retak permukaan, bunyi tidak normal</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung luas bersih dan faktor keamanan lelah pelat berlubang.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Perbedaan tegangan bruto vs tegangan bersih pada penampang lubang.</li>
+    <li>Penentuan Kt dari rasio diameter lubang terhadap lebar pelat.</li>
+    <li>Cek paralel geser dan tumpu baut (rujuk Buku 11/12 bila perlu).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik untuk dipakai pada bab berikutnya, "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Kf Kelelahan pada Tegangan Amplitudo Lokal Takik: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>A_net = (w - d_h)*t (mm^2): luas penampang bersih pelat berlubang lebar w dan tebal t.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sigma_a,nom = F_a / A_net dan sigma_m,nom = F_m / A_net, lalu terapkan Kf pada Modified Goodman.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pelat baja (w = 80 mm, t = 10 mm, d_h = 20 mm, A_net = 600 mm^2, Kf = 2,1, Se = 220 MPa, Sut = 580 MPa) ditarik oleh F_a = 18 kN dan F_m = 27 kN. Nominal: sigma_a = 30,0 MPa, sigma_m = 45,0 MPa. Dengan Kf penuh: sigma_a,lokal = 63,0 MPa, sigma_m,lokal = 94,5 MPa. Diperoleh n_f = 2,226. Latihan: hitung n_f bila lebar pelat dinaikkan ke 100 mm dengan Kf = 2,2 (kunci: n_f = 2,844).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup fretting fatigue pada kontak baut yang kendor.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani pembahasan takik ke konversi tegangan ekivalen di Bab 11. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 3 & 9, Wiley.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model; Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model; Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model; Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Konversi Tegangan Fluktuasi ke Tegangan Ekivalen Terbalik Penuh</h2></summary>
+<p><strong>Catatan:</strong> Mengubah pasangan (sigma_m, sigma_a) menjadi satu nilai tegangan amplitudo ekivalen sigma_ar agar dapat dihubungkan kembali ke kurva S-N Buku 42.</p>
   <details>
-  <summary><h3>A. Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>A. Konsep Tegangan Terbalik Ekivalen sigma_ar dari Garis Goodman</h3></summary>
+  <p><strong>Catatan:</strong> Menarik garis lurus sejajar batas Goodman dari titik kerja hingga memotong sumbu vertikal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Pada akhir subbab, pembaca sanggup membedakan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: baris beban terdekat, daerah larangan ekstrapolasi, nomor tabel dan edisi standar</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung sigma_ar dari kombinasi tegangan rata-rata dan amplitudo.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Persamaan sigma_ar = sigma_a / (1 - sigma_m/Sut).</li>
+    <li>Arti fisik: tegangan bolak-balik murni (R = -1) yang menghasilkan umur sama.</li>
+    <li>Kegunaan utama untuk estimasi umur terbatas.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Ke depan, hasilnya diteruskan ke "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem von Mises 15 persen lebih akurat pada geser murni, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>sigma_ar (MPa): tegangan amplitudo terbalik penuh ekivalen (R = -1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk Modified Goodman: sigma_ar = sigma_a / (1 - sigma_m/Sut) untuk sigma_m < Sut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Sut = 600 MPa) memikul sigma_a = 160 MPa dan sigma_m = 150 MPa. Diperoleh sigma_ar = 160 / (1 - 150/600) = 213,33 MPa. Jika Se = 240 MPa, komponen masih berada di bawah batas lelah; jika Se = 190 MPa, komponen masuk domain umur terbatas! Latihan: hitung sigma_ar bila sigma_m naik ke 240 MPa (kunci: 266,7 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Nilai sigma_ar tidak valid jika sigma_m >= Sut atau bila tegangan puncak melampaui Sy.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung kriteria tegangan rata-rata Buku 43 ke persamaan Basquin Buku 42. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>B. Tegangan Terbalik Ekivalen dari Kriteria Gerber, Soderberg, dan ASME</h3></summary>
+  <p><strong>Catatan:</strong> Rumus konversi paralel untuk ketiga kriteria selain Goodman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: batas suhu operasi, pencatatan angka penentu, kriteria kekakuan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung sigma_ar dengan konsisten sesuai kriteria yang dipilih tim desain.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Soderberg: sigma_ar = sigma_a / (1 - sigma_m/Sy).</li>
+    <li>Gerber: sigma_ar = sigma_a / (1 - (sigma_m/Sut)^2).</li>
+    <li>ASME-Elliptic: sigma_ar = sigma_a / sqrt(1 - (sigma_m/Sy)^2).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model yang memuat kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises 15 persen lebih akurat pada geser murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Konsistensi model: kriteria untuk menghitung sigma_ar harus sama dengan kriteria yang digunakan menentukan faktor keamanan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan (sigma_m, sigma_a) ke rumus sigma_ar pilihan lalu bandingkan terhadap kurva S-N (Se atau a*N^b).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Sut = 600, Sy = 400 MPa) memikul sigma_a = 150 MPa, sigma_m = 120 MPa. Goodman: 187,5 MPa; Soderberg: 214,3 MPa; Gerber: 156,2 MPa; ASME: 157,2 MPa. Latihan: urutkan keempat hasil dari paling konservatif (kunci: Soderberg > Goodman > ASME > Gerber).</p>
+  <h4>Batas Cakupan</h4><p>Hindari mencampur sigma_ar Goodman dengan umur eksperimen kalibrasi Gerber dalam satu laporan.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan input tegangan ekivalen untuk perhitungan umur N di Subbab 11C. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>C. Menghitung Umur Lelah Terbatas N menggunakan Persamaan Basquin</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan sigma_ar dengan koefisien Basquin (a, b) dari Buku 42.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Pada akhir subbab, pembaca sanggup membedakan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: bunyi tidak normal, pitting atau skor, perubahan warna permukaan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung prediksi jumlah siklus sampai gagal untuk beban berfluktuasi beramplitudo tinggi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Rumus a = (f*Sut)^2 / Se dan b = -(1/3)*log10(f*Sut/Se).</li>
+    <li>Inversi Basquin: N = (sigma_ar / a)^(1/b).</li>
+    <li>Batas validitas rentang 10^3 <= N <= 10^6 siklus.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model yang memuat kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>a (MPa), b (-): konstanta kurva S-N Basquin (lihat Buku 42); f (-): fraksi kekuatan pada 10^3 siklus; N (siklus): umur prediksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sigma_ar, cek apakah sigma_ar > Se. Bila ya dan sigma_ar < f*Sut, hitung N = (sigma_ar / a)^(1/b).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Sut = 600 MPa, f = 0,9, Se = 200 MPa) memberi a = 540^2/200 = 1.458,00 MPa dan b = -0,14379. Untuk sigma_a = 180 MPa dan sigma_m = 180 MPa, Goodman memberi sigma_ar = 257,14 MPa. Maka N = (257,14/1458)^(1/-0,14379) = 174.154 siklus. Latihan: berapa umur N jika sigma_m turun menjadi 120 MPa? (kunci: sekitar 438.900 siklus).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan di bawah 10^3 siklus termasuk low-cycle fatigue (LCF) dan memerlukan metode regangan-umur.</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi wajib sebelum menjumlahkan fraksi siklus n_i/N_i pada aturan Palmgren-Miner Bab 15. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>D. Konversi Umur Lelah Menjadi Jam Operasi atau Kilometer Tempuh</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan siklus abstrak N menjadi jadwal perawatan nyata di lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Pada akhir subbab, pembaca sanggup membedakan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: kode seri katalog, batas putaran katalog, ukuran pasang dan suaian</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung masa pakai komponen dalam jam, hari, atau kilometer operasi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Hubungan antara putaran poros rpm dan siklus per menit.</li>
+    <li>Komponen dengan beberapa siklus beban per satu putaran.</li>
+    <li>Penetapan interval inspeksi preventif.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model diambil kasus yang memuat kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan, lalu kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan, kekeliruan khas pembaca adalah tertukar antara kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_rpm (putaran/menit): kecepatan putar; k_c (-): jumlah siklus tegangan per putaran; L_jam (jam): umur operasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>L_jam = N / (60 * n_rpm * k_c).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros berputar pada 1500 rpm (k_c = 1 siklus/putaran) memiliki umur prediksi N = 180.000 siklus. Maka L_jam = 180.000 / (60 * 1500) = 2,00 jam (gagal sangat cepat!). Jika rpm diturunkan atau diameter diperbesar sehingga N = 9,0e6 siklus, umur menjadi 100,0 jam. Latihan: hitung L_jam bila satu putaran memuat 2 puncak beban (kunci: separuh waktu semula).</p>
+  <h4>Batas Cakupan</h4><p>Diasumsikan kecepatan putar konstan tanpa waktu henti maupun lonjakan start-stop.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan keluaran analitis Bab 11 ke evaluasi jadwal pemeliharaan Bab 16. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 3 & 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>E. Periksa Ulang: Apakah Tegangan Ekivalen Berada di Luar Wilayah Basquin</h3></summary>
+  <p><strong>Catatan:</strong> Prosedur penanganan bila sigma_ar terlalu tinggi atau terlalu rendah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: kondisi batas idealisasi, toleransi selisih persen, pembanding dua kriteria</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghindari ekstrapolasi salah ketika N keluar dari rentang 10^3 hingga 10^6 siklus.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kasus sigma_ar <= Se: umur tak terbatas (baja).</li>
+    <li>Kasus sigma_ar >= f*Sut: gagal di bawah 1000 siklus (LCF atau luluh statik).</li>
+    <li>Tindakan koreksi jika hasil perhitungan tidak realistis.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Batas domain Basquin baja karbon: Se < sigma_ar < f*Sut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan pemeriksaan cabang sebelum menghitung pangkat 1/b untuk mencegah kesalahan numerik atau prediksi tak bermakna.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila sigma_ar = 560 MPa pada baja dengan f*Sut = 540 MPa, rumus Basquin memberi N < 1000 siklus (777 siklus). Desain ini tidak sah sebagai analisis HCF dan harus didesain ulang. Latihan: sebutkan batas umur untuk sigma_ar = 195 MPa bila Se = 200 MPa (kunci: tak terbatas).</p>
+  <h4>Batas Cakupan</h4><p>Khusus baja; logam non-ferro tidak memiliki batas datar Se sejati.</p>
+  <h4>Keterkaitan</h4><p>Menjadi gerbang keamanan numerik sebelum aturan Miner Bab 15. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
+  <h4>Kesalahan umum</h4><p>Menulis prediksi umur seperti N = 12 siklus dari rumus Basquin HCF tanpa menyadari bahwa komponen sudah memasuki rezim plastis LCF.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, koreksi setempat yang sah, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model diambil kasus yang memuat kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model</li>
-    <li>Kegiatan pokok: menulis kandidat gugur beserta angka penyebab gugurnya</li>
-    <li>Data kunci: margin keamanan terpilih, tanggal serta pemberi persetujuan, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model diambil kasus yang memuat kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir, lalu kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model untuk dipakai pada bab berikutnya, "Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan Alasan Teknisnya, kekeliruan khas pembaca adalah tertukar antara kesalahan Menjumlahkan Kerusakan Miner tanpa Urutan Beban sebagai Batas Model: Keputusan Desain Akhir dan alasan Teknisnya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42; Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42; Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42; Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Diagram Batas Lelah Tegangan Geser dan Torsi Berfluktuasi</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan adaptasi diagram Haigh untuk poros torsi, pegas heliks, dan sambungan pasak yang didominasi tegangan geser.</p>
   <details>
-  <summary><h3>A. Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>A. Konversi Parameter Material Normal ke Geser (S_se, S_sy, dan S_su)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan batas lelah dan kekuatan statik tarik dengan ekivalen gesernya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: kapasitas beban dinamis, kode seri katalog, batas putaran katalog</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung parameter geser untuk membuat diagram Haigh torsi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Faktor beban torsi kc = 0,59 (energi distorsi).</li>
+    <li>Hubungan S_sy = 0,577*Sy menurut teori von Mises.</li>
+    <li>Aproksimasi kuat geser ultimit S_su ≈ 0,67*Sut (untuk pegas baja kawat).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42 diambil kasus yang memuat hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan, lalu hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Ke depan, hasilnya diteruskan ke "Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42 dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S_se (MPa): batas daya tahan geser terkoreksi; S_sy (MPa): kuat luluh geser; S_su (MPa): kuat geser ultimit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>S_se = 0,59 * Se_lentur (atau kc = 0,59 dalam rumus Marin); S_sy = 0,577 * Sy; S_su ≈ 0,67 * Sut (umum pada baja kawat pegas).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja poros (Sut = 700 MPa, Sy = 480 MPa, Se_lentur = 260 MPa) memberi S_se = 153,4 MPa, S_sy = 277,0 MPa, dan S_su = 469,0 MPa. Latihan: hitung S_se bila Se_lentur = 300 MPa (kunci: 177,0 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Konstanta 0,67 untuk S_su adalah aproksimasi empiris baja pegas; untuk baja struktur umum cek literatur pabrikan.</p>
+  <h4>Keterkaitan</h4><p>Memakai aturan von Mises Buku 38 dan faktor kc Buku 42. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>B. Persamaan Modified Goodman dan Soderberg dalam Tegangan Geser</h3></summary>
+  <p><strong>Catatan:</strong> Mengadaptasi garis batas lelah langsung pada bidang (tau_m, tau_a).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, data ukur lapangan, data ukur lapangan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor keamanan torsi berfluktuasi tanpa mencampur besaran normal dan geser.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Goodman geser: tau_a/S_se + tau_m/S_su = 1/n_fs.</li>
+    <li>Soderberg geser: tau_a/S_se + tau_m/S_sy = 1/n_fs.</li>
+    <li>Luluh geser: n_ys = S_sy / (tau_a + tau_m).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42 diambil kasus yang memuat hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan, lalu hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42 dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>tau_a, tau_m (MPa): amplitudo dan rata-rata tegangan geser; n_fs (-): faktor keamanan lelah geser.</p>
+  <h4>Rumus &amp; prosedur</h4><p>n_fs = 1 / (tau_a/S_se + tau_m/S_su) dan n_ys = S_sy / (tau_a + tau_m).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros torsi (S_se = 153 MPa, S_su = 469 MPa, S_sy = 277 MPa) mengalami tau_max = 160 MPa dan tau_min = 40 MPa (tau_m = 100 MPa, tau_a = 60 MPa). Goodman geser memberi n_fs = 1,652 dan luluh geser memberi n_ys = 1,731. Latihan: hitung n_fs Soderberg geser (kunci: n_fs = 1,328).</p>
+  <h4>Batas Cakupan</h4><p>Khusus torsi murni tanpa momen lentur; bila lentur hadir bersamaan, gunakan Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan bentuk aljabar Bab 2 dan Bab 3 ke koordinat tegangan geser. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>C. Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>C. Kriteria Zimmerli untuk Pegas Heliks Bertegangan Rata-Rata Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Data batas daya tahan geser independen untuk baja pegas berdiameter kawat kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: tanda tegangan terbalik, arah beban terbalik, pembacaan alat ukur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan kriteria Goodman geser khusus pegas dengan nilai S_sa dan S_sm Zimmerli.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mengapa semua baja pegas karbon/paduan memiliki batas lelah torsi hampir seragam.</li>
+    <li>Nilai standar tak di-peened (S_sa = 241 MPa, S_sm = 379 MPa).</li>
+    <li>Nilai setelah shot peened (S_sa = 398 MPa, S_sm = 534 MPa).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42 diambil kasus yang memuat hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42 dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S_sa, S_sm (MPa): data kekuatan lelah torsi berdenyut dari pengujian Zimmerli (tanpa koreksi faktor Marin tambahan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Menurut Shigley Bab 10: S_se = S_sa / (1 - S_sm/S_su), lalu gunakan tau_a/S_se + tau_m/S_su = 1/n_f.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kawat pegas tak di-peened dengan S_su = 1200 MPa (S_sa = 241, S_sm = 379 MPa) menghasilkan S_se = 241/(1 - 379/1200) = 352,3 MPa. Untuk tau_a = 120 MPa dan tau_m = 450 MPa, n_f = 1,397. Latihan: hitung kenaikan n_f jika pegas di-shot peened (kunci: n_f meningkat signifikan).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku untuk kawat baja pegas diameter di bawah 10 mm dengan data Zimmerli resmi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan langsung bagi studi kasus pegas pada Bab 14. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>D. Pengaruh Tegangan Rata-Rata Geser terhadap Arah Retak Torsi</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa pegas dan poros torsi lebih tahan terhadap torsi rata-rata statik dibanding lentur rata-rata.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42</li>
-    <li>Kegiatan pokok: menjadikan ketersediaan suku cadang penentu akhir kandidat setara</li>
-    <li>Data kunci: biaya dan ketersediaan, perbandingan antar-kandidat, perbandingan antar-kandidat</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan secara ringkas mengapa retak kelelahan torsi kadang menyimpang 45 derajat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Tegangan normal tarik maksimum bekerja pada bidang 45 derajat terhadap sumbu poros.</li>
+    <li>Pengaruh rendahnya tegangan rata-rata geser pada retak Mode II/III.</li>
+    <li>Batas kehati-hatian ketika ada alur pasak tajam.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Modus geser murni bekerja pada poros bulat mulus; takik alur pasak memicu konsentrasi tegangan lokal K_fs.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan K_fs khusus geser pada komponen amplitudo tau_a,nom sebelum masuk ke persamaan Goodman geser.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros torsi ber-alur pasak memiliki K_fs = 1,60. Jika tau_a,nom = 45 MPa dan tau_m,nom = 80 MPa (S_se = 153 MPa, S_su = 469 MPa), maka tau_a,lokal = 72 MPa dan tau_m,lokal = 128 MPa (konservatif), sehingga n_fs = 1,345. Latihan: hitung n_fs jika alur pasak dihilangkan (K_fs = 1,0) (kunci: n_fs = 2,152).</p>
+  <h4>Batas Cakupan</h4><p>Detail mekanika retak 45 derajat dibahas mendalam di Buku 46.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori takik Bab 10 dengan torsi murni. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 3 & 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>E. Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>E. Validasi Desain Poros Penggerak Torsi Berdenyut pada Kompresor</h3></summary>
+  <p><strong>Catatan:</strong> Contoh perhitungan ujung-ke-ujung untuk poros yang hanya memikul torsi satu arah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: tegangan izin (MPa), modul atau diametral pitch, putaran poros (rpm)</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung diameter minimum poros torsi berdenyut dari T_min dan T_max.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Rumus tau = 16*T / (pi*d^3).</li>
+    <li>Identifikasi T_a dan T_m.</li>
+    <li>Pengecekan paralel terhadap batas luluh geser.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi; simbol; dan Satuannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42 yang memuat hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Kriteria Tegangan Rata-Rata dengan Kurva S-N Buku 42 untuk dipakai pada bab berikutnya, "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>T_max, T_min (N.mm): torsi puncak dan lembah; d_min (mm): diameter poros minimum.</p>
+  <h4>Rumus &amp; prosedur</h4><p>d_min = [ (16*n_fs/pi) * (T_a/S_se + T_m/S_su) ]^(1/3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros kompresor memikul T_min = 80 N.m hingga T_max = 320 N.m (T_m = 200 N.m, T_a = 120 N.m) dengan S_se = 150 MPa, S_su = 460 MPa, n_fs = 1,8. Diperoleh d_min = 22,45 mm (pilih 24 mm). Cek luluh geser pada d = 24 mm: tau_max = 117,9 MPa. Latihan: hitung diameter minimum jika target n_fs = 2,2 (kunci: 24,0 mm dibulatkan ke 25 mm).</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan momen lentur dari sabuk/pulley; kombinasi lentur-torsi dituntaskan pada Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Membuka jalan langsung ke analisis kombinasi beban di Bab 13. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus; Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus; Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus; Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Kombinasi Mode Beban Statik dan Dinamik pada Poros Mesin</h2></summary>
+<p><strong>Catatan:</strong> Menggabungkan lentur bolak-balik, torsi konstan, dan aksial melalui metode tegangan ekivalen von Mises sesuai standar Shigley DE-Goodman dan DE-ASME.</p>
   <details>
-  <summary><h3>A. Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>A. Prinsip Energi Distorsi untuk Menggabungkan Tegangan Amplitudo dan Rata-Rata</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa kita menghitung dua tegangan von Mises terpisah: sigma_a_prime dan sigma_m_prime.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Poros dengan Torsi Tetap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk studi Penutup: Poros dengan Torsi Tetap</li>
-    <li>Pokok lentur Bolak-Balik Sekaligus pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: biaya dan ketersediaan, biaya dan ketersediaan, penentu akhir suku cadang</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan komponen amplitudo dan rata-rata von Mises dari lentur, aksial, dan torsi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pemisahan semua komponen menjadi grup bolak-balik vs grup rata-rata.</li>
+    <li>Pemasangan Kf pada komponen lentur/aksial dan K_fs pada torsi.</li>
+    <li>Syarat bahwa faktor beban kc = 1 dipakai karena von Mises telah mengonversi torsi.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — studi Penutup: Poros dengan Torsi Tetap; lentur Bolak-Balik Sekaligus: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus yang memuat studi Penutup: Poros dengan Torsi Tetap: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Poros dengan Torsi Tetap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Ke depan, hasilnya diteruskan ke "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>sigma_a_prime, sigma_m_prime (MPa): tegangan amplitudo dan rata-rata ekivalen von Mises.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sigma_a_prime = sqrt( (Kf*sigma_a_bend + Kf_ax*sigma_a_ax/0,85)^2 + 3*(Kfs*tau_a)^2 ); sigma_m_prime = sqrt( (Kf*sigma_m_bend + Kf_ax*sigma_m_ax)^2 + 3*(Kfs*tau_m)^2 ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros berputar memikul lentur bolak-balik murni (sigma_a = 90 MPa, Kf = 1,5) dan torsi tetap (tau_m = 60 MPa, Kfs = 1,3). Diperoleh sigma_a_prime = 1,5*90 = 135,0 MPa dan sigma_m_prime = sqrt(3)*1,3*60 = 135,1 MPa. Latihan: hitung sigma_a_prime jika ada tambahan torsi bolak-balik tau_a = 20 MPa (kunci: 142,3 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk pembebanan proporsional atau sefase; beban luar fase memerlukan analisis fatigue multiasial lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan teori von Mises Buku 38 dan tegangan geser Bab 12. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>B. Persamaan Poros DE-Goodman untuk Lentur Bolak-Balik dan Torsi Konstan</h3></summary>
+  <p><strong>Catatan:</strong> Rumus desain diameter poros paling terkenal dalam buku teks teknik mesin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Poros dengan Torsi Tetap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk studi Penutup: Poros dengan Torsi Tetap</li>
-    <li>Pokok lentur Bolak-Balik Sekaligus pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: lebar muka (mm), modul atau diametral pitch, tegangan izin (MPa)</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor keamanan dan diameter poros langsung dari M_a dan T_m.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Substitusi sigma_a_prime dan sigma_m_prime ke garis Modified Goodman.</li>
+    <li>Penyederhanaan bentuk standar ketika M_m = 0 dan T_a = 0.</li>
+    <li>Pemilihan ukuran standar poros.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Poros dengan Torsi Tetap; lentur Bolak-Balik Sekaligus: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Poros dengan Torsi Tetap dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Poros dengan Torsi Tetap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>d (mm): diameter poros; M_a (N.mm): momen lentur amplitudo; T_m (N.mm): torsi rata-rata konstan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1/n_f = (16/(pi*d^3)) * [ (2*Kf*M_a)/Se + sqrt(3)*(Kfs*T_m)/Sut ].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros (d = 35 mm, Se = 210 MPa, Sut = 620 MPa, Kf = 1,6, Kfs = 1,4) memikul M_a = 200 N.m dan T_m = 300 N.m. Nilai 16/(pi*35^3) = 0,0001188. Suku dalam kurung = 2*1,6*200000/210 + 1,732*1,4*300000/620 = 4.220,9 mm^3. Maka 1/n_f = 0,5014, memberi n_f = 1,994. Latihan: hitung diameter minimum untuk target n_f = 2,0 (kunci: 36,9 mm, pilih 38 mm).</p>
+  <h4>Batas Cakupan</h4><p>Wajib tetap memeriksa luluh statik siklus pertama DE-Langer.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Modified Goodman Bab 3 pada poros transmisi nyata. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>C. Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>C. Persamaan Poros DE-ASME Elliptic (Standar ANSI/ASME B106.1M)</h3></summary>
+  <p><strong>Catatan:</strong> Rumus desain poros yang sedikit lebih ringkas dibanding DE-Goodman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Poros dengan Torsi Tetap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Poros dengan Torsi Tetap</li>
-    <li>Pokok lentur Bolak-Balik Sekaligus pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: kondisi tumpuan ujung, asumsi beban statis ekivalen, pengaruh beban kejut</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menerapkan persamaan DE-ASME Elliptic dan membandingkannya dengan DE-Goodman.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Substitusi sigma_a_prime dan sigma_m_prime ke Elips ASME.</li>
+    <li>Penggunaan Sy pada suku torsi konstan.</li>
+    <li>Alasan adopsi luas di industri transmisi daya.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (studi Penutup: Poros dengan Torsi Tetap; lentur Bolak-Balik Sekaligus: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Poros dengan Torsi Tetap dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Poros dengan Torsi Tetap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>d_min (mm): diameter poros minimum menurut standar DE-ASME Elliptic.</p>
+  <h4>Rumus &amp; prosedur</h4><p>d_min = { (16*n_f/pi) * sqrt( [2*Kf*M_a/Se]^2 + 3*[Kfs*T_m/Sy]^2 ) }^(1/3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: gunakan data poros Subbab 13B (Sy = 420 MPa, Se = 210 MPa, M_a = 200 N.m, T_m = 300 N.m, Kf = 1,6, Kfs = 1,4, n_f = 2,0). Nilai akar kuadrat = 3.505,4. Diperoleh d_min = 32,93 mm (pilih 35 mm). Latihan: bandingkan n_f DE-ASME dengan DE-Goodman pada d = 35 mm (kunci: DE-ASME = 2,13 vs DE-Goodman = 1,75).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pembebanan impak luar biasa atau vibrasi torsi resonansi.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan Elips ASME Bab 5 dengan perancangan poros terpadu. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>D. Pemeriksaan Luluh Statik Poros dengan Von Mises Puncak</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan poros tidak melengkung permanen akibat beban lentur dan torsi puncak bersamaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Poros dengan Torsi Tetap dari lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Poros dengan Torsi Tetap</li>
-    <li>Pokok lentur Bolak-Balik Sekaligus pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: margin terhadap batas izin, pemeriksaan satuan tiap langkah, pemeriksaan defleksi atau kekakuan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor keamanan luluh n_y poros transmisi menggunakan persamaan von Mises.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Konservatif: n_y = Sy / (sigma_a_prime + sigma_m_prime).</li>
+    <li>Tepat von Mises puncak: gabungkan M_max dan T_max terlebih dahulu.</li>
+    <li>Perbandingan kedua pendekatan.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — studi Penutup: Poros dengan Torsi Tetap; lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus yang memuat studi Penutup: Poros dengan Torsi Tetap: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Poros dengan Torsi Tetap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>sigma_max_prime (MPa): tegangan ekivalen von Mises dari momen dan torsi puncak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pendekatan cepat Shigley: n_y = Sy / (sigma_a_prime + sigma_m_prime).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada poros d = 35 mm Subbab 13B, sigma_a_prime = 76,0 MPa dan sigma_m_prime = 86,4 MPa. Dengan Sy = 420 MPa, diperoleh n_y cepat = 2,586. Latihan: cek apakah n_y masih di atas 1,50 (kunci: ya, sekitar 1,92).</p>
+  <h4>Batas Cakupan</h4><p>Jika tegangan maksimum akibat puncak start-up motor jauh lebih tinggi dari torsi nominal, gunakan T_start.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 6 (Langer) ke sistem beban kombinasi. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>E. Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>E. Iterasi Pengukuran Ulang karena Ketergantungan Faktor Ukuran k_b terhadap d</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan lingkaran ketergantungan ketika d mengubah k_b dan k_b mengubah Se.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Poros dengan Torsi Tetap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Poros dengan Torsi Tetap</li>
-    <li>Pokok lentur Bolak-Balik Sekaligus pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: kurva faktor koreksi, satuan kepala kolom, skala sumbu grafik</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjalankan 2 langkah iterasi konvergensi ukuran poros secara rapi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Tebakan awal d_0 (atau k_b = 0,85).</li>
+    <li>Pembaruan k_b = 1,24*d^(-0,107) atau 1,51*d^(-0,157).</li>
+    <li>Pemeriksaan konvergensi ketika d_baru sama dengan d standar.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — studi Penutup: Poros dengan Torsi Tetap; lentur Bolak-Balik Sekaligus: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus diambil kasus yang memuat studi Penutup: Poros dengan Torsi Tetap, lalu studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Poros dengan Torsi Tetap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Iterasi desain: siklus pembaruan Se -> d_min -> pembulatan d_std -> hitung ulang k_b -> verifikasi n_f aktual.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari k_b = 0,85, hitung d_1, bulatkan ke ukuran katalog, lalu hitung ulang k_b dan n_f sesungguhnya pada diameter terpilih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tebakan awal d = 30 mm memberi k_b = 1,24*30^(-0,107) = 0,862. Jika hasil desain memberi d_1 = 42 mm, perbarui k_b = 1,24*42^(-0,107) = 0,831 (turun 3,5%). Maka Se ikut turun dan n_f wajib dihitung ulang. Latihan: hitung k_b untuk d = 60 mm (rumus > 51 mm: 1,51*d^(-0,157)) (kunci: 0,794).</p>
+  <h4>Batas Cakupan</h4><p>Pembaruan Kf bahu poros juga dapat diperlukan bila rasio D/d dan r/d berubah saat d diubah.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali faktor ukuran Buku 42 dengan rumus diameter Bab 13B. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
+  <h4>Kesalahan umum</h4><p>Menetapkan diameter akhir poros tanpa memperbarui faktor ukuran k_b dan faktor konsentrasi Kf setelah diameter membesar atau mengecil.</p>
   </details>
-
   <details>
-  <summary><h3>F. Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>F. Verifikasi Akhir Poros Transmisi dari Daya Motor dan Putaran</h3></summary>
+  <p><strong>Catatan:</strong> Alur kerja nyata mengubah daya kW dan rpm menjadi putaran torsi T_m lalu n_f poros.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Poros dengan Torsi Tetap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Poros dengan Torsi Tetap</li>
-    <li>Pokok lentur Bolak-Balik Sekaligus pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: batas defleksi fungsional, faktor keamanan beban tak pasti, tegangan kerja terbesar</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengerjakan desain poros transmisi lengkap dari spesifikasi daya motor listrik.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Konversi torsi T_m = 9550 * P(kW) / n(rpm) dalam N.m.</li>
+    <li>Pembentukan diagram gaya geser dan momen lentur.</li>
+    <li>Penggabungan ke persamaan DE-Goodman dan DE-Langer.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — studi Penutup: Poros dengan Torsi Tetap; lentur Bolak-Balik Sekaligus: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Poros dengan Torsi Tetap dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Poros dengan Torsi Tetap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus untuk dipakai pada bab berikutnya, "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Poros dengan Torsi Tetap dan Lentur Bolak-Balik Sekaligus: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>P (kW): daya yang ditransmisikan; n (rpm): putaran poros; T_m (N.m): torsi rata-rata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>T_m = 9550 * P / n (dalam N.m). Hitung reaksi tumpuan, cari M_a maksimum di lokasi kritis, lalu evaluasi DE-Goodman dan n_y.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: motor 15 kW berputar 960 rpm mentransmisikan torsi T_m = 9550 * 15 / 960 = 149,22 N.m. Bila momen lentur di bahu poros adalah M_a = 160 N.m, diameter 32 mm, Se = 205 MPa, Sut = 600 MPa, Kf = 1,5, Kfs = 1,3, maka n_f DE-Goodman = 2,218. Latihan: hitung torsi jika daya naik menjadi 22 kW pada rpm yang sama (kunci: 218,9 N.m).</p>
+  <h4>Batas Cakupan</h4><p>Jika motor sering start-stop mendadak, tambahkan torsi beban awal dinamis ke dalam perhitungan T_a.</p>
+  <h4>Keterkaitan</h4><p>Menutup analisis amplitudo konstan kombinasi dan bersiap menuju studi kasus komponen bertegangan rata-rata tinggi di Bab 14. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen; Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen; Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen; Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Studi Kasus Tegangan Rata-Rata Tinggi pada Baut Pra-Beban dan Pegas Heliks</h2></summary>
+<p><strong>Catatan:</strong> Mengaplikasikan diagram Haigh dan garis beban non-asal pada dua elemen mesin klasik yang selalu bekerja dengan tegangan awal tinggi.</p>
   <details>
-  <summary><h3>A. Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>A. Baut Berpra-Beban: Bagian Beban Eksternal yang Dipikul Baut</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa pra-beban tepat mengurangi amplitudo tegangan yang dirasakan ulir baut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen</li>
-    <li>Kegiatan pokok: mengembalikan langkah ke data masukan bila pemeriksaan gagal</li>
-    <li>Data kunci: pembulatan ukuran ke standar, pemeriksaan defleksi atau kekakuan, ukuran akhir siap gambar</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung sigma_i, sigma_a, dan sigma_m baut menggunakan konstanta kekakuan sambungan C.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Rasio kekakuan sambungan C = k_b / (k_b + k_m).</li>
+    <li>Pemisahan gaya beban kerja menjadi porsi baut C*P dan porsi pelat (1-C)*P.</li>
+    <li>Dampak langsung terhadap posisi titik kerja baut di sisi kanan diagram Haigh.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Ke depan, hasilnya diteruskan ke "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>C (-): konstanta kekakuan sambungan; F_i (N): gaya pra-beban baut; A_t (mm^2): luas tegangan tarik ulir; P (N): beban tarik luar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sigma_i = F_i/A_t; sigma_a = C*P / (2*A_t); sigma_m = sigma_i + sigma_a (untuk beban berdenyut 0 hingga P).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baut M12 kelas 8.8 (A_t = 84,3 mm^2, Sut = 800 MPa, Sp = 600 MPa, Se = 129 MPa setelah ulir Kf) memiliki F_i = 38 kN dan C = 0,25. Jika beban luar berdenyut 0 hingga 20 kN, maka sigma_i = 450,8 MPa, sigma_a = 29,7 MPa, dan sigma_m = 480,4 MPa. Latihan: hitung sigma_a bila baut kendor sehingga C efektif naik menjadi 0,60 (kunci: 71,2 MPa).</p>
+  <h4>Batas Cakupan</h4><p>Diasumsikan sambungan tidak mengalami pemisahan pelat (separation); jika F_i kurang, amplitudo melonjak drastis.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan garis beban dari (sigma_i, 0) Subbab 7D. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>B. Faktor Keamanan Lelah Baut Menggunakan Modified Goodman Non-Asal</h3></summary>
+  <p><strong>Catatan:</strong> Evaluasi keamanan ulir baut terhadap kelelahan dan batas bukti (proof strength).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: interpolasi antarbaris, catatan kaki tabel, baris beban terdekat</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor keamanan n_f baut berpra-beban serta cek luluh proof strength n_p.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Rumus n_f = Se*(Sut - sigma_i) / [ sigma_a*(Sut + Se) ].</li>
+    <li>Pengecekan batas beban bukti n_p = S_p / (sigma_i + 2*sigma_a).</li>
+    <li>Pentingnya menjaga pra-beban dalam batas aman.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen diambil kasus yang memuat latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel, lalu latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar, kekeliruan khas pembaca adalah tertukar antara latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan grafik Standar, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>S_p (MPa): kekuatan bukti (proof strength) baut; n_p (-): faktor keamanan terhadap beban bukti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>n_f = Se*(Sut - sigma_i) / [ sigma_a*(Sut + Se) ]; n_p = S_p / (sigma_i + 2*sigma_a).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lanjutkan data Subbab 14A (Sut = 800, Sp = 600, Se = 129, sigma_i = 450,8, sigma_a = 29,7 MPa). Diperoleh n_f = 129*(800-450,8) / [29,7*(800+129)] = 1,633. Cek beban bukti: n_p = 600 / (450,8 + 59,4) = 1,176. Latihan: hitung n_f jika Se turun menjadi 100 MPa (kunci: n_f = 1,297).</p>
+  <h4>Batas Cakupan</h4><p>Nilai Se baut sangat dipengaruhi metode pembuatan ulir (rolled vs cut thread) dan telah memasukkan Kf ulir.</p>
+  <h4>Keterkaitan</h4><p>Mengevaluasi dua batas paralel sebagaimana ditekankan pada Bab 6. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>C. Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>C. Pegas Heliks Kompresi: Faktor Wahl dan Siklus Geser Berdenyut</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan tegangan geser torsi pegas dengan data Zimmerli dari Subbab 12C.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: kriteria kekakuan, faktor keamanan akibat gagal, margin terhadap beban puncak</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung faktor keamanan lelah pegas heliks kompresi untuk beban F_min hingga F_max.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Indeks pegas C_s = D/d dan faktor koreksi Wahl K_B.</li>
+    <li>Perhitungan tau_a dan tau_m dari gaya F_a dan F_m.</li>
+    <li>Aplikasi kriteria Zimmerli-Goodman pada pegas katup.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen yang memuat latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>K_B = (4*C_s + 2)/(4*C_s - 3) (-): faktor Bergstrasser; d (mm): diameter kawat; D (mm): diameter lilitan rata-rata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>tau_a = K_B * 8*F_a*D / (pi*d^3); tau_m = K_B * 8*F_m*D / (pi*d^3). Evaluasi n_f = S_sa*(S_su - tau_i) / [ tau_a*(S_su - S_sm) + ... ] atau langsung bentuk Goodman Zimmerli.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pegas kompresi (d = 3 mm, D = 24 mm, C_s = 8, K_B = 34/29 = 1,172) memikul F_min = 60 N hingga F_max = 180 N (F_m = 120 N, F_a = 60 N). Diperoleh tau_a = 159,2 MPa dan tau_m = 318,5 MPa. Dengan S_su = 1200 MPa, S_se Zimmerli = 352,2 MPa (Subbab 12C), n_f = 1,395. Latihan: hitung kenaikan tau_a jika d diperkecil ke 2,5 mm (kunci: naik sekitar 73%).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup fenomena surge (resonansi lilitan pegas) dan tekuk pegas langsing.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung hasil Subbab 12C ke kasus desain pegas nyata. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>D. Pengaruh Pengenduran Pra-Beban (Relaxation) terhadap Umur Lelah</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa kehilangan 15% gaya pra-beban baut sering berujung pada kegagalan lelah cepat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Pada akhir subbab, pembaca sanggup membedakan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: bunyi tidak normal, bunyi tidak normal, bunyi tidak normal</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi perubahan tegangan dan risiko pemisahan pelat akibat pengenduran awal.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Penurunan F_i akibat creep gasket atau embedment permukaan.</li>
+    <li>Lonjakan drastis C efektif saat celah mulai terbuka.</li>
+    <li>Strategi pengencangan ulang (re-torquing) dalam pemeliharaan.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen yang memuat latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tresca: kegagalan saat tegangan geser maksimum tercapai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>F_i,loss (%): persentase kehilangan pra-beban awal selama jam operasi awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung F_i,sisa = (1 - F_i,loss)*F_i dan periksa syarat anti-separasi F_i,sisa > (1 - C)*P_max.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sambungan baut Subbab 14A memiliki F_i = 38 kN, C = 0,25, dan P_max = 20 kN. Batas separasi adalah (1-0,25)*20 = 15 kN. Jika baut mengendur 40% menjadi 22,8 kN, sambungan masih rapat. Tetapi jika beban melonjak ke P_max = 35 kN, batas separasi naik ke 26,25 kN (> 22,8 kN) sehingga sambungan membuka! Latihan: hitung batas separasi jika C = 0,40 dan P_max = 35 kN (kunci: 21,0 kN).</p>
+  <h4>Batas Cakupan</h4><p>Model korosi atau pelonggaran akibat getaran melintang (transverse vibration) tidak dimodelkan secara dinamis di sini.</p>
+  <h4>Keterkaitan</h4><p>Memberikan kesadaran lapangan bahwa asumsi sigma_i konstan pada Bab 7D memiliki syarat ketat. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>E. Ringkasan Praktik Aman untuk Elemen Bertegangan Rata-Rata Tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Tiga prinsip perancangan baut dan pegas agar tetap tahan lelah jangka panjang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen</li>
-    <li>Kegiatan pokok: memeriksa suaian poros dan rumah menurut katalog</li>
-    <li>Data kunci: batas putaran katalog, ukuran pasang dan suaian, perkakas pemasangan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan rekomendasi peningkatan umur lelah baut dan pegas pada evaluasi desain.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Menjaga kekakuan pelat terjepit jauh lebih tinggi daripada baut (mengecilkan C).</li>
+    <li>Memilih shot peening untuk pegas katup berkecepatan tinggi.</li>
+    <li>Menghindari takik tajam atau ulir yang dipotong kasar.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen diambil kasus yang memuat latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan, lalu latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan, kekeliruan khas pembaca adalah tertukar antara latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Hierarki perbaikan: (1) turunkan C, (2) tingkatkan Se (rolled thread/shot peening), (3) perbesar penampang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi efisiensi setiap tindakan melalui perbandingan kenaikan n_f per tambahan biaya atau massa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sambungan baut Subbab 14A, menurunkan C dari 0,25 ke 0,15 (mengganti gasket lunak dengan pelat baja) langsung memangkas sigma_a sebesar 40%, menaikkan n_f dari 1,63 menjadi 2,72. Latihan: sebutkan dampak jika baut malah dikencangkan melebihi proof strength (kunci: luluh permanen dan penurunan n_p).</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup elemen mekanikal tanpa pengaruh suhu kriogenik maupun korosi air laut.</p>
+  <h4>Keterkaitan</h4><p>Menutup paruh pertama (beban amplitudo konstan) dan membuka paruh kedua buku tentang akumulasi kerusakan blok beban (Bab 15). <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangi gaya pra-beban baut dengan alasan agar tegangan rata-rata turun, padahal hal itu justru memicu pemisahan pelat dan lonjakan amplitudo fatal.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Pada akhir subbab, pembaca sanggup membedakan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen</li>
-    <li>Kegiatan pokok: menahan hasil yang menyimpang jauh dari perkiraan kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, pemeriksaan orde besaran, catatan pada lembar hitung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen diambil kasus yang memuat latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan, lalu latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, daftar periksa satu halaman, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen yang memuat latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen untuk dipakai pada bab berikutnya, "Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menggambar Garis Beban pada Diagram Goodman Satu Komponen: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises 15 persen lebih akurat pada geser murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi; Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi; Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi; Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Aturan Akumulasi Kerusakan Palmgren-Miner untuk Blok Beban Bertingkat</h2></summary>
+<p><strong>Catatan:</strong> Memasuki pembebanan amplitudo berubah-ubah: menjumlahkan fraksi siklus n_i/N_i hingga mencapai ambang kerusakan kritis D = 1.</p>
   <details>
-  <summary><h3>A. Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>A. Hipotesis Linear Palmgren-Miner dan Arti Fisik Fraksi Siklus</h3></summary>
+  <p><strong>Catatan:</strong> Formulasi klasik bahwa setiap tingkat tegangan menghabiskan sebagian kapasitas umur komponen secara proporsional.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil siklus Tegangan pada Pegas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk siklus Tegangan pada Pegas</li>
-    <li>Pokok baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: pitting atau skor, perubahan warna permukaan, panas berlebih</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menulis persamaan Miner dan menghitung indeks kerusakan kumulatif D.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Latar belakang historis Palmgren (1924) dan Miner (1945).</li>
+    <li>Rasio siklus n_i / N_i pada setiap tingkat tegangan i.</li>
+    <li>Syarat kegagalan teoritis ketika jumlah D = 1,0.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Unsur istilah yang menyusunnya (siklus Tegangan pada Pegas; baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Tegangan pada Pegas dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Tegangan pada Pegas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Ke depan, hasilnya diteruskan ke "Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_i (siklus): jumlah siklus aktual pada tingkat tegangan i; N_i (siklus): umur lelah murni dari kurva S-N pada tingkat tegangan i; D (-): indeks kerusakan kumulatif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>D = sum(n_i / N_i) untuk i = 1 sampai k. Kegagalan diprediksi saat D >= 1 (atau D >= C_crit bila memakai nilai empiris konservatif).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen baja memikul n_1 = 20.000 siklus pada N_1 = 50.000 siklus, dan n_2 = 150.000 siklus pada N_2 = 500.000 siklus. Nilai D = 20.000/50.000 + 150.000/500.000 = 0,40 + 0,30 = 0,70. Komponen masih memiliki sisa fraksi teoritis 0,30 sebelum gagal. Latihan: berapa siklus tambahan n_3 yang diperbolehkan pada tingkat N_3 = 200.000 siklus agar D = 1,0? (kunci: 60.000 siklus).</p>
+  <h4>Batas Cakupan</h4><p>Asumsi linear murni mengabaikan efek urutan beban (dibahas lengkap pada Bab 17 dan Bab 18).</p>
+  <h4>Keterkaitan</h4><p>Mengambil input umur N_i dari Bab 11C (persamaan Basquin dengan tegangan ekivalen sigma_ar). <strong>Sumber:</strong> Miner, M. A. (1945), Cumulative Damage in Fatigue, Journal of Applied Mechanics, 12(3), A159-A164.</p>
   </details>
-
   <details>
-  <summary><h3>B. Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>B. Menghitung Umur N_i Tiap Blok Beban dengan Tegangan Rata-Rata Berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan kriteria Modified Goodman (sigma_ar,i) dengan aturan Palmgren-Miner dalam satu tabel kerja.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus Tegangan pada Pegas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk siklus Tegangan pada Pegas</li>
-    <li>Pokok baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan alternatif merek pada kapasitas dan ukuran pasang</li>
-    <li>Data kunci: ukuran pasang dan suaian, ketersediaan suku cadang, kapasitas beban dinamis</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memproses beberapa blok beban yang masing-masing memiliki (sigma_m,i, sigma_a,i) berlainan.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Langkah 1: ubah setiap (sigma_m,i, sigma_a,i) menjadi sigma_ar,i.</li>
+    <li>Langkah 2: cek apakah sigma_ar,i <= Se (N_i tak terbatas, fraksi = 0).</li>
+    <li>Langkah 3: hitung N_i via Basquin dan jumlahkan n_i/N_i.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — siklus Tegangan pada Pegas; baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Tegangan pada Pegas dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Tegangan pada Pegas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Tabel kerja Miner: kolom i, sigma_m,i, sigma_a,i, sigma_ar,i, n_i, N_i, dan d_i = n_i/N_i.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika sigma_ar,i <= Se (baja, model Miner standar), maka d_i = 0. Jika sigma_ar,i > Se, gunakan N_i = (sigma_ar,i/a)^(1/b).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (a = 1458 MPa, b = -0,14379, Se = 200 MPa, Sut = 600 MPa). Blok 1: 10.000 siklus pada sigma_a = 190, sigma_m = 200 MPa -> sigma_ar,1 = 285,0 MPa -> N_1 = 85.152 siklus -> d_1 = 0,117. Blok 2: 500.000 siklus pada sigma_a = 140, sigma_m = 150 MPa -> sigma_ar,2 = 186,7 MPa (< 200 MPa) -> d_2 = 0. Total D = 0,117. Latihan: apakah Blok 2 benar-benar tidak merusak jika retak sudah mulai dari Blok 1? (kunci: lihat Subbab 15E).</p>
+  <h4>Batas Cakupan</h4><p>Konservatif terhadap beban puncak jarang tetap perlu dicermati bila muncul LCF.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung Bab 11 (Basquin) dan Bab 15A (Miner). <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>C. Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>C. Menghitung Jumlah Pengulangan Blok (Repetisi B) hingga Gagal</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan berapa banyak siklus misi kerja atau blok harian yang sanggup ditahan komponen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil siklus Tegangan pada Pegas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk siklus Tegangan pada Pegas</li>
-    <li>Pokok baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan toleransi selisih sebelum membandingkan dua hasil</li>
-    <li>Data kunci: pemeriksaan orde besaran, sumber selisih utama, pembanding dua kriteria</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung jumlah repetisi blok B dan menerjemahkannya ke jam atau tahun operasi.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Definisi D_blok sebagai kerusakan akibat satu kali urutan blok.</li>
+    <li>Persamaan B = 1 / D_blok.</li>
+    <li>Penggunaan faktor keamanan umur B_izin = B / n_umur.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — siklus Tegangan pada Pegas; baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Tegangan pada Pegas dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Tegangan pada Pegas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>D_blok (-): kerusakan total satu blok misi (misal 1 hari kerja atau 1000 km); B (-): jumlah repetisi blok hingga gagal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>B = 1 / sum(n_i / N_i)_blok. Jika satu blok setara T_blok jam, maka umur total = B * T_blok jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: satu blok misi harian (8 jam) memuat 500 siklus beban tinggi (N = 40.000) dan 4.000 siklus beban sedang (N = 400.000). D_blok = 500/40.000 + 4.000/400.000 = 0,0125 + 0,0100 = 0,0225. Maka B = 1 / 0,0225 = 44,4 hari kerja (setara 356 jam). Latihan: hitung umur dalam tahun jika 1 tahun = 250 hari kerja dan dipakai faktor keamanan umur 2,0 (kunci: 0,089 tahun atau sekitar 22 hari!).</p>
+  <h4>Batas Cakupan</h4><p>B harus dievaluasi ulang jika pola kerja musiman atau beban puncak berubah.</p>
+  <h4>Keterkaitan</h4><p>Digunakan langsung pada contoh spektrum kerja di Bab 16. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>D. Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>D. Aturan Modifikasi Kemiringan Miner untuk Blok di Bawah Se (Haibach/Miner Elementary)</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa standar industri seperti Eurocode 3 dan FKM kadang tetap menghitung kerusakan di bawah Se.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai siklus Tegangan pada Pegas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk siklus Tegangan pada Pegas</li>
-    <li>Pokok baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menginventarisasi satuan tertukar dan baris tabel bergeser</li>
-    <li>Data kunci: pemeriksaan sebelum rakit, arah beban terbalik, satuan tertukar</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memahami perbedaan Miner asli (cut-off di Se) dengan Miner modifikasi (kemiringan diperpanjang).</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Fenomena penurunan batas lelah efektif akibat retak mikro dari blok tegangan tinggi.</li>
+    <li>Perpanjangan kurva S-N di bawah Se tanpa garis mendatar (Miner elementer).</li>
+    <li>Modifikasi Haibach dengan kemiringan berubah menjadi 2m - 1 (atau 1/(2|b|-1)).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (siklus Tegangan pada Pegas; baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Tegangan pada Pegas dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Tegangan pada Pegas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>m = -1/b (-): eksponen kemiringan kurva S-N; pada Haibach, bagian di bawah N = 10^6 memakai eksponen 2m - 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sigma_ar,i < Se pada model Miner Elementer, tetap hitung N_i = (sigma_ar,i/a)^(1/b) sehingga d_i > 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Se = 200 MPa, N_e = 10^6, b = -0,1438 atau m = 6,95). Jika ada 2x10^6 siklus pada sigma_ar = 175 MPa (< 200 MPa): Miner asli memberi d_i = 0. Miner elementer memberi N = 10^6 * (175/200)^(-6,954) = 2.530.941 siklus, sehingga d_i = 0,790! Latihan: mengapa model Miner asli bisa terlalu optimis pada beban bercampur? (kunci: mengabaikan pertumbuhan retak oleh beban kecil setelah inisiasi).</p>
+  <h4>Batas Cakupan</h4><p>Konvensi kemiringan Haibach wajib mengikuti kode proyek (Eurocode 3 EN 1993-1-9 memakai m=3 lalu m=5 untuk sambungan las).</p>
+  <h4>Keterkaitan</h4><p>Memberikan kesadaran standar industri modern melampaui model buku teks dasar. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>E. Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>E. Aturan Penurunan Kurva S-N Terkini (Model Shigley untuk Kerusakan Awal)</h3></summary>
+  <p><strong>Catatan:</strong> Metode grafis untuk memprediksi sisa umur setelah terjadi kerusakan blok tinggi pertama.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Pada akhir subbab, pembaca sanggup membedakan siklus Tegangan pada Pegas dari baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk siklus Tegangan pada Pegas</li>
-    <li>Pokok baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, rekaman alasan teknis, syarat pembatal keputusan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menggambarkan pergeseran kurva S-N ke kiri-bawah setelah satu blok pra-beban.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pergeseran titik 10^3 siklus pada log-log S-N menurut pendekatan Shigley Bagian 6-17.</li>
+    <li>Menghitung sisa umur N_2_sisa untuk tegangan di bawah Se awal.</li>
+    <li>Keterbatasan praktis karena sifat empirisnya.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — siklus Tegangan pada Pegas; baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Tegangan pada Pegas dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Tegangan pada Pegas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi untuk dipakai pada bab berikutnya, "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Tegangan pada Pegas dan Baut Pra-Beban Sekilas sebagai Kasus Tegangan Rata-Rata Tinggi: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>N_e_prime (siklus): batas lutut baru setelah kerusakan blok 1; S_e_prime_baru (MPa): batas daya tahan baru yang menurun.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setelah n_1 siklus pada tingkat 1 (S_1, N_1), sisa kapasitas N_2_sisa dapat didekati lewat kurva S-N baru yang menghubungkan titik (n_1_sisa, S_1) dengan batas lelah yang telah terdegradasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen mengalami beban tinggi 70% dari umurnya (n_1/N_1 = 0,70). Menurut aturan Miner, sisa fraksi di tingkat kedua tinggal 0,30. Bila tingkat kedua semula berumur N_2 = 300.000 siklus, sisa umurnya adalah 90.000 siklus (90.000 siklus). Latihan: hitung ulang sisa umur bila beban awal ternyata menghabiskan 85% umur (kunci: 45.000 siklus).</p>
+  <h4>Batas Cakupan</h4><p>Metode grafis Shigley bersifat heuristik; verifikasi uji sangat disarankan untuk komponen keselamatan kritis.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pengantar langsung ke pembahasan efek urutan beban di Bab 17. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Kesalahan Umum: Menggunakan Tegangan Maksimum Tunggal Menggantikan Tabel Miner</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa desain berdasarkan satu beban tertinggi atau satu beban rata-rata sama-sama meleset.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi dengan angka mengapa spektrum beban harus diolah penuh dalam tabel Miner.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Risiko desain hanya berdasarkan beban puncak (terlalu boros bila jarang terjadi).</li>
+    <li>Risiko desain hanya berdasarkan beban rata-rata (fatal bila puncak merusak cepat).</li>
+    <li>Keseimbangan melalui penjumlahan fraksi siklus.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4><p>Tegangan rata-rata tertimbang siklus vs kerusakan tertimbang siklus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai D dari tabel Miner lengkap terhadap hasil perhitungan jika seluruh siklus diasumsikan bekerja pada tegangan rata-rata spektrum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 100 siklus pada N = 1.000 (d = 0,10) + 99.900 siklus pada sigma_ar < Se (d = 0). Rata-rata tegangan sangat rendah sehingga tampak aman tak terbatas, padahal 100 siklus puncak sudah menghabiskan 10% umur! Latihan: berapa siklus puncak tersebut akan menggagalkan komponen secara penuh? (kunci: setelah 10 blok atau 1.000 siklus puncak).</p>
+  <h4>Batas Cakupan</h4><p>Pada komponen yang selalu bekerja di bawah Se di setiap blok, desain amplitudo konstan sudah memadai.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan studi penghitungan fraksi umur di Bab 16. <strong>Sumber:</strong> Miner, M. A. (1945), Cumulative Damage in Fatigue, Journal of Applied Mechanics, 12(3), A159-A164.</p>
+  <h4>Kesalahan umum</h4><p>Merata-ratakan seluruh riwayat tegangan menjadi satu nilai lalu memasukkannya ke rumus S-N tanpa menghitung kerusakan masing-masing tingkat secara terpisah.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali; Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali; Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali; Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Penghitungan Fraksi Umur Terpakai dan Sisa Umur pada Spektrum Terbatas</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan aturan Palmgren-Miner pada histogram beban nyata dari mesin kendaraan, pompa, atau struktur industri.</p>
   <details>
-  <summary><h3>A. Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>A. Membaca Histogram Blok Beban dan Mengonversi Persentase ke Siklus</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah data lapangan dalam bentuk persentase waktu atau kilometer menjadi jumlah siklus n_i.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Aturan Miner untuk Beban Acak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk batas Aturan Miner untuk Beban Acak</li>
-    <li>Pokok beban Berlebih Sesekali pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: baris tabel bergeser, pembacaan alat ukur, pemeriksaan sebelum rakit</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun tabel histogram beban lengkap dari catatan operasi mesin.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Konversi persentase p_i menjadi fraksi alpha_i = p_i / 100.</li>
+    <li>Hitung umur total N_total = 1 / sum(alpha_i / N_i).</li>
+    <li>Keterkaitan dengan kecepatan putar atau frekuensi kerja berbeda tiap blok.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — batas Aturan Miner untuk Beban Acak; beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Aturan Miner untuk Beban Acak dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Aturan Miner untuk Beban Acak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Ke depan, hasilnya diteruskan ke "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>alpha_i (-): fraksi jumlah siklus pada tingkat tegangan i terhadap total siklus (sum(alpha_i) = 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>N_total = 1 / sum(alpha_i / N_i). Pastikan alpha_i adalah fraksi siklus, bukan semata fraksi waktu bila frekuensi tiap mode berubah!</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin beroperasi pada 20% siklus tegangan tinggi (N_1 = 5x10^4), 30% sedang (N_2 = 5x10^5), dan 50% rendah (N_3 = 5x10^6). Nilai sum(alpha_i/N_i) = 0,00000470. Maka N_total = 212.766 siklus! Perhatikan bahwa 20% beban tinggi menyumbang 85,1% dari total kerusakan. Latihan: hitung ulang N_total jika beban tinggi dikurangi menjadi 10% dan dipindah ke beban rendah (kunci: 370.370 siklus).</p>
+  <h4>Batas Cakupan</h4><p>Pengolahan sinyal acak mentah menjadi histogram (rainflow counting) berada di luar cakupan inti buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 15C ke bentuk data industri yang paling umum. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>B. Menghitung Sisa Umur Komponen Bekas Pakai (Residual Life Assessment)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan sisa jam kerja aman komponen yang sudah pernah beroperasi bertahun-tahun.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Aturan Miner untuk Beban Acak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk batas Aturan Miner untuk Beban Acak</li>
-    <li>Pokok beban Berlebih Sesekali pada subbab ini</li>
-    <li>Kegiatan pokok: mengacu pada kriteria penentu hasil perhitungan</li>
-    <li>Data kunci: biaya dan ketersediaan, syarat pembatal keputusan, syarat pembatal keputusan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung sisa siklus yang tersisa ketika komponen dipindah ke kondisi kerja baru.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Hitung kerusakan historis D_lama = sum(n_lama / N_lama).</li>
+    <li>Tentukan sisa anggaran kerusakan D_sisa = D_crit - D_lama.</li>
+    <li>Konversi D_sisa ke n_baru_max = D_sisa * N_baru.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — batas Aturan Miner untuk Beban Acak; beban Berlebih Sesekali: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Aturan Miner untuk Beban Acak dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Aturan Miner untuk Beban Acak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>D_crit (-): batas kerusakan kritis desain (umumnya 1,0 nominal atau 0,5 konservatif).</p>
+  <h4>Rumus &amp; prosedur</h4><p>n_baru_max = (D_crit - D_lama) * N_baru.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros mesin sudah bekerja 120.000 siklus pada N_lama = 400.000 siklus (D_lama = 0,30). Jika dipindah ke beban lebih berat dengan N_baru = 100.000 siklus dan target D_crit = 1,0, sisa umurnya = (1,0 - 0,30) * 100.000 = 70.000 siklus. Jika memakai batas konservatif D_crit = 0,70, sisa umurnya tinggal 40.000 siklus. Latihan: hitung sisa jam bila poros baru berputar 1000 rpm (kunci: 1,17 jam pada D_crit = 1,0).</p>
+  <h4>Batas Cakupan</h4><p>Penilaian sisa umur komponen aktual wajib didampingi inspeksi tak merusak (NDT) untuk memastikan belum ada retak makro.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan aturan Miner dengan keputusan pemeliharaan prediktif. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>C. Identifikasi Tingkat Beban Dominan melalui Diagram Pareto Kerusakan</h3></summary>
+  <p><strong>Catatan:</strong> Memfokuskan perbaikan desain pada blok yang paling banyak menghabiskan umur komponen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Aturan Miner untuk Beban Acak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk batas Aturan Miner untuk Beban Acak</li>
-    <li>Pokok beban Berlebih Sesekali pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: modul atau diametral pitch, kekasaran permukaan Ra (µm), diameter nominal (mm)</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung persentase kontribusi kerusakan tiap blok beban.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kontribusi persen c_i = (d_i / D_total) * 100%.</li>
+    <li>Mengapa 5% siklus tertinggi sering menyumbang > 80% total kerusakan.</li>
+    <li>Dampak memangkas amplitudo blok dominan sebesar 10%.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — batas Aturan Miner untuk Beban Acak; beban Berlebih Sesekali: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali diambil kasus yang memuat batas Aturan Miner untuk Beban Acak, lalu batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Aturan Miner untuk Beban Acak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>c_i (%): persentase kontribusi kerusakan blok ke-i terhadap kerusakan total.</p>
+  <h4>Rumus &amp; prosedur</h4><p>c_i = [ (n_i / N_i) / sum(n_j / N_j) ] * 100%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari Subbab 16A, Blok 1 (d_1/alpha = 4,0e-6), Blok 2 (6,0e-7), Blok 3 (1,0e-7). Total = 4,7e-6. Kontribusi: Blok 1 = 85,1%, Blok 2 = 12,8%, Blok 3 = 2,1%. Artinya memperkecil beban puncak pada Blok 1 memberi peningkatan umur jauh lebih besar daripada menghilangkan Blok 3! Latihan: hitung ulang N_total jika Blok 1 saja yang umurnya digandakan menjadi 10^5 siklus (kunci: 370.370 siklus, naik 74%).</p>
+  <h4>Batas Cakupan</h4><p>Analisis Pareto berlaku untuk ranking proporsional; tidak menggantikan pemeriksaan luluh statik.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alat diagnostik utama untuk Bab 19. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>D. Analisis Sensitivitas Umur Total terhadap Variasi 10% Amplitudo Beban</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan betapa curamnya sensitivitas umur lelah terhadap kenaikan beban kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Aturan Miner untuk Beban Acak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk batas Aturan Miner untuk Beban Acak</li>
-    <li>Pokok beban Berlebih Sesekali pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan rentang masukan tempat persamaan tetap berlaku</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, kondisi tumpuan ujung, beban kerja terukur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan secara numerik efek pangkat Basquin pada kenaikan tegangan 10%.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Rasio umur N_baru / N_lama = (sigma_baru / sigma_lama)^(1/b).</li>
+    <li>Untuk b tipikal sekitar -0,10 hingga -0,14, kenaikan tegangan 10% memangkas umur lebih dari separuh.</li>
+    <li>Implikasi pada kontrol beban berlebih di lapangan.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (batas Aturan Miner untuk Beban Acak; beban Berlebih Sesekali: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Aturan Miner untuk Beban Acak dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Aturan Miner untuk Beban Acak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>m = -1/b (-): eksponen kemiringan S-N (tipikal baja m = 7 hingga 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>N_baru / N_lama = (1 + delta)^(-m), dengan delta adalah fraksi kenaikan tegangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk baja dengan m = 8 (b = -0,125), kenaikan tegangan hanya 10% (delta = 0,10) memangkas umur menjadi (1,10)^(-8) = 0,467 kali umur semula (hilang 53,3% umur!). Latihan: hitung sisa persen umur jika tegangan naik 20% dengan m = 8 (kunci: hanya 23,3% tersisa).</p>
+  <h4>Batas Cakupan</h4><p>Sensitivitas sesungguhnya bisa lebih besar bila kenaikan beban melewati batas luluh lokal.</p>
+  <h4>Keterkaitan</h4><p>Menekankan pentingnya akurasi pengukuran beban dan perhitungan Kf di Bab 10. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>E. Integrasi Faktor Keamanan Desain Berbasis Umur vs Berbasis Tegangan</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan faktor keamanan umur (n_N) dari faktor keamanan tegangan (n_sigma).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Pada akhir subbab, pembaca sanggup membedakan batas Aturan Miner untuk Beban Acak dari beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk batas Aturan Miner untuk Beban Acak</li>
-    <li>Pokok beban Berlebih Sesekali pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, pencatatan hasil antara, pemeriksaan tegangan yang terjadi</li>
+  <h4>Tujuan</h4><p>Pembaca mampu melaporkan kedua jenis faktor keamanan secara jelas tanpa mencampurkannya.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Hubungan n_N = (n_sigma)^m.</li>
+    <li>Mengapa n_N = 2,0 tidak seaman n_sigma = 2,0.</li>
+    <li>Standar praktik perancangan yang menyarankan n_sigma >= 1,5.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (batas Aturan Miner untuk Beban Acak; beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali yang memuat batas Aturan Miner untuk Beban Acak: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Aturan Miner untuk Beban Acak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tresca: kegagalan saat tegangan geser maksimum tercapai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>n_sigma (-): faktor keamanan tegangan; n_N (-): faktor keamanan umur (rasio siklus gagal terhadap siklus desain).</p>
+  <h4>Rumus &amp; prosedur</h4><p>n_N = N_prediksi / N_target. Untuk menyetarakan dengan faktor keamanan tegangan: n_sigma ≈ n_N^(1/m).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk m = 8, bila laporan hanya menulis faktor keamanan umur n_N = 2,0, maka margin terhadap kenaikan tegangan hanyalah 2^(1/8) = 1,091 (hanya 9,1% cadangan tegangan!). Sebaliknya, n_sigma = 1,5 setara dengan n_N = 1,5^8 = 25,6. Latihan: hitung n_sigma setara untuk n_N = 5,0 pada m = 8 (kunci: 1,223).</p>
+  <h4>Batas Cakupan</h4><p>Jangan membandingkan n_N dari satu proyek dengan n_sigma dari proyek lain.</p>
+  <h4>Keterkaitan</h4><p>Menutup analisis histogram linear Miner sebelum mengkritisi kelemahan model linear pada Bab 17. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 9, Wiley.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap faktor keamanan umur 2 kali lipat berarti komponen aman menahan beban 2 kali lebih besar.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai batas Aturan Miner untuk Beban Acak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk batas Aturan Miner untuk Beban Acak</li>
-    <li>Pokok beban Berlebih Sesekali pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: nomor tabel dan edisi standar, skala sumbu grafik, interpolasi antarbaris</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — batas Aturan Miner untuk Beban Acak; beban Berlebih Sesekali: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali diambil kasus yang memuat batas Aturan Miner untuk Beban Acak, lalu batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Aturan Miner untuk Beban Acak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali untuk dipakai pada bab berikutnya, "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Aturan Miner untuk Beban Acak dan Beban Berlebih Sesekali dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah; Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah; Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah; Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Efek Urutan Beban dan Keterbatasan Model Linear Miner</h2></summary>
+<p><strong>Catatan:</strong> Membahas mengapa hasil pengujian nyata sering menyimpang dari D = 1 akibat interaksi urutan beban tinggi-ke-rendah dan rendah-ke-tinggi.</p>
   <details>
-  <summary><h3>A. Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>A. Urutan Tinggi-ke-Rendah (H-L): Mengapa D Gagal Sering Kurang dari 1</h3></summary>
+  <p><strong>Catatan:</strong> Fenomena eksperimental ketika beban berat di awal mempercepat kegagalan pada beban ringan berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: asumsi beban statis ekivalen, batas tegangan izin, beban kerja terukur</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mekanisme fisik dan risiko tidak konservatif Miner pada urutan H-L.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Beban tinggi di awal dengan cepat menumbuhkan inti retak mikro.</li>
+    <li>Beban rendah selanjutnya langsung masuk tahap perambatan retak.</li>
+    <li>Rentang eksperimen tipikal nilai jumlah D_crit = 0,4 hingga 0,8 pada urutan H-L.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Ke depan, hasilnya diteruskan ke "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Urutan H-L (High-to-Low): blok tegangan tinggi mendahului blok tegangan rendah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk desain aman pada urutan H-L tanpa uji khusus, perancang kerap menerapkan batas ambang D_izin = 0,50 (bahkan 0,25 hingga 0,30 di beberapa kode las).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: uji dua blok baja pada urutan H-L: blok tinggi dijalankan n_1/N_1 = 0,40. Prediksi linear Miner mengharapkan sisa blok rendah n_2/N_2 = 0,60, tetapi uji nyata gagal saat n_2/N_2 = 0,35 (total D = 0,75 < 1,0!). Latihan: jika desain memakai batas aman D_izin = 0,50, apakah masih tersisa umur blok rendah setelah n_1/N_1 = 0,40? (kunci: ya, tersisa 0,10).</p>
+  <h4>Batas Cakupan</h4><p>Model kuantitatif yang memprediksi nilai D < 1 pada H-L dibahas di Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi kritik asumsi linear dari Bab 15A. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>B. Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
+  <summary><h3>B. Urutan Rendah-ke-Tinggi (L-H): Efek Penguatan (Coaxing) dan D > 1</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa blok beban rendah di awal kadang justru membuat komponen hidup lebih lama dari prediksi Miner.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, margin terhadap batas izin, pemeriksaan satuan tiap langkah</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mekanisme pengerasan regangan dan mengapa D dapat mencapai 1,2 hingga 1,5 pada urutan L-H.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Tahap inisiasi retak yang lambat pada tegangan rendah.</li>
+    <li>Efek coaxing pada baja karbon yang mengalami penuaan regangan.</li>
+    <li>Mengapa desain tetap dilarang mengandalkan D > 1.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah diambil kasus yang memuat pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah, lalu pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Urutan L-H (Low-to-High): blok tegangan rendah mendahului blok tegangan tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Secara konservatif dalam desain rekayasa, tetap batasi jumlah fraksi D <= 1,0 walaupun pola pembebanan diasumsikan L-H.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pengujian urutan L-H dengan n_1/N_1 = 0,50 pada beban rendah dapat bertahan hingga n_2/N_2 = 0,85 pada beban tinggi (total D = 1,35). Namun jika satu kali beban tinggi menyelinap di awal, kondisi kembali ke H-L yang berbahaya. Latihan: sebutkan alasan mengapa standar tidak membolehkan nilai D = 1,35 untuk desain umum (kunci: ketidakpastian urutan riil di lapangan).</p>
+  <h4>Batas Cakupan</h4><p>Efek coaxing sangat lemah atau hilang pada paduan aluminium.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pasangan pembanding langsung terhadap Subbab 17A. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
+  <summary><h3>C. Perlambatan Retak akibat Overload Sesaat dan Tegangan Sisa Tekan</h3></summary>
+  <p><strong>Catatan:</strong> Kasus khusus ketika satu lonjakan beban sangat besar justru menunda perambatan retak sementara.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dari grafik Standar dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: satuan kepala kolom, nomor tabel dan edisi standar, daerah larangan ekstrapolasi</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan kerusakan inisiasi cepat oleh H-L dengan perlambatan retak oleh overload tunggal.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Pembentukan zona plastis tekan di ujung retak pasca-overload tarik.</li>
+    <li>Fenomena crack retardation pada komponen berretak.</li>
+    <li>Mengapa efek ini berbeda pada spesimen mulus vs bertakik.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Zona plastis ujung retak: area luluh tarik yang saat beban dilepas ditekan balik oleh material elastis di sekelilingnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk desain elemen mesin tanpa retak awal, jangan mengandalkan overload untuk memperpanjang umur karena overload dapat memicu luluh global (Bab 6D).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen baja (Sy = 400 MPa) dengan retak mikro menerima overload tarik sesaat yang menciptakan tegangan sisa tekan di ujung retak sehingga laju tumbuh retak turun selama 10^4 siklus berikutnya. Namun jika overload terlalu besar (melebihi batas luluh bersih penampang), komponen langsung berubah bentuk. Latihan: ke buku mana analisis perambatan retak detail dirujuk? (kunci: Buku 46).</p>
+  <h4>Batas Cakupan</h4><p>Mekanisme penutupan retak dan persamaan Paris adalah cakupan penuh Buku 46.</p>
+  <h4>Keterkaitan</h4><p>Menjaga batas tegas cakupan antara Buku 43 dan Buku 46. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>D. Rentang Empiris Nilai D Kritis dalam Literatur dan Standar Industri</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan rentang realistis D_crit di berbagai kondisi operasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, tegangan luluh material, batas defleksi fungsional</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih faktor ambang kerusakan D_crit yang sesuai dengan tingkat ketidakpastian spektrum.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mengapa pengujian laboratorium rata-rata menunjukkan rentang D antara 0,7 hingga 1,3 (dan ekstrem 0,25 hingga 4,0).</li>
+    <li>Rekomendasi D_crit dalam standar Eurocode 3, DNV, dan pedoman penerbangan.</li>
+    <li>Hubungan antara tingkat redundansi struktur dan nilai D_izin.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah yang memuat pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>D_izin (-): ambang kerusakan maksimum yang diperbolehkan dalam perhitungan desain (juga disebut DFF atau Design Fatigue Factor terbalik).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dalam kode lepas pantai (misal DNV-RP-C203), DFF = 1 hingga 10 dipakai (artinya D_izin = 1/DFF = 0,10 hingga 1,0 tergantung aksesibilitas inspeksi).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sambungan struktur tak dapat diinspeksi di bawah air mensyaratkan DFF = 10 (D_izin = 0,10). Jika perhitungan Miner satu siklus masa pakai memberi D_hitung = 0,08, struktur aman (0,08 <= 0,10). Jika D_hitung = 0,22, struktur wajib dipertebal. Latihan: berapa D_izin untuk struktur darat yang mudah diinspeksi dengan DFF = 3? (kunci: 0,333).</p>
+  <h4>Batas Cakupan</h4><p>Aturan kode spesifik selalu mengungguli angka buku teks umum.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan nilai konservatif untuk penentuan umur di Bab 19. <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 9, Wiley.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>E. Kapan Aturan Miner Linear Masih Sangat Andal Dipakai</h3></summary>
+  <p><strong>Catatan:</strong> Menyimpulkan batas praktis penggunaan model Miner di dunia rekayasa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: panas berlebih, pola kegagalan tipikal, retak permukaan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi kondisi pembebanan nyata tempat Miner bekerja akurat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Riwayat beban acak stasioner yang tercampur merata tanpa blok terpisah ekstrem.</li>
+    <li>Semua blok tegangan berada cukup jauh di atas batas luluh.</li>
+    <li>Kombinasi dengan kalibrasi eksperimen komponen skala penuh.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah diambil kasus yang memuat pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah, lalu pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Beban tercampur merata: blok-blok berulang ribuan kali sehingga perbedaan urutan awal merata secara statistik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika komponen mengalami ribuan pengulangan blok pendek berurutan (B >> 100), galat efek urutan cenderung saling meniadakan dan Miner kembali mendekati akurat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros kendaraan yang melewati 10.000 siklus campuran aspal mulus-kasar setiap 100 km memiliki ribuan pengulangan blok selama 200.000 km. Dalam kasus ini, Miner linear dengan D_izin = 0,5 hingga 1,0 merupakan metode standar industri. Latihan: bandingkan dengan kasus komponen yang hanya mengalami 1 blok H-L panjang sebelum patah (kunci: gunakan model non-linear Bab 18).</p>
+  <h4>Batas Cakupan</h4><p>Tetap wajib mengecek kemungkinan beban kejut ekstrem di luar spektrum normal.</p>
+  <h4>Keterkaitan</h4><p>Membuka pembahasan model non-linear Manson-Halford di Bab 18. <strong>Sumber:</strong> Miner, M. A. (1945), Cumulative Damage in Fatigue, Journal of Applied Mechanics, 12(3), A159-A164.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah</li>
-    <li>Kegiatan pokok: menggugurkan kandidat yang ruang pasangnya tidak terpenuhi</li>
-    <li>Data kunci: batas putaran katalog, ketersediaan suku cadang, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Pada akhir subbab, pembaca sanggup membedakan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: pembanding dua kriteria, data ukur lapangan, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah diambil kasus yang memuat pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan, lalu pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah untuk dipakai pada bab berikutnya, "Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara pemeriksaan Garis Luluh sebagai Batas Pertama sebelum Garis Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas; Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas; Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas; Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Pendekatan Damage Curve Manson-Halford untuk Urutan Dua Tingkat</h2></summary>
+<p><strong>Catatan:</strong> Memperkenalkan alternatif non-linear yang mampu menangkap fenomena D < 1 pada urutan H-L dan D > 1 pada urutan L-H.</p>
   <details>
-  <summary><h3>A. Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
+  <summary><h3>A. Persamaan Eksponen Damage Curve untuk Dua Blok Beban</h3></summary>
+  <p><strong>Catatan:</strong> Formulasi non-linear Manson-Halford yang menggantikan garis lurus Miner dengan kurva pangkat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Pada akhir subbab, pembaca sanggup membedakan diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: faktor keamanan akibat gagal, tegangan luluh material, syarat diterima atau ditolak</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung fraksi siklus gagal blok kedua pada pengujian dua tingkat.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Konsep kurva kerusakan D = (n/N)^q dengan eksponen q bergantung pada N.</li>
+    <li>Persamaan hubungan dua blok: (n_1/N_1)^((N_1/N_2)^0,4) + (n_2/N_2) = 1.</li>
+    <li>Mengapa eksponen ini menghasilkan D < 1 untuk H-L dan D > 1 untuk L-H.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Ke depan, hasilnya diteruskan ke "Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>p = (N_1 / N_2)^0,4 (-): eksponen interaksi urutan beban Manson-Halford (untuk orde N_1, N_2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rumus prediksi sisa fraksi blok kedua: n_2/N_2 = 1 - (n_1/N_1)^((N_1/N_2)^0,4).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: urutan H-L dengan N_1 = 10.000 siklus, N_2 = 1.000.000 siklus, dan n_1/N_1 = 0,50. Nilai p = (10^4 / 10^6)^0,4 = (0,01)^0,4 = 0,1585. Maka (n_1/N_1)^p = 0,50^0,1585 = 0,8960, sehingga sisa fraksi n_2/N_2 = 0,1040 dan total D = 0,604 (jauh di bawah 1,0!). Latihan: hitung ulang jika urutan dibalik menjadi L-H (kunci: p = 6,31, total D sekitar 1,49).</p>
+  <h4>Batas Cakupan</h4><p>Model asli dirancang untuk regangan-umur/multi-blok berurutan; angka eksponen 0,4 bersifat empiris dan dapat bervariasi antar material.</p>
+  <h4>Keterkaitan</h4><p>Menjawab secara matematis fenomena kualitatif Bab 17A dan 17B. <strong>Sumber:</strong> Manson, S. S., & Halford, G. R. (1981), Practical Implementation of the Double Linear Damage Rule and Damage Curve Approach for Treating Cumulative Fatigue Damage, International Journal of Fracture, 17(2), 169-192.</p>
   </details>
-
   <details>
-  <summary><h3>B. Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
+  <summary><h3>B. Perbandingan Numerik Prediksi Miner vs Manson-Halford pada Rasio N_1/N_2</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan seberapa jauh penyimpangan Miner seiring makin lebarnya perbedaan kedua tingkat tegangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: deformasi permanen, pola kegagalan tipikal, pitting atau skor</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung sensitivitas total D terhadap rasio N_1/N_2.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Rasio dekat (N_1/N_2 = 0,5) -> Manson-Halford hampir sama dengan Miner.</li>
+    <li>Rasio lebar (N_1/N_2 = 0,001) -> penyimpangan ekstrem.</li>
+    <li>Kapan model linear cukup memadai.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas diambil kasus yang memuat diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah, lalu diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Rasio umur blok R_N = N_1 / N_2 (-).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi D_total = x + (1 - x^(R_N^0,4)) pada x = n_1/N_1 = 0,50 untuk variasi R_N.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada x = 0,50: bila R_N = 1,0 maka D = 1,000; bila R_N = 0,1 maka p = 0,398, D = 0,741; bila R_N = 0,01 maka D = 0,604; bila R_N = 0,001 maka p = 0,063, D = 0,543. Latihan: pada R_N berapa D_total mulai turun di bawah 0,70? (kunci: sekitar R_N <= 0,02).</p>
+  <h4>Batas Cakupan</h4><p>Jangan menerapkan persamaan H-L jika blok pertama hanya terdiri dari beberapa siklus luluh statik.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat dasar keputusan apakah cukup memakai Miner di Bab 17E. <strong>Sumber:</strong> Manson, S. S., & Halford, G. R. (1981), Practical Implementation of the Double Linear Damage Rule and Damage Curve Approach for Treating Cumulative Fatigue Damage, International Journal of Fracture, 17(2), 169-192.</p>
   </details>
-
   <details>
-  <summary><h3>C. Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
+  <summary><h3>C. Perluasan ke Urutan Tiga Blok Beban secara Rekursif</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan prinsip Damage Curve dari blok 1 ke blok 2 lalu ke blok 3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: batas putaran katalog, kode seri katalog, kode seri katalog</li>
+  <h4>Tujuan</h4><p>Pembaca mampu melacak posisi kerusakan ekivalen secara berurutan pada tiga tingkat tegangan.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Konversi kerusakan akhir blok 1 ke fraksi ekivalen blok 2.</li>
+    <li>Penjumlahan n_2/N_2 aktual dengan fraksi ekivalen tersebut.</li>
+    <li>Penerusan ke blok 3 menggunakan eksponen (N_2/N_3)^0,4.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas diambil kasus yang memuat diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan, lalu diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>x_2,eq (-): fraksi siklus ekivalen pada tingkat 2 setelah memikul blok 1; x_2,tot = x_2,eq + n_2/N_2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>x_2,eq = (n_1/N_1)^((N_1/N_2)^0,4); lalu x_3,eq = (x_2,eq + n_2/N_2)^((N_2/N_3)^0,4); sisa blok 3 = 1 - x_3,eq.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: N_1 = 10^4 (n_1/N_1 = 0,20), N_2 = 10^5 (n_2/N_2 = 0,20), N_3 = 10^6. Diperoleh x_2,eq = 0,20^(0,1^0,4) = 0,527. Maka x_2,tot = 0,727. Lalu x_3,eq = (x_2,tot)^(0,1^0,4) = 0,881. Sisa fraksi blok 3 = 0,119 (sangat kecil dibanding Miner 0,60!). Latihan: cek berapa total D Miner biasa (kunci: 0,20 + 0,20 + 0,104 = 0,504).</p>
+  <h4>Batas Cakupan</h4><p>Sangat sensitif terhadap galat nilai N_i; cocok sebagai analisis banding forensik atau riset lanjut.</p>
+  <h4>Keterkaitan</h4><p>Mengeneralisasi Subbab 18A ke urutan tiga tingkat. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>D. Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>D. Konsep Double Linear Damage Rule (DLDR) secara Ringkas</h3></summary>
+  <p><strong>Catatan:</strong> Pemisahan dua tahap linear: inisiasi retak (Fase I) dan perambatan retak (Fase II).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Pada akhir subbab, pembaca sanggup membedakan diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas</li>
-    <li>Kegiatan pokok: menulis kesimpulan terima, bersyarat, atau hitung ulang</li>
-    <li>Data kunci: data ukur lapangan, pembanding dua kriteria, data ukur lapangan</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memahami gagasan di balik DLDR tanpa tenggelam dalam kompleksitas numerik.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Mengapa satu kurva S-N sebenarnya menggabungkan dua mekanisme fisik.</li>
+    <li>Titik transisi Fase I ke Fase II yang bergantung pada tingkat tegangan.</li>
+    <li>Keunggulan DLDR dibanding Miner tunggal.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas diambil kasus yang memuat diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>N_I (siklus): umur tahap inisiasi retak mikro; N_II (siklus): umur tahap perambatan retak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Secara konseptual, blok pertama merusak Fase I lalu Fase II secara berurutan; kegagalan terjadi ketika sum(n_i/N_I,i) = 1 dan sum(n_i/N_II,i) = 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada tegangan tinggi, retak bisa mulai sangat cepat (misal 20% umur) sehingga 80% sisanya adalah perambatan. Pada tegangan rendah, inisiasi dapat memakan 80% umur. Perbedaan proporsi inilah yang menyebabkan efek urutan H-L merugikan. Latihan: sebutkan manfaat praktis memahami pemisahan ini untuk jadwal inspeksi (kunci: inspeksi NDT difokuskan pada fase perambatan sebelum gagal).</p>
+  <h4>Batas Cakupan</h4><p>Detail penentuan parameter empiris DLDR untuk paduan tertentu dirujuk ke publikasi asli Manson & Halford.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kelelahan S-N (Buku 43) dengan mekanika retak (Buku 46). <strong>Sumber:</strong> Manson, S. S., & Halford, G. R. (1981), Practical Implementation of the Double Linear Damage Rule and Damage Curve Approach for Treating Cumulative Fatigue Damage, International Journal of Fracture, 17(2), 169-192.</p>
   </details>
-
   <details>
-  <summary><h3>E. Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>E. Keputusan Model: Miner vs Manson-Halford dalam Praktik Desain</h3></summary>
+  <p><strong>Catatan:</strong> Kriteria praktis memilih kesederhanaan industri vs ketelitian urutan beban.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Pada akhir subbab, pembaca sanggup membedakan diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: daftar periksa satu halaman, arah beban terbalik, jejak kesalahan pada angka lain</li>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih model akumulasi kerusakan yang proporsional dengan ketersediaan data dan risiko proyek.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Penggunaan Miner + D_izin konservatif untuk spektrum acak tercampur.</li>
+    <li>Penggunaan Manson-Halford untuk investigasi kegagalan urutan dua/tiga blok ekstrem.</li>
+    <li>Pentingnya uji validasi bila komponen sangat kritis.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas yang memuat diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas untuk dipakai pada bab berikutnya, "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada diagram Batas Lelah untuk Tegangan Geser Bolak-Balik Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Aturan rekayasa pragmatis: hindari mengandalkan model non-linear tanpa verifikasi data material.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan Miner sebagai standar utama dengan faktor keamanan memadai; jalankan Manson-Halford sebagai cek sensitivitas jika riwayat beban didominasi urutan H-L berat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen mengalami 1 blok beban tinggi (20% umur) diikuti beban rendah hingga habis. Miner memprediksi sisa 80%, Manson-Halford memprediksi sisa 35% (R_N = 0,01). Solusi desain aman: gunakan D_izin = 0,30 atau perkuat komponen agar beban rendah turun di bawah Se. Latihan: mana yang harus dipilih jika tidak ada kepastian urutan blok? (kunci: Miner dengan D_izin konservatif <= 0,5).</p>
+  <h4>Batas Cakupan</h4><p>Bukan pengganti perangkat lunak analisis fatigue spektrum acak penuh (FE-safe/nCode).</p>
+  <h4>Keterkaitan</h4><p>Menjadi landasan menuju bab penutup keputusan desain (Bab 19). <strong>Sumber:</strong> Stephens et al. (2001), Metal Fatigue in Engineering, ed. ke-2, Bab 9, Wiley.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 19: Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Beban yang Bertumpuk: Aturan Miner dan Kriteria Goodman–Gerber–Soderberg" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah; Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah; Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah; Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aturan Miner dan kriteria tegangan rata-amplitudo sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 19: Studi Penutup dan Keputusan Desain: Revisi Geometri, Material, atau Pra-Beban</h2></summary>
+<p><strong>Catatan:</strong> Mengintegrasikan seluruh metode Buku 43 dalam satu alur evaluasi desain menyeluruh dan perbandingan opsi perbaikan biaya-efektif.</p>
   <details>
-  <summary><h3>A. Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
+  <summary><h3>A. Skenario Kasus Lengkap: Poros Mixer Berbeban Kombinasi dan Dua Blok</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan DE-Goodman, DE-Langer, dan aturan Miner dalam satu studi kasus industri terpadu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: keputusan terima atau hitung ulang, pembanding dua kriteria, pemeriksaan orde besaran</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membedah spesifikasi poros mixer dari awal hingga keluar putusan lulus atau gagal.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Input material AISI 1045, faktor Marin, dan geometri bahu poros.</li>
+    <li>Evaluasi beban normal (blok 1) vs beban pengadukan berat (blok 2).</li>
+    <li>Pemeriksaan luluh statik dan umur kumulatif Miner.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah diambil kasus yang memuat keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan, lalu keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Ke depan, hasilnya diteruskan ke "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Skenario kerja: 90% siklus pada beban normal dan 10% siklus pada beban berat (momen dan torsi naik 50%).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sigma_a_prime dan sigma_m_prime tiap blok, cek n_y puncak, ubah ke sigma_ar via Goodman, lalu hitung D untuk target 10^7 siklus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros d = 36 mm (Se = 210 MPa, Sut = 620 MPa, Sy = 420 MPa, Kf = 1,70, Kfs = 1,40). Blok normal: M_a = 150 N.m, T_m = 200 N.m -> sigma_a_prime = 55,7 MPa, sigma_m_prime = 52,9 MPa -> n_f = 2,853 (aman!). Blok berat (+50%): n_f turun menjadi 1,902 (gagal! umur terbatas). Latihan: hitung n_y pada blok berat (kunci: sekitar 1,77, tidak luluh namun patah lelah).</p>
+  <h4>Batas Cakupan</h4><p>Menjadi data dasar yang akan dioptimalkan melalui tiga opsi pada Subbab 19B hingga 19D.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan seluruh alat dari Bab 3, Bab 6, Bab 10, Bab 13, dan Bab 15. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>B. Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
+  <summary><h3>B. Opsi 1: Memperbesar Jari-Jari Fillet untuk Menurunkan Kf</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dampak perbaikan geometri murah tanpa menambah diameter poros.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Pada akhir subbab, pembaca sanggup membedakan keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah</li>
-    <li>Kegiatan pokok: membatasi koreksi setempat pada kesalahan yang tidak merambat</li>
-    <li>Data kunci: diameter dalam dan luar tertukar, daftar periksa satu halaman, diameter dalam dan luar tertukar</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung lonjakan n_f akibat peningkatan jari-jari fillet bahu poros.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Biaya rendah karena hanya mengubah tool radius pembubutan.</li>
+    <li>Penurunan Kf dari 1,70 menjadi 1,30 dan Kfs dari 1,40 menjadi 1,18.</li>
+    <li>Batas ruang ketika ukuran bahu dudukan bantalan sudah mentok.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah yang memuat keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine tegangan normal maksimum untuk material getas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Efisiensi geometri: kenaikan n_f per nol persen tambahan massa poros.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ulang nilai DE-Goodman menggunakan nilai Kf dan Kfs baru tanpa mengubah diameter d = 36 mm.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada blok berat Subbab 19A, jika Kf turun 1,70 -> 1,30 dan Kfs turun 1,40 -> 1,18, maka sigma_a_prime turun ke 63,9 MPa dan sigma_m_prime ke 66,9 MPa. Faktor keamanan blok berat naik dari 0,94 menjadi 2,427 (lulus > 1,15!). Latihan: apakah perubahan fillet juga memperpanjang umur Miner menjadi tak terbatas? (kunci: ya, karena n_f > 1).</p>
+  <h4>Batas Cakupan</h4><p>Perbesar fillet hanya jika masih cukup bidang sandar bagi ring dalam bantalan.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan hubungan geometri-takik dari Buku 39 dan Bab 10. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>C. Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
+  <summary><h3>C. Opsi 2: Memperbesar Diameter Poros vs Pengaruh Berat dan Bantalan</h3></summary>
+  <p><strong>Catatan:</strong> Evaluasi opsi klasik menaikkan ukuran diameter d terhadap efek pangkat tiga d^3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Pada akhir subbab, pembaca sanggup membedakan keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dari alasan Teknisnya dan memilih pendekatan yang tepat untuk masing-masing di dalam keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: rekaman alasan teknis, biaya dan ketersediaan, penentu akhir suku cadang</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung diameter minimum baru dan penalti massa serta biaya komponen pendamping.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Keunggulan daya tahan karena tegangan turun sebanding 1/d^3.</li>
+    <li>Dampak peningkatan diameter terhadap harga bantalan, seal, dan rumah bantalan.</li>
+    <li>Koreksi faktor ukuran k_b setelah diameter membesar.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Rasio penalti massa poros = (d_baru / d_lama)^2; rasio penurunan tegangan ≈ (d_lama / d_baru)^3.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih diameter standar lebih besar (misal 40 mm), perbarui faktor k_b, lalu hitung ulang n_f blok berat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memperbesar poros Subbab 19A dari 36 mm ke 40 mm mengurangi tegangan sebesar 27,1% dan menaikkan n_f blok berat menjadi sekitar 1,29 (sebelum koreksi k_b). Penalti massa poros adalah +23,5%, namun juga memaksa penggantian bantalan ukuran lebih besar. Latihan: cek persentase penurunan k_b dari d = 36 mm ke d = 40 mm (kunci: -1,1%).</p>
+  <h4>Batas Cakupan</h4><p>Pilihan tepat bila modifikasi fillet tidak memungkinkan atau beban masa depan diprediksi masih naik.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan iterasi faktor ukuran dari Subbab 13E. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
-
   <details>
-  <summary><h3>D. Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya</h3></summary>
-
+  <summary><h3>D. Opsi 3: Peningkatan Mutu Material atau Shot Peening Permukaan</h3></summary>
+  <p><strong>Catatan:</strong> Menilai trade-off ketika geometri tidak boleh berubah sama sekali.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: gaya tangensial (N), jari-jari fillet (mm), sudut tekan (derajat)</li>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan upgrade baja AISI 1045 ke baja paduan AISI 4140 QT terhadap opsi geometri.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Kenaikan Sut, Sy, dan Se dari pergantian material atau heat treatment.</li>
+    <li>Peringatan kenaikan sensitivitas takik q pada baja sangat keras.</li>
+    <li>Pilihan perlakuan shot peening lokal di sekitar fillet.</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Trade-off biaya-kinerja: rasio harga material per kg dibanding rasio kenaikan n_f.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi kembali Se_prime dan k_a pada material baru, pastikan n_f blok berat melampaui target tanpa memicu kerapuhan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mengganti AISI 1045 (Sut = 620, Se = 210 MPa) dengan AISI 4140 QT (Sut = 950 MPa, Se = 290 MPa setelah k_a, k_b) langsung menaikkan n_f blok berat (d = 36 mm, Kf = 1,70) menjadi sekitar 2,691 tanpa mengubah ukuran bantalan maupun rumah poros. Latihan: sebutkan satu risiko utama bila kekerasan baja dinaikkan terlalu ekstrem (kunci: sensitivitas takik q meningkat dan material menjadi lebih rapuh).</p>
+  <h4>Batas Cakupan</h4><p>Periksa ketersediaan stok lokal dan biaya permesinan sebelum mengunci material eksotis.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan opsi material dengan Bab 8C (tegangan sisa) dan Buku 42 (faktor Marin). <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
-
   <details>
-  <summary><h3>E. Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
+  <summary><h3>E. Matriks Keputusan Akhir dan Jembatan Menuju Buku 44 hingga Buku 46</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Buku 43 dengan format matriks pilihan desain dan batas pemindahan materi ke buku berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: distribusi beban tidak merata, asumsi beban statis ekivalen, faktor beban aplikasi</li>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun tabel keputusan desain berbasis skor teknis-ekonomi serta memahami peta kelanjutan seri buku.</p>
+  <h4>Poin bahasan</h4><ul>
+    <li>Rekap perbandingan tiga opsi perbaikan (Fillet vs Diameter vs Material).</li>
+    <li>Rekomendasi urutan prioritas: (1) Fillet, (2) Perlakuan permukaan/Material, (3) Perbesaran diameter.</li>
+    <li>Pemetaan batas ke Buku 44 (Termal/Creep), Buku 45 (Korosi/Aus), dan Buku 46 (Mekanika Retakan).</li>
   </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah yang memuat keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Definisi &amp; notasi</h4><p>Seri Buku Kekuatan Material: Buku 42 (Kurva S-N & Marin), Buku 43 (Goodman/Miner), Buku 44-46 (Mekanisme Kegagalan Lanjut).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan opsi dari biaya terendah dengan dampak kenaikan n_f tertinggi yang masih memenuhi batas ruang dan keandalan proyek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada poros mixer Subbab 19A, Opsi 1 (revisi fillet ke r lebih besar) dipilih sebagai solusi nomor satu karena mengangkat n_f blok berat dari 0,94 menjadi 1,21 dengan biaya permesinan minimal dan nol tambahan massa. Jika ruang bantalan tak mengizinkan, Opsi 3 (AISI 4140) dipilih. Latihan: buat justifikasi satu kalimat kapan buku lanjutan tentang mekanika retakan (Buku 46) wajib digunakan (kunci: ketika komponen sudah terdeteksi memiliki retak awal atau cacat las melalui NDT).</p>
+  <h4>Batas Cakupan</h4><p>Penutup resmi Buku 43; seluruh analisis kelelahan beban acak spektrum penuh dan mekanika retak (LEFM, Paris Law) diteruskan ke buku seri selanjutnya.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan benang merah dari Bab 1 hingga Bab 19 dan mengarahkan pembaca ke kelanjutan seri di Pustaka-Media/Stepping-Stone. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: ukuran akhir siap gambar, margin terhadap batas izin, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah yang memuat keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke kelelahan beban acak berbasis spektrum, fatigue multiaksial, dan fracture mechanics (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kekuatan Material dan Teori Kegagalan. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada keputusan Desain: Memperbesar Fillet atau Memperbesar Diameter terhadap Umur Lelah: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
+
