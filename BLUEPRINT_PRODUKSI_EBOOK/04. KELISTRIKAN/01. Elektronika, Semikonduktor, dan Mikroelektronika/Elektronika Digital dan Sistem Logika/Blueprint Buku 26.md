@@ -92,7 +92,7 @@
     <li>Kelompok dasar: NOT, AND, OR</li>
     <li>Kelompok universal: NAND, NOR</li>
     <li>Kelompok eksklusif (paritas): XOR, XNOR</li>
-    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems (12th ed.)</li>
+    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems: Principles and Applications (12th ed.)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -343,7 +343,7 @@
     <li>Urutan prioritas: Kurung, NOT, AND, XOR, OR</li>
     <li>Perbedaan $\overline{A \cdot B}$ terhadap $\overline{A} \cdot \overline{B}$</li>
     <li>Penggunaan garis atas penuh (vinculum) untuk kejelasan</li>
-    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems (12th ed.)</li>
+    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems: Principles and Applications (12th ed.)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -461,7 +461,7 @@
   <p>Simbol ekuivalen De Morgan dan prinsip pencocokan gelembung (bubble-to-bubble matching).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk memperoleh simbol alternatif: ganti bentuk AND ↔ OR, dan balik semua status bubble (hapus di keluaran, pasang di setiap masukan).</p>
+  <p>Pada pembacaan skematik cepat, kenali simbol OR bermasukan gelembung sebagai NAND fisik dan AND bermasukan gelembung sebagai NOR fisik; penurunan aljabar De Morgan dan latihan bubble-pushing lengkap dibahas pada Bab 14A.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Ketika sinyal aktif-rendah FAULT_A_N dan FAULT_B_N masuk ke gerbang NAND 74HC00 untuk menghasilkan sinyal aktif-tinggi ALARM, menggambar 74HC00 sebagai OR bermasukan gelembung langsung memperlihatkan bahwa ALARM=1 bila salah satu gangguan aktif! Latihan: gambar bentuk alternatif gerbang NOR 2-masukan.</p>
@@ -496,7 +496,7 @@
   <p>Nomor pin ($1\dots 14$), suplai ($V_{CC}$/$V_{DD}$), dan ground (GND/$V_{SS}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada semua masukan gerbang CMOS yang tidak dipakai: hubungkan langsung ke GND (untuk gerbang OR/NOR/XOR) atau ke $V_{CC}$ (untuk gerbang AND/NAND) agar keluaran tetap pasti dan tidak memicu arus tembak.</p>
+  <p>Tandai secara eksplisit pin daya tersembunyi ($V_{CC}$ = pin 14, GND = pin 7 pada DIP-14 standar) dan beri label terminasi pada skematik; rincian kelistrikan pengikatan masukan tak terpakai CMOS serta resistor pull-up TTL dibahas lengkap pada Bab 13D.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>IC 74HC00 memiliki 4 gerbang NAND; bila hanya 3 dipakai, pin 12 dan 13 pada gerbang keempat wajib dihubungkan ke GND (atau $V_{CC}$) sedangkan pin 11 (keluaran) dibiarkan terbuka. Latihan: tentukan koneksi aman untuk pin tak terpakai pada 74HC04.</p>
@@ -670,7 +670,7 @@
     <li>Definisi keadaan impedansi tinggi (Hi-Z)</li>
     <li>Sinyal kontrol output enable (OE / OE_N)</li>
     <li>Bahaya bus contention bila dua buffer aktif bersamaan</li>
-    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems (12th ed.)</li>
+    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems: Principles and Applications (12th ed.)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -712,10 +712,10 @@
   <p>Resistor pull-up minimum ($R_{p,min}$), maksimum ($R_{p,max}$), dan kapasitansi bus ($C_b$, pF).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $R_{p,min} = \frac{V_{CC} - V_{OL,max}}{I_{OL,max}}$ dan batasi sisi atas dari waktu naik $t_r \approx 0{,}8473 R_p C_b$ sehingga $R_{p,max} = \frac{t_{r,max}}{0{,}8473 C_b}$.</p>
+  <p>Konsep logika wired-AND: keluaran bersama bernilai LOW bila minimal satu driver menarik ke LOW. Untuk rentang transisi 30%–70% (standar I2C UM10204, $\ln(0{,}7/0{,}3) \approx 0{,}8473$), batas atas resistansi pull-up memenuhi $t_r \approx 0{,}8473 R_p C_b$, sedangkan batas bawah DC mengikuti $R_{p,min} = (V_{CC} - V_{OL,max})/I_{OL,max}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk bus 5 V dengan $V_{OL,max}=0{,}4\text{ V}$, $I_{OL,max}=4\text{ mA}$, $C_b=50\text{ pF}$, dan $t_{r,max}=300\text{ ns}$: $R_{p,min} = 4{,}6/0{,}004 = 1{,}15\text{ k}\Omega$ dan $R_{p,max} = 300\times 10^{-9}/(0{,}8473\times 50\times 10^{-12}) = 7{,}08\text{ k}\Omega$. Pilih nilai standar $4{,}7\text{ k}\Omega$. Latihan: hitung ulang jika $C_b$ naik menjadi $150\text{ pF}$.</p>
+  <p>Sebagai ilustrasi cepat pada bus 5 V ($V_{OL,max}=0{,}4\text{ V}$, $I_{OL,max}=4\text{ mA}$, $C_b=50\text{ pF}$, $t_{r,max}=300\text{ ns}$ pada 30%–70%): $R_{p,min} = 1{,}15\text{ k}\Omega$ dan $R_{p,max} = 7{,}08\text{ k}\Omega$ sehingga dipilih $4{,}7\text{ k}\Omega$. Rincian arus DC TTL dibahas di Bab 17B dan perilaku kapasitif dinamis CMOS di Bab 18C. Latihan: tuliskan ekspresi logika wired-AND untuk tiga keluaran aktif-rendah.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Antarmuka sinyal digital kecepatan rendah-menengah.</p>
@@ -781,7 +781,7 @@
     <li>Tabel kebenaran OR: keluaran 1 jika minimal satu masukan 1</li>
     <li>Penggunaan masukan 0 sebagai nilai netral</li>
     <li>Penggabungan beberapa sumber interupsi/alarm</li>
-    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems (12th ed.)</li>
+    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems: Principles and Applications (12th ed.)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -997,7 +997,7 @@
     <li>Masukan kontrol = 1 menjadikan NAND bertindak sebagai inverter</li>
     <li>Masukan kontrol = 0 mengunci keluaran tetap HIGH</li>
     <li>Kelebihan gerbang pengunci aktif-tinggi pada bus data</li>
-    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems (12th ed.)</li>
+    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems: Principles and Applications (12th ed.)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1178,7 +1178,7 @@
     <li>Masukan kontrol = 0 menjadikan NOR sebagai inverter</li>
     <li>Masukan kontrol = 1 mengunci keluaran tetap LOW</li>
     <li>Perbandingan perilaku dengan gating NAND</li>
-    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems (12th ed.)</li>
+    <li>Rujukan: Tocci, Widmer, &amp; Moss (2017), Digital Systems: Principles and Applications (12th ed.)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2199,7 +2199,7 @@
   <p>Rangkaian detektor tepi ganda: $Y(t) = A(t) \oplus A(t - \Delta t)$, menghasilkan pulsa HIGH berdurasi $\Delta t$ setiap kali $A$ berubah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Lebar pulsa nominal $t_w \approx N \cdot t_{pd,\text{buf}}$ dengan $N$ adalah jumlah buffer penunda genap pada salah satu kaki XOR.</p>
+  <p>Lebar pulsa nominal $t_w \approx N \cdot t_{pd,\text{buf}}$ dengan $N$ adalah jumlah buffer non-inverting (bebas ganjil atau genap) atau jumlah genap inverter pada salah satu kaki XOR.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tiga gerbang buffer bertunda $10\text{ ns}$ per gerbang pada satu kaki XOR menghasilkan pulsa $30\text{ ns}$ baik saat tepi naik ($0 \to 1$) maupun tepi turun ($1 \to 0$). Latihan: jelaskan efek penurunan suhu ruang terhadap lebar pulsa keluaran.</p>
@@ -2279,7 +2279,7 @@
   <p>Untuk NAND 4-masukan dari gerbang 2-masukan: bentuk $\overline{(AB)(CD)}$ melalui $X = \overline{AB}$, $Y = \overline{CD}$, invert $X$ dan $Y$ jadi $AB$ dan $CD$, lalu masukkan ke NAND akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji $(A,B,C)=(0,0,1)$: nilai sejati $\text{NAND}_3(0,0,1) = 1$, tetapi kaskade langsung $\overline{\overline{0\cdot 0}\cdot 1} = \overline{1\cdot 1} = 0$ (salah). Latihan: buktikan ketaksamaan serupa untuk $\text{NOR}_3(1,1,0)$.</p>
+  <p>Uji $(A,B,C)=(1,0,1)$: nilai sejati $\text{NAND}_3(1,0,1) = 1$, tetapi kaskade kiri $\overline{\overline{1\cdot 0}\cdot 1} = \overline{1\cdot 1} = 0$ (salah). Kasus $(0,0,1)$ sebagai bukti aljabar awal telah dibahas pada Bab 6A. Latihan: buktikan ketaksamaan serupa untuk $\text{NOR}_3(1,1,0)$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas gerbang NAND/NOR 2-masukan yang disusun menjadi multi-masukan.</p>
@@ -2537,7 +2537,7 @@
   <p>Tidak membahas algoritma minimisasi tabular Quine-McCluskey.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menggabungkan hukum Boolean dasar dari Bab 7 ke dalam aplikasi nyata.</p>
+  <p>Menggabungkan hukum Boolean dasar dari Bab 5 dan prinsip dualitas dari Bab 7 ke dalam aplikasi nyata.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mematahkan bar atas $\overline{A \cdot B + C}$ menjadi $\overline{A} + \overline{B} \cdot \overline{C}$ tanpa menambahkan tanda kurung pada $(\overline{A} + \overline{B})$.</p>
@@ -2719,7 +2719,7 @@
   <p>Tidak membahas perancangan rangkaian komparator histeresis op-amp diskret.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Solusi praktis untuk masalah sinyal tepi lambat yang dibahas pada Bab 18.</p>
+  <p>Melengkapi konsep logika dan debouncing Schmitt-trigger pada Bab 4C dengan pembacaan parameter datasheet serta menjadi solusi sinyal tepi lambat di Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasukkan sinyal RC lambat langsung ke gerbang CMOS biasa (74HC00) yang tidak ber-histeresis sehingga memicu glitch dan panas.</p>
@@ -2783,7 +2783,7 @@
   <p>Hitung margin terukur: $NM_{H,\text{ukur}} = V_{OH,\text{ukur}} - V_{IH,\text{ukur}}$ dan $NM_{L,\text{ukur}} = V_{IL,\text{ukur}} - V_{OL,\text{ukur}}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika hasil ukur 74HC00 pada $5\text{ V}$ menunjukkan $V_{OH}=4{,}92\text{ V}$, $V_{OL}=0{,}05\text{ V}$, $V_{IH}=2{,}65\text{ V}$, dan $V_{IL}=2{,}25\text{ V}$, margin terukur sebesar $2{,}2\text{ V}$ jauh di atas jaminan terburuk datasheet ($1{,}4\text{ V}$). Latihan: susun tabel uji laboratorium untuk 1 buah IC 74LS00.</p>
+  <p>Jika hasil ukur 74HC00 pada $5\text{ V}$ menunjukkan $V_{OH}=4{,}92\text{ V}$, $V_{OL}=0{,}05\text{ V}$, $V_{IH}=2{,}65\text{ V}$, dan $V_{IL}=2{,}25\text{ V}$, maka $NM_{H,\text{ukur}} = 4{,}92 - 2{,}65 = 2{,}27\text{ V}$ dan $NM_{L,\text{ukur}} = 2{,}25 - 0{,}05 = 2{,}20\text{ V}$; margin terlemah sebesar $2{,}20\text{ V}$ tetap jauh di atas jaminan terburuk datasheet ($1{,}4\text{ V}$). Latihan: susun tabel uji laboratorium untuk 1 buah IC 74LS00.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup pengujian statis suhu ruang tanpa peralatan chamber suhu.</p>
@@ -3060,7 +3060,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memanfaatkan status impedansi tinggi (Hi-Z) agar banyak gerbang dapat berbagi satu jalur data secara bergantian.</p>
+  <p>Pembaca mampu membaca spesifikasi listrik keluaran tri-state keluarga TTL (arus bocor Hi-Z dan waktu enable/disable tPZH/tPZL) sebagai kelanjutan konsep bus Bab 4D.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3256,7 +3256,7 @@
   <p>Keluaran open-drain hanya menyediakan transistor NMOS pull-down; arus penarik ke HIGH ditentukan sepenuhnya oleh resistor pull-up $R_p$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Waktu naik 10% ke 90%: $t_r \approx 2{,}2\,R_p\,C_{\text{bus}}$. Arus saat LOW: $I_{\text{sink}} = V_{\text{pull}}/R_p$.</p>
+  <p>Waktu naik 10% ke 90% ($\ln(0{,}9/0{,}1) \approx 2{,}2$): $t_r \approx 2{,}2\,R_p\,C_{\text{bus}}$. (Bandingkan dengan konvensi 30%–70% pada Bab 4E: $\ln(0{,}7/0{,}3) \approx 0{,}8473\,R_p\,C_{\text{bus}}$.) Arus saat LOW: $I_{\text{sink}} = V_{\text{pull}}/R_p$.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pada bus berkapasitansi $C_{\text{bus}}=100\text{ pF}$ dengan $R_p=4{,}7\text{ k}\Omega$, waktu naik $t_r \approx 2{,}2 \times 4700 \times 100\text{ pF} \approx 1{,}03\text{ }\mu\text{s}$. Jika $R_p$ diperkecil menjadi $1\text{ k}\Omega$, $t_r$ turun menjadi $220\text{ ns}$ namun arus LOW meningkat 4,7 kali. Latihan: hitung $R_p$ maksimum agar $t_r \le 300\text{ ns}$ pada $C_{\text{bus}}=50\text{ pF}$.</p>
@@ -3802,7 +3802,7 @@
   <p>Konstanta waktu RC debounce: $\tau = R \cdot C$ dipilih di rentang $10\text{–}30\text{ ms}$ untuk meredam pantulan kontak mekanis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tegangan transisi aman: pastikan $V_{OH,\min,3{,}3\text{V}} \gt V_{T+,\max,\text{HCT14}}$.</p>
+  <p>Tegangan transisi aman: pastikan $V_{OH,\min,3{,}3\text{V}} \gt V_{T+,\max,\text{HCT14}}$ (contoh: $V_{OH,\min} \approx 2{,}9\text{ V}$ pada CMOS 3,3 V vs $V_{T+,\max} = 2{,}0\text{–}2{,}1\text{ V}$ pada SN74HCT14).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $R=10\text{ k}\Omega$ dan $C=1\text{ }\mu\text{F}$ ($\tau=10\text{ ms}$), tepi sinyal yang lambat tetap bersih tanpa osilasi ganda berkat histeresis internal 74HCT14. Latihan: pilih jenis kapasitor decoupling di kaki pin 14 (VCC) dan pin 7 (GND).</p>
