@@ -180,7 +180,7 @@
   <h4>Poin bahasan</h4><ul><li>Ledakan skala numerik.</li><li>Batas massa, energi, dan ruang fisik.</li><li>Beda interpolasi vs. ekstrapolasi.</li><li>Penentuan horizon ramalan aman.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Untuk setiap batas kapasitas $M > y_0$, waktu tumbukan $t^* = \frac{1}{k}\ln(M/y_0)$ selalu berhingga. [S1] [S2]</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung waktu tumbukan $t^*$ terhadap batas fisik paling longgar (misal kapasitas wadah atau luas lahan) untuk memeriksa keabsahan jangka panjang model. [S1] [S2]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pertumbuhan kontinu $k = 7\%$/tahun ($T_d \approx 9,90$ th) dalam 100 tahun menghasilkan kelipatan $e^{7} \approx 1.096,6$ kali lipat (lebih dari $2^{10} = 1.024$); sebagai pembanding, pertumbuhan diskret tahunan $g = 7\%$/tahun ($T_d \approx 10,24$ th) menghasilkan $1,07^{100} \approx 867,7$ kali lipat. Latihan: Hitung kapan populasi dengan laju 2%/tahun meningkat 100 kali lipat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pertumbuhan kontinu $k = 7\%$/tahun ($T_d \approx 9{,}90$ th) dalam 100 tahun menghasilkan $e^{7} \approx 1.096{,}6$ kali lipat (di atas $2^{10} = 1.024$), sedangkan pertumbuhan diskret $g = 7\%$/tahun ($T_d = \ln 2/\ln 1{,}07 \approx 10{,}24$ th) menghasilkan $1{,}07^{100} \approx 867{,}7$ kali lipat. Latihan: Hitung kapan populasi dengan laju 2%/tahun meningkat 100 kali lipat.</p>
   <h4>Batas Cakupan</h4><p>Tidak berlaku bagi batas matematis murni tanpa hambatan fisik.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan transisi konseptual menuju model pertumbuhan terbatas Bab 5 dan 6.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan angka proyeksi eksponensial 50 tahun ke depan sebagai rencana kapasitas pasti.</p>
@@ -600,7 +600,7 @@
   <h4>Poin bahasan</h4><ul><li>Titik tetap $f(y^*) = 0$.</li><li>Stabil (panah menuju $y^*$) vs. tak stabil (panah menjauh).</li><li>Kemustahilan osilasi murni pada model otonom 1D.</li><li>Efisiensi analisis cepat.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Jika $f'(y^*) \lt 0$ maka $y^*$ stabil lokal; jika $f'(y^*) > 0$ maka $y^*$ tak stabil lokal. [S2]</p>
   <h4>Rumus &amp; prosedur</h4><p>Gambar kurva $f(y)$ terhadap $y$, tandai perpotongannya dengan sumbu datar, lalu beri panah kanan di area $f(y)>0$ dan panah kiri di area $f(y)\lt 0$. [S2]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada model $f(y) = y(2 - y)$, titik tetap berada di $y^* = 0$ ($f'(0) = 2 > 0$, tak stabil) dan $y^* = 2$ ($f'(2) = -2 \lt 0$, stabil), sehingga tanpa mencari rumus solusi eksplisit seluruh kondisi awal $y_0 > 0$ diketahui bergerak menuju $y^* = 2$. Latihan: Tentukan kestabilan seluruh titik tetap dari $f(y) = y(4-y)(y-1)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada model $f(y) = y(2 - y)$, titik tetap berada di $y^* = 0$ ($f'(0) = 2 > 0$, tak stabil) dan $y^* = 2$ ($f'(2) = -2 < 0$, stabil), sehingga seluruh kondisi awal $y_0 > 0$ bergerak menuju $2$ tanpa perlu menghitung solusi eksplisit. Latihan: Tentukan kestabilan seluruh titik tetap dari $f(y) = y(4-y)(y-1)$.</p>
   <h4>Batas Cakupan</h4><p>Model otonom 1D kontinu tidak dapat menghasilkan osilasi periodik; osilasi membutuhkan dua variabel (Buku 10-11) atau waktu tunda (Bab 9).</p>
   <h4>Keterkaitan</h4><p>Memperkuat intuisi geometris khas Strogatz [S2].</p>
   <h4>Kesalahan umum</h4><p>Mencoba menyelesaikan integral rumit padahal pertanyaan hanya menanyakan batas akhir $t \to \infty$.</p>
@@ -628,7 +628,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pemanenan konstan: $\frac{dy}{dt} = r y(1 - y/K) - H$, stabil bila $H \lt rK/4$ dan $y(0) > y_-$ (ambang bawah). Pemanenan usaha konstan: $\frac{dy}{dt} = r y(1 - y/K) - E y = (r - E)y - \frac{r}{K}y^2$, memiliki ekuilibrium stabil tunggal $y^* = K(1 - E/r)$ selama $E \lt r$ dengan hasil panen $Y(E) = E K(1 - E/r)$. [S2] [S3]</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Populasi ikan memiliki $r = 0,6\,\text{tahun}^{-1}$ dan $K = 1000$ ton sehingga $H_{\text{MSY}} = 150$ ton/tahun. Jika kuota ditetapkan $H = 140$ ton/tahun dan kekeringan menurunkan $K$ sementara sebesar $10\%$ menjadi $900$ ton, maka $H_{\text{MSY}}$ baru menjadi $135$ ton/tahun ($\lt 140$): populasi jatuh menuju nol. Sebaliknya, dengan usaha konstan $E = 0,28\,\text{tahun}^{-1}$, saat $K$ turun ke $900$ ton, stok bergeser mulus ke $y^* = 900(1 - 0,28/0,6) = 480$ ton tanpa runtuh. Latihan: Hitung persentase penurunan $K$ maksimum yang masih aman untuk kuota $H = 120$ ton/tahun.</p>
   <h4>Batas Cakupan</h4><p>Fokus terbatas pada model skalar logistik satu spesies; dinamika predator-mangsa dan interaksi multi-spesies menjadi ruang lingkup Blueprint Buku 10.</p>
-  <h4>Keterkaitan</h4><p>Merujuk langsung formulasi pemanenan konstan pada Bab 8B dan usaha konstan pada Bab 8C, serta menyiapkan analisis sensitivitas parameter pada Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Merangkum perbandingan kuantitatif dari Bab 8B–8C. Menyambungkan subbab pemanenan konstan (B) dan usaha konstan (C) dengan analisis sensitivitas parameter pada Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan hasil panen rata-rata MSY dengan target kuota operasional harian tanpa memperhitungkan ketidakpastian estimasi $r$ dan $K$.</p>
   </details>
 </details>
@@ -784,9 +784,9 @@
   <h4>Poin bahasan</h4><ul><li>Pertumbuhan periodik $g$.</li><li>Laju kontinu ekuivalen $k = \ln(1+g)$.</li><li>Galat memakai $k \approx g$ saat $g$ besar.</li><li>Kapan model diskret lebih alami.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$y_0(1+g)^n = y_0 e^{kn} \iff k = \ln(1 + g) = g - \frac{g^2}{2} + \frac{g^3}{3} - \dots$ [S1] [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu gunakan konversi logaritma natural saat memindahkan parameter antara buku teks ekologi diskret dan buku teks ODE kontinu. [S1] [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pertumbuhan $g=50\%$ per tahun, laju kontinu ekuivalen adalah $k = \ln(1,5) = 0,4055$, bukan $0,50$ (memakai $e^{0,5}=1,6487$ meleset hampir 10% hanya dalam 1 tahun). Latihan: Hitung selisih relatif pada $g=2\%$ vs. $g=40\%$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pertumbuhan $g=50\%$ per tahun, laju kontinu ekuivalen adalah $k = \ln(1,5) = 0.4055$, bukan $0,50$ (memakai $e^{0,5}=1,6487$ meleset hampir 10% hanya dalam 1 tahun). Latihan: Hitung selisih relatif pada $g=2\%$ vs. $g=40\%$.</p>
   <h4>Batas Cakupan</h4><p>Untuk bunga tabungan dan kredit perbankan, gunakan konvensi Matematika Keuangan Buku 03.</p>
-  <h4>Keterkaitan</h4><p>Merujuk kembali konversi basis pada Bab 2A dan menjembatani Buku 09 dengan Blueprint Buku 12 (Persamaan Beda).</p>
+  <h4>Keterkaitan</h4><p>Merujuk kembali konversi $k = \ln(1+g)$ pada Bab 2A. Menjembatani Buku 09 dengan Blueprint Buku 12 (Persamaan Beda).</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan $g$ dan $k$ dapat saling dipertukarkan bebas pada laju pertumbuhan tinggi.</p>
   </details>
   <details>
@@ -976,7 +976,7 @@
   <h4>Poin bahasan</h4><ul><li>Kesesuaian mekanisme kausal.</li><li>Makna fisik parameter $K$ dan $r$.</li><li>Ketiadaan variabel tersembunyi.</li><li>Uji ekstrapolasi.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Aturan audit: sebuah analogi matematika sah hanya jika asumsi laju dasarnya paralel pada kedua disiplin. [S1] [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Sebelum menggunakan model pendinginan atau logistik di bidang baru, tulis satu kalimat yang membuktikan makna nyata parameter $r$ dan $K$ pada sistem baru tersebut. [S1] [S3]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Model logistik pada grup pesan tertutup dengan $K = 200$ anggota, $y_0 = 4$, dan $r = 0,8\,\text{jam}^{-1}$ memprediksi separuh anggota tahu dalam $t_{1/2} = \frac{1}{0,8}\ln(196/4) \approx 4,87$ jam; namun di media sosial terbuka dengan penambahan akun baru sehingga $K$ berubah dari $200$ ke $1.000$, asumsi daya dukung tetap langsung gugur. Latihan: Sebutkan 1 asumsi yang sering gagal saat menyalin model fisik ke perilaku sosial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Rumor di grup tertutup $K = 200$ orang sesuai dimodelkan dengan kurva logistik ($N_0 = 10$, $K$ tetap), sedangkan di media sosial terbuka dengan penambahan akun baru tiap hari nilai $K(t)$ terus berubah sehingga kurva logistik statis tidak sah. Latihan: Sebutkan 1 asumsi yang sering gagal saat menyalin model fisik ke perilaku sosial.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada etika pemodelan ilmiah.</p>
   <h4>Keterkaitan</h4><p>Menutup blok aplikasi lintas ilmu alam.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan rumus tanpa memahami batasan asumsi aslinya.</p>
@@ -1046,7 +1046,7 @@
   <h4>Poin bahasan</h4><ul><li>Efek refleksivitas (manusia mengubah perilaku saat melihat ramalan).</li><li>Ketidakpastian jangka panjang.</li><li>Risiko salah komunikasi angka titik.</li><li>Transparansi asumsi.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Aturan pelaporan: wajib menyertakan minimal 2 skenario alternatif dan rentang waktu validitas. [S1]</p>
   <h4>Rumus &amp; prosedur</h4><p>Hindari menyamakan keluaran model matematis sederhana dengan takdir pasti saat memublikasikan proyeksi sosial. [S1]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dari basis awal $10.000$ kendaraan listrik, proyeksi eksponensial 5 tahun tanpa insentif ($r = 0,35\,\text{tahun}^{-1}$) menghasilkan $10.000 e^{1,75} \approx 57.546$ unit, sedangkan dengan insentif baru ($r = 0,50\,\text{tahun}^{-1}$) melonjak ke $10.000 e^{2,50} \approx 121.825$ unit (selisih lebih dari 2 kali lipat akibat respons kebijakan). Latihan: Tulis catatan batas validitas 2 kalimat untuk proyeksi adopsi kendaraan listrik 10 tahun ke depan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada proyeksi kendaraan listrik dari basis $10.000$ unit selama $5$ tahun, skenario tanpa insentif ($r = 0{,}35$/tahun) memberi $10.000 e^{1{,}75} \approx 57.546$ unit, sedangkan skenario dengan insentif ($r = 0{,}50$/tahun) memberi $10.000 e^{2{,}50} \approx 121.825$ unit — selisih lebih dari $2{,}1$ kali lipat akibat perubahan kebijakan. Latihan: Tulis catatan batas validitas 2 kalimat untuk proyeksi adopsi kendaraan listrik 10 tahun ke depan.</p>
   <h4>Batas Cakupan</h4><p>Menjaga objektivitas ilmiah pada pemodelan terapan.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 14 menuju analisis sensitivitas formal di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mempublikasikan satu grafik ekstrapolasi tanpa peringatan asumsi yang mudah diubah kebijakan.</p>
@@ -1201,7 +1201,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu gunakan rumus eksak $\ln 2 / \ln(1+g)$ untuk laporan tertulis atau keputusan berisiko. [S1]</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pertumbuhan $g=100\%$ per tahun (menggandakan diri tepat dalam 1 tahun), aturan 70 justru menaksir $70/100 = 0,70$ tahun (meleset 30%!). Latihan: Hitung galat aturan 70 pada $g=25\%$.</p>
   <h4>Batas Cakupan</h4><p>Aturan 72 yang populer di keuangan tetap memiliki batas akurasi serupa.</p>
-  <h4>Keterkaitan</h4><p>Merujuk kembali rumus waktu penggandaan pada Bab 2C serta menutup Bab 16 sebelum masuk ke dua studi kasus integratif penuh.</p>
+  <h4>Keterkaitan</h4><p>Merujuk kembali uji ketelitian aturan 70 pada Bab 2C. Menutup Bab 16 sebelum masuk ke dua studi kasus integratif penuh.</p>
   <h4>Kesalahan umum</h4><p>Memakai aturan 70 pada data lonjakan ekstrem 50%-100% per periode.</p>
   </details>
 </details>
@@ -1370,7 +1370,7 @@
   <h4>Poin bahasan</h4><ul><li>Cek satuan dan homogenitas dimensi.</li><li>Cek konsistensi nilai awal $y_0$ dan batas asimtot.</li><li>Cek plot residu terhadap waktu.</li><li>Cek validitas ekstrapolasi dan batas fisik.</li><li>Cek sensitivitas parameter utama.</li><li>Cek rentang ketidakpastian.</li><li>Catat seluruh asumsi penyederhanaan.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Seluruh 7 pemeriksaan wajib lolos sebelum angka model digunakan untuk pengambilan keputusan. [S1]</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan checklist ini secara konsisten sebagai bagian dari disiplin kerja pemodel matematika terapan. [S1]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk $k = 0,05\,\text{bulan}^{-1}$ selama $t = 2$ tahun ($24$ bulan), kesalahan memasukkan $t = 2$ menghasilkan $e^{0,05 \times 2} = 1,105$, sedangkan konversi satuan yang benar memberi $e^{0,05 \times 24} = 3,320$ (meleset lebih dari 3 kali lipat). Latihan: Tandai 2 butir checklist yang paling sering diabaikan dalam tugas kuliah atau laporan kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk laju $k = 0{,}05\,\text{bulan}^{-1}$ selama $t = 2$ tahun, mencampur satuan memberi faktor $e^{0{,}05 \times 2} \approx 1{,}105$, sedangkan konversi benar ke $t = 24$ bulan memberi $e^{0{,}05 \times 24} \approx 3{,}320$ (meleset lebih dari $3$ kali lipat). Latihan: Tandai 2 butir checklist yang paling sering diabaikan dalam tugas kuliah atau laporan kerja.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan tinjauan sejawat pakar domain untuk kasus berdampak tinggi.</p>
   <h4>Keterkaitan</h4><p>Menanamkan budaya verifikasi yang ketat.</p>
   <h4>Kesalahan umum</h4><p>Berhenti pada keberhasilan menjalankan perangkat lunak tanpa memeriksa kewajaran fisik keluaran.</p>
