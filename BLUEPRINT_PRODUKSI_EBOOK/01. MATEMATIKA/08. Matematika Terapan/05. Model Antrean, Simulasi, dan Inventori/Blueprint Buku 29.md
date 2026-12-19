@@ -12,7 +12,7 @@
 <p><strong>Catatan:</strong> Bab ini memetakan komponen dasar sistem antrean (sumber kedatangan, baris tunggu, fasilitas layanan, dan keluaran) tanpa memasuki penurunan rumus stasioner M/M/1.</p>
   <details>
   <summary><h3>A. Enam elemen inti sistem antrean</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada enam elemen inti sistem antrean sebagai komponen kunci Bab 1 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Enam elemen inti sistem antrean sebagai komponen kunci Bab 1 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi enam elemen utama pembentuk sistem antrean nyata: populasi sumber, proses kedatangan, mekanisme layanan, disiplin antrean, kapasitas sistem, dan perilaku pelanggan. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Populasi pemanggil (terbatas vs. tak terbatas). Pola kedatangan dan interval antar-kedatangan. Struktur server (tunggal, paralel, seri). Kapasitas ruang tunggu dan aturan disiplin layan.</p>
@@ -25,7 +25,7 @@
   </details>
   <details>
   <summary><h3>B. Sumber kedatangan, populasi terbatas, dan tak terbatas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sumber kedatangan, populasi terbatas, dan tak terbatas sebagai komponen kunci Bab 1 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Sumber kedatangan, populasi terbatas, dan tak terbatas sebagai komponen kunci Bab 1 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan sistem dengan populasi pemanggil tak terbatas (laju kedatangan tidak bergantung jumlah pelanggan di dalam sistem) dari populasi terbatas (finite source). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Definisi populasi sumber $N$. Pengaruh jumlah pelanggan aktif terhadap laju kedatangan efektif $\lambda_n$. Kriteria praktis pendekatan populasi tak terbatas ($N \ge 30$). Contoh mesin pabrik vs. pelanggan ritel.</p>
@@ -33,12 +33,12 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah kepergian 1 pelanggan ke antrean mengubah peluang kedatangan berikutnya secara berarti: hitung rasio perubahan $(\lambda_0 - \lambda_1)/\lambda_0 = 1/N$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Bengkel memiliki $N = 5$ mesin cetak identik yang masing-masing rusak dengan laju $\lambda_0 = 0,10\,\text{jam}^{-1}$. Saat 0 mesin rusak, $\lambda_{\text{total}} = 0,50\,\text{jam}^{-1}$; saat 2 mesin sedang menunggu/diperbaiki, laju turun 40% menjadi $\lambda_2 = (5 - 2)(0,10) = 0,30\,\text{jam}^{-1}$. Latihan: Hitung laju efektif saat $n = 4$ mesin rusak dan bandingkan dengan asumsi konstan $0,50\,\text{jam}^{-1}$.</p>
   <h4>Batas Cakupan</h4><p>Penyelesaian model perbaikan mesin (machine repairman) berbasis Markov tidak dibahas di buku ini (milik cabang Probabilitas dan Buku 32).</p>
-  <h4>Keterkaitan</h4><p>Menentukan pengisian posisi keenam ($N$) pada notasi Kendall di Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menentukan pengisian posisi kelima ($N$) pada notasi Kendall di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menganggap laju kedatangan konstan pada armada kecil ($N = 4$ hingga $10$ unit) sehingga memprediksi antrean lebih panjang dari realitas.</p>
   </details>
   <details>
   <summary><h3>C. Perbedaan antrean fisik, antrean virtual, dan jaringan antrean</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada perbedaan antrean fisik, antrean virtual, dan jaringan antrean sebagai komponen kunci Bab 1 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Perbedaan antrean fisik, antrean virtual, dan jaringan antrean sebagai komponen kunci Bab 1 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan baris tunggu kasatmata (fisik), antrean panggilan/antrean digital (virtual), serta sistem multi-stasiun (seri dan jaringan). [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Antrean fisik di lokasi (toko, tol, klinik). Antrean virtual (call center, antrean tiket daring, buffer paket). Aliran satu tahap (single-stage) vs. seri (tandem). Implikasi observabilitas data balking dan reneging.</p>
@@ -51,7 +51,7 @@
   </details>
   <details>
   <summary><h3>D. Pemisahan kondisi transien dan keadaan tunak (steady state)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pemisahan kondisi transien dan keadaan tunak (steady state) sebagai komponen kunci Bab 1 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Pemisahan kondisi transien dan keadaan tunak (steady state) sebagai komponen kunci Bab 1 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan perbedaan antara periode pemanasan awal (transien) ketika waktu $t$ masih kecil dengan perilaku jangka panjang (steady state). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Definisi transien: distribusi peluang $P_n(t)$ bergantung pada $t$ dan kondisi awal $n_0$. Definisi steady state: $\lim_{t \to \infty} P_n(t) = P_n$. Syarat perlu kestabilan jangka panjang $\rho \lt 1$ untuk sistem berkapasitas tak terbatas. Kasus sistem yang hanya beroperasi di jam sibuk (non-stasioner).</p>
@@ -64,7 +64,7 @@
   </details>
   <details>
   <summary><h3>E. Perumusan masalah operasional dan metrik keputusan awal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada perumusan masalah operasional dan metrik keputusan awal sebagai komponen kunci Bab 1 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Perumusan masalah operasional dan metrik keputusan awal sebagai komponen kunci Bab 1 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan keluhan operasional (antrean panjang, ruang penuh, server menganggur) menjadi variabel terukur sebelum pengumpulan data. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Daftar pertanyaan pemodelan: kapasitas, waktu tunggu, dan pemanfaatan. Pemilihan satuan waktu seragam (menit, jam, hari). Perbedaan metrik rata-rata ($W_q$) dan metrik kuantil/SLA ($P(W_q \le 5\text{ menit})$). Kesesuaian batas keputusan manajerial.</p>
@@ -82,7 +82,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas cara mencatat, mengukur, dan memverifikasi pola kedatangan pelanggan dari data log waktu tanpa membuktikan sifat teorema limit Poisson.</p>
   <details>
   <summary><h3>A. Hubungan laju kedatangan dan waktu antar-kedatangan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada hubungan laju kedatangan dan waktu antar-kedatangan sebagai komponen kunci Bab 2 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Hubungan laju kedatangan dan waktu antar-kedatangan sebagai komponen kunci Bab 2 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan hubungan timbal balik antara laju kedatangan $\lambda$ dan rata-rata waktu antar-kedatangan $E[A]$. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Definisi waktu antar-kedatangan $A_i = t_i - t_{i-1}$. Hubungan $\lambda = 1 / E[A]$. Konversi satuan waktu yang konsisten. Dampak pencilan (outlier) waktu antar-kedatangan.</p>
@@ -95,7 +95,7 @@
   </details>
   <details>
   <summary><h3>B. Ciri kedatangan Poisson dan sifat tanpa memori</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada ciri kedatangan poisson dan sifat tanpa memori sebagai komponen kunci Bab 2 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Ciri kedatangan Poisson dan sifat tanpa memori sebagai komponen kunci Bab 2 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali karakteristik empiris kedatangan acak Poisson (independen, stasioner, tanpa kedatangan serentak) serta konsekuensi distribusinya. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Tiga sifat inti proses Poisson homogen. Distribusi jumlah kedatangan $N(t) \sim \text{Poisson}(\lambda t)$. Distribusi waktu antar-kedatangan $A \sim \text{Eksponensial}(\lambda)$. Sifat tanpa memori: $P(A > s + t \mid A > s) = P(A > t)$.</p>
@@ -108,7 +108,7 @@
   </details>
   <details>
   <summary><h3>C. Kedatangan deterministik dan jadwal teratur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kedatangan deterministik dan jadwal teratur sebagai komponen kunci Bab 2 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Kedatangan deterministik dan jadwal teratur sebagai komponen kunci Bab 2 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi proses kedatangan berinterval tetap ($D$) seperti konveyor pabrik, bus terjadwal, dan jadwal janji temu disiplin. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Definisi variansi nol pada interval antar-kedatangan $A = 1/\lambda$. Koefisien variasi $c_a = \sigma_A / E[A] = 0$. Perbedaan sistem $D/M/1$ vs. $M/M/1$ secara kualitatif. Dampak keterlambatan kecil (jitter) terhadap jadwal deterministik.</p>
@@ -121,7 +121,7 @@
   </details>
   <details>
   <summary><h3>D. Kedatangan berkelompok (bulk arrival) dan ukuran batch</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kedatangan berkelompok (bulk arrival) dan ukuran batch sebagai komponen kunci Bab 2 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Kedatangan berkelompok (bulk arrival) dan ukuran batch sebagai komponen kunci Bab 2 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memodelkan situasi ketika pelanggan tiba dalam rombongan ($X$ unit sekaligus), seperti penumpang bus, keluarga di restoran, atau paket data. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Perbedaan laju kedatangan kelompok $\lambda_g$ dan laju kedatangan individu $\lambda = \lambda_g E[X]$. Distribusi ukuran kelompok $X \ge 1$. Notasi $M^{[X]}$ pada sistem Kendall. Dampak ledakan (burstiness) pada puncak antrean.</p>
@@ -134,7 +134,7 @@
   </details>
   <details>
   <summary><h3>E. Kedatangan tak stasioner dan variasi jam sibuk</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kedatangan tak stasioner dan variasi jam sibuk sebagai komponen kunci Bab 2 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Kedatangan tak stasioner dan variasi jam sibuk sebagai komponen kunci Bab 2 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendeteksi pola laju kedatangan yang berubah menurut jam atau hari ($\lambda(t)$) dan memotong horizon pengamatan menjadi blok quasi-stasioner. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Profil beban harian (peak vs. off-peak). Metode pemotongan jendela waktu tetap (time-block piecewise constant). Pemilihan lebar jendela agar sampel cukup namun variasi kecil. Tanda bahaya jika merata-ratakan jam puncak dan jam sepi.</p>
@@ -152,7 +152,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan pengukuran waktu layanan murni, membedakannya dari waktu tunggu, serta memahami dampak variabilitas layanan terhadap perilaku antrean.</p>
   <details>
   <summary><h3>A. Laju layanan per server dan waktu layanan rata-rata</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada laju layanan per server dan waktu layanan rata-rata sebagai komponen kunci Bab 3 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Laju layanan per server dan waktu layanan rata-rata sebagai komponen kunci Bab 3 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonversi waktu layanan rata-rata $E[S]$ menjadi laju layanan per server $\mu$ dan membedakannya dari laju efektif gabungan sistem. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Definisi waktu layanan murni $S$ (mulai dilayani hingga selesai). Hubungan $\mu = 1 / E[S]$. Kapasitas maksimum sistem $c$ server paralel sebesar $c\mu$. Pemisahan waktu layanan dari waktu tunggu dan waktu berjalan pelanggan.</p>
@@ -165,7 +165,7 @@
   </details>
   <details>
   <summary><h3>B. Distribusi layanan eksponensial, Erlang, dan deterministik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada distribusi layanan eksponensial, erlang, dan deterministik sebagai komponen kunci Bab 3 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Distribusi layanan eksponensial, Erlang, dan deterministik sebagai komponen kunci Bab 3 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan tiga profil waktu layanan paling lazim berdasarkan koefisien variasi $c_s = \sigma_S / E[S]$. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Layanan eksponensial ($M$, $c_s = 1$): variasi sangat tinggi. Layanan Erlang-$k$ ($E_k$, $c_s = 1/\sqrt{k}$): $k$ tahap eksponensial seri. Layanan deterministik ($D$, $c_s = 0$): otomatis/mesin tepat waktu. Pemilihan kandidat distribusi berdasarkan bentuk histogram.</p>
@@ -178,7 +178,7 @@
   </details>
   <details>
   <summary><h3>C. Dampak variabilitas layanan terhadap panjang antrean</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada dampak variabilitas layanan terhadap panjang antrean sebagai komponen kunci Bab 3 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Dampak variabilitas layanan terhadap panjang antrean sebagai komponen kunci Bab 3 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan secara kuantitatif mengapa pengurangan simpangan baku $\sigma_S$ dapat memangkas waktu tunggu tanpa menambah server. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Peran faktor variabilitas $(c_a^2 + c_s^2)/2$ pada antrean umum. Perbandingan waktu tunggu layanan $D$ ($c_s = 0$) vs. $M$ ($c_s = 1$) pada $M/G/1$. Konsep standardisasi proses (SOP) untuk menurunkan $c_s$. Batas perbaikan bila kedatangan sendiri tetap acak.</p>
@@ -191,7 +191,7 @@
   </details>
   <details>
   <summary><h3>D. Waktu henti, pergantian giliran, dan waktu persiapan (setup)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada waktu henti, pergantian giliran, dan waktu persiapan (setup) sebagai komponen kunci Bab 3 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Waktu henti, pergantian giliran, dan waktu persiapan (setup) sebagai komponen kunci Bab 3 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menangani komponen non-produktif server (istirahat, rusak, pergantian shift, setup) agar laju layanan efektif tidak terlalu optimistis. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Perbedaan laju nominal $\mu_{\text{nom}}$ dan laju efektif $\mu_{\text{ef}}$. Pemodelan fraksi ketersediaan server $A = \text{MTBF}/(\text{MTBF}+\text{MTTR})$. Penggabungan waktu setup ke waktu layanan untuk layanan per batch. Dampak server beristirahat terhadap antrean aktual.</p>
@@ -204,7 +204,7 @@
   </details>
   <details>
   <summary><h3>E. Laju layanan bergantung keadaan (state-dependent service)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada laju layanan bergantung keadaan (state-dependent service) sebagai komponen kunci Bab 3 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Laju layanan bergantung keadaan (state-dependent service) sebagai komponen kunci Bab 3 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali situasi ketika server bekerja lebih cepat (penambahan bantuan) atau lebih lambat (kelelahan/kepadatan) saat antrean memanjang. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Notasi laju layanan $\mu_n$ saat $n$ pelanggan di sistem. Contoh percepatan layanan pada kasir yang membuka kantong cepat saat baris $> 5$. Contoh perlambatan akibat kelelahan atau kepadatan ruang kerja. Indikasi empiris perubahan $\mu_n$ terhadap panjang antrean $n$.</p>
@@ -222,20 +222,20 @@
 <p><strong>Catatan:</strong> Bab ini mengklasifikasikan bagaimana server memilih pelanggan berikutnya dari baris tunggu beserta dampak keadilan dan waktu tunggu relatif antar-kelas.</p>
   <details>
   <summary><h3>A. FIFO, LIFO, dan SIRO: mekanika dan pengaruh pada variansi tunggu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada fifo, lifo, dan siro: mekanika dan pengaruh pada variansi tunggu sebagai komponen kunci Bab 4 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada FIFO, LIFO, dan SIRO: mekanika dan pengaruh pada variansi tunggu sebagai komponen kunci Bab 4 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan tiga disiplin non-prioritas: First-In First-Out (FIFO), Last-In First-Out (LIFO), dan Service-In Random Order (SIRO). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Mekanisme pemilihan pelanggan pada FIFO, LIFO, dan SIRO. Fakta invarian rata-rata $W_q$ untuk disiplin non-preemptif tanpa memandang waktu layanan. Perbedaan besar pada variansi waktu tunggu ($\text{Var}(W_q)$). Kesesuaian etis dan teknis tiap disiplin.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk sistem tak berprioritas dengan layanan independen, berlaku hubungan rata-rata $E[W_q^{\text{FIFO}}] = E[W_q^{\text{LIFO}}] = E[W_q^{\text{SIRO}}]$, tetapi $\text{Var}(W_q^{\text{FIFO}}) \lt \text{Var}(W_q^{\text{SIRO}}) \lt \text{Var}(W_q^{\text{LIFO}})$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah server mengambil entitas dari depan antrean, puncak tumpukan, atau secara acak; catat simbol tiga-empat huruf yang tepat untuk posisi keempat Kendall.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah server mengambil entitas dari depan antrean, puncak tumpukan, atau secara acak; catat simbol tiga-empat huruf yang tepat untuk posisi keenam Kendall.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Gudang menyimpan palet semen dengan metode LIFO di satu lorong sempit. Walau rata-rata lama simpan seluruh palet bisa sama dengan gudang FIFO, palet paling belakang dapat tertahan berminggu-minggu dan rusak. Latihan: Urutkan FIFO, LIFO, dan SIRO dari risiko keluhan ketidakadilan tertinggi hingga terendah pada loket pelayanan publik.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan ekspresi eksplisit transformasi Laplace untuk $\text{Var}(W_q^{\text{LIFO}})$.</p>
-  <h4>Keterkaitan</h4><p>Menetapkan pengisian posisi keempat ($D$) pada notasi Kendall di Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menetapkan pengisian posisi keenam ($D$) pada notasi Kendall di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Mengira mengubah disiplin FIFO ke LIFO akan menurunkan rata-rata waktu tunggu seluruh pelanggan.</p>
   </details>
   <details>
   <summary><h3>B. Prioritas non-preemptif dan aturan pemilihan kelas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada prioritas non-preemptif dan aturan pemilihan kelas sebagai komponen kunci Bab 4 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Prioritas non-preemptif dan aturan pemilihan kelas sebagai komponen kunci Bab 4 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memodelkan sistem dengan kelas pelanggan berbeda (misalnya VIP vs. reguler) ketika layanan yang sedang berjalan tidak boleh dipotong. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Definisi non-preemptive (head-of-line priority). Penomoran kelas $1, 2, \dots, r$ dengan kelas 1 tertinggi. Laju kedatangan tiap kelas $\lambda_j$ dan total $\lambda = \sum \lambda_j$. Dampak pada waktu tunggu kelas rendah saat porsi kelas tinggi besar.</p>
@@ -248,7 +248,7 @@
   </details>
   <details>
   <summary><h3>C. Prioritas preemptif (preemptive-resume vs. preemptive-repeat)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada prioritas preemptif (preemptive-resume vs. preemptive-repeat) sebagai komponen kunci Bab 4 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Prioritas preemptif (preemptive-resume vs. preemptive-repeat) sebagai komponen kunci Bab 4 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan mekanisme interupsi layanan ketika pelanggan berprioritas lebih tinggi tiba dan langsung mengambil alih server. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Preemptive-resume: pekerjaan yang tertunda dilanjutkan dari titik terhenti. Preemptive-repeat: pekerjaan diulang dari awal setelah interupsi. Dampak waktu buang (overhead) akibat pengulangan. Contoh IGD rumah sakit dan penjadwalan CPU.</p>
@@ -261,7 +261,7 @@
   </details>
   <details>
   <summary><h3>D. Aturan penjadwalan berbasis durasi: SPT dan LPT</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada aturan penjadwalan berbasis durasi: spt dan lpt sebagai komponen kunci Bab 4 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Aturan penjadwalan berbasis durasi: SPT dan LPT sebagai komponen kunci Bab 4 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerangkan peran Shortest Processing Time (SPT) dalam meminimalkan rata-rata waktu tunggu saat durasi layanan dapat diketahui atau diperkirakan. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Prinsip SPT: dahulukan pekerjaan tercepat. Prinsip LPT: dahulukan pekerjaan terlama (balancing beban paralel). Trade-off antara rata-rata $W_q$ rendah vs. kelaparan (starvation) tugas panjang. Kasir ekspres minimarket sebagai bentuk SPT parsial.</p>
@@ -274,7 +274,7 @@
   </details>
   <details>
   <summary><h3>E. Disiplin hibrida dan batas kelaparan (aging / batas tunggu)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada disiplin hibrida dan batas kelaparan (aging / batas tunggu) sebagai komponen kunci Bab 4 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Disiplin hibrida dan batas kelaparan (aging / batas tunggu) sebagai komponen kunci Bab 4 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang mekanisme gabungan seperti kuota bergantian, aging (kenaikan prioritas seiring lama tunggu), atau jalur khusus agar kelas rendah tidak terabaikan. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Masalah starvation pada prioritas ketat. Mekanisme aging: prioritas efektif meningkat menurut $W_i$. Rasio giliran (round-robin / weighted fair queueing). Kepatuhan regulasi atau etika layanan publik.</p>
@@ -292,20 +292,20 @@
 <p><strong>Catatan:</strong> Bab ini membahas batasan ruang tunggu ($K$) serta reaksi manusia ketika menghadapi antrean panjang: balking, reneging, dan jockeying.</p>
   <details>
   <summary><h3>A. Kapasitas ruang tunggu terbatas ($K$) dan penolakan (blocking)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kapasitas ruang tunggu terbatas ($k$) dan penolakan (blocking) sebagai komponen kunci Bab 5 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Kapasitas ruang tunggu terbatas ($K$) dan penolakan (blocking) sebagai komponen kunci Bab 5 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan kapasitas total sistem $K$ dari kapasitas ruang tunggu $K - c$ dan memodelkan kehilangan pelanggan akibat ruang penuh. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Arti $K$ pada notasi Kendall: pelanggan dilayani ditambah menunggu. Kapasitas antre murni $K_q = K - c$. Perbedaan laju kedatangan eksternal $\lambda$ dan laju efektif $\lambda_{\text{ef}} = \lambda(1 - P_K)$. Contoh parkir terbatas, tempat tidur RS, dan saluran telepon.</p>
   <h4>Definisi &amp; notasi</h4><p>Laju kedatangan efektif masuk ke sistem: $\lambda_{\text{ef}} = \lambda (1 - P_K)$ dan laju kehilangan pelanggan: $\lambda_{\text{hilang}} = \lambda P_K$, dengan $P_K$ peluang sistem penuh.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selalu konfirmasi apakah $K$ pada survei lapangan hanya menghitung kursi tunggu atau ikut menghitung server aktif agar posisi kelima notasi Kendall tidak meleset sebesar $c$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu konfirmasi apakah $K$ pada survei lapangan hanya menghitung kursi tunggu atau ikut menghitung server aktif agar posisi keempat notasi Kendall tidak meleset sebesar $c$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Klinik memiliki $c = 2$ dokter dan 6 kursi tunggu; maka kapasitas total $K = 2 + 6 = 8$ pasien. Jika laju kedatangan $\lambda = 10$ pasien/jam dan peluang penuh tercatat $P_8 = 0,15$, maka laju masuk efektif hanya $\lambda_{\text{ef}} = 10(1 - 0,15) = 8,5$ pasien/jam dan $1,5$ pasien/jam tertolak. Latihan: Hitung kapasitas antre murni $K_q$ dan $\lambda_{\text{hilang}}$ jika $c = 3$, $K = 10$, $\lambda = 20$/jam, dan $P_{10} = 0,08$.</p>
   <h4>Batas Cakupan</h4><p>Penurunan rumus peluang $P_K$ untuk $M/M/1/K$ dan $M/M/c/K$ dibahas lengkap di Blueprint Buku 32.</p>
-  <h4>Keterkaitan</h4><p>Menetapkan pengisian posisi kelima ($K$) pada notasi Kendall di Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menetapkan pengisian posisi keempat ($K$) pada notasi Kendall di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan jumlah kursi tunggu dengan kapasitas total sistem $K$ saat memasukkan parameter ke model.</p>
   </details>
   <details>
   <summary><h3>B. Balking: menolak bergabung saat melihat antrean panjang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada balking: menolak bergabung saat melihat antrean panjang sebagai komponen kunci Bab 5 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Balking: menolak bergabung saat melihat antrean panjang sebagai komponen kunci Bab 5 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memodelkan probabilitas pelanggan pergi sebelum masuk baris tunggu berdasarkan panjang antrean yang terlihat $n$. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Definisi balking vs. blocking fisik. Peluang bergabung $b_n \in [0, 1]$ dan peluang balking $1 - b_n$. Laju kedatangan efektif saat keadaan $n$: $\lambda_n = \lambda b_n$. Kesulitan mencatat data balking secara otomatis.</p>
@@ -318,7 +318,7 @@
   </details>
   <details>
   <summary><h3>C. Reneging (abandonment): meninggalkan antrean sebelum dilayani</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada reneging (abandonment): meninggalkan antrean sebelum dilayani sebagai komponen kunci Bab 5 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Reneging (abandonment): meninggalkan antrean sebelum dilayani sebagai komponen kunci Bab 5 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan perilaku pelanggan yang sudah bergabung tetapi pergi sebelum gilirannya tiba karena melewati batas kesabaran $T_{\text{sabar}}$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Definisi reneging dan waktu kesabaran (patience time). Tingkat pengabaian (abandonment rate) per pelanggan menunggu. Laju keluar efektif dari keadaan $n > c$: $\mu_n = c\mu + (n - c)\theta$. Dampak pada call center dan layanan gawat darurat.</p>
@@ -331,7 +331,7 @@
   </details>
   <details>
   <summary><h3>D. Jockeying: berpindah jalur antar-antrean paralel</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada jockeying: berpindah jalur antar-antrean paralel sebagai komponen kunci Bab 5 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Jockeying: berpindah jalur antar-antrean paralel sebagai komponen kunci Bab 5 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis perilaku pelanggan yang berpindah dari jalur panjang ke jalur lebih pendek pada sistem multi-antrean terpisah. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Kondisi pemicu jockeying (selisih panjang jalur $\ge 2$). Perbandingan satu jalur bersama (pooled) vs. multi-jalur terpisah dengan jockeying. Efek pemerataan beban vs. potensi ketidakadilan jika satu jalur cepat tersendat. Rekayasa pembatas tali (serpentine queue) untuk meniadakan jockeying.</p>
@@ -344,7 +344,7 @@
   </details>
   <details>
   <summary><h3>E. Pelanggan berulang (retrial) dan dampak kemacetan terselubung</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pelanggan berulang (retrial) dan dampak kemacetan terselubung sebagai komponen kunci Bab 5 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Pelanggan berulang (retrial) dan dampak kemacetan terselubung sebagai komponen kunci Bab 5 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali sistem ketika pelanggan yang gagal masuk atau balking akan mencoba kembali setelah jeda acak (orbit). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Perbedaan pelanggan hilang (loss system) dan pelanggan kembali (retrial). Efek bola salju (amplification) laju kedatangan efektif $\lambda_{\text{tot}} = \lambda_{\text{baru}} + \lambda_{\text{ulang}}$. Contoh panggilan sibuk, checkout situs web, dan ruang praktik penuh. Tanda peringatan lonjakan pengulangan di log transaksi.</p>
@@ -362,7 +362,7 @@
 <p><strong>Catatan:</strong> Bab ini membandingkan susunan fisik server (tunggal, paralel, gabungan/pooling, seri/tandem, dan paralel heterogen) secara struktural.</p>
   <details>
   <summary><h3>A. Single-channel vs. multi-channel (pooling vs. dedicated queues)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada single-channel vs. multi-channel (pooling vs. dedicated queues) sebagai komponen kunci Bab 6 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Single-channel vs. multi-channel (pooling vs. dedicated queues) sebagai komponen kunci Bab 6 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan efisiensi satu antrean bersama untuk $c$ server (pooled) terhadap $c$ antrean tunggal terpisah (dedicated). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Kelebihan pooling: meniadakan kondisi satu server menganggur saat jalur lain mengantre. Keunggulan dedicated: spesialisasi layanan atau pengurangan jarak fisik. Perbandingan rata-rata utilisasi dan keadilan (tidak ada antrean 'sial'). Ilustrasi bank vs. gerbang tol.</p>
@@ -375,7 +375,7 @@
   </details>
   <details>
   <summary><h3>B. Antrean seri (tandem) dan titik penyumbatan (bottleneck)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada antrean seri (tandem) dan titik penyumbatan (bottleneck) sebagai komponen kunci Bab 6 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Antrean seri (tandem) dan titik penyumbatan (bottleneck) sebagai komponen kunci Bab 6 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan aliran multi-tahap berurutan (Tahap 1 -> Tahap 2 -> ...) dan mengenali stasiun penentu kapasitas keseluruhan. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Laju keluar tahap 1 menjadi laju masuk tahap 2. Kapasitas sistem seri ditentukan oleh $\min_i (c_i \mu_i)$. Identifikasi utilisasi tertinggi $\rho_{\max}$ sebagai bottleneck. Dampak buffer antar-stasiun (blocking vs. starving).</p>
@@ -388,7 +388,7 @@
   </details>
   <details>
   <summary><h3>C. Server paralel heterogen dan aturan pemilihan server</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada server paralel heterogen dan aturan pemilihan server sebagai komponen kunci Bab 6 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Server paralel heterogen dan aturan pemilihan server sebagai komponen kunci Bab 6 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kasus ketika $c$ server paralel memiliki kecepatan layanan berbeda ($\mu_1 \ne \mu_2 \ne \dots \ne \mu_c$). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Kapasitas total $\sum_{i=1}^c \mu_i$. Aturan pemilihan saat banyak server kosong: server tercepat dulu vs. acak vs. bergiliran. Ketimpangan beban kerja (kelelahan operator cepat). Tantangan penulisan notasi Kendall standar.</p>
@@ -401,7 +401,7 @@
   </details>
   <details>
   <summary><h3>D. Jalur ekspres (dedicated fast lane) dan trade-off segmentasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada jalur ekspres (dedicated fast lane) dan trade-off segmentasi sebagai komponen kunci Bab 6 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Jalur ekspres (dedicated fast lane) dan trade-off segmentasi sebagai komponen kunci Bab 6 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi pemisahan antrean berdasarkan ukuran transaksi (misalnya kasir ekspres $\le 5$ barang) dari sudut pandang struktural. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Keuntungan psikologis dan waktu tunggu pendek bagi transaksi ringan. Risiko kehilangan manfaat pooling saat satu jenis transaksi melonjak. Pemisahan proporsi kedatangan $\lambda_1 = p\lambda$ dan $\lambda_2 = (1-p)\lambda$. Evaluasi batas item optimal secara kualitatif.</p>
@@ -414,7 +414,7 @@
   </details>
   <details>
   <summary><h3>E. Umpan balik (feedback) dan pengulangan layanan internal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada umpan balik (feedback) dan pengulangan layanan internal sebagai komponen kunci Bab 6 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Umpan balik (feedback) dan pengulangan layanan internal sebagai komponen kunci Bab 6 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan sistem tempat sebagian pelanggan selesai harus kembali ke antrean yang sama untuk koreksi atau tahap lanjutan (probabilitas $q$). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Aliran eksternal $\gamma$ vs. aliran efektif masuk server $\lambda_{\text{ef}}$. Persamaan konservasi arus $\lambda_{\text{ef}} = \gamma + q\lambda_{\text{ef}}$. Peningkatan beban server sebesar faktor $1/(1-q)$. Contoh inspeksi ulang kualitas (rework) dan revisi dokumen.</p>
@@ -432,7 +432,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas Hukum Little ($L = \lambda W$) sebagai relasi universal bebas distribusi beserta penerapannya untuk audit konsistensi data.</p>
   <details>
   <summary><h3>A. Pernyataan Hukum Little dan syarat keberlakuan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pernyataan hukum little dan syarat keberlakuan sebagai komponen kunci Bab 7 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Pernyataan Hukum Little dan syarat keberlakuan sebagai komponen kunci Bab 7 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan relasi $L = \lambda W$ serta tiga syarat konseptual agar hubungan tersebut berlaku tepat dalam praktik. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Arti $L$ (rata-rata jumlah pelanggan), $\lambda$ (laju masuk efektif), dan $W$ (rata-rata waktu di sistem). Berlaku untuk berbagai distribusi $A, B$ dan disiplin layan. Syarat konservasi: tidak ada pelanggan yang tercipta atau hilang di dalam batas sistem. Konsistensi satuan waktu $\lambda$ dan $W$.</p>
@@ -445,7 +445,7 @@
   </details>
   <details>
   <summary><h3>B. Dekomposisi sistem: antrean, server, dan total</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada dekomposisi sistem: antrean, server, dan total sebagai komponen kunci Bab 7 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Dekomposisi sistem: antrean, server, dan total sebagai komponen kunci Bab 7 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memisahkan total waktu di sistem menjadi waktu tunggu dan waktu layanan ($W = W_q + E[S]$) serta total populasi menjadi $L = L_q + L_s$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Hubungan aditif waktu: $W = W_q + W_s$ (dengan $W_s = E[S]$). Hubungan aditif jumlah: $L = L_q + L_s$. Identitas rata-rata server sibuk: $L_s = \lambda_{\text{ef}} E[S]$. Pemanfaatan rata-rata $\rho = L_s / c$.</p>
@@ -458,7 +458,7 @@
   </details>
   <details>
   <summary><h3>C. Aplikasi Hukum Little pada sistem terbatas dan balking</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada aplikasi hukum little pada sistem terbatas dan balking sebagai komponen kunci Bab 7 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Aplikasi Hukum Little pada sistem terbatas dan balking sebagai komponen kunci Bab 7 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa $\lambda$ yang dipakai pada Hukum Little wajib berupa laju efektif masuk $\lambda_{\text{ef}}$, bukan permintaan mentah. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Perbedaan permintaan datang $\lambda$ vs. laju masuk efektif $\lambda_{\text{ef}}$. Dampak balkonisasi/penolakan pada perhitungan $L$. Kasus reneging: memisahkan batas antrean dan batas server. Contoh pengecekan inventori WIP di pabrik.</p>
@@ -471,7 +471,7 @@
   </details>
   <details>
   <summary><h3>D. Hukum Little untuk audit konsistensi data lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada hukum little untuk audit konsistensi data lapangan sebagai komponen kunci Bab 7 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Hukum Little untuk audit konsistensi data lapangan sebagai komponen kunci Bab 7 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan selisih antara $L_{\text{ukur}}$ dan $\lambda_{\text{ukur}} W_{\text{ukur}}$ untuk mendeteksi cacat pencatatan data survei. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Protokol audit silang 3 variabel. Penyebab umum ketidakcocokan: transien, satuan, atau kebocoran batas. Ambang toleransi wajar akibat variansi sampel terbatas ($\pm 10$% hingga $\pm 15$%). Langkah tindak lanjut bila galat $> 20$%.</p>
@@ -484,7 +484,7 @@
   </details>
   <details>
   <summary><h3>E. Aplikasi lintas bidang: WIP manufaktur, rumah sakit, dan jaringan data</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada aplikasi lintas bidang: wip manufaktur, rumah sakit, dan jaringan data sebagai komponen kunci Bab 7 [S2] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Aplikasi lintas bidang: WIP manufaktur, rumah sakit, dan jaringan data sebagai komponen kunci Bab 7 [S2] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan $(L, \lambda, W)$ ke istilah industri lain seperti Work-In-Process (WIP) dan throughput. [S2] [S3]</p>
   <h4>Poin bahasan</h4><p>Manufaktur: $WIP = TH \times CT$ (throughput kali cycle time). Rumah sakit: jumlah tempat tidur terisi = laju rawat inap $\times$ ALOS. Jaringan komputer: jumlah paket di router = throughput $\times$ latensi. Keuntungan komunikasi lintas profesi.</p>
@@ -502,7 +502,7 @@
 <p><strong>Catatan:</strong> Bab ini merumuskan daftar ukuran kinerja utama sistem antrean (probabilitas kosong, sibuk, tunggu nol, dan kuantil) sebagai bahasa bersama rumpun.</p>
   <details>
   <summary><h3>A. Probabilitas keadaan sistem $P_n$, sistem kosong $P_0$, dan sistem sibuk</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada probabilitas keadaan sistem $p_n$, sistem kosong $p_0$, dan sistem sibuk sebagai komponen kunci Bab 8 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Probabilitas keadaan sistem $P_n$, sistem kosong $P_0$, dan sistem sibuk sebagai komponen kunci Bab 8 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan makna operasional distribusi peluang keadaan stasioner $P_n$ pada sistem satu atau banyak server. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Arti $P_n$: fraksi waktu jangka panjang sistem berisi tepat $n$ pelanggan. Peluang semua server kosong ($P_0$). Peluang pelanggan harus menunggu ($P(\text{tunggu}) = \sum_{n=c}^{\infty} P_n$). Syarat normalisasi $\sum_{n=0}^{\infty} P_n = 1$.</p>
@@ -515,7 +515,7 @@
   </details>
   <details>
   <summary><h3>B. Utilisasi server $\rho$ vs. probabilitas menunggu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada utilisasi server $\rho$ vs. probabilitas menunggu sebagai komponen kunci Bab 8 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Utilisasi server $\rho$ vs. probabilitas menunggu sebagai komponen kunci Bab 8 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan fraksi kesibukan server $\rho$ dari probabilitas seorang pelanggan harus menunggu, serta memahami perilaku non-linear saat $\rho \to 1$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Definisi utilisasi $\rho = \lambda_{\text{ef}} / (c\mu)$. Kesamaan $\rho = 1 - P_0$ khusus pada sistem $c = 1$ ($M/M/1$). Perbedaan pada $c \ge 2$: $\rho$ bisa tinggi namun peluang menunggu lebih kecil dari $c = 1$. Lonjakan tajam waktu tunggu saat $\rho > 0,85$.</p>
@@ -528,7 +528,7 @@
   </details>
   <details>
   <summary><h3>C. Rata-rata jumlah di sistem ($L$) dan dalam antrean ($L_q$)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada rata-rata jumlah di sistem ($l$) dan dalam antrean ($l_q$) sebagai komponen kunci Bab 8 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Rata-rata jumlah di sistem ($L$) dan dalam antrean ($L_q$) sebagai komponen kunci Bab 8 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung dan menafsirkan $L$ serta $L_q$ sebagai dasar perancangan ruang fisik dan kapasitas kursi tunggu. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Perbedaan fisik antara $L$ (ruang tunggu + meja layanan) dan $L_q$ (ruang tunggu saja). Hubungan $L_q = \sum_{n=c+1}^{\infty} (n - c) P_n$. Mengapa ruang fisik tidak boleh dirancang hanya sebesar $L_q$ rata-rata. Keterkaitan ke kebutuhan luas ruangan.</p>
@@ -541,7 +541,7 @@
   </details>
   <details>
   <summary><h3>D. Rata-rata waktu ($W$, $W_q$) dan waktu tunggu bersyarat ($W_q \mid W_q > 0$)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada rata-rata waktu ($w$, $w_q$) dan waktu tunggu bersyarat ($w_q \mid w_q > 0$) sebagai komponen kunci Bab 8 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Rata-rata waktu ($W$, $W_q$) dan waktu tunggu bersyarat ($W_q \mid W_q > 0$) sebagai komponen kunci Bab 8 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan rata-rata waktu tunggu seluruh pelanggan ($W_q$) dari rata-rata waktu tunggu khusus bagi pelanggan yang benar-benar mengantre. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Arti $W_q$ (mencakup pelanggan yang menunggu 0 menit). Arti $W_q \mid W_q > 0$ (khusus mereka yang harus mengantre). Hubungan aljabar $W_q = P(W_q > 0) \cdot E[W_q \mid W_q > 0]$. Dampak persepsi pelanggan terhadap dua angka ini.</p>
@@ -554,7 +554,7 @@
   </details>
   <details>
   <summary><h3>E. Metrik persentil dan tingkat layanan (Service Level / SLA)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada metrik persentil dan tingkat layanan (service level / sla) sebagai komponen kunci Bab 8 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Metrik persentil dan tingkat layanan (Service Level / SLA) sebagai komponen kunci Bab 8 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur kualitas antrean menggunakan probabilitas target waktu tunggu (seperti 80/20 pada call center) dan kuantil ke-95. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Format standar SLA industri (contoh 80/20: 80% terjawab $\le 20$ detik). Definisi kuantil tunggu $w_{0,95}$. Perbandingan rata-rata vs. ekor distribusi (tail latency). Biaya tinggi untuk mengejar SLA 99%.</p>
@@ -572,7 +572,7 @@
 <p><strong>Catatan:</strong> Bab ini membedah secara sistematis standar notasi Kendall-Lee enam posisi untuk mengklasifikasikan setiap model antrean secara ringkas dan tak ambigu.</p>
   <details>
   <summary><h3>A. Asal-usul notasi Kendall tiga posisi dan perluasan enam posisi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada asal-usul notasi kendall tiga posisi dan perluasan enam posisi sebagai komponen kunci Bab 9 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Asal-usul notasi Kendall tiga posisi dan perluasan enam posisi sebagai komponen kunci Bab 9 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan struktur historis notasi D. G. Kendall ($A/B/c$) dan perluasan Lee menjadi enam posisi ($A/B/c/K/N/D$). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Tiga posisi inti: kedatangan ($A$), layanan ($B$), jumlah server ($c$). Tiga posisi perluasan: kapasitas sistem ($K$), populasi sumber ($N$), disiplin ($D$). Konvensi nilai bawaan (default): $K = \infty$, $N = \infty$, $D = \text{FIFO}$. Peran notasi ini sebagai bahasa komunikasi universal lintas disiplin.</p>
@@ -585,7 +585,7 @@
   </details>
   <details>
   <summary><h3>B. Posisi 1 dan 2: kode distribusi $M$, $D$, $E_k$, $H_k$, dan $G$/$GI$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada posisi 1 dan 2: kode distribusi $m$, $d$, $e_k$, $h_k$, dan $g$/$gi$ sebagai komponen kunci Bab 9 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Posisi 1 dan 2: kode distribusi $M$, $D$, $E_k$, $H_k$, dan $G$/$GI$ sebagai komponen kunci Bab 9 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali arti baku kode distribusi untuk proses antar-kedatangan ($A$) dan proses waktu layanan ($B$). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>$M$ (Markovian/Eksponensial, $c_v = 1$). $D$ (Deterministik, $c_v = 0$). $E_k$ (Erlang orde $k$, $c_v = 1/\sqrt{k}$). $H_k$ (Hiper-eksponensial, $c_v > 1$) dan $G$/$GI$ (Umum/Independen).</p>
@@ -598,7 +598,7 @@
   </details>
   <details>
   <summary><h3>C. Posisi 3: jumlah server paralel ($c$ atau $s$)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada posisi 3: jumlah server paralel ($c$ atau $s$) sebagai komponen kunci Bab 9 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Posisi 3: jumlah server paralel ($c$ atau $s$) sebagai komponen kunci Bab 9 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan pengisian jumlah server paralel identik serta membedakan kasus $c = 1$, $c \ge 2$, dan $c = \infty$ (self-service). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Perbedaan penulisan $c$ (Hillier-Lieberman/Shortle) dan $s$ (beberapa teks). Kasus server tunggal ($c = 1$). Kasus banyak server ($c \ge 2$). Kasus layanan mandiri tanpa antrean ($c = \infty$).</p>
@@ -611,20 +611,20 @@
   </details>
   <details>
   <summary><h3>D. Posisi 4: kapasitas total sistem ($K$) dan konvensi ruang tunggu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada posisi 4: kapasitas total sistem ($k$) dan konvensi ruang tunggu sebagai komponen kunci Bab 9 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Posisi 4: kapasitas total sistem ($K$) dan konvensi ruang tunggu sebagai komponen kunci Bab 9 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan pengisian $K$ sebagai jumlah maksimum pelanggan yang berada dalam sistem (sedang dilayani + menunggu). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Konvensi baku $K = c + K_q$ (bukan $K_q$ saja). Kasus sistem kerugian murni (loss system): $K = c$ ($K_q = 0$). Contoh $M/M/c/c$ (Erlang-B). Konsekuensi perbedaan konvensi antar-buku teks.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika $K_q$ adalah jumlah kursi tunggu fisik dan $c$ jumlah server, maka posisi keempat ditulis $K = c + K_q$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu tuliskan keterangan singkat di samping notasi (misalnya '$K = 8$: 2 dilayani + 6 kursi') untuk menghindari salah tafsir pembaca.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Saluran telepon dengan $c = 4$ operator dan tidak ada fasilitas tunggu (telepon kelima langsung nada sibuk) memiliki $K_q = 0$, sehingga $K = 4$ dan ditulis $M/M/4/4$. Latihan: Tuliskan posisi keempat Kendall untuk klinik dengan 2 dokter dan 10 kursi tunggu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saluran telepon dengan $c = 4$ operator dan tidak ada fasilitas tunggu (telepon kelima langsung nada sibuk) memiliki $K_q = 0$, sehingga $K = 4$ dan ditulis $M/M/4/4$. Latihan: Tuliskan posisi keenam Kendall untuk klinik dengan 2 dokter dan 10 kursi tunggu.</p>
   <h4>Batas Cakupan</h4><p>Tidak menghitung tabel probabilitas penolakan Erlang-B $B(c, a)$ secara mendalam (cakupan Buku 32).</p>
   <h4>Keterkaitan</h4><p>Menyiapkan jembatan langsung menuju Blueprint Buku 32.</p>
   <h4>Kesalahan umum</h4><p>Menulis $M/M/3/5$ untuk 3 loket dan 5 kursi tunggu; bentuk yang benar adalah $M/M/3/8$.</p>
   </details>
   <details>
   <summary><h3>E. Posisi 5 dan 6: populasi sumber ($N$) dan disiplin ($D$)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada posisi 5 dan 6: populasi sumber ($n$) dan disiplin ($d$) sebagai komponen kunci Bab 9 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Posisi 5 dan 6: populasi sumber ($N$) dan disiplin ($D$) sebagai komponen kunci Bab 9 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan penulisan ukuran populasi terbatas $N$ dan kode disiplin antrean $D$ agar spesifikasi model utuh. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Kode populasi terbatas $N$ (bilangan bulat positif) vs. $\infty$. Kode disiplin: <code>FIFO</code>/<code>FCFS</code>, <code>LIFO</code>/<code>LCFS</code>, <code>SIRO</code>, <code>PR</code>, <code>GD</code> (general discipline). Kapan menulis <code>GD</code> untuk disiplin tak standar. Contoh lengkap sistem bengkel mesin.</p>
@@ -642,7 +642,7 @@
 <p><strong>Catatan:</strong> Bab ini melatih pembaca mengubah deskripsi verbal sistem nyata di berbagai sektor menjadi notasi Kendall enam posisi yang akurat beserta daftar asumsinya.</p>
   <details>
   <summary><h3>A. Translasi layanan publik dan kesehatan (klinik, apotek, IGD)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada translasi layanan publik dan kesehatan (klinik, apotek, igd) sebagai komponen kunci Bab 10 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Translasi layanan publik dan kesehatan (klinik, apotek, IGD) sebagai komponen kunci Bab 10 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan sistem layanan kesehatan nyata ke notasi Kendall yang sesuai sambil menandai asumsi prioritas dan kapasitas. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Klinik umum dengan jadwal vs. walk-in. Apotek satu baris dengan dua apoteker. IGD berbasis triase (prioritas preemptif). Kapasitas tempat tidur rawat inap ($M/M/c/c$).</p>
@@ -655,7 +655,7 @@
   </details>
   <details>
   <summary><h3>B. Translasi transportasi dan logistik (tol, pelabuhan, parkir)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada translasi transportasi dan logistik (tol, pelabuhan, parkir) sebagai komponen kunci Bab 10 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Translasi transportasi dan logistik (tol, pelabuhan, parkir) sebagai komponen kunci Bab 10 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan sistem lalu lintas kendaraan dan bongkar muat logistik ke notasi Kendall yang tepat. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Gerbang tol elektronik ($D$ atau $E_k$ waktu transaksi). Parkir mall ($M/G/c/c$). Dermaga bongkar muat kontainer (seri/multi-channel). Ruang antre truk terbatas di depo.</p>
@@ -668,7 +668,7 @@
   </details>
   <details>
   <summary><h3>C. Translasi sistem TI, telekomunikasi, dan pusat panggilan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada translasi sistem ti, telekomunikasi, dan pusat panggilan sebagai komponen kunci Bab 10 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Translasi sistem TI, telekomunikasi, dan pusat panggilan sebagai komponen kunci Bab 10 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan arsitektur antrean digital (router, web server, call center) ke notasi Kendall termasuk kasus buffer terbatas dan abandonment. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Call center: $M/M/c$ dengan reneging (<code>+M</code>). Router jaringan: buffer paket $K$ terbatas ($M/G/1/K$). Server aplikasi: layanan cepat hampir deterministik. Sistem telepon tanpa antrean ($M/M/c/c$).</p>
@@ -681,7 +681,7 @@
   </details>
   <details>
   <summary><h3>D. Translasi manufaktur dan bengkel pemeliharaan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada translasi manufaktur dan bengkel pemeliharaan sebagai komponen kunci Bab 10 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Translasi manufaktur dan bengkel pemeliharaan sebagai komponen kunci Bab 10 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memodelkan stasiun kerja pabrik dan layanan perbaikan mesin (populasi terbatas) dalam notasi Kendall. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Lini produksi otomatis ($D/D/1$ atau $M/D/1$). Perbaikan mesin dengan armada kecil $N$ ($M/M/c/N/N$). Stasiun inspeksi kualitas ($M/E_k/1$). Pengelompokan batch sebelum oven/pemanggang.</p>
@@ -694,7 +694,7 @@
   </details>
   <details>
   <summary><h3>E. Identifikasi kasus yang TIDAK muat pada notasi Kendall standar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada identifikasi kasus yang tidak muat pada notasi kendall standar sebagai komponen kunci Bab 10 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Identifikasi kasus yang TIDAK muat pada notasi Kendall standar sebagai komponen kunci Bab 10 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali sistem nyata yang memerlukan perluasan di luar enam posisi standar (jaringan multi-node, non-stasioner, server heterogen, balking kompleks). [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Laju bergantung waktu $\lambda(t)$. Perilaku balking dan reneging dinamis. Topologi seri, bercabang, atau feedback. Server paralel heterogen ($\mu_1 \ne \mu_2$).</p>
@@ -707,10 +707,10 @@
   </details>
   <details>
   <summary><h3>F. Tabel audit translasi Kendall lintas empat sektor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada tabel audit translasi kendall lintas empat sektor sebagai komponen kunci Bab 10 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Tabel audit translasi Kendall lintas empat sektor sebagai komponen kunci Bab 10 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun format dokumentasi baku satu halaman untuk memverifikasi kelengkapan enam posisi Kendall, satuan, dan asumsi sebelum perhitungan dimulai. [S1] [S2]</p>
-  <h4>Poin bahasan</h4><p>Kolom wajib: objek pelanggan, server, $(A, B, c, K, N, D)$, satuan waktu, status validasi. Pencatatan sumber angka ($\% $ sampel atau wawancara). Pencatatan fitur yang diabaikan (misal balking kecil). Keterlacakan bagi tim produksi maupun pengulas.</p>
+  <h4>Poin bahasan</h4><p>Kolom wajib: objek pelanggan, server, $(A, B, c, K, N, D)$, satuan waktu, status validasi. Pencatatan sumber angka (misalnya hasil sampel atau wawancara). Pencatatan fitur yang diabaikan (misal balking kecil). Keterlacakan bagi tim produksi maupun pengulas.</p>
   <h4>Definisi &amp; notasi</h4><p>Verifikasi dimensi wajib: $\lambda$ dan $\mu$ memakai satuan waktu identik; $K \ge c$; $N \ge K$ (atau $N = \infty$); jika $K = \infty$ dan $N = \infty$ wajib $\rho = \lambda/(c\mu) \lt 1$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Isi tabel enam posisi secara lengkap sebelum membuka kalkulator atau menulis kode simulasi agar seluruh tim sepakat pada objek model.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada audit klinik 2 dokter dan 8 kursi ($\lambda = 6$/jam, $E[S] = 15$ menit $= 0,25$ jam, $\mu = 4$/jam), seluruh syarat lolos: $K = 10 \ge c = 2$, $N = \infty$, dan $\rho = 6 / (2 \times 4) = 0,75 \lt 1$. Latihan: Temukan satu cacat konsistensi pada spesifikasi $M/M/3/2/\infty/\text{FIFO}$ dengan $\lambda = 12$/jam dan $E[S] = 10$ menit.</p>
@@ -725,7 +725,7 @@
 <p><strong>Catatan:</strong> Bab ini merangkum ekstensi simbolik baku yang sering dijumpai di literatur modern untuk kedatangan/layanan berkelompok, kesabaran terbatas, dan non-stasioneritas.</p>
   <details>
   <summary><h3>A. Notasi kedatangan berkelompok ($M^{[X]}$) dan layanan berkelompok ($M^{[Y]}$)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada notasi kedatangan berkelompok ($m^{[x]}$) dan layanan berkelompok ($m^{[y]}$) sebagai komponen kunci Bab 11 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Notasi kedatangan berkelompok ($M^{[X]}$) dan layanan berkelompok ($M^{[Y]}$) sebagai komponen kunci Bab 11 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan notasi superskrip $[X]$ dan $[Y]$ untuk membedakan kedatangan rombongan dari layanan batch. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Arti $[X]$: ukuran batch kedatangan acak. Arti $[Y]$: kapasitas maksimum batch layanan (misalnya lift atau oven). Perbedaan antara batch tetap $b$ dan batch acak $X$. Contoh lift gedung dan shuttle bandara.</p>
@@ -738,7 +738,7 @@
   </details>
   <details>
   <summary><h3>B. Notasi abandonment / kesabaran terbatas ($M/M/c+M$ dan $+G$)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada notasi abandonment / kesabaran terbatas ($m/m/c+m$ dan $+g$) sebagai komponen kunci Bab 11 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Notasi abandonment / kesabaran terbatas ($M/M/c+M$ dan $+G$) sebagai komponen kunci Bab 11 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali tambahan simbol $+M$ atau $+G$ (model Erlang-A) yang sangat lazim pada pemodelan call center dan layanan daring. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Arti $+M$: waktu kesabaran (patience) eksponensial dengan laju $\theta$. Arti $+G$: distribusi kesabaran umum. Perbedaan Erlang-C ($M/M/c$, tak pernah batal) dan Erlang-A ($M/M/c+M$). Dampak stabilisasi: sistem $+M$ selalu stabil bahkan saat $\rho \ge 1$.</p>
@@ -751,7 +751,7 @@
   </details>
   <details>
   <summary><h3>C. Notasi non-stasioner ($M(t)/M(t)/c(t)$) dan penjadwalan shift</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada notasi non-stasioner ($m(t)/m(t)/c(t)$) dan penjadwalan shift sebagai komponen kunci Bab 11 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Notasi non-stasioner ($M(t)/M(t)/c(t)$) dan penjadwalan shift sebagai komponen kunci Bab 11 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami tanda ketergantungan waktu $(t)$ pada laju kedatangan, laju layanan, dan jumlah server yang dijadwalkan menurut jam. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Arti $\lambda(t)$ dan $\mu(t)$. Arti $c(t)$ sebagai profil jadwal shift server. Pendekatan Stationary Independent Period-by-Period (SIPP). Kapan SIPP bekerja baik vs. meleset akibat efek luapan (backlog spillover).</p>
@@ -764,7 +764,7 @@
   </details>
   <details>
   <summary><h3>D. Notasi layanan mandiri ($M/G/\infty$) dan server tak terbatas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada notasi layanan mandiri ($m/g/\infty$) dan server tak terbatas sebagai komponen kunci Bab 11 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Notasi layanan mandiri ($M/G/\infty$) dan server tak terbatas sebagai komponen kunci Bab 11 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami kapan jumlah server dapat diaproksimasi tak terbatas sehingga tidak ada waktu tunggu ($W_q = 0, L_q = 0$). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Ciri sistem self-service: tidak pernah ada pelanggan mengantre. Contoh: siaran web/streaming, slot lahan sangat luas, waktu masa inap. Hasil penting: rata-rata entitas aktif $L = \lambda E[S]$. Penerapan untuk menaksir kebutuhan kapasitas puncak.</p>
@@ -777,7 +777,7 @@
   </details>
   <details>
   <summary><h3>E. Notasi khusus antrean prioritas dan sistem retrial</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada notasi khusus antrean prioritas dan sistem retrial sebagai komponen kunci Bab 11 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Notasi khusus antrean prioritas dan sistem retrial sebagai komponen kunci Bab 11 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal penanda tambahan yang lazim pada jurnal teknik industri dan ilmu komputer untuk prioritas multi-kelas dan orbit retrial. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Penanda <code>PR</code> dengan jumlah kelas $r$. Notasi retrial (misalnya $M/M/1/R$ atau <code>RS</code>). Penanda polling system (server melayani beberapa antrean bergilir). Pentingnya definisi eksplisit di setiap dokumen model.</p>
@@ -795,7 +795,7 @@
 <p><strong>Catatan:</strong> Bab ini memberikan peta orientasi seluruh keluarga model utama agar pembaca tahu model mana yang masuk cakupan Buku 30, 31, 32, atau simulasi di Buku 33.</p>
   <details>
   <summary><h3>A. Keluarga Markovian dasar: M/M/1, M/M/c, dan M/M/1/K</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada keluarga markovian dasar: m/m/1, m/m/c, dan m/m/1/k sebagai komponen kunci Bab 12 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Keluarga Markovian dasar: M/M/1, M/M/c, dan M/M/1/K sebagai komponen kunci Bab 12 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan syarat asumsi dan batas cakupan ketiga model Markovian paling terkenal sebagai penunjuk arah Rumpun 05. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>$M/M/1$: satu server, ruang tak terbatas (Buku 30). $M/M/c$: banyak server identik paralel (Buku 31). $M/M/1/K$ dan $M/M/c/K$: ruang terbatas (Buku 32). Kesamaan asumsi: kedatangan Poisson dan layanan eksponensial.</p>
@@ -808,7 +808,7 @@
   </details>
   <details>
   <summary><h3>B. Keluarga non-Markovian satu server: M/G/1 dan peran Pollaczek-Khinchine</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada keluarga non-markovian satu server: m/g/1 dan peran pollaczek-khinchine sebagai komponen kunci Bab 12 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Keluarga non-Markovian satu server: M/G/1 dan peran Pollaczek-Khinchine sebagai komponen kunci Bab 12 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara konseptual mengapa $M/G/1$ penting ketika waktu layanan tidak eksponensial ($c_s \ne 1$) sementara kedatangan tetap Poisson. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Asumsi kedatangan Poisson ($c_a = 1$) tetapi layanan umum ($c_s$ bebas). Rumus Pollaczek-Khinchine sebagai jembatan $M/M/1$ ($c_s=1$) ke $M/D/1$ ($c_s=0$). Kepekaan $W_q$ hanya pada rata-rata dan variansi layanan. Kapan $M/G/1$ menggantikan $M/M/1$.</p>
@@ -821,7 +821,7 @@
   </details>
   <details>
   <summary><h3>C. Keluarga umum G/G/1 dan G/G/c serta aproksimasi Kingman</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada keluarga umum g/g/1 dan g/g/c serta aproksimasi kingman sebagai komponen kunci Bab 12 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Keluarga umum G/G/1 dan G/G/c serta aproksimasi Kingman sebagai komponen kunci Bab 12 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenalkan pendekatan praktis untuk sistem ketika baik kedatangan maupun layanan bukan eksponensial ($c_a \ne 1, c_s \ne 1$). [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Arti notasi $G/G/1$ dan $G/G/c$. Aproksimasi heavy-traffic Kingman sebagai alat estimasi cepat. Kelebihan: hanya butuh 4 angka ($\lambda, \mu, c_a, c_s$). Batas keakuratan saat $\rho$ rendah.</p>
@@ -834,7 +834,7 @@
   </details>
   <details>
   <summary><h3>D. Kapan beralih dari model analitik ke simulasi peristiwa diskret</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kapan beralih dari model analitik ke simulasi peristiwa diskret sebagai komponen kunci Bab 12 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Kapan beralih dari model analitik ke simulasi peristiwa diskret sebagai komponen kunci Bab 12 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan kriteria keputusan objektif kapan rumus tertutup tidak memadai sehingga memerlukan simulasi (Blueprint Buku 33). [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Kriteria pemicu simulasi: multi-tahap kompleks, aturan prioritas dinamis, non-stasioner kuat. Perbandingan biaya/waktu: analitik cepat untuk screening vs. simulasi untuk detail. Bahaya menggunakan simulasi tanpa mengerti model analitik sederhana. Strategi hibrida: validasi awal simulasi dengan kasus $M/M/c$.</p>
@@ -847,7 +847,7 @@
   </details>
   <details>
   <summary><h3>E. Matriks perbandingan asumsi dan kebutuhan data tiap keluarga model</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada matriks perbandingan asumsi dan kebutuhan data tiap keluarga model sebagai komponen kunci Bab 12 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Matriks perbandingan asumsi dan kebutuhan data tiap keluarga model sebagai komponen kunci Bab 12 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan ringkasan terstruktur parameter minimum yang dibutuhkan sebelum memilih satu keluarga model antrean. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>$M/M/1$: $(\lambda, \mu)$. $M/M/c$: $(\lambda, \mu, c)$. $M/G/1$: $(\lambda, \mu, \sigma_S)$. $G/G/c$: $(\lambda, \mu, \sigma_A, \sigma_S, c)$.</p>
@@ -865,7 +865,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas prosedur praktis mengumpulkan stempel waktu di lapangan, mengestimasi $(\lambda, \mu, c_a, c_s)$, serta menguji kesesuaian distribusi secara sederhana.</p>
   <details>
   <summary><h3>A. Rancangan lembar pencatatan waktu dan titik observasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada rancangan lembar pencatatan waktu dan titik observasi sebagai komponen kunci Bab 13 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Rancangan lembar pencatatan waktu dan titik observasi sebagai komponen kunci Bab 13 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun protokol pengumpulan data tiga stempel waktu: waktu tiba ($t_a$), waktu mulai dilayani ($t_b$), dan waktu selesai ($t_e$). [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Tiga kolom wajib: $(t_a, t_b, t_e)$. Kolom penanda tambahan: kelas prioritas, ID server, status batal (reneging). Penentuan durasi observasi agar mencakup minimal beberapa siklus penuh. Pemisahan pengamat kedatangan dari pengamat server bila padat.</p>
@@ -878,7 +878,7 @@
   </details>
   <details>
   <summary><h3>B. Estimasi titik parameter dan ukuran sampel minimum</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada estimasi titik parameter dan ukuran sampel minimum sebagai komponen kunci Bab 13 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Estimasi titik parameter dan ukuran sampel minimum sebagai komponen kunci Bab 13 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung estimasi rata-rata, simpangan baku, dan galat baku ($SE$) untuk $\bar{A}$ dan $\bar{S}$ guna menilai kecukupan jumlah pengamatan. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Estimator tak bias $\bar{x}$ dan $s$. Galat baku rata-rata $SE = s / \sqrt{n}$. Dampak kesalahan estimasi $\lambda$ dan $\mu$ saat utilisasi tinggi. Target praktis $n \ge 50 - 100$ observasi per blok stasioner.</p>
@@ -891,7 +891,7 @@
   </details>
   <details>
   <summary><h3>C. Pemeriksaan visual histogram dan plot kuantil-kuantil (Q-Q)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pemeriksaan visual histogram dan plot kuantil-kuantil (q-q) sebagai komponen kunci Bab 13 [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Pemeriksaan visual histogram dan plot kuantil-kuantil (Q-Q) sebagai komponen kunci Bab 13 [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan pemeriksaan grafis cepat untuk membedakan pola eksponensial, Erlang, dan deterministik sebelum uji formal. [S3]</p>
   <h4>Poin bahasan</h4><p>Ciri histogram eksponensial: puncak tertinggi di dekat 0 dan ekor kanan panjang. Ciri Erlang/Normal-miring: puncak tunggal jauh dari 0. Ciri bimodal: indikasi campuran dua jenis transaksi berbeda. Kegunaan plot log-survival $\ln P(X > x)$ terhadap $x$.</p>
@@ -904,7 +904,7 @@
   </details>
   <details>
   <summary><h3>D. Uji kesesuaian (Goodness-of-Fit) Chi-square untuk distribusi Poisson/Eksponensial</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada uji kesesuaian (goodness-of-fit) chi-square untuk distribusi poisson/eksponensial sebagai komponen kunci Bab 13 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Uji kesesuaian (Goodness-of-Fit) Chi-square untuk distribusi Poisson/Eksponensial sebagai komponen kunci Bab 13 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan uji Chi-square dasar pada data cacahan kedatangan per interval waktu untuk menguji asumsi kedatangan Poisson. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Pembentukan kelas/bin frekuensi observasi ($O_i$) dan harapan ($E_i$). Syarat praktis $E_i \ge 5$ pada setiap kelas (penggabungan ekor). Derajat kebebasan $df = k - 1 - m$ ($m = 1$ jika $\lambda$ diestimasi dari data). Aturan keputusan berdasarkan $\chi^2_{\text{hitung}}$ vs. nilai kritis.</p>
@@ -917,7 +917,7 @@
   </details>
   <details>
   <summary><h3>E. Pemeriksaan independensi dan autokorelasi interval antar-kejadian</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pemeriksaan independensi dan autokorelasi interval antar-kejadian sebagai komponen kunci Bab 13 [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Pemeriksaan independensi dan autokorelasi interval antar-kejadian sebagai komponen kunci Bab 13 [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan bahwa waktu antar-kedatangan atau waktu layanan berturutan bersifat independen (tidak membentuk gumpalan atau pola siklus). [S3]</p>
   <h4>Poin bahasan</h4><p>Scatter plot pasangan $(A_i, A_{i+1})$. Koefisien autokorelasi jeda-1 ($r_1$). Penyebab autokorelasi: kedatangan rombongan, kelelahan staf, jadwal rapat. Dampak autokorelasi positif: antrean lebih panjang dari prediksi $M/M/1$.</p>
@@ -930,7 +930,7 @@
   </details>
   <details>
   <summary><h3>F. Penanganan data terpotong (censored) dan pencatatan balking di lapangan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada penanganan data terpotong (censored) dan pencatatan balking di lapangan sebagai komponen kunci Bab 13 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Penanganan data terpotong (censored) dan pencatatan balking di lapangan sebagai komponen kunci Bab 13 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi data yang hilang akibat penolakan ruang penuh (blocking), balking, atau penutupan jam kerja di akhir shift. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Perbedaan data lengkap vs. data tersensor kanan. Bias estimasi $\lambda$ dari catatan kasir saja. Teknik penghitungan rasio balking terpisah di pintu masuk. Pencatatan sisa antrean saat loket ditutup.</p>
@@ -948,7 +948,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan tuas desain non-matematis dan struktural (mengubah $\lambda$, $\mu$, variabilitas, topologi, dan persepsi tunggu) sebelum menambah jumlah server.</p>
   <details>
   <summary><h3>A. Empat tuas utama perbaikan: permintaan, kapasitas, variabilitas, dan struktur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada empat tuas utama perbaikan: permintaan, kapasitas, variabilitas, dan struktur sebagai komponen kunci Bab 14 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Empat tuas utama perbaikan: permintaan, kapasitas, variabilitas, dan struktur sebagai komponen kunci Bab 14 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan seluruh intervensi manajerial ke empat variabel utama ($\lambda, \mu, c_a/c_s$, dan topologi $c/D$). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Meratakan $\lambda(t)$ (diskon jam sepi, sistem janji temu). Menaikkan $\mu$ (otomasi, pelatihan, alat kerja). Menurunkan variabilitas $c_a, c_s$ (SOP, pre-check dokumen). Mengubah struktur (pooling, jalur ekspres, prioritas).</p>
@@ -961,7 +961,7 @@
   </details>
   <details>
   <summary><h3>B. Sistem janji temu (appointment scheduling) untuk memangkas $c_a$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sistem janji temu (appointment scheduling) untuk memangkas $c_a$ sebagai komponen kunci Bab 14 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Sistem janji temu (appointment scheduling) untuk memangkas $c_a$ sebagai komponen kunci Bab 14 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mekanisme pergeseran kedatangan acak Poisson ($c_a = 1$) menjadi kedatangan terjadwal ($c_a \ll 1$) serta dampak keterlambatan. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Peran slot janji temu dalam menurunkan variansi kedatangan. Pengelolaan tingkat ketidakhadiran (no-show rate) melalui pengingat. Kombinasi pasien terjadwal dan buffer darurat/walk-in. Risiko overbooking berlebihan.</p>
@@ -974,7 +974,7 @@
   </details>
   <details>
   <summary><h3>C. Triage dan pre-processing di luar jalur kritis (offline task shifting)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada triage dan pre-processing di luar jalur kritis (offline task shifting) sebagai komponen kunci Bab 14 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Triage dan pre-processing di luar jalur kritis (offline task shifting) sebagai komponen kunci Bab 14 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memindahkan tugas persiapan dari meja server utama ke tahap awal mandiri atau kios agar waktu layanan murni $E[S]$ menyusut. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Pemisahan tugas kritis (harus di server) vs. non-kritis (bisa di luar loket). Contoh check-in daring, kios pemesanan mandiri, pengisian formulir awal. Dampak pemangkasan $E[S]$ sebesar 20% terhadap lonjakan kapasitas $\mu$. Syarat agar tahap persiapan tidak menciptakan bottleneck baru.</p>
@@ -987,7 +987,7 @@
   </details>
   <details>
   <summary><h3>D. Pengelolaan kapasitas fleksibel (cross-training dan server cadangan)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pengelolaan kapasitas fleksibel (cross-training dan server cadangan) sebagai komponen kunci Bab 14 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Pengelolaan kapasitas fleksibel (cross-training dan server cadangan) sebagai komponen kunci Bab 14 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang sistem server serba bisa yang dapat dipanggil saat antrean melewati ambang pemicu tertentu. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Staf inti tetap + staf cadangan lintas tugas (floating staff). Ambang pemicu pembukaan loket baru ($n \ge n_{\text{on}}$) dan penutupan ($n \le n_{\text{off}}$). Pencegahan osilasi buka-tutup melalui celah histeresis ($n_{\text{on}} > n_{\text{off}}$). Trade-off biaya pelatihan lintas fungsi.</p>
@@ -1000,7 +1000,7 @@
   </details>
   <details>
   <summary><h3>E. Psikologi waktu tunggu dan komunikasi status antrean</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada psikologi waktu tunggu dan komunikasi status antrean sebagai komponen kunci Bab 14 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Psikologi waktu tunggu dan komunikasi status antrean sebagai komponen kunci Bab 14 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan dimensi non-matematis persepsi waktu tunggu (waktu tunggu terasa lebih pendek bila ada kepastian, keadilan, dan aktivitas). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Perbedaan waktu tunggu objektif ($W_q$) dan waktu tunggu yang dirasakan (perceived wait). Pengaruh tampilan estimasi tunggu dan nomor antrean. Dampak rasa ketidakadilan pada pelanggaran FIFO. Bahaya memberikan estimasi waktu yang terlalu optimistis.</p>
@@ -1018,7 +1018,7 @@
 <p><strong>Catatan:</strong> Bab ini merumuskan panduan keputusan memilih antara model cepat (Hukum Little), model analitik ($M/M/1$, $M/M/c$, $M/M/c/K$), aproksimasi ($G/G/1$), dan simulasi.</p>
   <details>
   <summary><h3>A. Pohon keputusan pemilihan model antrean dari gejala ke solusi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pohon keputusan pemilihan model antrean dari gejala ke solusi sebagai komponen kunci Bab 15 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Pohon keputusan pemilihan model antrean dari gejala ke solusi sebagai komponen kunci Bab 15 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun alur langkah-langkah logis mulai dari data awal hingga penentuan jenis model antrean yang tepat. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Langkah 1: cek konservasi dengan Hukum Little. Langkah 2: cek apakah sistem seri/jaringan atau satu stasiun. Langkah 3: cek kestabilan $\rho \lt 1$ dan kapasitas $K$. Langkah 4: cek koefisien variasi $c_a, c_s$ dan disiplin $D$.</p>
@@ -1031,7 +1031,7 @@
   </details>
   <details>
   <summary><h3>B. Kriteria toleransi aproksimasi dan uji sensitivitas asumsi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kriteria toleransi aproksimasi dan uji sensitivitas asumsi sebagai komponen kunci Bab 15 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Kriteria toleransi aproksimasi dan uji sensitivitas asumsi sebagai komponen kunci Bab 15 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan cara menguji apakah kesimpulan keputusan berubah ketika asumsi distribusi atau parameter meleset $\pm 15\%$. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Skenario dasar, pesimistis ($+15\%\,\lambda$, $-10\%\,\mu$), dan optimistis. Ketahanan (robustness) pilihan kapasitas $c$. Bahaya di dekat $\rho \to 1$ ketika perubahan kecil meledakkan $W_q$. Pencatatan margin keamanan dalam rekomendasi akhir.</p>
@@ -1044,7 +1044,7 @@
   </details>
   <details>
   <summary><h3>C. Perbandingan biaya pengumpulan data vs. risiko salah keputusan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada perbandingan biaya pengumpulan data vs. risiko salah keputusan sebagai komponen kunci Bab 15 [S2] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Perbandingan biaya pengumpulan data vs. risiko salah keputusan sebagai komponen kunci Bab 15 [S2] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai seberapa jauh upaya survei lapangan perlu dilakukan dengan membandingkan biaya salah desain kapasitas. [S2] [S3]</p>
   <h4>Poin bahasan</h4><p>Keputusan reversibel (jadwal staf harian) vs. irreversibel (bangunan gerbang tol). Prinsip Value of Information dalam pemodelan antrean. Pendekatan bertahap: estimasi kasar dulu, survei rinci hanya bila pilihan berada di batas tipis. Alokasi sumber daya tim analis.</p>
@@ -1057,7 +1057,7 @@
   </details>
   <details>
   <summary><h3>D. Validasi konseptual dan peninjauan bersama pemangku kepentingan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada validasi konseptual dan peninjauan bersama pemangku kepentingan sebagai komponen kunci Bab 15 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Validasi konseptual dan peninjauan bersama pemangku kepentingan sebagai komponen kunci Bab 15 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan model yang dirumuskan (enam elemen dan notasi Kendall) disepakati oleh manajer operasional dan operator lapangan. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Sesi walkthrough diagram alir dan definisi metrik. Pemeriksaan pengecualian tersembunyi (misalnya antrean VIP lisan). Kesepakatan atas metrik utama ($W_q$ vs. SLA). Dokumentasi batas validitas model.</p>
@@ -1070,7 +1070,7 @@
   </details>
   <details>
   <summary><h3>E. Peralihan model ke fase implementasi dan pemantauan berkala</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada peralihan model ke fase implementasi dan pemantauan berkala sebagai komponen kunci Bab 15 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Peralihan model ke fase implementasi dan pemantauan berkala sebagai komponen kunci Bab 15 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan indikator pemicu untuk mengevaluasi ulang model Kendall setelah kondisi lapangan berubah (pertumbuhan permintaan atau layanan baru). [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Indikator drift: utilisasi naik $> 10\%$ atau $p_{\text{abandon}}$ melewati ambang. Peninjauan ulang berkala (kuartalan/musiman). Pengarsipan model dasar sebagai tolok ukur. Keterbukaan untuk menaikkan kelas model saat kompleksitas bertambah.</p>
@@ -1088,7 +1088,7 @@
 <p><strong>Catatan:</strong> Bab ini menghimpun enam kesalahan paling sering terjadi pada pemodelan elemen sistem antrean dan notasi Kendall beserta cara mendeteksinya lebih awal.</p>
   <details>
   <summary><h3>A. Kesalahan satuan waktu antara $\lambda$, $\mu$, dan $W$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada kesalahan satuan waktu antara $\lambda$, $\mu$, dan $w$ sebagai komponen kunci Bab 16 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Kesalahan satuan waktu antara $\lambda$, $\mu$, dan $W$ sebagai komponen kunci Bab 16 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendeteksi dan mencegah pencampuran satuan menit, jam, dan hari saat menghitung utilisasi $\rho$ maupun Hukum Little. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Contoh klasik: $\lambda$ per jam dibagi $\mu$ per menit. Analisis dimensi $\rho = [\lambda]/[\mu]$ wajib tak berdimensi. Pengecekan kewarasan nilai $\rho \in (0, 1)$. Standarisasi satu satuan dasar di kepala setiap lembar kerja.</p>
@@ -1101,7 +1101,7 @@
   </details>
   <details>
   <summary><h3>B. Merata-ratakan jam sibuk dan jam sepi (flaw of averages)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada merata-ratakan jam sibuk dan jam sepi (flaw of averages) sebagai komponen kunci Bab 16 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Merata-ratakan jam sibuk dan jam sepi (flaw of averages) sebagai komponen kunci Bab 16 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa memakai laju kedatangan rata-rata harian menyembunyikan kemacetan serius selama jam puncak. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Profil beban dua-puncak (pagi dan sore). Perbandingan kapasitas terhadap rata-rata vs. puncak. Akumulasi backlog selama blok jenuh ($\rho > 1$). Koreksi dengan pemotongan blok waktu quasi-stasioner.</p>
@@ -1114,7 +1114,7 @@
   </details>
   <details>
   <summary><h3>C. Salah mengisi $K$ dan $N$ pada notasi Kendall</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada salah mengisi $k$ dan $n$ pada notasi kendall sebagai komponen kunci Bab 16 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Salah mengisi $K$ dan $N$ pada notasi Kendall sebagai komponen kunci Bab 16 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah kekeliruan antara kursi tunggu ($K_q$) dan kapasitas total ($K$), serta antara populasi terbatas ($N$) dan tak terbatas ($\infty$). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Kesalahan $K = K_q$ alih-alih $K = c + K_q$. Kesalahan menulis $M/M/c$ padahal ada penolakan (blocking). Kesalahan menulis $N = \infty$ pada armada kecil ($N \lt 20$). Verifikasi aturan $K \ge c$.</p>
@@ -1127,7 +1127,7 @@
   </details>
   <details>
   <summary><h3>D. Mengabaikan variabilitas ($c_a, c_s$) dan menyamakan semua sistem dengan $M/M/c$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada mengabaikan variabilitas ($c_a, c_s$) dan menyamakan semua sistem dengan $m/m/c$ sebagai komponen kunci Bab 16 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Mengabaikan variabilitas ($c_a, c_s$) dan menyamakan semua sistem dengan $M/M/c$ sebagai komponen kunci Bab 16 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan besarnya bias kesalahan bila mengabaikan nilai $c_a$ atau $c_s$ yang jauh dari 1. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Perbandingan galat untuk layanan deterministik ($c_s = 0$). Perbandingan galat untuk layanan hiper-eksponensial ($c_s > 1,5$). Konsekuensi over-design (pemborosan biaya) vs. under-design (kegagalan SLA). Penggunaan cek cepat $c_s^2$.</p>
@@ -1140,7 +1140,7 @@
   </details>
   <details>
   <summary><h3>E. Menyamakan sistem seri/terpisah dengan satu antrean multi-channel</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada menyamakan sistem seri/terpisah dengan satu antrean multi-channel sebagai komponen kunci Bab 16 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Menyamakan sistem seri/terpisah dengan satu antrean multi-channel sebagai komponen kunci Bab 16 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah kesalahan topologi yang menganggap $c$ loket berbaris terpisah atau $m$ tahap berurutan sama dengan $M/M/c$ pooled. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Kasus $c$ jalur terpisah tanpa jockeying = $c$ buah $M/M/1$. Kasus $m$ tahap berurutan = sistem tandem dengan bottleneck $\min_i (c_i\mu_i)$. Dampak memaksakan $M/M/c$: menaksir waktu tunggu jauh lebih rendah dari kenyataan. Visualisasi diagram alir wajib sebelum menulis rumus.</p>
@@ -1153,7 +1153,7 @@
   </details>
   <details>
   <summary><h3>F. Checklist audit 8 butir sebelum melanjutkan ke Buku 30-32</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada checklist audit 8 butir sebelum melanjutkan ke buku 30-32 sebagai komponen kunci Bab 16 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Checklist audit 8 butir sebelum melanjutkan ke Buku 30-32 sebagai komponen kunci Bab 16 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan daftar periksa akhir satu halaman untuk menguji keabsahan spesifikasi elemen antrean dan notasi Kendall. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Satuan waktu tunggal. Status stasioner &amp; jendela jam puncak. Estimasi $\lambda_{\text{ef}}$ bebas bias balking. Keenam posisi $(A, B, c, K, N, D)$ lengkap dan konsisten.</p>
@@ -1171,7 +1171,7 @@
 <p><strong>Catatan:</strong> Bab ini menerapkan seluruh langkah pemodelan elemen antrean dan notasi Kendall secara utuh pada kasus nyata apotek rawat jalan rumah sakit.</p>
   <details>
   <summary><h3>A. Profil operasional, keluhan utama, dan definisi batas sistem</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada profil operasional, keluhan utama, dan definisi batas sistem sebagai komponen kunci Bab 17 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Profil operasional, keluhan utama, dan definisi batas sistem sebagai komponen kunci Bab 17 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjabarkan kondisi lapangan apotek (penerimaan resep, racik, penyerahan) serta menetapkan batas sistem yang dianalisis. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Objek pelanggan: pasien pembawa resep. Dua tahap seri: input/validasi lalu peracikan/penyerahan. Keluhan: waktu tunggu puncak siang mencapai 35 menit. Tujuan studi: memetakan elemen sistem dan memilih notasi Kendall yang sah.</p>
@@ -1184,7 +1184,7 @@
   </details>
   <details>
   <summary><h3>B. Pengumpulan data tiga stempel waktu dan audit Hukum Little</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pengumpulan data tiga stempel waktu dan audit hukum little sebagai komponen kunci Bab 17 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Pengumpulan data tiga stempel waktu dan audit Hukum Little sebagai komponen kunci Bab 17 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan hasil pencatatan lapangan jam sibuk beserta audit konsistensi Hukum Little terhadap rata-rata pasien di ruang tunggu. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Data blok puncak 2 jam: $\hat{\lambda} = 34$ resep/jam. Rata-rata pasien teramati di area apotek: $L_{\text{ukur}} = 14$ orang. Rata-rata total waktu dari serah resep hingga ambil obat: $W_{\text{ukur}} = 24$ menit ($0,40$ jam). Pemeriksaan galat relatif Hukum Little.</p>
@@ -1197,7 +1197,7 @@
   </details>
   <details>
   <summary><h3>C. Segmentasi resep jadi vs. resep racikan dan uji variabilitas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada segmentasi resep jadi vs. resep racikan dan uji variabilitas sebagai komponen kunci Bab 17 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Segmentasi resep jadi vs. resep racikan dan uji variabilitas sebagai komponen kunci Bab 17 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membongkar sifat bimodal waktu layanan dengan memisahkan resep obat jadi cepat dari resep racikan lambat. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Resep jadi (70%): rata-rata $E[S_1] = 2,0$ menit, $s_1 = 0,8$ menit ($c_{s1} = 0,40$). Resep racikan (30%): rata-rata $E[S_2] = 8,0$ menit, $s_2 = 4,0$ menit ($c_{s2} = 0,50$). Rata-rata gabungan $E[S] = 0,7(2) + 0,3(8) = 3,8$ menit. Keputusan memisahkan jalur agar resep jadi tidak tertahan.</p>
@@ -1210,7 +1210,7 @@
   </details>
   <details>
   <summary><h3>D. Spesifikasi notasi Kendall akhir dan identifikasi bottleneck</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada spesifikasi notasi kendall akhir dan identifikasi bottleneck sebagai komponen kunci Bab 17 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Spesifikasi notasi Kendall akhir dan identifikasi bottleneck sebagai komponen kunci Bab 17 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan notasi Kendall lengkap untuk kedua jalur usulan serta memeriksa tahap bottleneck di apotek. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Jalur resep jadi: $M/E_6/1/\infty/\infty/\text{FIFO}$ ($\lambda_1 = 23,8$/jam, $\mu_1 = 30$/jam, $\rho_1 = 0,79$). Jalur resep racikan: $M/E_4/2/\infty/\infty/\text{FIFO}$ ($\lambda_2 = 10,2$/jam, $\mu_2 = 7,5$/jam/staf, $\rho_2 = 0,68$). Catatan batasan: kapasitas ruang tunggu bersama $K_q = 20$. Pencatatan asumsi prioritas pasien gawat darurat (bila ada).</p>
@@ -1223,7 +1223,7 @@
   </details>
   <details>
   <summary><h3>E. Rekomendasi desain struktural dan rencana evaluasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada rekomendasi desain struktural dan rencana evaluasi sebagai komponen kunci Bab 17 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Rekomendasi desain struktural dan rencana evaluasi sebagai komponen kunci Bab 17 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan paket perbaikan terurut mulai dari biaya terendah beserta indikator evaluasi 30 hari. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Langkah 1: pisahkan loket obat jadi dan racikan. Langkah 2: pasang layar nomor antrean terpisah untuk mengurangi persepsi ketidakadilan. Langkah 3: aktifkan pre-validasi resep elektronik dari poli. Target keberhasilan: $SL(15\text{ menit}) \ge 0,85$ pada jam puncak.</p>
@@ -1241,7 +1241,7 @@
 <p><strong>Catatan:</strong> Bab penutup ini memodelkan sistem multi-jalur gerbang tol elektronik serta merangkum jembatan konseptual menuju perhitungan analitik di Blueprint Buku 30, 31, dan 32.</p>
   <details>
   <summary><h3>A. Pemetaan elemen sistem gerbang tol dengan campuran kendaraan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada pemetaan elemen sistem gerbang tol dengan campuran kendaraan sebagai komponen kunci Bab 18 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Pemetaan elemen sistem gerbang tol dengan campuran kendaraan sebagai komponen kunci Bab 18 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan laju kedatangan, transaksi pembayaran elektronik, jumlah gerbang aktif, dan kapasitas jalur penghubung. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Populasi sumber: tak terbatas ($N = \infty$). Kedatangan: mendekati Poisson di luar konvoi ($c_a \approx 0,95$). Layanan: hampir deterministik pada kartu elektronik ($E[S] = 4,5$ detik, $c_s \approx 0,25$). Topologi: $c$ gerbang paralel terpisah dengan jockeying terbatas di dekat mulut tol.</p>
@@ -1254,7 +1254,7 @@
   </details>
   <details>
   <summary><h3>B. Translasi notasi Kendall dan perbandingan jalur terpisah vs. pooled</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada translasi notasi kendall dan perbandingan jalur terpisah vs. pooled sebagai komponen kunci Bab 18 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Translasi notasi Kendall dan perbandingan jalur terpisah vs. pooled sebagai komponen kunci Bab 18 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan notasi Kendall untuk gerbang tol dan menjelaskan mengapa model $M/G/c$ murni terlalu optimistis bila jalur dipisahkan beton. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Notasi per jalur terpisah: $c$ buah sistem $M/G/1/K/\infty/\text{FIFO}$. Kapasitas ruang tunggu fisik $K_q$ dari panjang antrean maksimum sebelum keluar tol. Pendekatan $M/G/c$ sebagai batas bawah optimistis waktu tunggu. Peran gerbang bantuan otomatis saat puncak.</p>
@@ -1267,7 +1267,7 @@
   </details>
   <details>
   <summary><h3>C. Uji sensitivitas gangguan pembayaran dan lonjakan libur panjang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada uji sensitivitas gangguan pembayaran dan lonjakan libur panjang sebagai komponen kunci Bab 18 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Uji sensitivitas gangguan pembayaran dan lonjakan libur panjang sebagai komponen kunci Bab 18 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi ketahanan gerbang tol terhadap dua guncangan utama: lonjakan arus 20% dan kegagalan kartu naik ke 8%. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Skenario dasar: $\lambda = 2.200$/jam, gagal 5%, $\rho = 0,882$. Skenario A (arus +20%): $\lambda = 2.640$/jam pada 4 gerbang -> $\rho = 1,059 > 1$ (macet!). Skenario B (gagal naik 8%): $E[S] = 0,92(4,5) + 0,08(30) = 6,54$ detik -> $\mu = 550,5$/jam -> $\rho = 0,999$ (ambang kolaps). Kebutuhan pembukaan gerbang ke-5 dan ke-6.</p>
@@ -1280,7 +1280,7 @@
   </details>
   <details>
   <summary><h3>D. Sintesis jembatan: dari Buku 29 ke Buku 30 (M/M/1) dan Buku 31 (M/M/c)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sintesis jembatan: dari buku 29 ke buku 30 (m/m/1) dan buku 31 (m/m/c) sebagai komponen kunci Bab 18 [S1] [S2].</p>
+  <p><strong>Catatan:</strong> Fokus pada Sintesis jembatan: dari Buku 29 ke Buku 30 (M/M/1) dan Buku 31 (M/M/c) sebagai komponen kunci Bab 18 [S1] [S2].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan kesiapan konsep dari Blueprint Buku 29 sebagai prasyarat langsung memasuki penurunan rumus stasioner di Buku 30 dan 31. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Daftar modal dari Buku 29: $(\lambda, \mu, \rho)$, Hukum Little, $P_n$, $(L, L_q, W, W_q)$, dan Kendall. Apa yang baru di Buku 30: penurunan $P_n = (1-\rho)\rho^n$ dan ukuran kinerja $M/M/1$. Apa yang baru di Buku 31: formula Erlang-C untuk $M/M/c$ dan optimasi biaya server vs. tunggu. Pemisahan jelas agar tidak ada duplikasi materi.</p>
@@ -1293,7 +1293,7 @@
   </details>
   <details>
   <summary><h3>E. Sintesis jembatan: ke Buku 32 (Kapasitas Terbatas) dan Buku 33-34 (Simulasi)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada sintesis jembatan: ke buku 32 (kapasitas terbatas) dan buku 33-34 (simulasi) sebagai komponen kunci Bab 18 [S1] [S3].</p>
+  <p><strong>Catatan:</strong> Fokus pada Sintesis jembatan: ke Buku 32 (Kapasitas Terbatas) dan Buku 33-34 (Simulasi) sebagai komponen kunci Bab 18 [S1] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan kapan pembaca harus melompat dari model antrean tak terbatas ke antrean berkapasitas terbatas (Buku 32) atau simulasi (Buku 33-34). [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Buku 32: penolakan pelanggan ($P_K$) dan desain buffer $K$. Buku 33: simulasi peristiwa diskret untuk sistem kompleks non-stasioner. Buku 34: simulasi Monte Carlo dan pembangkitan acak. Ringkasan posisi Buku 29 sebagai gerbang fondasi Rumpun 05.</p>
@@ -1306,9 +1306,9 @@
   </details>
   <details>
   <summary><h3>F. Daftar periksa penutup kesiapan produksi Blueprint Buku 29</h3></summary>
-  <p><strong>Catatan:</strong> Fokus pada daftar periksa penutup kesiapan produksi blueprint buku 29 sebagai komponen kunci Bab 18 [S1] [S2] [S3] [S4].</p>
+  <p><strong>Catatan:</strong> Fokus pada Daftar periksa penutup kesiapan produksi Blueprint Buku 29 sebagai komponen kunci Bab 18 [S1] [S2] [S3].</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memastikan seluruh bab, subbab, sumber primer, dan batas cakupan telah memenuhi standar mutu sebelum naik ke tahap penulisan naskah. [S1] [S2] [S3] [S4]</p>
+  <h4>Tujuan</h4><p>Memastikan seluruh bab, subbab, sumber primer, dan batas cakupan telah memenuhi standar mutu sebelum naik ke tahap penulisan naskah. [S1] [S2] [S3]</p>
   <h4>Poin bahasan</h4><p>Verifikasi struktur 18 bab dan 94 subbab. Verifikasi 8 label Brief wajib di setiap subbab. Verifikasi keterlacakan referensi <code>[S1]</code>-<code>[S4]</code>. Verifikasi bebas overlap dengan Buku 30-36.</p>
   <h4>Definisi &amp; notasi</h4><p>Standar kelulusan: $0$ ERROR dan $0$ WARN pada pemeriksa mesin <code>audit_blueprint.py --gerbang</code>, serta lulus tiga lensa Auditor AI.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa ini sebagai gerbang akhir sebelum menandai naskah blueprint siap diproduksi menjadi buku penuh.</p>
@@ -1321,11 +1321,10 @@
 
 <details>
 <summary><h2>Daftar Pustaka</h2></summary>
-<p><strong>Catatan:</strong> Seluruh sumber di bawah ini terverifikasi dan dirujuk dengan penanda <code>[S1]</code> hingga <code>[S4]</code> pada subbab terkait.</p>
+<p><strong>Catatan:</strong> Seluruh sumber di bawah ini terverifikasi dan dirujuk dengan penanda <code>[S1]</code> hingga <code>[S3]</code> pada subbab terkait.</p>
 <ul>
   <li><strong>[S1]</strong> Shortle, J. F., Thompson, J. M., Gross, D., &amp; Harris, C. M. (2018). <em>Fundamentals of Queueing Theory</em> (ed. ke-5). John Wiley &amp; Sons. ISBN <code>978-1-118-94352-6</code>. URL: https://www.wiley.com/en-us/shop/general-introductory-statistics/fundamentals-of-queueing-theory-5th-edition-p-9781118943526</li>
   <li><strong>[S2]</strong> Hillier, F. S., &amp; Lieberman, G. J. (2021). <em>Introduction to Operations Research</em> (ed. ke-11). McGraw-Hill Education. ISBN <code>978-1-259-87299-0</code>. URL: https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf</li>
   <li><strong>[S3]</strong> Law, A. M. (2015). <em>Simulation Modeling and Analysis</em> (ed. ke-5). McGraw-Hill Education. ISBN <code>978-0-07-340132-4</code>. URL: https://www.mheducation.com/highered/product/simulation-modeling-and-analysis-law.html</li>
-  <li><strong>[S4]</strong> Silver, E. A., Pyke, D. F., &amp; Thomas, D. J. (2017). <em>Inventory and Production Management in Supply Chains</em> (ed. ke-4). CRC Press / Taylor &amp; Francis. ISBN <code>978-1-4665-5861-8</code>.</li>
 </ul>
 </details>
