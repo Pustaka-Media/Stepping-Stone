@@ -318,7 +318,7 @@
   <p>1. Cek orde kutub masing-masing suku. 2. Evaluasi xP(x) dan x²Q(x) di x = 0,01 untuk mengonfirmasi tanda p₀ dan q₀.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Legendre di x = 1, substitusi x = 1,01 ke (x−1)P(x) = −2(1,01)/2,01 ≈ −1,005 → mendekati −1 (sesuai p₀ = −1). Latihan: Verifikasi q₀ = 0 pada x = 1 dengan x = 1,01 dan n = 2 (q(1,01) ≈ −6(0,01)/2,01 ≈ −0,03 → menuju 0).</p>
+  <p>Contoh: Pada Legendre di x = 1, substitusi x = 1,01 ke (x−1)P(x) = +2(1,01)/2,01 ≈ +1,005 → mendekati +1 (sesuai p₀ = +1). Latihan: Verifikasi q₀ = 0 pada x = 1 dengan x = 1,01 dan n = 2 (q(1,01) ≈ −6(0,01)/2,01 ≈ −0,03 → menuju 0).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Uji numerik hanya bersifat pendamping; pembuktian tetap melalui penyederhanaan analitik.</p>
@@ -1252,8 +1252,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Uji J₀(x) = 1 − x²/4 + x⁴/64 hingga suku x⁴</li>
-    <li>Hitung L[J₀ ln x] = 2 J₀'/x</li>
-    <li>Pastikan L[b₂ x²] + 2 J₀'/x saling menghilangkan pada orde x²</li>
+    <li>Hitung L[J₀ ln x] = 2x J₀'</li>
+    <li>Pastikan L[b₂ x²] + 2x J₀' saling menghilangkan pada orde x²</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2278,7 +2278,7 @@
   <p>1. Periksa apakah kontradiksi muncul di n = Δr (tanda harus ganti ke r₁ dan tambah ln|x|). 2. Cek ulang nilai p₀, q₀ dan Vieta. 3. Substitusikan 3 suku pertama ke PDB asli untuk melihat pangkat pertama yang tidak nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jika y₁(x) = x(1 − x²/8) disubstitusi ke x²y'' + xy' + (x² − 1)y, suku x¹ memberi (0+1−1) = 0, suku x³ memberi (1−9/8+1/8) = 0 (benar!). Bila salah tanda +x²/8, suku x³ menjadi +2 ≠ 0 sehingga salah tanda langsung terdeteksi. Latihan: Koreksi tanda suku kedua pada y₁(x) = 1 + x²/4 untuk Bessel ν = 0 (seharusnya 1 − x²/4).</p>
+  <p>Contoh: Jika y₁(x) = x(1 − x²/8) disubstitusi ke x²y'' + xy' + (x² − 1)y, suku x¹ memberi (0+1−1) = 0, suku x³ memberi (-6/8 - 3/8 + 1 + 1/8) = 0 (benar!). Bila salah tanda +x²/8, suku x³ menjadi +2 ≠ 0 sehingga salah tanda langsung terdeteksi. Latihan: Koreksi tanda suku kedua pada y₁(x) = 1 + x²/4 untuk Bessel ν = 0 (seharusnya 1 − x²/4).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada verifikasi koefisien hingga orde N ≤ 4 secara manual.</p>
