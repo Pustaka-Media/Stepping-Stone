@@ -111,9 +111,9 @@
   <p><strong>Catatan:</strong> Menjelaskan perilaku antrean jangka panjang ketika laju kedatangan menyamai atau melampaui kapasitas total pelayanan. [S1] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan perilaku antrean jangka panjang ketika laju kedatangan menyamai atau melampaui kapasitas total pelayanan. [S1] [S3]</p>
-  <h4>Poin bahasan</h4><p>Pada rho &gt; 1, panjang antrean tumbuh kira-kira secara linear sebesar (lambda - c<em>mu)</em>t. Pada rho = 1, sistem bersifat null-recurrent sehingga peluang stasioner P_n menuju nol dan E[L_q] divergen. Rumus kondisi tunak M/M/c tidak berlaku dan memberikan angka negatif atau pembagian dengan nol jika dipaksakan. Solusi praktis meliputi penambahan pelayan, percepatan layanan, pembatasan kapasitas K, atau pengaturan jadwal.</p>
+  <h4>Poin bahasan</h4><p>Pada rho &gt; 1, panjang antrean tumbuh kira-kira secara linear sebesar (lambda - c*mu)*t. Pada rho = 1, sistem bersifat null-recurrent sehingga peluang stasioner P_n menuju nol dan E[L_q] divergen. Rumus kondisi tunak M/M/c tidak berlaku dan memberikan angka negatif atau pembagian dengan nol jika dipaksakan. Solusi praktis meliputi penambahan pelayan, percepatan layanan, pembatasan kapasitas K, atau pengaturan jadwal.</p>
   <h4>Definisi &amp; notasi</h4><p>Perkiraan laju pertumbuhan deterministik saat $\rho \gt 1$: $\frac{dE[N(t)]}{dt} \approx \lambda - c\mu \gt 0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur diagnosis: (1) cek tanda (1 - rho); (2) bila &lt;= 0, hentikan perhitungan rumus stasioner; (3) estimasi penumpukan pelanggan dalam horizon T jam sebesar (lambda - c<em>mu)</em>T; (4) rekomendasikan c_min atau perubahan jadwal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur diagnosis: (1) cek tanda (1 - rho); (2) bila &lt;= 0, hentikan perhitungan rumus stasioner; (3) estimasi penumpukan pelanggan dalam horizon T jam sebesar (lambda - c*mu)*T; (4) rekomendasikan c_min atau perubahan jadwal.</p>
   <h4>Contoh &amp; latihan</h4><p>Sebuah gerbang tol menerima lambda = 50 kendaraan/jam dengan c = 4 gardu berkapasitas mu = 12/jam (total 48/jam). Dalam 2 jam, antrean bertambah sekitar (50 - 48)*2 = 4 kendaraan secara rata-rata. Latihan: hitung tambahan antrean selama 3 jam bila lambda = 40/jam, c = 3, mu = 12/jam.</p>
   <h4>Batas Cakupan</h4><p>Perkiraan linear hanya menggambarkan rata-rata fluida kasar dan tidak menangkap variansi stokastik transien.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan mengapa seluruh rumus Bab 4-9 mensyaratkan rho &lt; 1; merujuk Buku 33 untuk simulasi lonjakan transien.</p>
@@ -124,7 +124,7 @@
   <p><strong>Catatan:</strong> Menghubungkan selisih kapasitas c*mu - lambda dengan cadangan sistem untuk menyerap fluktuasi acak kedatangan. [S2] [S3]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan selisih kapasitas c*mu - lambda dengan cadangan sistem untuk menyerap fluktuasi acak kedatangan. [S2] [S3]</p>
-  <h4>Poin bahasan</h4><p>Margin kapasitas absolut adalah Delta = c*mu - lambda (pelanggan/jam). Margin kapasitas relatif adalah 1 - rho = (c<em>mu - lambda)/(c</em>mu). Semakin besar skala sistem (lambda dan c besar), margin relatif yang diperlukan untuk waktu tunggu sama menjadi lebih kecil. Kebijakan operasional umumnya menghindari utilisasi di atas 0,85 pada sistem berukuran kecil hingga sedang.</p>
+  <h4>Poin bahasan</h4><p>Margin kapasitas absolut adalah Delta = c*mu - lambda (pelanggan/jam). Margin kapasitas relatif adalah 1 - rho = (c*mu - lambda)/(c*mu). Semakin besar skala sistem (lambda dan c besar), margin relatif yang diperlukan untuk waktu tunggu sama menjadi lebih kecil. Kebijakan operasional umumnya menghindari utilisasi di atas 0,85 pada sistem berukuran kecil hingga sedang.</p>
   <h4>Definisi &amp; notasi</h4><p>Slack absolut: $\Delta = c\mu - \lambda$. Slack relatif: $1 - \rho = \frac{\Delta}{c\mu}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi: (1) hitung Delta untuk setiap kandidat c &gt;= c_min; (2) hitung persentase kenaikan kedatangan maksimum yang masih stabil, yaitu (Delta/lambda)*100%; (3) bandingkan dengan ketidakpastian prakiraan beban.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lambda = 30/jam, mu = 8/jam, c = 4 memiliki Delta = 2/jam (tahan lonjakan 6,67%), sedangkan c = 5 memiliki Delta = 10/jam (tahan lonjakan 33,33%). Latihan: hitung tahanan lonjakan maksimum untuk lambda = 18/jam, mu = 5/jam, dan c = 4.</p>
@@ -157,7 +157,7 @@
   <h4>Tujuan</h4><p>Merumuskan fungsi lambda_n dan mu_n untuk setiap keadaan n &gt;= 0 pada sistem M/M/c. [S1]</p>
   <h4>Poin bahasan</h4><p>Laju kedatangan bersifat konstan lambda_n = lambda untuk semua n &gt;= 0 karena populasi tak terbatas. Untuk 0 &lt;= n &lt; c, hanya n pelayan aktif sehingga laju kematian total adalah mu_n = n*mu. Untuk n &gt;= c, seluruh c pelayan aktif sehingga laju kematian jenuh pada mu_n = c*mu. Pola laju kematian sepotong-sepotong inilah yang membedakan M/M/c dari M/M/1.</p>
   <h4>Definisi &amp; notasi</h4><p>$\lambda_n = \lambda$ untuk semua $n \ge 0$; $\mu_n = n\mu$ untuk $0 \le n \lt c$; dan $\mu_n = c\mu$ untuk $n \ge c$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penulisan diagram: (1) gambar simpul n = 0, 1, ..., c, c+1, ...; (2) tarik panah kanan berlabel lambda; (3) tarik panah kiri dari n ke n-1 berlabel n<em>mu (bila n &lt;= c) atau c</em>mu (bila n &gt; c).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penulisan diagram: (1) gambar simpul n = 0, 1, ..., c, c+1, ...; (2) tarik panah kanan berlabel lambda; (3) tarik panah kiri dari n ke n-1 berlabel n*mu (bila n &lt;= c) atau c*mu (bila n &gt; c).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada M/M/3 dengan lambda = 12/jam dan mu = 5/jam, diperoleh mu_1 = 5, mu_2 = 10, mu_3 = 15, dan mu_4 = 15. Latihan: tuliskan nilai lambda_n dan mu_n untuk n = 0, 1, 2, 3, 4 pada M/M/2 dengan lambda = 6/jam dan mu = 4/jam.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan seluruh pelayan tetap beroperasi tanpa kerusakan atau pergantian shift selama periode analisis.</p>
   <h4>Keterkaitan</h4><p>Menjadi fondasi langsung bagi persamaan keseimbangan detail pada subbab berikutnya.</p>
@@ -170,7 +170,7 @@
   <h4>Tujuan</h4><p>Menurunkan hubungan antar-probabilitas keadaan berurutan P_n dan P_{n-1} dengan memotong diagram laju antar-simpul. [S1]</p>
   <h4>Poin bahasan</h4><p>Pada kondisi stasioner, laju transisi ke kanan dari n-1 ke n harus sama dengan laju transisi ke kiri dari n ke n-1. Potongan antara keadaan n-1 dan n menghasilkan hubungan rekursif sederhana tanpa menyelesaikan sistem linear besar. Metode ini valid karena proses kelahiran-kematian bersifat dapat balik waktu (time-reversible). Hasilnya berlaku identik baik pada daerah n &lt;= c maupun daerah n &gt; c.</p>
   <h4>Definisi &amp; notasi</h4><p>$\lambda P_{n-1} = \mu_n P_n \implies P_n = \frac{\lambda}{\mu_n} P_{n-1}$ untuk semua $n \ge 1$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penurunan: (1) buat batas vertikal di antara simpul n-1 dan n; (2) samakan aliran ke kanan (lambda<em>P_{n-1}) dengan aliran ke kiri (mu_n</em>P_n); (3) isolasi P_n terhadap P_{n-1}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penurunan: (1) buat batas vertikal di antara simpul n-1 dan n; (2) samakan aliran ke kanan (lambda*P_{n-1}) dengan aliran ke kiri (mu_n*P_n); (3) isolasi P_n terhadap P_{n-1}.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada M/M/3 dengan lambda = 12, mu = 5: P_1 = (12/5)P_0 = 2,4P_0, P_2 = (12/10)P_1 = 2,88P_0, P_3 = (12/15)P_2 = 2,304P_0. Latihan: hitung rasio P_4/P_3 untuk sistem yang sama.</p>
   <h4>Batas Cakupan</h4><p>Potongan keseimbangan lokal hanya sah untuk proses kelahiran-kematian satu dimensi; tidak berlaku untuk jaringan antrean siklik umum.</p>
   <h4>Keterkaitan</h4><p>Digunakan langsung untuk menurunkan bentuk tertutup P_n terhadap P_0.</p>
@@ -225,9 +225,9 @@
   <p><strong>Catatan:</strong> Menurunkan dan menghafal secara terstruktur rumus eksak P_0 beserta komponen pembilangnya. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan dan menghafal secara terstruktur rumus eksak P_0 beserta komponen pembilangnya. [S1] [S2]</p>
-  <h4>Poin bahasan</h4><p>Penyebut P_0 terdiri atas dua bagian: jumlah parsial hingga n = c-1 dan suku ekor n &gt;= c. Suku ekor sering ditulis sebagai (a^c / c!) <em> (1 / (1 - rho)) atau (a^c </em> c) / (c! * (c - a)). Untuk c = 1, rumus P_0 menyederhana persis menjadi 1 - rho seperti pada M/M/1. P_0 bernilai sangat kecil ketika beban a besar, meskipun sistem masih stabil.</p>
+  <h4>Poin bahasan</h4><p>Penyebut P_0 terdiri atas dua bagian: jumlah parsial hingga n = c-1 dan suku ekor n &gt;= c. Suku ekor sering ditulis sebagai (a^c / c!) * (1 / (1 - rho)) atau (a^c * c) / (c! * (c - a)). Untuk c = 1, rumus P_0 menyederhana persis menjadi 1 - rho seperti pada M/M/1. P_0 bernilai sangat kecil ketika beban a besar, meskipun sistem masih stabil.</p>
   <h4>Definisi &amp; notasi</h4><p>$P_0 = \left[ \sum_{n=0}^{c-1} \frac{a^n}{n!} + \frac{a^c}{c!(1 - \rho)} \right]^{-1}$, dengan $a = \lambda/\mu$ dan $\rho = a/c \lt 1$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur perhitungan aman: (1) hitung a dan rho; (2) hitung suku n = 0..c-1 satu per satu secara rekursif S_n = S_{n-1} <em> (a/n); (3) hitung suku ekor T = (S_{c-1} </em> a/c) / (1 - rho); (4) ambil P_0 = 1 / (sum(S) + T).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur perhitungan aman: (1) hitung a dan rho; (2) hitung suku n = 0..c-1 satu per satu secara rekursif S_n = S_{n-1} * (a/n); (3) hitung suku ekor T = (S_{c-1} * a/c) / (1 - rho); (4) ambil P_0 = 1 / (sum(S) + T).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk lambda = 12/jam, mu = 5/jam, c = 3 (a = 2,4, rho = 0,80): S_0 = 1, S_1 = 2,4, S_2 = 2,88; jumlah = 6,28; suku ekor T = (2,304)/(0,20) = 11,52; total = 17,80 sehingga P_0 = 0,05618. Latihan: hitung P_0 untuk lambda = 10/jam, mu = 4/jam, c = 3.</p>
   <h4>Batas Cakupan</h4><p>Untuk nilai c yang sangat besar (misal c &gt; 50), perhitungan langsung a^c dan c! dapat menyebabkan overflow sehingga perlu bentuk rekursif atau logaritma.</p>
   <h4>Keterkaitan</h4><p>Menjadi input wajib untuk menghitung peluang menunggu Erlang-C pada Bab 5.</p>
@@ -240,7 +240,7 @@
   <h4>Tujuan</h4><p>Menerapkan algoritma iteratif yang stabil secara numerik untuk menghitung P_0 pada nilai c besar. [S1] [S3]</p>
   <h4>Poin bahasan</h4><p>Setiap suku S_n dapat diperoleh dari suku sebelumnya tanpa menghitung faktorial besar secara terpisah. Pendekatan rekursif juga menghindari kesalahan pembulatan antara a^c dan c!. Dapat diimplementasikan dalam beberapa baris rumus spreadsheet atau Python. Batas atas P_0 adalah exp(-a) saat c menuju tak hingga (sistem M/M/infty).</p>
   <h4>Definisi &amp; notasi</h4><p>Rekursi suku: $u_0 = 1$, $u_n = u_{n-1} \cdot \frac{a}{n}$ untuk $n = 1, \dots, c$, kemudian $P_0 = \left(\sum_{n=0}^{c-1} u_n + \frac{u_c}{1 - \rho}\right)^{-1}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah implementasi: (1) inisialisasi u = 1 dan jumlah = 1; (2) ulang n = 1 sampai c-1: u <em>= a/n, jumlah += u; (3) hitung u_c = u </em> a/c; (4) kembalikan 1 / (jumlah + u_c/(1 - rho)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah implementasi: (1) inisialisasi u = 1 dan jumlah = 1; (2) ulang n = 1 sampai c-1: u *= a/n, jumlah += u; (3) hitung u_c = u * a/c; (4) kembalikan 1 / (jumlah + u_c/(1 - rho)).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lambda = 20/jam, mu = 6/jam, c = 4 (a = 3,3333, rho = 0,8333): u_0 = 1, u_1 = 3,3333, u_2 = 5,5556, u_3 = 6,1728, u_4 = 5,1440; ekor = 30,8642; P_0 = 0,02131. Latihan: gunakan rekursi untuk menghitung P_0 pada lambda = 30/jam, mu = 8/jam, c = 5.</p>
   <h4>Batas Cakupan</h4><p>Pendekatan rekursif di sini ditujukan untuk perhitungan tangan, spreadsheet, dan skrip sederhana; komputasi industri skala ratusan pelayan biasanya menggunakan rekursi Erlang-B ke Erlang-C.</p>
   <h4>Keterkaitan</h4><p>Mendukung pembangunan tabel otomatis pada Bab 12.</p>
@@ -323,7 +323,7 @@
   <h4>Tujuan</h4><p>Menghubungkan rumus antrean tunggu (Erlang-C) dengan rumus pemblokiran (Erlang-B) untuk stabilitas komputasi. [S1]</p>
   <h4>Poin bahasan</h4><p>Erlang-B B(c, a) menyatakan peluang pemblokiran pada sistem kehilangan M/M/c/c tanpa ruang tunggu. Secara aljabar, Erlang-C dapat ditulis langsung sebagai fungsi dari Erlang-B. Bentuk ini sangat disukai dalam rekayasa telekomunikasi karena rekursi Erlang-B bebas overflow. Selalu berlaku ketidaksamaan B(c, a) &lt;= C(c, a) karena sistem tanpa antrean tidak menunda beban.</p>
   <h4>Definisi &amp; notasi</h4><p>$C(c, a) = \frac{c\, B(c, a)}{c - a\,[1 - B(c, a)]}$, dengan rekursi $B(0, a) = 1$ dan $B(k, a) = \frac{a\, B(k-1, a)}{k + a\, B(k-1, a)}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah komputasi bebas overflow: (1) mulai B = 1; (2) ulang k = 1 sampai c dengan B = (a<em>B)/(k + a</em>B); (3) hitung C = (c<em>B)/(c - a</em>(1 - B)).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah komputasi bebas overflow: (1) mulai B = 1; (2) ulang k = 1 sampai c dengan B = (a*B)/(k + a*B); (3) hitung C = (c*B)/(c - a*(1 - B)).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk a = 1,5, c = 2: B(1, 1,5) = 1,5/2,5 = 0,6; B(2, 1,5) = 0,9/2,9 = 0,31034; maka C(2, 1,5) = 0,62069 / (2 - 1,5*0,68966) = 0,62069/0,96552 = 0,64286. Latihan: verifikasi C(3, 2,4) menggunakan rekursi Erlang-B.</p>
   <h4>Batas Cakupan</h4><p>Erlang-B sendiri merupakan model M/M/c/c yang dibahas khusus pada konteks kapasitas terbatas di Buku 32.</p>
   <h4>Keterkaitan</h4><p>Mengamankan perhitungan tabel Erlang-C untuk c besar pada Bab 12.</p>
@@ -520,7 +520,7 @@
   <h4>Tujuan</h4><p>Membandingkan satu pelayan berkecepatan c*mu dengan c pelayan paralel berkecepatan masing-masing mu. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Kedua sistem memiliki kapasitas total c*mu dan utilisasi rho yang identik. Pada kapasitas total dan utilisasi identik, M/M/c justru menghasilkan L_q dan W_q lebih kecil daripada M/M/1 cepat karena C(c, a) &lt; rho untuk c &gt;= 2. Namun pada waktu total di sistem W, sistem M/M/1 cepat sangat unggul terutama saat utilisasi rendah karena waktu layanan 1/(c*mu) jauh lebih singkat. Dari sisi risiko gangguan (single point of failure), c pelayan paralel tetap lebih tahan banting bila satu unit rusak.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada $\rho$ sama dan $c \ge 2$, karena $C(c,a) \lt \rho$, berlaku $W_{q, M/M/c} = \frac{C(c,a)}{c\mu(1-\rho)} \lt \frac{\rho}{c\mu(1-\rho)} = W_{q, M/M/1\text{ cepat}}$, dan $L_{q, M/M/c} \lt L_{q, M/M/1\text{ cepat}}$. Namun $W_{M/M/c} = W_{q, M/M/c} + \frac{1}{\mu}$ umumnya lebih besar daripada $W_{M/M/1\text{ cepat}} = W_{q, M/M/1\text{ cepat}} + \frac{1}{c\mu}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi numerik: (1) tetapkan kapasitas total c<em>mu = tetap; (2) hitung L_q dan W_q untuk M/M/1 berkecepatan c</em>mu; (3) hitung L_q, W_q, dan W untuk M/M/c; (4) perhatikan mana yang lebih kecil di W_q vs. W.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi numerik: (1) tetapkan kapasitas total c*mu = tetap; (2) hitung L_q dan W_q untuk M/M/1 berkecepatan c*mu; (3) hitung L_q, W_q, dan W untuk M/M/c; (4) perhatikan mana yang lebih kecil di W_q vs. W.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lambda = 16/jam dan kapasitas total 20/jam (rho = 0,80): satu pelayan cepat (mu = 20) memberi L_q = 3,2000, W_q = 12,00 menit, W = 15,00 menit; dua pelayan (mu = 10) memberi L_q = 2,8444, W_q = 10,67 menit (lebih kecil!), tetapi W = 16,67 menit (lebih besar!). Latihan: buktikan pola serupa untuk lambda = 24, kapasitas total 30 (c = 3).</p>
   <h4>Batas Cakupan</h4><p>Perbandingan ini mengasumsikan biaya mesin cepat vs. c mesin lambat belum dimasukkan ke dalam perhitungan.</p>
   <h4>Keterkaitan</h4><p>Menyoroti nuansa penting antara waktu tunggu antrean W_q dan waktu total di sistem W.</p>
@@ -559,10 +559,10 @@
   <h4>Tujuan</h4><p>Mengevaluasi dampak kerusakan satu pelayan terhadap kinerja M/M/c dibandingkan satu pelayan cepat. [S2] [S3]</p>
   <h4>Poin bahasan</h4><p>Pada satu pelayan cepat, jika unit tersebut rusak maka kapasitas turun menjadi nol (lumpuh total). Pada sistem M/M/c dengan c pelayan paralel, kegagalan satu unit menyisakan kapasitas (c-1)*mu. Selama lambda &lt; (c-1)*mu, sistem masih dapat berjalan stabil meskipun antrean memanjang. Keunggulan redundansi inilah yang membuat sistem kritis memakai arsitektur paralel.</p>
   <h4>Definisi &amp; notasi</h4><p>Kapasitas tersisa saat 1 pelayan gagal: $(c - 1)\mu$. Syarat tetap stabil sementara: $\lambda \lt (c - 1)\mu$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah uji ketahanan: (1) hitung utilisasi normal rho_c = lambda/(c<em>mu); (2) hitung utilisasi terdegradasi rho_{c-1} = lambda/((c-1)</em>mu); (3) periksa apakah rho_{c-1} &lt; 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah uji ketahanan: (1) hitung utilisasi normal rho_c = lambda/(c*mu); (2) hitung utilisasi terdegradasi rho_{c-1} = lambda/((c-1)*mu); (3) periksa apakah rho_{c-1} &lt; 1.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada pusat layanan dengan lambda = 20/jam, mu = 6/jam, c = 5: kondisi normal rho_5 = 0,6667; bila 1 agen absen (c = 4), rho_4 = 0,8333 sehingga layanan tetap berjalan stabil dengan W_q = 9,87 menit. Latihan: uji kondisi c = 4 saat 1 agen absen.</p>
   <h4>Batas Cakupan</h4><p>Tidak memodelkan laju kerusakan dan perbaikan pelayan sebagai proses stokastik terpisah.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pertimbangan non-biaya saat memilih antara c = c<em> dan c = c</em>+1 pada Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pertimbangan non-biaya saat memilih antara c = c* dan c = c*+1 pada Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Hanya melihat biaya dan W_q kondisi ideal tanpa menguji skenario satu pelayan tidak aktif.</p>
   </details>
 </details>
@@ -575,10 +575,10 @@
   <p><strong>Catatan:</strong> Menurunkan probabilitas pelanggan menunggu lebih lama dari waktu ambang t menit dalam sistem M/M/c. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan probabilitas pelanggan menunggu lebih lama dari waktu ambang t menit dalam sistem M/M/c. [S1] [S2]</p>
-  <h4>Poin bahasan</h4><p>Distribusi W_q merupakan distribusi campuran: massa diskret 1 - C(c, a) di titik nol dan ekor eksponensial kontinu untuk t &gt; 0. Parameter laju peluruhan ekor eksponensial adalah c<em>mu - lambda = c</em>mu*(1 - rho). Rumus ini menjadi dasar perhitungan tingkat layanan (service level) pusat panggilan modern. Bila t = 0, rumus otomatis menyederhana menjadi P(W_q &gt; 0) = C(c, a).</p>
+  <h4>Poin bahasan</h4><p>Distribusi W_q merupakan distribusi campuran: massa diskret 1 - C(c, a) di titik nol dan ekor eksponensial kontinu untuk t &gt; 0. Parameter laju peluruhan ekor eksponensial adalah c*mu - lambda = c*mu*(1 - rho). Rumus ini menjadi dasar perhitungan tingkat layanan (service level) pusat panggilan modern. Bila t = 0, rumus otomatis menyederhana menjadi P(W_q &gt; 0) = C(c, a).</p>
   <h4>Definisi &amp; notasi</h4><p>$P(W_q \gt t) = C(c, a)\, e^{-(c\mu - \lambda)t}$ untuk $t \ge 0$, dan $P(W_q \le t) = 1 - C(c, a)\, e^{-(c\mu - \lambda)t}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan SLA: (1) pastikan t dikonversi ke satuan yang sama dengan lambda dan mu (misal menit ke jam); (2) hitung eksponen -(c<em>mu - lambda)</em>t; (3) kalikan exp(...) dengan C(c, a); (4) hitung komplemen 1 - P(W_q &gt; t).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada loket bandara (lambda = 45/jam, mu = 12/jam, c = 5): c<em>mu - lambda = 15/jam dan C = 0,4618. Untuk t = 5 menit (1/12 jam): P(W_q &gt; 5m) = 0,4618 </em> exp(-15/12) = 0,4618 * 0,2865 = 0,1323 (86,77% dilayani dalam 5 menit). Latihan: hitung P(W_q &gt; 5m) untuk c = 6.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan SLA: (1) pastikan t dikonversi ke satuan yang sama dengan lambda dan mu (misal menit ke jam); (2) hitung eksponen -(c*mu - lambda)*t; (3) kalikan exp(...) dengan C(c, a); (4) hitung komplemen 1 - P(W_q &gt; t).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada loket bandara (lambda = 45/jam, mu = 12/jam, c = 5): c*mu - lambda = 15/jam dan C = 0,4618. Untuk t = 5 menit (1/12 jam): P(W_q &gt; 5m) = 0,4618 * exp(-15/12) = 0,4618 * 0,2865 = 0,1323 (86,77% dilayani dalam 5 menit). Latihan: hitung P(W_q &gt; 5m) untuk c = 6.</p>
   <h4>Batas Cakupan</h4><p>Rumus hanya berlaku pada kondisi tunak dengan disiplin antrean FCFS.</p>
   <h4>Keterkaitan</h4><p>Digunakan langsung pada penetapan staf berbasis SLA dan kajian kasus Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan t dalam menit sementara lambda dan mu dalam satuan per jam.</p>
@@ -591,7 +591,7 @@
   <h4>Poin bahasan</h4><p>Jika target persentil p memenuhi p &lt;= 1 - C(c, a), maka persentil waktu tunggu bernilai 0. Jika p &gt; 1 - C(c, a), persentil t_p diselesaikan secara analitik dengan logaritma natural. Persentil ke-90 dan ke-95 memberikan gambaran pengalaman pelanggan paling tidak beruntung. Nilai ini jauh lebih relevan untuk standar mutu dibandingkan rata-rata W_q semata.</p>
   <h4>Definisi &amp; notasi</h4><p>$t_p = \frac{1}{c\mu - \lambda} \ln\!\left(\frac{C(c, a)}{1 - p}\right)$ untuk $p \gt 1 - C(c, a)$, selain itu $t_p = 0$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan: (1) hitung 1 - C(c, a); (2) bandingkan p terhadap nilai tersebut; (3) bila lebih besar, hitung ln(C / (1 - p)); (4) bagi dengan (c*mu - lambda) dan konversi ke menit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada loket bandara c = 5 (C = 0,4618, c<em>mu - lambda = 15/jam): untuk p = 0,90, t_0,90 = (1/15)</em>ln(0,4618/0,10) = 0,1020 jam = 6,12 menit. Latihan: hitung persentil t_0,95 pada konfigurasi yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada loket bandara c = 5 (C = 0,4618, c*mu - lambda = 15/jam): untuk p = 0,90, t_0,90 = (1/15)*ln(0,4618/0,10) = 0,1020 jam = 6,12 menit. Latihan: hitung persentil t_0,95 pada konfigurasi yang sama.</p>
   <h4>Batas Cakupan</h4><p>Tidak berlaku jika disiplin layanan berubah menjadi prioritas atau waktu pelayanan tidak eksponensial.</p>
   <h4>Keterkaitan</h4><p>Melengkapi evaluasi ekor distribusi sebelum keputusan kapasitas final.</p>
   <h4>Kesalahan umum</h4><p>Mencoba menghitung ln(...) untuk nilai p yang sudah berada di bawah 1 - C(c, a) sehingga menghasilkan waktu negatif.</p>
@@ -617,10 +617,10 @@
   <h4>Poin bahasan</h4><p>Berbeda dengan M/M/1 di mana W juga berdistribusi eksponensial, pada M/M/c distribusi W lebih kompleks. Hal ini terjadi karena laju keluar saat sibuk (c*mu) berbeda dengan laju layanan individu (mu). Terdapat rumus tertutup eksplisit berbentuk kombinasi dua fungsi eksponensial (bila c*mu - lambda != mu). Dalam praktik SLA, indikator layanan hampir selalu diukur pada W_q sebelum layanan dimulai.</p>
   <h4>Definisi &amp; notasi</h4><p>Rata-rata tetap $E[W] = W_q + 1/\mu$; untuk $c \ge 2$ dan $c\mu - \lambda \ne \mu$, $P(W \gt t)$ memuat suku $e^{-\mu t}$ dan $e^{-(c\mu - \lambda)t}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah praktis: (1) gunakan rumus W_q untuk SLA waktu antre; (2) gunakan E[W] untuk estimasi durasi kunjungan total; (3) gunakan simulasi jika dibutuhkan persentil tepat waktu total dengan waktu layanan non-eksponensial.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada klinik dengan 3 dokter, pasien biasanya menanyakan waktu tunggu dipanggil (W_q), sedangkan manajemen parkir memperhatikan rata-rata durasi total W. Latihan: jelaskan mengapa rumus eksponensial sederhana exp(-(c<em>mu - lambda)</em>t) tidak tepat dipakai untuk P(W &gt; t).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada klinik dengan 3 dokter, pasien biasanya menanyakan waktu tunggu dipanggil (W_q), sedangkan manajemen parkir memperhatikan rata-rata durasi total W. Latihan: jelaskan mengapa rumus eksponensial sederhana exp(-(c*mu - lambda)*t) tidak tepat dipakai untuk P(W &gt; t).</p>
   <h4>Batas Cakupan</h4><p>Penurunan penuh rumus tertutup konvolusi P(W &gt; t) tidak dijadikan fokus utama agar buku tetap berorientasi pada W_q dan keputusan biaya.</p>
   <h4>Keterkaitan</h4><p>Menjaga konsistensi batas antara analisis SLA antrean dan pemodelan simulasi Buku 33.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan rumus P(W &gt; t) = exp(-mu<em>(1 - rho)</em>t) milik M/M/1 pada sistem M/M/c.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus P(W &gt; t) = exp(-mu*(1 - rho)*t) milik M/M/1 pada sistem M/M/c.</p>
   </details>
   <details>
   <summary><h3>E. Menghindari efek pembulatan dan bias overstaffing</h3></summary>
@@ -629,7 +629,7 @@
   <h4>Tujuan</h4><p>Membahas konsekuensi diskretitas jumlah pelayan c terhadap pencapaian SLA yang sering melampaui target. [S2]</p>
   <h4>Poin bahasan</h4><p>Karena c hanya dapat berupa bilangan bulat, loncatan dari c ke c+1 sering membuat SLA melonjak drastis. Misalnya, c = 5 menghasilkan SL = 86,8% (sedikit di bawah 90%), sementara c = 6 menghasilkan SL = 97,6%. Selisih 7,6 poin persentase di atas target merupakan ruang pengaman alami namun berbiaya tetap. Pengelola dapat mempertimbangkan staf paruh waktu atau tugas belakang (back-office) untuk memanfaatkan kapasitas lebih.</p>
   <h4>Definisi &amp; notasi</h4><p>Kelebihan layanan akibat diskretitas: $\Delta SL = SL(c^*) - \alpha \ge 0$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi: (1) tampilkan SL untuk c<em> - 1 dan c</em>; (2) hitung biaya tambahan c_s untuk berpindah dari c<em> - 1 ke c</em>; (3) diskusikan dengan manajemen apakah melonggarkan SLA sedikit jauh lebih ekonomis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi: (1) tampilkan SL untuk c* - 1 dan c*; (2) hitung biaya tambahan c_s untuk berpindah dari c* - 1 ke c*; (3) diskusikan dengan manajemen apakah melonggarkan SLA sedikit jauh lebih ekonomis.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada kasus loket bandara (cs = Rp50.000/jam), berpindah dari c = 5 (SL 86,8%) ke c = 6 (SL 97,6%) menambah biaya tetap Rp50.000/jam demi kenaikan 10,8 poin persen SLA. Latihan: hitung biaya tambahan bila c dinaikkan ke 7.</p>
   <h4>Batas Cakupan</h4><p>Penjadwalan staf paruh waktu lintas jam puncak dibahas lebih operasional pada Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan alami menuju analisis optimasi biaya pada Bab 10.</p>
@@ -645,10 +645,10 @@
   <p><strong>Catatan:</strong> Merumuskan dua varian standar fungsi biaya total dalam riset operasi dan menjelaskan kapan masing-masing digunakan. [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan dua varian standar fungsi biaya total dalam riset operasi dan menjelaskan kapan masing-masing digunakan. [S2]</p>
-  <h4>Poin bahasan</h4><p>Biaya pelayanan per satuan waktu bersifat linear terhadap jumlah pelayan: c * c_s. Biaya menunggu per satuan waktu bersifat proporsional terhadap rata-rata pelanggan: c_w <em> L atau c_w </em> L_q. Varian c_w * L dipakai jika waktu selama dilayani juga menimbulkan biaya peluang bagi pelanggan/sistem. Varian c_w * L_q dipakai jika biaya hanya timbul selama menunggu dalam antrean.</p>
+  <h4>Poin bahasan</h4><p>Biaya pelayanan per satuan waktu bersifat linear terhadap jumlah pelayan: c * c_s. Biaya menunggu per satuan waktu bersifat proporsional terhadap rata-rata pelanggan: c_w * L atau c_w * L_q. Varian c_w * L dipakai jika waktu selama dilayani juga menimbulkan biaya peluang bagi pelanggan/sistem. Varian c_w * L_q dipakai jika biaya hanya timbul selama menunggu dalam antrean.</p>
   <h4>Definisi &amp; notasi</h4><p>$TC_L(c) = c\,c_s + c_w\,L(c)$ dan $TC_{L_q}(c) = c\,c_s + c_w\,L_q(c)$. Hubungan keduanya: $TC_L(c) - TC_{L_q}(c) = c_w\,a$ (konstan terhadap $c$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pemodelan biaya: (1) pastikan c_s dan c_w menggunakan satuan mata uang dan waktu yang sama; (2) pilih varian L atau L_q sesuai konteks bisnis; (3) perhatikan bahwa keduanya menghasilkan c optimal yang persis sama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada lambda = 20/jam, mu = 6/jam, c_s = 40/jam, c_w = 25/jam: selisih TC_L - TC_Lq selalu tetap 25 <em> (20/6) = 83,33/jam untuk setiap c. Latihan: buktikan secara aljabar mengapa c</em> yang meminimalkan TC_L selalu sama dengan c* yang meminimalkan TC_Lq.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lambda = 20/jam, mu = 6/jam, c_s = 40/jam, c_w = 25/jam: selisih TC_L - TC_Lq selalu tetap 25 * (20/6) = 83,33/jam untuk setiap c. Latihan: buktikan secara aljabar mengapa c* yang meminimalkan TC_L selalu sama dengan c* yang meminimalkan TC_Lq.</p>
   <h4>Batas Cakupan</h4><p>Model dasar mengasumsikan biaya pelayan linear tanpa biaya tetap pembukaan loket atau penalti lembur bertingkat.</p>
   <h4>Keterkaitan</h4><p>Menjadi fondasi bagi metode pencarian c* optimal pada Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan c_s per hari sementara c_w per jam dalam satu rumus TC(c).</p>
@@ -686,7 +686,7 @@
   <h4>Tujuan</h4><p>Menjelaskan interaksi antara biaya pelayanan yang naik linear dan biaya menunggu yang turun tajam secara cembung. [S2]</p>
   <h4>Poin bahasan</h4><p>Saat c bertambah dari c_min, biaya menunggu turun drastis sehingga menarik turun TC(c). Pada suatu titik c*, penurunan biaya menunggu tepat mulai lebih kecil dari tambahan biaya satu pelayan c_s. Setelah c*, biaya pelayanan mendominasi sehingga TC(c) terus naik mendekati garis linear. Bentuk U ini menjamin keberadaan titik minimum global tunggal (atau dua nilai berurutan yang sama murah).</p>
   <h4>Definisi &amp; notasi</h4><p>Sifat selisih pertama: $\Delta L_q(c) = L_q(c) - L_q(c+1)$ bersifat positif dan menurun monoton terhadap $c$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah visualisasi: (1) tabulasikan c<em>c_s, c_w</em>L, dan TC(c) untuk c = c_min sampai c_min + 4; (2) amati penurunan c_w*L yang mengecil; (3) tandai titik dasar kurva TC(c).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah visualisasi: (1) tabulasikan c*c_s, c_w*L, dan TC(c) untuk c = c_min sampai c_min + 4; (2) amati penurunan c_w*L yang mengecil; (3) tandai titik dasar kurva TC(c).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lambda = 20/jam, mu = 6/jam, c_s = 40, c_w = 25: TC_L(4) = 325,55; TC_L(5) = 299,67 (minimum!); TC_L(6) = 327,97; TC_L(7) = 364,73. Latihan: buat tabel serupa untuk c = 4 sampai 8 bila c_w naik menjadi 50/jam.</p>
   <h4>Batas Cakupan</h4><p>Kecekungan penuh mengasumsikan biaya c_s bersifat konstan untuk setiap tambahan pelayan.</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar teorema syarat optimum marjinal pada Bab 11.</p>
@@ -697,11 +697,11 @@
   <p><strong>Catatan:</strong> Menggunakan keputusan SLA untuk menyingkap rentang nilai c_w yang secara implisit diterima oleh manajemen. [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan keputusan SLA untuk menyingkap rentang nilai c_w yang secara implisit diterima oleh manajemen. [S2]</p>
-  <h4>Poin bahasan</h4><p>Jika c_w sulit diukur langsung, manajemen sering memilih c* berdasarkan SLA yang terasa wajar. Dari syarat optimalitas TC(c<em>) &lt;= TC(c</em>-1) dan TC(c<em>) &lt;= TC(c</em>+1), dapat dihitung batas bawah dan atas c_w. Rentang ini membantu menilai apakah kebijakan SLA konsisten dengan nilai bisnis sebenarnya. Pendekatan ini juga berguna saat membandingkan dua cabang layanan berbeda.</p>
+  <h4>Poin bahasan</h4><p>Jika c_w sulit diukur langsung, manajemen sering memilih c* berdasarkan SLA yang terasa wajar. Dari syarat optimalitas TC(c*) &lt;= TC(c*-1) dan TC(c*) &lt;= TC(c*+1), dapat dihitung batas bawah dan atas c_w. Rentang ini membantu menilai apakah kebijakan SLA konsisten dengan nilai bisnis sebenarnya. Pendekatan ini juga berguna saat membandingkan dua cabang layanan berbeda.</p>
   <h4>Definisi &amp; notasi</h4><p>$\frac{c_s}{L_q(c^*-1) - L_q(c^*)} \le c_w \le \frac{c_s}{L_q(c^*) - L_q(c^*+1)}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan: (1) tentukan c<em> dari SLA; (2) hitung penurunan L_q sebelum dan sesudah c</em>; (3) bagi c_s dengan masing-masing selisih untuk mendapatkan interval c_w implisit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada lambda = 20, mu = 6, c_s = 40: memilih c<em> = 5 menyiratkan c_w berada antara 40/(3,2886 - 0,6533) = 15,18 dan 40/(0,6533 - 0,1853) = 85,47 per jam. Latihan: hitung interval c_w implisit jika manajemen memilih c</em> = 6.</p>
-  <h4>Batas Cakupan</h4><p>Interval implisit tidak berlaku jika c<em> = c_min (karena tidak ada c</em>-1 yang stabil).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan: (1) tentukan c* dari SLA; (2) hitung penurunan L_q sebelum dan sesudah c*; (3) bagi c_s dengan masing-masing selisih untuk mendapatkan interval c_w implisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lambda = 20, mu = 6, c_s = 40: memilih c* = 5 menyiratkan c_w berada antara 40/(3,2886 - 0,6533) = 15,18 dan 40/(0,6533 - 0,1853) = 85,47 per jam. Latihan: hitung interval c_w implisit jika manajemen memilih c* = 6.</p>
+  <h4>Batas Cakupan</h4><p>Interval implisit tidak berlaku jika c* = c_min (karena tidak ada c*-1 yang stabil).</p>
   <h4>Keterkaitan</h4><p>Menyatukan sudut pandang SLA (Bab 9) dan sudut pandang biaya (Bab 10-11).</p>
   <h4>Kesalahan umum</h4><p>Menilai keputusan SLA terlalu mahal atau terlalu murah tanpa memeriksa rentang c_w yang disiratkan.</p>
   </details>
@@ -715,10 +715,10 @@
   <p><strong>Catatan:</strong> Menurunkan aturan ketidaksamaan selisih biaya marjinal yang menentukan titik minimum global c*. [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan aturan ketidaksamaan selisih biaya marjinal yang menentukan titik minimum global c*. [S2]</p>
-  <h4>Poin bahasan</h4><p>Titik optimum c<em> tercapai tepat ketika biaya total pada c</em> tidak lebih mahal dari tetangga kiri maupun kanannya. Mengurangi pelayan dari c<em> ke c</em>-1 menghemat c_s tetapi menambah biaya tunggu c_w <em> (L_q(c</em>-1) - L_q(c*)). Menambah pelayan dari c<em> ke c</em>+1 menambah c_s tetapi hanya menghemat c_w <em> (L_q(c</em>) - L_q(c*+1)). Aturan ini memanfaatkan kecembungan fungsi TC(c) sehingga pencarian dapat berhenti segera setelah syarat terpenuhi.</p>
+  <h4>Poin bahasan</h4><p>Titik optimum c* tercapai tepat ketika biaya total pada c* tidak lebih mahal dari tetangga kiri maupun kanannya. Mengurangi pelayan dari c* ke c*-1 menghemat c_s tetapi menambah biaya tunggu c_w * (L_q(c*-1) - L_q(c*)). Menambah pelayan dari c* ke c*+1 menambah c_s tetapi hanya menghemat c_w * (L_q(c*) - L_q(c*+1)). Aturan ini memanfaatkan kecembungan fungsi TC(c) sehingga pencarian dapat berhenti segera setelah syarat terpenuhi.</p>
   <h4>Definisi &amp; notasi</h4><p>$L_q(c^*) - L_q(c^*+1) \le \frac{c_s}{c_w} \le L_q(c^*-1) - L_q(c^*)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pencarian cepat: (1) hitung rasio r = c_s/c_w; (2) mulai dari c = c_min; (3) hitung penghematan marjinal Delta_L_q(c) = L_q(c) - L_q(c+1); (4) berhenti pada c pertama yang memenuhi Delta_L_q(c) &lt;= r.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada lambda = 20/jam, mu = 6/jam, c_s = 40, c_w = 25: r = 40/25 = 1,60. Untuk c = 4 ke 5, Delta_L_q = 3,2886 - 0,6533 = 2,6353 &gt; 1,60 (tambah pelayan!). Untuk c = 5 ke 6, Delta_L_q = 0,6533 - 0,1853 = 0,4680 &lt;= 1,60 (berhenti di c<em> = 5!). Latihan: cari c</em> bila c_w naik menjadi 90/jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lambda = 20/jam, mu = 6/jam, c_s = 40, c_w = 25: r = 40/25 = 1,60. Untuk c = 4 ke 5, Delta_L_q = 3,2886 - 0,6533 = 2,6353 &gt; 1,60 (tambah pelayan!). Untuk c = 5 ke 6, Delta_L_q = 0,6533 - 0,1853 = 0,4680 &lt;= 1,60 (berhenti di c* = 5!). Latihan: cari c* bila c_w naik menjadi 90/jam.</p>
   <h4>Batas Cakupan</h4><p>Aturan berhenti ini mensyaratkan c_s dan c_w konstan terhadap c.</p>
   <h4>Keterkaitan</h4><p>Melengkapi kurva biaya berbentuk U dari Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan L_q(c) &lt;= c_s/c_w secara langsung alih-alih selisih L_q(c) - L_q(c+1).</p>
@@ -744,7 +744,7 @@
   <h4>Poin bahasan</h4><p>Jika biaya pelayan sangat mahal relatif terhadap biaya tunggu (r = c_s/c_w sangat besar), c_min bisa langsung optimal. Secara formal, ini terjadi bila Delta_L_q(c_min) &lt;= r. Meski optimal secara biaya murni, c_min bisa menghasilkan waktu tunggu yang tidak dapat diterima secara SLA. Oleh karena itu, pemeriksaan kendala SLA tetap wajib berdampingan dengan optimasi biaya.</p>
   <h4>Definisi &amp; notasi</h4><p>Kondisi $c^* = c_{\min}$: $L_q(c_{\min}) - L_q(c_{\min} + 1) \le \frac{c_s}{c_w}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah validasi: (1) uji Delta_L_q(c_min) terhadap r; (2) bila c* = c_min, hitung rho dan W_q; (3) pastikan tidak melanggar batas SLA maksimum manajemen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada lambda = 32/jam, mu = 10/jam (c_min = 4): Delta_L_q(4) = 2,3857 - 0,5130 = 1,8727. Jika c_s = 35 dan c_w = 20 (r = 1,75 &lt; 1,8727), maka c<em> = 5. Namun bila c_s = 40 dan c_w = 20 (r = 2,00 &gt; 1,8727), maka c</em> = 4. Latihan: cek W_q dan C(4, 3,2) untuk keputusan c* = 4 tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lambda = 32/jam, mu = 10/jam (c_min = 4): Delta_L_q(4) = 2,3857 - 0,5130 = 1,8727. Jika c_s = 35 dan c_w = 20 (r = 1,75 &lt; 1,8727), maka c* = 5. Namun bila c_s = 40 dan c_w = 20 (r = 2,00 &gt; 1,8727), maka c* = 4. Latihan: cek W_q dan C(4, 3,2) untuk keputusan c* = 4 tersebut.</p>
   <h4>Batas Cakupan</h4><p>Model tidak memasukkan penalti kehilangan reputasi jangka panjang bila antrean terlalu lama.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan sensitivitas c* terhadap perubahan kecil pada c_s.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan verifikasi SLA hanya karena c_min memiliki biaya total terendah.</p>
@@ -785,13 +785,13 @@
   <p><strong>Catatan:</strong> Merancang tata letak tabel yang memuat seluruh metrik kunci mulai dari utilisasi hingga biaya total untuk setiap kandidat c. [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang tata letak tabel yang memuat seluruh metrik kunci mulai dari utilisasi hingga biaya total untuk setiap kandidat c. [S2]</p>
-  <h4>Poin bahasan</h4><p>Kolom wajib meliputi c, utilisasi rho, P_0, Erlang-C C(c, a), L_q, L, W_q (menit), W (menit), dan SLA. Kolom finansial mencakup biaya pelayan c<em>c_s, biaya tunggu c_w</em>L, dan biaya total TC(c). Baris dimulai dari c_min dan berlanjut hingga minimal 1 atau 2 langkah melewati c* agar titik U terlihat jelas. Tabel membantu pembaca non-teknis melihat trade-off secara langsung dalam satu halaman.</p>
+  <h4>Poin bahasan</h4><p>Kolom wajib meliputi c, utilisasi rho, P_0, Erlang-C C(c, a), L_q, L, W_q (menit), W (menit), dan SLA. Kolom finansial mencakup biaya pelayan c*c_s, biaya tunggu c_w*L, dan biaya total TC(c). Baris dimulai dari c_min dan berlanjut hingga minimal 1 atau 2 langkah melewati c* agar titik U terlihat jelas. Tabel membantu pembaca non-teknis melihat trade-off secara langsung dalam satu halaman.</p>
   <h4>Definisi &amp; notasi</h4><p>Rentang baris tabel: $c \in \{c_{\min}, c_{\min}+1, \dots, c^*+2\}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penyusunan: (1) pastikan c_min benar; (2) isi seluruh metrik kinerja untuk setiap baris; (3) hitung kolom biaya; (4) soroti baris c<em>_biaya dan c</em>_SLA.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penyusunan: (1) pastikan c_min benar; (2) isi seluruh metrik kinerja untuk setiap baris; (3) hitung kolom biaya; (4) soroti baris c*_biaya dan c*_SLA.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk lambda = 20/jam, mu = 6/jam, c_s = 40, c_w = 25: tabel memuat baris c = 4 sampai c = 8 dengan TC_L berturut-turut 325,55; 299,67; 327,97; 364,73; dan 403,75. Latihan: susun tabel lengkap untuk lambda = 18/jam, mu = 5/jam (c = 4 sampai 7).</p>
   <h4>Batas Cakupan</h4><p>Tabel sebaiknya tidak memuat terlalu banyak baris melewati rho &lt; 0,35 kecuali memang dibutuhkan untuk analisis cadangan.</p>
   <h4>Keterkaitan</h4><p>Menjadi format pelaporan baku pada studi kasus Bab 16, 18, dan 19.</p>
-  <h4>Kesalahan umum</h4><p>Menyajikan tabel hanya untuk c = c<em> tanpa menyertakan pembanding c</em>-1 dan c*+1.</p>
+  <h4>Kesalahan umum</h4><p>Menyajikan tabel hanya untuk c = c* tanpa menyertakan pembanding c*-1 dan c*+1.</p>
   </details>
   <details>
   <summary><h3>B. Aturan pembulatan dan presisi angka dalam tabel</h3></summary>
@@ -812,7 +812,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan alur kerja terstruktur untuk membangun kalkulator tabel M/M/c yang bebas error dan dapat dipakai ulang. [S3]</p>
   <h4>Poin bahasan</h4><p>Fungsi Python menggunakan math.factorial atau rekursi stabil sehingga mudah dieksekusi untuk c hingga ratusan. Di spreadsheet, kolom bantu u_n menghindari batas rekursi dan memudahkan audit visual. Pemeriksaan assert rho &lt; 1 wajib ditanamkan di awal fungsi agar baris tak stabil langsung ditandai. Output tabel dapat diekspor langsung menjadi lampiran laporan operasional.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pseudokode inti: <code>if rho &gt;= 1: return 'TAK STABIL'</code>; selain itu hitung <code>p0</code>, <code>ec = tail <em> p0</code>, <code>lq = ec </em> rho / (1 - rho)</code>, <code>wq = lq / lam</code>.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pseudokode inti: <code>if rho &gt;= 1: return 'TAK STABIL'</code>; selain itu hitung <code>p0</code>, <code>ec = tail * p0</code>, <code>lq = ec * rho / (1 - rho)</code>, <code>wq = lq / lam</code>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pembangunan kalkulator: (1) siapkan sel input lambda, mu, c_s, c_w, t_0; (2) buat baris kandidat c; (3) hitung P_0 dan Erlang-C memakai rekursi Erlang-B; (4) tambahkan baris penanda otomatis MINIMUM TC.</p>
   <h4>Contoh &amp; latihan</h4><p>Fungsi <code>mmc(lam, mu, c)</code> pada Python langsung menghasilkan seluruh tabel kasus bandara c = 4 sampai 8 dalam hitungan milidetik. Latihan: tambahkan kolom P(W_q &gt; 5 menit) pada templat spreadsheet Anda.</p>
   <h4>Batas Cakupan</h4><p>Buku 31 berfokus pada rumus analitik; otomasi simulasi peristiwa diskret dibahas di Buku 33.</p>
@@ -824,7 +824,7 @@
   <p><strong>Catatan:</strong> Merancang grafik pendamping tabel yang menyoroti titik siku W_q dan lembah biaya total TC(c). [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang grafik pendamping tabel yang menyoroti titik siku W_q dan lembah biaya total TC(c). [S2]</p>
-  <h4>Poin bahasan</h4><p>Grafik pertama memplot c pada sumbu datar terhadap c<em>c_s, c_w</em>L, dan TC(c) untuk memperlihatkan bentuk U. Grafik kedua memplot utilisasi rho atau c terhadap W_q (menit) untuk menonjolkan kelengkungan tajam. Beri label nilai langsung pada titik c* agar pembaca langsung menangkap rekomendasi. Hindari menggabungkan metrik berskala sangat berbeda pada satu sumbu vertikal tanpa sumbu sekunder yang jelas.</p>
+  <h4>Poin bahasan</h4><p>Grafik pertama memplot c pada sumbu datar terhadap c*c_s, c_w*L, dan TC(c) untuk memperlihatkan bentuk U. Grafik kedua memplot utilisasi rho atau c terhadap W_q (menit) untuk menonjolkan kelengkungan tajam. Beri label nilai langsung pada titik c* agar pembaca langsung menangkap rekomendasi. Hindari menggabungkan metrik berskala sangat berbeda pada satu sumbu vertikal tanpa sumbu sekunder yang jelas.</p>
   <h4>Definisi &amp; notasi</h4><p>Dua panel rekomendasi: Panel Biaya <code>(c, TC)</code> dan Panel Layanan <code>(c, W_q, SL)</code>.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah perancangan grafik: (1) gunakan rentang c yang sama persis dengan tabel; (2) tambahkan garis putus-putus vertikal pada c* dan garis horizontal pada target SLA; (3) pastikan judul menyertakan nilai lambda dan mu.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada kasus kasir swalayan (lambda = 32, mu = 10): grafik memperlihatkan TC turun sedikit dari 251,71 (c=4) ke 249,26 (c=5), lalu menanjak ke 276,91 (c=6), sementara W_q anjlok dari 4,47 menit ke 0,96 menit. Latihan: rancang label sumbu dan legenda untuk grafik bandara.</p>
@@ -855,7 +855,7 @@
   <p><strong>Catatan:</strong> Menunjukkan mengapa menggabungkan c pelayan menjadi satu pelayan cepat c*mu menghasilkan angka bias pada P_0, L_q, W_q, dan W. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa menggabungkan c pelayan menjadi satu pelayan cepat c*mu menghasilkan angka bias pada P_0, L_q, W_q, dan W. [S1] [S2]</p>
-  <h4>Poin bahasan</h4><p>Penyederhanaan keliru ini sering dilakukan karena ingin menghindari perhitungan P_0 dan Erlang-C. Sistem M/M/c memiliki laju layanan bergantung keadaan (n<em>mu untuk n &lt; c), sedangkan M/M/1 cepat selalu melayani pada c</em>mu. Akibatnya, nilai W pada M/M/c selalu lebih besar daripada M/M/1 cepat karena waktu pelayanan individu tetap 1/mu (bukan 1/(c*mu)). Sementara itu pada W_q, M/M/c justru lebih kecil karena C(c, a) &lt; rho.</p>
+  <h4>Poin bahasan</h4><p>Penyederhanaan keliru ini sering dilakukan karena ingin menghindari perhitungan P_0 dan Erlang-C. Sistem M/M/c memiliki laju layanan bergantung keadaan (n*mu untuk n &lt; c), sedangkan M/M/1 cepat selalu melayani pada c*mu. Akibatnya, nilai W pada M/M/c selalu lebih besar daripada M/M/1 cepat karena waktu pelayanan individu tetap 1/mu (bukan 1/(c*mu)). Sementara itu pada W_q, M/M/c justru lebih kecil karena C(c, a) &lt; rho.</p>
   <h4>Definisi &amp; notasi</h4><p>Beda nyata: $W_{M/M/c} = W_{q, M/M/c} + \frac{1}{\mu} \ne W_{q, M/M/1} + \frac{1}{c\mu}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur koreksi: (1) pastikan apakah sistem fisik benar-benar 1 mesin supercepat atau c pelayan paralel; (2) bila c &gt;= 2 pelayan paralel, wajib gunakan rumus Erlang-C.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lambda = 16, mu = 10, c = 2 (total kapasitas 20): M/M/1 cepat memberi W = 15,00 menit, sedangkan M/M/2 sebenarnya memberi W = 16,67 menit. Latihan: hitung selisih persen kesalahan jika W dihitung pakai M/M/1 cepat.</p>
@@ -897,10 +897,10 @@
   <h4>Poin bahasan</h4><p>Laju lambda sering dicatat per jam sementara waktu layanan E[S] dalam menit dan SLA dalam detik. Biaya pelayan c_s sering dihitung per shift atau per hari, sedangkan biaya tunggu c_w per jam. Satu satuan yang tidak seragam saja dapat membuat nilai optimal c* meleset jauh. Standarisasi seluruh variabel ke satuan dasar jam (atau menit) sejak baris pertama kertas kerja mencegah kesalahan ini.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio konversi baku: $1\text{ jam} = 60\text{ menit} = 3600\text{ detik}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Prosedur audit satuan: (1) buat kolom satuan eksplisit di sebelah setiap parameter input; (2) konversi semuanya ke jam sebelum masuk ke rumus; (3) konversi balik hanya hasil akhir W_q dan t_p ke menit atau detik.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika SLA adalah 20 detik, maka dalam satuan jam t_0 = 20/3600 = 0,00556 jam. Memasukkan t_0 = 20 ke eksponen -(c<em>mu - lambda)</em>t akan menghasilkan peluang mendekati nol palsu. Latihan: konversi lambda = 2/menit, E[S] = 150 detik, t_0 = 30 detik ke satuan jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika SLA adalah 20 detik, maka dalam satuan jam t_0 = 20/3600 = 0,00556 jam. Memasukkan t_0 = 20 ke eksponen -(c*mu - lambda)*t akan menghasilkan peluang mendekati nol palsu. Latihan: konversi lambda = 2/menit, E[S] = 150 detik, t_0 = 30 detik ke satuan jam.</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan satuan bersifat manual karena rumus matematika murni tidak mengecek label unit.</p>
   <h4>Keterkaitan</h4><p>Menyelaraskan seluruh perhitungan latihan Bab 15-16 dan studi kasus Bab 18-19.</p>
-  <h4>Kesalahan umum</h4><p>Menghitung c<em>c_s dalam rupiah/hari lalu menjumlahkannya dengan c_w</em>L dalam rupiah/jam.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung c*c_s dalam rupiah/hari lalu menjumlahkannya dengan c_w*L dalam rupiah/jam.</p>
   </details>
   <details>
   <summary><h3>E. Menganggap kondisi tunak berlaku pada lonjakan singkat</h3></summary>
@@ -940,7 +940,7 @@
   <h4>Tujuan</h4><p>Mengukur seberapa jauh c* dan W_q bergeser ketika permintaan aktual meleset plus-minus 10-20% dari prakiraan. [S2] [S3]</p>
   <h4>Poin bahasan</h4><p>Prakiraan kedatangan lambda selalu mengandung galat estimasi atau tren pertumbuhan musiman. Pada c yang terlalu dekat ke c_min, kenaikan lambda sebesar 10% dapat membuat sistem langsung tak stabil. Analisis sensitivitas menguji nilai c* pada tiga skenario: pesimistis (-15%), dasar, dan optimistis (+15%). Rekomendasi yang baik tetap stabil atau minimal tidak runtuh pada skenario beban atas.</p>
   <h4>Definisi &amp; notasi</h4><p>Rentang uji standar: $\lambda \in \{0,85\lambda_0,\; \lambda_0,\; 1,15\lambda_0\}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah uji: (1) hitung c<em>, W_q, dan TC pada lambda_0; (2) ulangi pada 0,85</em>lambda_0 dan 1,15<em>lambda_0; (3) periksa apakah c</em> tetap sama atau berubah 1 pelayan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah uji: (1) hitung c*, W_q, dan TC pada lambda_0; (2) ulangi pada 0,85*lambda_0 dan 1,15*lambda_0; (3) periksa apakah c* tetap sama atau berubah 1 pelayan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lambda_0 = 20/jam, mu = 6/jam, c = 5: pada +15% (lambda = 23/jam), rho naik dari 0,6667 ke 0,7667 (masih sangat stabil!), sedangkan c = 4 langsung menembus rho = 0,9583. Latihan: uji ketahanan c = 5 dan c = 6 pada bandara (lambda_0 = 45, mu = 12) untuk kenaikan +15%.</p>
   <h4>Batas Cakupan</h4><p>Analisis berfokus pada ketidakpastian parameter tetap, bukan simulasi stokastik lintas skenario acak (Buku 34).</p>
   <h4>Keterkaitan</h4><p>Memperkuat ketahanan rekomendasi dari Bab 11 dan Bab 12.</p>
@@ -964,10 +964,10 @@
   <p><strong>Catatan:</strong> Memetakan rentang nilai c_s/c_w yang mempertahankan keputusan optimal c* tetap sama (daerah optimalitas). [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan rentang nilai c_s/c_w yang mempertahankan keputusan optimal c* tetap sama (daerah optimalitas). [S2]</p>
-  <h4>Poin bahasan</h4><p>Karena estimasi biaya tunggu c_w sering kabur, mengetahui rentang kestabilan c* jauh lebih berguna daripada satu angka tunggal. Keputusan c<em> tidak berubah selama rasio r = c_s/c_w tetap berada di antara Delta_L_q(c</em>) dan Delta_L_q(c*-1). Semakin lebar rentang ini, semakin kokoh keputusan c* terhadap ketidakpastian estimasi biaya. Hasil analisis dapat langsung disajikan dalam bentuk tabel batas ambang keputusan.</p>
+  <h4>Poin bahasan</h4><p>Karena estimasi biaya tunggu c_w sering kabur, mengetahui rentang kestabilan c* jauh lebih berguna daripada satu angka tunggal. Keputusan c* tidak berubah selama rasio r = c_s/c_w tetap berada di antara Delta_L_q(c*) dan Delta_L_q(c*-1). Semakin lebar rentang ini, semakin kokoh keputusan c* terhadap ketidakpastian estimasi biaya. Hasil analisis dapat langsung disajikan dalam bentuk tabel batas ambang keputusan.</p>
   <h4>Definisi &amp; notasi</h4><p>Daerah optimalitas $c^*$: $\Delta L_q(c^*) \le \frac{c_s}{c_w} \le \Delta L_q(c^*-1)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah pemetaan: (1) hitung Delta_L_q untuk beberapa c berurutan; (2) tuliskan interval rasio r untuk masing-masing c; (3) tandai posisi r saat ini di dalam intervalnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada lambda = 20, mu = 6: c<em> = 5 optimal untuk 0,4680 &lt;= r &lt;= 2,6353. Dengan c_s = 40, c_w boleh berubah sangat lebar (dari Rp15,18 hingga Rp85,47/jam) tanpa menggeser keputusan c</em> = 5. Latihan: tentukan interval c_w untuk c* = 6.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lambda = 20, mu = 6: c* = 5 optimal untuk 0,4680 &lt;= r &lt;= 2,6353. Dengan c_s = 40, c_w boleh berubah sangat lebar (dari Rp15,18 hingga Rp85,47/jam) tanpa menggeser keputusan c* = 5. Latihan: tentukan interval c_w untuk c* = 6.</p>
   <h4>Batas Cakupan</h4><p>Berlaku sepanjang tidak ada perubahan kendala SLA atau batas fisik c_max.</p>
   <h4>Keterkaitan</h4><p>Memperluas konsep biaya implisit dari Bab 10E menjadi peta keputusan utuh.</p>
   <h4>Kesalahan umum</h4><p>Menghabiskan waktu lama berdebat tentang selisih c_w Rp2.000/jam padahal keputusan c* sama sekali tidak berubah.</p>
@@ -1011,7 +1011,7 @@
   <h4>Poin bahasan</h4><p>Input dasar: lambda = 6/jam, mu = 4/jam, c = 2 sehingga a = 1,5 dan rho = 0,75. Suku P_0: 1 + 1,5 = 2,5 dan suku ekor (1,5^2/2)/0,25 = 4,5 sehingga P_0 = 1/7 = 0,14286. Erlang-C: C(2, 1,5) = 4,5/7 = 0,64286. Kinerja: L_q = 1,9286; L = 3,4286; W_q = 19,29 menit; W = 34,29 menit.</p>
   <h4>Definisi &amp; notasi</h4><p>Kasus acuan $M/M/2$: $\lambda = 6$, $\mu = 4$, $a = 1,5$, $\rho = 0,75$, $P_0 = 1/7$, $C = 9/14$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah latihan mandiri: (1) hitung ulang semua nilai dalam bentuk pecahan eksak sebelum desimal; (2) verifikasi L - L_q = 1,5 dan W - W_q = 15 menit; (3) hitung peluang menunggu &gt; 20 menit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peluang menunggu &gt; 20 menit (1/3 jam) adalah (9/14)<em>exp(-(8-6)</em>(1/3)) = 0,64286*exp(-2/3) = 0,3300. Latihan: ulangi seluruh langkah untuk lambda = 8/jam, mu = 5/jam, c = 2 (a = 1,6, rho = 0,80).</p>
+  <h4>Contoh &amp; latihan</h4><p>Peluang menunggu &gt; 20 menit (1/3 jam) adalah (9/14)*exp(-(8-6)*(1/3)) = 0,64286*exp(-2/3) = 0,3300. Latihan: ulangi seluruh langkah untuk lambda = 8/jam, mu = 5/jam, c = 2 (a = 1,6, rho = 0,80).</p>
   <h4>Batas Cakupan</h4><p>Contoh menggunakan pecahan rasional agar memudahkan verifikasi tanpa tergantung perangkat lunak.</p>
   <h4>Keterkaitan</h4><p>Menjadi patokan uji cepat bagi rumus yang dibuat pada Bab 12C.</p>
   <h4>Kesalahan umum</h4><p>Membulatkan P_0 = 1/7 menjadi 0,14 terlalu awal sehingga semua hasil turunan meleset signifikan.</p>
@@ -1024,7 +1024,7 @@
   <h4>Poin bahasan</h4><p>Input: lambda = 12/jam, mu = 5/jam, c = 3 sehingga a = 2,4 dan rho = 0,80. Suku parsial: 1 + 2,4 + 2,88 = 6,28; suku ekor: (2,4^3/6)/0,20 = 2,304/0,20 = 11,52. Total penyebut = 17,80 sehingga P_0 = 0,05618 dan C(3, 2,4) = 0,64719. Kinerja: L_q = 2,5888; L = 4,9888; W_q = 12,94 menit; W = 24,94 menit.</p>
   <h4>Definisi &amp; notasi</h4><p>Kasus acuan $M/M/3$: $P_0 = 0,05618$, $C = 0,64719$, $L_q = 2,5888$, $W_q = 12,94\text{ menit}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah latihan: (1) hitung P_0 lewat penjumlahan langsung; (2) verifikasi C(3, 2,4) lewat rekursi Erlang-B; (3) cek silang keempat metrik Little; (4) hitung persentil waktu tunggu ke-90.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan c<em>mu - lambda = 15 - 12 = 3/jam, persentil ke-90 adalah (1/3)</em>ln(0,64719/0,10) = 0,6225 jam = 37,35 menit. Latihan: ulangi seluruh langkah untuk lambda = 10/jam, mu = 4/jam, c = 3 (a = 2,5, rho = 0,8333).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan c*mu - lambda = 15 - 12 = 3/jam, persentil ke-90 adalah (1/3)*ln(0,64719/0,10) = 0,6225 jam = 37,35 menit. Latihan: ulangi seluruh langkah untuk lambda = 10/jam, mu = 4/jam, c = 3 (a = 2,5, rho = 0,8333).</p>
   <h4>Batas Cakupan</h4><p>Pastikan tanda desimal koma digunakan konsisten dalam pelaporan akhir Bahasa Indonesia.</p>
   <h4>Keterkaitan</h4><p>Memperkuat akurasi aljabar sebelum melangkah ke studi kasus c = 4 sampai 8.</p>
   <h4>Kesalahan umum</h4><p>Lupa membagi 2,4^3 dengan 3! = 6 ketika menghitung suku ekor.</p>
@@ -1050,7 +1050,7 @@
   <h4>Poin bahasan</h4><p>Diketahui lambda = 12/jam, mu = 5/jam sehingga c_min = 3 (c = 2 tidak stabil karena 2*5 = 10 &lt; 12). Untuk c = 3: L_q = 2,5888 dan L = 4,9888. Untuk evaluasi c = 4 (a = 2,4, rho = 0,60), hitung kembali P_0 dan C(4, 2,4) untuk memperoleh L_q(4). Gunakan aturan marjinal Delta_L_q(3) vs. c_s/c_w untuk menentukan kapan c = 4 lebih murah daripada c = 3.</p>
   <h4>Definisi &amp; notasi</h4><p>Batas keputusan: pilih $c = 4$ apabila $c_w[L_q(3) - L_q(4)] \gt c_s$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah kerja: (1) buktikan c = 2 tak stabil; (2) hitung P_0, C, dan L_q untuk c = 3 dan c = 4; (3) hitung Delta_L_q(3); (4) bandingkan dengan rasio biaya c_s/c_w.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kasus lambda = 12/jam, mu = 5/jam, dengan c_s = Rp50.000/jam dan c_w = Rp30.000/jam (r = 1,667), mahasiswa diminta memeriksa apakah penurunan L_q dari c = 3 ke c = 4 cukup besar untuk membayar satu pelayan tambahan. Latihan: ulangi bila c_w = Rp60.000/jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kasus lambda = 12/jam, mu = 5/jam, dengan c_s = Rp50.000/jam dan c_w = Rp30.000/jam (r = 1,667), pada c = 4 (a = 2,4; rho = 0,6000) diperoleh P_0 = 0,08306; C(4, 2,4) = 0,28704; dan L_q(4) = 0,4306, sehingga Delta_L_q(3) = 2,5888 - 0,4306 = 2,1582. Karena 2,1582 lebih besar dari r = 1,667, keputusan paling murah adalah c* = 4 pelayan (penghematan biaya tunggu Rp64.746/jam melampaui tambahan biaya pelayan Rp50.000/jam). Latihan: tentukan keputusan optimal bila c_w turun menjadi Rp20.000/jam (r = 2,500).</p>
   <h4>Batas Cakupan</h4><p>Selalu periksa kestabilan sebelum memasukkan c ke tabel biaya.</p>
   <h4>Keterkaitan</h4><p>Penerapan langsung analisis marjinal Bab 11A.</p>
   <h4>Kesalahan umum</h4><p>Tetap menghitung biaya c = 2 dan memilihnya karena biaya pelayannya lebih murah padahal antrean tak terbatas.</p>
@@ -1060,7 +1060,7 @@
   <p><strong>Catatan:</strong> Menghitung peluang antrean melebihi jumlah kursi K serta peluang waktu tunggu melebihi batas t. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung peluang antrean melebihi jumlah kursi K serta peluang waktu tunggu melebihi batas t. [S1] [S2]</p>
-  <h4>Poin bahasan</h4><p>Untuk M/M/3 (lambda = 12/jam, mu = 5/jam, rho = 0,80, P_0 = 0,05618), peluang tepat n &gt;= 3+K pelanggan adalah C(3, a) * rho^K. Peluang pelanggan menunggu lebih lama dari t menit mengikuti ekor eksponensial C <em> exp(-(c</em>mu - lambda)*t). Kedua metrik membantu pengelola memutuskan jumlah kursi ruang tunggu dan target waktu layanan secara bersamaan. Perhatikan bahwa ini masih pendekatan kapasitas tak terbatas; analisis ruang terbatas eksak dibahas di Buku 32.</p>
+  <h4>Poin bahasan</h4><p>Untuk M/M/3 (lambda = 12/jam, mu = 5/jam, rho = 0,80, P_0 = 0,05618), peluang tepat n &gt;= 3+K pelanggan adalah C(3, a) * rho^K. Peluang pelanggan menunggu lebih lama dari t menit mengikuti ekor eksponensial C * exp(-(c*mu - lambda)*t). Kedua metrik membantu pengelola memutuskan jumlah kursi ruang tunggu dan target waktu layanan secara bersamaan. Perhatikan bahwa ini masih pendekatan kapasitas tak terbatas; analisis ruang terbatas eksak dibahas di Buku 32.</p>
   <h4>Definisi &amp; notasi</h4><p>Pendekatan ekor ruang tunggu: $P(N_q \gt K) = C(c, a)\, \rho^{K+1}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah latihan: (1) hitung P(N_q &gt; K) untuk K = 3, 5, 8 kursi; (2) hitung P(W_q &gt; 15 menit) dan P(W_q &gt; 30 menit); (3) rumuskan saran praktis untuk pengelola.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada M/M/3 (rho = 0,80, C = 0,64719): peluang lebih dari 5 orang antre adalah 0,64719 * 0,80^6 = 0,1697 (16,97%). Latihan: tentukan K terkecil agar P(N_q &gt; K) &lt;= 5%.</p>
@@ -1203,7 +1203,7 @@
   <h4>Poin bahasan</h4><p>Tidak semua staf yang dijadwalkan hadir dan siap melayani 100% waktu; ada izin sakit, pelatihan, dan jeda administratif. Rasio kehilangan jam produktif ini disebut shrinkage (s), umumnya berkisar 15-30% di pusat panggilan. Jumlah staf terjadwal harus dinaikkan sebesar faktor 1/(1 - s) agar kapasitas efektif tetap sama dengan c*. Mengabaikan shrinkage menyebabkan layanan nyata hampir selalu gagal memenuhi SLA teoretis.</p>
   <h4>Definisi &amp; notasi</h4><p>Konversi staf terjadwal: $c_{\text{jadwal}} = \left\lceil \frac{c^*}{1 - s} \right\rceil$ dengan $0 \le s \lt 1$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah koreksi: (1) ukur persentase historis ketidakhadiran, pelatihan, dan jeda teknis; (2) hitung faktor s; (3) bagi c* dengan (1 - s) lalu bulatkan ke atas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika hasil Erlang-C menuntut c<em> = 8 agen aktif dan shrinkage s = 20% (0,20), maka perlu dijadwalkan ceil(8 / 0,80) = 10 agen. Latihan: hitung c_jadwal bila c</em> = 5 dan s = 25%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika hasil Erlang-C menuntut c* = 8 agen aktif dan shrinkage s = 20% (0,20), maka perlu dijadwalkan ceil(8 / 0,80) = 10 agen. Latihan: hitung c_jadwal bila c* = 5 dan s = 25%.</p>
   <h4>Batas Cakupan</h4><p>Faktor shrinkage diasumsikan rata-rata konstan; untuk lonjakan sakit musiman gunakan cadangan tambahan.</p>
   <h4>Keterkaitan</h4><p>Menjadi jembatan krusial antara perhitungan M/M/c murni dan praktik nyata pusat panggilan Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Langsung menjadwalkan persis c* orang sesuai output Erlang-C tanpa faktor shrinkage.</p>
@@ -1249,7 +1249,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi: (1) periksa selisih biaya antara c = 5 dan c = 6 (Rp19.810/jam); (2) periksa lonjakan kinerja SLA dari 86,77% ke 97,60%; (3) dokumentasikan alasan memilih c = 6 bila SLA bersifat wajib.</p>
   <h4>Contoh &amp; latihan</h4><p>Menurunkan jumlah loket dari 5 ke 4 menghancurkan kualitas layanan (W_q melonjak 9 kali dari 1,85 ke 17,30 menit) sekaligus menaikkan biaya total 73,7%. Latihan: hitung nilai TC_Lq untuk seluruh baris c = 4 sampai 8.</p>
   <h4>Batas Cakupan</h4><p>Biaya c_s dan c_w menggunakan basis ribuan rupiah per jam.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan konflik klasik antara c<em>_biaya dan c</em>_SLA seperti dijelaskan di Bab 11D.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan konflik klasik antara c*_biaya dan c*_SLA seperti dijelaskan di Bab 11D.</p>
   <h4>Kesalahan umum</h4><p>Memilih c = 5 tanpa menyadari bahwa 13,23% penumpang akan menunggu lebih dari 5 menit.</p>
   </details>
   <details>
@@ -1314,7 +1314,7 @@
   <p><strong>Catatan:</strong> Membandingkan utilisasi, peluang menunggu, dan pencapaian SLA 80/20 lintas kandidat jumlah agen. [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan utilisasi, peluang menunggu, dan pencapaian SLA 80/20 lintas kandidat jumlah agen. [S1] [S2]</p>
-  <h4>Poin bahasan</h4><p>Pada c = 5: rho = 0,8333; C = 0,6202; L_q = 3,1007; W_q = 3,72 menit; c*mu - lambda = 10/jam. Pada c = 6: rho = 0,6944; C = 0,3271; L_q = 0,7434; W_q = 0,89 menit; c*mu - lambda = 22/jam. Untuk t_0 = 20 detik (1/180 jam): exp(-10/180) = 0,9460 dan exp(-22/180) = 0,8849. SL(5) = 1 - 0,6202<em>0,9460 = 41,3% (gagal); SL(6) = 1 - 0,3271</em>0,8849 = 71,1% (masih di bawah 80%!).</p>
+  <h4>Poin bahasan</h4><p>Pada c = 5: rho = 0,8333; C = 0,6202; L_q = 3,1007; W_q = 3,72 menit; c*mu - lambda = 10/jam. Pada c = 6: rho = 0,6944; C = 0,3271; L_q = 0,7434; W_q = 0,89 menit; c*mu - lambda = 22/jam. Untuk t_0 = 20 detik (1/180 jam): exp(-10/180) = 0,9460 dan exp(-22/180) = 0,8849. SL(5) = 1 - 0,6202*0,9460 = 41,3% (gagal); SL(6) = 1 - 0,3271*0,8849 = 71,1% (masih di bawah 80%!).</p>
   <h4>Definisi &amp; notasi</h4><p>Uji SLA 80/20: $c = 5 \to 41,3\%$, $c = 6 \to 71,1\%$, sehingga perlu dinaikkan ke $c = 7$ atau lebih.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi: (1) hitung C(7, 4,1667) dan exp(-34/180); (2) pastikan SL(7) &gt;= 80%; (3) laporkan persentase occupancy (rho) agar agen tidak kelelahan.</p>
   <h4>Contoh &amp; latihan</h4><p>Menetapkan c = 6 terlihat bagus di rata-rata W_q (0,89 menit), tetapi gagal mencapai standar 80% dijawab dalam 20 detik (hanya 71,1%). Latihan: hitung nilai eksak SL(7) untuk kasus ini.</p>
@@ -1329,7 +1329,7 @@
   <h4>Tujuan</h4><p>Menunjukkan skala ekonomi luar biasa ketika dua antrean identik (masing-masing lambda = 50/jam) digabung menjadi lambda = 100/jam. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Jika dua tim bekerja terpisah, masing-masing butuh c agen sendiri sehingga total 2*c. Ketika panggilan dirutekan ke satu pool nasional (lambda = 100/jam, mu = 12/jam, a = 8,3333 Erlang), jumlah agen total yang dibutuhkan lebih kecil dari 2*c. Penghematan agen ini muncul murni dari fenomena pooling tanpa menurunkan target SLA 80/20. Tingkat keterisian (occupancy) agen pun meningkat sehingga lebih efisien.</p>
   <h4>Definisi &amp; notasi</h4><p>Skala ekonomi pusat panggilan: $c_{\text{gabung}}(2a) \lt 2\, c_{\text{pisah}}(a)$ pada target SLA identik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah demonstrasi: (1) tentukan c<em> untuk a = 4,1667 pada SLA 80/20; (2) kalikan 2 untuk total terpisah; (3) cari c</em> untuk a = 8,3333 pada SLA 80/20; (4) hitung penghematan agen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah demonstrasi: (1) tentukan c* untuk a = 4,1667 pada SLA 80/20; (2) kalikan 2 untuk total terpisah; (3) cari c* untuk a = 8,3333 pada SLA 80/20; (4) hitung penghematan agen.</p>
   <h4>Contoh &amp; latihan</h4><p>Dua kantor terpisah yang masing-masing menuntut 7 agen (total 14 agen) dapat dilayani dengan SLA setara hanya oleh 12 atau 13 agen dalam satu pool bersama. Latihan: hitung penghematan biaya tahunan (2.000 jam/tahun, Rp45.000/jam) per 1 agen yang dihemat.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan kedua tim menguasai bahasa dan produk yang sama.</p>
   <h4>Keterkaitan</h4><p>Penerapan skala ekonomi antrean Bab 8C.</p>
@@ -1343,7 +1343,7 @@
   <h4>Poin bahasan</h4><p>Agen aktif hasil Erlang-C (sebut c*) adalah jumlah agen yang wajib berada dalam status ready/talking. Dengan shrinkage pusat panggilan tipikal s = 25-30% (istirahat, briefing, izin, kendala PC), jumlah terjadwal lebih besar. Menghindari faktor shrinkage adalah penyebab nomor satu kegagalan SLA saat hari pertama operasional. Dokumentasikan rincian shrinkage agar transparan bagi divisi HR dan keuangan.</p>
   <h4>Definisi &amp; notasi</h4><p>Jumlah terjadwal: $c_{\text{jadwal}} = \lceil c^* / (1 - s) \rceil$. Misal $c^* = 7, s = 0,25 \implies \lceil 9,33 \rceil = 10$ agen.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan: (1) pisahkan komponen shrinkage internal (istirahat, rapat) dan eksternal (sakit, cuti); (2) hitung s total; (3) konversi c* menjadi c_jadwal per blok jam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila manajemen hanya merekrut 7 agen untuk kebutuhan aktif c<em> = 7, maka saat 2 orang istirahat dan izin, tinggal 5 agen aktif sehingga SLA runtuh ke 41,3%. Latihan: hitung c_jadwal untuk c</em> = 12 dan s = 28%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila manajemen hanya merekrut 7 agen untuk kebutuhan aktif c* = 7, maka saat 2 orang istirahat dan izin, tinggal 5 agen aktif sehingga SLA runtuh ke 41,3%. Latihan: hitung c_jadwal untuk c* = 12 dan s = 28%.</p>
   <h4>Batas Cakupan</h4><p>Shrinkage dapat bervariasi antar-musim sehingga perlu diukur ulang tiap kuartal.</p>
   <h4>Keterkaitan</h4><p>Menerapkan rumus shrinkage dari Bab 17D.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan anggaran biaya jadwal terhadap c* murni tanpa shrinkage.</p>
@@ -1384,7 +1384,7 @@
   <p><strong>Catatan:</strong> Menyusun satu lembar contekan (cheat sheet) akurat seluruh rumus dari beban a hingga fungsi biaya TC(c). [S1] [S2]</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun satu lembar contekan (cheat sheet) akurat seluruh rumus dari beban a hingga fungsi biaya TC(c). [S1] [S2]</p>
-  <h4>Poin bahasan</h4><p>Parameter dasar: a = lambda/mu, rho = a/c &lt; 1, c_min = floor(a) + 1. Peluang: P_0 (rekursif atau penjumlahan), Erlang-C C(c, a) = (a^c / (c!<em>(1-rho))) </em> P_0. Rata-rata: L_q = C*rho/(1-rho), L = L_q + a, W_q = L_q/lambda, W = W_q + 1/mu. Distribusi &amp; biaya: P(W_q &gt; t) = C<em>exp(-(c</em>mu - lambda)<em>t), TC_L = c</em>c_s + c_w<em>L, TC_Lq = c</em>c_s + c_w*L_q.</p>
+  <h4>Poin bahasan</h4><p>Parameter dasar: a = lambda/mu, rho = a/c &lt; 1, c_min = floor(a) + 1. Peluang: P_0 (rekursif atau penjumlahan), Erlang-C C(c, a) = (a^c / (c!*(1-rho))) * P_0. Rata-rata: L_q = C*rho/(1-rho), L = L_q + a, W_q = L_q/lambda, W = W_q + 1/mu. Distribusi &amp; biaya: P(W_q &gt; t) = C*exp(-(c*mu - lambda)*t), TC_L = c*c_s + c_w*L, TC_Lq = c*c_s + c_w*L_q.</p>
   <h4>Definisi &amp; notasi</h4><p>Identitas verifikasi cepat: $L - L_q = a$, $W - W_q = 1/\mu$, dan $0 \lt C(c, a) \lt 1$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah penggunaan: (1) pastikan semua satuan seragam sebelum substitusi; (2) verifikasi rho &lt; 1; (3) cek silang keempat metrik Little; (4) simpan presisi penuh hingga tampilan akhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Lembar ringkasan ini dapat dipakai sebagai panduan referensi cepat bagi analis saat memeriksa laporan kapasitas baru. Latihan: tuliskan rumus rekursi Erlang-B ke Erlang-C dari ingatan lalu verifikasi dengan Bab 5C.</p>
