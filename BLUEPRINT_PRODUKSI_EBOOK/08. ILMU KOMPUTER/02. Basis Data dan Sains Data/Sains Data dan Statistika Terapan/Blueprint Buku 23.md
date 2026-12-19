@@ -497,7 +497,7 @@
   <p>Tidak membahas metrik evaluasi kurva ROC-AUC lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi aplikasi nyata langsung dari Bab 2–3 sebelum masuk ke variabel acak.</p>
+  <p>Memformalkan intuisi frekuensi alami dari Subbab 2E ke dalam metrik PPV/NPV serta keputusan biaya asimetris sebelum masuk ke variabel acak.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menilai kualitas model deteksi fraud langka hanya dari akurasi keseluruhan 99%.</p>
@@ -597,7 +597,7 @@
   <p>Contoh: Dari contoh jumlah barang (p(1)=0,50, p(2)=0,30, p(3)=0,15, p(4)=0,05), nilai F(2) = 0,80 sehingga peluang membeli minimal 3 barang adalah P(X &gt;= 3) = 1 - F(2) = 0,20. Latihan: Hitung F(1), F(2), F(3), dan F(4), lalu tentukan P(1 &lt; X &lt;= 3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fungsi生存/survival kontinu dibahas di Bab 9.</p>
+  <p>Fungsi kesintasan (survival) kontinu dibahas di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
   <p>Sangat berguna di scipy.stats lewat metode .cdf() dan .sf() (survival function).</p>
@@ -1648,7 +1648,7 @@
   <p><strong>Brief:</strong> Fokus utama Subbab 10E pada Bab 10 (Distribusi Uniform, Transformasi Kontinu, dan Momen) adalah Memahami skala, lokasi, dan transformasi linear X ke aX + b.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan 10E, pembaca mampu memprediksi secara instan perubahan mean, variansi, dan bentuk kurva ketika variabel diubah satuannya.</p>
+  <p>Setelah menyelesaikan 10E, pembaca mampu menerapkan aturan penskalaan dari Subbab 6D pada konversi satuan/mata uang, peregangan PDF kontinu, serta invariansi skewness untuk a &gt; 0.</p>
 
   <h4>Poin bahasan</h4>
   <p>Konversi mata uang atau satuan waktu: E[aX+b] = aE[X]+b, Var(aX+b) = a^2 Var(X), skewness tidak berubah untuk a &gt; 0.</p>
@@ -1731,7 +1731,7 @@
   <p>Bandingkan nilai tabel gabungan aktual dengan perkalian marginal p_X(x) * p_Y(y) di Python menggunakan np.allclose().</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada tabel Bab 10A, P(Mobile) x P(Ya) = 0,60 x 0,36 = 0,216, berbeda dari aktual P(Mobile, Ya) = 0,20. Jadi perangkat dan status beli tidak independen. Latihan: Mengapa P(X, Y) yang cocok pada satu sel belum cukup membuktikan independensi?</p>
+  <p>Contoh: Pada tabel Subbab 11A, P(Mobile) x P(Ya) = 0,60 x 0,36 = 0,216, berbeda dari aktual P(Mobile, Ya) = 0,20. Jadi perangkat dan status beli tidak independen. Latihan: Mengapa P(X, Y) yang cocok pada satu sel belum cukup membuktikan independensi?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas uji independensi sampel chi-square (dibahas di Buku 19).</p>
@@ -2577,7 +2577,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengalikan ratusan peluang kecil secara mentah sehingga mengalami floating-point underflow ke angka 0.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://scikit-learn.org/stable/modules/naive_bayes.html">Dokumentasi Resmi scikit-learn: Naive Bayes</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
@@ -2673,7 +2673,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua skor output [0, 1] dari algoritma klasifikasi otomatis merupakan probabilitas terkalibrasi.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
+  <p><strong>Sumber:</strong> <a href="https://scikit-learn.org/stable/modules/calibration.html">Dokumentasi Resmi scikit-learn: Probability Calibration</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
@@ -3016,7 +3016,7 @@
   <p><strong>Brief:</strong> Fokus utama Subbab 18E pada Bab 18 (Sintesis Probabilitas, Referensi Cepat, dan Peta Lanjut) adalah Peta belajar lanjutan di rumpun sains data.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan 18E, pembaca mampu memandu pembaca memilih buku berikutnya sesuai minat: visualisasi BI, pemodelan statistik, atau kecerdasan buatan.</p>
+  <p>Setelah menyelesaikan 18E, pembaca mampu memilih buku berikutnya sesuai minat: visualisasi BI, pemodelan statistik, atau kecerdasan buatan.</p>
 
   <h4>Poin bahasan</h4>
   <p>Kaitan ke Buku 18–21 (statistika, regresi, A/B testing), Buku 22 (Pandas &amp; NumPy), serta rumpun Visualisasi Data &amp; BI (Buku 24+).</p>
