@@ -1,5840 +1,3045 @@
 <h1>Probabilitas: Bayes dan Distribusi</h1>
 
+<p><strong>Identitas Blueprint:</strong> Bidang <code>08. ILMU KOMPUTER</code> &rsaquo; Cabang <code>02. Basis Data dan Sains Data</code> &rsaquo; Rumpun <code>Sains Data dan Statistika Terapan</code> &rsaquo; <code>Blueprint Buku 23.md</code>.</p>
+<p><strong>Batas Cakupan:</strong> Probabilitas (teorema Bayes, distribusi: Normal, Binomial, Poisson, Eksponensial, Lognormal, Beta, Gamma; peluang bersyarat; nilai harapan); simulasi Monte Carlo; aplikasi (risiko, asuransi, AI). TIDAK membahas statistik detail (dibahas di Buku 18)</p>
+<p><strong>Target Pembaca &amp; Prasyarat:</strong> Mahasiswa ilmu komputer dan sains data, analis data, praktisi produk dan risiko, serta pembelajar mandiri yang memahami aljabar dasar dan Python elementer. Contoh API mengacu pada NumPy 1.26+/2.x dan SciPy scipy.stats stabil.</p>
+
 <h2>Daftar Bab Buku 23</h2>
 
-<p><strong>Batas Cakupan:</strong> Probabilitas (Bayes theorem, distribusi: normal, binomial, Poisson, eksponensial; conditional probability; expected value); aplikasi (risk, asuransi, AI). TIDAK membahas statistik detail (dibahas di Buku 18)</p>
-
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi</h2></summary>
+<summary><h2>Bab 1: Ruang Sampel, Aksioma Peluang, dan Penghitungan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab pembuka membangun intuisi peluang dari ruang sampel hingga aksioma Kolmogorov, beserta kaidah pencacahan yang menjaga akurasi rasio kejadian.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>A. Ruang sampel, kejadian, dan interpretasi peluang</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 1A pada Bab 1 (Ruang Sampel, Aksioma Peluang, dan Penghitungan) adalah Ruang sampel, kejadian, dan interpretasi peluang.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 1A, pembaca mampu membedakan interpretasi klasik, frekuensi relatif, dan subjektif (Bayesian) dalam memaknai angka peluang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Ruang sampel Omega, kejadian sebagai himpunan bagian A subset Omega, peluang frekuensi jangka panjang, dan peluang sebagai derajat keyakinan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(A) berada pada selang tertutup [0, 1]; P(Omega) = 1; peluang komplemen P(A^c) = 1 - P(A).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tentukan terlebih dahulu apa satu percobaan tunggalnya, tulis daftar hasil yang saling lepas dalam Omega, baru petakan kejadian A yang diminta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada pelemparan dua dadu adil, |Omega| = 36. Kejadian jumlah mata dadu sama dengan 7 berisi 6 pasangan ((1,6) hingga (6,1)), sehingga P(jumlah=7) = 6/36 = 1/6 ≈ 0,1667. Latihan: Tentukan peluang jumlah mata dadu minimal 10 pada pelemparan dua dadu adil.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas teori ukuran Lebesgue dan aljabar sigma lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Menjadi fondasi bagi peluang bersyarat (Bab 2) dan pembaruan Bayes (Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji chi-kuadrat menguji hubungan variabel kategorikal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap semua hasil pada ruang sampel selalu sama peluangnya padahal kasus dunia nyata sering berbobot tak seragam.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>B. Aksioma Kolmogorov dan aturan penjumlahan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 1B pada Bab 1 (Ruang Sampel, Aksioma Peluang, dan Penghitungan) adalah Aksioma Kolmogorov dan aturan penjumlahan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 1B, pembaca mampu menurunkan sifat dasar gabungan dan irisan kejadian langsung dari tiga aksioma peluang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Non-negativitas, normalisasi, aditivitas terhitung untuk kejadian saling lepas, serta prinsip inklusi-eksklusi untuk kejadian bertumpuk.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P(A union B) = P(A) + P(B) - P(A intersect B). Jika A dan B saling lepas, P(A intersect B) = 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sebelum menjumlahkan dua peluang, periksa apakah keduanya mungkin terjadi bersamaan; kurangkan irisan jika ada tumpang tindih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada sebuah portofolio nasabah, P(punya kartu kredit) = 0,40, P(punya KPR) = 0,25, dan P(punya keduanya) = 0,10. Maka P(punya minimal salah satu) = 0,40 + 0,25 - 0,10 = 0,55. Latihan: Mengapa klaim peluang gabungan 0,40 + 0,70 = 1,10 mustahil tanpa mengurangkan irisan?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pembuktian kontinuitas ukuran peluang secara teoretis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+  <p>Digunakan langsung dalam hukum peluang total pada Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjumlahkan peluang dua kejadian yang tidak saling lepas lalu mendapatkan angka lebih dari 1.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Kaidah perkalian, permutasi, dan kombinasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 1C pada Bab 1 (Ruang Sampel, Aksioma Peluang, dan Penghitungan) adalah Kaidah perkalian, permutasi, dan kombinasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi.</p>
+  <p>Setelah menyelesaikan 1C, pembaca mampu menghitung ukuran ruang sampel diskrit secara benar baik ketika urutan diperhatikan maupun diabaikan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Prinsip perkalian, faktorial n!, permutasi P(n, k), dan kombinasi C(n, k) untuk pemilihan tanpa pengembalian.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>C(n, k) = n! / (k!(n-k)!); P(n, k) = n! / (n-k)!.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tanyakan dua hal berurutan: apakah elemen boleh berulang, dan apakah urutan pemilihan mengubah hasil (permutasi vs kombinasi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Memilih 3 petugas jaga dari 10 analis tanpa membedakan posisi memakai C(10, 3) = 120 cara; jika ada jabatan ketua, wakil, dan pencatat, gunakan P(10, 3) = 720 cara. Latihan: Berapa banyak pasangan server berbeda yang dapat dipilih dari 8 server?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas fungsi gamma atau permutasi Stirling lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi alat bantu penghitungan probabilitas Binomial dan Hipergeometrik pada Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan rumus permutasi ketika urutan tidak relevan sehingga membesar-besarkan penyebut ruang sampel sebesar k! kali.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Penghitungan ganda (overcounting) dan prinsip komplemen</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 1D pada Bab 1 (Ruang Sampel, Aksioma Peluang, dan Penghitungan) adalah Penghitungan ganda (overcounting) dan prinsip komplemen.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 1D, pembaca mampu menyederhanakan perhitungan peluang 'setidaknya satu' menggunakan komplemen 'tidak satu pun'.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Strategi P(minimal 1 sukses) = 1 - P(0 sukses), serta pengoreksian overcounting dengan membagi faktor simetri.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk n percobaan independen dengan peluang gagal q tiap percobaan, P(minimal 1 sukses) = 1 - q^n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Setiap kali soal memuat frasa 'paling sedikit satu' atau 'minimal satu kejadian terjadi', hitung peluang kebalikannya lebih dulu lalu kurangkan dari 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika peluang satu node server gagal dalam setahun adalah 0,05 secara independen, peluang minimal 1 dari 4 node gagal adalah 1 - (0,95)^4 = 1 - 0,8145 = 0,1855 (18,55%). Latihan: Berapa jumlah percobaan minimal agar peluang minimal 1 sukses melebihi 50% bila p = 0,10?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas ekspansi Bonferroni tingkat tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: probabilitas: Bayes dan Distribusi untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami conditional probability". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sangat sering muncul pada analisis reliabilitas sistem dan risiko asuransi (Bab 15).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoba menjumlahkan 0,05 x 4 = 0,20 yang mengabaikan irisan kegagalan ganda antar node.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Simulasi Monte Carlo sederhana dengan Python</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 1E pada Bab 1 (Ruang Sampel, Aksioma Peluang, dan Penghitungan) adalah Simulasi Monte Carlo sederhana dengan Python.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 1E, pembaca mampu memverifikasi perhitungan peluang analitik lewat ribuan percobaan acak menggunakan NumPy.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Hukum bilangan besar secara intuitif, np.random.default_rng(), proporsi kejadian sukses, dan galat Monte Carlo ~ 1/sqrt(N).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Estimasi peluang simulasi p_hat = (jumlah percobaan memenuhi syarat) / N_simulasi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan seed tetap, bangkitkan N &gt;= 50.000 sampel bervektor, hitung mean boolean mask, dan bandingkan hasilnya dengan rumus analitik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Mensimulasikan masalah ulang tahun untuk 23 orang sebanyak 100.000 kali menghasilkan proporsi kecocokan sekitar 0,507, sesuai nilai eksak 50,73%. Latihan: Jelaskan berapa kali lebih banyak simulasi yang dibutuhkan agar galat Monte Carlo menyusut menjadi separuhnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Metode MCMC lanjutan (Metropolis-Hastings) berada di luar cakupan buku ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Digunakan di seluruh bab sebagai pemeriksa kewarasan rumus (sanity check).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan hanya 100 simulasi lalu menyimpulkan rumus analitik keliru karena selisih 5% akibat derau sampel.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Perbandingan pendekatan dalam memahami conditional probability</h2></summary>
+<summary><h2>Bab 2: Peluang Bersyarat dan Independensi Kejadian</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme conditional probability langkah demi langkah; Batas keabsahan dan kegagalan model conditional probability; Salah tafsir yang lazim mengenai conditional probability; Pertanyaan terbuka terkait conditional probability. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami conditional probability sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas bagaimana informasi baru menyusutkan ruang sampel, membedakan independensi dari saling lepas, dan membongkar jebakan logika invers.</p>
 
   <details>
-  <summary><h3>A. Mekanisme conditional probability langkah demi langkah</h3></summary>
+  <summary><h3>A. Definisi peluang bersyarat dan penyusutan ruang sampel</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 2A pada Bab 2 (Peluang Bersyarat dan Independensi Kejadian) adalah Definisi peluang bersyarat dan penyusutan ruang sampel.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian perbandingan pendekatan dalam memahami conditional probability. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil conditional probability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 2A, pembaca mampu menghitung peluang terjadinya A setelah diketahui informasi bahwa kejadian B telah terjadi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme conditional probability langkah demi langkah dalam perbandingan pendekatan dalam memahami conditional probability</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Notasi P(A | B), peran B sebagai ruang sampel baru, dan syarat P(B) &gt; 0.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami conditional probability umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(A | B) = P(A intersect B) / P(B).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tulis dua angka eksplisit terlebih dahulu: peluang irisan A dan B serta peluang syarat B, lalu lakukan pembagian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dari 1.000 transaksi, 200 adalah transaksi baru (B) dan 24 di antaranya terindikasi penipuan (A intersect B). Maka P(penipuan | transaksi baru) = 24 / 200 = 0,12 (12%). Latihan: Jika ada total 40 penipuan dari 1.000 transaksi, hitung P(transaksi baru | penipuan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami conditional probability dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kondisionalitas terhadap kejadian berpeluang nol secara formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, conditional probability meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami conditional probability. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami conditional probability dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi langkah pembuka langsung menuju Teorema Bayes di Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada conditional probability, kekeliruan khas pembaca adalah tertukar antara conditional probability dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menukar P(A | B) dengan P(B | A) meskipun penyebutnya sangat berbeda ukuran.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model conditional probability</h3></summary>
+  <summary><h3>B. Aturan perkalian dan rantai peluang bersyarat</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian perbandingan pendekatan dalam memahami conditional probability. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil conditional probability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami conditional probability</li>
-    <li>Pokok kegagalan model conditional probability pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami conditional probability. Ruang subbab sebelumnya ("Mekanisme conditional probability langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme conditional probability langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai conditional probability</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 2B pada Bab 2 (Peluang Bersyarat dan Independensi Kejadian) adalah Aturan perkalian dan rantai peluang bersyarat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian perbandingan pendekatan dalam memahami conditional probability. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok conditional probability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 2B, pembaca mampu menghitung peluang serangkaian kejadian berurutan yang saling memengaruhi satu sama lain.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai conditional probability dalam perbandingan pendekatan dalam memahami conditional probability</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Aturan perkalian P(A intersect B) = P(A | B) P(B) dan generalisasi aturan rantai (chain rule) untuk n kejadian.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami conditional probability. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(A_1, A_2, A_3) = P(A_1) P(A_2 | A_1) P(A_3 | A_1, A_2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gambarkan diagram pohon keputusan ketika percobaan terdiri dari 2–3 tahap berurutan dan kalikan peluang sepanjang tiap cabang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Sebuah kotak berisi 6 bola baik dan 4 cacat. Peluang mengambil 2 bola baik berturut-turut tanpa pengembalian adalah (6/10) x (5/9) = 30/90 = 1/3 ≈ 0,3333. Latihan: Hitung peluang keduanya cacat tanpa pengembalian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami conditional probability dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model conditional probability") dan subbab berikutnya ("Pertanyaan terbuka terkait conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rantai Markov berdurasi panjang dibahas terpisah pada mata kuliah proses stokastik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
+  <p>Dipakai untuk menghitung likelihood urutan kejadian dan risiko kegagalan beruntun.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada conditional probability rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami conditional probability. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengalikan peluang marginal begitu saja pada pengambilan tanpa pengembalian.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait conditional probability</h3></summary>
+  <summary><h3>C. Independensi dua dan banyak kejadian</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian perbandingan pendekatan dalam memahami conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami conditional probability.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait conditional probability dalam perbandingan pendekatan dalam memahami conditional probability</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami conditional probability. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami conditional probability. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai conditional probability") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan conditional probability</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 2C pada Bab 2 (Peluang Bersyarat dan Independensi Kejadian) adalah Independensi dua dan banyak kejadian.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian perbandingan pendekatan dalam memahami conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami conditional probability.</p>
+  <p>Setelah menyelesaikan 2C, pembaca mampu menguji secara matematis apakah terjadinya satu kejadian memengaruhi peluang kejadian lainnya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan conditional probability dalam perbandingan pendekatan dalam memahami conditional probability</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Definisi P(A intersect B) = P(A)P(B), ekuivalensi P(A | B) = P(A), serta beda independensi berpasangan vs saling independen (mutually independent).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tiga kejadian A, B, C saling independen hanya jika seluruh syarat berpasangan dan P(A intersect B intersect C) = P(A)P(B)P(C) terpenuhi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cek apakah informasi B mengubah prediksi Anda terhadap A; jika tidak, uji kesamaan numerik P(A intersect B) terhadap P(A)P(B).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dalam pelemparan dua koin adil, kejadian A (koin 1 angka), B (koin 2 angka), dan C (kedua koin sama) independen berpasangan (tiap irisan 1/4 = 1/2 x 1/2), tetapi tidak saling independen karena P(A intersect B intersect C) = 1/4 ≠ 1/8. Latihan: Mengapa asumsi independensi gagal saat menilai risiko gagal bayar KPR pada masa resesi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami conditional probability. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait conditional probability") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Independensi bersyarat antar variabel acak grafis dibahas ringkas di Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami conditional probability dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi asumsi inti model Naive Bayes (Bab 16) dan distribusi Binomial (Bab 5).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada conditional probability, kekeliruan khas pembaca adalah tertukar antara conditional probability dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengasumsikan kejadian yang saling lepas pasti independen (padahal dua kejadian berpeluang positif yang saling lepas justru sangat bergantung).</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam conditional probability</h3></summary>
+  <summary><h3>D. Hukum peluang total dan strategi pengkondisian</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 2D pada Bab 2 (Peluang Bersyarat dan Independensi Kejadian) adalah Hukum peluang total dan strategi pengkondisian.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian perbandingan pendekatan dalam memahami conditional probability. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil conditional probability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 2D, pembaca mampu menghitung peluang keseluruhan suatu kejadian dengan memecahnya menurut partisi skenario yang saling lepas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam conditional probability dalam perbandingan pendekatan dalam memahami conditional probability</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Partisi B_1, ..., B_k yang saling lepas dan mencakup seluruh Omega; penjumlahan berbobot peluang bersyarat.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P(A) = sum_{i=1}^k P(A | B_i) P(B_i).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pilih partisi B_i yang membuat peluang P(A | B_i) mudah dihitung, kalikan masing-masing dengan bobot P(B_i), lalu jumlahkan seluruh suku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pabrik memiliki 2 mesin: Mesin 1 memasok 60% produksi (tingkat cacat 2%) dan Mesin 2 memasok 40% (cacat 5%). Total peluang produk cacat = (0,60 x 0,02) + (0,40 x 0,05) = 0,012 + 0,020 = 0,032 (3,2%). Latihan: Hitung ulang jika porsi Mesin 2 naik menjadi 70%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami conditional probability. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bentuk integral kontinu dibahas secara ringkas di Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami conditional probability untuk dipakai pada bab berikutnya, "Teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
+  <p>Menyusun penyebut (evidence) wajib pada rumus Teorema Bayes di Bab 3.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa apakah bobot P(B_i) berjumlah tepat 1,0 sebelum menjumlahkan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Jebakan umum: prosecutor's fallacy dan base-rate neglect</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 2E pada Bab 2 (Peluang Bersyarat dan Independensi Kejadian) adalah Jebakan umum: prosecutor's fallacy dan base-rate neglect.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 2E, pembaca mampu mengenali kesalahan penalaran ketika manusia mengabaikan peluang awal atau menukar arah probabilitas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Confusing P(data | hipotesis) dengan P(hipotesis | data), bias tingkat dasar (base-rate neglect), dan pembacaan pohon frekuensi alami.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Meskipun P(tes positif | sakit) = 99%, jika prevalensi penyakit P(sakit) sangat kecil (mis. 0,1%), nilai P(sakit | tes positif) bisa tetap di bawah 10%.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terjemahkan persen menjadi jumlah orang konkret (mis. dari 10.000 orang) dalam tabel 2x2 untuk membongkar intuisi yang meleset.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada 10.000 orang dengan prevalensi 0,1% (10 sakit, 9.990 sehat), tes berkeakuratan 99% memberi ~10 positif benar dan ~100 positif palsu. Maka peluang benar-benar sakit bila tes positif hanya 10/110 ≈ 9,1%. Latihan: Hitung berapa persen positif palsu jika prevalensi naik menjadi 5%.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kajian psikologi kognitif heuristik secara mendalam.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan intuisi kuat sebelum perhitungan formal Teorema Bayes pada Bab 3.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sensitivitas alat deteksi 99% berarti peluang pengguna positif benar-benar bermasalah juga 99%.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial</h2></summary>
+<summary><h2>Bab 3: Teorema Bayes dan Pembaruan Keyakinan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian probabilitas (Bayes theorem, distribusi: normal, binomial dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar probabilitas (Bayes theorem, distribusi: normal, binomial; Salah tafsir yang lazim mengenai probabilitas (Bayes theorem, distribusi: normal, binomial; Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian probabilitas (Bayes theorem, distribusi: normal, binomial dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil probabilitas (Bayes theorem dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian probabilitas (Bayes theorem dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah probabilitas (Bayes theorem, distribusi: normal, binomial, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial yang memuat probabilitas (Bayes theorem: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada probabilitas (Bayes theorem, distribusi: normal, binomial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada probabilitas (Bayes theorem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, probabilitas (Bayes theorem, distribusi: normal, binomial meletakkan bekal bagi seluruh rangkaian teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab inti buku ini membedah cara memperbarui peluang secara matematis saat bukti baru masuk, baik menggunakan rumus analitik, odds ratio, maupun pendekatan tabel grid Python.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
+  <summary><h3>A. Anatomi Teorema Bayes: prior, likelihood, evidence, dan posterior</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 3A pada Bab 3 (Teorema Bayes dan Pembaruan Keyakinan) adalah Anatomi Teorema Bayes: prior, likelihood, evidence, dan posterior.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai probabilitas (Bayes theorem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 3A, pembaca mampu memahami peran masing-masing komponen rumus Bayes dan bagaimana data memperbarui keyakinan awal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok hubungan dasar probabilitas (Bayes theorem pada subbab ini</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Prior P(H), likelihood P(D | H), bukti marginal P(D), dan posterior P(H | D).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah probabilitas (Bayes theorem, distribusi: normal, binomial, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (probabilitas (Bayes theorem; distribusi: normal; binomial) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(H | D) = [P(D | H) x P(H)] / P(D), dengan P(D) dihitung lewat hukum peluang total.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tulis keempat komponen dalam tabel terpisah: hipotesis, prior, likelihood, perkalian (unnormalized posterior), lalu bagi masing-masing dengan jumlah kolom perkalian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial yang memuat probabilitas (Bayes theorem: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada probabilitas (Bayes theorem, distribusi: normal, binomial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada probabilitas (Bayes theorem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dari kasus pabrik Bab 2 (Mesin 1: 60%, cacat 2%; Mesin 2: 40%, cacat 5%), bila satu produk ditemukan cacat, peluang ia berasal dari Mesin 2 adalah 0,020 / (0,012 + 0,020) = 0,020 / 0,032 = 0,625 (62,5%). Latihan: Hitung peluang produk cacat berasal dari Mesin 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Pengertian probabilitas (Bayes theorem, distribusi: normal, binomial dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas inferensi Bayesian hierarkis multi-level.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian probabilitas (Bayes theorem, distribusi: normal, binomial dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem data pemahaman mendahului pemodelan dalam CRISP-DM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi mesin konseptual utama pembaruan berurutan dan klasifikasi Naive Bayes.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada probabilitas (Bayes theorem, distribusi: normal, binomial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengalikan prior dengan P(H | D) secara terbalik atau lupa menormalisasi penyebut.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
+  <summary><h3>B. Bentuk odds (peluang berbanding) dan Bayes factor</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 3B pada Bab 3 (Teorema Bayes dan Pembaruan Keyakinan) adalah Bentuk odds (peluang berbanding) dan Bayes factor.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai probabilitas (Bayes theorem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 3B, pembaca mampu menyederhanakan pembaruan Bayes menjadi perkalian langsung antara prior odds dan rasio likelihood.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai probabilitas (Bayes theorem dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Konversi peluang ke odds O = p/(1-p), Bayes factor BF = P(D|H1)/P(D|H0), dan interpretasi kekuatan bukti.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah probabilitas (Bayes theorem, distribusi: normal, binomial, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Posterior odds = Prior odds x Bayes factor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ubah prior ke rasio odds, kalikan dengan Bayes factor dari bukti baru, lalu konversi balik ke probabilitas p = O / (1 + O).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial yang memuat probabilitas (Bayes theorem: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada probabilitas (Bayes theorem, distribusi: normal, binomial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada probabilitas (Bayes theorem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Prior peluang penyakit 1:99 (odds 0,0101). Jika tes memiliki sensitivitas 90% dan false positive rate 5%, BF = 0,90/0,05 = 18. Posterior odds = 0,0101 x 18 = 0,1818, setara peluang 0,1818/1,1818 ≈ 15,4%. Latihan: Hitung posterior bila BF = 5 dan prior peluang 50%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar probabilitas (Bayes theorem, distribusi: normal, binomial") dan subbab berikutnya ("Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas skala ambang Jeffreys secara kaku tanpa konteks keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperjelas cara menggabungkan beberapa tes diagnostik berturut-turut.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada probabilitas (Bayes theorem, distribusi: normal, binomial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengalikan probabilitas langsung dengan Bayes factor tanpa mengubahnya ke odds terlebih dahulu.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
+  <summary><h3>C. Pembaruan Bayesian berurutan (sequential updating)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil probabilitas (Bayes theorem dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait probabilitas (Bayes theorem dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: probabilitas (Bayes theorem, distribusi: normal, binomial dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada probabilitas (Bayes theorem, distribusi: normal, binomial bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal probabilitas (Bayes theorem, distribusi: normal, binomial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial diambil kasus yang memuat probabilitas (Bayes theorem, lalu probabilitas (Bayes theorem, distribusi: normal, binomial dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data probabilitas (Bayes theorem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga probabilitas (Bayes theorem, distribusi: normal, binomial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai probabilitas (Bayes theorem, distribusi: normal, binomial") dan subbab berikutnya ("Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 3C pada Bab 3 (Teorema Bayes dan Pembaruan Keyakinan) adalah Pembaruan Bayesian berurutan (sequential updating).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai probabilitas (Bayes theorem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 3C, pembaca mampu menerapkan hasil posterior hari ini sebagai prior esok hari ketika bukti baru tiba bertahap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang probabilitas (Bayes theorem dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Invariansi urutan bukti independen bersyarat, pembaruan sekaligus vs bertahap, dan kestabilan keyakinan saat data bertambah.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti probabilitas (Bayes theorem, distribusi: normal, binomial sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (probabilitas (Bayes theorem; distribusi: normal; binomial) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(H | D1, D2) proporsional terhadap P(H) x P(D1 | H) x P(D2 | H) bila D1 dan D2 independen bersyarat terhadap H.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur probabilitas (Bayes theorem, distribusi: normal, binomial diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi probabilitas (Bayes theorem, distribusi: normal, binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jalankan satu langkah pembaruan menggunakan tabel Bayes, lalu salin kolom posterior langsung menjadi kolom prior untuk pengamatan berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus probabilitas (Bayes theorem dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada probabilitas (Bayes theorem, distribusi: normal, binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data probabilitas (Bayes theorem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang probabilitas (Bayes theorem, distribusi: normal, binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Sebuah koin diduga curang (P(gambar)=0,8) atau adil (0,5) dengan prior sama 50%. Setelah 1 lemparan muncul gambar, posterior koin curang naik menjadi 0,8/1,3 ≈ 61,5%; setelah gambar ke-2, naik lagi menjadi (0,615*0,8)/(0,615*0,8+0,385*0,5) ≈ 71,9%. Latihan: Berapa posterior jika lemparan ke-3 muncul angka?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas filter partikel pada aliran data real-time kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil probabilitas (Bayes theorem, distribusi: normal, binomial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Pada akhir subbab, pembaca sanggup membedakan probabilitas (Bayes theorem dari distribusi: normal dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan probabilitas (Bayes theorem dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti probabilitas (Bayes theorem, distribusi: normal, binomial sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (probabilitas (Bayes theorem; distribusi: normal; binomial) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur probabilitas (Bayes theorem, distribusi: normal, binomial diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi probabilitas (Bayes theorem, distribusi: normal, binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus probabilitas (Bayes theorem dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada probabilitas (Bayes theorem, distribusi: normal, binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data probabilitas (Bayes theorem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang probabilitas (Bayes theorem, distribusi: normal, binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil probabilitas (Bayes theorem, distribusi: normal, binomial sebagai bahan mentahnya.</p>
+  <p>Mendukung analisis A/B Bayesian dan pembaruan skor risiko asuransi di Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada probabilitas (Bayes theorem, distribusi: normal, binomial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai ulang prior awal pada setiap langkah atau menggandakan bukti yang sama dua kali.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
+  <summary><h3>D. Tabel Bayes (Grid Approximation) di pandas dan NumPy</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 3D pada Bab 3 (Teorema Bayes dan Pembaruan Keyakinan) adalah Tabel Bayes (Grid Approximation) di pandas dan NumPy.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil probabilitas (Bayes theorem dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 3D, pembaca mampu menyelesaikan masalah Bayes dengan banyak hipotesis atau parameter kontinu melalui diskritisasi grid.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam probabilitas (Bayes theorem dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pembentukan grid nilai parameter, perhitungan vektor prior * likelihood, normalisasi dengan sum(), dan visualisasi kurva posterior.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah probabilitas (Bayes theorem, distribusi: normal, binomial, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (probabilitas (Bayes theorem; distribusi: normal; binomial) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Posterior_grid[i] = (prior[i] * likelihood[i]) / sum(prior * likelihood).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Buat array parameter dengan np.linspace(), hitung fungsi likelihood dengan scipy.stats atau rumus vektor, lalu normalisasi hasilnya agar berjumlah 1,0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial yang memuat probabilitas (Bayes theorem: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada probabilitas (Bayes theorem, distribusi: normal, binomial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada probabilitas (Bayes theorem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Memperkirakan tingkat konversi toko p pada grid 101 titik [0,00 .. 1,00] dengan prior seragam dan data 7 transaksi dari 20 pengunjung langsung menghasilkan puncak posterior tepat di p = 0,35. Latihan: Mengapa grid approximation tetap praktis untuk 1–2 parameter tetapi gagal pada 10 parameter?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma MCMC (PyMC/Stan) untuk ruang berdimensi tinggi berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait probabilitas (Bayes theorem, distribusi: normal, binomial untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada conditional probability". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan secara konkret konsep Bayes dengan keterampilan pandas dan NumPy.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi array hasil perkalian dengan jumlah totalnya sehingga tidak bisa dibaca sebagai probabilitas.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Studi kasus diagnostik medis dan deteksi spam/fraud</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 3E pada Bab 3 (Teorema Bayes dan Pembaruan Keyakinan) adalah Studi kasus diagnostik medis dan deteksi spam/fraud.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 3E, pembaca mampu membandingkan trade-off antara false positive dan false negative pada sistem klasifikasi berbasis Bayes.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Sensitivitas (TPR), spesifisitas (TNR), Positive Predictive Value (PPV), Negative Predictive Value (NPV), dan biaya asimetris kesalahan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>PPV = (TPR x prev) / [TPR x prev + (1 - TNR)(1 - prev)].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung PPV dan NPV secara terpisah lalu sandarkan ambang keputusan pada rasio biaya kesalahan (mis. memblokir transaksi sah vs meloloskan fraud).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Filter spam mendeteksi 95% spam (TPR=0,95) dan salah menandai 1% email sah (FPR=0,01). Jika 20% email masuk adalah spam, peluang email yang masuk folder spam benar-benar spam adalah (0,95*0,20)/(0,95*0,20+0,01*0,80) = 0,19/0,198 ≈ 95,96%. Latihan: Hitung PPV jika proporsi spam turun menjadi 2%.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metrik evaluasi kurva ROC-AUC lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi aplikasi nyata langsung dari Bab 2–3 sebelum masuk ke variabel acak.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menilai kualitas model deteksi fraud langka hanya dari akurasi keseluruhan 99%.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Parameter penentu dan sensitivitasnya pada conditional probability</h2></summary>
+<summary><h2>Bab 4: Variabel Acak Diskrit, PMF, dan CDF</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian conditional probability dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar conditional probability; Mekanisme conditional probability langkah demi langkah; Batas keabsahan dan kegagalan model conditional probability. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada conditional probability sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian conditional probability dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada conditional probability.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian conditional probability dalam parameter penentu dan sensitivitasnya pada conditional probability</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada conditional probability yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA membandingkan rata-rata lebih dari dua kelompok diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada conditional probability. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, conditional probability meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada conditional probability. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan bahasa formal untuk memetakan hasil eksperimen acak ke bilangan nyata melalui fungsi massa peluang dan distribusi kumulatif.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar conditional probability</h3></summary>
+  <summary><h3>A. Variabel acak: pemetaan hasil percobaan ke bilangan nyata</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 4A pada Bab 4 (Variabel Acak Diskrit, PMF, dan CDF) adalah Variabel acak: pemetaan hasil percobaan ke bilangan nyata.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada conditional probability.</p>
+  <p>Setelah menyelesaikan 4A, pembaca mampu membedakan huruf besar X (variabel acak) dari huruf kecil x (nilai realisasi konkret).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada conditional probability</li>
-    <li>Pokok hubungan dasar conditional probability pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Support variabel acak, variabel diskrit vs kontinu, dan bagaimana satu ruang sampel bisa melahirkan beberapa variabel acak berbeda.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>X : Omega -&gt; R; kejadian {X = x} adalah himpunan semua hasil omega dengan X(omega) = x.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tuliskan secara eksplisit arti bisnis variabel X, satuannya (mis. rupiah, jumlah klaim), dan daftar nilai yang mungkin diambil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Saat melempar 3 koin, X = 'jumlah sisi angka' adalah variabel acak diskrit dengan support {0, 1, 2, 3}. Nilai X = 2 terjadi pada 3 hasil sehingga P(X = 2) = 3/8 = 0,375. Latihan: Tentukan support variabel acak Y = jumlah klaim asuransi satu kendaraan dalam setahun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada conditional probability. Ruang subbab sebelumnya ("Pengertian conditional probability dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme conditional probability langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas ruang probabilitas terukur abstrak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian conditional probability dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme conditional probability langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada conditional probability dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi syarat teknis memahami distribusi khusus pada Bab 5–10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada conditional probability, kekeliruan khas pembaca adalah tertukar antara conditional probability dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis notasi P(x) alih-alih P(X = x) sehingga mengaburkan batas antara fungsi dan nilai realisasi.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme conditional probability langkah demi langkah</h3></summary>
+  <summary><h3>B. Fungsi massa peluang (PMF) dan validasinya</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 4B pada Bab 4 (Variabel Acak Diskrit, PMF, dan CDF) adalah Fungsi massa peluang (PMF) dan validasinya.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada conditional probability. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai conditional probability — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 4B, pembaca mampu menyusun, memvalidasi, dan memvisualisasikan distribusi peluang variabel acak diskrit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme conditional probability langkah demi langkah dalam parameter penentu dan sensitivitasnya pada conditional probability</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Definisi p_X(x) = P(X = x), dua syarat sah PMF (non-negatif dan berjumlah 1), serta plot batang (bar/stem).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada conditional probability. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk semua x dalam support, p_X(x) &gt;= 0 dan sum_x p_X(x) = 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Saat merancang PMF empiris atau teoretis di Python, selalu jalankan asersi np.all(pmf &gt;= 0) and np.isclose(pmf.sum(), 1.0).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada conditional probability yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Distribusi jumlah barang dibeli per transaksi: p(1)=0,50, p(2)=0,30, p(3)=0,15, p(4)=0,05. Jumlahnya 1,00 dan seluruh nilai non-negatif sehingga sah. Latihan: Berapa nilai k agar fungsi p(x) = k*x untuk x = {1, 2, 3, 4} menjadi PMF sah?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada conditional probability. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar conditional probability") dan subbab berikutnya ("Batas keabsahan dan kegagalan model conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distribusi gabungan dua variabel acak dibahas pada Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi representasi utama pada perhitungan nilai harapan di Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada conditional probability ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai histogram kontinu bertumpuk untuk variabel integer kecil alih-alih diagram batang terpisah.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model conditional probability</h3></summary>
+  <summary><h3>C. Fungsi distribusi kumulatif (CDF) dan sifat tangga</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada conditional probability. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai conditional probability — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada conditional probability</li>
-    <li>Pokok kegagalan model conditional probability pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada conditional probability. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada conditional probability yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada conditional probability. Ruang subbab sebelumnya ("Mekanisme conditional probability langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme conditional probability langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait conditional probability</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 4C pada Bab 4 (Variabel Acak Diskrit, PMF, dan CDF) adalah Fungsi distribusi kumulatif (CDF) dan sifat tangga.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada conditional probability. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil conditional probability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 4C, pembaca mampu menghitung peluang rentang P(a &lt; X &lt;= b) secara cepat menggunakan CDF diskrit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait conditional probability dalam parameter penentu dan sensitivitasnya pada conditional probability</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Definisi F_X(x) = P(X &lt;= x), sifat tak-menurun, batas 0 di -takhingga dan 1 di +takhingga, serta lompatan sebesar p_X(x).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada conditional probability. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(a &lt; X &lt;= b) = F_X(b) - F_X(a); untuk diskrit, P(X &gt;= k) = 1 - F_X(k - 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Perhatikan ketat tanda &lt;= vs &lt; pada variabel diskrit karena nilai di titik batas memiliki peluang positif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dari contoh jumlah barang (p(1)=0,50, p(2)=0,30, p(3)=0,15, p(4)=0,05), nilai F(2) = 0,80 sehingga peluang membeli minimal 3 barang adalah P(X &gt;= 3) = 1 - F(2) = 0,20. Latihan: Hitung F(1), F(2), F(3), dan F(4), lalu tentukan P(1 &lt; X &lt;= 3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada conditional probability. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model conditional probability") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fungsi生存/survival kontinu dibahas di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan conditional probability</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada conditional probability. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil conditional probability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan conditional probability dalam parameter penentu dan sensitivitasnya pada conditional probability</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada conditional probability umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada conditional probability. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait conditional probability") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada conditional probability dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sangat berguna di scipy.stats lewat metode .cdf() dan .sf() (survival function).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada conditional probability, kekeliruan khas pembaca adalah tertukar antara conditional probability dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis P(X &gt;= 3) = 1 - F(3) pada variabel diskrit sehingga membuang peluang titik X = 3.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam conditional probability</h3></summary>
+  <summary><h3>D. Fungsi kuantil dan titik persentil (PPF)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 4D pada Bab 4 (Variabel Acak Diskrit, PMF, dan CDF) adalah Fungsi kuantil dan titik persentil (PPF).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada conditional probability.</p>
+  <p>Setelah menyelesaikan 4D, pembaca mampu mencari nilai ambang x terkecil sehingga peluang kumulatif mencapai target tertentu seperti 95%.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam conditional probability dalam parameter penentu dan sensitivitasnya pada conditional probability</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Invers CDF umum (percent point function), penerapan pada batas stok pengaman dan kuota kapasitas, serta .ppf() di SciPy.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada conditional probability umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Q(q) = inf {x : F_X(x) &gt;= q}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan dist.ppf(0.95) di scipy.stats untuk mencari kapasitas minimum yang melayani setidaknya 95% permintaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada conditional probability yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA membandingkan rata-rata lebih dari dua kelompok diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dari distribusi barang di atas, untuk memenuhi minimal 80% transaksi tanpa paket tambahan, kita butuh kapasitas 2 barang karena F(1)=0,50 &lt; 0,80 dan F(2)=0,80 &gt;= 0,80. Latihan: Tentukan nilai kuantil ke-90 pada distribusi yang sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada conditional probability. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perkiraan kuantil sampel dari data dibahas di Buku 22.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada conditional probability untuk dipakai pada bab berikutnya, "Expected value)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem data pemahaman mendahului pemodelan dalam CRISP-DM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai untuk menghitung Value at Risk (VaR) pada Bab 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar antara .cdf(x) (memasukkan nilai x, keluar peluang) dan .ppf(q) (memasukkan peluang q, keluar nilai x).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Transformasi sederhana variabel acak diskrit</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 4E pada Bab 4 (Variabel Acak Diskrit, PMF, dan CDF) adalah Transformasi sederhana variabel acak diskrit.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 4E, pembaca mampu menentukan distribusi baru Y = g(X) seperti pendapatan bersih setelah dikurangi biaya tetap.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemetaan support baru, penggabungan probabilitas bila dua nilai x berbeda menghasilkan nilai y yang sama.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>p_Y(y) = sum_{x : g(x) = y} p_X(x).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat tabel tiga kolom (x, p(x), y = g(x)), lalu kelompokkan dan jumlahkan kolom p(x) menurut nilai y yang sama.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika X dalam {-1, 0, 1} dengan peluang sama (1/3), maka Y = X^2 hanya mengambil {0, 1} dengan P(Y=0)=1/3 dan P(Y=1)=2/3. Latihan: Tentukan PMF Y = 10*X - 5 jika P(X=1)=0,6 dan P(X=2)=0,4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Transformasi kontinu dengan metode Jacobian berada di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi batu loncatan menuju Hukum Statistikawan Tak Sadar (LOTUS) di Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan transformasi kuadrat tetap menyisakan tiga nilai peluang masing-masing 1/3.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Expected value)</h2></summary>
+<summary><h2>Bab 5: Distribusi Diskrit Utama: Bernoulli, Binomial, dan Hipergeometrik</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar expected value); Bukti, data, dan contoh pendukung expected value); Pertanyaan terbuka terkait expected value); Sejarah singkat pemahaman tentang expected value). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan expected value) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah distribusi diskrit untuk menghitung kejadian sukses-gagal, lengkap dengan syarat asumsi dan implementasi SciPy.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar expected value)</h3></summary>
+  <summary><h3>A. Distribusi Bernoulli dan indikator kejadian</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 5A pada Bab 5 (Distribusi Diskrit Utama: Bernoulli, Binomial, dan Hipergeometrik) adalah Distribusi Bernoulli dan indikator kejadian.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian expected value). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok expected value) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 5A, pembaca mampu memodelkan satu percobaan biner (ya/tidak, klik/tidak klik, gagal bayar/lancar).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam expected value)</li>
-    <li>Pokok hubungan dasar expected value) pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Parameter p, PMF p^x (1-p)^{1-x}, mean p, variansi p(1-p), serta peran variabel indikator I_A.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E[I_A] = P(A) = p; Var(I_A) = p(1-p), mencapai nilai maksimum saat p = 0,5.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan variabel indikator untuk memodelkan status satu transaksi atau satu pengguna sebelum menjumlahkannya menjadi hitungan total.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Sebuah tautan memiliki peluang klik p = 0,04. Mean indikator klik = 0,04 dan variansi = 0,04 x 0,96 = 0,0384 (std ≈ 0,196). Latihan: Buktikan pada nilai p berapa variansi Bernoulli mencapai angka 0,25.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini expected value) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model regresi logistik (dibahas di Buku 20).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, expected value) meletakkan bekal bagi seluruh rangkaian expected value). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
+  <p>Menjadi atom penyusun distribusi Binomial dan Geometrik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada expected value) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam expected value). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval kepercayaan adalah margin keamanan bagi eksekutif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa bahwa variansi Bernoulli paling besar pada peluang 50/50, bukan saat p mendekati 1.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung expected value)</h3></summary>
+  <summary><h3>B. Distribusi Binomial: syarat asumsi dan perhitungan eksak</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 5B pada Bab 5 (Distribusi Diskrit Utama: Bernoulli, Binomial, dan Hipergeometrik) adalah Distribusi Binomial: syarat asumsi dan perhitungan eksak.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian expected value). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai expected value) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 5B, pembaca mampu menghitung peluang memperoleh tepat k sukses dari n percobaan independen berpeluang tetap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam expected value)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung expected value) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Empat syarat BINS (Binary, Independent, Fixed n, Same p), rumus PMF, dan scipy.stats.binom.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah expected value), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P(X = k) = C(n, k) p^k (1-p)^{n-k}; E[X] = np; Var(X) = np(1-p).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks expected value).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada expected value), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa keempat syarat BINS sebelum memakai binom.pmf(k, n, p) atau binom.cdf(k, n, p); bila pengambilan tanpa pengembalian dari populasi kecil, pindah ke hipergeometrik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang expected value) yang memuat expected value): diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada expected value) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada expected value) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada expected value), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dari n = 10 email penawaran dengan peluang respons independen p = 0,20, peluang tepat 3 orang merespons adalah C(10,3)(0,2)^3(0,8)^7 ≈ 0,2013 (20,13%). Latihan: Hitung mean dan simpangan baku jumlah respons bila n = 400 dan p = 0,20.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam expected value). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar expected value)") dan subbab berikutnya ("Pertanyaan terbuka terkait expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Inferensi selang kepercayaan proporsi Binomial dibahas di Buku 18–19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi acuan langsung bagi uji A/B konversi (Buku 21) dan pemodelan konjugat Beta-Binomial (Bab 12).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan rumus Binomial pada data pengunjung yang sama berulang kali atau ketika peluang klik berubah drastis antar hari.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait expected value)</h3></summary>
+  <summary><h3>C. Distribusi Hipergeometrik untuk sampling tanpa pengembalian</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 5C pada Bab 5 (Distribusi Diskrit Utama: Bernoulli, Binomial, dan Hipergeometrik) adalah Distribusi Hipergeometrik untuk sampling tanpa pengembalian.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian expected value). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok expected value) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 5C, pembaca mampu memodelkan jumlah sukses ketika sampel diambil tanpa pengembalian dari populasi terbatas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait expected value) dalam expected value)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Parameter populasi N, jumlah sukses K, ukuran sampel n; kapan pendekatan Binomial masih sah (n &lt;= 0,05 N).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: expected value) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(X = k) = [C(K, k) C(N-K, n-k)] / C(N, n); variansi memiliki faktor koreksi populasi terbatas (N-n)/(N-1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada expected value) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal expected value) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan scipy.stats.hypergeom.pmf(k, M=N, n=K, N=n) saat ukuran sampel melebihi 5% dari total populasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi expected value) diambil kasus yang memuat expected value), lalu expected value) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data expected value) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga expected value) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Sebuah gudang memiliki N = 20 komponen dengan K = 5 cacat. Jika diuji n = 4 komponen tanpa pengembalian, peluang menemukan tepat 2 cacat adalah [C(5,2)C(15,2)] / C(20,4) = 1.050 / 4.845 ≈ 0,2167. Latihan: Perhatikan urutan nama parameter pada scipy.stats.hypergeom agar tidak tertukar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam expected value). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung expected value)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sampling bertingkat (stratified sampling) survei nasional.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan expected value) dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Sangat relevan pada audit mutu pabrik dan inspeksi sampel dokumen.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan faktor penyusutan variansi saat populasi hanya 2–3 kali lebih besar dari sampel.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang expected value)</h3></summary>
+  <summary><h3>D. Distribusi Geometrik dan waktu tunggu sukses pertama</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 5D pada Bab 5 (Distribusi Diskrit Utama: Bernoulli, Binomial, dan Hipergeometrik) adalah Distribusi Geometrik dan waktu tunggu sukses pertama.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian expected value). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok expected value) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 5D, pembaca mampu menghitung berapa banyak percobaan hingga kejadian sukses pertama tercapai.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang expected value) dalam expected value)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Konvensi jumlah percobaan total vs jumlah kegagalan sebelum sukses, serta sifat tanpa memori (memoryless) diskrit.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah expected value), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika X = jumlah percobaan sampai sukses pertama: P(X = k) = (1-p)^{k-1} p untuk k = 1, 2, ...; E[X] = 1/p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks expected value).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada expected value), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan konvensi library sebelum menghitung (scipy.stats.geom memakai jumlah total percobaan mulai dari 1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang expected value) yang memuat expected value): diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada expected value) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada expected value) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada expected value), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika peluang satu panggilan penjualan menghasilkan deal adalah p = 0,10, rata-rata panggilan hingga deal pertama adalah 1/0,10 = 10 panggilan, dan peluang deal terjadi tepat pada panggilan ke-3 adalah (0,9)^2(0,1) = 0,081. Latihan: Hitung peluang butuh lebih dari 5 panggilan sebelum deal pertama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam expected value). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait expected value)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distribusi Binomial Negatif untuk r sukses hanya dibahas singkat sebagai perluasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi versi diskrit dari distribusi Eksponensial di Bab 9.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar antara konvensi 'jumlah percobaan termasuk sukses' dan 'jumlah kegagalan sebelum sukses'.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam expected value)</h3></summary>
+  <summary><h3>E. Pemilihan distribusi diskrit melalui pola masalah</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 5E pada Bab 5 (Distribusi Diskrit Utama: Bernoulli, Binomial, dan Hipergeometrik) adalah Pemilihan distribusi diskrit melalui pola masalah.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian expected value). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil expected value) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 5E, pembaca mampu mencocokkan deskripsi masalah dunia nyata dengan distribusi diskrit yang tepat secara cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam expected value) dalam expected value)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Matriks pembeda: jumlah sukses n tetap (Binomial), tanpa pengembalian populasi kecil (Hipergeometrik), tunggu sukses ke-1 (Geometrik), hitungan kejadian per interval waktu (Poisson).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: expected value) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Identifikasi apakah besaran yang diamati berupa hitungan sukses terbatas, hitungan tak terbatas per interval, atau waktu tunggu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada expected value) bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal expected value) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tanyakan tiga pertanyaan: (1) apakah yang dihitung jumlah kejadian atau percobaan ke-k, (2) apakah ada batas atas n tetap, (3) apakah independen dengan pengembalian?</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi expected value) diambil kasus yang memuat expected value), lalu expected value) dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data expected value) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga expected value) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: 'Berapa banyak klaim banjir dalam 1 bulan di sebuah kota?' tidak memiliki n tetap sehingga cocok dengan Poisson, sedangkan 'berapa dari 50 polis yang mengajukan klaim?' cocok dengan Binomial. Latihan: Tentukan distribusi diskrit paling cocok untuk jumlah klik iklan per menit di halaman beranda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam expected value). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distribusi Multinomial untuk 3+ kategori dibahas ringkas pada Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal expected value) untuk dipakai pada bab berikutnya, "Mekanisme di balik conditional probability". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan expected value) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi jembatan transisi langsung dari Bab 5 ke Bab 6–7.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan Binomial untuk kejadian langka tanpa batas atas n yang jelas.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Mekanisme di balik conditional probability</h2></summary>
+<summary><h2>Bab 6: Nilai Harapan, Variansi, dan Sifat Linearitas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme conditional probability langkah demi langkah; Batas keabsahan dan kegagalan model conditional probability; Salah tafsir yang lazim mengenai conditional probability; Pertanyaan terbuka terkait conditional probability. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik conditional probability sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas bagaimana meringkas distribusi melalui ekspektasi dan variansi serta kekuatan linearitas ekspektasi yang berlaku bahkan ketika variabel saling bergantung.</p>
 
   <details>
-  <summary><h3>A. Mekanisme conditional probability langkah demi langkah</h3></summary>
+  <summary><h3>A. Nilai harapan (expected value) sebagai pusat massa distribusi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 6A pada Bab 6 (Nilai Harapan, Variansi, dan Sifat Linearitas) adalah Nilai harapan (expected value) sebagai pusat massa distribusi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian mekanisme di balik conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik conditional probability.</p>
+  <p>Setelah menyelesaikan 6A, pembaca mampu menghitung dan menafsirkan rata-rata jangka panjang sebuah variabel acak diskrit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme conditional probability langkah demi langkah dalam mekanisme di balik conditional probability</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Definisi E[X] = sum x * p(x), fakta bahwa E[X] tidak harus termasuk nilai yang mungkin muncul, dan rata-rata tertimbang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik conditional probability umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E[X] = mu = sum_x x P(X = x).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kalikan setiap nilai x dengan peluangnya lalu jumlahkan; gunakan interpretasi titik keseimbangan (center of mass) saat memeriksa kewajaran hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada pelemparan satu dadu adil, E[X] = (1+2+3+4+5+6)/6 = 3,5 meskipun angka 3,5 tidak pernah muncul di sisi dadu. Latihan: Sebuah tiket undian berharga Rp10.000 dengan peluang 1% menang Rp500.000 dan 99% dapat 0. Hitung nilai harapan keuntungan bersihnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik conditional probability. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ekspektasi bersyarat E[X | Y] dibahas ringkas di Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, conditional probability meletakkan bekal bagi seluruh rangkaian mekanisme di balik conditional probability. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar penghitungan premi asuransi dan keputusan berisiko di Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada conditional probability rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik conditional probability. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengharapkan nilai harapan pasti terjadi pada satu percobaan tunggal.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model conditional probability</h3></summary>
+  <summary><h3>B. Linearitas ekspektasi dan trik variabel indikator</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian mekanisme di balik conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik conditional probability.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik conditional probability</li>
-    <li>Pokok kegagalan model conditional probability pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik conditional probability. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik conditional probability. Ruang subbab sebelumnya ("Mekanisme conditional probability langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme conditional probability langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik conditional probability dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai conditional probability</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 6B pada Bab 6 (Nilai Harapan, Variansi, dan Sifat Linearitas) adalah Linearitas ekspektasi dan trik variabel indikator.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian mekanisme di balik conditional probability. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil conditional probability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 6B, pembaca mampu memanfaatkan sifat E[aX + bY + c] = aE[X] + bE[Y] + c untuk memecahkan soal rumit secara singkat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai conditional probability dalam mekanisme di balik conditional probability</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Linearitas berlaku tanpa syarat independensi; dekomposisi variabel hitungan menjadi jumlah indikator 0/1.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik conditional probability. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E[sum_{i=1}^n X_i] = sum_{i=1}^n E[X_i] untuk semua variabel acak X_i yang ekspektasinya terhingga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uraikan besaran kompleks menjadi jumlah indikator sederhana, hitung peluang masing-masing indikator, lalu jumlahkan tanpa khawatir soal korelasi antar mereka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik conditional probability yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada 50 pasang sepatu acak yang diaduk, peluang satu pasang tertentu kembali cocok adalah 1/50. Dengan linearitas, rata-rata jumlah pasangan yang cocok adalah 50 x (1/50) = 1 pasang. Latihan: Gunakan linearitas untuk menurunkan rumus mean Binomial E[X] = np dari variabel Bernoulli.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik conditional probability. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model conditional probability") dan subbab berikutnya ("Pertanyaan terbuka terkait conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhatikan bahwa sifat perkalian E[XY] = E[X]E[Y] hanya berlaku bila tak berkorelasi/independen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyederhanakan perhitungan kerugian total portofolio asuransi pada Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada conditional probability ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (uji chi-kuadrat menguji hubungan variabel kategorikal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menganggap linearitas gagal ketika dua kejadian saling bergantung, atau sebaliknya mengira E[XY] selalu sama dengan E[X]E[Y].</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait conditional probability</h3></summary>
+  <summary><h3>C. Hukum Statistikawan Tak Sadar (LOTUS)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 6C pada Bab 6 (Nilai Harapan, Variansi, dan Sifat Linearitas) adalah Hukum Statistikawan Tak Sadar (LOTUS).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian mekanisme di balik conditional probability. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok conditional probability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 6C, pembaca mampu menghitung E[g(X)] langsung dari distribusi X tanpa perlu membangun distribusi baru bagi g(X).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait conditional probability dalam mekanisme di balik conditional probability</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Rumus LOTUS diskrit, perhitungan momen kedua E[X^2], dan fungsi biaya tidak linear seperti E[X^2] vs (E[X])^2.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik conditional probability. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E[g(X)] = sum_x g(x) P(X = x).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Terapkan fungsi g() langsung pada tiap nilai x di support lalu timbang dengan probabilitas p(x) asalnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika X bernilai {-1, 0, 1} masing-masing berpeluang 1/3, maka E[X] = 0 tetapi E[X^2] = (-1)^2(1/3) + 0 + (1)^2(1/3) = 2/3. Latihan: Hitung E[2^X] untuk X pelemparan satu dadu adil.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik conditional probability. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai conditional probability") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bentuk integral kontinu LOTUS dipakai secara konseptual pada Bab 8–9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik conditional probability dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan terus-menerus untuk menghitung variansi dan premi risiko nonlinear.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahartikan E[g(X)] sama dengan g(E[X]) pada fungsi lengkung (melanggar ketaksamaan Jensen).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam conditional probability</h3></summary>
+  <summary><h3>D. Variansi, simpangan baku, dan sifat penskalaan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 6D pada Bab 6 (Nilai Harapan, Variansi, dan Sifat Linearitas) adalah Variansi, simpangan baku, dan sifat penskalaan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian mekanisme di balik conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik conditional probability.</p>
+  <p>Setelah menyelesaikan 6D, pembaca mampu mengukur tingkat ketidakpastian di sekitar nilai harapan serta memahami perilaku variansi saat data digeser atau diskalakan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam conditional probability dalam mekanisme di balik conditional probability</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Definisi Var(X) = E[(X - mu)^2], rumus cepat E[X^2] - (E[X])^2, sifat Var(aX + b) = a^2 Var(X), dan SD(X) = sqrt(Var(X)).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik conditional probability umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk X dan Y independen, Var(X + Y) = Var(X) + Var(Y) dan Var(X - Y) = Var(X) + Var(Y).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu kembalikan satuan ke simpangan baku SD(X) saat menjelaskan risiko kepada audiens bisnis karena variansi bersatuan kuadrat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika laba harian X memiliki mean Rp5 juta dan std Rp2 juta, menggandakan skala menjadi 2X - 1 juta menghasilkan mean Rp9 juta dan std Rp4 juta (konstanta -1 juta tidak mengubah sebaran). Latihan: Mengapa variansi selisih dua variabel independen tetap dijumlahkan, bukan dikurangkan?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik conditional probability. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait conditional probability") dan subbab berikutnya ("Sintesis sementara mengenai conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan kovariansi lengkap disajikan di Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik conditional probability dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi fondasi diversifikasi risiko portofolio di Bab 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan simpangan baku dua variabel independen secara langsung alih-alih menjumlahkan variansinya lalu mengakarkan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai conditional probability</h3></summary>
+  <summary><h3>E. Ketaksamaan Jensen, Markov, dan Chebyshev</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 6E pada Bab 6 (Nilai Harapan, Variansi, dan Sifat Linearitas) adalah Ketaksamaan Jensen, Markov, dan Chebyshev.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian mekanisme di balik conditional probability. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil conditional probability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 6E, pembaca mampu memberi batas atas peluang kejadian ekstrem bahkan ketika bentuk distribusi pastinya tidak diketahui.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai conditional probability dalam mekanisme di balik conditional probability</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Batas ekor Markov untuk X non-negatif, batas dua sisi Chebyshev berbasis mean dan std, serta intuisi konveksitas Jensen.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik conditional probability. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Markov: P(X &gt;= a) &lt;= E[X]/a; Chebyshev: P(|X - mu| &gt;= k*sigma) &lt;= 1/k^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan Chebyshev sebagai batas aman bebas distribusi (distribution-free bound) ketika data miring berat dan asumsi Normal tidak layak dipakai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk distribusi apa pun dengan mean 100 dan std 10, paling banyak 1/3^2 = 1/9 ≈ 11,1% observasi berada di luar rentang [70, 130], dibandingkan 0,27% pada distribusi Normal. Latihan: Gunakan ketaksamaan Markov untuk membatasi peluang waktu tunggu &gt;= 60 menit bila rata-ratanya 15 menit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik conditional probability dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas Chernoff lanjutan di luar cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik conditional probability untuk dipakai pada bab berikutnya, "Pendalaman: conditional probability". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik conditional probability dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi pemahaman risiko ekor berat pada Bab 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua data harus mengikuti aturan empiris 68-95-99,7% padahal aturan itu khusus untuk distribusi Normal.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Pendalaman: conditional probability</h2></summary>
+<summary><h2>Bab 7: Distribusi Poisson dan Kedatangan Kejadian Langka</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme conditional probability langkah demi langkah; Pertanyaan terbuka terkait conditional probability; Teknik pengukuran yang terkait dengan conditional probability; Perbandingan dengan pendekatan lain dalam conditional probability. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: conditional probability sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengupas tuntas distribusi hitungan untuk kejadian langka dalam interval waktu atau ruang tertentu serta kaitannya dengan Binomial.</p>
 
   <details>
-  <summary><h3>A. Mekanisme conditional probability langkah demi langkah</h3></summary>
+  <summary><h3>A. Parameter laju lambda dan fungsi massa Poisson</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 7A pada Bab 7 (Distribusi Poisson dan Kedatangan Kejadian Langka) adalah Parameter laju lambda dan fungsi massa Poisson.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian pendalaman: conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: conditional probability.</p>
+  <p>Setelah menyelesaikan 7A, pembaca mampu memodelkan jumlah kedatangan pelanggan, gangguan server, atau klaim asuransi dalam satu jendela waktu tetap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme conditional probability langkah demi langkah dalam pendalaman: conditional probability</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Parameter laju lambda &gt; 0, sifat unik mean = variansi = lambda, serta implementasi scipy.stats.poisson.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P(X = k) = (e^{-lambda} lambda^k) / k! untuk k = 0, 1, 2, ...; E[X] = Var(X) = lambda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pastikan satuan waktu lambda konsisten dengan jendela yang ditanyakan (jika laju per jam 3, maka laju per 2 jam adalah 6).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pusat layanan menerima rata-rata lambda = 4 keluhan per jam. Peluang tidak ada keluhan sama sekali dalam 1 jam adalah e^{-4} ≈ 0,0183 (1,83%); peluang tepat 4 keluhan adalah 0,1954. Latihan: Hitung peluang menerima minimal 2 keluhan dalam 30 menit pada laju yang sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: conditional probability. Ruang subbab berikutnya ("Pertanyaan terbuka terkait conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Proses Poisson non-homogen dengan laju berubah menurut jam tidak diturunkan secara formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, conditional probability meletakkan bekal bagi seluruh rangkaian pendalaman: conditional probability. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
+  <p>Terhubung langsung dengan distribusi waktu antar-kedatangan Eksponensial di Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada conditional probability rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: conditional probability. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan laju per jam untuk menghitung peluang kejadian dalam selang 15 menit tanpa menskalakan lambda menjadi lambda/4.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait conditional probability</h3></summary>
+  <summary><h3>B. Aproksimasi Poisson terhadap distribusi Binomial</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian pendalaman: conditional probability. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai conditional probability — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait conditional probability dalam pendalaman: conditional probability</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada pendalaman: conditional probability umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: conditional probability dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme conditional probability langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme conditional probability langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Teknik pengukuran yang terkait dengan conditional probability</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 7B pada Bab 7 (Distribusi Poisson dan Kedatangan Kejadian Langka) adalah Aproksimasi Poisson terhadap distribusi Binomial.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian pendalaman: conditional probability. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok conditional probability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 7B, pembaca mampu menyederhanakan perhitungan Binomial ketika n sangat besar dan peluang sukses p sangat kecil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan conditional probability dalam pendalaman: conditional probability</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Syarat praktis n &gt;= 50 dan p &lt;= 0,05 (atau lambda = np tetap moderat), serta perbandingan akurasi numerik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada pendalaman: conditional probability umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Binomial(n, p) mendekati Poisson(lambda = np) saat n menuju takhingga dan p menuju 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Di Python modern, hitung langsung Binomial eksak bila memungkinkan; pahami aproksimasi Poisson untuk intuisi konseptual dan saat hanya angka rata-rata np yang tersedia.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: conditional probability yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk n = 1.000 pengunjung dengan peluang error p = 0,002 (np = 2), P(X=0) Binomial = (0,998)^1000 ≈ 0,1351, sangat dekat dengan Poisson e^{-2} ≈ 0,1353. Latihan: Mengapa aproksimasi Poisson buruk untuk Binomial(n=10, p=0,5)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: conditional probability. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait conditional probability") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan limit konvergensi teoretis formal berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan mengapa tingkat klik sangat rendah atau insiden langka sering dimodelkan dengan Poisson.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada conditional probability ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (klasifikasi memprediksi kategori; regresi memprediksi angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai Poisson saat mean jauh berbeda dari variansi data nyata.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam conditional probability</h3></summary>
+  <summary><h3>C. Sifat aditif (superposisi) dan penipisan Poisson</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 7C pada Bab 7 (Distribusi Poisson dan Kedatangan Kejadian Langka) adalah Sifat aditif (superposisi) dan penipisan Poisson.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian pendalaman: conditional probability. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil conditional probability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 7C, pembaca mampu menggabungkan dua aliran kedatangan independen atau memecah satu aliran menurut probabilitas kategori.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam conditional probability dalam pendalaman: conditional probability</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Jumlah dua Poisson independen Pois(l1) + Pois(l2) = Pois(l1 + l2); thinning dengan peluang p menghasilkan Pois(p*lambda).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika jumlah panggilan Pois(10/jam) dan 30% di antaranya komplain teknis, maka jumlah komplain teknis berdistribusi Pois(3/jam).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jumlahkan laju hanya jika kedua sumber kedatangan benar-benar independen; gunakan thinning saat menyaring sub-tipe kejadian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: conditional probability yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Toko online menerima pesanan dari Jawa Pois(12/jam) dan luar Jawa Pois(5/jam) secara independen. Total pesanan berdistribusi Pois(17/jam). Latihan: Jika 20% total pesanan memakai pembayaran COD, tentukan distribusi jumlah pesanan COD per jam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: conditional probability. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan conditional probability") dan subbab berikutnya ("Sintesis sementara mengenai conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model Poisson multivariat berkorelasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem data pemahaman mendahului pemodelan dalam CRISP-DM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan untuk menghitung kapasitas gabungan call center dan beban server.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira selisih dua variabel Poisson masih berdistribusi Poisson (padahal bisa bernilai negatif).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai conditional probability</h3></summary>
+  <summary><h3>D. Mendeteksi overdispersion pada data hitungan nyata</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 7D pada Bab 7 (Distribusi Poisson dan Kedatangan Kejadian Langka) adalah Mendeteksi overdispersion pada data hitungan nyata.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian pendalaman: conditional probability. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok conditional probability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 7D, pembaca mampu menguji apakah asumsi variansi sama dengan mean terpenuhi sebelum mempercayai prediksi Poisson.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai conditional probability dalam pendalaman: conditional probability</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Rasio dispersi (variansi sampel / mean sampel), penyebab overdispersion (klasterisasi, heterogenitas), dan gambaran singkat Binomial Negatif.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada pendalaman: conditional probability umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada Poisson murni, Var(X) / E[X] ≈ 1. Jika rasio &gt;&gt; 1, data mengalami overdispersion.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung mean dan variansi sampel data hitungan historis terlebih dahulu; bila variansi berkali-kali lipat melebihi mean, tandai bahwa model Poisson meremehkan risiko lonjakan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: conditional probability yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Rata-rata klaim harian adalah 5, tetapi karena hari hujan badai klaim melonjak ke 25 sehingga variansi sampel = 18 (rasio 3,6). Ekor risiko jauh lebih tebal dari prediksi Poisson(5). Latihan: Sebutkan 2 faktor bisnis yang memicu overdispersion pada jumlah transaksi per pengguna.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: conditional probability dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Regresi Poisson dan regresi Binomial Negatif dibahas di buku pemodelan lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: conditional probability untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar aplikasi (risk, asuransi, AI)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan audit data EDA (Buku 22) dengan pemilihan distribusi risiko (Bab 15).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan prediksi persentil ke-99 Poisson pada data ber-overdispersion sehingga kehabisan kapasitas server.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Aplikasi Poisson: antrean, cacat produksi, dan klaim frekuensi</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 7E pada Bab 7 (Distribusi Poisson dan Kedatangan Kejadian Langka) adalah Aplikasi Poisson: antrean, cacat produksi, dan klaim frekuensi.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 7E, pembaca mampu menerjemahkan masalah operasional ke parameter lambda untuk menghitung peluang batas layanan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Peluang melebihi kapasitas k: P(X &gt; k) = 1 - cdf(k), penentuan buffer staf, dan evaluasi anomali lonjakan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Probabilitas sistem kewalahan = poisson.sf(kapasitas, mu=lambda).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan kapasitas minimum k sedemikian sehingga peluang kewalahan di bawah toleransi risiko (mis. 5% atau 1%).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sebuah loket melayani maksimal 6 transaksi per 10 menit sementara kedatangan rata-rata lambda = 3,5. Peluang antrean melampaui kapasitas dalam 10 menit adalah poisson.sf(6, 3.5) ≈ 0,0653 (6,53%). Latihan: Berapa kapasitas minimum agar peluang melampaui kapasitas turun di bawah 2%?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teori antrean multi-pelayan M/M/c dibahas pada buku riset operasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi studi pendahuluan langsung untuk risiko klaim asuransi di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menghitung untuk rata-rata lambda = 3,5 dan menyediakan tepat 4 kapasitas tanpa mempertimbangkan variasi acak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Pertanyaan terbuka seputar aplikasi (risk, asuransi, AI)</h2></summary>
+<summary><h2>Bab 8: Variabel Acak Kontinu, PDF, dan Distribusi Normal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian aplikasi (risk, asuransi, AI) dan kedudukannya dalam bab ini; Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI); Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI); Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi (risk, asuransi, AI) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (risk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (risk dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (risk, asuransi, AI), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Istilah penyusunnya — aplikasi (risk; asuransi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (risk, asuransi, AI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (risk, asuransi, AI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) yang memuat aplikasi (risk: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada aplikasi (risk, asuransi, AI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (risk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (risk, asuransi, AI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (risk, asuransi, AI) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini mengalihkan pemahaman dari peluang titik diskrit ke kepadatan peluang kontinu, lalu membedah distribusi Normal sebagai poros statistika klasik.</p>
 
   <details>
-  <summary><h3>B. Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI)</h3></summary>
+  <summary><h3>A. Fungsi kepadatan peluang (PDF) dan makna luas daerah</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (risk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (risk dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (risk, asuransi, AI), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — aplikasi (risk; asuransi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (risk, asuransi, AI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (risk, asuransi, AI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) yang memuat aplikasi (risk: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada aplikasi (risk, asuransi, AI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (risk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (risk, asuransi, AI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi (risk, asuransi, AI) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (risk, asuransi, AI) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 8A pada Bab 8 (Variabel Acak Kontinu, PDF, dan Distribusi Normal) adalah Fungsi kepadatan peluang (PDF) dan makna luas daerah.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (risk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 8A, pembaca mampu memahami mengapa pada variabel kontinu P(X = x) = 0 dan peluang selalu berupa integral luas di bawah kurva.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (risk dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Perbedaan PMF vs PDF (nilai kepadatan f(x) boleh &gt; 1), dua syarat sah PDF, dan hubungan PDF-CDF.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (risk, asuransi, AI) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (aplikasi (risk; asuransi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(a &lt;= X &lt;= b) = integral_a^b f(x) dx = F(b) - F(a).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (risk, asuransi, AI) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (risk, asuransi, AI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan .cdf(b) - .cdf(a) di scipy.stats untuk semua pertanyaan rentang kontinu; jangan menafsirkan f(x) sebagai persentase peluang langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (risk dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada aplikasi (risk, asuransi, AI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (risk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (risk, asuransi, AI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk distribusi Uniform(0, 0.5), lebar rentang 0,5 sehingga tinggi PDF konstan f(x) = 2,0 (&gt; 1), namun total luasnya tetap 0,5 x 2,0 = 1,0. Latihan: Mengapa pada variabel kontinu P(X &lt;= 5) nilainya persis sama dengan P(X &lt; 5)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kalkulus integral lanjutan hanya dipakai sebagai intuisi konseptual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI)" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (risk, asuransi, AI) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (risk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (risk dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (risk, asuransi, AI), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Istilah penyusunnya — aplikasi (risk; asuransi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (risk, asuransi, AI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (risk, asuransi, AI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) yang memuat aplikasi (risk: diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada aplikasi (risk, asuransi, AI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (risk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (risk, asuransi, AI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI)" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi fondasi bagi distribusi Normal (subbab berikut) dan Eksponensial (Bab 9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (risk, asuransi, AI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencari peluang tepat 170,0 cm dengan memanggil norm.pdf(170, mu, sigma) alih-alih selisih CDF pada rentang.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi (risk, asuransi, AI)</h3></summary>
+  <summary><h3>B. Distribusi Normal (Gaussian) dan sifat simetrinya</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 8B pada Bab 8 (Variabel Acak Kontinu, PDF, dan Distribusi Normal) adalah Distribusi Normal (Gaussian) dan sifat simetrinya.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (risk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 8B, pembaca mampu mengenal parameter lokasi mu dan skala sigma serta aturan empiris 68–95–99,7%.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (risk dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Bentuk lonceng simetris, mu = median = modus, simpangan baku sigma, dan scipy.stats.norm(loc=mu, scale=sigma).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (risk, asuransi, AI) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (aplikasi (risk; asuransi) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sekitar 68,27% data berada dalam mu ± 1*sigma, 95,45% dalam mu ± 2*sigma, dan 99,73% dalam mu ± 3*sigma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (risk, asuransi, AI) bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (risk, asuransi, AI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu masukkan simpangan baku (bukan variansi) pada parameter scale= di scipy.stats.norm.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) diambil kasus yang memuat aplikasi (risk, lalu aplikasi (risk, asuransi, AI) dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (risk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (risk, asuransi, AI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Skor tes berdistribusi N(70, 10^2). Peluang skor antara 60 dan 80 adalah ~68,3%; peluang skor di atas 90 adalah sekitar 2,28%. Latihan: Tentukan batas bawah dan atas yang memuat sekitar 95% populasi pada N(500, 25^2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi (risk, asuransi, AI). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distribusi Normal multivariat hanya diperkenalkan secara intuitif pada Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI)" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) untuk dipakai pada bab berikutnya, "Model teoretis untuk expected value)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi (risk, asuransi, AI) dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan pada estimasi selang kepercayaan dan uji hipotesis (Buku 18–19).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai variansi 100 ke parameter scale= scipy.stats.norm sehingga menghasilkan sebaran 10 kali lebih lebar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
+  </details>
+
+  <details>
+  <summary><h3>C. Standarisasi z-score dan perbandingan lintas skala</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 8C pada Bab 8 (Variabel Acak Kontinu, PDF, dan Distribusi Normal) adalah Standarisasi z-score dan perbandingan lintas skala.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 8C, pembaca mampu mengubah distribusi Normal sembarang menjadi Normal baku Z ~ N(0, 1) untuk membandingkan posisi relatif.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rumus Z = (X - mu) / sigma, tabel/fungsi z-score, dan penafsiran skor positif vs negatif.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Z menunjukkan berapa banyak simpangan baku nilai x berada di atas atau di bawah rata-rata.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Standarisasi kedua nilai ke z-score sebelum membandingkan prestasi dari dua ujian atau dua cabang bervariabilitas berbeda.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Nilai Matematika 82 pada N(70, 6^2) memberi z = +2,0, sedangkan nilai Bahasa 85 pada N(80, 5^2) memberi z = +1,0. Secara relatif Matematika lebih unggul. Latihan: Jika z = -1,5 pada distribusi N(120, 8^2), berapa nilai asli x?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metode standarisasi robust berbasis IQR.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan secara langsung konsep z-score di Buku 22 dengan probabilitas.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan skor mentah dari dua distribusi yang memiliki rata-rata dan sebaran berbeda.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menilai apakah data nyata layak dimodelkan Normal</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 8D pada Bab 8 (Variabel Acak Kontinu, PDF, dan Distribusi Normal) adalah Menilai apakah data nyata layak dimodelkan Normal.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 8D, pembaca mampu memeriksa kesesuaian asumsi Normalitas menggunakan histogram, Q-Q plot, dan kesadaran batas ekor.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Simetri, kemencengan, kurtosis ekor berat, pembacaan visual Q-Q plot, serta kasus data non-negatif miring seperti gaji.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada Q-Q plot, titik data yang mengikuti garis diagonal lurus mengindikasikan kesesuaian terhadap distribusi Normal teoretis.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu periksa histogram dan Q-Q plot bersama; waspadai penyimpangan melengkung di kedua ujung ekor bila keputusan sensitif terhadap kejadian ekstrem.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Gaji karyawan tidak pernah negatif dan memiliki ekor kanan panjang sehingga Q-Q plot melengkung ke atas di ujung kanan — lebih cocok dimodelkan Lognormal daripada Normal. Latihan: Sebutkan 2 ciri visual Q-Q plot jika data memiliki ekor lebih berat daripada Normal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Uji formal Kolmogorov-Smirnov atau Anderson-Darling dibahas di Buku 19.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghindari salah pakai distribusi pada simulasi risiko di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan distribusi Normal pada waktu pengiriman atau nominal klaim sehingga menghasilkan prediksi peluang bernilai negatif.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Distribusi Lognormal dan perkalian efek acak</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 8E pada Bab 8 (Variabel Acak Kontinu, PDF, dan Distribusi Normal) adalah Distribusi Lognormal dan perkalian efek acak.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 8E, pembaca mampu memahami kapan data miring kanan seperti pendapatan, harga aset, atau ukuran sesi cocok dimodelkan dengan Lognormal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Hubungan Y = exp(X) saat X ~ Normal, sifat selalu positif, dan interpretasi rata-rata vs median.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika ln(Y) ~ N(mu, sigma^2), maka median(Y) = exp(mu) sedangkan mean(Y) = exp(mu + sigma^2 / 2) &gt; median(Y).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Transformasikan data positif miring dengan np.log(y) terlebih dahulu; bila hasil log tampak simetris seperti lonceng, model Lognormal layak dipertimbangkan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk ln(pendapatan) ~ N(1,5, 0,6^2), median = e^{1,5} ≈ 4,48 sedangkan mean = e^{1,5 + 0,18} ≈ 5,37 (sekitar 20% lebih tinggi). Latihan: Mengapa selisih mean dan median Lognormal semakin lebar ketika sigma membesar?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Model keuangan Black-Scholes penuh tidak dibahas di buku ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alternatif penting di samping distribusi Normal pada pemodelan risiko asuransi dan AI.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap mu pada parameter lognormal scipy.stats.lognorm adalah rata-rata asli data sebelum di-log.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Model teoretis untuk expected value)</h2></summary>
+<summary><h2>Bab 9: Distribusi Eksponensial, Waktu Tunggu, dan Sifat Tanpa Memori</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar expected value); Penerapan expected value) pada kasus nyata; Batas keabsahan dan kegagalan model expected value); Salah tafsir yang lazim mengenai expected value). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk expected value) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melengkapi pasangan Poisson–Eksponensial untuk memodelkan durasi waktu antar-kedatangan, umur komponen, dan reliabilitas sistem.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar expected value)</h3></summary>
+  <summary><h3>A. Parameter laju vs skala dan bentuk kurva Eksponensial</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 9A pada Bab 9 (Distribusi Eksponensial, Waktu Tunggu, dan Sifat Tanpa Memori) adalah Parameter laju vs skala dan bentuk kurva Eksponensial.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian model teoretis untuk expected value). Pada akhir subbab, pembaca sanggup membedakan expected value) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk expected value).</p>
+  <p>Setelah menyelesaikan 9A, pembaca mampu menghitung peluang durasi waktu tunggu hingga kejadian berikutnya terjadi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk expected value)</li>
-    <li>Pokok hubungan dasar expected value) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Hubungan laju lambda dan mean beta = 1/lambda, PDF/CDF, serta jebakan argumen scale=1/lambda di scipy.stats.expon.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: expected value) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>f(t) = lambda e^{-lambda t} untuk t &gt;= 0; F(t) = 1 - e^{-lambda t}; P(T &gt; t) = e^{-lambda t}; E[T] = 1/lambda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada expected value) bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal expected value) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu tuliskan beta = 1/lambda terlebih dahulu sebelum memanggil expon(scale=beta) di Python.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk expected value) diambil kasus yang memuat expected value), lalu expected value) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data expected value) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga expected value) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika keluhan masuk rata-rata lambda = 4 per jam, rata-rata waktu antar-keluhan adalah 0,25 jam (15 menit). Peluang menunggu lebih dari 30 menit (0,5 jam) adalah e^{-4*0,5} = e^{-2} ≈ 0,1353 (13,53%). Latihan: Hitung peluang keluhan berikutnya tiba dalam 10 menit pertama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk expected value). Ruang subbab berikutnya ("Penerapan expected value) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distribusi Weibull dan Gamma penuh hanya disinggung sebagai perluasan di subbab akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, expected value) meletakkan bekal bagi seluruh rangkaian model teoretis untuk expected value). Ke depan, hasilnya diteruskan ke "Penerapan expected value) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk expected value) dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi pasangan waktu kontinu dari distribusi Poisson di Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada expected value), kekeliruan khas pembaca adalah tertukar antara expected value) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memasukkan nilai laju lambda langsung ke argumen scale= scipy.stats.expon alih-alih 1/lambda.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Penerapan expected value) pada kasus nyata</h3></summary>
+  <summary><h3>B. Sifat tanpa memori (memoryless property)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 9B pada Bab 9 (Distribusi Eksponensial, Waktu Tunggu, dan Sifat Tanpa Memori) adalah Sifat tanpa memori (memoryless property).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian model teoretis untuk expected value). Pada akhir subbab, pembaca sanggup membedakan expected value) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk expected value).</p>
+  <p>Setelah menyelesaikan 9B, pembaca mampu memahami makna praktis bahwa distribusi Eksponensial 'melupakan' berapa lama waktu telah berlalu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan expected value) pada kasus nyata dalam model teoretis untuk expected value)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Persamaan P(T &gt; s + t | T &gt; s) = P(T &gt; t), dan mengapa sifat ini tidak cocok untuk mesin yang menua akibat aus.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah expected value), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada distribusi kontinu positif, hanya distribusi Eksponensial yang memiliki sifat tanpa memori.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks expected value).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada expected value), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji asumsi fisika domain sebelum memakai Eksponensial: cocok untuk kegagalan acak (sambaran petir, klik iklan), tidak cocok untuk komponen aus seperti ban atau baterai tua.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk expected value) yang memuat expected value): diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada expected value) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada expected value) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada expected value), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika waktu tunggu bus berdistribusi Eksponensial dengan mean 15 menit, seorang penumpang yang sudah menunggu 20 menit tetap memiliki sisa waktu tunggu rata-rata 15 menit lagi. Latihan: Jelaskan satu kasus nyata di industri IT yang melanggar sifat tanpa memori.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk expected value) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar expected value)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas fungsi hazard rate non-konstan secara matematis penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membantu pemilihan distribusi umur alat yang tepat pada analisis keandalan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada expected value) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA membandingkan rata-rata lebih dari dua kelompok); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai model Eksponensial untuk memperkirakan umur kendaraan tua yang tingkat kerusakannya jelas meningkat seiring usia.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model expected value)</h3></summary>
+  <summary><h3>C. Hubungan ganda Poisson dan Eksponensial</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian model teoretis untuk expected value). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil expected value) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk expected value)</li>
-    <li>Pokok kegagalan model expected value) pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk expected value). Ruang subbab sebelumnya ("Penerapan expected value) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan expected value) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai expected value)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 9C pada Bab 9 (Distribusi Eksponensial, Waktu Tunggu, dan Sifat Tanpa Memori) adalah Hubungan ganda Poisson dan Eksponensial.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian model teoretis untuk expected value). Pada akhir subbab, pembaca sanggup membedakan expected value) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk expected value).</p>
+  <p>Setelah menyelesaikan 9C, pembaca mampu berpindah dengan lancar antara pertanyaan 'berapa kejadian dalam t jam?' dan 'berapa jam sampai kejadian berikutnya?'.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai expected value) dalam model teoretis untuk expected value)</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Ekuivalensi {tidak ada kejadian dalam waktu t} = {waktu tunggu pertama &gt; t}, sehingga keduanya menghasilkan peluang e^{-lambda t}.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: expected value) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>N(t) ~ Poisson(lambda * t) jika dan hanya jika waktu antar-kedatangan T_i ~ Eksponensial(lambda) independen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada expected value) bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal expected value) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa konsistensi jawaban di Python dengan membandingkan poisson.pmf(0, lam*t) dan expon.sf(t, scale=1/lam).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk expected value) diambil kasus yang memuat expected value), lalu expected value) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data expected value) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga expected value) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dengan laju lambda = 2 transaksi/menit, peluang 0 transaksi dalam 3 menit (poisson.pmf(0, 6) ≈ 0,00248) persis sama dengan peluang waktu tunggu transaksi berikutnya &gt; 3 menit (expon.sf(3, scale=0.5) ≈ 0,00248). Latihan: Jika waktu tunggu rata-rata 20 menit, berapa nilai laju lambda per jam?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk expected value). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model expected value)") dan subbab berikutnya ("Pertanyaan terbuka terkait expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proses perbaharuan (renewal theory) lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk expected value) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengikat Bab 7 dan Bab 9 menjadi satu kerangka proses kedatangan utuh.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada expected value), kekeliruan khas pembaca adalah tertukar antara expected value) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghitung laju Poisson per jam lalu salah menggunakan mean Eksponensial dalam satuan menit.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait expected value)</h3></summary>
+  <summary><h3>D. Minimum variabel Eksponensial dan keandalan sistem seri</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian model teoretis untuk expected value). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil expected value) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait expected value) dalam model teoretis untuk expected value)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk expected value). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai expected value)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan expected value)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 9D pada Bab 9 (Distribusi Eksponensial, Waktu Tunggu, dan Sifat Tanpa Memori) adalah Minimum variabel Eksponensial dan keandalan sistem seri.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian model teoretis untuk expected value). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai expected value) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 9D, pembaca mampu menghitung laju kegagalan gabungan dari beberapa komponen independen yang harus menyala bersamaan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan expected value) dalam model teoretis untuk expected value)</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Jika T_i ~ Exp(lambda_i) independen, maka min(T_1, ..., T_n) ~ Exp(sum lambda_i).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk n komponen identik ber-laju lambda, waktu sampai kegagalan pertama ber-mean 1 / (n * lambda).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jumlahkan laju kegagalan semua komponen dalam rangkaian seri untuk memperoleh laju kegagalan sistem secara keseluruhan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Satu server punya waktu rata-rata antar-gangguan (MTBF) 100 hari (lambda = 0,01/hari). Jika sistem butuh 5 server independen menyala semua, laju gangguan sistem menjadi 0,05/hari sehingga MTBF sistem turun menjadi 20 hari. Latihan: Hitung peluang seluruh 5 server bebas gangguan selama 10 hari berturut-turut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk expected value). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait expected value)") dan subbab berikutnya ("Sintesis sementara mengenai expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sistem redundansi paralel dengan perbaikan tidak dibahas secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
+  <p>Relevan untuk analisis SLA infrastruktur cloud dan rekayasa risiko.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada expected value) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk expected value). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval kepercayaan adalah margin keamanan bagi eksekutif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira menambah komponen seri membuat sistem lebih tahan lama padahal justru memperpendek waktu hingga kegagalan pertama.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai expected value)</h3></summary>
+  <summary><h3>E. Kapan beralih ke distribusi Gamma dan Weibull</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 9E pada Bab 9 (Distribusi Eksponensial, Waktu Tunggu, dan Sifat Tanpa Memori) adalah Kapan beralih ke distribusi Gamma dan Weibull.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian model teoretis untuk expected value). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai expected value) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 9E, pembaca mampu mengenali keterbatasan Eksponensial dan kapan distribusi waktu tunggu lebih fleksibel dibutuhkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai expected value) dalam model teoretis untuk expected value)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Gamma untuk waktu tunggu hingga kejadian ke-k (jumlah k Eksponensial identik), serta Weibull untuk laju kegagalan meningkat/menurun.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah expected value), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk kejadian ke-k pada laju lambda, Gamma(alpha=k, rate=lambda) memiliki mean k/lambda dan variansi k/lambda^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks expected value).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada expected value), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa koefisien variasi CV = std/mean data durasi; pada Eksponensial nilainya selalu mendekati 1,0. Jika CV jauh berbeda dari 1, pertimbangkan Gamma atau Weibull.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk expected value) yang memuat expected value): diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada expected value) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada expected value) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada expected value), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Waktu melayani 1 pelanggan bersifat Eksponensial (mean 3 menit, std 3 menit, CV=1). Waktu total melayani 4 pelanggan beruntun menjadi Gamma dengan mean 12 menit dan std 6 menit (CV=0,5). Latihan: Apa arti jika data waktu kerusakan mesin memiliki CV = 0,3?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk expected value) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Estimasi parameter maximum likelihood Weibull dibahas di buku statistika lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk expected value) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan expected value)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan wawasan distribusi konjugat Gamma-Poisson untuk pemodelan Bayesian Bab 12.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memakai distribusi Eksponensial untuk waktu penyelesaian total proyek multi-tahap padahal CV-nya jauh di bawah 1.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Contoh penerapan gagasan expected value)</h2></summary>
+<summary><h2>Bab 10: Distribusi Uniform, Transformasi Kontinu, dan Momen</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian expected value) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar expected value); Bukti, data, dan contoh pendukung expected value); Penerapan expected value) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan expected value) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian expected value) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian contoh penerapan gagasan expected value). Pada akhir subbab, pembaca sanggup membedakan expected value) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan expected value).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian expected value) dalam contoh penerapan gagasan expected value)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: expected value) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada expected value) bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal expected value) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan expected value) diambil kasus yang memuat expected value), lalu expected value) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data expected value) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga expected value) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan expected value). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, expected value) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan expected value). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan expected value) dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini melengkapi pemahaman variabel kontinu melalui distribusi Uniform sebagai pembangkit angka acak universal, transformasi sederhana, dan ringkasan momen kemencengan serta kurtosis.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar expected value)</h3></summary>
+  <summary><h3>A. Distribusi Uniform kontinu dan peluang proporsional panjang</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 10A pada Bab 10 (Distribusi Uniform, Transformasi Kontinu, dan Momen) adalah Distribusi Uniform kontinu dan peluang proporsional panjang.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian contoh penerapan gagasan expected value). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai expected value) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 10A, pembaca mampu memodelkan ketidakpastian penuh di dalam suatu rentang tertutup [a, b] tanpa nilai yang lebih disukai.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan expected value)</li>
-    <li>Pokok hubungan dasar expected value) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>PDF konstan 1/(b-a), CDF linear (x-a)/(b-a), mean (a+b)/2, variansi (b-a)^2/12, dan scipy.stats.uniform(loc=a, scale=b-a).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(c &lt;= X &lt;= d) = (d - c) / (b - a) untuk a &lt;= c &lt;= d &lt;= b.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ingat selalu bahwa parameter scale pada scipy.stats.uniform adalah lebar rentang (b - a), bukan batas atas b.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika bus tiba seragam antara menit ke-0 sampai ke-20, peluang menunggu kurang dari 5 menit adalah 5/20 = 0,25. Di SciPy ditulis uniform.cdf(5, loc=0, scale=20). Latihan: Hitung mean dan simpangan baku waktu tunggu tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan expected value). Ruang subbab sebelumnya ("Pengertian expected value) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas distribusi Uniform pada ruang berdimensi tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian expected value) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar metode transformasi invers untuk simulasi Monte Carlo.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada expected value) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan expected value). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem klasifikasi memprediksi kategori; regresi memprediksi angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasukkan batas atas b sebagai argumen scale= padahal yang diminta SciPy adalah lebar b - a.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung expected value)</h3></summary>
+  <summary><h3>B. Transformasi Invers CDF (Universality of the Uniform)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian contoh penerapan gagasan expected value). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai expected value) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan expected value)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung expected value) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah expected value), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks expected value).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada expected value), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan expected value) yang memuat expected value): diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada expected value) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada expected value) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada expected value), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan expected value). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar expected value)") dan subbab berikutnya ("Penerapan expected value) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan expected value) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan expected value) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 10B pada Bab 10 (Distribusi Uniform, Transformasi Kontinu, dan Momen) adalah Transformasi Invers CDF (Universality of the Uniform).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian contoh penerapan gagasan expected value). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai expected value) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 10B, pembaca mampu membangkitkan sampel dari distribusi kontinu apa pun hanya dari bilangan acak Uniform(0, 1).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan expected value) pada kasus nyata dalam contoh penerapan gagasan expected value)</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Jika U ~ Uniform(0, 1) dan F adalah CDF kontinu meningkat tegas, maka X = F^{-1}(U) mengikuti distribusi F.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah expected value), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (expected value)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan expected value) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk Eksponensial(lambda): X = -(1/lambda) ln(1 - U).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks expected value).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada expected value), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ambil sampel seragam U dengan rng.random(N), lalu umpankan ke fungsi .ppf(U) pada objek distribusi SciPy.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan expected value) yang memuat expected value): diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada expected value) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada expected value) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada expected value), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dengan u = 0,75 dan lambda = 2/jam, transformasi invers memberi waktu tunggu t = -0,5 x ln(0,25) ≈ 0,693 jam (41,6 menit). Latihan: Tentukan nilai U yang menghasilkan median (persentil ke-50) dari sembarang distribusi kontinu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan expected value). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung expected value)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma rejection sampling lanjutan tidak dibahas di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan mekanisme internal bagaimana fungsi .rvs() membangkitkan sampel acak.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada expected value) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA membandingkan rata-rata lebih dari dua kelompok); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung ln(0) saat nilai batas tepat U = 1,0 tanpa memakai 1 - U yang aman secara numerik.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai expected value)</h3></summary>
+  <summary><h3>C. Hukum peluang total versi kontinu dan distribusi campuran</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 10C pada Bab 10 (Distribusi Uniform, Transformasi Kontinu, dan Momen) adalah Hukum peluang total versi kontinu dan distribusi campuran.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian contoh penerapan gagasan expected value). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok expected value) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 10C, pembaca mampu memodelkan populasi yang merupakan gabungan beberapa segmen berbeda seperti pelanggan ritel dan grosir.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai expected value) dalam contoh penerapan gagasan expected value)</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Mixture distribution: f(x) = w_1 f_1(x) + w_2 f_2(x) dengan bobot w_1 + w_2 = 1.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah expected value), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rata-rata campuran = w_1 mu_1 + w_2 mu_2, sedangkan variansi campuran mencakup juga jarak antar rata-rata kedua segmen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks expected value).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada expected value), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Simulasikan dua tahap: pilih komponen segmen menurut bobot w_i, lalu tarik nilai x dari distribusi komponen segmen tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan expected value) yang memuat expected value): diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada expected value) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada expected value) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada expected value), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Waktu baca artikel terdiri dari 60% pembaca sekilas ~ N(30, 5^2) detik dan 40% pembaca mendalam ~ N(180, 30^2) detik. Rata-rata gabungan adalah 0,6(30) + 0,4(180) = 90 detik meski hampir tidak ada pembaca yang membaca tepat 90 detik. Latihan: Mengapa histogram distribusi campuran sering terlihat bermodus dua?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan expected value). Ruang subbab sebelumnya ("Penerapan expected value) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Estimasi EM untuk Gaussian Mixture Model dibahas di buku pembelajaran mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan expected value) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan pemodelan kontinu dengan segmentasi pelanggan dunia nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada expected value) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memaksakan satu distribusi Normal tunggal pada populasi campuran sehingga prediksi pusat justru mendarat di area kosong.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang expected value)</h3></summary>
+  <summary><h3>D. Momen distribusi: skewness dan kurtosis secara probabilistik</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 10D pada Bab 10 (Distribusi Uniform, Transformasi Kontinu, dan Momen) adalah Momen distribusi: skewness dan kurtosis secara probabilistik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian contoh penerapan gagasan expected value). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok expected value) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 10D, pembaca mampu mengukur ketidaksimetrian dan ketebalan ekor distribusi teoretis melampaui mean dan variansi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang expected value) dalam contoh penerapan gagasan expected value)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Momen pusat ke-3 (skewness) dan ke-4 (excess kurtosis), referensi kurtosis berlebih Normal = 0, dan distribusi berekor berat.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: expected value) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Skew = E[((X - mu)/sigma)^3]; Excess Kurtosis = E[((X - mu)/sigma)^4] - 3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada expected value) bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal expected value) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan momen teoretis .stats(moments='mvsk') di SciPy terhadap momen empiris data untuk menilai kecocokan bentuk ekor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan expected value) diambil kasus yang memuat expected value), lalu expected value) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data expected value) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga expected value) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Distribusi Normal memiliki skew = 0 dan excess kurtosis = 0, sedangkan Eksponensial memiliki skew = 2 dan excess kurtosis = 6 (jauh lebih miring dan berekor kanan panjang). Latihan: Apa tanda distribusi berekor lebih berat dibanding Normal?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan expected value). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai expected value)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian fungsi pembangkit momen (MGF) tidak diwajibkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan expected value) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyempurnakan pemeriksaan asumsi Normalitas dari Bab 8.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan excess kurtosis 0 dengan nilai kurtosis mentah 3 tanpa memeriksa konvensi fungsi Python.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam expected value)</h3></summary>
+  <summary><h3>E. Memahami skala, lokasi, dan transformasi linear X ke aX + b</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 10E pada Bab 10 (Distribusi Uniform, Transformasi Kontinu, dan Momen) adalah Memahami skala, lokasi, dan transformasi linear X ke aX + b.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian contoh penerapan gagasan expected value). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil expected value) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 10E, pembaca mampu memprediksi secara instan perubahan mean, variansi, dan bentuk kurva ketika variabel diubah satuannya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam expected value) dalam contoh penerapan gagasan expected value)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Konversi mata uang atau satuan waktu: E[aX+b] = aE[X]+b, Var(aX+b) = a^2 Var(X), skewness tidak berubah untuk a &gt; 0.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika X ~ N(mu, sigma^2), maka Y = aX + b ~ N(a*mu + b, a^2 sigma^2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Lakukan konversi satuan langsung pada parameter lokasi dan skala distribusi agar tidak perlu menjalankan ulang simulasi besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Bila biaya dalam USD berdistribusi N(100, 15^2) dan kurs Rp16.000/USD, biaya dalam Rupiah berdistribusi N(1.600.000, 240.000^2). Latihan: Bagaimana pengaruh menambahkan biaya tetap Rp50.000 terhadap simpangan baku biaya total?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan expected value). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Transformasi non-linear seperti exp(X) sudah dibahas di Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan expected value) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai expected value)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
+  <p>Mempermudah peralihan satuan lintas negara pada studi kasus risiko.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira mengalikan variabel dengan faktor 10 ikut mengalikan variansinya dengan 10 (padahal dikalikan 10^2 = 100).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Bukti dan data mengenai expected value)</h2></summary>
+<summary><h2>Bab 11: Distribusi Gabungan, Marginal, dan Kovariansi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian expected value) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung expected value); Penerapan expected value) pada kasus nyata; Batas keabsahan dan kegagalan model expected value). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai expected value) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian expected value) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian bukti dan data mengenai expected value). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok expected value) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian expected value) dalam bukti dan data mengenai expected value)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai expected value). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, expected value) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai expected value). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memperluas analisis dari satu variabel acak menjadi dua atau lebih variabel yang berinteraksi, termasuk cara mengukur ketergantungan linear lewat kovariansi dan korelasi.</p>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung expected value)</h3></summary>
+  <summary><h3>A. Distribusi gabungan (joint) dan marginalisasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian bukti dan data mengenai expected value). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai expected value) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai expected value)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung expected value) pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: expected value) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada expected value) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal expected value) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai expected value) diambil kasus yang memuat expected value), lalu expected value) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data expected value) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga expected value) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai expected value) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian expected value) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan expected value) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian expected value) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan expected value) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai expected value) dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan expected value) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 11A pada Bab 11 (Distribusi Gabungan, Marginal, dan Kovariansi) adalah Distribusi gabungan (joint) dan marginalisasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian bukti dan data mengenai expected value). Pada akhir subbab, pembaca sanggup membedakan expected value) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai expected value).</p>
+  <p>Setelah menyelesaikan 11A, pembaca mampu mengekstrak distribusi satu variabel tunggal dari tabel peluang gabungan dua variabel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan expected value) pada kasus nyata dalam bukti dan data mengenai expected value)</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>PMF gabungan p_{X,Y}(x, y), penjumlahan baris/kolom untuk memperoleh marginal p_X(x) dan p_Y(y), serta syarat total 1.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>p_X(x) = sum_y p_{X,Y}(x, y); p_Y(y) = sum_x p_{X,Y}(x, y).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Susun tabel kisi (x sebagai baris, y sebagai kolom), lalu jumlahkan ke samping untuk marginal X dan ke bawah untuk marginal Y.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Tabel gabungan perangkat (Mobile/Desktop) dan status beli (Ya/Tidak): Mobile-Ya 0,20, Mobile-Tidak 0,40, Desktop-Ya 0,16, Desktop-Tidak 0,24. Marginal P(Mobile) = 0,60 dan P(Ya) = 0,36. Latihan: Hitung P(Ya | Mobile) dan P(Ya | Desktop) dari tabel yang sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai expected value). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung expected value)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Integral ganda kontinu tidak dibahas di luar intuisi luas volume.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
+  <p>Menjadi fondasi analisis tabel kontingensi dan korelasi risiko.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada expected value) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai expected value). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data pemahaman mendahului pemodelan dalam CRISP-DM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyamakan peluang gabungan P(X, Y) dengan peluang bersyarat P(X | Y).</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model expected value)</h3></summary>
+  <summary><h3>B. Independensi variabel acak dan syarat faktorisasi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 11B pada Bab 11 (Distribusi Gabungan, Marginal, dan Kovariansi) adalah Independensi variabel acak dan syarat faktorisasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian bukti dan data mengenai expected value). Pada akhir subbab, pembaca sanggup membedakan expected value) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai expected value).</p>
+  <p>Setelah menyelesaikan 11B, pembaca mampu menguji apakah dua variabel acak tidak saling memengaruhi pada seluruh pasangan nilai.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai expected value)</li>
-    <li>Pokok kegagalan model expected value) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Syarat p_{X,Y}(x, y) = p_X(x) p_Y(y) untuk semua (x, y); konsekuensi E[XY] = E[X]E[Y].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah expected value), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika satu saja sel melanggar p_{X,Y}(x, y) = p_X(x) p_Y(y), maka X dan Y tidak independen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks expected value).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada expected value), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan nilai tabel gabungan aktual dengan perkalian marginal p_X(x) * p_Y(y) di Python menggunakan np.allclose().</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai expected value) yang memuat expected value): diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada expected value) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada expected value) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada expected value), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada tabel Bab 10A, P(Mobile) x P(Ya) = 0,60 x 0,36 = 0,216, berbeda dari aktual P(Mobile, Ya) = 0,20. Jadi perangkat dan status beli tidak independen. Latihan: Mengapa P(X, Y) yang cocok pada satu sel belum cukup membuktikan independensi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai expected value). Ruang subbab sebelumnya ("Penerapan expected value) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas uji independensi sampel chi-square (dibahas di Buku 19).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan expected value) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi prasyarat penyederhanaan variansi penjumlahan variabel.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tak berkorelasi (korelasi = 0) otomatis berarti independen pada hubungan melengkung.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait expected value)</h3></summary>
+  <summary><h3>C. Kovariansi dan korelasi Pearson secara probabilistik</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 11C pada Bab 11 (Distribusi Gabungan, Marginal, dan Kovariansi) adalah Kovariansi dan korelasi Pearson secara probabilistik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian bukti dan data mengenai expected value). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok expected value) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 11C, pembaca mampu mengukur arah serta kekuatan keterkaitan linear antara dua variabel acak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait expected value) dalam bukti dan data mengenai expected value)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Cov(X, Y) = E[(X - mu_X)(Y - mu_Y)] = E[XY] - E[X]E[Y]; korelasi rho = Cov(X, Y) / (SD(X) SD(Y)).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: expected value) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (expected value)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai expected value) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rentang korelasi teoretis selalu -1 &lt;= rho &lt;= 1; nilai |rho| = 1 hanya terjadi bila Y = aX + b sempurna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada expected value) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal expected value) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan kovariansi untuk menghitung variansi jumlah portofolio, dan korelasi rho untuk komunikasi lintas satuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai expected value) diambil kasus yang memuat expected value), lalu expected value) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data expected value) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga expected value) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika E[X] = 0, E[Y] = 0, X seragam pada {-1, 0, 1}, dan Y = X^2, maka Cov(X, Y) = E[X^3] - 0 = 0 meskipun Y ditentukan penuh oleh X. Latihan: Hitung Var(X + Y) bila Var(X)=4, Var(Y)=9, dan rho=0,5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai expected value) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model expected value)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Matriks kovariansi berdimensi tinggi dibahas ringkas di Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai expected value) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menopang manfaat diversifikasi risiko pada Bab 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan suku 2*Cov(X, Y) saat menghitung variansi total dua aset yang bergerak bersama.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang expected value)</h3></summary>
+  <summary><h3>D. Ekspektasi bersyarat dan Hukum Ekspektasi Total</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 11D pada Bab 11 (Distribusi Gabungan, Marginal, dan Kovariansi) adalah Ekspektasi bersyarat dan Hukum Ekspektasi Total.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian bukti dan data mengenai expected value). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai expected value) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 11D, pembaca mampu menghitung rata-rata variabel rumit dengan terlebih dahulu mengkondisikan pada skenario antara.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang expected value) dalam bukti dan data mengenai expected value)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Definisi E[X | Y = y], Hukum Iterasi Ekspektasi (Adam's Law): E[E[X | Y]] = E[X].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E[X] = sum_y E[X | Y = y] P(Y = y).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Identifikasi variabel pengacau atau tipe pelanggan Y yang membuat rata-rata X mudah dihitung dalam tiap sub-grup, lalu rata-ratakan berbobot.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Toko memiliki 70% pengunjung biasa (rata-rata belanja Rp50.000) dan 30% member (rata-rata Rp150.000). Ekspektasi belanja pengunjung acak = 0,7(50.000) + 0,3(150.000) = Rp80.000. Latihan: Gunakan Adam's Law untuk menghitung rata-rata total klaim bila jumlah klaim N ~ Pois(3) dan rata-rata nilai satu klaim Rp2 juta.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai expected value) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hukum variansi total (Eve's Law) hanya diperkenalkan sebagai rumus praktis tanpa pembuktian panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai expected value) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
+  <p>Digunakan langsung untuk model agregat klaim asuransi pada Bab 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil rata-rata sederhana dari dua sub-grup tanpa menimbangnya dengan proporsi masing-masing grup.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pengenalan singkat distribusi Multinomial dan Normal Multivariat</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 11E pada Bab 11 (Distribusi Gabungan, Marginal, dan Kovariansi) adalah Pengenalan singkat distribusi Multinomial dan Normal Multivariat.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 11E, pembaca mampu mengenal perluasan alami Binomial (2 kategori) menjadi K kategori serta Normal 1D menjadi vektor berkorelasi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Parameter (n, p_1..p_K) pada Multinomial; vektor mean dan matriks kovariansi pada Normal Multivariat.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada Multinomial, sum_{j=1}^K p_j = 1 dan komponen X_i, X_j berkorelasi negatif Cov(X_i, X_j) = -n p_i p_j.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan scipy.stats.multinomial untuk memodelkan survei multi-pilihan dan multivariate_normal untuk simulasi aset berkorelasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dalam n = 100 pengunjung, 50 memilih Paket A (p=0,5), 30 Paket B (p=0,3), dan 20 Paket C (p=0,2). Ekspektasi masing-masing adalah 50, 30, dan 20 dengan korelasi negatif antar jumlah pilihan. Latihan: Mengapa jumlah pilihan A dan B pada sampel tetap n selalu berkorelasi negatif?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teori aljabar linear dekomposisi Cholesky berada di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan intuisi bagi pemodelan AI generatif dan portofolio multi-aset.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap K kategori hitungan pada ukuran sampel tetap n saling independen.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI)</h2></summary>
+<summary><h2>Bab 12: Distribusi Konjugat dan Inferensi Bayesian Praktis</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi (risk, asuransi, AI); Mekanisme aplikasi (risk, asuransi, AI) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI); Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memadukan Teorema Bayes dengan pasangan distribusi prior-likelihood yang menghasilkan posterior bentuk tertutup sehingga pembaruan parameter berlangsung dalam satu baris rumus.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi (risk, asuransi, AI)</h3></summary>
+  <summary><h3>A. Distribusi Beta sebagai model ketidakpastian peluang</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 12A pada Bab 12 (Distribusi Konjugat dan Inferensi Bayesian Praktis) adalah Distribusi Beta sebagai model ketidakpastian peluang.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (risk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 12A, pembaca mampu memodelkan keyakinan tentang suatu proporsi p dalam rentang [0, 1] secara fleksibel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok hubungan dasar aplikasi (risk pada subbab ini</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Parameter bentuk alpha (hitung sukses semu) dan beta (hitung gagal semu), Beta(1, 1) = Uniform(0, 1), mean, dan scipy.stats.beta.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (risk, asuransi, AI), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — aplikasi (risk; asuransi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E[p] = alpha / (alpha + beta); modus = (alpha - 1) / (alpha + beta - 2) untuk alpha, beta &gt; 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (risk, asuransi, AI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (risk, asuransi, AI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pilih prior Beta(alpha_0, beta_0) yang merepresentasikan pengetahuan awal sebelum data dikumpulkan, lalu periksa kuantil 5% dan 95% dengan beta.ppf().</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) yang memuat aplikasi (risk: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada aplikasi (risk, asuransi, AI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (risk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (risk, asuransi, AI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Prior Beta(2, 8) menggambarkan keyakinan awal bahwa tingkat konversi berkisar di sekitar 2/10 = 20% dengan bobot setara 10 pengamatan awal. Latihan: Hitung mean dan modus Beta(12, 38).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi (risk, asuransi, AI) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas fungsi Beta tak lengkap secara analitik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (risk, asuransi, AI) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (risk, asuransi, AI) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi prior alami bagi distribusi Binomial pada pembaruan tingkat konversi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (risk, asuransi, AI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memilih Beta(0, 0) tanpa memeriksa apakah posteriornya sah saat belum ada satu pun data sukses atau gagal.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi (risk, asuransi, AI) langkah demi langkah</h3></summary>
+  <summary><h3>B. Pasangan konjugat Beta-Binomial untuk tingkat konversi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 12B pada Bab 12 (Distribusi Konjugat dan Inferensi Bayesian Praktis) adalah Pasangan konjugat Beta-Binomial untuk tingkat konversi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI). Pada akhir subbab, pembaca sanggup membedakan aplikasi (risk dari asuransi dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI).</p>
+  <p>Setelah menyelesaikan 12B, pembaca mampu memperbarui estimasi proporsi p secara eksak begitu data k sukses dari n percobaan diterima.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (risk dalam perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Pokok AI) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Aturan pembaruan (alpha_0, beta_0) -&gt; (alpha_0 + k, beta_0 + n - k), peran bobot prior vs data, dan penyusutan ketidakpastian.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (risk, asuransi, AI) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (risk; asuransi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika p ~ Beta(alpha, beta) dan k | p ~ Binomial(n, p), maka p | k ~ Beta(alpha + k, beta + n - k).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (risk, asuransi, AI) bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (risk, asuransi, AI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cukup tambahkan jumlah sukses k ke alpha dan jumlah gagal (n-k) ke beta; semakin besar n, pengaruh prior semakin memudar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) diambil kasus yang memuat aplikasi (risk, lalu aplikasi (risk, asuransi, AI) dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (risk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (risk, asuransi, AI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dengan prior lemah Beta(1, 1), setelah melihat 18 pembelian dari 100 pengunjung, posterior menjadi Beta(19, 83) dengan mean 19/102 ≈ 18,6%. Latihan: Bandingkan mean posterior jika prior awal yang dipakai sangat kuat Beta(20, 80).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (risk, asuransi, AI)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hierarki Empirical Bayes multi-produk hanya disinggung singkat sebagai perluasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (risk, asuransi, AI)" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi tulang punggung A/B testing Bayesian dan estimasi CTR iklan di Bab 15–16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (risk, asuransi, AI), kekeliruan khas pembaca adalah tertukar antara aplikasi (risk dan asuransi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai prior sangat kuat tanpa dasar bisnis sehingga data baru ratusan observasi gagal menggeser estimasi.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a>; <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI)</h3></summary>
+  <summary><h3>C. Pasangan konjugat Gamma-Poisson untuk laju kejadian</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI). Pada akhir subbab, pembaca sanggup membedakan aplikasi (risk dari asuransi dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (risk pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (risk, asuransi, AI) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (aplikasi (risk; asuransi) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (risk, asuransi, AI) bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (risk, asuransi, AI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) diambil kasus yang memuat aplikasi (risk, lalu aplikasi (risk, asuransi, AI) dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (risk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (risk, asuransi, AI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi (risk, asuransi, AI) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (risk, asuransi, AI) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 12C pada Bab 12 (Distribusi Konjugat dan Inferensi Bayesian Praktis) adalah Pasangan konjugat Gamma-Poisson untuk laju kejadian.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (risk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 12C, pembaca mampu memperbarui estimasi laju kedatangan lambda (mis. klaim per bulan atau klik per jam) secara tertutup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (risk dalam perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Parameter Gamma(alpha, beta_rate) sebagai total kejadian awal dan total paparan waktu awal; aturan pembaruan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (risk, asuransi, AI), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (risk; asuransi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Posterior: lambda | data ~ Gamma(alpha_0 + total_kejadian, beta_0 + total_waktu).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (risk, asuransi, AI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (risk, asuransi, AI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Perhatikan bahwa scipy.stats.gamma memakai parameter scale = 1 / beta_rate, sehingga selalu lakukan konversi eksplisit sebelum memanggil fungsinya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) yang memuat aplikasi (risk: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada aplikasi (risk, asuransi, AI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (risk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (risk, asuransi, AI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Prior Gamma(alpha=2, rate=1) (mean 2 klaim/bulan). Setelah diamati 15 klaim selama 5 bulan, posterior menjadi Gamma(17, rate=6) dengan mean 17/6 ≈ 2,83 klaim/bulan. Latihan: Tentukan nilai parameter scale yang harus dimasukkan ke scipy.stats.gamma untuk posterior tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model Gamma-Poisson hierarkis penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI)" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (risk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (risk dalam perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (risk, asuransi, AI) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (risk; asuransi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (risk, asuransi, AI) bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (risk, asuransi, AI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) diambil kasus yang memuat aplikasi (risk, lalu aplikasi (risk, asuransi, AI) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (risk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (risk, asuransi, AI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (risk, asuransi, AI)" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi jembatan alami antara Poisson (Bab 7) dan penetapan tarif risiko asuransi (Bab 15).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (risk, asuransi, AI), kekeliruan khas pembaca adalah tertukar antara aplikasi (risk dan asuransi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Tertukar antara parameter rate (beta) dan parameter scale (1/beta) pada fungsi gamma SciPy.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi (risk, asuransi, AI)</h3></summary>
+  <summary><h3>D. Selang kredibel Bayesian (Credible Interval) vs selang kepercayaan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 12D pada Bab 12 (Distribusi Konjugat dan Inferensi Bayesian Praktis) adalah Selang kredibel Bayesian (Credible Interval) vs selang kepercayaan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (risk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 12D, pembaca mampu menyusun rentang ketidakpastian parameter dan menafsirkannya secara jujur tanpa tercampur istilah frequentist.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (risk dalam perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Equal-tailed interval (persentil 2,5%–97,5%), Highest Density Interval (HDI) untuk distribusi miring, dan beda makna dengan confidence interval.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (risk, asuransi, AI) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (risk; asuransi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Selang kredibel 95% [L, U] menyatakan langsung bahwa P(L &lt;= theta &lt;= U | data) = 0,95 berdasarkan model dan prior yang dipakai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (risk, asuransi, AI) diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (risk, asuransi, AI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Di Python, hitung selang kredibel equal-tailed memakai dist.ppf([0.025, 0.975]) pada objek distribusi posterior.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (risk dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada aplikasi (risk, asuransi, AI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (risk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (risk, asuransi, AI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada posterior Beta(19, 83), beta.ppf([0.025, 0.975], 19, 83) menghasilkan selang kredibel 95% sekitar [11,7%, 26,7%]. Latihan: Mengapa HDI lebih sempit daripada equal-tailed interval ketika distribusi posterior sangat menceng?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori pengujian hipotesis frequentist rinci dibahas di Buku 18–19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (risk, asuransi, AI)" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami aplikasi (risk, asuransi, AI) untuk dipakai pada bab berikutnya, "Studi kasus: conditional probability pada sistem nyata". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (risk, asuransi, AI) sebagai bahan mentahnya.</p>
+  <p>Mendukung pelaporan ketidakpastian pada pengambilan keputusan bisnis.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut selang kepercayaan frequentist 95% memiliki makna 'peluang 95% parameter ada di rentang ini' tanpa asumsi prior Bayesian.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Distribusi prediktif posterior dan pengambilan keputusan</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 12E pada Bab 12 (Distribusi Konjugat dan Inferensi Bayesian Praktis) adalah Distribusi prediktif posterior dan pengambilan keputusan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 12E, pembaca mampu memprediksi hasil pengamatan masa depan sambil memperhitungkan ketidakpastian parameter theta.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Integrasi parameter posterior ke likelihood masa depan; simulasi dua tahap (tarik theta dari posterior, lalu tarik data baru).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P(X_baru | data) = integral P(X_baru | theta) P(theta | data) d_theta.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan simulasi Python: ambil 20.000 sampel theta dari distribusi posterior, lalu umpankan array theta tersebut ke rng.binomial() atau rng.poisson().</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk memprediksi jumlah pembelian pada 50 pengunjung besok dari posterior p ~ Beta(19, 83), simulasi 20.000 sampel menghasilkan rentang prediksi jauh lebih lebar daripada jika p diasumsikan pasti 0,186. Latihan: Mengapa mengabaikan ketidakpastian parameter selalu meremehkan risiko ekstrem?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Derivasi analitik distribusi Beta-Binomial prediktif tidak diwajibkan untuk praktik dasar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan inferensi parameter ke perhitungan ekspektasi kerugian di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memasukkan rata-rata posterior ke rumus prediksi sehingga membuang seluruh ketidakpastian estimasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan singkat: pendekatan Bayesian vs Frequentist</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 12F pada Bab 12 (Distribusi Konjugat dan Inferensi Bayesian Praktis) adalah Perbandingan singkat: pendekatan Bayesian vs Frequentist.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 12F, pembaca mampu memilih paradigma analisis yang paling cocok dengan sifat masalah, ketersediaan prior, dan ukuran data.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kapan prior objektif/informatif membantu (sampel kecil, masalah langka), kapan keduanya memberi angka hampir sama (sampel sangat besar).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat ukuran sampel N besar, kontribusi prior lemah mendekati nol sehingga estimasi Bayesian dan maximum likelihood konvergen.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih pendekatan Bayesian bila butuh pembaruan berurutan, keputusan berbasis kerugian (loss), atau data awal sedikit; patuhi protokol uji frequentist bila standar regulasi mewajibkannya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada eksperimen dengan 50.000 pengunjung per varian, estimasi konversi Beta(1,1) posterior dan proporsi sampel MLE berbeda kurang dari 0,01%. Latihan: Sebutkan 1 skenario di mana informasi prior historis sangat membantu pengambilan keputusan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perdebatan filsafat statistika secara panjang lebar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga pandangan seimbang antara buku ini, Buku 19 (Inferensi), dan Buku 21 (A/B Testing).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pendekatan Bayesian kebal terhadap bias karena selalu bergantung pada kualitas pilihan prior dan likelihood.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a>; <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Studi kasus: conditional probability pada sistem nyata</h2></summary>
+<summary><h2>Bab 13: Hukum Bilangan Besar dan Teorema Limit Pusat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar conditional probability; Mekanisme conditional probability langkah demi langkah; Batas keabsahan dan kegagalan model conditional probability; Salah tafsir yang lazim mengenai conditional probability. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: conditional probability pada sistem nyata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan dua teorema penopang utama statistika terapan: mengapa rata-rata sampel menstabil dan mengapa kurva Normal muncul di mana-mana.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar conditional probability</h3></summary>
+  <summary><h3>A. Hukum Bilangan Besar (Law of Large Numbers)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 13A pada Bab 13 (Hukum Bilangan Besar dan Teorema Limit Pusat) adalah Hukum Bilangan Besar (Law of Large Numbers).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian studi kasus: conditional probability pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: conditional probability pada sistem nyata.</p>
+  <p>Setelah menyelesaikan 13A, pembaca mampu memahami mengapa rata-rata sampel jangka panjang mendekati nilai harapan teoretis seiring bertambahnya ukuran sampel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: conditional probability pada sistem nyata</li>
-    <li>Pokok hubungan dasar conditional probability pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Beda versi lemah (WLLN) dan intuisi versi kuat (SLLN), konvergensi bukan berarti 'giliran menang' (gambler's fallacy).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: conditional probability pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>X_bar_n = (1/n) sum X_i menuju mu saat n -&gt; takhingga, untuk sampel i.i.d. dengan mean terhingga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Visualisasikan lintasan running mean dari simulasi lemparan koin atau klaim asuransi untuk melihat penurunan simpangan bertahap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: conditional probability pada sistem nyata diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dalam 10 lemparan koin, proporsi angka sering meleset ke 0,30 atau 0,70; pada 10.000 lemparan, selisih dari 0,50 biasanya kurang dari 0,01. Latihan: Jelaskan mengapa gambler's fallacy keliru mengira 5 kali berturut-turut angka menaikkan peluang gambar pada lemparan ke-6.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: conditional probability pada sistem nyata. Ruang subbab berikutnya ("Mekanisme conditional probability langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas distribusi berekor sangat berat (Cauchy) yang tidak memiliki mean terhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, conditional probability meletakkan bekal bagi seluruh rangkaian studi kasus: conditional probability pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme conditional probability langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan studi kasus: conditional probability pada sistem nyata dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan keandalan simulasi Monte Carlo (Bab 1) dan premi rata-rata asuransi (Bab 15).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada conditional probability, kekeliruan khas pembaca adalah tertukar antara conditional probability dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira hasil masa lalu wajib 'dibalas' agar rata-rata kembali seimbang pada percobaan berikutnya.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.oreilly.com/library/view/introduction-to-probability/9781466575578/">Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme conditional probability langkah demi langkah</h3></summary>
+  <summary><h3>B. Teorema Limit Pusat (Central Limit Theorem)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 13B pada Bab 13 (Hukum Bilangan Besar dan Teorema Limit Pusat) adalah Teorema Limit Pusat (Central Limit Theorem).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian studi kasus: conditional probability pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok conditional probability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 13B, pembaca mampu menjelaskan mengapa distribusi rata-rata sampel mendekati Normal meskipun distribusi data asalnya miring atau diskrit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme conditional probability langkah demi langkah dalam studi kasus: conditional probability pada sistem nyata</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Syarat sampel i.i.d. dengan variansi terhingga, distribusi sampling X_bar_n ~ N(mu, sigma^2/n), dan peran ukuran sampel n &gt;= 30 sebagai aturan praktis.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: conditional probability pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Standard Error (SE) = sigma / sqrt(n).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Perhatikan apakah distribusi asal sangat miring ekstrem; untuk data berekor sangat berat, butuh n jauh lebih besar daripada 30 agar rata-ratanya tampak Normal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Waktu tunggu Eksponensial(mean=10, std=10) sangat miring kanan. Namun rata-rata dari n = 100 waktu tunggu mendekati N(10, 1^2) karena SE = 10/sqrt(100) = 1. Latihan: Berapa kali lipat sampel harus ditambah untuk memangkas standard error menjadi seperempatnya?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: conditional probability pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar conditional probability") dan subbab berikutnya ("Batas keabsahan dan kegagalan model conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian melalui fungsi pembangkit momen (MGF) tidak diwajibkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
+  <p>Menjadi penghubung langsung menuju selang kepercayaan di Buku 18–19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada conditional probability rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: conditional probability pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval kepercayaan adalah margin keamanan bagi eksekutif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Tertukar antara simpangan baku populasi sigma (sebaran individu) dan standard error sigma/sqrt(n) (sebaran rata-rata).</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model conditional probability</h3></summary>
+  <summary><h3>C. Simulasi konvergensi CLT di Python</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian studi kasus: conditional probability pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil conditional probability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: conditional probability pada sistem nyata</li>
-    <li>Pokok kegagalan model conditional probability pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: conditional probability pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: conditional probability pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme conditional probability langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme conditional probability langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai conditional probability</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 13C pada Bab 13 (Hukum Bilangan Besar dan Teorema Limit Pusat) adalah Simulasi konvergensi CLT di Python.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian studi kasus: conditional probability pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: conditional probability pada sistem nyata.</p>
+  <p>Setelah menyelesaikan 13C, pembaca mampu membangun bukti visual langsung bahwa penjumlahan sampel dari distribusi Uniform, Binomial, dan Eksponensial membentuk lonceng Normal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai conditional probability dalam studi kasus: conditional probability pada sistem nyata</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Pembangkitan matriks (n_simulasi, n_sampel), rata-rata per baris, overlay kurva PDF Normal teoretis, dan inspeksi skewness.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: conditional probability pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Skewness rata-rata sampel n observasi menyusut sebesar factor 1 / sqrt(n) dibanding skewness distribusi asal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan histogram rata-rata sampel untuk n = 2, n = 10, n = 30, dan n = 100 dalam satu kisi 2x2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: conditional probability pada sistem nyata yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada distribusi Eksponensial (skew = 2,0), rata-rata sampel n = 4 memiliki skew ≈ 1,0, sedangkan pada n = 100 skew turun menjadi ≈ 0,20 sehingga tampak sangat simetris. Latihan: Mengapa rata-rata sampel dari distribusi Bernoulli(p=0,01) masih tampak miring pada n = 30?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: conditional probability pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model conditional probability") dan subbab berikutnya ("Sejarah singkat pemahaman tentang conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas metode bootstrap nonparametrik secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkuat intuisi praktis menggunakan NumPy dari Buku 22.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada conditional probability ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (uji chi-kuadrat menguji hubungan variabel kategorikal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya menjalankan CLT sekali tanpa mengulanginya ribuan kali sehingga histogram tetap tampak kasar.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a>; <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang conditional probability</h3></summary>
+  <summary><h3>D. Kapan CLT gagal atau lambat konvergen</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian studi kasus: conditional probability pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai conditional probability — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang conditional probability dalam studi kasus: conditional probability pada sistem nyata</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: conditional probability pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: conditional probability pada sistem nyata diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: conditional probability pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai conditional probability") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan studi kasus: conditional probability pada sistem nyata dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan conditional probability</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 13D pada Bab 13 (Hukum Bilangan Besar dan Teorema Limit Pusat) adalah Kapan CLT gagal atau lambat konvergen.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian studi kasus: conditional probability pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok conditional probability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 13D, pembaca mampu mengenali risiko ketergantungan antar observasi dan ekor super berat yang merusak pendekatan Normal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan conditional probability dalam studi kasus: conditional probability pada sistem nyata</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Ketergantungan deret waktu (autokorelasi), klasterisasi pengguna, serta distribusi berekor tebal (Pareto dengan alpha &lt;= 2).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada studi kasus: conditional probability pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika data memiliki korelasi positif antar observasi berturutan, variansi rata-rata sebenarnya jauh lebih besar daripada sigma^2/n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa independensi sumber data dan stabilitas variansi sebelum mempercayai batas normalitas 2 standard error.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada gangguan jaringan massal, 1.000 klaim jatuh bersamaan dalam satu jam akibat satu kejadian bencana; menganggapnya 1.000 sampel independen membuat estimasi risiko keliru parah. Latihan: Sebutkan 2 situasi bisnis nyata di mana asumsi i.i.d. dilanggar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: conditional probability pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang conditional probability") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode koreksi Newey-West dan teori nilai ekstrem (EVT) dibahas di buku lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
+  <p>Menjaga sikap kritis saat memodelkan risiko asuransi pada Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada conditional probability rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: conditional probability pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghitung SE memakai rumus standar pada data berulang dari pelanggan yang sama.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam conditional probability</h3></summary>
+  <summary><h3>E. Hukum akar kuadrat waktu dan implikasi praktis bagi sampel</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 13E pada Bab 13 (Hukum Bilangan Besar dan Teorema Limit Pusat) adalah Hukum akar kuadrat waktu dan implikasi praktis bagi sampel.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian studi kasus: conditional probability pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai conditional probability — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 13E, pembaca mampu mengukur trade-off biaya pengumpulan data terhadap penurunan ketidakpastian estimasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam conditional probability dalam studi kasus: conditional probability pada sistem nyata</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Penurunan galat proporsional terhadap 1/sqrt(n), implikasi hasil yang semakin mengecil (diminishing returns) pada penambahan sampel.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: conditional probability pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk memangkas setengah lebar interval ketidakpastian, ukuran sampel harus diperbesar 4 kali lipat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan rumus biaya-manfaat sebelum menuntut sampel raksasa jika tambahan presisi kecil tidak lagi mengubah keputusan bisnis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: conditional probability pada sistem nyata yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Menaikkan sampel survei dari n = 400 menjadi n = 1.600 menurunkan margin of error proporsi dari sekitar ±4,9% menjadi ±2,5%, tetapi membutuhkan 4 kali biaya. Latihan: Berapa sampel dibutuhkan untuk memangkas galat dari ±5% menjadi ±1%?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: conditional probability pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan power analisis A/B testing rinci dibahas di Buku 21.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: conditional probability pada sistem nyata untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memberi tolok ukur praktis pada desain riset dan pemodelan risiko.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan menggandakan jumlah sampel akan memotong setengah ketidakpastian (padahal hanya memotong ~29%).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial</h2></summary>
+<summary><h2>Bab 14: Simulasi Probabilistik, Bootstrap, dan Resampling</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian probabilitas (Bayes theorem, distribusi: normal, binomial dan kedudukannya dalam bab ini; Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata; Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial; Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian probabilitas (Bayes theorem, distribusi: normal, binomial dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok probabilitas (Bayes theorem tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian probabilitas (Bayes theorem dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti probabilitas (Bayes theorem, distribusi: normal, binomial sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Istilah penyusunnya — probabilitas (Bayes theorem; distribusi: normal; binomial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur probabilitas (Bayes theorem, distribusi: normal, binomial diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi probabilitas (Bayes theorem, distribusi: normal, binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus probabilitas (Bayes theorem dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada probabilitas (Bayes theorem, distribusi: normal, binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data probabilitas (Bayes theorem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang probabilitas (Bayes theorem, distribusi: normal, binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, probabilitas (Bayes theorem, distribusi: normal, binomial meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Ke depan, hasilnya diteruskan ke "Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil probabilitas (Bayes theorem, distribusi: normal, binomial sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini mengajarkan cara memecahkan masalah peluang yang rumit secara analitik menggunakan simulasi komputer dan pustaka SciPy secara efisien.</p>
 
   <details>
-  <summary><h3>B. Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata</h3></summary>
+  <summary><h3>A. Alur kerja simulasi Monte Carlo untuk keputusan bisnis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 14A pada Bab 14 (Simulasi Probabilistik, Bootstrap, dan Resampling) adalah Alur kerja simulasi Monte Carlo untuk keputusan bisnis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok probabilitas (Bayes theorem tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 14A, pembaca mampu menerjemahkan model ketidakpastian berantai menjadi simulasi ribuan skenario laba atau biaya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan probabilitas (Bayes theorem dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Pemilihan distribusi input, pembangkitan sampel bervektor, evaluasi fungsi keluaran, dan pelaporan persentil risiko.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: probabilitas (Bayes theorem, distribusi: normal, binomial dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — probabilitas (Bayes theorem; distribusi: normal; binomial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk N simulasi independen, peluang rugi diestimasi dengan mean(laba &lt; 0).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada probabilitas (Bayes theorem, distribusi: normal, binomial bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal probabilitas (Bayes theorem, distribusi: normal, binomial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bangun prototipe deterministik dulu dengan angka rata-rata, baru ganti setiap variabel tak pasti dengan distribusi peluang di NumPy.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial diambil kasus yang memuat probabilitas (Bayes theorem, lalu probabilitas (Bayes theorem, distribusi: normal, binomial dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data probabilitas (Bayes theorem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga probabilitas (Bayes theorem, distribusi: normal, binomial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Laba peluncuran produk = (permintaan x margin) - biaya tetap. Jika permintaan ~ N(1000, 250^2), margin Rp50.000, dan biaya tetap Rp35 juta, simulasi 50.000 skenario menghitung peluang rugi ≈ 11,5%. Latihan: Bagaimana cara memasukkan korelasi antara harga jual dan jumlah permintaan dalam simulasi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Pengertian probabilitas (Bayes theorem, distribusi: normal, binomial dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optimasi portofolio stokastik lanjutan tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian probabilitas (Bayes theorem, distribusi: normal, binomial dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan langsung pada pemodelan kerugian total di Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada probabilitas (Bayes theorem, distribusi: normal, binomial, kekeliruan khas pembaca adalah tertukar antara probabilitas (Bayes theorem dan distribusi: normal, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan model nilai rata-rata tunggal (flaw of averages) yang menutupi peluang rugi nyata.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
+  <summary><h3>B. Pengenalan keluarga fungsi scipy.stats</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok probabilitas (Bayes theorem tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok kegagalan model probabilitas (Bayes theorem pada subbab ini</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: probabilitas (Bayes theorem, distribusi: normal, binomial dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (probabilitas (Bayes theorem; distribusi: normal; binomial) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada probabilitas (Bayes theorem, distribusi: normal, binomial bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal probabilitas (Bayes theorem, distribusi: normal, binomial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial diambil kasus yang memuat probabilitas (Bayes theorem, lalu probabilitas (Bayes theorem, distribusi: normal, binomial dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data probabilitas (Bayes theorem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga probabilitas (Bayes theorem, distribusi: normal, binomial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 14B pada Bab 14 (Simulasi Probabilistik, Bootstrap, dan Resampling) adalah Pengenalan keluarga fungsi scipy.stats.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai probabilitas (Bayes theorem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 14B, pembaca mampu menguasai pola seragam API SciPy untuk setiap distribusi: pdf/pmf, cdf, sf, ppf, mean, var, dan rvs.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang probabilitas (Bayes theorem dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Objek distribusi beku (frozen distribution), konsistensi argumen loc dan scale, serta pengecekan dukungan numerik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti probabilitas (Bayes theorem, distribusi: normal, binomial sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (probabilitas (Bayes theorem; distribusi: normal; binomial) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>dist = stats.norm(loc=mu, scale=sigma) membungkus parameter sekali agar bisa dipanggil berulang: dist.cdf(), dist.ppf(), dist.rvs(size=...).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur probabilitas (Bayes theorem, distribusi: normal, binomial diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi probabilitas (Bayes theorem, distribusi: normal, binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu verifikasi arti parameter pada dokumentasi resmi SciPy (terutama expon, gamma, dan lognorm) sebelum menjalankan perhitungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus probabilitas (Bayes theorem dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada probabilitas (Bayes theorem, distribusi: normal, binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data probabilitas (Bayes theorem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang probabilitas (Bayes theorem, distribusi: normal, binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk membandingkan probabilitas ekor atas, gunakan dist.sf(x) alih-alih 1 - dist.cdf(x) guna menjaga presisi titik mengambang pada peluang sangat kecil seperti 10^{-8}. Latihan: Sebutkan fungsi SciPy yang tepat untuk mengambil sampel acak dari distribusi Binomial.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Estimasi MLE otomatis dist.fit() dibahas secara hati-hati di subbab berikutnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil probabilitas (Bayes theorem, distribusi: normal, binomial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai probabilitas (Bayes theorem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan probabilitas (Bayes theorem dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: probabilitas (Bayes theorem, distribusi: normal, binomial dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada probabilitas (Bayes theorem, distribusi: normal, binomial bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal probabilitas (Bayes theorem, distribusi: normal, binomial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial diambil kasus yang memuat probabilitas (Bayes theorem, lalu probabilitas (Bayes theorem, distribusi: normal, binomial dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data probabilitas (Bayes theorem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga probabilitas (Bayes theorem, distribusi: normal, binomial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi kotak perkakas komputasi standar bagi seluruh distribusi Bab 5–12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada probabilitas (Bayes theorem, distribusi: normal, binomial, kekeliruan khas pembaca adalah tertukar antara probabilitas (Bayes theorem dan distribusi: normal, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menerka-nerka urutan parameter posisional fungsi distribusi SciPy tanpa menyebut nama argumen.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
+  <summary><h3>C. Mencocokkan distribusi teoretis ke data empiris</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 14C pada Bab 14 (Simulasi Probabilistik, Bootstrap, dan Resampling) adalah Mencocokkan distribusi teoretis ke data empiris.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai probabilitas (Bayes theorem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 14C, pembaca mampu menguji kesesuaian beberapa kandidat distribusi terhadap data historis secara visual dan kuantitatif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam probabilitas (Bayes theorem dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Histogram ber-density=True vs PDF, Q-Q plot, serta penggunaan scipy.stats.fit secara sadar konteks.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah probabilitas (Bayes theorem, distribusi: normal, binomial, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — probabilitas (Bayes theorem; distribusi: normal; binomial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jangan pernah memilih distribusi hanya dari skor kecocokan terkecil tanpa memikirkan sifat domain (positif, diskrit, ekor berat).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Saring kandidat sesuai domain dulu, overlay kurva PDF kandidat ke histogram data, dan periksa kesesuaian di area ekor keputusan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial yang memuat probabilitas (Bayes theorem: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada probabilitas (Bayes theorem, distribusi: normal, binomial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada probabilitas (Bayes theorem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Membandingkan Normal vs Lognormal pada data klaim asuransi positif: kurva Normal meluber ke nilai negatif sementara Lognormal tepat berhenti di 0 dan mengikuti ekor kanan panjang. Latihan: Mengapa pemeriksaan ekor lebih krusial daripada puncak kurva pada manajemen risiko?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kriteria seleksi AIC/BIC lengkap dibahas di buku pemodelan lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang probabilitas (Bayes theorem, distribusi: normal, binomial untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi (risk, asuransi, AI)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mempersiapkan parameter input realistis untuk studi kasus Bab 15–17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memilih distribusi rumit berparameter banyak yang meniru derau sampel masa lalu secara berlebihan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
+  </details>
+
+  <details>
+  <summary><h3>D. Metode resampling bootstrap untuk ketidakpastian empiris</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 14D pada Bab 14 (Simulasi Probabilistik, Bootstrap, dan Resampling) adalah Metode resampling bootstrap untuk ketidakpastian empiris.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 14D, pembaca mampu menaksir sebaran metrik tidak standar seperti median atau persentil ke-95 tanpa asumsi distribusi Normal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penarikan sampel ulang dengan pengembalian berukuran N yang sama, ribuan replikasi bootstrap, dan rentang persentil.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selang bootstrap persentil 95% diambil dari [quantile(0.025), quantile(0.975)] statistik replikasi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan pengacakan ulang menghormati struktur kelompok (jika data berpasangan atau berkelompok per pelanggan, resample ID pelanggannya).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dari 200 waktu pengiriman miring dengan median 3,4 hari, 5.000 kali bootstrap menghasilkan rentang 95% bagi median antara 3,1 dan 3,8 hari. Latihan: Mengapa ukuran sampel tiap replikasi bootstrap harus sama dengan ukuran dataset asli N?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bootstrap bias-corrected accelerated (BCa) hanya disinggung sebagai opsi lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alternatif fleksibel ketika rumus analitik standard error tidak tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan bootstrap pada sampel sangat kecil (mis. N = 6) dan mengira hasilnya mencakup seluruh variasi ekstrem populasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Uji sensitivitas asumsi dan analisis skenario</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 14E pada Bab 14 (Simulasi Probabilistik, Bootstrap, dan Resampling) adalah Uji sensitivitas asumsi dan analisis skenario.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 14E, pembaca mampu mengukur seberapa besar keluaran probabilistik berubah ketika prior atau parameter input digeser secara wajar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Uji skenario dasar/optimis/pesimis, variasi parameter satu per satu, dan identifikasi input paling berpengaruh.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model yang kokoh mempertahankan kesimpulan keputusan yang sama pada rentang asumsi wajar di sekitar estimasi utama.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tampilkan tabel sensitivitas yang menunjukkan peluang gagal atau nilai harapan saat parameter kunci diubah ±20%.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ketika peluang klaim dinaikkan dari 3% menjadi 4%, cadangan risiko yang dibutuhkan melonjak 33% sehingga perusahaan perlu meninjau ulang tarif premi. Latihan: Buat rancangan uji sensitivitas sederhana bagi prior Beta pada Bab 12.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis sensitivitas global Sobol berada di luar cakupan buku ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga kualitas dan kejujuran analisis risiko pada Bab 15–17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan satu titik angka asumsi (mis. lambda = 4,0) sebagai kebenaran mutlak tanpa menguji deviasinya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Model teoretis untuk aplikasi (risk, asuransi, AI)</h2></summary>
+<summary><h2>Bab 15: Aplikasi Probabilitas: Risiko, Asuransi, dan Keuangan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme aplikasi (risk, asuransi, AI) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI); Penerapan aplikasi (risk, asuransi, AI) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi (risk, asuransi, AI). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aplikasi (risk, asuransi, AI) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan teori nilai harapan, distribusi Poisson, Lognormal, dan Bayes secara konkret pada pemodelan risiko bisnis dan industri asuransi.</p>
 
   <details>
-  <summary><h3>A. Mekanisme aplikasi (risk, asuransi, AI) langkah demi langkah</h3></summary>
+  <summary><h3>A. Model frekuensi–severitas klaim asuransi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 15A pada Bab 15 (Aplikasi Probabilitas: Risiko, Asuransi, dan Keuangan) adalah Model frekuensi–severitas klaim asuransi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian model teoretis untuk aplikasi (risk, asuransi, AI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (risk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 15A, pembaca mampu memecah total kerugian portofolio menjadi dua komponen terpisah: berapa kali klaim terjadi dan seberapa besar tiap klaim.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (risk dalam model teoretis untuk aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Pokok AI) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Frekuensi N ~ Poisson/Binomial, severitas X_i ~ Lognormal/Gamma, dan total kerugian agregat S = sum_{i=1}^N X_i.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (risk, asuransi, AI), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — aplikasi (risk; asuransi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi (risk, asuransi, AI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan asumsi independen: E[S] = E[N] E[X] dan Var(S) = E[N] Var(X) + Var(N) (E[X])^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (risk, asuransi, AI).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (risk, asuransi, AI), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kalibrasi model frekuensi dan severitas secara terpisah menggunakan data historis, lalu gabungkan lewat simulasi Monte Carlo untuk melihat ekor kerugian total.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi (risk, asuransi, AI) yang memuat aplikasi (risk: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada aplikasi (risk, asuransi, AI) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (risk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (risk, asuransi, AI), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Portofolio memiliki klaim tahunan N ~ Pois(10) dengan severitas rata-rata Rp15 juta dan std Rp20 juta. Total ekspektasi kerugian adalah 10 x Rp15 juta = Rp150 juta. Latihan: Hitung simpangan baku total kerugian menggunakan rumus Var(S) di atas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (risk, asuransi, AI). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model kopula ketergantungan bencana ekstrem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (risk, asuransi, AI) meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi (risk, asuransi, AI). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengintegrasikan Poisson (Bab 7), Lognormal (Bab 8), dan Adam's Law (Bab 11).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (risk, asuransi, AI) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengalikan rata-rata klaim dengan rata-rata severitas saja tanpa memodelkan variasi ekor kerugian ekstrem.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI)</h3></summary>
+  <summary><h3>B. Penetapan premi murni dan manfaat hukum bilangan besar</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian model teoretis untuk aplikasi (risk, asuransi, AI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (risk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (risk pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (risk, asuransi, AI) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (risk; asuransi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi (risk, asuransi, AI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (risk, asuransi, AI) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (risk, asuransi, AI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi (risk, asuransi, AI) diambil kasus yang memuat aplikasi (risk, lalu aplikasi (risk, asuransi, AI) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (risk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (risk, asuransi, AI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi (risk, asuransi, AI) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi (risk, asuransi, AI) langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi (risk, asuransi, AI) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (risk, asuransi, AI) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (risk, asuransi, AI) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi (risk, asuransi, AI) dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan aplikasi (risk, asuransi, AI) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 15B pada Bab 15 (Aplikasi Probabilitas: Risiko, Asuransi, dan Keuangan) adalah Penetapan premi murni dan manfaat hukum bilangan besar.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian model teoretis untuk aplikasi (risk, asuransi, AI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (risk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 15B, pembaca mampu memahami mengapa pengumpulan risiko (risk pooling) membuat perusahaan asuransi mampu menanggung kerugian individu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (risk dalam model teoretis untuk aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Pokok AI) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Premi murni (expected loss), margin biaya &amp; risiko, serta penurunan risiko per polis saat jumlah nasabah N membesar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (risk, asuransi, AI) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (risk; asuransi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi (risk, asuransi, AI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Simpangan baku kerugian rata-rata per polis menyusut sebanding dengan 1 / sqrt(N) bila klaim antar nasabah independen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (risk, asuransi, AI) bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (risk, asuransi, AI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan volatilitas rasio klaim pada portofolio kecil (N = 50 polis) vs portofolio besar (N = 5.000 polis) lewat simulasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi (risk, asuransi, AI) diambil kasus yang memuat aplikasi (risk, lalu aplikasi (risk, asuransi, AI) dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (risk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (risk, asuransi, AI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Satu polis dengan peluang klaim 2% sebesar Rp100 juta memiliki ekspektasi Rp2 juta namun std Rp14 juta (7x premi). Dalam 10.000 polis independen, std per polis turun drastis menjadi Rp140.000 (7% premi). Latihan: Kapan manfaat risk pooling runtuh (mis. risiko gempa bumi satu kota)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (risk, asuransi, AI). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan tarif aktuaria regulasi formal berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (risk, asuransi, AI)" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi (risk, asuransi, AI) dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan secara langsung Hukum Bilangan Besar (Bab 13) dengan ekonomi risiko.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (risk, asuransi, AI), kekeliruan khas pembaca adalah tertukar antara aplikasi (risk dan asuransi, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menaikkan jumlah polis pada wilayah yang sama lalu mengira risiko bencana massal ikut menghilang.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi (risk, asuransi, AI)</h3></summary>
+  <summary><h3>C. Value at Risk (VaR) dan Expected Shortfall (CVaR)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 15C pada Bab 15 (Aplikasi Probabilitas: Risiko, Asuransi, dan Keuangan) adalah Value at Risk (VaR) dan Expected Shortfall (CVaR).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian model teoretis untuk aplikasi (risk, asuransi, AI). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (risk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 15C, pembaca mampu mengukur risiko ekor menggunakan kuantil kerugian ekstrem serta rata-rata kerugian di luar batas tersebut.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok kegagalan model aplikasi (risk pada subbab ini</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>VaR pada tingkat keyakinan 95%/99% (menggunakan PPF), keterbatasan VaR yang mengabaikan besarnya kerugian di atas ambang, dan CVaR/Expected Shortfall.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (risk, asuransi, AI) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (risk; asuransi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi (risk, asuransi, AI), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>VaR_alpha = kuantil ke-alpha dari distribusi kerugian L; ES_alpha = E[L | L &gt;= VaR_alpha].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (risk, asuransi, AI) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (risk, asuransi, AI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Dari hasil simulasi 50.000 skenario kerugian, hitung VaR_95 = np.quantile(L, 0.95) dan ES_95 = L[L &gt;= VaR_95].mean().</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (risk dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada aplikasi (risk, asuransi, AI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (risk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (risk, asuransi, AI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Jika VaR 95% satu bulan adalah Rp50 juta namun ES 95% mencapai Rp95 juta, artinya pada 5% bulan terburuk rata-rata kerugian hampir dua kali lipat batas VaR. Latihan: Jelaskan mengapa dua produk dengan VaR 95% identik bisa memiliki risiko kebangkrutan sangat berbeda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi (risk, asuransi, AI). Ruang subbab sebelumnya ("Penerapan aplikasi (risk, asuransi, AI) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kepatuhan perbankan Basel III di luar cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (risk, asuransi, AI) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (risk, asuransi, AI) sebagai bahan mentahnya.</p>
+  <p>Memanfaatkan langsung konsep kuantil (Bab 4) dan simulasi (Bab 14).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan VaR 95% = Rp50 juta sebagai 'kerugian terbesar yang mungkin terjadi' padahal masih ada 5% peluang melampauinya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI)</h3></summary>
+  <summary><h3>D. Diversifikasi risiko dan peran korelasi antar aset</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 15D pada Bab 15 (Aplikasi Probabilitas: Risiko, Asuransi, dan Keuangan) adalah Diversifikasi risiko dan peran korelasi antar aset.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian model teoretis untuk aplikasi (risk, asuransi, AI). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (risk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 15D, pembaca mampu menunjukkan secara matematis bagaimana menggabungkan dua aset yang tidak berkorelasi sempurna menekan volatilitas total.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (risk dalam model teoretis untuk aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Portofolio berbobot w_1 dan w_2, rumus variansi portofolio dua aset, serta dampak rho = +1, 0, dan -1.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (risk, asuransi, AI) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi (risk; asuransi) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi (risk, asuransi, AI) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Var(w_1 R_1 + w_2 R_2) = w_1^2 s_1^2 + w_2^2 s_2^2 + 2 w_1 w_2 rho s_1 s_2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (risk, asuransi, AI) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (risk, asuransi, AI) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung simpangan baku gabungan untuk berbagai nilai korelasi rho untuk melihat kapan manfaat diversifikasi terbesar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (risk dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada aplikasi (risk, asuransi, AI), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (risk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (risk, asuransi, AI) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dua aset independen (rho = 0) dengan std masing-masing 20% dan bobot 50/50 menghasilkan std portofolio sqrt(0,25*0,04 + 0,25*0,04) ≈ 14,1%, turun hampir 30% dibanding aset tunggal. Latihan: Berapa std portofolio bila rho = -1 pada contoh tersebut?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi (risk, asuransi, AI). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (risk, asuransi, AI)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optimasi frontier efisien Markowitz multi-aset dibahas di buku keuangan kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (risk, asuransi, AI)" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (risk, asuransi, AI)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (risk, asuransi, AI) sebagai bahan mentahnya.</p>
+  <p>Penerapan langsung kovariansi dan korelasi dari Bab 11.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyebar modal ke 10 aset yang sebenarnya semua bergerak searah (rho ≈ 0,95) dan mengira portofolio sudah terdiversifikasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi (risk, asuransi, AI)</h3></summary>
+  <summary><h3>E. Pengambilan keputusan berbasis nilai harapan dan kerugian asimetris</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 15E pada Bab 15 (Aplikasi Probabilitas: Risiko, Asuransi, dan Keuangan) adalah Pengambilan keputusan berbasis nilai harapan dan kerugian asimetris.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (risk, asuransi, AI) secara tepat dalam rangkaian model teoretis untuk aplikasi (risk, asuransi, AI). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (risk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 15E, pembaca mampu memilih tindakan optimal ketika biaya kesalahan positif palsu dan negatif palsu berbeda jauh.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (risk dalam model teoretis untuk aplikasi (risk, asuransi, AI)</li>
-    <li>Pokok asuransi pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Matriks payoff/biaya keputusan, ambang probabilitas optimal (Bayes decision rule), dan intuisi utilitas.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (risk, asuransi, AI) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — aplikasi (risk; asuransi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi (risk, asuransi, AI). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pilih tindakan a yang meminimalkan ekspektasi kerugian E[Loss(a, theta) | data].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (risk, asuransi, AI) bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (risk, asuransi, AI) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tuliskan biaya bisnis dari tiap skenario (mis. rugi Rp500.000 jika melewatkan fraud vs Rp10.000 jika verifikasi manual), lalu turunkan ambang peluang p*.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi (risk, asuransi, AI) diambil kasus yang memuat aplikasi (risk, lalu aplikasi (risk, asuransi, AI) dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (risk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (risk, asuransi, AI) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika memblokir transaksi sah merugikan Rp20.000 tetapi meloloskan fraud merugikan Rp1.000.000, ambang verifikasi optimal berada sekitar p* = 20.000 / 1.020.000 ≈ 1,96%, jauh di bawah 50%. Latihan: Bagaimana ambang berubah bila biaya verifikasi turun menjadi Rp5.000?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi (risk, asuransi, AI). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori utilitas von Neumann-Morgenstern penuh berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (risk, asuransi, AI)" sebagai bekal masuk; tanpa bekal itu, aplikasi (risk, asuransi, AI) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi (risk, asuransi, AI) untuk dipakai pada bab berikutnya, "Keterkaitan conditional probability dengan bahasan lain di buku ini". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi (risk, asuransi, AI) dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyatukan posterior Bayes (Bab 3 &amp; 12) dengan aksi bisnis konkret.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Secara otomatis menggunakan ambang batas 0,50 pada setiap keputusan risiko tanpa menghitung biaya kesalahan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Keterkaitan conditional probability dengan bahasan lain di buku ini</h2></summary>
+<summary><h2>Bab 16: Aplikasi Probabilitas dalam AI dan Pembelajaran Mesin</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian conditional probability dan kedudukannya dalam bab ini; Mekanisme conditional probability langkah demi langkah; Salah tafsir yang lazim mengenai conditional probability; Teknik pengukuran yang terkait dengan conditional probability. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keterkaitan conditional probability dengan bahasan lain di buku ini sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian conditional probability dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian keterkaitan conditional probability dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan conditional probability dengan bahasan lain di buku ini.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian conditional probability dalam keterkaitan conditional probability dengan bahasan lain di buku ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan conditional probability dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan conditional probability dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Mekanisme conditional probability langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, conditional probability meletakkan bekal bagi seluruh rangkaian keterkaitan conditional probability dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme conditional probability langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memperlihatkan bagaimana konsep peluang, Bayes, dan distribusi menjadi fondasi teknis bagi algoritma AI sehari-hari mulai dari klasifikasi teks hingga evaluasi model.</p>
 
   <details>
-  <summary><h3>B. Mekanisme conditional probability langkah demi langkah</h3></summary>
+  <summary><h3>A. Klasifikasi Naive Bayes dan asumsi independensi bersyarat</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 16A pada Bab 16 (Aplikasi Probabilitas dalam AI dan Pembelajaran Mesin) adalah Klasifikasi Naive Bayes dan asumsi independensi bersyarat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian keterkaitan conditional probability dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai conditional probability — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 16A, pembaca mampu memahami cara kerja klasifikasi teks atau spam berbasis Teorema Bayes dengan fitur kata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme conditional probability langkah demi langkah dalam keterkaitan conditional probability dengan bahasan lain di buku ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Skor log-posterior untuk mencegah underflow, asumsi independensi fitur bersyarat terhadap kelas, dan Laplacian smoothing.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan conditional probability dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P(kelas | kata_1..kata_k) proporsional terhadap P(kelas) * prod_i P(kata_i | kelas).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan penjumlahan logaritma probabilitas alih-alih perkalian langsung untuk mencegah angka menyusut menjadi 0,0 di komputer; tambahkan +1 smoothing untuk kata baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan conditional probability dengan bahasan lain di buku ini yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika sebuah kata tidak pernah muncul pada email sah (peluang = 0), perkalian langsung memusnahkan seluruh skor kelas; Laplace smoothing (alpha=1) menjaga peluang tetap positif kecil. Latihan: Mengapa asumsi independensi kata 'tidak' dan 'enak' dilanggar tetapi Naive Bayes tetap bekerja baik untuk banyak tugas klasifikasi?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan conditional probability dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian conditional probability dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Implementasi penuh library scikit-learn dibahas di buku pembelajaran mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian conditional probability dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem data pemahaman mendahului pemodelan dalam CRISP-DM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penerapan langsung Teorema Bayes (Bab 3) dan independensi bersyarat (Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada conditional probability ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (klasifikasi memprediksi kategori; regresi memprediksi angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengalikan ratusan peluang kecil secara mentah sehingga mengalami floating-point underflow ke angka 0.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai conditional probability</h3></summary>
+  <summary><h3>B. Penaksiran Maximum Likelihood (MLE) vs Maximum A Posteriori (MAP)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 16B pada Bab 16 (Aplikasi Probabilitas dalam AI dan Pembelajaran Mesin) adalah Penaksiran Maximum Likelihood (MLE) vs Maximum A Posteriori (MAP).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian keterkaitan conditional probability dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil conditional probability dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 16B, pembaca mampu membandingkan estimasi parameter murni dari data melawan estimasi yang diredam oleh prior.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai conditional probability dalam keterkaitan conditional probability dengan bahasan lain di buku ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Log-likelihood, peran prior sebagai regularisasi implisit, dan hubungan MAP dengan regularisasi Ridge/L2.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Istilah penyusunnya — conditional probability — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan conditional probability dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>MLE memaksimalkan P(data | theta); MAP memaksimalkan P(data | theta) * P(theta).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan MAP (atau prior lemah) ketika data fitur langka rentan menghasilkan estimasi ekstrem 0% atau 100%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan conditional probability dengan bahasan lain di buku ini diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada iklan baru dengan 2 klik dari 2 tayangan, MLE menaksir CTR = 100% (terlalu yakin). Dengan prior Beta(1, 19), estimasi MAP menjadi lebih realistis sekitar 10%. Latihan: Jelaskan hubungan antara prior Gaussian dan regularisasi L2 pada regresi linear.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan conditional probability dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme conditional probability langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan gradien optimasi MLE lanjutan dibahas di Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme conditional probability langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan keterkaitan conditional probability dengan bahasan lain di buku ini dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan inferensi konjugat Bab 12 dengan pelatihan model AI.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada conditional probability, kekeliruan khas pembaca adalah tertukar antara conditional probability dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap angka MLE dari sampel sangat kecil sudah mewakili performa jangka panjang sebuah model.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a>; <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan conditional probability</h3></summary>
+  <summary><h3>C. Entropi, cross-entropy, dan ketidakpastian prediksi model</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 16C pada Bab 16 (Aplikasi Probabilitas dalam AI dan Pembelajaran Mesin) adalah Entropi, cross-entropy, dan ketidakpastian prediksi model.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian keterkaitan conditional probability dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan conditional probability dengan bahasan lain di buku ini.</p>
+  <p>Setelah menyelesaikan 16C, pembaca mampu memahami mengapa loss function klasifikasi AI modern berbentuk log-loss (cross-entropy).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan conditional probability dalam keterkaitan conditional probability dengan bahasan lain di buku ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Entropi Shannon sebagai ukuran ketidakpastian, penalti tajam pada prediksi yakin namun salah, dan kalibrasi peluang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada keterkaitan conditional probability dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Log-loss satu observasi biner = -[y ln(p) + (1-y) ln(1-p)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Evaluasi probabilitas keluaran model dengan log-loss atau Brier score selain akurasi agar kualitas keyakinan prediksi ikut terukur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan conditional probability dengan bahasan lain di buku ini diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika kejadian sebenarnya y = 1, prediksi p = 0,9 memberi penalti -ln(0,9) ≈ 0,105, sedangkan prediksi terlalu yakin namun keliru p = 0,01 memberi penalti -ln(0,01) ≈ 4,605 (44x lebih berat). Latihan: Hitung log-loss jika model selalu menebak netral p = 0,5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan conditional probability dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai conditional probability") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori pengkodean informasi Huffman tidak dibahas di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan keterkaitan conditional probability dengan bahasan lain di buku ini dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjembatani distribusi Bernoulli menuju evaluasi model AI modern.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada conditional probability, kekeliruan khas pembaca adalah tertukar antara conditional probability dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya memeriksa akurasi ambang 0,5 dan mengabaikan model yang terlalu percaya diri namun salah kalibrasi.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam conditional probability</h3></summary>
+  <summary><h3>D. Kalibrasi probabilitas keluaran model AI</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 16D pada Bab 16 (Aplikasi Probabilitas dalam AI dan Pembelajaran Mesin) adalah Kalibrasi probabilitas keluaran model AI.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian keterkaitan conditional probability dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan conditional probability dengan bahasan lain di buku ini.</p>
+  <p>Setelah menyelesaikan 16D, pembaca mampu memastikan bahwa saat model memprediksi peluang 70%, kira-kira 70% dari kasus tersebut benar-benar terjadi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam conditional probability dalam keterkaitan conditional probability dengan bahasan lain di buku ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Reliability diagram (kurva kalibrasi), under-confident vs over-confident, dan dampaknya pada keputusan berbasis expected value.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada keterkaitan conditional probability dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Model terkalibrasi baik memenuhi P(Y = 1 | p_hat = q) ≈ q untuk seluruh rentang q.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kelompokkan skor prediksi ke dalam 10 bin kuantil, lalu plot rata-rata prediksi tiap bin melawan proporsi aktual kejadian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Model deteksi kredit memprediksi risiko gagal bayar 20% pada 500 pengajuan, namun aktual gagal bayar hanya 8% (terlalu pesimis). Memakainya langsung pada harga bunga akan membuat perusahaan kehilangan nasabah baik. Latihan: Sebutkan 1 tanda visual pada kurva kalibrasi jika model terlalu percaya diri.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan conditional probability dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode kalibrasi Platt scaling dan isotonic regression dibahas ringkas di buku ML.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan conditional probability dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
+  <p>Menjaga keandalan skor AI saat dipakai pada aturan keputusan Bab 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua skor output [0, 1] dari algoritma klasifikasi otomatis merupakan probabilitas terkalibrasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Multi-Armed Bandit dan eksplorasi-eksploitasi Bayesian</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 16E pada Bab 16 (Aplikasi Probabilitas dalam AI dan Pembelajaran Mesin) adalah Multi-Armed Bandit dan eksplorasi-eksploitasi Bayesian.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 16E, pembaca mampu memahami algoritma Thompson Sampling sebagai cara cerdas membagi trafik eksperimen secara adaptif.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Dilema eksplorasi vs eksploitasi, pembaruan Beta-Binomial untuk tiap opsi (lengan), dan pengambilan sampel acak dari posterior.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di setiap putaran, tarik satu sampel theta_j ~ Posterior_j untuk setiap opsi j lalu pilih opsi dengan nilai sampel tertinggi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan simulasi dua varian dengan konversi berbeda untuk mengamati bagaimana Thompson Sampling otomatis mengalirkan lebih banyak trafik ke varian unggul seiring waktu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada kampanye dua desain spanduk, jika Varian A memiliki 12 klik/100 tayang dan Varian B 4 klik/100 tayang, sampel dari Beta(13,89) jauh lebih sering mengalahkan Beta(5,97) sehingga alokasi tayang bergeser alami ke Varian A. Latihan: Kapan A/B testing klasik tetap lebih tepat dipakai daripada bandit adaptif?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teori regret bounds algoritmik UCB berada di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan langsung pasangan Beta-Binomial (Bab 12) ke optimasi AI real-time.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memilih rata-rata tertinggi sejak hari pertama tanpa eksplorasi sehingga terjebak pada opsi yang awalnya beruntung.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial</h2></summary>
+<summary><h2>Bab 17: Studi Kasus Terpadu Penalaran Probabilistik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme probabilitas (Bayes theorem, distribusi: normal, binomial langkah demi langkah; Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial; Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata; Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguji seluruh konsep buku melalui dua studi kasus nyata end-to-end yang memadukan simulasi Python, pembaruan Bayes, dan analisis keputusan.</p>
 
   <details>
-  <summary><h3>A. Mekanisme probabilitas (Bayes theorem, distribusi: normal, binomial langkah demi langkah</h3></summary>
+  <summary><h3>A. Studi kasus 1: analisis reliabilitas dan cadangan downtime layanan cloud</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 17A pada Bab 17 (Studi Kasus Terpadu Penalaran Probabilistik) adalah Studi kasus 1: analisis reliabilitas dan cadangan downtime layanan cloud.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial. Pada akhir subbab, pembaca sanggup membedakan probabilitas (Bayes theorem dari distribusi: normal dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
+  <p>Setelah menyelesaikan 17A, pembaca mampu memodelkan frekuensi gangguan server, durasi perbaikan, dan peluang pelanggaran SLA bulanan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme probabilitas (Bayes theorem dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Kedatangan gangguan Poisson, durasi perbaikan Lognormal/Eksponensial, simulasi 12 bulan, dan perhitungan denda ekspektasi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti probabilitas (Bayes theorem, distribusi: normal, binomial sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Total downtime bulanan = sum_{i=1}^N D_i, dengan N jumlah insiden dan D_i durasi insiden ke-i.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur probabilitas (Bayes theorem, distribusi: normal, binomial diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi probabilitas (Bayes theorem, distribusi: normal, binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bangkitkan N insiden per bulan untuk 50.000 simulasi bulan, jumlahkan durasi tiap insiden, lalu hitung proporsi bulan yang melanggar SLA (mis. &gt; 43 menit untuk 99,9%).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus probabilitas (Bayes theorem dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada probabilitas (Bayes theorem, distribusi: normal, binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data probabilitas (Bayes theorem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang probabilitas (Bayes theorem, distribusi: normal, binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dengan rata-rata lambda = 1,5 insiden/bulan dan durasi rata-rata 20 menit per insiden, rata-rata downtime 30 menit terlihat lolos SLA 99,9% (43,2 menit), namun simulasi mengungkap ~31% bulan tetap melanggar SLA akibat variasi acak. Latihan: Bagaimana penurunan durasi perbaikan rata-rata menjadi 10 menit mengubah peluang pelanggaran SLA?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Arsitektur failover cloud dan SRE produksi dibahas di rumpun rekayasa sistem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, probabilitas (Bayes theorem, distribusi: normal, binomial meletakkan bekal bagi seluruh rangkaian model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil probabilitas (Bayes theorem, distribusi: normal, binomial sebagai bahan mentahnya.</p>
+  <p>Menggabungkan distribusi Poisson (Bab 7), Eksponensial (Bab 9), dan simulasi (Bab 14).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada probabilitas (Bayes theorem, distribusi: normal, binomial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem klasifikasi memprediksi kategori; regresi memprediksi angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya mengalikan rata-rata insiden x rata-rata durasi lalu menyimpulkan SLA pasti aman setiap bulan.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a>; <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
+  <summary><h3>B. Studi kasus 1: keputusan investasi redundansi berbasis expected loss</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok probabilitas (Bayes theorem tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung probabilitas (Bayes theorem pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: probabilitas (Bayes theorem, distribusi: normal, binomial dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada probabilitas (Bayes theorem, distribusi: normal, binomial bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal probabilitas (Bayes theorem, distribusi: normal, binomial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial diambil kasus yang memuat probabilitas (Bayes theorem, lalu probabilitas (Bayes theorem, distribusi: normal, binomial dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data probabilitas (Bayes theorem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga probabilitas (Bayes theorem, distribusi: normal, binomial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Mekanisme probabilitas (Bayes theorem, distribusi: normal, binomial langkah demi langkah") dan subbab berikutnya ("Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme probabilitas (Bayes theorem, distribusi: normal, binomial langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 17B pada Bab 17 (Studi Kasus Terpadu Penalaran Probabilistik) adalah Studi kasus 1: keputusan investasi redundansi berbasis expected loss.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai probabilitas (Bayes theorem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setelah menyelesaikan 17B, pembaca mampu membandingkan biaya menambah server cadangan melawan penurunan ekspektasi denda SLA.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan probabilitas (Bayes theorem dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Pengurangan laju kegagalan, evaluasi selisih nilai harapan biaya total, dan analisis titik impas (break-even).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah probabilitas (Bayes theorem, distribusi: normal, binomial, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keputusan layak jika (biaya tambahan redundansi) &lt; (penurunan E[denda SLA]).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jalankan ulang simulasi dengan parameter baru pasca-redundansi, bandingkan kedua distribusi total biaya, dan periksa pula persentil ke-95.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial yang memuat probabilitas (Bayes theorem: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada probabilitas (Bayes theorem, distribusi: normal, binomial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada probabilitas (Bayes theorem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika server cadangan berbiaya Rp8 juta/bulan menurunkan ekspektasi denda dari Rp14 juta menjadi Rp3 juta/bulan, investasi menghemat rata-rata Rp3 juta/bulan bersih sekaligus memangkas risiko lonjakan. Latihan: Sebutkan 1 faktor non-finansial yang membuat perusahaan tetap memilih redundansi walau titik impasnya tipis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial") dan subbab berikutnya ("Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas depresiasi akuntansi dan pajak perangkat keras.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mempraktikkan pengambilan keputusan asimetris dari Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada probabilitas (Bayes theorem, distribusi: normal, binomial ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya membandingkan penghematan denda di skenario terburuk sambil mengabaikan peluang terjadinya skenario tersebut.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
+  <summary><h3>C. Studi kasus 2: estimasi Bayesian tingkat retur produk baru</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 17C pada Bab 17 (Studi Kasus Terpadu Penalaran Probabilistik) adalah Studi kasus 2: estimasi Bayesian tingkat retur produk baru.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial. Pada akhir subbab, pembaca sanggup membedakan probabilitas (Bayes theorem dari distribusi: normal dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
+  <p>Setelah menyelesaikan 17C, pembaca mampu memperkirakan tingkat retur produk e-commerce saat data penjualan minggu pertama masih sedikit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang probabilitas (Bayes theorem dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pemilihan prior Beta informatif dari kategori historis, pembaruan berurutan harian, dan interval kredibel 95%.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah probabilitas (Bayes theorem, distribusi: normal, binomial, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Posterior hari ke-t: Beta(alpha_0 + total_retur_t, beta_0 + total_kirim_t - total_retur_t).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Catat pergeseran mean posterior dan lebar selang kredibel dari hari ke-1 sampai hari ke-30 untuk memantau kapan ketidakpastian cukup sempit bagi keputusan stok.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial yang memuat probabilitas (Bayes theorem: diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada probabilitas (Bayes theorem, distribusi: normal, binomial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada probabilitas (Bayes theorem diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada probabilitas (Bayes theorem, distribusi: normal, binomial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Rata-rata kategori historis memiliki retur 8% sehingga prior diset Beta(4, 46). Pada minggu pertama terjadi 5 retur dari 20 kiriman (25% mentah); posterior naik menjadi Beta(9, 61) dengan mean ≈ 12,9% (tidak langsung panik ke 25%). Latihan: Hitung mean posterior bila 200 kiriman berikutnya mencatat 40 retur.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model kausal penyebab retur tidak dibahas di studi kasus ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan probabilitas (Bayes theorem, distribusi: normal, binomial pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyatukan Bab 3, Bab 12, dan kewaspadaan terhadap sampel kecil.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghakimi performa produk baru langsung dari persentase mentah 5 hari pertama yang berukuran sampel mini.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
+  <summary><h3>D. Studi kasus 2: mendeteksi perubahan laju retur dengan uji prediktif</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 17D pada Bab 17 (Studi Kasus Terpadu Penalaran Probabilistik) adalah Studi kasus 2: mendeteksi perubahan laju retur dengan uji prediktif.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil probabilitas (Bayes theorem dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 17D, pembaca mampu menilai apakah lonjakan keluhan kualitas pada satu batch produksi merupakan kebetulan atau masalah nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai probabilitas (Bayes theorem dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Perhitungan P(retur &gt;= k_aktual | model normal) memakai Binomial/Beta-Binomial prediktif dan pelaporan bukti.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti probabilitas (Bayes theorem, distribusi: normal, binomial sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (probabilitas (Bayes theorem; distribusi: normal; binomial) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Peluang ekor ekstrem kecil (mis. &lt; 1%) memberi sinyal kuat bahwa batch perlu ditahan dan diaudit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur probabilitas (Bayes theorem, distribusi: normal, binomial diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi probabilitas (Bayes theorem, distribusi: normal, binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan angka retur batch baru terhadap distribusi prediksi dari batch normal masa lalu, termasuk ketidakpastian parameternya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus probabilitas (Bayes theorem dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada probabilitas (Bayes theorem, distribusi: normal, binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data probabilitas (Bayes theorem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang probabilitas (Bayes theorem, distribusi: normal, binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada batch 100 unit, jika model historis memprediksi tingkat retur 8%, peluang melihat &gt;= 18 retur secara kebetulan sangat kecil (~0,001 atau 0,1%) sehingga inspeksi mutu batch segera dibenarkan. Latihan: Mengapa angka 18 retur dari 100 unit lebih meyakinkan daripada 2 retur dari 10 unit (meski sama-sama ~20%)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peta kendali mutu industri SPC dibahas mendalam di buku rekayasa kualitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk probabilitas (Bayes theorem, distribusi: normal, binomial untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang conditional probability". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil probabilitas (Bayes theorem, distribusi: normal, binomial sebagai bahan mentahnya.</p>
+  <p>Menghubungkan inferensi Bayesian ke pengendalian kualitas operasional.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan perbedaan ukuran sampel saat membandingkan tingkat retur antar batch.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Audit kesalahan penalaran dan batasan model pada kedua studi kasus</h3></summary>
+
+  <p><strong>Brief:</strong> Fokus utama Subbab 17E pada Bab 17 (Studi Kasus Terpadu Penalaran Probabilistik) adalah Audit kesalahan penalaran dan batasan model pada kedua studi kasus.</p>
+
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan 17E, pembaca mampu merangkum asumsi tersembunyi mana yang paling rentan meleset di lapangan sebelum rekomendasi diajukan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Daftar asumsi i.i.d., stasioneritas laju lambda, independensi severitas vs frekuensi, dan ketergantungan pada data historis.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dokumentasi risiko model mencegah ketergantungan buta terhadap keluaran angka komputer.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis satu blok singkat 'Kapan model ini bisa salah?' untuk setiap rekomendasi berbasis simulasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Model SLA mengasumsikan dua insiden independen, padahal saat penyedia jaringan utama putus, seluruh server di zona yang sama tumbang serentak. Latihan: Sebutkan satu asumsi paling rapuh pada studi kasus estimasi retur produk baru.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tata kelola risiko model perbankan formal berada di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penutup reflektif sebelum sintesis keseluruhan di Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan angka presisi desimal tinggi (mis. 31,482%) yang memberi kesan kepastian palsu pada model berparameter estimasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Sejarah perkembangan pemahaman tentang conditional probability</h2></summary>
+<summary><h2>Bab 18: Sintesis Probabilitas, Referensi Cepat, dan Peta Lanjut</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian conditional probability dan kedudukannya dalam bab ini; Mekanisme conditional probability langkah demi langkah; Salah tafsir yang lazim mengenai conditional probability; Pertanyaan terbuka terkait conditional probability. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang conditional probability sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian conditional probability dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang conditional probability.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian conditional probability dalam sejarah perkembangan pemahaman tentang conditional probability</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang conditional probability. Ruang subbab berikutnya ("Mekanisme conditional probability langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, conditional probability meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang conditional probability. Ke depan, hasilnya diteruskan ke "Mekanisme conditional probability langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang conditional probability dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab penutup merangkum peta seluruh distribusi yang dipelajari, kesalahan penalaran paling sering terjadi, serta jembatan belajar menuju visualisasi data dan pemodelan lanjutan.</p>
 
   <details>
-  <summary><h3>B. Mekanisme conditional probability langkah demi langkah</h3></summary>
+  <summary><h3>A. Peta pemilihan distribusi: diskrit vs kontinu</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 18A pada Bab 18 (Sintesis Probabilitas, Referensi Cepat, dan Peta Lanjut) adalah Peta pemilihan distribusi: diskrit vs kontinu.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang conditional probability.</p>
+  <p>Setelah menyelesaikan 18A, pembaca mampu menyediakan panduan satu halaman untuk mencocokkan fenomena bisnis ke distribusi peluang yang tepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme conditional probability langkah demi langkah dalam sejarah perkembangan pemahaman tentang conditional probability</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Bernoulli/Binomial (sukses biner), Hipergeometrik (tanpa pengembalian), Geometrik (tunggu ke-1), Poisson (hitungan interval), Eksponensial/Gamma (waktu tunggu), Normal/Lognormal, Beta (proporsi).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pemilihan distribusi selalu dimulai dari support (diskrit/kontinu, batas bawah-atas) dan mekanisme pembangkit data.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa tiga saringan berurutan: jenis bilangan, keberadaan batas maksimum n tetap, dan kemencengan/ekor berat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang conditional probability yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Nominal transaksi positif miring -&gt; Lognormal; jumlah transaksi per jam -&gt; Poisson; tingkat klik [0,1] -&gt; Beta; selisih dua sampel besar -&gt; Normal. Latihan: Tentukan pasangan distribusi paling cocok untuk memodelkan jumlah klaim dan besar klaim asuransi kesehatan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang conditional probability dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian conditional probability dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distribusi khusus seperti Cauchy, t-Student, dan Chi-Square dibahas pada Buku 18–19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian conditional probability dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengikat seluruh Bab 4–12 menjadi lembar acuan praktis.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada conditional probability ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval kepercayaan adalah margin keamanan bagi eksekutif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memilih distribusi hanya karena paling familier (selalu Normal) tanpa memeriksa domain nilai variabel.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://www.itl.nist.gov/div898/handbook/">NIST/SEMATECH e-Handbook of Statistical Methods</a>; <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai conditional probability</h3></summary>
+  <summary><h3>B. Tujuh jebakan penalaran probabilitas paling mahal</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 18B pada Bab 18 (Sintesis Probabilitas, Referensi Cepat, dan Peta Lanjut) adalah Tujuh jebakan penalaran probabilitas paling mahal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang conditional probability.</p>
+  <p>Setelah menyelesaikan 18B, pembaca mampu mengulang daftar periksa kesalahan kognitif dan teknis yang sering mengacaukan keputusan berbasis data.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai conditional probability dalam sejarah perkembangan pemahaman tentang conditional probability</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Tukar P(A|B) vs P(B|A), base-rate neglect, flaw of averages, gambler's fallacy, salah anggap independen, campur std vs SE, dan abai ekor berat.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Mengenali satu jebakan penalaran sering kali jauh lebih berdampak bagi keputusan daripada menghafal rumus integral.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan daftar periksa 7 poin ini sebagai audit wajib sebelum menyetujui angka peluang dalam presentasi atau model bisnis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Ketika vendor mengklaim detektor anomali akurat 99%, tanyakan segera prevalensi anomali sesungguhnya (base rate) untuk menghitung PPV asli. Latihan: Pilih 2 jebakan dari daftar di atas yang paling sering Anda jumpai di berita atau pekerjaan sehari-hari.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang conditional probability. Ruang subbab sebelumnya ("Mekanisme conditional probability langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas bias kognitif di luar konteks penalaran peluang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme conditional probability langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang conditional probability dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Merangkum benang merah peringatan dari Bab 2–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada conditional probability, kekeliruan khas pembaca adalah tertukar antara conditional probability dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengandalkan intuisi cepat untuk masalah peluang bersyarat tanpa menggambar pohon atau tabel frekuensi.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait conditional probability</h3></summary>
+  <summary><h3>C. Kumpulan pola kode SciPy dan NumPy esensial</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang conditional probability. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok conditional probability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait conditional probability dalam sejarah perkembangan pemahaman tentang conditional probability</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah conditional probability, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang conditional probability umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks conditional probability.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada conditional probability, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang conditional probability yang memuat conditional probability: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada conditional probability baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada conditional probability diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada conditional probability, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang conditional probability. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai conditional probability") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan conditional probability</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 18C pada Bab 18 (Sintesis Probabilitas, Referensi Cepat, dan Peta Lanjut) adalah Kumpulan pola kode SciPy dan NumPy esensial.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang conditional probability. Pada akhir subbab, pembaca sanggup membedakan conditional probability dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang conditional probability.</p>
+  <p>Setelah menyelesaikan 18C, pembaca mampu merangkum potongan kode simulasi dan distribusi yang paling sering dipakai ulang dalam analisis harian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan conditional probability dalam sejarah perkembangan pemahaman tentang conditional probability</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Konstruksi frozen dist, perbedaan cdf/sf/ppf, pembaruan Beta-Binomial &amp; Gamma-Poisson, serta simulasi Monte Carlo bervektor.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: conditional probability dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (conditional probability) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang conditional probability umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Menyimpan pola teruji dalam satu modul kecil mengurangi kesalahan penulisan argumen scale/rate.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada conditional probability bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal conditional probability dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sertakan selalu pemeriksaan assertion sederhana (jumlah PMF = 1, parameter positif) di dalam skrip probabilitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang conditional probability diambil kasus yang memuat conditional probability, lalu conditional probability dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data conditional probability dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga conditional probability harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Memanggil stats.expon(scale=1/lam).sf(t) menjamin konsistensi makna parameter laju tanpa salah tukar scale. Latihan: Tulis 4 baris Python untuk menghitung mean, std, dan selang kredibel 90% dari posterior Beta(15, 35).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang conditional probability. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait conditional probability") dan subbab berikutnya ("Sintesis sementara mengenai conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan referensi penuh dokumentasi resmi SciPy.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai conditional probability", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang conditional probability dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi jembatan praktis ke proyek Python pribadi pembaca.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada conditional probability, kekeliruan khas pembaca adalah tertukar antara conditional probability dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyalin rumus distribusi dari ingatan tanpa menguji titik batas atau membandingkan hasil dengan simulasi Monte Carlo.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai conditional probability</h3></summary>
+  <summary><h3>D. Mengomunikasikan ketidakpastian kepada pembaca nonteknis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan conditional probability secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang conditional probability. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok conditional probability tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai conditional probability dalam sejarah perkembangan pemahaman tentang conditional probability</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti conditional probability sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — conditional probability — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang conditional probability, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur conditional probability diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi conditional probability pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus conditional probability dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada conditional probability, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data conditional probability yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang conditional probability dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang conditional probability. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan conditional probability") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan conditional probability" sebagai bekal masuk; tanpa bekal itu, conditional probability kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang conditional probability untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar expected value)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil conditional probability sebagai bahan mentahnya.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 19: Pertanyaan terbuka seputar expected value)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian expected value) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar expected value); Bukti, data, dan contoh pendukung expected value); Perbandingan dengan pendekatan lain dalam expected value). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar expected value) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian expected value) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 18D pada Bab 18 (Sintesis Probabilitas, Referensi Cepat, dan Peta Lanjut) adalah Mengomunikasikan ketidakpastian kepada pembaca nonteknis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian pertanyaan terbuka seputar expected value). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok expected value) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Setelah menyelesaikan 18D, pembaca mampu menerjemahkan angka probabilitas, selang kredibel, dan skenario risiko menjadi bahasa keputusan yang jernih.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian expected value) dalam pertanyaan terbuka seputar expected value)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Penggunaan frekuensi alami ('3 dari 100 kasus'), penyajian rentang alih-alih angka tunggal, dan grafik kepadatan yang bersih.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (expected value)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar expected value) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bahasa 'kemungkinan sekitar 20% hingga 35%' lebih jujur dan mudah ditindaklanjuti daripada 'probabilitas eksak 27,43%'.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hindari jargon teknis berlebihan saat presentasi eksekutif; sajikan skenario tipikal, skenario buruk (persentil 90/95), serta tindakan mitigasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Mengubah kalimat 'P(delay &gt; 3 hari) = 0,18' menjadi 'kira-kira 18 dari setiap 100 pengiriman berisiko terlambat lebih dari 3 hari' langsung memperjelas skala masalah operasional. Latihan: Terjemahkan hasil selang kredibel Beta 95% [11,7%, 26,7%] menjadi satu kalimat laporan untuk manajer produk.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar expected value). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik desain dashboard visual BI dibahas pada Buku 24–26.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, expected value) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar expected value). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar expected value)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian pertanyaan terbuka seputar expected value). Pada akhir subbab, pembaca sanggup membedakan expected value) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar expected value).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar expected value)</li>
-    <li>Pokok hubungan dasar expected value) pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah expected value), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (expected value)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar expected value) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks expected value).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada expected value), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar expected value) yang memuat expected value): diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada expected value) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada expected value) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada expected value), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar expected value). Ruang subbab sebelumnya ("Pengertian expected value) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian expected value) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup keterkaitan antara hitungan matematis dan dampak nyata di organisasi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada expected value) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (uji chi-kuadrat menguji hubungan variabel kategorikal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyembunyikan lebar ketidakpastian agar terdengar lebih yakin di hadapan pemangku kepentingan.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung expected value)</h3></summary>
+  <summary><h3>E. Peta belajar lanjutan di rumpun sains data</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian pertanyaan terbuka seputar expected value). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok expected value) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar expected value)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung expected value) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti expected value) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — expected value) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar expected value), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur expected value) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi expected value) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus expected value) dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada expected value), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data expected value) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang expected value) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar expected value). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar expected value)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil expected value) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam expected value)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fokus utama Subbab 18E pada Bab 18 (Sintesis Probabilitas, Referensi Cepat, dan Peta Lanjut) adalah Peta belajar lanjutan di rumpun sains data.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian pertanyaan terbuka seputar expected value). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil expected value) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Setelah menyelesaikan 18E, pembaca mampu memandu pembaca memilih buku berikutnya sesuai minat: visualisasi BI, pemodelan statistik, atau kecerdasan buatan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam expected value) dalam pertanyaan terbuka seputar expected value)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Kaitan ke Buku 18–21 (statistika, regresi, A/B testing), Buku 22 (Pandas &amp; NumPy), serta rumpun Visualisasi Data &amp; BI (Buku 24+).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah expected value), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (expected value)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar expected value) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Fondasi probabilitas yang kokoh mempercepat pemahaman hampir seluruh algoritma pembelajaran mesin dan inferensi kausal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks expected value).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada expected value), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji penguasaan melalui satu proyek mini: pilih satu keputusan berisiko nyata, bangun simulasi Monte Carlo Python, sertakan pembaruan Bayes bila ada data baru, dan tulis laporan satu halaman.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar expected value) yang memuat expected value): diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada expected value) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada expected value) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada expected value), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pembaca yang ingin menyajikan temuan probabilistik secara interaktif kepada tim bisnis dapat langsung melanjutkan ke Buku 24 pada rumpun Visualisasi Data dan Business Intelligence. Latihan: Tentukan 1 topik di buku ini yang ingin Anda terapkan minggu ini pada data pekerjaan atau hobi Anda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar expected value). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung expected value)") dan subbab berikutnya ("Sintesis sementara mengenai expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Silabus rinci buku rumpun berikutnya berada di dokumen blueprint masing-masing.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai expected value)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem data pemahaman mendahului pemodelan dalam CRISP-DM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai expected value)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan expected value) secara tepat dalam rangkaian pertanyaan terbuka seputar expected value). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok expected value) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai expected value) dalam pertanyaan terbuka seputar expected value)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: expected value) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — expected value) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar expected value). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada expected value) bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal expected value) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar expected value) diambil kasus yang memuat expected value), lalu expected value) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data expected value) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga expected value) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar expected value). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam expected value)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam expected value)" sebagai bekal masuk; tanpa bekal itu, expected value) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar expected value) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar expected value) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 20: Sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar probabilitas (Bayes theorem, distribusi: normal, binomial; Mekanisme probabilitas (Bayes theorem, distribusi: normal, binomial langkah demi langkah; Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial; Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil probabilitas (Bayes theorem dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok hubungan dasar probabilitas (Bayes theorem pada subbab ini</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: probabilitas (Bayes theorem, distribusi: normal, binomial dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — probabilitas (Bayes theorem; distribusi: normal; binomial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada probabilitas (Bayes theorem, distribusi: normal, binomial bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal probabilitas (Bayes theorem, distribusi: normal, binomial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial diambil kasus yang memuat probabilitas (Bayes theorem, lalu probabilitas (Bayes theorem, distribusi: normal, binomial dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data probabilitas (Bayes theorem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga probabilitas (Bayes theorem, distribusi: normal, binomial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab berikutnya ("Mekanisme probabilitas (Bayes theorem, distribusi: normal, binomial langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, probabilitas (Bayes theorem, distribusi: normal, binomial meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Ke depan, hasilnya diteruskan ke "Mekanisme probabilitas (Bayes theorem, distribusi: normal, binomial langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Buku 23 sekaligus menutup seluruh rangkaian inti Sains Data dan Statistika Terapan (Buku 18–23).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada probabilitas (Bayes theorem, distribusi: normal, binomial, kekeliruan khas pembaca adalah tertukar antara probabilitas (Bayes theorem dan distribusi: normal, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Berhenti pada pemahaman rumus teoretis tanpa pernah mensimulasikan atau menerapkannya pada satu kasus nyata.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme probabilitas (Bayes theorem, distribusi: normal, binomial langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Pada akhir subbab, pembaca sanggup membedakan probabilitas (Bayes theorem dari distribusi: normal dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme probabilitas (Bayes theorem dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: probabilitas (Bayes theorem, distribusi: normal, binomial dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada probabilitas (Bayes theorem, distribusi: normal, binomial bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal probabilitas (Bayes theorem, distribusi: normal, binomial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial diambil kasus yang memuat probabilitas (Bayes theorem, lalu probabilitas (Bayes theorem, distribusi: normal, binomial dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data probabilitas (Bayes theorem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga probabilitas (Bayes theorem, distribusi: normal, binomial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar probabilitas (Bayes theorem, distribusi: normal, binomial") dan subbab berikutnya ("Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada probabilitas (Bayes theorem, distribusi: normal, binomial, kekeliruan khas pembaca adalah tertukar antara probabilitas (Bayes theorem dan distribusi: normal, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil probabilitas (Bayes theorem dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung probabilitas (Bayes theorem pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti probabilitas (Bayes theorem, distribusi: normal, binomial sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur probabilitas (Bayes theorem, distribusi: normal, binomial diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi probabilitas (Bayes theorem, distribusi: normal, binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus probabilitas (Bayes theorem dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada probabilitas (Bayes theorem, distribusi: normal, binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data probabilitas (Bayes theorem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang probabilitas (Bayes theorem, distribusi: normal, binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme probabilitas (Bayes theorem, distribusi: normal, binomial langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme probabilitas (Bayes theorem, distribusi: normal, binomial langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil probabilitas (Bayes theorem, distribusi: normal, binomial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai probabilitas (Bayes theorem — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok kegagalan model probabilitas (Bayes theorem pada subbab ini</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: probabilitas (Bayes theorem, distribusi: normal, binomial dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada probabilitas (Bayes theorem, distribusi: normal, binomial bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal probabilitas (Bayes theorem, distribusi: normal, binomial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial diambil kasus yang memuat probabilitas (Bayes theorem, lalu probabilitas (Bayes theorem, distribusi: normal, binomial dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data probabilitas (Bayes theorem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga probabilitas (Bayes theorem, distribusi: normal, binomial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial") dan subbab berikutnya ("Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Pada akhir subbab, pembaca sanggup membedakan probabilitas (Bayes theorem dari distribusi: normal dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait probabilitas (Bayes theorem dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: probabilitas (Bayes theorem, distribusi: normal, binomial dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — probabilitas (Bayes theorem; distribusi: normal; binomial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada probabilitas (Bayes theorem, distribusi: normal, binomial bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal probabilitas (Bayes theorem, distribusi: normal, binomial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial diambil kasus yang memuat probabilitas (Bayes theorem, lalu probabilitas (Bayes theorem, distribusi: normal, binomial dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data probabilitas (Bayes theorem dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga probabilitas (Bayes theorem, distribusi: normal, binomial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan probabilitas (Bayes theorem, distribusi: normal, binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan probabilitas (Bayes theorem, distribusi: normal, binomial secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Pada akhir subbab, pembaca sanggup membedakan probabilitas (Bayes theorem dari distribusi: normal dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan probabilitas (Bayes theorem dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial</li>
-    <li>Pokok distribusi: normal pada subbab ini</li>
-    <li>Pokok binomial pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti probabilitas (Bayes theorem, distribusi: normal, binomial sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — probabilitas (Bayes theorem; distribusi: normal; binomial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur probabilitas (Bayes theorem, distribusi: normal, binomial diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi probabilitas (Bayes theorem, distribusi: normal, binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus probabilitas (Bayes theorem dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada probabilitas (Bayes theorem, distribusi: normal, binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data probabilitas (Bayes theorem yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang probabilitas (Bayes theorem, distribusi: normal, binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait probabilitas (Bayes theorem, distribusi: normal, binomial" sebagai bekal masuk; tanpa bekal itu, probabilitas (Bayes theorem, distribusi: normal, binomial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil probabilitas (Bayes theorem, distribusi: normal, binomial sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada probabilitas (Bayes theorem, distribusi: normal, binomial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang probabilitas (Bayes theorem, distribusi: normal, binomial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji chi-kuadrat menguji hubungan variabel kategorikal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 21: Sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Probabilitas: Bayes dan Distribusi" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini; Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA membandingkan rata-rata lebih dari dua kelompok diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem data pemahaman mendahului pemodelan dalam CRISP-DM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan sintesis dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval kepercayaan adalah margin keamanan bagi eksekutif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Sains Data dan Statistika Terapan. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: probabilitas: Bayes dan Distribusi dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p><strong>Sumber:</strong> <a href="https://projects.iq.harvard.edu/stat110/home">Harvard Stat 110: Introduction to Probability (Blitzstein &amp; Hwang)</a>; <a href="https://allendowney.github.io/ThinkBayes2/">Think Bayes, 2nd Edition (Allen B. Downey)</a>; <a href="https://docs.scipy.org/doc/scipy/reference/stats.html">Dokumentasi Resmi SciPy scipy.stats</a></p>
   </details>
 
 </details>
