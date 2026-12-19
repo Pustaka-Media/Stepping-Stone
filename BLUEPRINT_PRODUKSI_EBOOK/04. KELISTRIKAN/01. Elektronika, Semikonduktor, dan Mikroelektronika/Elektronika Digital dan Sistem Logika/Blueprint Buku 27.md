@@ -1618,7 +1618,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan seluruh fungsi tidak kehilangan satu pun minterm dari <code>ON(F)</code> dengan menggabungkan kembali daftar indeks EPI dan baris terpilih.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Setelah EPI dicoret pada <code>Sigma m(0,1,2,5,6,7,8,9,10,14)</code>, tersisa inti siklis berukuran 5 kolom (<code>1,2,5,7</code> atau serupa) yang tiap kolomnya ditutup oleh tepat 2 PI. Latihan: Verifikasi apakah terdapat EPI sekunder setelah satu putaran dominasi baris.</p>
+  <p>Contoh: Fungsi <code>Sigma m(0,1,2,5,6,7,8,9,10,14)</code> justru tuntas tanpa inti siklis: setelah tiga EPI (<code>P7(6,14)</code>, <code>P1(0,1,8,9)</code>, dan <code>P2(0,2,8,10)</code>) dicoret, tersisa kolom <code>{5,7}</code> yang langsung tertutup oleh <code>P5(5,7)</code> (dominasi baris atas <code>P3(1,5)</code> dan <code>P6(6,7)</code>) sehingga menghasilkan <code>F = BCD' + B'C' + B'D' + A'BD</code>. Sebaliknya, inti siklis murni muncul pada <code>Sigma m(0,2,3,4,5,7)</code> (4 variabel): keenam PI-nya (<code>A'B'D'(0,2)</code>, <code>A'C'D'(0,4)</code>, <code>A'B'C(2,3)</code>, <code>A'CD(3,7)</code>, <code>A'BC'(4,5)</code>, dan <code>A'BD(5,7)</code>) masing-masing menutup tepat 2 kolom sehingga setiap kolom tepat memiliki 2 tanda <code>X</code> tanpa EPI maupun dominasi. Latihan: Tunjukkan dua solusi minimum 3-suku untuk <code>Sigma m(0,2,3,4,5,7)</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Persiapan menuju Metode Petrick pada Bab 15. Sumber: Roth &amp; Kinney (2014), Unit 6.2 dan 6.3.</p>
   <h4>Keterkaitan</h4>
