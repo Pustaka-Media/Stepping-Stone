@@ -126,7 +126,7 @@
   <h4>Poin bahasan</h4><p>Fokus pada batas toleransi rekayasa; kepekaan tinggi terhadap satu titik ekstrem; hubungan dengan norma maksimum vektor.</p>
   <h4>Definisi &amp; notasi</h4><p>||r||_∞ = max_{1 ≤ i ≤ n} |r_i|.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ambil nilai mutlak seluruh residu, lalu pilih nilai terbesar tunggal sebagai galat Chebyshev. Rujukan: Giordano, Fox, &amp; Horton (2014) §3.2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada data Contoh 2A dengan y = 0,05 + 1,99x: residu terbesar terjadi di x = 3 dengan |r_3| = 0,2100 sehingga ||r||_∞ = 0,2100. Latihan: tentukan batas toleransi alat bila kriteria gagal adalah ||r||_∞ melebihi 0,20.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada data Contoh 2A dengan y = 0,05 + 1,99x: residu terbesar terjadi di x = 4 dengan |r_4| = |7,8 - 8,01| = 0,2100 sehingga ||r||_∞ = 0,2100. Latihan: tentukan batas toleransi alat bila kriteria gagal adalah ||r||_∞ melebihi 0,20.</p>
   <h4>Batas Cakupan</h4><p>Bisa sangat terganggu oleh satu pencilan akibat kesalahan catat.</p>
   <h4>Keterkaitan</h4><p>Mendasari Bab 4 (kriteria minimax Chebyshev) dan Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan galat rata-rata untuk masalah keselamatan struktural yang seharusnya dibatasi galat maksimum.</p>
@@ -883,7 +883,7 @@
   <h4>Poin bahasan</h4><p>Sensitivitas tinggi terhadap derau kecil; variasi besar koefisien antar sub-sampel; bahaya pada prediksi di luar garis korelasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada X hampir kolinear, X^T X memiliki nilai eigen terkecil mendekati nol.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji matriks korelasi kolom dan bilangan kondisi X sebelum menafsirkan besar parameter. Rujukan: Strang (2019) §I.7.</p>
-  <h4>Contoh &amp; latihan</h4><p>Data X_r = [[1, 1,01], [2, 1,99], [3, 3,02], [4, 3,98]] memiliki cond(X^T X) = 123.466,16! OLS meledak ke θ = [8,5117, -6,4948] walau y ≈ 2x. Latihan: ubah satu nilai y sebesar +0,1 dan amati lompatan koefisien OLS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data X_r = [[1, 1,01], [2, 1,99], [3, 3,02], [4, 3,98]] dan y = [2,0, 4,1, 5,9, 8,0]^T memiliki cond(X_r^T X_r) = 123.466,16! OLS meledak ke θ = [5,1893, -3,1959] walau y ≈ 2x. Latihan: ubah satu nilai y sebesar +0,1 dan amati lompatan koefisien OLS.</p>
   <h4>Batas Cakupan</h4><p>Uji VIF (Variance Inflation Factor) statistik formal diserahkan ke cabang Statistika.</p>
   <h4>Keterkaitan</h4><p>Menjadi motivasi langsung bagi regularisasi Ridge (13C).</p>
   <h4>Kesalahan umum</h4><p>Menganggap koefisien bertanda negatif raksasa otomatis mencerminkan hubungan fisik berlawanan.</p>
@@ -896,7 +896,7 @@
   <h4>Poin bahasan</h4><p>Kompromi kesetiaan data vs norma parameter; peningkatan nilai eigen sebesar λ; tidak pernah mengenolkan parameter secara persis.</p>
   <h4>Definisi &amp; notasi</h4><p>min_θ ||Xθ - y||_2^2 + λ ||θ||_2^2 (biasanya tanpa mempenalti intersep θ_0).</p>
   <h4>Rumus &amp; prosedur</h4><p>Standardisasi fitur terlebih dahulu (Bab 9E), tambahkan λI pada diagonal X^T X, lalu selesaikan sistem linear. Rujukan: Strang (2019) §II.3.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada data multikolinear Contoh 13B, menambahkan λ = 0,5 langsung meredam koefisien liar [8,5117, -6,4948] menjadi seimbang [1,0115, 0,9960]! Latihan: uji nilai λ = 0,01, 0,1, dan 1,0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada data multikolinear Contoh 13B, menambahkan λ = 0,5 langsung meredam koefisien liar [5,1893, -3,1959] menjadi seimbang [0,9951, 0,9860]! Latihan: uji nilai λ = 0,01, 0,1, dan 1,0.</p>
   <h4>Batas Cakupan</h4><p>Pengambilan λ secara otomatis lewat *generalized cross-validation* diulas ringkas di Bab 17.</p>
   <h4>Keterkaitan</h4><p>Tersambung erat dengan dekomposisi SVD (Bab 9C) sebagai faktor penyaring σ_i^2 / (σ_i^2 + λ).</p>
   <h4>Kesalahan umum</h4><p>Mempenalti parameter intersep θ_0 sehingga prediksi rata-rata tertarik secara bias menuju nol.</p>
@@ -1022,7 +1022,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu memprediksi bentuk kurva untuk λ sangat kecil, sedang, dan sangat besar.</p>
   <h4>Poin bahasan</h4><p>Limit λ → 0 menghasilkan spline interpolasi alami; limit λ → ∞ memaksa s''(x) = 0 (garis kuadrat terkecil linear!).</p>
   <h4>Definisi &amp; notasi</h4><p>s''(x) = 0 ⇔ s(x) = a + bx.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Mulai dari λ sedang, lalu evaluasi kehalusan kurva terhadap besar residu yang tersisa. Rujukan: Strang (2019) §III.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari λ sedang, lalu evaluasi kehalusan kurva terhadap besar residu yang tersisa. Rujukan: Strang (2019) §III.5.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika data sebenarnya berupa garis lurus berderau, memilih λ besar justru menghasilkan garis OLS ideal dengan SSE minimum teoretis. Latihan: bandingkan hasil λ = 0,001, λ = 1, dan λ = 1.000 pada satu set data.</p>
   <h4>Batas Cakupan</h4><p>Teorema Hilbert space Reproducing Kernel (RKHS) tidak diturunkan penuh.</p>
   <h4>Keterkaitan</h4><p>Paralel langsung dengan pemilihan λ Ridge pada Bab 13E.</p>
@@ -1048,7 +1048,7 @@
   <h4>Tujuan</h4><p>Pembaca mampu membaca tr(S_λ) sebagai padanan jumlah parameter p pada model polinomial.</p>
   <h4>Poin bahasan</h4><p>Matriks penghalus ŷ = S_λ y; rentang derajat bebas efektif 2 ≤ df_eff ≤ n.</p>
   <h4>Definisi &amp; notasi</h4><p>df_{eff}(λ) = tr(S_λ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan df_eff untuk membandingkan kelenturan spline secara adil dengan polinomial berderajat d = df_eff - 1. Rujukan: Strang (2019) §III.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan df_eff untuk membandingkan kelenturan spline secara adil dengan polinomial berderajat d = df_eff - 1. Rujukan: Strang (2019) §III.5.</p>
   <h4>Contoh &amp; latihan</h4><p>Smoothing spline dengan df_eff = 5 memiliki fleksibilitas setara polinomial derajat 4 tetapi jauh lebih stabil di tepi domain. Latihan: susun tabel perbandingan df_eff vs λ.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas Generalized Additive Models (GAM) multi-dimensi.</p>
   <h4>Keterkaitan</h4><p>Membantu perhitungan AIC/BIC deskriptif pada Bab 16C.</p>
