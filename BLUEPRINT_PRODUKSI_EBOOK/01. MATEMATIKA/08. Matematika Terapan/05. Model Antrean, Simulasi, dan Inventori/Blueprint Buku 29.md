@@ -29,9 +29,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan sistem dengan populasi pemanggil tak terbatas (laju kedatangan tidak bergantung jumlah pelanggan di dalam sistem) dari populasi terbatas (finite source). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Definisi populasi sumber $N$. Pengaruh jumlah pelanggan aktif terhadap laju kedatangan efektif $\lambda_n$. Kriteria praktis pendekatan populasi tak terbatas ($N \ge 30$). Contoh mesin pabrik vs. pelanggan ritel.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada populasi terbatas berukuran $N$ dengan laju kedatangan per sumber bebas $\lambda_0$, laju efektif saat $n$ sumber berada di sistem adalah $\lambda_n = (N - n)\lambda_0$ untuk $0 \le n \le N$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada populasi terbatas berukuran $N$ dengan laju kedatangan per sumber bebas $\lambda_s$, laju efektif saat $n$ sumber berada di sistem adalah $\lambda_n = (N - n)\lambda_s$ untuk $0 \le n \le N$, sehingga laju total saat $n = 0$ adalah $\lambda_0 = N\lambda_s$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah kepergian 1 pelanggan ke antrean mengubah peluang kedatangan berikutnya secara berarti: hitung rasio perubahan $(\lambda_0 - \lambda_1)/\lambda_0 = 1/N$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Bengkel memiliki $N = 5$ mesin cetak identik yang masing-masing rusak dengan laju $\lambda_0 = 0,10\,\text{jam}^{-1}$. Saat 0 mesin rusak, $\lambda_{\text{total}} = 0,50\,\text{jam}^{-1}$; saat 2 mesin sedang menunggu/diperbaiki, laju turun 40% menjadi $\lambda_2 = (5 - 2)(0,10) = 0,30\,\text{jam}^{-1}$. Latihan: Hitung laju efektif saat $n = 4$ mesin rusak dan bandingkan dengan asumsi konstan $0,50\,\text{jam}^{-1}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bengkel memiliki $N = 5$ mesin cetak identik yang masing-masing rusak dengan laju $\lambda_s = 0,10\,\text{jam}^{-1}$. Saat 0 mesin rusak, $\lambda_0 = 5(0,10) = 0,50\,\text{jam}^{-1}$; saat 2 mesin sedang menunggu/diperbaiki, laju turun 40% menjadi $\lambda_2 = (5 - 2)(0,10) = 0,30\,\text{jam}^{-1}$. Latihan: Hitung laju efektif saat $n = 4$ mesin rusak dan bandingkan dengan asumsi konstan $0,50\,\text{jam}^{-1}$.</p>
   <h4>Batas Cakupan</h4><p>Penyelesaian model perbaikan mesin (machine repairman) berbasis Markov tidak dibahas di buku ini (milik cabang Probabilitas dan Buku 32).</p>
   <h4>Keterkaitan</h4><p>Menentukan pengisian posisi kelima ($N$) pada notasi Kendall di Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Menganggap laju kedatangan konstan pada armada kecil ($N = 4$ hingga $10$ unit) sehingga memprediksi antrean lebih panjang dari realitas.</p>
@@ -617,7 +617,7 @@
   <h4>Poin bahasan</h4><p>Konvensi baku $K = c + K_q$ (bukan $K_q$ saja). Kasus sistem kerugian murni (loss system): $K = c$ ($K_q = 0$). Contoh $M/M/c/c$ (Erlang-B). Konsekuensi perbedaan konvensi antar-buku teks.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika $K_q$ adalah jumlah kursi tunggu fisik dan $c$ jumlah server, maka posisi keempat ditulis $K = c + K_q$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu tuliskan keterangan singkat di samping notasi (misalnya '$K = 8$: 2 dilayani + 6 kursi') untuk menghindari salah tafsir pembaca.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Saluran telepon dengan $c = 4$ operator dan tidak ada fasilitas tunggu (telepon kelima langsung nada sibuk) memiliki $K_q = 0$, sehingga $K = 4$ dan ditulis $M/M/4/4$. Latihan: Tuliskan posisi keenam Kendall untuk klinik dengan 2 dokter dan 10 kursi tunggu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Saluran telepon dengan $c = 4$ operator dan tidak ada fasilitas tunggu (telepon kelima langsung nada sibuk) memiliki $K_q = 0$, sehingga $K = 4$ dan ditulis $M/M/4/4$. Latihan: Tuliskan posisi ketiga dan keempat Kendall ($c$ dan $K$) untuk klinik dengan 2 dokter dan 10 kursi tunggu.</p>
   <h4>Batas Cakupan</h4><p>Tidak menghitung tabel probabilitas penolakan Erlang-B $B(c, a)$ secara mendalam (cakupan Buku 32).</p>
   <h4>Keterkaitan</h4><p>Menyiapkan jembatan langsung menuju Blueprint Buku 32.</p>
   <h4>Kesalahan umum</h4><p>Menulis $M/M/3/5$ untuk 3 loket dan 5 kursi tunggu; bentuk yang benar adalah $M/M/3/8$.</p>
@@ -1309,7 +1309,7 @@
   <p><strong>Catatan:</strong> Fokus pada Daftar periksa penutup kesiapan produksi Blueprint Buku 29 sebagai komponen kunci Bab 18 [S1] [S2] [S3].</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan seluruh bab, subbab, sumber primer, dan batas cakupan telah memenuhi standar mutu sebelum naik ke tahap penulisan naskah. [S1] [S2] [S3]</p>
-  <h4>Poin bahasan</h4><p>Verifikasi struktur 18 bab dan 94 subbab. Verifikasi 8 label Brief wajib di setiap subbab. Verifikasi keterlacakan referensi <code>[S1]</code>-<code>[S4]</code>. Verifikasi bebas overlap dengan Buku 30-36.</p>
+  <h4>Poin bahasan</h4><p>Verifikasi struktur 18 bab dan 94 subbab. Verifikasi 8 label Brief wajib di setiap subbab. Verifikasi keterlacakan referensi <code>[S1]</code>-<code>[S3]</code>. Verifikasi bebas overlap dengan Buku 30-36.</p>
   <h4>Definisi &amp; notasi</h4><p>Standar kelulusan: $0$ ERROR dan $0$ WARN pada pemeriksa mesin <code>audit_blueprint.py --gerbang</code>, serta lulus tiga lensa Auditor AI.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan daftar periksa ini sebagai gerbang akhir sebelum menandai naskah blueprint siap diproduksi menjadi buku penuh.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pemeriksaan silang memastikan rumus penurunan $P_n$ pada $M/M/1$ dan Erlang-C pada $M/M/c$ tidak pernah dibocorkan ke Buku 29 (seluruhnya diserahkan ke Buku 30 dan 31). Latihan: Verifikasi bahwa minimal 1 contoh numerik terhitung tersedia di setiap subbab utama.</p>
