@@ -4,7 +4,7 @@
 
 <h2>Daftar Bab Buku 19</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku ini membahas penilaian proyek investasi dan anggaran modal: nilai sekarang bersih (NPV), tingkat pengembalian internal (IRR), konflik NPV terhadap IRR dan titik potong (*crossover rate*), masa pengembalian (PB/DPB), indeks profitabilitas (PI), tabel arus kas proyek, penjatahan modal terbatas (*capital rationing*), konsistensi inflasi Fisher, pengantar MIRR, serta kajian kasus ekspansi usaha. Arus kas umum dan persamaan nilai dasar menjadi milik Buku 09; pengukuran return portofolio (*money-weighted* vs *time-weighted*) menjadi milik Buku 20; teori portofolio dan CAPM menjadi milik Buku 21; imunisasi dan pencocokan arus kas menjadi milik Buku 24.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas penilaian proyek investasi dan anggaran modal: nilai sekarang bersih (NPV), tingkat pengembalian internal (IRR), konflik NPV terhadap IRR dan titik potong (<em>crossover rate</em>), masa pengembalian (PB/DPB), indeks profitabilitas (PI), tabel arus kas proyek, penjatahan modal terbatas (<em>capital rationing</em>), konsistensi inflasi Fisher, pengantar MIRR, serta kajian kasus ekspansi usaha. Arus kas umum dan persamaan nilai dasar menjadi milik Buku 09; pengukuran return portofolio (<em>money-weighted</em> vs <em>time-weighted</em>) menjadi milik Buku 20; teori portofolio dan CAPM menjadi milik Buku 21; imunisasi dan pencocokan arus kas menjadi milik Buku 24.</p>
 
 <p><strong>Rujukan Utama:</strong></p>
 <ul>
@@ -516,7 +516,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Coba $r_1 = 10\%$ dan $r_2 = 20\%$; persempit ke selang 1%–2% agar taksiran akurat hingga 2 desimal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Proyek A, $NPV(15\%) = Rp1.684.885$ dan $NPV(16\%) = Rp-42.027$, memberi taksiran $IRR \approx 15{,}8\%$. Latihan: Lakukan interpolasi ulang di selang $[15{,}7\%, 15{,}9\%]$.</p>
+  <p>Contoh: Pada Proyek A, $NPV(15\%) = Rp1.684.885$ dan $NPV(16\%) = Rp-42.027$, memberi taksiran $IRR \approx 15{,}98\%$. Latihan: Lakukan interpolasi ulang di selang $[15{,}9\%, 15{,}9\%]$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas metode secant penuh.</p>
   <h4>Keterkaitan</h4>
@@ -1222,7 +1222,7 @@
 <p><strong>Catatan:</strong> Bab ini mengumpulkan lima kekeliruan klasik dalam anggaran modal beserta prosedur pemeriksaan untuk mencegah kerugian akibat salah pilih proyek.</p>
 
   <details>
-  <summary><h3>A. Memasukkan biaya tertanam (*sunk cost*)</h3></summary>
+  <summary><h3>A. Memasukkan biaya tertanam (<em>sunk cost</em>)</h3></summary>
   <p><strong>Catatan:</strong> Mencegah distorsi NPV akibat memasukkan biaya historis yang sudah tidak bisa kembali.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -1466,7 +1466,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Terapkan rumus kuadrat, ambil $v \gt 0$, ubah ke $IRR = v^{-1} - 1$, lalu cek $NPV(IRR) = 0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Proyek $(-50, +30, +35)$ menghasilkan $IRR = 18{,}75\%$. Latihan: Hitung IRR eksak untuk $(-100, +40, +80)$.</p>
+  <p>Contoh: Proyek $(-50, +30, +35)$ menghasilkan $IRR = 18{,}88\%$. Latihan: Hitung IRR eksak untuk $(-100, +40, +80)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Kasus derajat $\ge 3$ dikerjakan di Subbab 13.B.</p>
   <h4>Keterkaitan</h4>
@@ -1902,7 +1902,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi bahwa kedua NPV tepat sama hingga pembulatan rupiah terdekat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Investasi Rp100jt, arus riil Rp45jt/thn selama 3 tahun, inflasi 5%, $r_{\text{riil}} = 8\% \implies r_{\text{nom}} = 13{,}4\%$. Hasil kedua jalur sama persis, yaitu $NPV = +$Rp15.969.364. Latihan: Ulangi jika inflasi naik menjadi 6% ($r_{	ext{nom}} = 14{,}48\%$).</p>
+  <p>Contoh: Investasi Rp100jt, arus riil Rp45jt/thn selama 3 tahun, inflasi 5%, $r_{\text{riil}} = 8\% \implies r_{\text{nom}} = 13{,}4\%$. Hasil kedua jalur sama persis, yaitu $NPV = +$Rp15.969.364. Latihan: Ulangi jika inflasi naik menjadi 6% ($r_{\text{nom}} = 14{,}48\%$).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup inflasi mata uang asing/kurs.</p>
   <h4>Keterkaitan</h4>
@@ -2068,7 +2068,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Isi setiap tahun berurutan dan periksa integritas sudut kanan bawah tabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dengan $CF = (-340, 100, 110, 120, 130, 130+70)$ pada $r=12\%$, diperoleh $PV_{	ext{masuk}} =$ Rp458,49jt dan $NPV = +$Rp118,49jt. Latihan: Lakukan uji cek silang dengan menghitung $FV_5$ lalu membagi $1{,}12^5$.</p>
+  <p>Contoh: Dengan $CF = (-340, 100, 110, 120, 130, 130+70)$ pada $r=12\%$, diperoleh $PV_{\text{masuk}} =$ Rp458,49jt dan $NPV = +$Rp118,49jt. Latihan: Lakukan uji cek silang dengan menghitung $FV_5$ lalu membagi $1{,}12^5$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pajak penghasilan dimodelkan sederhana sebagai arus bersih sesudah pajak.</p>
   <h4>Keterkaitan</h4>
