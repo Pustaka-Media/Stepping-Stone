@@ -1,8 +1,8 @@
 <h1>Model Populasi, Interaksi, dan Keseimbangan</h1>
 
-**Bidang:** 01. MATEMATIKA | **Cabang:** 08. Matematika Terapan | **Rumpun:** 02. Model Pertumbuhan, Populasi, dan Perubahan | **Buku:** 10
+<p><strong>Bidang:</strong> 01. MATEMATIKA | <strong>Cabang:</strong> 08. Matematika Terapan | <strong>Rumpun:</strong> 02. Model Pertumbuhan, Populasi, dan Perubahan | <strong>Buku:</strong> 10</p>
 
-**Struktur:** 19 Bab, 100 Subbab (variasi 5–6 subbab per bab). **Batas Cakupan Buku 10:** Populasi, interaksi antarspesies, pemanenan, dan titik-keseimbangan sebagai hasil model; model pertumbuhan dasar menjadi milik Buku 09, medan arah serta isoklin planar menjadi milik Buku 11, persamaan beda diskret menjadi milik Buku 12, dan teori kestabilan sistem serta analisis titik tetap formal menjadi milik cabang Persamaan Diferensial serta cabang Calculus Buku 37.
+<p><strong>Struktur:</strong> 19 Bab, 100 Subbab (variasi 5–6 subbab per bab). <strong>Batas Cakupan Buku 10:</strong> Populasi, interaksi antarspesies, pemanenan, dan titik-keseimbangan sebagai hasil model; model pertumbuhan dasar menjadi milik Buku 09, medan arah serta isoklin planar menjadi milik Buku 11, persamaan beda diskret menjadi milik Buku 12, dan teori kestabilan sistem serta analisis titik tetap formal menjadi milik cabang Persamaan Diferensial serta cabang Calculus Buku 37.</p>
 
 <h2>Daftar Bab Buku 10</h2>
 
@@ -37,7 +37,7 @@
 <p>Kota pesisir mencatat 2.400 individu awal, B = 180 kelahiran, D = 95 kematian, I = 60 imigran, dan E = 45 emigran dalam satu tahun. Perubahan netto adalah ΔN = (180 − 95) + (60 − 45) = 85 + 15 = 100 individu, sehingga N(1) = 2.500 individu. Latihan: hitung N(1) bila emigrasi meningkat menjadi 170 individu.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 1A (Persamaan neraca kelahiran, kematian, dan migrasi) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Neraca Populasi dan Perubahan Netto. Menjadi landasan langsung bagi laju pertumbuhan kontinu di subbab 1B–1D; pertumbuhan eksponensial murni tetap menjadi cakupan Buku 09. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 1A mengenai Persamaan neraca kelahiran, kematian, dan migrasi dibatasi secara ketat pada konservasi laju kontinu, satuan parameter, dan agregasi satu spesies; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi landasan langsung bagi laju pertumbuhan kontinu di subbab 1B–1D; pertumbuhan eksponensial murni tetap menjadi cakupan Buku 09. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1 (Population Growth); Kot (2001), Bab 1.</p>
@@ -73,7 +73,7 @@
 <p>Koloni ragi berjumlah N₀ = 1.000 sel menghasilkan B = 240 sel baru dan D = 40 sel mati dalam 2 jam. Maka b = 240/(1.000×2) = 0,12 jam⁻¹, d = 40/(1.000×2) = 0,02 jam⁻¹, dan r = 0,10 jam⁻¹. Latihan: bandingkan dengan koloni kedua berukuran 5.000 sel dengan B = 900 dan D = 300 selama 2 jam.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 1B (Laju pertumbuhan alami dan laju per kapita) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Neraca Populasi dan Perubahan Netto. Menjadi jembatan antara neraca empiris (Bab 1) dan penurunan hukum logistik (Bab 2); penyelesaian ODE eksponensial dirujuk ke Buku 09 dan Calculus Buku 35–37. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 1B mengenai Laju pertumbuhan alami dan laju per kapita dibatasi secara ketat pada konservasi laju kontinu, satuan parameter, dan agregasi satu spesies; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi jembatan antara neraca empiris (Bab 1) dan penurunan hukum logistik (Bab 2); penyelesaian ODE eksponensial dirujuk ke Buku 09 dan Calculus Buku 35–37. <strong>Sumber:</strong> Kot (2001), Bab 1, hlm. 3–6; Murray (2002), Bab 1.</p>
@@ -109,7 +109,7 @@
 <p>Danau ikan memiliki r = −0,05 tahun⁻¹ (kematian alami melebihi kelahiran) tetapi menerima tebar benih konstan M = 400 ekor/tahun. Persamaan laju adalah dN/dt = −0,05N + 400. Titik keseimbangan dicapai saat dN/dt = 0, yaitu N* = 400/0,05 = 8.000 ekor. Latihan: tentukan N* jika M diturunkan menjadi 250 ekor/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 1C (Migrasi netto dalam populasi terbuka) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Neraca Populasi dan Perubahan Netto. Persamaan dengan suku tetap serupa muncul kembali pada model pemanenan konstan di Bab 10; di sini fokusnya adalah pasokan masuk. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 1C mengenai Migrasi netto dalam populasi terbuka dibatasi secara ketat pada konservasi laju kontinu, satuan parameter, dan agregasi satu spesies; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Persamaan dengan suku tetap serupa muncul kembali pada model pemanenan konstan di Bab 10; di sini fokusnya adalah pasokan masuk. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Edelstein-Keshet (2005), Bab 6.</p>
@@ -142,10 +142,10 @@
 <p>Sebelum memilih model Buku 10, periksa tiga syarat: (1) ukuran populasi cukup besar untuk meredam gangguan acak, (2) komposisi umur relatif stabil, dan (3) habitat cukup seragam.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Stok ikan tuna di laut lepas dimodelkan memakai biomassa total B (ton) karena ikan dewasa jauh lebih berat daripada juvenil. Sebaliknya, sensus rusa di pulau kecil dapat memakai cacah ekor N jika rasio anak–induk stabil antar tahun. Latihan: evaluasi dua kasus lapangan yang tepat atau tidak tepat memakai model agregat.</p>
+<p>Stok ikan tuna di laut lepas dimodelkan memakai biomassa total B (ton) karena ikan dewasa jauh lebih berat daripada juvenil. Sebaliknya, sensus rusa di pulau kecil dapat memakai cacah ekor N jika rasio anak–induk stabil (misal 20 ekor rusa dewasa bermassa 50 kg dan 10 juvenil 20 kg memberi biomassa total B = 1.200 kg, berbeda dari 30 × 50 = 1.500 kg bila disamaratakan; galat 25%). Latihan: hitung selisih biomassa jika proporsi juvenil naik menjadi 50%.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 1D (Asumsi populasi homogen dan batas agregasi) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Neraca Populasi dan Perubahan Netto. Model berstruktur umur (matriks Leslie) dan model spasial berada di luar cakupan Buku 10 dan dirujuk ke literatur lanjutan seperti Kot (2001) Bagian II. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 1D mengenai Asumsi populasi homogen dan batas agregasi dibatasi secara ketat pada konservasi laju kontinu, satuan parameter, dan agregasi satu spesies; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Model berstruktur umur (matriks Leslie) dan model spasial berada di luar cakupan Buku 10 dan dirujuk ke literatur lanjutan seperti Kot (2001) Bagian II. <strong>Sumber:</strong> Kot (2001), Bab 1 & Bab 19; Murray (2002), Bab 1.</p>
@@ -181,7 +181,7 @@
 <p>Sensus rusa awal N(0) = 500 ekor, tercatat B = 120, D = 70, I = 10, E = 20, sehingga neraca memprediksi N(1) = 540 ekor. Bila survei akhir mencatat 518 ekor, selisih ε = −22 ekor (−4,1%) mengindikasikan kematian atau emigrasi tak tercatat. Latihan: hitung galat relatif bila N_sensus = 565 ekor.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 1E (Audit kewajaran neraca dan satuan sensus) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Neraca Populasi dan Perubahan Netto. Prosedur audit satuan ini dipakai berulang pada pembacaan tabel populasi (Bab 13) dan penaksiran parameter lapangan (Bab 14). Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 1E mengenai Audit kewajaran neraca dan satuan sensus dibatasi secara ketat pada konservasi laju kontinu, satuan parameter, dan agregasi satu spesies; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Prosedur audit satuan ini dipakai berulang pada pembacaan tabel populasi (Bab 13) dan penaksiran parameter lapangan (Bab 14). <strong>Sumber:</strong> Edelstein-Keshet (2005), Bab 6; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -224,7 +224,7 @@
 <p>Populasi bakteri pada cawan petri mula-mula menggandakan diri tiap jam (r ≈ 0,69 jam⁻¹), tetapi melambat tajam ketika kepadatan mencapai setengah kapasitas cawan. Latihan: jelaskan dua penyebab biologis penurunan laju per kapita pada kepadatan tinggi.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 2A (Dari pertumbuhan eksponensial ke keterbatasan lingkungan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pertumbuhan Logistik dan Daya Dukung. Menjadi fondasi bagi seluruh model interaksi spesies (Bab 4–9) dan pemanenan (Bab 10–11). Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 2A mengenai Dari pertumbuhan eksponensial ke keterbatasan lingkungan dibatasi secara ketat pada kurva daya dukung logistik waktu kontinu dan penafsiran kapasitas lingkungan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi fondasi bagi seluruh model interaksi spesies (Bab 4–9) dan pemanenan (Bab 10–11). <strong>Sumber:</strong> Murray (2002), Bab 1, hlm. 1–4; Kot (2001), Bab 1, hlm. 3–7.</p>
@@ -260,7 +260,7 @@
 <p>Kolam budidaya memiliki K = 2.000 ikan dan r = 0,4 tahun⁻¹. Pada N = 500, dN/dt = 0,4(500)(1 − 500/2.000) = 150 ikan/tahun. Pada N = 2.500, dN/dt = 0,4(2.500)(1 − 1,25) = −250 ikan/tahun. Latihan: hitung dN/dt untuk N = 0, N = 1.000, dan N = 2.000.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 2B (Persamaan Verhulst dan makna daya dukung K) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pertumbuhan Logistik dan Daya Dukung. Persamaan Verhulst menjadi dasar kurva surplus produksi perikanan Schaefer pada Bab 11. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 2B mengenai Persamaan Verhulst dan makna daya dukung K dibatasi secara ketat pada kurva daya dukung logistik waktu kontinu dan penafsiran kapasitas lingkungan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Persamaan Verhulst menjadi dasar kurva surplus produksi perikanan Schaefer pada Bab 11. <strong>Sumber:</strong> Kot (2001), Bab 1, hlm. 6–8; Edelstein-Keshet (2005), Bab 6.</p>
@@ -296,7 +296,7 @@
 <p>Untuk kolam ikan dengan K = 2.000 dan r = 0,4 tahun⁻¹, titik belok terjadi di N = 1.000 ekor dengan laju pertambahan maksimum 0,4×2.000/4 = 200 ekor/tahun. Latihan: bandingkan laju di N = 800, N = 1.000, dan N = 1.200 untuk membuktikan simetri parabola.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 2C (Laju pertumbuhan maksimum dan titik belok N = K/2) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pertumbuhan Logistik dan Daya Dukung. Nilai puncak rK/4 menjadi angka ambang kritis pemanenan konstan pada Bab 10 dan nilai MSY pada Bab 11. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 2C mengenai Laju pertumbuhan maksimum dan titik belok N = K/2 dibatasi secara ketat pada kurva daya dukung logistik waktu kontinu dan penafsiran kapasitas lingkungan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Nilai puncak rK/4 menjadi angka ambang kritis pemanenan konstan pada Bab 10 dan nilai MSY pada Bab 11. <strong>Sumber:</strong> Murray (2002), Bab 1; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -332,7 +332,7 @@
 <p>Misalkan K = 1.000, N₀ = 100, dan r = 0,5 tahun⁻¹. Maka C = (1.000−100)/100 = 9. Pada t = 2 tahun, e^(−1) ≈ 0,3679, sehingga N(2) = 1.000/(1 + 9×0,3679) ≈ 1.000/4,311 ≈ 232 individu. Latihan: hitung N(4) dan N(6).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 2D (Solusi tertutup kurva sigmoid dan pembacaan grafik) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pertumbuhan Logistik dan Daya Dukung. Penurunan metode pemisahan variabel untuk rumus ini menjadi ranah Calculus Buku 35–37; Buku 10 fokus pada penerapan dan pembacaan nilainya. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 2D mengenai Solusi tertutup kurva sigmoid dan pembacaan grafik dibatasi secara ketat pada kurva daya dukung logistik waktu kontinu dan penafsiran kapasitas lingkungan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Penurunan metode pemisahan variabel untuk rumus ini menjadi ranah Calculus Buku 35–37; Buku 10 fokus pada penerapan dan pembacaan nilainya. <strong>Sumber:</strong> Edelstein-Keshet (2005), Bab 6; Kot (2001), Bab 1.</p>
@@ -368,7 +368,7 @@
 <p>Dengan K = 1.000, N₀ = 100, r = 0,5 tahun⁻¹ (C = 9): waktu menuju N = 500 (p = 0,5) adalah t = (1/0,5) ln(9) ≈ 2 × 2,197 = 4,39 tahun. Menuju N = 900 (p = 0,9) adalah t = 2 ln(9×9) = 2 ln(81) ≈ 8,79 tahun. Latihan: hitung waktu menuju N = 800.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 2E (Menghitung waktu menuju fraksi daya dukung) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pertumbuhan Logistik dan Daya Dukung. Konsep waktu pencapaian fraksi K sangat relevan untuk proyeksi pemulihan stok konservasi pada Bab 18. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 2E mengenai Menghitung waktu menuju fraksi daya dukung dibatasi secara ketat pada kurva daya dukung logistik waktu kontinu dan penafsiran kapasitas lingkungan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Konsep waktu pencapaian fraksi K sangat relevan untuk proyeksi pemulihan stok konservasi pada Bab 18. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Murray (2002), Bab 1.</p>
@@ -404,7 +404,7 @@
 <p>Pada K = 1.000, N₀ = 100, r = 0,5 tahun⁻¹: pada t = 4 tahun, model eksponensial memprediksi 100 e² ≈ 739, sedangkan model logistik memprediksi 1.000/(1+9e^(−2)) ≈ 451 (eksponensial melebihi +64%). Latihan: ulangi pada t = 1 tahun untuk melihat seberapa kecil selisih di fase awal.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 2F (Pembandingan langsung logistik dan eksponensial) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pertumbuhan Logistik dan Daya Dukung. Menutup jembatan konseptual langsung dengan Buku 09 sekaligus membuka pintu ke modifikasi efek Allee di Bab 3. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 2F mengenai Pembandingan langsung logistik dan eksponensial dibatasi secara ketat pada kurva daya dukung logistik waktu kontinu dan penafsiran kapasitas lingkungan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menutup jembatan konseptual langsung dengan Buku 09 sekaligus membuka pintu ke modifikasi efek Allee di Bab 3. <strong>Sumber:</strong> Kot (2001), Bab 1; Edelstein-Keshet (2005), Bab 6.</p>
@@ -444,10 +444,10 @@
 <p>Periksa tanda dN/dt pada kepadatan sangat rendah: bila individu terisolasi gagal berkembang biak sehingga kematian melampaui kelahiran, gunakan model dengan ambang Allee kuat.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Spesies koral laut pemijah massal mengalami penurunan keberhasilan fertilisasi bila kepadatan koloni turun di bawah ambang tertentu. Latihan: sebutkan dua contoh satwa darat yang rentan terhadap efek Allee kuat.</p>
+<p>Spesies koral laut pemijah massal mengalami penurunan laju pertumbuhan ketika kepadatan koloni turun di bawah ambang A: untuk r = 0,4, K = 1.000, dan A = 150, laju dN/dt = rN(1 − N/K)(N/A − 1) bernilai −10,8 koloni/tahun pada N = 100 (turun menuju punah), tetapi +12,8 koloni/tahun pada N = 200 (tumbuh menuju K). Latihan: hitung dN/dt saat N = 150 dan N = 600.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 3A (Mekanisme biologis efek Allee) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Variasi Daya Dukung dan Efek Allee. Berkaitan erat dengan penetapan populasi minimum layak (MVP) pada kebijakan konservasi di Bab 18. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 3A mengenai Mekanisme biologis efek Allee dibatasi secara ketat pada dinamika satu spesies di sekitar ambang kepunahan minimum (Allee); penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Berkaitan erat dengan penetapan populasi minimum layak (MVP) pada kebijakan konservasi di Bab 18. <strong>Sumber:</strong> Kot (2001), Bab 2; Murray (2002), Bab 1.</p>
@@ -483,7 +483,7 @@
 <p>Populasi burung laut memiliki A = 200 pasang dan K = 1.200 pasang dengan r = 0,2 tahun⁻¹. Pada N = 150, (1−150/1.200)(150/200−1) = 0,875×(−0,25) &lt; 0 sehingga populasi punah. Pada N = 300, dN/dt = 0,2×300×0,75×0,5 = +22,5 pasang/tahun. Latihan: hitung dN/dt pada N = 500 dan N = 1.400.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 3B (Model kubik dengan ambang kepadatan minimum A) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Variasi Daya Dukung dan Efek Allee. Analisis formal bifurkasi dan kestabilan parameternya menjadi cakupan cabang Persamaan Diferensial; di sini penekanan pada pembacaan hasil model. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 3B mengenai Model kubik dengan ambang kepadatan minimum A dibatasi secara ketat pada dinamika satu spesies di sekitar ambang kepunahan minimum (Allee); penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Analisis formal bifurkasi dan kestabilan parameternya menjadi cakupan cabang Persamaan Diferensial; di sini penekanan pada pembacaan hasil model. <strong>Sumber:</strong> Murray (2002), Bab 1, hlm. 4–7; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -519,7 +519,7 @@
 <p>Spesies dengan A = 200 dipulihkan dengan melepas 150 individu; model meramalkan penurunan bertahap menuju kepunahan. Melepas 260 individu dalam satu musim melewati ambang aman 200 sehingga populasi tumbuh menuju K. Latihan: hitung jumlah minimum pelepasan jika tingkat kematian awal 20%.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 3C (Menafsirkan risiko kepunahan di dekat ambang A) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Variasi Daya Dukung dan Efek Allee. Menjadi argumen kuantitatif utama dalam penetapan batas bawah konservasi pada Bab 18. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 3C mengenai Menafsirkan risiko kepunahan di dekat ambang A dibatasi secara ketat pada dinamika satu spesies di sekitar ambang kepunahan minimum (Allee); penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi argumen kuantitatif utama dalam penetapan batas bawah konservasi pada Bab 18. <strong>Sumber:</strong> Kot (2001), Bab 2; Edelstein-Keshet (2005), Bab 6.</p>
@@ -555,7 +555,7 @@
 <p>Padang rumput memiliki K₀ = 1.000 ternak dan ΔK = 350 ternak (K berayun 650–1.350 antara kemarau dan hujan). Jika peternak menjaga jumlah ternak pada 1.200 ekor sepanjang tahun, pada musim kemarau N jauh melampaui K_min = 650 sehingga terjadi kelaparan. Latihan: hitung rata-rata harmonik dari K_min = 650 dan K_max = 1.350.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 3D (Daya dukung musiman dan fluktuasi K(t)) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Variasi Daya Dukung dan Efek Allee. Konsep K musiman langsung diterapkan dalam soal pengelolaan ternak dan lahan penggembalaan di Bab 16. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 3D mengenai Daya dukung musiman dan fluktuasi K(t) dibatasi secara ketat pada dinamika satu spesies di sekitar ambang kepunahan minimum (Allee); penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Konsep K musiman langsung diterapkan dalam soal pengelolaan ternak dan lahan penggembalaan di Bab 16. <strong>Sumber:</strong> Murray (2002), Bab 1; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -591,7 +591,7 @@
 <p>Hutan seluas 500 ha mendukung K = 1.000 ekor rusa (κ = 2 ekor/ha) dengan ambang Allee A = 250 ekor. Jika konversi lahan mengurangi hutan menjadi 180 ha, maka K_baru = 360 ekor (masih di atas A). Bila tersisa 110 ha, K_baru = 220 &lt; A sehingga kepunahan tak terhindarkan. Latihan: tentukan luas hutan minimum agar K_baru ≥ 2A.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 3E (Degradasi dan fragmentasi habitat pada parameter K) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Variasi Daya Dukung dan Efek Allee. Menutup analisis satu spesies sebelum melangkah ke interaksi dua spesies (mangsa–pemangsa) pada Bab 4. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 3E mengenai Degradasi dan fragmentasi habitat pada parameter K dibatasi secara ketat pada dinamika satu spesies di sekitar ambang kepunahan minimum (Allee); penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menutup analisis satu spesies sebelum melangkah ke interaksi dua spesies (mangsa–pemangsa) pada Bab 4. <strong>Sumber:</strong> Kot (2001), Bab 1 & Bab 15; Murray (2002), Bab 1.</p>
@@ -631,10 +631,10 @@
 <p>Identifikasi secara terpisah peran tiap suku: αN (pertumbuhan mangsa sendiri), −βNP (kematian mangsa akibat dimangsa), δNP (penambahan pemangsa dari konsumsi mangsa), dan −γP (kematian alami pemangsa).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada ekosistem kelinci–rubah, jika rubah lenyap (P = 0), kelinci mengikuti dN/dt = αN. Jika kelinci lenyap (N = 0), rubah mengikuti dP/dt = −γP. Latihan: tuliskan makna dan satuan fisis dari α, β, δ, dan γ jika N dan P bersatuan ekor serta t bersatuan tahun.</p>
+<p>Pada ekosistem kelinci–rubah, jika rubah lenyap (P = 0), kelinci mengikuti dN/dt = αN. Jika kelinci lenyap (N = 0), rubah mengikuti dP/dt = −γP. Dengan α = 0,6 tahun⁻¹, β = 0,02, δ = 0,005, dan γ = 0,5 tahun⁻¹, kesetimbangan nontrivial berada pada N* = γ/δ = 100 kelinci dan P* = α/β = 30 rubah. Latihan: hitung N* dan P* jika laju kematian rubah γ naik menjadi 0,75 tahun⁻¹.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 4A (Asumsi dasar dan sejarah model Lotka–Volterra) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Interaksi Mangsa dan Pemangsa Lotka–Volterra. Untuk pengenalan teori kestabilan Jacobiannya dirujuk ke cabang Persamaan Diferensial; Buku 10 fokus pada model dan interpretasinya. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 4A mengenai Asumsi dasar dan sejarah model Lotka–Volterra dibatasi secara ketat pada interaksi mangsa–pemangsa dua variabel Lotka–Volterra tanpa modifikasi ruang; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Untuk pengenalan teori kestabilan Jacobiannya dirujuk ke cabang Persamaan Diferensial; Buku 10 fokus pada model dan interpretasinya. <strong>Sumber:</strong> Volterra (1926), Nature 118: 558–560; Lotka (1925), Elements of Physical Biology.</p>
@@ -670,7 +670,7 @@
 <p>Diketahui sistem dN/dt = 0,8N − 0,02NP dan dP/dt = 0,004NP − 0,4P. Maka efisiensi konversi e = 0,004/0,02 = 0,2 pemangsa/mangsa (rata-rata 5 mangsa untuk menghasilkan 1 pemangsa baru). Latihan: hitung laju konsumsi total saat N = 150 dan P = 30.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 4B (Arti koefisien laju serang β dan efisiensi konversi δ) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Interaksi Mangsa dan Pemangsa Lotka–Volterra. Parameter efisiensi konversi e ini tetap dipakai ketika daya dukung mangsa ditambahkan pada Bab 6. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 4B mengenai Arti koefisien laju serang β dan efisiensi konversi δ dibatasi secara ketat pada interaksi mangsa–pemangsa dua variabel Lotka–Volterra tanpa modifikasi ruang; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Parameter efisiensi konversi e ini tetap dipakai ketika daya dukung mangsa ditambahkan pada Bab 6. <strong>Sumber:</strong> Murray (2002), Bab 3, hlm. 79–82; Kot (2001), Bab 7.</p>
@@ -703,10 +703,10 @@
 <p>Evaluasi tanda dN/dt dan dP/dt di tiap kuadran: (1) N &lt; N*, P &lt; P* → mangsa naik, pemangsa turun; (2) N &gt; N*, P &lt; P* → keduanya naik; (3) N &gt; N*, P &gt; P* → mangsa turun, pemangsa naik; (4) N &lt; N*, P &gt; P* → keduanya turun.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Untuk dN/dt = 0,8N − 0,02NP dan dP/dt = 0,004NP − 0,4P, garis nol nontrivial adalah P* = 0,8/0,02 = 40 dan N* = 0,4/0,004 = 100. Pada titik (N,P) = (120, 30), mangsa bertambah (+12) dan pemangsa bertambah (+2,4). Latihan: tentukan tanda dN/dt dan dP/dt di (80, 50).</p>
+<p>Untuk dN/dt = 0,8N − 0,02NP dan dP/dt = 0,004NP − 0,4P, garis nol nontrivial adalah P* = 0,8/0,02 = 40 dan N* = 0,4/0,004 = 100. Pada titik (N,P) = (120, 30), mangsa bertambah (+24, karena 0,8×120 − 0,02×120×30 = 96 − 72) dan pemangsa bertambah (+2,4). Latihan: tentukan tanda dN/dt dan dP/dt di (80, 50).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 4C (Garis nol (nullcline) mangsa dan pemangsa) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Interaksi Mangsa dan Pemangsa Lotka–Volterra. Konstruksi medan arah dan isoklin planar yang lengkap dikembangkan secara khusus pada Buku 11. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 4C mengenai Garis nol (nullcline) mangsa dan pemangsa dibatasi secara ketat pada interaksi mangsa–pemangsa dua variabel Lotka–Volterra tanpa modifikasi ruang; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Konstruksi medan arah dan isoklin planar yang lengkap dikembangkan secara khusus pada Buku 11. <strong>Sumber:</strong> Edelstein-Keshet (2005), Bab 6; Brauer & Castillo-Chavez (2012), Bab 4.</p>
@@ -742,7 +742,7 @@
 <p>Dengan α = 0,8, β = 0,02, δ = 0,004, γ = 0,4, dari (N₀, P₀) = (120, 50): dN/dt = 96 − 120 = −24 dan dP/dt = 24 − 20 = +4. Untuk Δt = 0,1 tahun, estimasi N(0,1) ≈ 117,6 dan P(0,1) ≈ 50,4. Latihan: lanjutkan satu langkah lagi ke t = 0,2.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 4D (Menghitung laju sesaat dari keadaan awal tertentu) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Interaksi Mangsa dan Pemangsa Lotka–Volterra. Pembuatan tabel iterasi diskret yang lebih terstruktur dipelajari pada Bab 13 dan secara formal di Buku 12. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 4D mengenai Menghitung laju sesaat dari keadaan awal tertentu dibatasi secara ketat pada interaksi mangsa–pemangsa dua variabel Lotka–Volterra tanpa modifikasi ruang; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Pembuatan tabel iterasi diskret yang lebih terstruktur dipelajari pada Bab 13 dan secara formal di Buku 12. <strong>Sumber:</strong> Kot (2001), Bab 7; Murray (2002), Bab 3.</p>
@@ -775,10 +775,10 @@
 <p>Bandingkan tanggal atau indeks waktu puncak N dan puncak P pada tabel data. Jika puncak P selalu mengikuti puncak N secara konsisten, interaksi mangsa–pemangsa patut dicurigai sebagai penggerak utama.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada data historis klasik kelinci salju (snowshoe hare) dan lynx Kanada, puncak populasi lynx kerap muncul 1–2 tahun sesudah puncak kelinci. Latihan: buat sketsa urutan empat fase untuk pasangan hama kutu daun dan kepik.</p>
+<p>Pada data historis klasik kelinci salju (snowshoe hare) dan lynx Kanada, puncak populasi lynx kerap muncul 1–2 tahun sesudah puncak kelinci; pada periode siklus T ≈ 2π/√(αγ) dengan α = 0,8 dan γ = 0,5 tahun⁻¹, estimasi linear memberi T ≈ 2π/√0,40 ≈ 9,9 tahun (selang antar fase ≈ T/4 ≈ 2,5 tahun). Latihan: hitung periode pendekatan bila α = 0,5 dan γ = 0,5 tahun⁻¹.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 4E (Membaca siklus fase mangsa mendahului pemangsa) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Interaksi Mangsa dan Pemangsa Lotka–Volterra. Hubungan antara osilasi klasik ini dan data empiris dijelaskan ulang pada Bab 13. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 4E mengenai Membaca siklus fase mangsa mendahului pemangsa dibatasi secara ketat pada interaksi mangsa–pemangsa dua variabel Lotka–Volterra tanpa modifikasi ruang; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Hubungan antara osilasi klasik ini dan data empiris dijelaskan ulang pada Bab 13. <strong>Sumber:</strong> Murray (2002), Bab 3, hlm. 83–86; Volterra (1926).</p>
@@ -814,7 +814,7 @@
 <p>Pada sistem α = 0,8, γ = 0,4, N* = 100, P* = 40: kondisi (N, P) = (150, 20) menjadi (u, v) = (1,5, 0,5). Maka du/dt = 0,8(1,5)(0,5) = +0,6 dan dv/dt = 0,4(0,5)(0,5) = +0,1. Latihan: nyatakan titik (50, 60) dalam koordinat (u, v).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 4F (Skala dimensi dan penyederhanaan parameter) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Interaksi Mangsa dan Pemangsa Lotka–Volterra. Bentuk ternormalisasi mempermudah analisis konstanta gerak pertama pada Bab 5. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 4F mengenai Skala dimensi dan penyederhanaan parameter dibatasi secara ketat pada interaksi mangsa–pemangsa dua variabel Lotka–Volterra tanpa modifikasi ruang; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Bentuk ternormalisasi mempermudah analisis konstanta gerak pertama pada Bab 5. <strong>Sumber:</strong> Murray (2002), Bab 3, hlm. 80–82; Edelstein-Keshet (2005), Bab 6.</p>
@@ -857,7 +857,7 @@
 <p>Sistem dN/dt = 1,0N − 0,025NP dan dP/dt = 0,005NP − 0,5P memiliki E₀ = (0, 0) dan E* = (0,5/0,005, 1,0/0,025) = (100, 40). Latihan: periksa bagaimana E* berubah bila laju tumbuh mangsa α naik menjadi 1,5.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 5A (Menentukan dua titik keseimbangan sistem) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Titik Keseimbangan dan Osilasi Mangsa–Pemangsa. Sifat 'paradoxical' perubahan α dan γ menjadi dasar Prinsip Volterra pada subbab 5E. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 5A mengenai Menentukan dua titik keseimbangan sistem dibatasi secara ketat pada perilaku kuantiatif–kualitatif lintasan siklus tertutup mangsa–pemangsa klasik; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Sifat 'paradoxical' perubahan α dan γ menjadi dasar Prinsip Volterra pada subbab 5E. <strong>Sumber:</strong> Volterra (1926); Brauer & Castillo-Chavez (2012), Bab 4.</p>
@@ -893,7 +893,7 @@
 <p>Untuk α = 0,8, β = 0,02, δ = 0,004, γ = 0,4 (E* = (100, 40)): nilai H minimum di E* adalah 0,4 − 0,4 ln(100) + 0,8 − 0,8 ln(40) ≈ 1,2 − 1,842 − 2,951 = −3,593. Latihan: hitung H di (120, 40) dan pastikan nilainya lebih besar dari −3,593.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 5B (Besaran kekal (konstanta gerak pertama) H(N, P)) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Titik Keseimbangan dan Osilasi Mangsa–Pemangsa. Derivasi dH/dt = 0 lewat aturan rantai dirujuk ke Calculus dan Persamaan Diferensial. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 5B mengenai Besaran kekal (konstanta gerak pertama) H(N, P) dibatasi secara ketat pada perilaku kuantiatif–kualitatif lintasan siklus tertutup mangsa–pemangsa klasik; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Derivasi dH/dt = 0 lewat aturan rantai dirujuk ke Calculus dan Persamaan Diferensial. <strong>Sumber:</strong> Murray (2002), Bab 3, hlm. 82–84; Kot (2001), Bab 7.</p>
@@ -929,7 +929,7 @@
 <p>Dengan α = 0,8 tahun⁻¹ dan γ = 0,4 tahun⁻¹, √(αγ) = √0,32 ≈ 0,5657 tahun⁻¹, sehingga T ≈ 6,2832/0,5657 ≈ 11,1 tahun. Latihan: hitung T bila α = 1,2 dan γ = 0,3 tahun⁻¹.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 5C (Periode osilasi kecil di sekitar keseimbangan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Titik Keseimbangan dan Osilasi Mangsa–Pemangsa. Penurunan nilai eigen ±i√(αγ) berada pada cabang Persamaan Diferensial. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 5C mengenai Periode osilasi kecil di sekitar keseimbangan dibatasi secara ketat pada perilaku kuantiatif–kualitatif lintasan siklus tertutup mangsa–pemangsa klasik; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Penurunan nilai eigen ±i√(αγ) berada pada cabang Persamaan Diferensial. <strong>Sumber:</strong> Kot (2001), Bab 7; Murray (2002), Bab 3.</p>
@@ -965,7 +965,7 @@
 <p>Bila mangsa berayun antara 40 dan 220 dengan E* = (100, 40), rata-rata waktu N sepanjang satu siklus penuh tetap tepat 100 (bukan (40+220)/2 = 130, sebab kurva menghabiskan waktu lebih lama di dekat lembah). Latihan: jelaskan secara verbal mengapa kurva bertahan lebih lama di kepadatan rendah.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 5D (Rata-rata waktu selama satu siklus penuh) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Titik Keseimbangan dan Osilasi Mangsa–Pemangsa. Hasil rata-rata waktu ini dipakai langsung untuk membuktikan Prinsip Volterra pada subbab 5E. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 5D mengenai Rata-rata waktu selama satu siklus penuh dibatasi secara ketat pada perilaku kuantiatif–kualitatif lintasan siklus tertutup mangsa–pemangsa klasik; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Hasil rata-rata waktu ini dipakai langsung untuk membuktikan Prinsip Volterra pada subbab 5E. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 4; Volterra (1926).</p>
@@ -1001,7 +1001,7 @@
 <p>Pada sistem α = 0,8, γ = 0,4, N̄ = 100, P̄ = 40: jika diterapkan pemanenan/pestisida h = 0,1 pada keduanya, maka N̄' = (0,5/0,4)×100 = 125 (+25% mangsa!) sedangkan P̄' = (0,7/0,8)×40 = 35 (−12,5% pemangsa). Latihan: hitung ambang h yang membuat pemangsa punah total.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 5E (Prinsip Volterra dan dampak pemanenan seragam) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Titik Keseimbangan dan Osilasi Mangsa–Pemangsa. Pembahasan lebih lanjut mengenai pengelolaan pemanenan satu spesies dilanjutkan pada Bab 10 dan Bab 11. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 5E mengenai Prinsip Volterra dan dampak pemanenan seragam dibatasi secara ketat pada perilaku kuantiatif–kualitatif lintasan siklus tertutup mangsa–pemangsa klasik; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Pembahasan lebih lanjut mengenai pengelolaan pemanenan satu spesies dilanjutkan pada Bab 10 dan Bab 11. <strong>Sumber:</strong> Volterra (1926), Nature 118: 558–560; Kot (2001), Bab 7.</p>
@@ -1044,7 +1044,7 @@
 <p>Dengan r = 0,8, K = 400, β = 0,02, δ = 0,004, γ = 0,4: N* = 0,4/0,004 = 100 (&lt; K = 400) dan P* = (0,8/0,02)(1 − 100/400) = 40×0,75 = 30. Latihan: hitung K minimum agar pemangsa dapat bertahan.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 6A (Menambahkan daya dukung K pada mangsa) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Mangsa–Pemangsa dengan Daya Dukung dan Respons Fungsional. Merupakan jembatan alami menuju model Rosenzweig–MacArthur yang ditambahkan kejenuhan makan pada subbab 6C. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 6A mengenai Menambahkan daya dukung K pada mangsa dibatasi secara ketat pada penyesuaian logistik mangsa dan respons fungsional tipe I–II pada predator; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Merupakan jembatan alami menuju model Rosenzweig–MacArthur yang ditambahkan kejenuhan makan pada subbab 6C. <strong>Sumber:</strong> Murray (2002), Bab 3, hlm. 87–89; Edelstein-Keshet (2005), Bab 6.</p>
@@ -1080,7 +1080,7 @@
 <p>Seekor pemangsa memiliki laju serang a = 0,05/hari dan waktu penanganan h = 0,2 hari/mangsa. Maka laju makan maksimum = 1/0,2 = 5 mangsa/hari dan c = 1/(0,05×0,2) = 100 mangsa. Pada N = 100, f(100) = 2,5 mangsa/hari. Latihan: hitung f(300) dan f(1.000).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 6B (Respons fungsional Holling tipe I vs tipe II) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Mangsa–Pemangsa dengan Daya Dukung dan Respons Fungsional. Bentuk fungsi jenuh yang sama dipakai kembali pada model mutualisme jenuh di Bab 9. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 6B mengenai Respons fungsional Holling tipe I vs tipe II dibatasi secara ketat pada penyesuaian logistik mangsa dan respons fungsional tipe I–II pada predator; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Bentuk fungsi jenuh yang sama dipakai kembali pada model mutualisme jenuh di Bab 9. <strong>Sumber:</strong> Kot (2001), Bab 8; Murray (2002), Bab 3.</p>
@@ -1116,7 +1116,7 @@
 <p>Misalkan r = 1, K = 500, m = 2, c = 100, e = 0,5, γ = 0,6. Maka em = 1,0 &gt; 0,6, sehingga N* = (0,6×100)/(1,0−0,6) = 150. Puncak parabola di N_puncak = (500−100)/2 = 200. Karena N* = 150 &lt; 200, ia berada di sisi kiri (menanjak) parabola. Latihan: hitung nilai P* di N* = 150.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 6C (Model Rosenzweig–MacArthur dan garis nol lengkung) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Mangsa–Pemangsa dengan Daya Dukung dan Respons Fungsional. Analisis bifurkasi Hopf yang muncul saat N* melintasi N_puncak menjadi pokok lanjutan cabang Persamaan Diferensial. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 6C mengenai Model Rosenzweig–MacArthur dan garis nol lengkung dibatasi secara ketat pada penyesuaian logistik mangsa dan respons fungsional tipe I–II pada predator; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Analisis bifurkasi Hopf yang muncul saat N* melintasi N_puncak menjadi pokok lanjutan cabang Persamaan Diferensial. <strong>Sumber:</strong> Kot (2001), Bab 8; Murray (2002), Bab 3, hlm. 89–92.</p>
@@ -1152,7 +1152,7 @@
 <p>Dengan c = 100 dan N* = 150, ambang K adalah 100 + 300 = 400. Saat K = 300 (&lt; 400), populasi menuju keseimbangan tenang. Ketika K digandakan menjadi 600 (&gt; 400), sistem berosilasi tajam. Latihan: hitung ambang K jika c naik menjadi 160.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 6D (Paradoks pengayaan secara konseptual) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Mangsa–Pemangsa dengan Daya Dukung dan Respons Fungsional. Pengantar ini hanya menilai posisi titik keseimbangan sebagai hasil model; pembuktian stabilitas siklus batas diserahkan ke Persamaan Diferensial. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 6D mengenai Paradoks pengayaan secara konseptual dibatasi secara ketat pada penyesuaian logistik mangsa dan respons fungsional tipe I–II pada predator; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Pengantar ini hanya menilai posisi titik keseimbangan sebagai hasil model; pembuktian stabilitas siklus batas diserahkan ke Persamaan Diferensial. <strong>Sumber:</strong> Murray (2002), Bab 3; Kot (2001), Bab 8.</p>
@@ -1185,10 +1185,10 @@
 <p>Pilih model berdasarkan data yang tersedia: jika data hanya sedikit dan hanya menunjukkan tren naik-turun awal, hindari memaksakan model 6 parameter yang rentan overfitting.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dalam kajian laboratorium cawan petri dengan bakteri dan protozoa selama 2 minggu, model logistik-tipe I sering cukup untuk memprediksi keseimbangan awal tanpa memerlukan taksiran waktu penanganan h. Latihan: tentukan model yang paling cocok untuk danau dengan pemupukan berlebih.</p>
+<p>Dalam kajian laboratorium cawan petri dengan bakteri dan protozoa selama 2 minggu, model logistik-tipe I sering cukup untuk memprediksi keseimbangan awal tanpa memerlukan taksiran waktu penanganan h: pada a = 0,05, h = 0,02 jam, dan N = 40, tipe I memberi laju makan 2,00 mangsa/jam sedangkan tipe II memberi 2,00/(1 + 0,04) ≈ 1,92 mangsa/jam (selisih hanya 3,8%). Latihan: hitung selisih persentase bila N melonjak menjadi 500.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 6E (Membandingkan model klasik dan model terealisasi) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Mangsa–Pemangsa dengan Daya Dukung dan Respons Fungsional. Prinsip parsimoni ini juga menjadi acuan pada pemilihan model persaingan dan mutualisme di Bab 7–9. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 6E mengenai Membandingkan model klasik dan model terealisasi dibatasi secara ketat pada penyesuaian logistik mangsa dan respons fungsional tipe I–II pada predator; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Prinsip parsimoni ini juga menjadi acuan pada pemilihan model persaingan dan mutualisme di Bab 7–9. <strong>Sumber:</strong> Edelstein-Keshet (2005), Bab 6; Brauer & Castillo-Chavez (2012), Bab 4.</p>
@@ -1224,7 +1224,7 @@
 <p>Dengan m = 5 mangsa/hari dan c = 100 mangsa, pada N = 20 mangsa tipe II menghasilkan 5×20/120 = 0,83 mangsa/hari, sedangkan tipe III hanya 5×400/10.400 ≈ 0,19 mangsa/hari. Latihan: hitung keduanya pada N = 100 dan N = 200.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 6F (Respons fungsional tipe III dan perlindungan mangsa) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Mangsa–Pemangsa dengan Daya Dukung dan Respons Fungsional. Menutup rangkaian variasi mangsa–pemangsa sebelum masuk ke persaingan dua spesies di Bab 7. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 6F mengenai Respons fungsional tipe III dan perlindungan mangsa dibatasi secara ketat pada penyesuaian logistik mangsa dan respons fungsional tipe I–II pada predator; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menutup rangkaian variasi mangsa–pemangsa sebelum masuk ke persaingan dua spesies di Bab 7. <strong>Sumber:</strong> Kot (2001), Bab 8; Murray (2002), Bab 3.</p>
@@ -1264,10 +1264,10 @@
 <p>Periksa indeks dengan teliti: α₁₂ selalu mengalikan N₂ di dalam persamaan untuk N₁; α₂₁ selalu mengalikan N₁ di dalam persamaan untuk N₂.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika 1 ekor kambing menghabiskan rumput setara 0,5 ekor sapi, maka dalam persamaan sapi (spesies 1) koefisien α₁₂ = 0,5. Jika 1 ekor sapi setara 2 ekor kambing, maka α₂₁ = 2. Latihan: tuliskan sistem lengkap jika K₁ = 100 sapi, K₂ = 250 kambing, r₁ = 0,2, r₂ = 0,5.</p>
+<p>Jika 1 ekor kambing menghabiskan rumput setara 0,5 ekor sapi, maka dalam persamaan sapi (spesies 1) koefisien α₁₂ = 0,5. Jika 1 ekor sapi setara 2 ekor kambing, maka α₂₁ = 2. Pada K₁ = 100 sapi, K₂ = 250 kambing, r₁ = 0,2, r₂ = 0,5, saat N₁ = 60 dan N₂ = 40 diperoleh dN₁/dt = 0,2×60×(1 − (60 + 0,5×40)/100) = +2,4 sapi/tahun dan dN₂/dt = 0,5×40×(1 − (40 + 2×60)/250) = +7,2 kambing/tahun. Latihan: hitung ulang kedua laju saat N₁ = 80 dan N₂ = 60.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 7A (Merumuskan persaingan antarspesies dari logistik) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Persaingan Dua Spesies. Analisis lengkap keempat skenario keseimbangannya dikembangkan pada Bab 8. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 7A mengenai Merumuskan persaingan antarspesies dari logistik dibatasi secara ketat pada perumusan sistem persaingan dua spesies berbasis koefisien interferensi; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Analisis lengkap keempat skenario keseimbangannya dikembangkan pada Bab 8. <strong>Sumber:</strong> Murray (2002), Bab 3, hlm. 94–96; Kot (2001), Bab 12.</p>
@@ -1303,7 +1303,7 @@
 <p>Dua spesies serangga memiliki K₁ = 600, K₂ = 400, α₁₂ = 0,8, α₂₁ = 0,5. Satu ekor spesies 2 setara 0,8 ekor spesies 1. Saat N₁ = 200 dan N₂ = 250, beban efektif pada spesies 1 adalah 200 + 0,8(250) = 400 (&lt; 600, sehingga spesies 1 masih tumbuh). Latihan: hitung beban efektif pada spesies 2.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 7B (Makna biologis dan dimensi koefisien α₁₂ dan α₂₁) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Persaingan Dua Spesies. Menentukan arah relatif kemiringan garis nol pada subbab 7C. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 7B mengenai Makna biologis dan dimensi koefisien α₁₂ dan α₂₁ dibatasi secara ketat pada perumusan sistem persaingan dua spesies berbasis koefisien interferensi; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menentukan arah relatif kemiringan garis nol pada subbab 7C. <strong>Sumber:</strong> Edelstein-Keshet (2005), Bab 6; Brauer & Castillo-Chavez (2012), Bab 4.</p>
@@ -1339,7 +1339,7 @@
 <p>Untuk K₁ = 600, K₂ = 400, α₁₂ = 0,8, α₂₁ = 0,5: L₁ memotong (600, 0) dan (0, 750); L₂ memotong (800, 0) dan (0, 400). Karena 600 &lt; 800 dan 400 &lt; 750, kedua garis berpotongan di kuadran pertama. Latihan: cari koordinat perpotongan L₁ dan L₂.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 7C (Menggambar garis nol lurus dua pesaing) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Persaingan Dua Spesies. Visualisasi medan arah lengkapnya berada di Buku 11; di sini titik potong digunakan untuk klasifikasi hasil persaingan. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 7C mengenai Menggambar garis nol lurus dua pesaing dibatasi secara ketat pada perumusan sistem persaingan dua spesies berbasis koefisien interferensi; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Visualisasi medan arah lengkapnya berada di Buku 11; di sini titik potong digunakan untuk klasifikasi hasil persaingan. <strong>Sumber:</strong> Kot (2001), Bab 12; Murray (2002), Bab 3.</p>
@@ -1375,7 +1375,7 @@
 <p>Dari contoh subbab 7C: K₁ = 600 &lt; 800 = K₂/α₂₁ (Benar) dan K₂ = 400 &lt; 750 = K₁/α₁₂ (Benar). Keduanya terpenuhi sehingga masuk Skenario 3 (koeksistensi). Latihan: klasifikasikan kasus K₁ = 600, K₂ = 500, α₁₂ = 1,5, α₂₁ = 1,2.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 7D (Empat skenario konfigurasi garis nol) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Persaingan Dua Spesies. Detail numerik dan penafsiran ekologi tiap skenario dibahas lengkap pada Bab 8. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 7D mengenai Empat skenario konfigurasi garis nol dibatasi secara ketat pada perumusan sistem persaingan dua spesies berbasis koefisien interferensi; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Detail numerik dan penafsiran ekologi tiap skenario dibahas lengkap pada Bab 8. <strong>Sumber:</strong> Murray (2002), Bab 3, hlm. 96–98; Kot (2001), Bab 12.</p>
@@ -1411,7 +1411,7 @@
 <p>Dua kultivar tanaman berkebutuhan hara sama (α₁₂ = α₂₁ = 1) dengan K₁ = 120 dan K₂ = 100 akan berakhir dengan kultivar 1 menguasai penuh lahan seiring waktu. Latihan: berapa nilai α₁₂ dan α₂₁ simetris maksimum agar keduanya dapat koeksis?</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 7E (Prinsip pengecualian kompetitif Gause) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Persaingan Dua Spesies. Relevan langsung dengan soal cerita tumpang sari dan gulma di Bab 17. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 7E mengenai Prinsip pengecualian kompetitif Gause dibatasi secara ketat pada perumusan sistem persaingan dua spesies berbasis koefisien interferensi; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Relevan langsung dengan soal cerita tumpang sari dan gulma di Bab 17. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 4; Edelstein-Keshet (2005), Bab 6.</p>
@@ -1447,7 +1447,7 @@
 <p>Dengan r₁ = 0,4, r₂ = 0,6, K₁ = 600, K₂ = 400, α₁₂ = 0,8, α₂₁ = 0,5 dari (N₁, N₂) = (100, 100): dN₁/dt = 40(1 − 180/600) = +28 dan dN₂/dt = 60(1 − 150/400) = +37,5. Latihan: hitung keduanya saat (N₁, N₂) = (350, 300).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 7F (Evaluasi laju perubahan sesaat persaingan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Persaingan Dua Spesies. Persiapan hitungan langsung bagi penyelesaian titik keseimbangan interior di Bab 8. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 7F mengenai Evaluasi laju perubahan sesaat persaingan dibatasi secara ketat pada perumusan sistem persaingan dua spesies berbasis koefisien interferensi; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Persiapan hitungan langsung bagi penyelesaian titik keseimbangan interior di Bab 8. <strong>Sumber:</strong> Kot (2001), Bab 12; Murray (2002), Bab 3.</p>
@@ -1490,7 +1490,7 @@
 <p>Untuk K₁ = 600, K₂ = 400, α₁₂ = 0,8, α₂₁ = 0,5: D = 1 − 0,4 = 0,6. Maka N₁* = (600 − 320)/0,6 = 280/0,6 ≈ 466,7 dan N₂* = (400 − 300)/0,6 = 100/0,6 ≈ 166,7. Cek: 466,7 + 0,8(166,7) = 600. Latihan: selesaikan untuk K₁ = 600, K₂ = 500, α₁₂ = 1,5, α₂₁ = 1,2.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 8A (Menghitung koordinat keseimbangan interior) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Keseimbangan pada Model Persaingan Dua Spesies. Tanda D langsung menentukan koeksistensi (D &gt; 0) atau bistabilitas (D &lt; 0) pada subbab 8B–8C. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 8A mengenai Menghitung koordinat keseimbangan interior dibatasi secara ketat pada klasifikasi empat skenario titik tetap pada persaingan dua spesies; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Tanda D langsung menentukan koeksistensi (D &gt; 0) atau bistabilitas (D &lt; 0) pada subbab 8B–8C. <strong>Sumber:</strong> Kot (2001), Bab 12; Murray (2002), Bab 3.</p>
@@ -1526,7 +1526,7 @@
 <p>Pada contoh subbab 8A, K₁/K₂ = 1,5. Karena α₁₂ = 0,8 &lt; 1,5 &lt; 2,0 = 1/α₂₁, koeksistensi di (466,7; 166,7) bersifat lestari. Total populasi adalah 633,3 individu. Latihan: hitung rentang K₁/K₂ yang menghasilkan koeksistensi jika α₁₂ = 0,4 dan α₂₁ = 0,5.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 8B (Syarat koeksistensi: persaingan internal lebih dominan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Keseimbangan pada Model Persaingan Dua Spesies. Menjadi dasar desain pertanian tumpang sari yang stabil pada Bab 17. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 8B mengenai Syarat koeksistensi: persaingan internal lebih dominan dibatasi secara ketat pada klasifikasi empat skenario titik tetap pada persaingan dua spesies; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi dasar desain pertanian tumpang sari yang stabil pada Bab 17. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 4; Murray (2002), Bab 3.</p>
@@ -1562,7 +1562,7 @@
 <p>Untuk K₁ = 600, K₂ = 500, α₁₂ = 1,5, α₂₁ = 1,2: D = 1 − 1,8 = −0,8. Pembilang: 600−750 = −150 dan 500−720 = −220. Titik pemisah E* = (187,5; 275). Bila (N₁₀, N₂₀) = (300, 100), spesies 1 menang menuju (600, 0). Latihan: uji titik awal (100, 350).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 8C (Persaingan tak stabil (bistabilitas) dan kondisi awal) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Keseimbangan pada Model Persaingan Dua Spesies. Garis pemisah kurva fase secara geometris dipelajari lebih mendalam pada Buku 11. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 8C mengenai Persaingan tak stabil (bistabilitas) dan kondisi awal dibatasi secara ketat pada klasifikasi empat skenario titik tetap pada persaingan dua spesies; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Garis pemisah kurva fase secara geometris dipelajari lebih mendalam pada Buku 11. <strong>Sumber:</strong> Kot (2001), Bab 12; Edelstein-Keshet (2005), Bab 6.</p>
@@ -1598,7 +1598,7 @@
 <p>Untuk K₁ = 800, K₂ = 400, α₁₂ = 0,8, α₂₁ = 0,6: K₁ = 800 &gt; 320 = α₁₂K₂ dan α₂₁K₁ = 480 &gt; 400 = K₂. Spesies 1 selalu menang menuju (800, 0) dari kondisi awal mana pun yang positif. Latihan: uji kasus K₁ = 300, K₂ = 500, α₁₂ = 0,9, α₂₁ = 0,5.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 8D (Dominansi mutlak satu spesies) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Keseimbangan pada Model Persaingan Dua Spesies. Relevan untuk menilai keberhasilan pengendalian gulma atau spesies invasif di Bab 17. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 8D mengenai Dominansi mutlak satu spesies dibatasi secara ketat pada klasifikasi empat skenario titik tetap pada persaingan dua spesies; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Relevan untuk menilai keberhasilan pengendalian gulma atau spesies invasif di Bab 17. <strong>Sumber:</strong> Murray (2002), Bab 3; Brauer & Castillo-Chavez (2012), Bab 4.</p>
@@ -1634,7 +1634,7 @@
 <p>Pada α₁₂ = 0,8, α₂₁ = 0,5, K₂ = 400: rentang aman K₁ adalah (320, 800). Jika K₁ awal = 600 turun akibat kekeringan sebesar 300 menjadi 300 (&lt; 320), koeksistensi runtuh dan spesies 2 mengambil alih. Latihan: hitung batas perubahan K₂ bila K₁ tetap 600.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 8E (Menilai sensitivitas keseimbangan terhadap perubahan K) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Keseimbangan pada Model Persaingan Dua Spesies. Menutup topik persaingan sebelum melangkah ke interaksi saling menguntungkan di Bab 9. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 8E mengenai Menilai sensitivitas keseimbangan terhadap perubahan K dibatasi secara ketat pada klasifikasi empat skenario titik tetap pada persaingan dua spesies; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menutup topik persaingan sebelum melangkah ke interaksi saling menguntungkan di Bab 9. <strong>Sumber:</strong> Kot (2001), Bab 12; Edelstein-Keshet (2005), Bab 6.</p>
@@ -1677,7 +1677,7 @@
 <p>Dengan K₁ = 100, K₂ = 80, b₁₂ = 0,5, b₂₁ = 0,4: b₁₂b₂₁ = 0,2 &lt; 1 sehingga keseimbangan interior adalah N₁* = (100 + 0,5×80)/0,8 = 175 dan N₂* = (80 + 0,4×100)/0,8 = 150. Latihan: uji apa yang terjadi bila b₁₂ = 1,2 dan b₂₁ = 1,0.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 9A (Mutualisme linear dan jebakan ledakan populasi) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Simbiosis dan Mutualisme. Perbaikan matematisnya memakai suku jenuh diuraikan langsung pada subbab 9B. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 9A mengenai Mutualisme linear dan jebakan ledakan populasi dibatasi secara ketat pada model mutualisme dua spesies tanpa ledakan populasi tak realistis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Perbaikan matematisnya memakai suku jenuh diuraikan langsung pada subbab 9B. <strong>Sumber:</strong> Murray (2002), Bab 3, hlm. 99–101; Kot (2001), Bab 13.</p>
@@ -1713,7 +1713,7 @@
 <p>Kebun apel memiliki daya dukung alami K₁ = 200 ton tanpa lebah. Kehadiran lebah memberi manfaat jenuh b₁₂ = 150 ton dengan c₁ = 50 koloni. Pada 50 koloni lebah, kapasitas menjadi 200 + 75 = 275 ton; batas maksimumnya tetap 350 ton berapa pun banyaknya koloni. Latihan: hitung kapasitas pada 150 koloni.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 9B (Mutualisme jenuh (tipe Holling) yang realistis) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Simbiosis dan Mutualisme. Memakai bentuk fungsi rasional yang identik dengan respons fungsional Holling tipe II pada Bab 6B. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 9B mengenai Mutualisme jenuh (tipe Holling) yang realistis dibatasi secara ketat pada model mutualisme dua spesies tanpa ledakan populasi tak realistis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Memakai bentuk fungsi rasional yang identik dengan respons fungsional Holling tipe II pada Bab 6B. <strong>Sumber:</strong> Kot (2001), Bab 13; Edelstein-Keshet (2005), Bab 6.</p>
@@ -1746,10 +1746,10 @@
 <p>Periksa tanda laju pertumbuhan masing-masing spesies saat populasi pasangannya bernilai nol untuk mengklasifikasikan fakultatif vs obligat.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Hubungan antara beberapa anggrek tropis dan lebah penyerbuk tunggalnya bersifat obligat; tanpa lebah tersebut, biji tak terbentuk. Sebaliknya, tanaman jagung dengan bakteri tanah tertentu bersifat fakultatif karena tetap tumbuh meski hasil menurun. Latihan: berikan dua contoh lain masing-masing.</p>
+<p>Hubungan antara beberapa anggrek tropis dan lebah penyerbuk tunggalnya bersifat obligat; tanpa lebah tersebut, biji tak terbentuk. Sebaliknya, tanaman jagung dengan bakteri tanah tertentu bersifat fakultatif karena saat P = 0 laju pertumbuhan tetap positif sebesar r₁N₁(1 − N₁/K₁) = 0,4×50×(1 − 50/100) = +10 unit/musim, sedangkan pada mutualisme obligat tanpa pasangan (P = 0) dengan a₁ = −0,3 laju jatuh menjadi −0,3×50 = −15 unit/musim. Latihan: hitung laju pada model obligat jika ketersediaan pasangan memberi tambahan +0,01·50·40 = +20 unit/musim.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 9C (Mutualisme fakultatif dan obligat) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Simbiosis dan Mutualisme. Sangat penting pada kebijakan perlindungan penyerbuk di Bab 17 dan Bab 18. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 9C mengenai Mutualisme fakultatif dan obligat dibatasi secara ketat pada model mutualisme dua spesies tanpa ledakan populasi tak realistis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Sangat penting pada kebijakan perlindungan penyerbuk di Bab 17 dan Bab 18. <strong>Sumber:</strong> Murray (2002), Bab 3; Brauer & Castillo-Chavez (2012), Bab 4.</p>
@@ -1785,7 +1785,7 @@
 <p>Burung pemakan serangga mengikuti kawanan kerbau (komensalisme): K₂ = 40 kerbau, K₁ = 15 burung, b₁₂ = 0,5 → N₁* = 15 + 0,5(40) = 35 burung. Sebaliknya, pohon besar menaungi rumput di bawahnya (amensalisme): K₂ = 10 pohon, K₁ = 100 m² rumput, α₁₂ = 8 → N₁* = 20 m². Latihan: hitung K₂ yang menghabiskan seluruh rumput.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 9D (Komensalisme dan amensalisme sebagai kasus batas) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Simbiosis dan Mutualisme. Menyempurnakan taksonomi interaksi sebelum memasuki pengelolaan pemanenan di Bab 10. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 9D mengenai Komensalisme dan amensalisme sebagai kasus batas dibatasi secara ketat pada model mutualisme dua spesies tanpa ledakan populasi tak realistis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menyempurnakan taksonomi interaksi sebelum memasuki pengelolaan pemanenan di Bab 10. <strong>Sumber:</strong> Kot (2001), Bab 13; Edelstein-Keshet (2005), Bab 6.</p>
@@ -1821,7 +1821,7 @@
 <p>Pada kebun apel (K₁ = 200 ton), penempatan 50 koloni lebah menaikkan hasil menjadi 275 ton (naik +75 ton atau +37,5%). Jika margin bersih Rp10.000/kg, tambahan pendapatan bruto Rp750 juta. Latihan: hitung jumlah koloni minimum untuk mencapai hasil ≥ 290 ton.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 9E (Menilai manfaat bersih kerja sama dalam praktik) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Simbiosis dan Mutualisme. Diterapkan kembali secara terpadu pada Bab 17. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 9E mengenai Menilai manfaat bersih kerja sama dalam praktik dibatasi secara ketat pada model mutualisme dua spesies tanpa ledakan populasi tak realistis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Diterapkan kembali secara terpadu pada Bab 17. <strong>Sumber:</strong> Kot (2001), Bab 13; Murray (2002), Bab 3.</p>
@@ -1864,7 +1864,7 @@
 <p>Hutan jati atau kolam ikan dengan r = 0,4 tahun⁻¹ dan K = 2.000 ton memiliki puncak pertumbuhan rK/4 = 200 ton/tahun. Jika ditetapkan panen tetap H = 150 ton/tahun, garis mendatar y = 150 memotong parabola di dua titik positif. Latihan: tuliskan persamaan kuadratnya.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 10A (Persamaan logistik dengan kuota panen tetap H) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Populasi dengan Pemanenan Konstan. Dibandingkan langsung dengan pemanenan proporsional (upaya tetap E) pada Bab 11. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 10A mengenai Persamaan logistik dengan kuota panen tetap H dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Dibandingkan langsung dengan pemanenan proporsional (upaya tetap E) pada Bab 11. <strong>Sumber:</strong> Kot (2001), Bab 2, hlm. 13–17; Brauer & Castillo-Chavez (2012), Bab 2.</p>
@@ -1900,7 +1900,7 @@
 <p>Untuk r = 0,4, K = 2.000, H = 150: h = 600/800 = 0,75. Maka s = √0,25 = 0,5. Diperoleh N_+ = 1.000(1,5) = 1.500 ton dan N_- = 1.000(0,5) = 500 ton. Verifikasi: f(1.500) = 0,4(1.500)(0,25) = 150. Latihan: hitung N_+ dan N_- jika H = 128 ton/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 10B (Menghitung dua titik keseimbangan panen tetap) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Populasi dengan Pemanenan Konstan. Sifat kritis N_- serupa dengan ambang efek Allee pada Bab 3B. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 10B mengenai Menghitung dua titik keseimbangan panen tetap dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Sifat kritis N_- serupa dengan ambang efek Allee pada Bab 3B. <strong>Sumber:</strong> Kot (2001), Bab 2; Murray (2002), Bab 1.</p>
@@ -1936,7 +1936,7 @@
 <p>Dengan r = 0,4 dan K = 2.000, H_maks = 200 ton/tahun. Pada H = 200, kedua titik menyatu di N* = 1.000 ton. Gangguan cuaca apa pun yang menurunkan stok ke 950 ton membuat dN/dt = 0,4(950)(0,525) − 200 = −0,5 &lt; 0 sehingga stok terus merosot sampai habis. Latihan: hitung H_maks untuk K = 3.200 dan r = 0,25.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 10C (Ambang panen kritis H_maks = rK/4) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Populasi dengan Pemanenan Konstan. Pengaturan kuota aman di bawah H_maks dibahas sebagai kebijakan konservasi pada Bab 18. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 10C mengenai Ambang panen kritis H_maks = rK/4 dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Pengaturan kuota aman di bawah H_maks dibahas sebagai kebijakan konservasi pada Bab 18. <strong>Sumber:</strong> Schaefer (1954; repr. 1991); Kot (2001), Bab 2.</p>
@@ -1972,7 +1972,7 @@
 <p>Dari contoh H = 150 (N_- = 500), bila stok merosot ke N = 400 ton, pertumbuhan alami hanya f(400) = 0,4(400)(0,8) = 128 ton/tahun. Mempertahankan H = 150 menyebabkan defisit −22 ton/tahun dan makin dalam. Panen harus diturunkan di bawah 128 (atau moratorium H = 0). Latihan: hitung f(300).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 10D (Mekanisme keruntuhan mendadak dan pemulihan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Populasi dengan Pemanenan Konstan. Menjadi pengantar langsung mengapa banyak perikanan beralih ke skema upaya tangkap proporsional di Bab 11. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 10D mengenai Mekanisme keruntuhan mendadak dan pemulihan dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi pengantar langsung mengapa banyak perikanan beralih ke skema upaya tangkap proporsional di Bab 11. <strong>Sumber:</strong> Kot (2001), Bab 2; Brauer & Castillo-Chavez (2012), Bab 2.</p>
@@ -2008,7 +2008,7 @@
 <p>Pada K = 2.000, r = 0,4 (H_maks = 200): H = 150 (75%) memberi ΔN_aman = 1.000 ton (N_+ = 1.500, N_- = 500); H = 192 (96%) menyempitkan ΔN_aman menjadi 400 ton (N_+ = 1.200, N_- = 800). Latihan: hitung ΔN_aman untuk H = 100 ton/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 10E (Menguji sensitivitas kuota tetap terhadap guncangan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Populasi dengan Pemanenan Konstan. Menutup analisis kuota tetap dan membuka kajian model Schaefer proporsional di Bab 11. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 10E mengenai Menguji sensitivitas kuota tetap terhadap guncangan dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menutup analisis kuota tetap dan membuka kajian model Schaefer proporsional di Bab 11. <strong>Sumber:</strong> Schaefer (1954; repr. 1991); Kot (2001), Bab 2.</p>
@@ -2051,7 +2051,7 @@
 <p>Perikanan pantai memiliki r = 0,6 tahun⁻¹, K = 2.000 ton, q = 0,002 (kapal·hari)⁻¹, dan E = 100 kapal·hari/tahun. Saat B = 1.000 ton, laju pertumbuhan alami ialah 0,6×1.000×(1 − 0,5) = 300 ton/tahun, sedangkan panen ialah 0,002×100×1.000 = 200 ton/tahun, sehingga dB/dt = +100 ton/tahun. Latihan: hitung dB/dt jika E dinaikkan menjadi 200 kapal·hari/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 11A (Laju pemanenan proporsional terhadap upaya dan stok) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pemanenan Proporsional dan Hasil Lestari Maksimum. Mengganti suku kuota tetap H pada Bab 10 menjadi suku proporsional qEB yang secara alami menurunkan panen saat stok menipis. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 11A mengenai Laju pemanenan proporsional terhadap upaya dan stok dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Mengganti suku kuota tetap H pada Bab 10 menjadi suku proporsional qEB yang secara alami menurunkan panen saat stok menipis. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), Bulletin of Mathematical Biology 53, hlm. 253–262; Kot (2001), Bab 6.</p>
@@ -2087,7 +2087,7 @@
 <p>Dengan r = 0,6 tahun⁻¹, K = 2.000 ton, dan q = 0,002 (kapal·hari)⁻¹, ambang kritis adalah E_kritis = 0,6/0,002 = 300 kapal·hari/tahun. Pada E = 120, biomassa keseimbangan adalah B* = 2.000×(1 − 0,24/0,6) = 1.200 ton (60% dari K). Latihan: tentukan nilai E agar biomassa keseimbangan tetap di 50% dari K.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 11B (Keseimbangan biomassa sebagai fungsi upaya tangkap) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pemanenan Proporsional dan Hasil Lestari Maksimum. Hubungan B*(E) digunakan langsung untuk menyusun kurva hasil lestari terhadap upaya pada subbab 11C. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 11B mengenai Keseimbangan biomassa sebagai fungsi upaya tangkap dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Hubungan B*(E) digunakan langsung untuk menyusun kurva hasil lestari terhadap upaya pada subbab 11C. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), hlm. 256–265; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -2123,7 +2123,7 @@
 <p>Untuk r = 0,6 tahun⁻¹, K = 2.000 ton, dan q = 0,002 (kapal·hari)⁻¹, diperoleh E_MSY = 0,6/(2×0,002) = 150 kapal·hari/tahun, B_MSY = 1.000 ton, dan MSY = (0,6×2.000)/4 = 300 ton/tahun. Pada E = 100 dan E = 200, hasil sama-sama 266,7 ton/tahun, tetapi biomassa jatuh dari 1.333,3 ton menjadi 666,7 ton. Latihan: hitung Y(E) pada E = 250 kapal·hari/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 11C (Kurva hasil lestari dan maksimum MSY) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pemanenan Proporsional dan Hasil Lestari Maksimum. Menjadi acuan langsung bagi pembedaan target biologis (MSY) dan ekonomi (MEY) pada subbab 11D serta kajian kasus Bab 19. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 11C mengenai Kurva hasil lestari dan maksimum MSY dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi acuan langsung bagi pembedaan target biologis (MSY) dan ekonomi (MEY) pada subbab 11D serta kajian kasus Bab 19. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), hlm. 265–272; Kot (2001), Bab 6.</p>
@@ -2159,7 +2159,7 @@
 <p>Lanjutkan kasus subbab 11C dengan harga ikan p = 10 (juta rupiah/ton) dan biaya operasi c = 4 (juta rupiah per kapal·hari). Maka c/(pqK) = 4/(10×0,002×2.000) = 0,1. Diperoleh E_MEY = 150×0,9 = 135 kapal·hari/tahun, sedangkan E_OA = 270 kapal·hari/tahun (biomassa tinggal 200 ton!). Pada E_MEY, laba mencapai 2.430 juta rupiah/tahun; pada E_OA laba jatuh menjadi nol. Latihan: hitung E_MEY bila biaya bahan bakar naik menjadi c = 8.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 11D (Keseimbangan ekonomi dan hasil ekonomi maksimum (MEY)) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pemanenan Proporsional dan Hasil Lestari Maksimum. Menjelaskan secara matematis fenomena kelebihan armada yang dikupas pada Bab 19 (Kajian Kasus Penangkapan Ikan Berlebih). Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 11D mengenai Keseimbangan ekonomi dan hasil ekonomi maksimum (MEY) dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjelaskan secara matematis fenomena kelebihan armada yang dikupas pada Bab 19 (Kajian Kasus Penangkapan Ikan Berlebih). <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Edelstein-Keshet (2005), Bab 6.</p>
@@ -2195,7 +2195,7 @@
 <p>Pada perikanan dengan q = 0,002 dan K = 2.000 ton, CPUE kondisi alami adalah U₀ = 4,0 ton per kapal·hari, sedangkan di B_MSY bernilai U_MSY = 2,0 ton per kapal·hari. Bila catatan pelabuhan turun dari 3,2 menjadi 1,4 ton per kapal·hari dalam lima tahun, biomassa diduga turun dari 1.600 ton ke 700 ton. Latihan: taksir rasio B/K saat CPUE tercatat 1,8 ton per kapal·hari.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 11E (Hasil tangkap per satuan upaya (CPUE) sebagai indikator stok) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pemanenan Proporsional dan Hasil Lestari Maksimum. Rasio CPUE menjadi sumber data utama dalam penaksiran parameter model pada Bab 14. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 11E mengenai Hasil tangkap per satuan upaya (CPUE) sebagai indikator stok dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Rasio CPUE menjadi sumber data utama dalam penaksiran parameter model pada Bab 14. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), hlm. 254–262; Murray (2002), Bab 1.</p>
@@ -2231,7 +2231,7 @@
 <p>Pada r = 0,6, K = 2.000, MSY = 300 ton/tahun. Misalkan pengelola memilih 90% MSY: kuota tetap H = 270 ton/tahun atau upaya tetap E = 135 (qE = 0,27). Jika r turun 30% menjadi 0,42, MSY baru menjadi 210 ton/tahun: kuota tetap 270 ton memicu kolaps total karena H &gt; 210, sedangkan upaya tetap masih memberi keseimbangan B* = 2.000×(1 − 0,27/0,42) = 714 ton. Latihan: hitung hasil tahunan pada strategi upaya tetap saat r turun menjadi 0,42.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 11F (Perbandingan strategi pemanenan: kuota tetap vs upaya tetap) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Pemanenan Proporsional dan Hasil Lestari Maksimum. Menjadi sintesis langsung dari Bab 10 dan Bab 11 sebelum melangkah ke penilaian keseimbangan di Bab 12. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 11F mengenai Perbandingan strategi pemanenan: kuota tetap vs upaya tetap dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi sintesis langsung dari Bab 10 dan Bab 11 sebelum melangkah ke penilaian keseimbangan di Bab 12. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Kot (2001), Bab 6.</p>
@@ -2274,7 +2274,7 @@
 <p>Model logistik dN/dt = 0,4N(1 − N/500) memiliki akar N* = 0 dan N* = 500. Uji N = 200 memberi f(200) = +48 &gt; 0 (panah ke kanan); uji N = 700 memberi f(700) = −112 &lt; 0 (panah ke kiri). Oleh sebab itu N* = 0 bersifat menolak dan N* = 500 bersifat menarik. Latihan: gambar garis fase untuk model dengan efek Allee f(N) = 0,2N(N/100 − 1)(1 − N/600).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 12A (Uji tanda laju pada garis fase satu dimensi) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Menilai Keseimbangan dari Model: Intuitif vs Analitis. Menjadi alat intuisi cepat sebelum pembaca mempelajari analisis kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 12A mengenai Uji tanda laju pada garis fase satu dimensi dibatasi secara ketat pada uji kewajaran dimensi, residu, dan batas interpretasi model keseimbangan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi alat intuisi cepat sebelum pembaca mempelajari analisis kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37. <strong>Sumber:</strong> Edelstein-Keshet (2005), Bab 6; Murray (2002), Bab 1.</p>
@@ -2310,7 +2310,7 @@
 <p>Untuk model logistik f(N) = rN(1 − N/K), turunannya ialah f'(N) = r(1 − 2N/K). Di N* = 0 diperoleh f'(0) = +r &gt; 0 (tak stabil), sedangkan di N* = K diperoleh f'(K) = −r &lt; 0 (stabil lokal). Jika r = 0,5 tahun⁻¹, waktu pemulihan khas ialah τ ≈ 1/0,5 = 2 tahun. Latihan: evaluasi f'(N*) untuk model pemanenan kuota tetap di kedua akar N*.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 12B (Kriteria turunan f'(N*) untuk gangguan kecil) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Menilai Keseimbangan dari Model: Intuitif vs Analitis. Pembahasan nilai eigen dan pembuktian formal stabilitas Lyapunov menjadi ranah Persamaan Diferensial dan Calculus Buku 37. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 12B mengenai Kriteria turunan f'(N*) untuk gangguan kecil dibatasi secara ketat pada uji kewajaran dimensi, residu, dan batas interpretasi model keseimbangan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Pembahasan nilai eigen dan pembuktian formal stabilitas Lyapunov menjadi ranah Persamaan Diferensial dan Calculus Buku 37. <strong>Sumber:</strong> Kot (2001), Bab 2; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -2346,7 +2346,7 @@
 <p>Model panen kuota tetap rN(1 − N/K) − H = 0 dengan r = 0,4, K = 500, H = 60 menghasilkan diskriminan Δ = 0,16 − 4(0,0008)(60) = 0,16 − 0,192 = −0,032 &lt; 0 sehingga akar bersifat kompleks. Secara biologis artinya tidak ada keseimbangan positif dan stok punah. Latihan: uji nilai H = 40 untuk mendapatkan dua akar riil positif.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 12C (Membedakan keseimbangan biologis dan artifak aljabar) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Menilai Keseimbangan dari Model: Intuitif vs Analitis. Penyaringan domain ini wajib dilakukan pada seluruh model kuota (Bab 10), persaingan (Bab 7), serta soal cerita terapan (Bab 16–17). Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 12C mengenai Membedakan keseimbangan biologis dan artifak aljabar dibatasi secara ketat pada uji kewajaran dimensi, residu, dan batas interpretasi model keseimbangan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Penyaringan domain ini wajib dilakukan pada seluruh model kuota (Bab 10), persaingan (Bab 7), serta soal cerita terapan (Bab 16–17). <strong>Sumber:</strong> Edelstein-Keshet (2005), Bab 6; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -2379,10 +2379,10 @@
 <p>Mulailah dengan memeriksa posisi titik potong kedua garis nol. Jika perpotongan berada di kuadran pertama (x* &gt; 0, y* &gt; 0), tandai arah gerak di keempat sektor sekitar titik potong untuk membaca kecenderungan awal sebelum memakai analisis planar Buku 11.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Pada sistem predator–mangsa Lotka–Volterra (Bab 6), intuisi bahwa menambah mangsa akan menaikkan kedua populasi secara tetap justru keliru: dalam model murni, lonjakan mangsa diikuti lonjakan predator yang kembali menekan mangsa sehingga terbentuk siklus berulang. Latihan: bandingkan dampak penambahan mangsa pada dua model (logistik tunggal vs Lotka–Volterra).</p>
+<p>Pada sistem predator–mangsa Lotka–Volterra (Bab 4–5), menambah 20% mangsa tidak menaikkan keseimbangan secara permanen: untuk α = 0,8, β = 0,02, δ = 0,01, γ = 0,5, kesetimbangan tetap (N*, P*) = (50, 40); lonjakan awal N dari 50 ke 60 langsung mengubah dP/dt dari 0 menjadi +0,10P = +4,0 predator/tahun, yang memicu siklus baru alih-alih titik tetap baru. Latihan: hitung dN/dt dan dP/dt tepat sesudah P diturunkan dari 40 menjadi 30.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 12D (Batas interpretasi intuitif pada sistem dua variabel) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Menilai Keseimbangan dari Model: Intuitif vs Analitis. Menjadi jembatan transisi yang bersih menuju Buku 11 (Model Dinamik Planar: Medan Arah dan Isoklin). Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 12D mengenai Batas interpretasi intuitif pada sistem dua variabel dibatasi secara ketat pada uji kewajaran dimensi, residu, dan batas interpretasi model keseimbangan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi jembatan transisi yang bersih menuju Buku 11 (Model Dinamik Planar: Medan Arah dan Isoklin). <strong>Sumber:</strong> Lotka (1925); Volterra (1926); Edelstein-Keshet (2005), Bab 6.</p>
@@ -2415,10 +2415,10 @@
 <p>Jalankan empat langkah berurutan: (1) substitusi balik N* ke f(N), (2) cek domain tak negatif, (3) uji kasus batas ekstrem, dan (4) bandingkan hasil dengan arah panah garis fase.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Misalkan hitungan tangan memberi keseimbangan Schaefer B* = 1.250 ton untuk r = 0,6, K = 2.000, q = 0,002, E = 120. Uji substitusi: rB*(1 − B*/K) − qEB* = 0,6(1.250)(0,375) − 0,24(1.250) = 281,25 − 300 = −18,75 ≠ 0. Galat tersebut langsung mengungkap kekeliruan hitung; nilai benar ialah B* = 1.200 ton. Latihan: lakukan uji residu serupa pada model mutualisme Bab 8.</p>
+<p>Misalkan hitungan tangan memberi keseimbangan Schaefer B* = 1.250 ton untuk r = 0,6, K = 2.000, q = 0,002, E = 120. Uji substitusi: rB*(1 − B*/K) − qEB* = 0,6(1.250)(0,375) − 0,24(1.250) = 281,25 − 300 = −18,75 ≠ 0. Galat tersebut langsung mengungkap kekeliruan hitung; nilai benar ialah B* = 1.200 ton. Latihan: lakukan uji residu serupa pada model mutualisme Bab 9.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 12E (Daftar periksa uji kewajaran keseimbangan model) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Menilai Keseimbangan dari Model: Intuitif vs Analitis. Prosedur ini melengkapi audit neraca Bab 1 dan dipakai sebagai standar verifikasi pada kajian kasus Bab 16–19. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 12E mengenai Daftar periksa uji kewajaran keseimbangan model dibatasi secara ketat pada uji kewajaran dimensi, residu, dan batas interpretasi model keseimbangan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Prosedur ini melengkapi audit neraca Bab 1 dan dipakai sebagai standar verifikasi pada kajian kasus Bab 16–19. <strong>Sumber:</strong> Kot (2001), Bab 2; Murray (2002), Bab 1.</p>
@@ -2461,7 +2461,7 @@
 <p>Diberikan tabel N = [100, 145, 200, 260, 310, 345] pada t = 0, 1, 2, 3, 4, 5. Selisih ΔN = [45, 55, 60, 50, 35] mencapai puncak di selang t = 2–3 (indikasi titik belok sekitar N = 200–260). Laju per kapita g = [0,45; 0,38; 0,30; 0,19; 0,11] terus menurun, ciri kuat model logistik. Latihan: taksir kira-kira daya dukung K dari pola penurunan g terhadap N.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 13A (Menghitung selisih pertama dan rasio pertumbuhan berurutan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Membaca Tabel Populasi per Waktu. Deret g_t ini menjadi masukan langsung untuk regresi penaksiran parameter r dan K di Bab 14. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 13A mengenai Menghitung selisih pertama dan rasio pertumbuhan berurutan dibatasi secara ketat pada validasi pola kualitatif model terhadap seri data ekologi historis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Deret g_t ini menjadi masukan langsung untuk regresi penaksiran parameter r dan K di Bab 14. <strong>Sumber:</strong> Kot (2001), Bab 1; Edelstein-Keshet (2005), Bab 6.</p>
@@ -2497,7 +2497,7 @@
 <p>Pada tabel subbab 13A (N = [100, 145, 200, 260, 310, 345]), selisih ΔN = [45, 55, 60, 50, 35] memberi Δ²N = [+10, +5, −10, −15]. Pergantian tanda terjadi di sekitar N = 200 sampai 260 (titik tengah ≈ 230), sehingga dugaan awal daya dukung ialah K ≈ 460 individu. Latihan: bandingkan taksiran tersebut jika tabel dilanjutkan dengan N(6) = 368.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 13B (Mendeteksi titik belok dan dugaan daya dukung dari tabel) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Membaca Tabel Populasi per Waktu. Taksiran awal K sangat berguna sebagai tebakan awal saat mencocokkan kurva logistik pada Bab 14. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 13B mengenai Mendeteksi titik belok dan dugaan daya dukung dari tabel dibatasi secara ketat pada validasi pola kualitatif model terhadap seri data ekologi historis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Taksiran awal K sangat berguna sebagai tebakan awal saat mencocokkan kurva logistik pada Bab 14. <strong>Sumber:</strong> Murray (2002), Bab 1; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -2533,7 +2533,7 @@
 <p>Tabel sepuluh tahun menunjukkan puncak kelinci pada t = 2 dan t = 10 (periode T ≈ 8 tahun), sedangkan puncak rubah pada t = 4 dan t = 12. Keterlambatan Δt_lag = 2 tahun = T/4, sesuai pola klasik siklus mangsa–pemangsa Lotka–Volterra. Latihan: tentukan jenis interaksi yang paling mungkin jika kedua spesies mencapai puncak selalu pada tahun yang sama.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 13C (Membaca pola lag fase pada tabel dua spesies) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Membaca Tabel Populasi per Waktu. Pengamatan keterlambatan fase ini menghubungkan tabel data nyata dengan model Bab 6 (Predator–Mangsa) dan Bab 7 (Persaingan). Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 13C mengenai Membaca pola lag fase pada tabel dua spesies dibatasi secara ketat pada validasi pola kualitatif model terhadap seri data ekologi historis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Pengamatan keterlambatan fase ini menghubungkan tabel data nyata dengan model Bab 6 (Predator–Mangsa) dan Bab 7 (Persaingan). <strong>Sumber:</strong> Volterra (1926), Nature 118, hlm. 558–560; Kot (2001), Bab 7.</p>
@@ -2569,7 +2569,7 @@
 <p>Sensus satwa dilakukan pada tahun 2020 (N = 200), tahun 2021 (N = 220), dan tahun 2024 (N = 280). Perubahan mentah tampak lebih besar di baris kedua (+60 vs +20), tetapi r_eff baris pertama = ln(220/200)/1 = 0,095 tahun⁻¹ dan baris kedua = ln(280/220)/3 = 0,080 tahun⁻¹. Pertumbuhan justru melambat. Latihan: hitung r_eff jika sensus tahun 2024 mencatat 300 ekor.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 13D (Menangani selang waktu tak seragam dan data hilang) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Membaca Tabel Populasi per Waktu. Normalisasi waktu ini menjadi prasyarat wajib dalam pengolahan data lapangan pada Bab 14 dan kajian kasus Bab 19. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 13D mengenai Menangani selang waktu tak seragam dan data hilang dibatasi secara ketat pada validasi pola kualitatif model terhadap seri data ekologi historis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Normalisasi waktu ini menjadi prasyarat wajib dalam pengolahan data lapangan pada Bab 14 dan kajian kasus Bab 19. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Edelstein-Keshet (2005), Bab 6.</p>
@@ -2605,7 +2605,7 @@
 <p>Populasi tercatat [400, 440, 415, 460, 480, 470, 505]. Angka t = 2 turun 25 ekor dan t = 5 turun 10 ekor. Namun rata-rata bergerak tiga titik memberi [418,3; 438,3; 451,7; 470,0; 485,0] yang terus meningkat mulus. Latihan: hitung rata-rata bergerak 3-titik jika pengamatan t = 6 adalah 540.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 13E (Membedakan tren struktural dari derau sensus tahunan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Membaca Tabel Populasi per Waktu. Pemisahan tren dan derau menjadi dasar kehati-hatian ketika menilai keseimbangan dan menaksir parameter di Bab 14. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 13E mengenai Membedakan tren struktural dari derau sensus tahunan dibatasi secara ketat pada validasi pola kualitatif model terhadap seri data ekologi historis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Pemisahan tren dan derau menjadi dasar kehati-hatian ketika menilai keseimbangan dan menaksir parameter di Bab 14. <strong>Sumber:</strong> Kot (2001), Bab 1; Murray (2002), Bab 1.</p>
@@ -2648,7 +2648,7 @@
 <p>Misalkan regresi dari lima periode menghasilkan garis y = 0,48 − 0,0012·N. Maka taksiran laju intrinsik ialah r̂ = 0,48 tahun⁻¹ dan daya dukung ialah K̂ = 0,48/0,0012 = 400 individu. Latihan: tafsirkan arti fisis bila kemiringan regresi justru positif (b &gt; 0).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 14A (Linearisasi model logistik untuk menaksir r dan K) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Menaksir Parameter Model dari Data Lapangan. Melanjutkan pengolahan kolom g_t dari Bab 13 dan menjadi metode dasar untuk model perikanan pada subbab 14B. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 14A mengenai Linearisasi model logistik untuk menaksir r dan K dibatasi secara ketat pada penaksiran parameter stok dasar melalui regresi linear CPUE sederhana; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Melanjutkan pengolahan kolom g_t dari Bab 13 dan menjadi metode dasar untuk model perikanan pada subbab 14B. <strong>Sumber:</strong> Kot (2001), Bab 1; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -2684,7 +2684,7 @@
 <p>Data tangkapan menghasilkan persamaan garis U = 6,0 − 0,02·E (U dalam ton/hari, E dalam hari melaut). Maka E_MSY = 6,0/(2×0,02) = 150 hari melaut dan MSY = 6,0²/(4×0,02) = 36/0,08 = 450 ton/tahun. Latihan: hitung nilai CPUE yang diharapkan saat upaya berada tepat di E_MSY.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 14B (Menaksir parameter model perikanan dari data upaya dan CPUE) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Menaksir Parameter Model dari Data Lapangan. Mengoperasionalkan konsep teoretis Bab 11 langsung pada data historis perikanan pada kajian kasus Bab 19. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 14B mengenai Menaksir parameter model perikanan dari data upaya dan CPUE dibatasi secara ketat pada penaksiran parameter stok dasar melalui regresi linear CPUE sederhana; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Mengoperasionalkan konsep teoretis Bab 11 langsung pada data historis perikanan pada kajian kasus Bab 19. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), hlm. 256–272; Kot (2001), Bab 6.</p>
@@ -2720,7 +2720,7 @@
 <p>Dari monokultur diketahui r₁ = 0,5 hari⁻¹ dan K₁ = 200 sel. Dalam kultur campuran saat N₁ = 80 dan N₂ = 100, laju per kapita terukur g₁ = 0,15 hari⁻¹. Maka α₁₂ = [200(1 − 0,15/0,5) − 80]/100 = [200(0,7) − 80]/100 = 60/100 = 0,6. Latihan: hitung ulang nilai α₁₂ apabila g₁ terukur 0,05 hari⁻¹.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 14C (Taksiran parameter interaksi dari data eksperimen terpisah) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Menaksir Parameter Model dari Data Lapangan. Mengisi angka empiris ke model persaingan Bab 7 dan soal terpadu Bab 17. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 14C mengenai Taksiran parameter interaksi dari data eksperimen terpisah dibatasi secara ketat pada penaksiran parameter stok dasar melalui regresi linear CPUE sederhana; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Mengisi angka empiris ke model persaingan Bab 7 dan soal terpadu Bab 17. <strong>Sumber:</strong> Edelstein-Keshet (2005), Bab 6; Kot (2001), Bab 7.</p>
@@ -2756,7 +2756,7 @@
 <p>Model memprediksi populasi [100, 150, 220, 300] sedangkan pengamatan mencatat [104, 145, 225, 290]. Residu ialah [+4, −5, +5, −10], sehingga MAE = (4+5+5+10)/4 = 6,0 individu dan RMSE = √[(16+25+25+100)/4] = √41,5 ≈ 6,44 individu. Latihan: bandingkan MAE dan RMSE bila titik terakhir menjadi 270.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 14D (Analisis residu dan ukuran kecocokan model) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Menaksir Parameter Model dari Data Lapangan. Menjadi tolok ukur verifikasi objektif sebelum model dipakai dalam simulasi kebijakan Bab 18–19. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 14D mengenai Analisis residu dan ukuran kecocokan model dibatasi secara ketat pada penaksiran parameter stok dasar melalui regresi linear CPUE sederhana; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi tolok ukur verifikasi objektif sebelum model dipakai dalam simulasi kebijakan Bab 18–19. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Murray (2002), Bab 1.</p>
@@ -2792,7 +2792,7 @@
 <p>Bila r = 0,5 ± 10% (0,45–0,55) dan K = 1.000 ± 10% (900–1.100), maka MSY dasar adalah 125 ton/tahun. Namun batas bawah ialah (0,45×900)/4 = 101,25 ton/tahun (−19%) dan batas atas ialah (0,55×1.100)/4 = 151,25 ton/tahun (+21%). Latihan: hitung rentang MSY apabila ketidakpastian K mencapai ±20%.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 14E (Sensitivitas prediksi terhadap ketidakpastian parameter) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Menaksir Parameter Model dari Data Lapangan. Prinsip pelaporan selang ketidakpastian ini diterapkan langsung pada rekomendasi kebijakan konservasi Bab 18. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 14E mengenai Sensitivitas prediksi terhadap ketidakpastian parameter dibatasi secara ketat pada penaksiran parameter stok dasar melalui regresi linear CPUE sederhana; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Prinsip pelaporan selang ketidakpastian ini diterapkan langsung pada rekomendasi kebijakan konservasi Bab 18. <strong>Sumber:</strong> Kot (2001), Bab 6; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -2832,10 +2832,10 @@
 <p>Selalu periksa rasio N/K sebelum meneruskan ramalan melampaui dua kali lipat populasi awal. Jika sumber daya terbatas, beralihlah ke model logistik (Bab 2).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Koloni serangga dimulai dari N₀ = 50 ekor dengan r = 0,5 minggu⁻¹ dan daya dukung lahan K = 5.000 ekor. Pada minggu ke-4, N_eks = 50·e² ≈ 369 ekor (masih cukup dekat dengan logistik ≈ 346 ekor). Pada minggu ke-15, N_eks = 50·e^{7,5} ≈ 90.402 ekor (18× daya dukung!), sedangkan logistik mendekati 4.980 ekor. Latihan: tentukan minggu saat ramalan eksponensial mulai melampaui K.</p>
+<p>Koloni serangga dimulai dari N₀ = 50 ekor dengan r = 0,5 minggu⁻¹ dan daya dukung lahan K = 5.000 ekor. Pada minggu ke-4, N_eks = 50·e² ≈ 369 ekor (masih cukup dekat dengan logistik ≈ 347 ekor). Pada minggu ke-15, N_eks = 50·e^{7,5} ≈ 90.402 ekor (18× daya dukung!), sedangkan logistik = 5.000/(1 + 99·e^{−7,5}) ≈ 4.740 ekor. Latihan: tentukan minggu saat ramalan eksponensial mulai melampaui K.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 15A (Ekstrapolasi model eksponensial melampaui batas lingkungan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Kesalahan Umum dalam Pemodelan Populasi. Menegaskan batas cakupan antara Buku 09 (pertumbuhan dasar) dan Buku 10 (populasi berdaya dukung). Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 15A mengenai Ekstrapolasi model eksponensial melampaui batas lingkungan dibatasi secara ketat pada identifikasi galat ekstrapolasi dan kegagalan asumsi model tunggal; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menegaskan batas cakupan antara Buku 09 (pertumbuhan dasar) dan Buku 10 (populasi berdaya dukung). <strong>Sumber:</strong> Murray (2002), Bab 1; Edelstein-Keshet (2005), Bab 6.</p>
@@ -2871,7 +2871,7 @@
 <p>Seorang analis memakai r = 0,6 tahun⁻¹ dengan K = 1.000 ton, tetapi memasukkan kuota bulanan H = 20 ton/bulan langsung sebagai H = 20. Ia menyimpulkan panen jauh di bawah MSY = 150 ton/tahun. Padahal panen tahunan sesungguhnya ialah 20×12 = 240 ton/tahun, melampaui MSY sebesar 90 ton/tahun. Latihan: periksa satuan pada model Schaefer bila q memakai jam melaut dan E memakai hari melaut.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 15B (Mencampur satuan waktu, populasi, dan laju per kapita) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Kesalahan Umum dalam Pemodelan Populasi. Menerapkan disiplin audit dimensi yang sudah diperkenalkan sejak subbab 1E. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 15B mengenai Mencampur satuan waktu, populasi, dan laju per kapita dibatasi secara ketat pada identifikasi galat ekstrapolasi dan kegagalan asumsi model tunggal; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menerapkan disiplin audit dimensi yang sudah diperkenalkan sejak subbab 1E. <strong>Sumber:</strong> Kot (2001), Bab 1; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -2907,7 +2907,7 @@
 <p>Spesies burung laut memiliki daya dukung K = 2.000 dan ambang Allee A = 200 ekor. Setelah badai, populasi tersisa 160 ekor. Model logistik memprediksi pemulihan cepat, tetapi model Allee memprediksi laju pertumbuhan negatif dan penurunan terus-menerus menuju kepunahan. Latihan: sebutkan dua intervensi lapangan untuk mengangkat populasi melewati ambang A.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 15C (Mengabaikan ambang kepunahan (efek Allee) dan stok kecil) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Kesalahan Umum dalam Pemodelan Populasi. Merujuk langsung ke Bab 4 (Efek Allee) dan diteruskan ke evaluasi kebijakan konservasi di Bab 18. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 15C mengenai Mengabaikan ambang kepunahan (efek Allee) dan stok kecil dibatasi secara ketat pada identifikasi galat ekstrapolasi dan kegagalan asumsi model tunggal; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Merujuk langsung ke Bab 4 (Efek Allee) dan diteruskan ke evaluasi kebijakan konservasi di Bab 18. <strong>Sumber:</strong> Kot (2001), Bab 1; Murray (2002), Bab 1.</p>
@@ -2943,7 +2943,7 @@
 <p>Model kuota perikanan menyebut batas kritis H_max = MSY = 150 ton/tahun. Karena simpangan cuaca bisa menekan stok hingga 25%, mematok kuota tepat di 150 ton membuat risiko kolaps tinggi; praktik kehati-hatian mematok kuota di sekitar 105–120 ton/tahun. Latihan: jelaskan mengapa titik keseimbangan N* = 1.000 pada lahan penggembalaan jarang tepat bernilai 1.000 setiap bulan.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 15D (Salah menafsirkan keseimbangan matematis sebagai kepastian mutlak) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Kesalahan Umum dalam Pemodelan Populasi. Menjaga konsistensi batas cakupan terhadap analisis kestabilan formal cabang Persamaan Diferensial. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 15D mengenai Salah menafsirkan keseimbangan matematis sebagai kepastian mutlak dibatasi secara ketat pada identifikasi galat ekstrapolasi dan kegagalan asumsi model tunggal; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjaga konsistensi batas cakupan terhadap analisis kestabilan formal cabang Persamaan Diferensial. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Schaefer (1954; repr. 1991).</p>
@@ -2965,7 +2965,7 @@
 <ul>
   <li>Bahaya menganggap laju kematian predator sebagai konstanta tetap</li>
   <li>Fenomena ledakan hama sekunder akibat pembasmian predator alami</li>
-  <li>Kapan model satu spesies (Bab 2–4) harus ditingkatkan ke model dua spesies (Bab 6–8)</li>
+  <li>Kapan model satu spesies (Bab 1–3) harus ditingkatkan ke model dua spesies (Bab 4–9)</li>
   <li>Studi singkat tentang efek berantai trofik (trophic cascade)</li>
 </ul>
 
@@ -2979,7 +2979,7 @@
 <p>Pengendalian hama tikus di kebun dilakukan dengan racun yang kebetulan membasmi burung hantu (predator). Karena r_tikus jauh lebih tinggi dari r_burung hantu, populasi tikus pulih jauh lebih cepat dan meledak melebihi jumlah semula. Latihan: rangkum perbedaan prediksi antara model logistik tunggal dan model predator–mangsa pada kasus tersebut.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 15E (Mengabaikan umpan balik dan struktur interaksi antarspesies) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Kesalahan Umum dalam Pemodelan Populasi. Menghubungkan kegagalan model tunggal dengan kebutuhan model interaksi Bab 6–9. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 15E mengenai Mengabaikan umpan balik dan struktur interaksi antarspesies dibatasi secara ketat pada identifikasi galat ekstrapolasi dan kegagalan asumsi model tunggal; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menghubungkan kegagalan model tunggal dengan kebutuhan model interaksi Bab 6–9. <strong>Sumber:</strong> Volterra (1926); Lotka (1925); Edelstein-Keshet (2005), Bab 6.</p>
@@ -3022,7 +3022,7 @@
 <p>Lahan penggembalaan 120 ha menghasilkan 4,0 ton bahan kering/ha/tahun dengan fraksi layak makan f = 0,60. Setiap ekor sapi dewasa (1 ST) memerlukan 3,6 ton/tahun. Maka K = (120×4,0×0,60)/3,6 = 288/3,6 = 80 ekor sapi. Latihan: hitung K baru bila rotasi padang meningkatkan produksi menjadi 4,5 ton/ha/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 16A (Menentukan kapasitas tampung ternak dari produktivitas rumput) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Soal Cerita Pengelolaan Ternak dan Lahan Penggembalaan. Mengisi nilai K secara realistis ke model logistik dan pemanenan di subbab 16B–16E. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 16A mengenai Menentukan kapasitas tampung ternak dari produktivitas rumput dibatasi secara ketat pada studi kasus terpadu pengelolaan perikanan dan panen sumber daya hayati; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Mengisi nilai K secara realistis ke model logistik dan pemanenan di subbab 16B–16E. <strong>Sumber:</strong> Kot (2001), Bab 1; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -3058,7 +3058,7 @@
 <p>Peternakan memiliki r = 0,4 tahun⁻¹, K = 100 ekor, dan berencana menjual H = 8 ekor/tahun. Batas maksimum adalah rK/4 = 10 ekor/tahun (aman). Persamaan N*² − 100N* + 2.000 = 0 memberi akar N* = 50 ± √500 ≈ 50 ± 22,36, yaitu N*_bawah ≈ 27,6 ekor dan N*_atas ≈ 72,4 ekor. Jadi kawanan aman selama ukuran awal ≥ 28 ekor. Latihan: hitung apa yang terjadi bila target penjualan dinaikkan menjadi 12 ekor/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 16B (Jadwal jual ternak tahunan dengan kuota tetap) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Soal Cerita Pengelolaan Ternak dan Lahan Penggembalaan. Aplikasi langsung model kuota tetap Bab 10 dalam konteks peternakan rakyat. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 16B mengenai Jadwal jual ternak tahunan dengan kuota tetap dibatasi secara ketat pada studi kasus terpadu pengelolaan perikanan dan panen sumber daya hayati; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Aplikasi langsung model kuota tetap Bab 10 dalam konteks peternakan rakyat. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Edelstein-Keshet (2005), Bab 6.</p>
@@ -3094,7 +3094,7 @@
 <p>Pada kawanan r = 0,4 tahun⁻¹ dan K = 100 ekor, laju jual optimal adalah h* = 0,2 tahun⁻¹ (jual 20% populasi per tahun), memberi keseimbangan N* = 50 ekor dan hasil Y = 10 ekor/tahun. Jika peternak menjual 16% per tahun (h = 0,16), keseimbangan naik menjadi 60 ekor dengan hasil 9,6 ekor/tahun. Latihan: bandingkan hasil dan ukuran kawanan saat musim kemarau menurunkan r menjadi 0,25.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 16C (Strategi afkir proporsional per tahun) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Soal Cerita Pengelolaan Ternak dan Lahan Penggembalaan. Menerapkan konsep hasil lestari Bab 11 tanpa memerlukan koefisien tangkapabilita laut q. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 16C mengenai Strategi afkir proporsional per tahun dibatasi secara ketat pada studi kasus terpadu pengelolaan perikanan dan panen sumber daya hayati; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menerapkan konsep hasil lestari Bab 11 tanpa memerlukan koefisien tangkapabilita laut q. <strong>Sumber:</strong> Schaefer (1954; repr. 1991); Kot (2001), Bab 6.</p>
@@ -3130,7 +3130,7 @@
 <p>Sebuah lahan memiliki K_hujan = 100 ekor tetapi K_kemarau = 60 ekor. Jika peternak mempertahankan 80 ekor dengan r = 0,4 tahun⁻¹ saat kemarau masuk, laju awal adalah dN/dt = 0,4×80×(1 − 80/60) = −10,67 ekor/tahun. Untuk menghindari stres lahan, 20 ekor perlu dipindah/dijual atau diberi pakan tambahan. Latihan: hitung defisit pakan selama 4 bulan bila kebutuhan per ekor 3,6 ton/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 16D (Dampak kemarau musiman terhadap daya dukung K(t)) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Soal Cerita Pengelolaan Ternak dan Lahan Penggembalaan. Menunjukkan peran parameter K berubah terhadap waktu sebagai perluasan praktis dari Bab 2. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 16D mengenai Dampak kemarau musiman terhadap daya dukung K(t) dibatasi secara ketat pada studi kasus terpadu pengelolaan perikanan dan panen sumber daya hayati; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menunjukkan peran parameter K berubah terhadap waktu sebagai perluasan praktis dari Bab 2. <strong>Sumber:</strong> Murray (2002), Bab 1; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -3166,7 +3166,7 @@
 <p>Dua peternak berbagi lahan berdaya dukung K = 100 ekor dengan kurva nilai bersih total V(N) = 2N(1 − N/100) (dalam juta rupiah). Total nilai maksimum tercapai pada N = 50 ekor (V = 50 juta, masing-masing 25 juta dengan 25 ekor). Jika salah satu menambah ternak hingga total 80 ekor, V turun menjadi 32 juta meskipun jumlah ternak bertambah. Latihan: hitung V total bila jumlah ternak didorong sampai 95 ekor.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 16E (Soal terpadu pembagian jatah lahan penggembalaan bersama) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Soal Cerita Pengelolaan Ternak dan Lahan Penggembalaan. Menyiapkan intuisi sosial–ekonomi yang juga mendasari masalah akses terbuka perikanan di Bab 19. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 16E mengenai Soal terpadu pembagian jatah lahan penggembalaan bersama dibatasi secara ketat pada studi kasus terpadu pengelolaan perikanan dan panen sumber daya hayati; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menyiapkan intuisi sosial–ekonomi yang juga mendasari masalah akses terbuka perikanan di Bab 19. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Kot (2001), Bab 6.</p>
@@ -3181,7 +3181,7 @@
 <details>
 <summary><h2>Bab 17: Soal Terpadu Persaingan dan Mutualisme Terapan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini menyatukan model persaingan Lotka–Volterra (Bab 7) dan mutualisme (Bab 8) ke dalam soal terpadu ekologi pertanian, mikrobiologi pangan, serta restorasi ekosistem.</p>
+<p><strong>Catatan:</strong> Bab ini menyatukan model persaingan Lotka–Volterra (Bab 7) dan mutualisme (Bab 9) ke dalam soal terpadu ekologi pertanian, mikrobiologi pangan, serta restorasi ekosistem.</p>
 
 <details>
 <summary><h3>A. Uji syarat koeksistensi dua gulma di lahan tanaman pangan</h3></summary>
@@ -3209,7 +3209,7 @@
 <p>Gulma A memiliki K₁ = 500, α₁₂ = 0,8 dan gulma B memiliki K₂ = 400, α₂₁ = 0,5. Cek: K₁/α₁₂ = 625 &gt; 400 dan K₂/α₂₁ = 800 &gt; 500, sehingga keduanya koeksistensi. Penyelesaian linear menghasilkan N₁* = (500 − 0,8×400)/(1 − 0,4) = 180/0,6 = 300 dan N₂* = 400 − 0,5×300 = 250. Latihan: tentukan pemenang jika α₁₂ meningkat menjadi 1,5.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 17A (Uji syarat koeksistensi dua gulma di lahan tanaman pangan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Soal Terpadu Persaingan dan Mutualisme Terapan. Menerapkan langsung hasil analitis Bab 7 pada masalah agronomi praktis. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 17A mengenai Uji syarat koeksistensi dua gulma di lahan tanaman pangan dibatasi secara ketat pada aplikasi terpadu persaingan pertanian dan mutualisme penyerbuk; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menerapkan langsung hasil analitis Bab 7 pada masalah agronomi praktis. <strong>Sumber:</strong> Kot (2001), Bab 7; Edelstein-Keshet (2005), Bab 6.</p>
@@ -3245,7 +3245,7 @@
 <p>Dua kultivar mikroba memiliki K₁ = K₂ = 100 dengan α₁₂ = α₂₁ = 1,25. Karena 100/1,25 = 80 &lt; 100 di kedua arah, muncul bistabilitas. Titik potong interior ialah (44,4; 44,4). Jika kultur 1 dimulai pada 60 dan kultur 2 pada 30, kultur 1 memenangkan wadah. Latihan: tafsirkan apa yang terjadi pada kultur yang sama bila ditanam dalam perbandingan 50 : 50.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 17B (Dominasi kompetitif dan dampak kondisi awal (bistabilitas)) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Soal Terpadu Persaingan dan Mutualisme Terapan. Membantu pembaca bersiap memahami diagram separatriks pada Buku 11 (Medan Arah dan Isoklin). Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 17B mengenai Dominasi kompetitif dan dampak kondisi awal (bistabilitas) dibatasi secara ketat pada aplikasi terpadu persaingan pertanian dan mutualisme penyerbuk; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Membantu pembaca bersiap memahami diagram separatriks pada Buku 11 (Medan Arah dan Isoklin). <strong>Sumber:</strong> Edelstein-Keshet (2005), Bab 6; Murray (2002), Bab 3.</p>
@@ -3278,10 +3278,10 @@
 <p>Periksa syarat β₁₂β₂₁ &lt; 1. Bila terpenuhi, selesaikan N₁* = (K₁ + β₁₂K₂)/(1 − β₁₂β₂₁) dan N₂* = (K₂ + β₂₁K₁)/(1 − β₁₂β₂₁), lalu bandingkan terhadap K₁ dan K₂.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Lahan mampu menopang monokultur jagung K₁ = 100 dan kacang K₂ = 80. Karena saling menguntungkan, β₁₂ = 0,4 dan β₂₁ = 0,25 (hasil kali 0,1 &lt; 1). Keseimbangan gabungan memberi N₁* = (100 + 32)/0,9 = 146,7 dan N₂* = (80 + 25)/0,9 = 116,7. Latihan: cek apa yang terjadi pada persamaan bila β₁₂ = 1,2 dan β₂₁ = 1,0.</p>
+<p>Lahan mampu menopang monokultur sorgum K₁ = 150 dan kedelai K₂ = 120. Karena saling menguntungkan, β₁₂ = 0,5 dan β₂₁ = 0,4 (hasil kali 0,20 &lt; 1). Keseimbangan gabungan memberi N₁* = (150 + 60)/0,8 = 262,5 dan N₂* = (120 + 60)/0,8 = 225,0. Latihan: cek kondisi ketidakstabilan bila β₁₂ = 1,4 dan β₂₁ = 0,8 (hasil kali 1,12 &gt; 1).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 17C (Tumpang sari polong-polongan dan tanaman serealia (mutualisme)) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Soal Terpadu Persaingan dan Mutualisme Terapan. Menerapkan pembatasan realistis model mutualisme Bab 8 pada desain pertanian berkelanjutan. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 17C mengenai Tumpang sari polong-polongan dan tanaman serealia (mutualisme) dibatasi secara ketat pada aplikasi terpadu persaingan pertanian dan mutualisme penyerbuk; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menerapkan pembatasan realistis model mutualisme Bab 8 pada desain pertanian berkelanjutan. <strong>Sumber:</strong> Kot (2001), Bab 7; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -3317,7 +3317,7 @@
 <p>Tumbuhan berbunga dan lebah penyerbuk mengalami mutualisme kuat: daya dukung bunga naik 50% ketika lebah berlimpah, tetapi jatuh ke ambang kritis ketika koloni lebah hilang 80%. Program restorasi terpadu menanam koridor bunga sambil melindungi sarang alami terbukti mengembalikan kedua populasi lebih cepat daripada penanaman tunggal. Latihan: tuliskan sistem dua persamaan sederhana untuk model penyerbuk fakultatif.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 17D (Pemulihan ekosistem yang melibatkan penyerbuk dan tumbuhan berbunga) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Soal Terpadu Persaingan dan Mutualisme Terapan. Memadukan konsep Bab 8 (Mutualisme) dengan kebijakan konservasi pada Bab 18. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 17D mengenai Pemulihan ekosistem yang melibatkan penyerbuk dan tumbuhan berbunga dibatasi secara ketat pada aplikasi terpadu persaingan pertanian dan mutualisme penyerbuk; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Memadukan konsep Bab 8 (Mutualisme) dengan kebijakan konservasi pada Bab 18. <strong>Sumber:</strong> Murray (2002), Bab 3; Edelstein-Keshet (2005), Bab 6.</p>
@@ -3353,7 +3353,7 @@
 <p>Pada soal gulma subbab 17A (K₁ = 500, K₂ = 400, α₁₂ = 0,8, α₂₁ = 0,5), nilai kritis α₁₂ ialah K₁/K₂ = 1,25 dan α₂₁ ialah K₂/K₁ = 0,80. Marginnya adalah Δα₁ = 0,45 (naik 56%) dan Δα₂ = 0,30 (naik 60%), artinya koeksistensi cukup kokoh. Latihan: hitung margin serupa jika kekeringan menurunkan K₁ menjadi 360.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 17E (Evaluasi sensitivitas pada koefisien interaksi) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Soal Terpadu Persaingan dan Mutualisme Terapan. Menjadi jembatan kuantitatif menuju penentuan kebijakan pengelolaan di Bab 18. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 17E mengenai Evaluasi sensitivitas pada koefisien interaksi dibatasi secara ketat pada aplikasi terpadu persaingan pertanian dan mutualisme penyerbuk; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi jembatan kuantitatif menuju penentuan kebijakan pengelolaan di Bab 18. <strong>Sumber:</strong> Kot (2001), Bab 7; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -3396,7 +3396,7 @@
 <p>Satwa endemik pulau memiliki K = 1.000 ekor dan ambang Allee A = 120 ekor. Dengan faktor pengaman konservatif k = 2,5, target minimum layak ditetapkan MVP = 300 ekor. Jika sensus saat ini mencatat 210 ekor, status berada di zona kuning (di atas A tetapi di bawah MVP), sehingga prioritasnya adalah perlindungan habitat dan pemantauan ketat. Latihan: usulkan batas zona hijau bila target konservasi ialah 0,6K.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 18A (Menetapkan populasi minimum layak (MVP) dari ambang model) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Populasi dan Kebijakan Konservasi. Menerapkan konsep efek Allee Bab 4 dan prinsip ketidakpastian Bab 14–15. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 18A mengenai Menetapkan populasi minimum layak (MVP) dari ambang model dibatasi secara ketat pada penerjemahan ambang model ke target konservasi dan kawasan lindung; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menerapkan konsep efek Allee Bab 4 dan prinsip ketidakpastian Bab 14–15. <strong>Sumber:</strong> Kot (2001), Bab 1; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -3432,7 +3432,7 @@
 <p>Spesies mamalia laut pulih dari N₀ = 100 menuju target N_target = 500 ekor dengan K = 1.000 dan r = 0,10 tahun⁻¹. Maka rasio peluang ialah (500/500)/(100/900) = 9, sehingga T_pulih = (1/0,10)·ln(9) ≈ 10×2,197 = 22,0 tahun. Jika r meleset menjadi 0,08 tahun⁻¹, durasi melonjak menjadi 27,5 tahun. Latihan: hitung T_pulih untuk populasi ikan dengan r = 0,50 tahun⁻¹.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 18B (Menghitung waktu pemulihan spesies terancam di bawah perlindungan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Populasi dan Kebijakan Konservasi. Memakai solusi tertutup model logistik Bab 2 untuk perencanaan anggaran konservasi jangka panjang. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 18B mengenai Menghitung waktu pemulihan spesies terancam di bawah perlindungan dibatasi secara ketat pada penerjemahan ambang model ke target konservasi dan kawasan lindung; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Memakai solusi tertutup model logistik Bab 2 untuk perencanaan anggaran konservasi jangka panjang. <strong>Sumber:</strong> Murray (2002), Bab 1; Kot (2001), Bab 1.</p>
@@ -3465,10 +3465,10 @@
 <p>Evaluasi manfaat kawasan lindung dengan membandingkan total biomassa dan hasil tangkap jangka panjang sebelum dan sesudah penetapan fraksi f (misalnya 20%–30% luas habitat).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Jika 30% habitat perairan pesisir ditutup sebagai zona inti tanpa penangkapan, stok ikan dewasa terlindungi dan dapat mencapai kepadatan mendekati K di dalam zona inti. Luberan larva dan individu dewasa ke 70% area tersisa menjaga tangkapan tetap stabil meski upaya di area terbuka tinggi. Latihan: jelaskan risiko jika fraksi lindung terlalu kecil (misalnya 2%) dibanding ukuran jelajah ikan.</p>
+<p>Jika 30% habitat perairan pesisir dengan daya dukung total K = 4.000 ton ditutup sebagai zona inti (K_inti = 1.200 ton), biomassa terlindungi dapat pulih hingga 0,95K_inti = 1.140 ton. Dengan laju luberan m = 0,10 tahun⁻¹, sekitar 114 ton/tahun bermigrasi ke 70% area terbuka untuk menopang tangkapan berkelanjutan. Latihan: hitung luberan tahunan bila fraksi lindung hanya 10% (K_inti = 400 ton) pada kepadatan 0,90K_inti.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 18C (Dampak ukuran kawasan lindung (no-take reserve) terhadap stok) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Populasi dan Kebijakan Konservasi. Menerapkan konsep migrasi sumber–rosot yang diperkenalkan sejak subbab 1C. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 18C mengenai Dampak ukuran kawasan lindung (no-take reserve) terhadap stok dibatasi secara ketat pada penerjemahan ambang model ke target konservasi dan kawasan lindung; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menerapkan konsep migrasi sumber–rosot yang diperkenalkan sejak subbab 1C. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Kot (2001), Bab 19.</p>
@@ -3504,7 +3504,7 @@
 <p>Perikanan menetapkan B_lim = 400 ton, B_target = 1.000 ton, dan h_target = 0,25 tahun⁻¹. Jika survei tahun ini mencatat stok B = 700 ton (tepat di tengah antara 400 dan 1.000), maka laju panen otomatis ialah h = 0,25×(700−400)/(1.000−400) = 0,125 tahun⁻¹, sehingga kuota tahunan adalah 0,125×700 = 87,5 ton. Latihan: hitung kuota otomatis jika B naik menjadi 1.200 ton.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 18D (Pengelolaan adaptif dengan aturan kontrol panen) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Populasi dan Kebijakan Konservasi. Menjadi solusi operasional terhadap kelemahan kuota tetap yang dibedah pada Bab 10 dan Bab 11F. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 18D mengenai Pengelolaan adaptif dengan aturan kontrol panen dibatasi secara ketat pada penerjemahan ambang model ke target konservasi dan kawasan lindung; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi solusi operasional terhadap kelemahan kuota tetap yang dibedah pada Bab 10 dan Bab 11F. <strong>Sumber:</strong> Schaefer (1954; repr. 1991); Kot (2001), Bab 6.</p>
@@ -3540,7 +3540,7 @@
 <p>Dalam rapat dewan perikanan, alih-alih menampilkan dB/dt = 0,6B(1 − B/2.000) − qEB, pemodel menyajikan tabel: 'Jika upaya dipertahankan 220 hari, stok jatuh ke 533 ton dalam 5 tahun; jika dikurangi ke 135 hari, stok pulih ke 1.100 ton dengan laba naik 40%.' Latihan: ringkas hasil soal ternak Bab 16 menjadi tiga kalimat keputusan untuk peternak.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 18E (Menyusun ringkasan model untuk pemangku kepentingan non-teknis) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Model Populasi dan Kebijakan Konservasi. Mempersiapkan kerangka pelaporan menyeluruh untuk Kajian Kasus Terpadu di Bab 19. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 18E mengenai Menyusun ringkasan model untuk pemangku kepentingan non-teknis dibatasi secara ketat pada penerjemahan ambang model ke target konservasi dan kawasan lindung; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Mempersiapkan kerangka pelaporan menyeluruh untuk Kajian Kasus Terpadu di Bab 19. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Edelstein-Keshet (2005), Bab 6.</p>
@@ -3583,7 +3583,7 @@
 <p>Tabel simulasi 6 titik keseimbangan menunjukkan: E = [50, 100, 150, 200, 250, 280] hari/tahun dengan Y = [250, 400, 450, 400, 250, 112] ton/tahun. Nilai CPUE berturut-turut ialah [5,0; 4,0; 3,0; 2,0; 1,0; 0,4] ton/hari. Total hasil puncak di E = 150 (450 ton), lalu jatuh tajam di atas E = 200 sementara CPUE menyusut 92% dari awal. Latihan: identifikasi pasangan tahun pada tabel saat nelayan merasakan krisis biaya bahan bakar.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 19A (Kronologi data tangkapan dan upaya armada) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Kajian Kasus Terpadu Penangkapan Ikan Berlebih. Menerapkan keterampilan membaca tabel Bab 13 pada rangkaian data kasus akhir. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 19A mengenai Kronologi data tangkapan dan upaya armada dibatasi secara ketat pada sintesis audit penuh mulai dari data mentah hingga rekomendasi stok; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menerapkan keterampilan membaca tabel Bab 13 pada rangkaian data kasus akhir. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), hlm. 253–279; Kot (2001), Bab 6.</p>
@@ -3616,10 +3616,10 @@
 <p>Gunakan rumus MSY = a²/(4b) dan E_MSY = a/(2b). Bila informasi survei akustik memberi q = 0,002, hitung K = a/q dan r = q·a/b (diturunkan dari b = q²K/r = q·a/r).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan a = 6,0 dan b = 0,02 diperoleh E_MSY = 6,0/(2×0,02) = 150 hari/tahun dan MSY = 36/(4×0,02) = 450 ton/tahun. Bila diketahui q = 0,002 (hari)⁻¹, maka K = a/q = 6,0/0,002 = 3.000 ton dan r = q·a/b = (0,002×6,0)/0,02 = 0,6 tahun⁻¹. Uji silang: rK/4 = (0,6×3.000)/4 = 450 ton/tahun (cocok). Latihan: hitung ulang E_MSY dan MSY jika a turun 10% menjadi 5,4 akibat perubahan iklim.</p>
+<p>Dengan a = 8,0 dan b = 0,04 (persamaan regresi kasus U = 8,0 − 0,04E) diperoleh E_MSY = 8,0/(2×0,04) = 100 hari/tahun dan MSY = 64/(4×0,04) = 400 ton/tahun. Bila diketahui q = 0,002 (hari)⁻¹, maka K = a/q = 8,0/0,002 = 4.000 ton dan r = q·a/b = (0,002×8,0)/0,04 = 0,4 tahun⁻¹. Uji silang: rK/4 = (0,4×4.000)/4 = 400 ton/tahun (cocok). Latihan: hitung ulang E_MSY dan MSY jika a turun 10% menjadi 7,2 akibat perubahan suhu perairan.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 19B (Menaksir parameter stok r, K, dan MSY dari catatan kasus) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Kajian Kasus Terpadu Penangkapan Ikan Berlebih. Menyatukan prosedur regresi Bab 14B dengan verifikasi residu dan dimensi Bab 1E dan 12E. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 19B mengenai Menaksir parameter stok r, K, dan MSY dari catatan kasus dibatasi secara ketat pada sintesis audit penuh mulai dari data mentah hingga rekomendasi stok; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menyatukan prosedur regresi Bab 14B dengan verifikasi residu dan dimensi Bab 1E dan 12E. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), hlm. 265–272; Kot (2001), Bab 6.</p>
@@ -3655,7 +3655,7 @@
 <p>Pada E = 250: B* = 500 ton, Y = 250 ton, pendapatan 2.500 juta, biaya 1.500 juta, laba 1.000 juta. Pada E_MSY = 150: B* = 1.500 ton, Y = 450 ton, pendapatan 4.500 juta, biaya 900 juta, laba 3.600 juta. Pada E_MEY = 135: B* = 1.650 ton, Y = 445,5 ton, pendapatan 4.455 juta, biaya 810 juta, laba 3.645 juta. Terlihat bahwa mengurangi upaya dari 250 ke 135 justru melipatgandakan laba lebih dari tiga kali lipat! Latihan: hitung titik akses terbuka E_OA saat laba = 0.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 19C (Membandingkan skenario krisis, MSY, dan MEY) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Kajian Kasus Terpadu Penangkapan Ikan Berlebih. Mengintegrasikan rumus Bab 11C dan 11D secara utuh dalam perbandingan ekonomi nyata. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 19C mengenai Membandingkan skenario krisis, MSY, dan MEY dibatasi secara ketat pada sintesis audit penuh mulai dari data mentah hingga rekomendasi stok; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Mengintegrasikan rumus Bab 11C dan 11D secara utuh dalam perbandingan ekonomi nyata. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Schaefer (1954; repr. 1991).</p>
@@ -3691,7 +3691,7 @@
 <p>Dengan penutupan total (E = 0), stok bangkit dari 500 ton ke 1.500 ton hanya dalam T_0 = ln(5)/0,6 ≈ 2,68 tahun. Jika dilakukan pengurangan bertahap ke E = 100 (qE = 0,2), biomassa pulih lebih lambat karena sebagian pertumbuhan masih dipanen, namun nelayan tetap memperoleh pendapatan tahunan sambil stok terus naik. Latihan: hitung waktu pemulihan ke 1.200 ton dengan E = 0.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 19D (Rencana pemulihan bertahap dengan aturan kontrol panen) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Kajian Kasus Terpadu Penangkapan Ikan Berlebih. Menggabungkan rumus waktu pemulihan Bab 18B dan aturan adaptif Bab 18D. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 19D mengenai Rencana pemulihan bertahap dengan aturan kontrol panen dibatasi secara ketat pada sintesis audit penuh mulai dari data mentah hingga rekomendasi stok; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menggabungkan rumus waktu pemulihan Bab 18B dan aturan adaptif Bab 18D. <strong>Sumber:</strong> Kot (2001), Bab 6; Murray (2002), Bab 1.</p>
@@ -3727,7 +3727,7 @@
 <p>Pada kasus akhir: (1) uji substitusi di E_MSY = 150 dan B* = 1.500 memberi 0,6(1.500)(0,5) − 0,3(1.500) = 450 − 450 = 0 (sah); (2) bila r turun 15% menjadi 0,51, MSY baru menjadi 382,5 ton/tahun; (3) target E_MEY = 135 tetap mempertahankan keseimbangan positif B* = 1.412 ton bahkan saat r turun 15%. Latihan: susun satu halaman ringkasan eksekutif untuk memaparkan hasil audit kasus ini.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Subbab 19E (Audit akhir model dan batas cakupan untuk kajian lanjutan) dibatasi pada pemodelan, interpretasi parameter, dan analisis keseimbangan dalam konteks Kajian Kasus Terpadu Penangkapan Ikan Berlebih. Menutup Buku 10 dan mengarahkan pembaca yang ingin mendalami diagram fase planar ke Buku 11, model diskret ke Buku 12, serta analisis kestabilan formal ke Persamaan Diferensial dan Calculus Buku 37. Di luar cakupan Buku 10, pertumbuhan dasar tetap berada di Buku 09, diagram fase planar di Buku 11, persamaan beda diskret di Buku 12, serta teori kestabilan formal di cabang Persamaan Diferensial dan Calculus Buku 37.</p>
+<p>Pembahasan 19E mengenai Audit akhir model dan batas cakupan untuk kajian lanjutan dibatasi secara ketat pada sintesis audit penuh mulai dari data mentah hingga rekomendasi stok; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menutup Buku 10 dan mengarahkan pembaca yang ingin mendalami diagram fase planar ke Buku 11, model diskret ke Buku 12, serta analisis kestabilan formal ke Persamaan Diferensial dan Calculus Buku 37. <strong>Sumber:</strong> Schaefer (1954; repr. 1991); Brauer & Castillo-Chavez (2012); Edelstein-Keshet (2005); Kot (2001); Lotka (1925); Murray (2002); Volterra (1926).</p>
@@ -3739,12 +3739,13 @@
 
 </details>
 
-### Daftar Pustaka
-
-1. Brauer, F., & Castillo-Chavez, C. (2012). *Mathematical Models in Population Biology and Epidemiology* (2nd ed., Texts in Applied Mathematics, Vol. 40). Springer, New York. DOI: `10.1007/978-1-4614-1686-9`.
-2. Edelstein-Keshet, L. (2005). *Mathematical Models in Biology* (Classics in Applied Mathematics, Vol. 46). SIAM, Philadelphia. ISBN `978-0-89871-554-5`; eISBN `978-0-89871-914-7`; DOI: `10.1137/1.9780898719147`. Tautan: https://epubs.siam.org/doi/book/10.1137/1.9780898719147
-3. Kot, M. (2001). *Elements of Mathematical Ecology*. Cambridge University Press, Cambridge. ISBN `978-0-521-00150-2` (paperback) / `978-0-521-80213-0` (hardback).
-4. Lotka, A. J. (1925). *Elements of Physical Biology*. Williams & Wilkins, Baltimore.
-5. Murray, J. D. (2002). *Mathematical Biology: I. An Introduction* (3rd ed., Interdisciplinary Applied Mathematics, Vol. 17). Springer-Verlag, New York. ISBN `0-387-95223-3`.
-6. Schaefer, M. B. (1954; repr. 1991). Some aspects of the dynamics of populations important to the management of the commercial marine fisheries. *Bulletin of Mathematical Biology*, 53, 253–279. DOI: `10.1016/S0092-8240(05)80049-7`.
-7. Volterra, V. (1926). Fluctuations in the abundance of a species considered mathematically. *Nature*, 118, 558–560. DOI: `10.1038/118558a0`.
+<h2>Daftar Pustaka</h2>
+<ol>
+  <li>Brauer, F., &amp; Castillo-Chavez, C. (2012). <em>Mathematical Models in Population Biology and Epidemiology</em> (2nd ed., Texts in Applied Mathematics, Vol. 40). Springer, New York. DOI: <code>10.1007/978-1-4614-1686-9</code>.</li>
+  <li>Edelstein-Keshet, L. (2005). <em>Mathematical Models in Biology</em> (Classics in Applied Mathematics, Vol. 46). SIAM, Philadelphia. ISBN <code>978-0-89871-554-5</code>; eISBN <code>978-0-89871-914-7</code>; DOI: <code>10.1137/1.9780898719147</code>. Tautan: <a href='https://epubs.siam.org/doi/book/10.1137/1.9780898719147'>https://epubs.siam.org/doi/book/10.1137/1.9780898719147</a></li>
+  <li>Kot, M. (2001). <em>Elements of Mathematical Ecology</em>. Cambridge University Press, Cambridge. ISBN <code>978-0-521-00150-2</code> (paperback) / <code>978-0-521-80213-0</code> (hardback).</li>
+  <li>Lotka, A. J. (1925). <em>Elements of Physical Biology</em>. Williams &amp; Wilkins, Baltimore.</li>
+  <li>Murray, J. D. (2002). <em>Mathematical Biology: I. An Introduction</em> (3rd ed., Interdisciplinary Applied Mathematics, Vol. 17). Springer-Verlag, New York. ISBN <code>0-387-95223-3</code>.</li>
+  <li>Schaefer, M. B. (1954; repr. 1991). Some aspects of the dynamics of populations important to the management of the commercial marine fisheries. <em>Bulletin of Mathematical Biology</em>, 53, 253–279. DOI: <code>10.1016/S0092-8240(05)80049-7</code>.</li>
+  <li>Volterra, V. (1926). Fluctuations in the abundance of a species considered mathematically. <em>Nature</em>, 118, 558–560. DOI: <code>10.1038/118558a0</code>.</li>
+</ol>
