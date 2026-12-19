@@ -1,4986 +1,1179 @@
 <h1>Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin</h1>
-
 <h2>Daftar Bab Buku 42</h2>
+<p><strong>Batas Cakupan:</strong> Fenomena kelelahan dan mekanismenya; kurva S-N (Basquin) dan batas daya tahan (endurance limit); faktor Marin: jenis beban (k_c), ukuran (k_b), kondisi permukaan (k_a), temperatur (k_d), keandalan (k_e), dan efek lain-lain (k_f); pemakaian K_f (dari K_t dan q) pada kelelahan; jenis beban siklik (fully reversed, repeated, fluctuating); poros berputar lentur murni; kurva S-N aluminium; korosi-lelah dan batas sambungan las FAT. TIDAK membahas kriteria tegangan rata-rata secara lengkap (milik Buku 43), kegagalan creep (Buku 45), maupun mekanika retakan Paris (Buku 46).</p>
 
-<p><strong>Batas Cakupan:</strong> Fenomena kelelahan dan mekanismenya; kurva S–N dan batas daya tahan (endurance limit); faktor Marin: faktor jenis beban (ka), ukuran (kb), kondisi permukaan (kc), temperatur (kd), dan keandalan; pemakaian Kf (dari Kt dan q) pada kelelahan; jenis beban siklik (fully reversed, repeated, fluctuating). TIDAK membahas kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam.</p>
-
-<details>
-<summary><h2>Bab 1: Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas; Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas; Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas; Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fenomena Kelelahan Logam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk fenomena Kelelahan Logam</li>
-    <li>Pokok mekanisme Awal Retak Lelah Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mengumpulkan dan memeriksa kelengkapan data awal</li>
-    <li>Data kunci: pemeriksaan tegangan yang terjadi, ukuran akhir siap gambar, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (fenomena Kelelahan Logam; mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fenomena Kelelahan Logam dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fenomena Kelelahan Logam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Ke depan, hasilnya diteruskan ke "Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fenomena Kelelahan Logam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk fenomena Kelelahan Logam</li>
-    <li>Pokok mekanisme Awal Retak Lelah Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: interpolasi antarbaris, nomor tabel dan edisi standar, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — fenomena Kelelahan Logam; mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas yang memuat fenomena Kelelahan Logam: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fenomena Kelelahan Logam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fenomena Kelelahan Logam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk fenomena Kelelahan Logam</li>
-    <li>Pokok mekanisme Awal Retak Lelah Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: margin terhadap beban puncak, margin terhadap beban puncak, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — fenomena Kelelahan Logam; mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas yang memuat fenomena Kelelahan Logam: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fenomena Kelelahan Logam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fenomena Kelelahan Logam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk fenomena Kelelahan Logam</li>
-    <li>Pokok mekanisme Awal Retak Lelah Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: keausan berlebih, bunyi tidak normal, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — fenomena Kelelahan Logam; mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fenomena Kelelahan Logam dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fenomena Kelelahan Logam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Pada akhir subbab, pembaca sanggup membedakan fenomena Kelelahan Logam dari mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan dan memilih pendekatan yang tepat untuk masing-masing di dalam fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk fenomena Kelelahan Logam</li>
-    <li>Pokok mekanisme Awal Retak Lelah Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: kapasitas beban dinamis, ukuran pasang dan suaian, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — fenomena Kelelahan Logam; mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas diambil kasus yang memuat fenomena Kelelahan Logam, lalu fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fenomena Kelelahan Logam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas untuk dipakai pada bab berikutnya, "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 1: Fenomena Kelelahan Logam dan Mekanisme Awal Retak Lelah Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka menjelaskan mengapa komponen logam dapat patah di bawah tegangan yang jauh lebih rendah daripada kekuatan luluh maupun kekuatan tarik statiknya.</p>
+<details><summary><h3>A. Mengapa Komponen Patah di Bawah Beban Statik Izin</h3></summary>
+<p><strong>Catatan:</strong> Membedakan kegagalan statik tunggal dari akumulasi kerusakan akibat beban berulang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan ciri utama patah lelah pada komponen mesin berputar.</p>
+<h4>Poin bahasan</h4><ul><li>Kegagalan terjadi setelah ribuan hingga jutaan siklus beban.</li><li>Tegangan kerja berada di dalam batas elastis nominal.</li><li>Tidak ada deformasi plastis global yang memperingatkan sebelum patah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kelelahan (fatigue) = kerusakan progresif lokal akibat tegangan atau regangan siklik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi apakah beban komponen bersifat tetap atau berulang sebelum memilih kriteria statik (Buku 38) vs kelelahan (Buku 42).</p>
+<h4>Contoh &amp; latihan</h4><p>Poros baja karbon dengan Sy = 350 MPa yang hanya memikul tegangan lentur bolak-balik 220 MPa tetap dapat patah setelah 500.000 siklus meskipun tampak aman secara statik. Latihan: sifat beban apa yang memicu patah lelah? (kunci: beban siklik/berulang).</p>
+<h4>Batas Cakupan</h4><p>Mekanika perambatan retak Paris dibahas pada Buku 46.</p>
+<h4>Keterkaitan</h4><p>Menjadi dasar bagi seluruh analisis kurva S-N (Bab 3) dan faktor Marin (Bab 4–7).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's MED, 11th ed., Sec. 6-1; Dowling (2013), 4th ed., Bab 9.</p>
+</details>
+<details><summary><h3>B. Tiga Tahap Kelelahan: Inisiasi, Propagasi, dan Patah Akhir</h3></summary>
+<p><strong>Catatan:</strong> Memetakan tanda fisik khas permukaan patahan lelah (beach marks dan zona kasar).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali permukaan patahan lelah saat inspeksi kegagalan di bengkel.</p>
+<h4>Poin bahasan</h4><ul><li>Tahap 1: inisiasi retak mikro di permukaan/takik (pita slip).</li><li>Tahap 2: perambatan stabil dengan pola beach marks / striations.</li><li>Tahap 3: patah akhir cepat (fast fracture) bertekstur kasar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Beach marks = garis batas perkembangan retak makroskopis; fast fracture zone = sisa penampang yang tak lagi kuat menahan beban.</p>
+<h4>Rumus &amp; prosedur</h4><p>Saat memeriksa poros patah: area halus mengkilap menandakan progres lelah; area kasar menandakan luas sisa saat patah akhir.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika area kasar fast fracture kecil (~20% luas), berarti tegangan nominal kerja relatif rendah tetapi umur lelah habis; bila besar (~60%), beban kerja terlalu tinggi. Latihan: di mana lokasi umum tahap 1 inisiasi retak dimulai? (kunci: di permukaan bebas atau akar takik).</p>
+<h4>Batas Cakupan</h4><p>Analisis fraktografi mikroskopis SEM berada di rumpun Ilmu Material.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan kegagalan permukaan ke faktor k_a (Bab 6).</p>
+<p><strong>Sumber:</strong> ASM Handbook Vol. 11, Failure Analysis and Prevention; Callister & Rethwisch (2020), Sec. 8.8.</p>
+</details>
+<details><summary><h3>C. Kelelahan Siklus Rendah (LCF) vs Siklus Tinggi (HCF)</h3></summary>
+<p><strong>Catatan:</strong> Memisahkan domain regangan plastis (N < 10^3) dari domain tegangan elastis (N >= 10^3).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih pendekatan stress-life (S-N) untuk domain HCF.</p>
+<h4>Poin bahasan</h4><ul><li>LCF (N < 10^3 siklus): deformasi plastis signifikan, pendekatan Coffin-Manson.</li><li>HCF (N >= 10^3 hingga > 10^6 siklus): dominan elastis, pendekatan kurva S-N (Basquin).</li><li>Transisi umum di sekitar 10^3 siklus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>N = jumlah siklus beban hingga patah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buku 42 berfokus pada pendekatan stress-life (S-N) untuk HCF (N >= 10^3 siklus).</p>
+<h4>Contoh &amp; latihan</h4><p>Poros motor listrik berputar 1500 rpm menempuh 10^6 siklus hanya dalam 11,1 jam! Itulah sebabnya poros wajib dirancang pada rezim HCF umur tak terhingga. Latihan: berapa menit waktu yang dibutuhkan poros 3000 rpm untuk mencapai 10^6 siklus? (kunci: 333,3 menit atau 5,56 jam).</p>
+<h4>Batas Cakupan</h4><p>Pendekatan regangan-umur (strain-life) LCF di luar fokus utama buku ini.</p>
+<h4>Keterkaitan</h4><p>Menjadi jembatan menuju Bab 3 (kurva S-N).</p>
+<p><strong>Sumber:</strong> Dowling (2013), Sec. 9.2; Budynas & Nisbett (2020), Sec. 6-2.</p>
+</details>
+<details><summary><h3>D. Mengapa Kekuatan Lelah Bersifat Statistik dan Tersebar Lebar</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan sebaran acak hasil uji kelelahan akibat cacat mikro dan ketidakhomogenan logam.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami perlunya faktor keandalan k_e dalam desain kelelahan.</p>
+<h4>Poin bahasan</h4><ul><li>Dua spesimen identik dapat patah pada jumlah siklus berbeda jauh.</li><li>Standar deviasi batas daya tahan baja umumnya sekitar 8%.</li><li>Kurva S-N laboratorium standar merepresentasikan peluang selamat 50%.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Peluang keandalan R (50%, 90%, 99%, 99,9%).</p>
+<h4>Rumus &amp; prosedur</h4><p>Jangan memakai nilai uji rata-rata (50%) untuk komponen kritis tanpa koreksi keandalan k_e (Bab 7).</p>
+<h4>Contoh &amp; latihan</h4><p>Jika rata-rata S_e' = 300 MPa dengan simpangan baku 8% (24 MPa), perancangan keandalan 99% menuntut pengurangan sebesar 2,326 * 24 = 55,8 MPa -> faktor k_e = 0,814. Latihan: hitung nilai S_e pada 99% bila S_e' = 300 MPa (kunci: 244,2 MPa).</p>
+<h4>Batas Cakupan</h4><p>Analisis distribusi Weibull penuh berada di rumpun Statistika Terapan.</p>
+<h4>Keterkaitan</h4><p>Dasar bagi Bab 7 (faktor keandalan k_e).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-9, Table 6-4.</p>
+</details>
+<details><summary><h3>E. Peta Cakupan Buku 42 terhadap Buku 43 dan 46</h3></summary>
+<p><strong>Catatan:</strong> Menegaskan batasan kerja antara batas daya tahan terkoreksi (Buku 42), diagram tegangan rata-rata (Buku 43), dan mekanika retakan (Buku 46).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menempatkan setiap rumus kelelahan pada buku yang tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Buku 42: siklus tegangan, kurva S-N, S_e', faktor Marin (k_a–k_f), dan K_f.</li><li>Buku 43: kriteria Goodman, Gerber, Soderberg, dan beban multi-sumbu.</li><li>Buku 46: laju tumbuh retak Paris da/dN.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Batas disiplin tiga buku seri kelelahan dan retakan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan Buku 42 untuk mendapatkan S_e terkoreksi dan K_f sebelum masuk diagram Goodman di Buku 43.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk poros berputar dengan lentur murni bolak-balik (sigma_m = 0), analisis dapat selesai di Buku 42 (Bab 11). Jika ada torsi konstan tambahan, teruskan ke Buku 43. Latihan: buku mana yang membahas laju tumbuh retak las? (kunci: Buku 46).</p>
+<h4>Batas Cakupan</h4><p>Mencegah tumpang tindih topik lintas buku.</p>
+<h4>Keterkaitan</h4><p>Menjadi panduan navigasi hingga Bab 18.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Bab 6.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 2: Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi; Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi; Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi; Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil siklus Tegangan Murni Bolak-Balik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk siklus Tegangan Murni Bolak-Balik</li>
-    <li>Pokok berulang pada subbab ini</li>
-    <li>Pokok dan Berfluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: menandai kegagalan berulang sebagai penyebab sistemik</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, perubahan warna permukaan, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — siklus Tegangan Murni Bolak-Balik; berulang; dan Berfluktuasi: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi yang memuat siklus Tegangan Murni Bolak-Balik: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus Tegangan Murni Bolak-Balik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Ke depan, hasilnya diteruskan ke "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus Tegangan Murni Bolak-Balik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk siklus Tegangan Murni Bolak-Balik</li>
-    <li>Pokok berulang pada subbab ini</li>
-    <li>Pokok dan Berfluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: alasan kandidat gugur, ketersediaan suku cadang, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — siklus Tegangan Murni Bolak-Balik; berulang; dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi yang memuat siklus Tegangan Murni Bolak-Balik: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada siklus Tegangan Murni Bolak-Balik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil siklus Tegangan Murni Bolak-Balik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk siklus Tegangan Murni Bolak-Balik</li>
-    <li>Pokok berulang pada subbab ini</li>
-    <li>Pokok dan Berfluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: toleransi selisih persen, rumus perkiraan kasar, kondisi batas idealisasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — siklus Tegangan Murni Bolak-Balik; berulang; dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi diambil kasus yang memuat siklus Tegangan Murni Bolak-Balik, lalu siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus Tegangan Murni Bolak-Balik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara siklus Tegangan Murni Bolak-Balik dan berulang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok siklus Tegangan Murni Bolak-Balik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk siklus Tegangan Murni Bolak-Balik</li>
-    <li>Pokok berulang pada subbab ini</li>
-    <li>Pokok dan Berfluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: arah beban terbalik, tanda tegangan terbalik, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — siklus Tegangan Murni Bolak-Balik; berulang; dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi diambil kasus yang memuat siklus Tegangan Murni Bolak-Balik, lalu siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data siklus Tegangan Murni Bolak-Balik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara siklus Tegangan Murni Bolak-Balik dan berulang, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Pada akhir subbab, pembaca sanggup membedakan siklus Tegangan Murni Bolak-Balik dari berulang dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk siklus Tegangan Murni Bolak-Balik</li>
-    <li>Pokok berulang pada subbab ini</li>
-    <li>Pokok dan Berfluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: perbandingan antar-kandidat, kemudahan pasang dan ganti, rekaman alasan teknis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — siklus Tegangan Murni Bolak-Balik; berulang; dan Berfluktuasi: Keputusan Desain Akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Tegangan Murni Bolak-Balik dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Tegangan Murni Bolak-Balik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi. Pada akhir subbab, pembaca sanggup membedakan siklus Tegangan Murni Bolak-Balik dari berulang dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk siklus Tegangan Murni Bolak-Balik</li>
-    <li>Pokok berulang pada subbab ini</li>
-    <li>Pokok dan Berfluktuasi pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun tabel notasi bab beserta satuannya</li>
-    <li>Data kunci: diameter nominal (mm), lebar muka (mm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — siklus Tegangan Murni Bolak-Balik; berulang; dan Berfluktuasi: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus siklus Tegangan Murni Bolak-Balik dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data siklus Tegangan Murni Bolak-Balik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi untuk dipakai pada bab berikutnya, "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h2>Bab 2: Siklus Tegangan Murni Bolak-Balik, Berulang, dan Berfluktuasi</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan parameter dasar gelombang tegangan terhadap waktu: sigma_max, sigma_min, sigma_a, sigma_m, dan rasio tegangan R.</p>
+<details><summary><h3>A. Definisi Tegangan Maksimum, Minimum, Amplitudo, dan Rata-Rata</h3></summary>
+<p><strong>Catatan:</strong> Mengekstrak empat parameter kunci dari grafik tegangan-waktu siklik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung sigma_m dan sigma_a secara tepat dari sigma_max dan sigma_min.</p>
+<h4>Poin bahasan</h4><ul><li>sigma_m = (sigma_max + sigma_min) / 2.</li><li>sigma_a = |sigma_max - sigma_min| / 2.</li><li>Rentang tegangan Delta_sigma = sigma_max - sigma_min = 2 * sigma_a.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>sigma_m = tegangan rata-rata (mean); sigma_a = amplitudo (alternating).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan sigma_max (terbesar aljabar, tarik positif) dan sigma_min (terkecil aljabar, tekan negatif) terlebih dahulu.</p>
+<h4>Contoh &amp; latihan</h4><p>Siklus antara +140 MPa dan +20 MPa memberi sigma_m = +80 MPa, sigma_a = 60 MPa, dan Delta_sigma = 120 MPa. Latihan: hitung sigma_m dan sigma_a untuk siklus antara +100 MPa dan -60 MPa (kunci: sigma_m = +20 MPa, sigma_a = 80 MPa).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada beban amplitudo konstan (constant amplitude).</p>
+<h4>Keterkaitan</h4><p>Dipakai pada seluruh evaluasi kelelahan Bab 9 dan Buku 43.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-7, Eq. (6-36).</p>
+</details>
+<details><summary><h3>B. Rasio Tegangan R dan Rasio Amplitudo A</h3></summary>
+<p><strong>Catatan:</strong> Mengklasifikasikan jenis siklus menggunakan dua bilangan tak berdimensi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan siklus fully reversed (R = -1) dari repeated (R = 0).</p>
+<h4>Poin bahasan</h4><ul><li>R = sigma_min / sigma_max.</li><li>A = sigma_a / sigma_m.</li><li>Fully reversed: R = -1 (sigma_m = 0); repeated: R = 0 (sigma_min = 0); statik: R = +1.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>R = rasio tegangan; A = rasio amplitudo.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek tanda sigma_min dan sigma_max sebelum membagi.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros berputar dengan lentur murni memiliki siklus +100 MPa ke -100 MPa -> R = -1 (fully reversed). Pegas katup tertekan berulang 0 ke -200 MPa -> R = 0 (repeated). Latihan: hitung R untuk siklus +150 MPa ke +50 MPa (kunci: R = 0,333).</p>
+<h4>Batas Cakupan</h4><p>Bila sigma_max = 0 (misal tekan murni 0 ke -100 MPa), R menuju tak hingga.</p>
+<h4>Keterkaitan</h4><p>Klasifikasi langsung kurva S-N (berbasis R = -1).</p>
+<p><strong>Sumber:</strong> Dowling (2013), Sec. 9.3; Budynas & Nisbett (2020), Sec. 6-7.</p>
+</details>
+<details><summary><h3>C. Siklus Bolak-Balik Murni (Fully Reversed) pada Uji Laboratorium</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan mengapa semua kurva S-N baku dan batas S_e' selalu diukur pada R = -1.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami keterbatasan langsung pemakaian kurva S-N bila sigma_m != 0.</p>
+<h4>Poin bahasan</h4><ul><li>Mesin uji balok putar R.R. Moore menghasilkan sigma_m = 0.</li><li>Nilai S_e' berlaku hanya untuk R = -1.</li><li>Bila sigma_m > 0 (tarik), kapasitas amplitudo turun nyata.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>R = -1 -> sigma_max = +sigma_a, sigma_min = -sigma_a.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversikan kasus sigma_m != 0 menggunakan kriteria Buku 43; gunakan langsung S_e hanya saat sigma_m = 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah poros berputar membawa roda gigi bermomen tetap mengalami tegangan lentur bolak-balik murni R = -1 pada setiap putarannya. Latihan: sebutkan mengapa satu putaran penuh poros menimbulkan satu siklus lentur penuh.</p>
+<h4>Batas Cakupan</h4><p>Efek tegangan rata-rata tekan maupun tarik penuh dibahas di Buku 43.</p>
+<h4>Keterkaitan</h4><p>Jembatan menuju Bab 3 (S-N) dan Bab 11 (poros berputar).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-2.</p>
+</details>
+<details><summary><h3>D. Siklus Berulang (Repeated) dan Berfluktuasi (Fluctuating)</h3></summary>
+<p><strong>Catatan:</strong> Membedakan siklus satu arah dari nol (R = 0) dan siklus dengan prabeban (R > 0).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali jenis beban siklik pada baut, pegas, dan gigi roda gigi.</p>
+<h4>Poin bahasan</h4><ul><li>Gigi roda gigi hanya tertekan di satu sisi -> repeated (R = 0).</li><li>Baut dengan preload mengalami siklus tarik tinggi -> fluctuating (R > 0).</li><li>Kompresor bolak-balik dapat menimbulkan R negatif asimetris.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Repeated: sigma_min = 0 -> sigma_a = sigma_m = sigma_max/2.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung kedua komponen sigma_a dan sigma_m untuk diserahterimakan ke Buku 43.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah gigi roda gigi memikul tegangan akar 0 ke 180 MPa tiap kali bersinggungan -> sigma_m = 90 MPa dan sigma_a = 90 MPa (R = 0). Latihan: hitung sigma_a dan sigma_m untuk baut preload berfluktuasi 300 MPa hingga 380 MPa (kunci: sigma_m = 340 MPa, sigma_a = 40 MPa).</p>
+<h4>Batas Cakupan</h4><p>Belum memasukkan metode pencacahan rainflow untuk beban acak.</p>
+<h4>Keterkaitan</h4><p>Diperdalam pada Bab 9 dan Bab 13.</p>
+<p><strong>Sumber:</strong> Juvinall & Marshek (2020), 7th ed., Bab 8.</p>
+</details>
+<details><summary><h3>E. Frekuensi Siklus dan Estimasi Total Siklus selama Umur Desain</h3></summary>
+<p><strong>Catatan:</strong> Menghitung target N_desain dari kecepatan putar (rpm) dan jam operasi mesin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan apakah komponen berada di umur terbatas atau umur tak terhingga.</p>
+<h4>Poin bahasan</h4><ul><li>N = rpm * 60 * jam_operasi.</li><li>Untuk mesin kontinu (8 jam/hari x 250 hari x 10 tahun = 20.000 jam), putaran 1000 rpm memberi 1,2 x 10^9 siklus!</li><li>Mayoritas poros industri wajib dirancang infinite life.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>N_desain = total siklus selama umur layanan komponen.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung N_desain terlebih dahulu sebelum membuka kurva S-N.</p>
+<h4>Contoh &amp; latihan</h4><p>Kipas angin industri berputar 1450 rpm selama 5 tahun (8760 jam/tahun kontinu) mencapai N = 1450 * 60 * 43.800 = 3,81 x 10^9 siklus. Latihan: hitung N untuk poros yang berputar 600 rpm selama 1000 jam (kunci: 3,6 x 10^7 siklus).</p>
+<h4>Batas Cakupan</h4><p>Tidak membahas korosi-lelah laju rendah.</p>
+<h4>Keterkaitan</h4><p>Penting bagi pemilihan target siklus aluminium Bab 16.</p>
+<p><strong>Sumber:</strong> Norton (2020), Machine Design, 6th ed., Bab 6.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 3: Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja; Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja; Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja; Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Pada akhir subbab, pembaca sanggup membedakan kurva S-N dari batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan memilih pendekatan yang tepat untuk masing-masing di dalam kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kurva S-N</li>
-    <li>Pokok batas Daya Tahan (Endurance Limit) Baja pada subbab ini</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: arah beban terbalik, arah beban terbalik, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (kurva S-N; batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja yang memuat kurva S-N: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kurva S-N diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Ke depan, hasilnya diteruskan ke "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kurva S-N tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kurva S-N</li>
-    <li>Pokok batas Daya Tahan (Endurance Limit) Baja pada subbab ini</li>
-    <li>Kegiatan pokok: membandingkan kandidat pada kekuatan, biaya, dan ketersediaan</li>
-    <li>Data kunci: alasan kandidat gugur, penentu akhir suku cadang, margin keamanan terpilih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — kurva S-N; batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja yang memuat kurva S-N: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kurva S-N diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Pada akhir subbab, pembaca sanggup membedakan kurva S-N dari batas Daya Tahan (Endurance Limit) Baja: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kurva S-N</li>
-    <li>Pokok batas Daya Tahan (Endurance Limit) Baja pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa konsistensi dimensi satuan turunan</li>
-    <li>Data kunci: lebar muka (mm), tegangan izin (MPa), jari-jari fillet (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (kurva S-N; batas Daya Tahan (Endurance Limit) Baja: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kurva S-N dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kurva S-N yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Pada akhir subbab, pembaca sanggup membedakan kurva S-N dari batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kurva S-N</li>
-    <li>Pokok batas Daya Tahan (Endurance Limit) Baja pada subbab ini</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: batas tegangan izin, beban kerja terukur, kondisi tumpuan ujung</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (kurva S-N; batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja diambil kasus yang memuat kurva S-N, lalu kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kurva S-N dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Pada akhir subbab, pembaca sanggup membedakan kurva S-N dari batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kurva S-N</li>
-    <li>Pokok batas Daya Tahan (Endurance Limit) Baja pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa hasil antara pada tiap pemberhentian langkah</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pemilihan ukuran awal dari tabel, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — kurva S-N; batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja diambil kasus yang memuat kurva S-N, lalu kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kurva S-N dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara kurva S-N dan batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kurva S-N dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kurva S-N</li>
-    <li>Pokok batas Daya Tahan (Endurance Limit) Baja pada subbab ini</li>
-    <li>Kegiatan pokok: membulatkan hasil bacaan ke arah yang aman</li>
-    <li>Data kunci: nomor tabel dan edisi standar, baris beban terdekat, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (kurva S-N; batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kurva S-N dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kurva S-N yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kurva S-N dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kurva S-N</li>
-    <li>Pokok batas Daya Tahan (Endurance Limit) Baja pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: margin terhadap beban puncak, tegangan luluh material, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — kurva S-N; batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kurva S-N dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kurva S-N yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja untuk dipakai pada bab berikutnya, "Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h2>Bab 3: Kurva S-N dan Batas Daya Tahan (Endurance Limit) Baja</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan kurva Wöhler (S-N), estimasi batas daya tahan laboratorium S_e' baja, dan persamaan Basquin untuk umur terbatas.</p>
+<details><summary><h3>A. Anatomi Kurva S-N Baja (Skala Log-Log)</h3></summary>
+<p><strong>Catatan:</strong> Membaca tiga zona kurva S-N: LCF (< 10^3), HCF umur terbatas (10^3–10^6), dan dataran tak terhingga (>= 10^6).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kekuatan lelah S_f pada jumlah siklus target N.</p>
+<h4>Poin bahasan</h4><ul><li>Sumbu horizontal: log(N); sumbu vertikal: log(S_f).</li><li>Lutut kurva (knee) baja karbon berada di sekitar 10^6 siklus.</li><li>Di bawah S_e, baja secara teoretis mampu bertahan tak terhingga.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>S_e' = batas daya tahan spesimen uji poles halus R.R. Moore (MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tarik garis vertikal dari N target ke kurva S-N untuk membaca S_f.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada kurva S-N baja, tegangan sedikit di atas S_e (misal +15%) bisa memangkas umur dari tak terhingga menjadi hanya ratusan ribu siklus. Latihan: di jumlah siklus berapa garis mendatar batas daya tahan baja umumnya dimulai? (kunci: sekitar 10^6 siklus).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada suhu ruang tanpa lingkungan korosif.</p>
+<h4>Keterkaitan</h4><p>Memisahkan baja (punya S_e) dari aluminium (Bab 16).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-2 & 6-3; CAEFlo (2025).</p>
+</details>
+<details><summary><h3>B. Estimasi Awal Batas Daya Tahan S_e&#x27; dari Kekuatan Tarik S_ut</h3></summary>
+<p><strong>Catatan:</strong> Rumus empiris klasik Shigley saat data uji S-N baja belum tersedia.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung S_e' secara cepat dengan batas atas 700 MPa (100 ksi).</p>
+<h4>Poin bahasan</h4><ul><li>S_ut <= 1400 MPa: S_e' = 0,5 * S_ut.</li><li>S_ut > 1400 MPa: S_e' = 700 MPa.</li><li>Batas atas mencegah over-prediction pada baja ultra-kuat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>S_ut = kekuatan tarik ultimit (MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek apakah S_ut <= 1400 MPa sebelum mengalikan 0,5.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja AISI 1045 (S_ut = 625 MPa) memiliki estimasi S_e' = 312,5 MPa. Baja perkakas S_ut = 1600 MPa (> 1400 MPa) dibatasi pada S_e' = 700 MPa. Latihan: hitung S_e' untuk baja S_ut = 1020 MPa (kunci: 510,0 MPa).</p>
+<h4>Batas Cakupan</h4><p>Hanya estimasi awal untuk spesimen poles halus diameter ~7,6 mm.</p>
+<h4>Keterkaitan</h4><p>Wajib dikoreksi faktor Marin (Bab 4–7) sebelum dipakai pada komponen nyata.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (6-10); MSTECH (2026).</p>
+</details>
+<details><summary><h3>C. Persamaan Basquin untuk Umur Terbatas (10^3 &lt;= N &lt;= 10^6)</h3></summary>
+<p><strong>Catatan:</strong> Menghubungkan dua titik (10^3, f*S_ut) dan (10^6, S_e) menjadi persamaan pangkat S_f = a * N^b.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kekuatan lelah S_f maupun perkiraan umur N dari amplitudo tegangan sigma_a.</p>
+<h4>Poin bahasan</h4><ul><li>a = (f * S_ut)^2 / S_e.</li><li>b = -(1/3) * log10(f * S_ut / S_e).</li><li>N = (sigma_a / a)^(1/b).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>f = fraksi kekuatan lelah pada 10^3 siklus (sering didekati 0,9 untuk baja sedang, atau Fig. 6-18 Shigley).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung a dan b memakai S_e terkoreksi (bukan S_e'!), lalu evaluasi N = (sigma_a/a)^(1/b).</p>
+<h4>Contoh &amp; latihan</h4><p>Baja S_ut = 600 MPa, f = 0,9 (f*S_ut = 540 MPa), S_e = 174 MPa memberi a = 1676 MPa dan b = -0,164. Pada sigma_a = 250 MPa, perkiraan umur N = 109,6x10^3 siklus. Latihan: hitung S_f pada N = 10^5 siklus memakai a dan b yang sama (kunci: 253,8 MPa).</p>
+<h4>Batas Cakupan</h4><p>Tidak valid di bawah 10^3 siklus atau jika sigma_a <= S_e.</p>
+<h4>Keterkaitan</h4><p>Dipakai pada studi kasus Bab 14 dan latihan Bab 15.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (6-13) to (6-16); MSTECH (2026).</p>
+</details>
+<details><summary><h3>D. Hubungan Kekerasan Brinell (HB) dengan S_ut dan S_e&#x27;</h3></summary>
+<p><strong>Catatan:</strong> Estimasi cepat S_ut = 3,4 * HB (MPa) untuk baja karbon saat uji tarik belum dilakukan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menaksir S_e' dari hasil uji kekerasan portabel di bengkel.</p>
+<h4>Poin bahasan</h4><ul><li>S_ut ~ 3,4 * HB (MPa) (valid untuk HB <= 400).</li><li>S_e' ~ 1,7 * HB (MPa) selama HB <= 400.</li><li>Sangat berguna untuk audit poros lama tanpa sertifikat material.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>HB = kekerasan Brinell.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ukur HB di zona tak berbeban, konversi ke S_ut, lalu hitung S_e'.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros tua dengan hasil uji kekerasan 300 HB diperkirakan memiliki S_ut = 1020 MPa dan S_e' = 510 MPa. Latihan: taksir S_ut dan S_e' untuk baja 200 HB (kunci: S_ut = 680 MPa, S_e' = 340 MPa).</p>
+<h4>Batas Cakupan</h4><p>Hanya berlaku untuk baja karbon dan baja paduan rendah.</p>
+<h4>Keterkaitan</h4><p>Membantu pemeriksaan silang data material.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (2-21).</p>
+</details>
+<details><summary><h3>E. Mengapa Kekuatan Lelah Baja Ultra-Kuat Tidak Naik Linear</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan efek inklusi non-logam dan sensitivitas cacat mikro pada baja di atas 1400 MPa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari harapan palsu dari pemakaian baja sangat keras pada komponen permukaan kasar.</p>
+<h4>Poin bahasan</h4><ul><li>Inklusi mikro berperilaku seperti retak internal.</li><li>Faktor permukaan k_a juga turun tajam saat S_ut naik.</li><li>Batas 700 MPa mencerminkan plateau empiris.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Plateau endurance limit pada S_ut > 1400 MPa.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa produk k_a * S_e' saat membandingkan baja 1000 MPa vs 1600 MPa.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk permukaan hot-rolled atau bubut kasar, menaikkan S_ut di atas 1200 MPa sering kali hampir tidak menambah batas daya tahan aktual! Latihan: mengapa grinding/polishing wajib bila memakai baja ultra-kuat?</p>
+<h4>Batas Cakupan</h4><p>Khusus baja struktural/permesinan standar.</p>
+<h4>Keterkaitan</h4><p>Terhubung dengan Bab 6 (k_a) dan Bab 10 (tegangan sisa).</p>
+<p><strong>Sumber:</strong> Dowling (2013), Sec. 9.6; MSTECH (2026).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 4: Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi; Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi; Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi; Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor Marin Jenis Beban dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk faktor Marin Jenis Beban</li>
-    <li>Pokok perbedaan Lentur pada subbab ini</li>
-    <li>Pokok aksial pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: sifat material pada suhu kerja, rentang putaran operasi, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (faktor Marin Jenis Beban; perbedaan Lentur; aksial) diurai lebih dulu, sebab kekeliruan pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi yang memuat faktor Marin Jenis Beban: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Marin Jenis Beban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Ke depan, hasilnya diteruskan ke "Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Pada akhir subbab, pembaca sanggup membedakan faktor Marin Jenis Beban dari perbedaan Lentur dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk faktor Marin Jenis Beban</li>
-    <li>Pokok perbedaan Lentur pada subbab ini</li>
-    <li>Pokok aksial pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pengulangan hitung bila margin tipis, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (faktor Marin Jenis Beban; perbedaan Lentur; aksial) diurai lebih dulu, sebab kekeliruan pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi diambil kasus yang memuat faktor Marin Jenis Beban, lalu faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Jenis Beban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara faktor Marin Jenis Beban dan perbedaan Lentur, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Pada akhir subbab, pembaca sanggup membedakan faktor Marin Jenis Beban dari perbedaan Lentur dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk faktor Marin Jenis Beban</li>
-    <li>Pokok perbedaan Lentur pada subbab ini</li>
-    <li>Pokok aksial pada subbab ini</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: baris beban terdekat, satuan kepala kolom, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — faktor Marin Jenis Beban; perbedaan Lentur; aksial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi diambil kasus yang memuat faktor Marin Jenis Beban, lalu faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Jenis Beban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor Marin Jenis Beban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk faktor Marin Jenis Beban</li>
-    <li>Pokok perbedaan Lentur pada subbab ini</li>
-    <li>Pokok aksial pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: kriteria kekakuan, faktor keamanan beban tak pasti, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (faktor Marin Jenis Beban; perbedaan Lentur; aksial) diurai lebih dulu, sebab kekeliruan pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi diambil kasus yang memuat faktor Marin Jenis Beban, lalu faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Jenis Beban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor Marin Jenis Beban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk faktor Marin Jenis Beban</li>
-    <li>Pokok perbedaan Lentur pada subbab ini</li>
-    <li>Pokok aksial pada subbab ini</li>
-    <li>Kegiatan pokok: menangani mode tak teramati dengan perhitungan umur</li>
-    <li>Data kunci: panas berlebih, panas berlebih, pitting atau skor</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — faktor Marin Jenis Beban; perbedaan Lentur; aksial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi yang memuat faktor Marin Jenis Beban: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Marin Jenis Beban diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah mode gagal yang dicegah pada faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi untuk dipakai pada bab berikutnya, "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h2>Bab 4: Faktor Marin Jenis Beban dan Perbedaan Lentur, Aksial, serta Torsi</h2></summary>
+<p><strong>Catatan:</strong> Memulai rangkaian faktor koreksi Marin (S_e = k_a*k_b*k_c*k_d*k_e*k_f*S_e') dengan faktor jenis beban k_c.</p>
+<details><summary><h3>A. Persamaan Induk Marin (S_e = k_a*k_b*k_c*k_d*k_e*k_f*S_e&#x27;)</h3></summary>
+<p><strong>Catatan:</strong> Memetakan keenam faktor pengurang dari spesimen ideal menuju komponen mesin aktual.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung S_e komponen dengan seluruh faktor terpasang secara sistematis.</p>
+<h4>Poin bahasan</h4><ul><li>k_a: permukaan; k_b: ukuran; k_c: jenis beban.</li><li>k_d: temperatur; k_e: keandalan; k_f: efek lain-lain.</li><li>Semua faktor bernilai <= 1 (kecuali k_d tertentu atau perlakuan khusus).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>S_e = batas daya tahan terkoreksi komponen nyata (MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>Kalikan keenam faktor terhadap S_e' secara berurutan dan laporkan setiap nilai faktornya.</p>
+<h4>Contoh &amp; latihan</h4><p>Gabungan faktor Marin sering memangkas S_e hingga hanya 40–60% dari S_e' laboratorium! Latihan: jika S_e' = 300 MPa dan hasil kali seluruh faktor k adalah 0,55, hitung S_e (kunci: 165,0 MPa).</p>
+<h4>Batas Cakupan</h4><p>Seluruh nilai faktor k mengikuti Shigley 11th ed. Bab 6.</p>
+<h4>Keterkaitan</h4><p>Kerangka kerja utama untuk Bab 4, 5, 6, 7, dan latihan Bab 15.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (6-17); CAEFlo (2025).</p>
+</details>
+<details><summary><h3>B. Nilai Faktor Jenis Beban k_c untuk Lentur, Aksial, dan Torsi</h3></summary>
+<p><strong>Catatan:</strong> Menyajikan angka baku Shigley Eq. (6-25) untuk tiga mode pembebanan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih k_c tepat sesuai tegangan dominan komponen.</p>
+<h4>Poin bahasan</h4><ul><li>Lentur (bending): k_c = 1,0.</li><li>Aksial (axial): k_c = 0,85.</li><li>Torsi (torsion): k_c = 0,59 (berasal dari 1/sqrt(3) ~ 0,577 kriteria von Mises).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>k_c = faktor modifikasi jenis beban (tak berdimensi).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bila torsi murni, kalikan k_c = 0,59 untuk memperoleh batas lelah geser S_se.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja dengan S_e' = 300 MPa memiliki batas lelah aksial sekitar 255 MPa (sebelum k lain) dan torsi murni sekitar 177 MPa. Latihan: hitung k_c*S_e' untuk beban torsi murni bila S_e' = 400 MPa (kunci: 236,0 MPa).</p>
+<h4>Batas Cakupan</h4><p>Untuk beban kombinasi lentur + torsi, pakai k_c = 1,0 lalu gabungkan tegangan secara von Mises (Buku 43).</p>
+<h4>Keterkaitan</h4><p>Menghindarkan kesalahan memasukkan k_c = 0,59 ke lentur.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (6-25); MSTECH (2026).</p>
+</details>
+<details><summary><h3>C. Mengapa Beban Aksial Lebih Lemah dari Lentur (k_c = 0,85)</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan volume material bertegangan puncak pada tarik aksial dibanding lentur.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami alasan fisis mengapa seluruh penampang aksial teruji cacat secara bersamaan.</p>
+<h4>Poin bahasan</h4><ul><li>Pada lentur, tegangan maksimum hanya di serat kulit terluar.</li><li>Pada aksial, 100% luas penampang memikul tegangan maksimum seragam.</li><li>Peluang menemukan cacat mikro kritis lebih besar + risiko eksentrisitas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Efek volume terbebani (statistical size effect).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan k_c = 0,85 dipasang sekaligus k_b = 1,0 untuk beban aksial murni.</p>
+<h4>Contoh &amp; latihan</h4><p>Batang tarik berulir mengalami tegangan tinggi di seluruh inti penampang sehingga lebih sensitif terhadap inklusi internal dibanding balok lentur. Latihan: sebutkan nilai k_b khusus beban aksial (kunci: k_b = 1,0).</p>
+<h4>Batas Cakupan</h4><p>Diperjelas bersama Bab 5 (k_b).</p>
+<h4>Keterkaitan</h4><p>Mencegah salah pasang k_b pada batang aksial.</p>
+<p><strong>Sumber:</strong> Juvinall & Marshek (2020), Sec. 8.3.</p>
+</details>
+<details><summary><h3>D. Hubungan k_c Torsi (0,59) dengan Kriteria Energi Distorsi von Mises</h3></summary>
+<p><strong>Catatan:</strong> Menurunkan asal angka 0,59 dari rasio geser-normal 1/sqrt(3) = 0,577.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami mengapa tidak boleh membagi lagi dengan sqrt(3) saat memakai S_se.</p>
+<h4>Poin bahasan</h4><ul><li>Di bawah von Mises, luluh geser = 0,577 * luluh tarik.</li><li>Secara eksperimental untuk baja, rasionya ~0,59.</li><li>Maka tau_a langsung dibandingkan dengan S_se (tanpa faktor sqrt(3) ganda).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>S_se = batas daya tahan geser torsi (MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika memakai tegangan von Mises ekivalen, gunakan k_c = 1,0 dan S_e lentur.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros torsi murni dengan S_se = 150 MPa dibandingkan langsung terhadap K_fs * tau_a. Latihan: mengapa mengalikan k_c = 0,59 lalu membandingkannya dengan tau_vm = sqrt(3)*tau adalah kesalahan? (kunci: menghitung penalti sqrt(3) dua kali!).</p>
+<h4>Batas Cakupan</h4><p>Kesalahan paling sering pada analisis poros torsi.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan transisi bersih menuju Buku 43.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-14.</p>
+</details>
+<details><summary><h3>E. Ringkasan Pemilihan k_c untuk Kasus Kombinasi</h3></summary>
+<p><strong>Catatan:</strong> Aturan praktis menentukan k_c bila lentur, aksial, dan torsi hadir bersamaan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih jalur von Mises ekivalen yang paling bersih.</p>
+<h4>Poin bahasan</h4><ul><li>Kombinasi lentur + torsi: pakai k_c = 1,0 dan hitung sigma_a' (von Mises).</li><li>Lentur + aksial: pakai k_c = 1,0 atau bagi beban aksial dengan 0,85 sebelum dijumlah.</li><li>Torsi murni: pakai k_c = 0,59.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jalur tegangan ekivalen von Mises.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu catat basis (normal atau geser) tepat di samping nilai k_c.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada poros gearbox yang menahan momen lentur dan torsi bersamaan, pakai k_c = 1,0 pada perhitungan S_e, lalu terapkan kriteria Buku 43. Latihan: sebutkan nilai k_c untuk batang piston aksial murni (kunci: 0,85).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada beban sefase (in-phase).</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 4 menuju faktor ukuran k_b (Bab 5).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-9 & 6-14.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 5: Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan; Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan; Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan; Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai faktor Marin Ukuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk faktor Marin Ukuran</li>
-    <li>Pokok pengaruh Diameter Poros terhadap Batas Daya Tahan pada subbab ini</li>
-    <li>Kegiatan pokok: menerima hasil dari kriteria yang paling mengendalikan</li>
-    <li>Data kunci: tegangan luluh material, tegangan luluh material, tegangan kerja terbesar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — faktor Marin Ukuran; pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor Marin Ukuran dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor Marin Ukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Ke depan, hasilnya diteruskan ke "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor Marin Ukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk faktor Marin Ukuran</li>
-    <li>Pokok pengaruh Diameter Poros terhadap Batas Daya Tahan pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan kejadian menuju kerusakan total</li>
-    <li>Data kunci: perubahan warna permukaan, retak permukaan, perubahan warna permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — faktor Marin Ukuran; pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan diambil kasus yang memuat faktor Marin Ukuran, lalu faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Ukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor Marin Ukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk faktor Marin Ukuran</li>
-    <li>Pokok pengaruh Diameter Poros terhadap Batas Daya Tahan pada subbab ini</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: alasan kandidat gugur, alasan kandidat gugur, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — faktor Marin Ukuran; pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan yang memuat faktor Marin Ukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Marin Ukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor Marin Ukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk faktor Marin Ukuran</li>
-    <li>Pokok pengaruh Diameter Poros terhadap Batas Daya Tahan pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, toleransi selisih persen, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (faktor Marin Ukuran; pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan diambil kasus yang memuat faktor Marin Ukuran, lalu faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Ukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara faktor Marin Ukuran dan pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor Marin Ukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk faktor Marin Ukuran</li>
-    <li>Pokok pengaruh Diameter Poros terhadap Batas Daya Tahan pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: baris tabel bergeser, satuan tertukar, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (faktor Marin Ukuran; pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor Marin Ukuran dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor Marin Ukuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor Marin Ukuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk faktor Marin Ukuran</li>
-    <li>Pokok pengaruh Diameter Poros terhadap Batas Daya Tahan pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: syarat pembatal keputusan, perbandingan antar-kandidat, penentu akhir suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Unsur istilah yang menyusunnya (faktor Marin Ukuran; pengaruh Diameter Poros terhadap Batas Daya Tahan: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan yang memuat faktor Marin Ukuran: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Marin Ukuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan untuk dipakai pada bab berikutnya, "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h2>Bab 5: Faktor Marin Ukuran dan Pengaruh Diameter Poros terhadap Batas Daya Tahan</h2></summary>
+<p><strong>Catatan:</strong> Mengapa poros berdiameter besar selalu memiliki batas daya tahan lebih rendah dibanding spesimen uji kecil 7,6 mm.</p>
+<details><summary><h3>A. Rumus Faktor Ukuran k_b untuk Poros Berputar Bulat</h3></summary>
+<p><strong>Catatan:</strong> Persamaan pangkat Shigley Eq. (6-19) dalam satuan milimeter.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung k_b secara akurat pada rentang 2,79 mm hingga 254 mm.</p>
+<h4>Poin bahasan</h4><ul><li>2,79 <= d <= 51 mm: k_b = 1,24 * d^(-0,107).</li><li>51 < d <= 254 mm: k_b = 1,51 * d^(-0,157).</li><li>Untuk d > 254 mm gunakan estimasi konservatif atau data uji.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>d = diameter poros bulat berputar (mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek batas d = 51 mm terlebih dahulu untuk memilih pasangan koefisien yang tepat.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros d = 30 mm memberi k_b = 1,24*(30)^(-0,107) = 0,862. Poros d = 80 mm memberi k_b = 1,51*(80)^(-0,157) = 0,759. Latihan: hitung k_b untuk d = 50 mm (kunci: 0,816).</p>
+<h4>Batas Cakupan</h4><p>Hanya untuk beban lentur dan torsi; aksial selalu k_b = 1,0.</p>
+<h4>Keterkaitan</h4><p>Dipakai pada studi kasus Bab 11 dan 14.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (6-19); MSTECH (2026).</p>
+</details>
+<details><summary><h3>B. Diameter Ekivalen d_e untuk Poros Tidak Berputar</h3></summary>
+<p><strong>Catatan:</strong> Menghitung d_e berdasarkan kriteria luas 95% tegangan puncak (A_0,95).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan k_b untuk balok persegi atau poros bulat diam berbeban lentur.</p>
+<h4>Poin bahasan</h4><ul><li>Bulat solid tidak berputar: d_e = 0,370 * d.</li><li>Persegi (h x b): d_e = 0,808 * sqrt(h * b).</li><li>Substitusikan d_e ke rumus k_b bulat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>d_e = diameter ekivalen (mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>Setelah memperoleh d_e, cek rentang 2,79–51 mm vs 51–254 mm lalu hitung k_b.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros diam d = 30 mm memberi d_e = 11,1 mm sehingga k_b = 0,958 (lebih tinggi dari poros berputar 0,862!). Latihan: hitung d_e untuk balok persegi 20 mm x 40 mm (kunci: 22,9 mm).</p>
+<h4>Batas Cakupan</h4><p>Khusus lentur; untuk torsi batang bulat diam tetap pakai d aktual.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan perbedaan berputar vs diam.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (6-23) & (6-24).</p>
+</details>
+<details><summary><h3>C. Alasan Fisik Efek Ukuran (Volume Tegangan Tinggi)</h3></summary>
+<p><strong>Catatan:</strong> Mengapa komponen besar lebih berpeluang memuat cacat mikro kritis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami mengapa k_b terus menurun saat diameter membesar.</p>
+<h4>Poin bahasan</h4><ul><li>Gradien tegangan lebih landai pada poros besar.</li><li>Volume material dekat puncak tegangan tumbuh cepat.</li><li>Probabilitas adanya inklusi tajam di kulit luar meningkat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Statistical volume effect.</p>
+<h4>Rumus &amp; prosedur</h4><p>Waspadai penurunan tajam k_b pada poros turbin atau propeller kapal berdiameter besar.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros berputar d = 200 mm hanya memiliki k_b = 1,51*(200)^(-0,157) = 0,657 (kehilangan 34% batas daya tahan hanya dari ukuran!). Latihan: mengapa aksial murni memakai k_b = 1,0? (kunci: efek gradien/volume sudah diwakili oleh k_c = 0,85).</p>
+<h4>Batas Cakupan</h4><p>Konsep statistik dasar.</p>
+<h4>Keterkaitan</h4><p>Terhubung dengan Bab 1D dan 4C.</p>
+<p><strong>Sumber:</strong> Dowling (2013), Sec. 9.6.</p>
+</details>
+<details><summary><h3>D. Kesalahan Memakai k_b &lt; 1 pada Beban Aksial Murni</h3></summary>
+<p><strong>Catatan:</strong> Mencegah penalti ukuran ganda pada batang tarik/tekan siklik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan k_b = 1,0 selalu dipakai pada batang aksial.</p>
+<h4>Poin bahasan</h4><ul><li>Shigley secara eksplisit menetapkan k_b = 1,0 untuk beban aksial.</li><li>Penurunan akibat keseragaman tegangan ditangani k_c = 0,85.</li><li>Memakai k_b < 1 terlalu konservatif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Aksial: k_b = 1,0; k_c = 0,85.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek mode beban sebelum mengaktifkan rumus pangkat k_b.</p>
+<h4>Contoh &amp; latihan</h4><p>Batang tarik berdiameter 50 mm memakai k_b = 1,0 dan k_c = 0,85 (produk 0,85), bukan 0,816*0,85 = 0,694. Latihan: sebutkan dua parameter Marin untuk poros lentur d = 50 mm berputar (kunci: k_c = 1,0 dan k_b = 0,816).</p>
+<h4>Batas Cakupan</h4><p>Berlaku untuk seluruh batang aksial homogen.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Subbab 4C.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-9.</p>
+</details>
+<details><summary><h3>E. Titik Acuan d = 7,62 mm (0,30 in) Spesimen R.R. Moore</h3></summary>
+<p><strong>Catatan:</strong> Menunjukkan mengapa rumus memberi k_b ~ 1,0 tepat di ukuran spesimen laboratorium.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melakukan cek kewajaran rumus pangkat dengan titik referensi.</p>
+<h4>Poin bahasan</h4><ul><li>1,24 * (7,62)^(-0,107) = 0,998 ~ 1,00.</li><li>Untuk d < 2,79 mm, batasi k_b <= 1,0.</li><li>Bukti konsistensi rumus terhadap data lab.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>d_ref = 7,62 mm.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan d = 7,62 mm sebagai sanity check cepat bahwa Anda tidak salah menyalin eksponen negatif.</p>
+<h4>Contoh &amp; latihan</h4><p>Evaluasi pada d = 7,62 mm memberi 0,998. Bila rumus Anda memberi 1,50 atau 0,50 di d = 7,62 mm, pasti ada salah ketik! Latihan: hitung k_b di batas transisi d = 51 mm dari kedua rumus (kunci: 0,814 dan 0,814).</p>
+<h4>Batas Cakupan</h4><p>Menutup verifikasi rumus ukuran.</p>
+<h4>Keterkaitan</h4><p>Menuju faktor permukaan k_a (Bab 6).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (6-19).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 6: Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi; Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi; Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi; Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Pada akhir subbab, pembaca sanggup membedakan faktor Marin Kondisi Permukaan: Gerinda dari bubut dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk faktor Marin Kondisi Permukaan: Gerinda</li>
-    <li>Pokok bubut pada subbab ini</li>
-    <li>Pokok dan Korosi pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: nama pemeriksa dan tanggal, kondisi batas idealisasi, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (faktor Marin Kondisi Permukaan: Gerinda; bubut; dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi diambil kasus yang memuat faktor Marin Kondisi Permukaan: Gerinda, lalu faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Kondisi Permukaan: Gerinda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Ke depan, hasilnya diteruskan ke "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan, kekeliruan khas pembaca adalah tertukar antara faktor Marin Kondisi Permukaan: Gerinda dan bubut, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor Marin Kondisi Permukaan: Gerinda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk faktor Marin Kondisi Permukaan: Gerinda</li>
-    <li>Pokok bubut pada subbab ini</li>
-    <li>Pokok dan Korosi pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan kesalahan baca alat ukur dari kesalahan baca tabel</li>
-    <li>Data kunci: koreksi setempat yang sah, baris tabel bergeser, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (faktor Marin Kondisi Permukaan: Gerinda; bubut; dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi yang memuat faktor Marin Kondisi Permukaan: Gerinda: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Marin Kondisi Permukaan: Gerinda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor Marin Kondisi Permukaan: Gerinda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk faktor Marin Kondisi Permukaan: Gerinda</li>
-    <li>Pokok bubut pada subbab ini</li>
-    <li>Pokok dan Korosi pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, angka terpilih untuk gambar kerja, angka terpilih untuk gambar kerja</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Unsur istilah yang menyusunnya (faktor Marin Kondisi Permukaan: Gerinda; bubut; dan Korosi: Keputusan Desain Akhir) diurai lebih dulu, sebab kekeliruan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi yang memuat faktor Marin Kondisi Permukaan: Gerinda: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Marin Kondisi Permukaan: Gerinda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai faktor Marin Kondisi Permukaan: Gerinda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk faktor Marin Kondisi Permukaan: Gerinda</li>
-    <li>Pokok bubut pada subbab ini</li>
-    <li>Pokok dan Korosi pada subbab ini</li>
-    <li>Kegiatan pokok: menyelaraskan lambang pada gambar dan lembar hitung</li>
-    <li>Data kunci: torsi terpasang (N·m), diameter nominal (mm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — faktor Marin Kondisi Permukaan: Gerinda; bubut; dan Korosi: Notasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi yang memuat faktor Marin Kondisi Permukaan: Gerinda: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Marin Kondisi Permukaan: Gerinda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Pada akhir subbab, pembaca sanggup membedakan faktor Marin Kondisi Permukaan: Gerinda dari bubut dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk faktor Marin Kondisi Permukaan: Gerinda</li>
-    <li>Pokok bubut pada subbab ini</li>
-    <li>Pokok dan Korosi pada subbab ini</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: kondisi tumpuan ujung, asumsi beban statis ekivalen, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Pembaca dikenalkan pada kosakata pokoknya — faktor Marin Kondisi Permukaan: Gerinda; bubut; dan Korosi: Persamaan Kerja — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi diambil kasus yang memuat faktor Marin Kondisi Permukaan: Gerinda, lalu faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Kondisi Permukaan: Gerinda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor Marin Kondisi Permukaan: Gerinda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk faktor Marin Kondisi Permukaan: Gerinda</li>
-    <li>Pokok bubut pada subbab ini</li>
-    <li>Pokok dan Korosi pada subbab ini</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: margin terhadap batas izin, margin terhadap batas izin, data beban dan putaran</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — faktor Marin Kondisi Permukaan: Gerinda; bubut; dan Korosi: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi yang memuat faktor Marin Kondisi Permukaan: Gerinda: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Marin Kondisi Permukaan: Gerinda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises 15 persen lebih akurat pada geser murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai faktor Marin Kondisi Permukaan: Gerinda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk faktor Marin Kondisi Permukaan: Gerinda</li>
-    <li>Pokok bubut pada subbab ini</li>
-    <li>Pokok dan Korosi pada subbab ini</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: baris beban terdekat, catatan kaki tabel, pembulatan ke arah aman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — faktor Marin Kondisi Permukaan: Gerinda; bubut; dan Korosi: Pembacaan Tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi diambil kasus yang memuat faktor Marin Kondisi Permukaan: Gerinda, lalu faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Kondisi Permukaan: Gerinda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi untuk dipakai pada bab berikutnya, "Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 6: Faktor Marin Kondisi Permukaan: Gerinda, Bubut, dan Korosi</h2></summary>
+<p><strong>Catatan:</strong> Mengapa permukaan kasar adalah faktor Marin paling merusak pada baja berkekuatan tinggi.</p>
+<details><summary><h3>A. Persamaan Pangkat Faktor Permukaan k_a = a * S_ut^b</h3></summary>
+<p><strong>Catatan:</strong> Tabel koefisien Shigley Table 6-2 dalam satuan MPa untuk empat kelas permukaan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung k_a secara akurat dari proses manufaktur komponen.</p>
+<h4>Poin bahasan</h4><ul><li>Ground (gerinda): a = 1,58; b = -0,085.</li><li>Machined / cold-drawn: a = 4,51; b = -0,265.</li><li>Hot-rolled: a = 57,7; b = -0,718.</li><li>As-forged: a = 272; b = -0,995.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>S_ut dalam MPa; hasil k_a dibatasi <= 1,0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih baris proses akhir terkasar pada zona bertegangan maksimum komponen.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja S_ut = 600 MPa: ground memberi k_a = 0,917; machined memberi 0,828; hot-rolled memberi 0,584. Latihan: hitung k_a machined untuk S_ut = 1000 MPa (kunci: 0,723).</p>
+<h4>Batas Cakupan</h4><p>Koefisien khusus untuk baja (MSTECH/Shigley Table 6-2).</p>
+<h4>Keterkaitan</h4><p>Dipakai pada seluruh contoh Bab 11, 14, dan 15.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table 6-2; MSTECH (2026).</p>
+</details>
+<details><summary><h3>B. Sensitivitas Baja Kuat terhadap Kekasaran Permukaan</h3></summary>
+<p><strong>Catatan:</strong> Menunjukkan kurva k_a menurun makin curam seiring naiknya S_ut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami alasan praktis memoles area kritis baja paduan tinggi.</p>
+<h4>Poin bahasan</h4><ul><li>Pada S_ut = 1200 MPa, permukaan as-forged menyisakan k_a hanya 0,235!</li><li>Gerinda halus mempertahankan k_a di atas 0,86.</li><li>Investasi pemolesan jauh lebih murah dari mengganti baja.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penalti kekasaran tinggi pada S_ut tinggi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi k_a untuk dua pilihan finishing sebelum menaikkan grade baja.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja S_ut = 1200 MPa berpermukaan hot-rolled memiliki k_a = 0,355 sehingga S_e' = 600 MPa langsung tergerus menjadi 213 MPa! Latihan: berapa k_a jika digerinda halus (kunci: 0,865 -> S_e naik ke 519 MPa).</p>
+<h4>Batas Cakupan</h4><p>Cukup gerinda/poles zona akar fillet atau bentang bermomen tinggi.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan ke Bab 17 Buku 39.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Fig. 6-19.</p>
+</details>
+<details><summary><h3>C. Dampak Arah Goresan Pemesinan terhadap Inisiasi Retak</h3></summary>
+<p><strong>Catatan:</strong> Membedakan goresan melingkar hasil bubut dari pemolesan aksial sejajar tegangan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan instruksi pemolesan yang tepat di gambar kerja.</p>
+<h4>Poin bahasan</h4><ul><li>Goresan melintang sumbu beban bertindak seperti takik mikro.</li><li>Poles searah sumbu beban menekan pembentukan retak lelah.</li><li>Pada poros berputar, permukaan fillet paling peka.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Arah lay kekasaran permukaan (ISO 21920).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cantumkan catatan polishing lokal searah sumbu bila margin lelah sangat tipis.</p>
+<h4>Contoh &amp; latihan</h4><p>Goresan melingkar kasar hasil bubut di dasar fillet bahu menjadi tempat favorit retak lelah merambat melingkar. Latihan: mengapa poles longitudinal lebih baik daripada poles melingkar pada poros lentur?</p>
+<h4>Batas Cakupan</h4><p>Rincian simbol kekasaran ISO ada di Gambar Teknik.</p>
+<h4>Keterkaitan</h4><p>Melengkapi aspek manufaktur Bab 11.</p>
+<p><strong>Sumber:</strong> ISO 21920; Norton (2020), Bab 6.</p>
+</details>
+<details><summary><h3>D. Korosi sebagai Faktor Penghancur Permukaan (Pengantar Bab 17)</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan secara singkat bahwa sumuran korosi (pits) melumpuhkan faktor k_a.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyadari mengapa tabel 6-2 tidak berlaku di air laut atau bahan kimia.</p>
+<h4>Poin bahasan</h4><ul><li>Sumuran korosi membentuk takik mikro tajam sekaligus mempercepat reaksi kimia di ujung retak.</li><li>Dapat menghilangkan dataran batas daya tahan baja!</li><li>Menuntut lapisan pelindung atau baja tahan karat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Corrosion fatigue.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jangan memakai rumus k_a standar untuk komponen terendam air laut; rujuk Bab 17.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja karbon yang awet di udara kering dapat patah hanya dalam 10% tegangan S_e saat terendam air asin tanpa proteksi. Latihan: sebutkan dua cara mencegah korosi-lelah (kunci: cat/pelapisan protektif atau ganti baja tahan karat).</p>
+<h4>Batas Cakupan</h4><p>Diperdalam khusus pada Bab 17.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan pembahasan lingkungan ekstrem Bab 17.</p>
+<p><strong>Sumber:</strong> Callister & Rethwisch (2020), Sec. 8.10.</p>
+</details>
+<details><summary><h3>E. Strategi Hemat: Finishing Lokal di Zona Kritis Saja</h3></summary>
+<p><strong>Catatan:</strong> Menerapkan gerinda/polishing hanya pada irisan bermomen tinggi untuk menekan biaya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih k_a berbeda untuk tiap irisan poros bila prosesnya berbeda.</p>
+<h4>Poin bahasan</h4><ul><li>Tidak semua permukaan poros perlu Ra 0,4 um.</li><li>Fokuskan biaya gerinda di dudukan bantalan dan fillet bahu.</li><li>Verifikasi nilai k_a tiap irisan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>k_a lokal sesuai proses akhir zona tersebut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan k_a paling konservatif yang mewakili zona tegangan puncak.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros sepanjang 800 mm dapat dibiarkan machined pada daerah tak bertegangan tinggi, sementara fillet bahu utamanya digerinda untuk menaikkan k_a lokal dari 0,80 ke 0,89. Latihan: bila dua irisan berbeda proses, apakah nilai k_a keduanya sama?</p>
+<h4>Batas Cakupan</h4><p>Pastikan kontrol proses bengkel konsisten.</p>
+<h4>Keterkaitan</h4><p>Menuju faktor temperatur k_d dan keandalan k_e (Bab 7).</p>
+<p><strong>Sumber:</strong> Boothroyd et al. (2011); Budynas & Nisbett (2020).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 7: Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah; Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah; Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah; Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor Marin Temperatur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk faktor Marin Temperatur</li>
-    <li>Pokok keandalan Statistik Hasil Uji Lelah pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: tegangan izin (MPa), tegangan izin (MPa), kekasaran permukaan Ra (µm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — faktor Marin Temperatur; keandalan Statistik Hasil Uji Lelah: Notasi; simbol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah yang memuat faktor Marin Temperatur: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada faktor Marin Temperatur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Ke depan, hasilnya diteruskan ke "Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Pada akhir subbab, pembaca sanggup membedakan faktor Marin Temperatur dari keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk faktor Marin Temperatur</li>
-    <li>Pokok keandalan Statistik Hasil Uji Lelah pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, asumsi beban statis ekivalen, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — faktor Marin Temperatur; keandalan Statistik Hasil Uji Lelah: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah diambil kasus yang memuat faktor Marin Temperatur, lalu faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Temperatur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil faktor Marin Temperatur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk faktor Marin Temperatur</li>
-    <li>Pokok keandalan Statistik Hasil Uji Lelah pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, data beban dan putaran, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — faktor Marin Temperatur; keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor Marin Temperatur dari awal sampai akhir: rumusan soal, penerapan pakem von Mises 15 persen lebih akurat pada geser murni pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor Marin Temperatur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor Marin Temperatur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk faktor Marin Temperatur</li>
-    <li>Pokok keandalan Statistik Hasil Uji Lelah pada subbab ini</li>
-    <li>Kegiatan pokok: mencantumkan edisi standar dan nomor tabel yang dipakai</li>
-    <li>Data kunci: baris beban terdekat, catatan kaki tabel, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — faktor Marin Temperatur; keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah diambil kasus yang memuat faktor Marin Temperatur, lalu faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Temperatur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Pada akhir subbab, pembaca sanggup membedakan faktor Marin Temperatur dari keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk faktor Marin Temperatur</li>
-    <li>Pokok keandalan Statistik Hasil Uji Lelah pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan batas pengendali sebagai angka yang tegas</li>
-    <li>Data kunci: tegangan luluh material, tegangan kerja terbesar, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — faktor Marin Temperatur; keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah diambil kasus yang memuat faktor Marin Temperatur, lalu faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data faktor Marin Temperatur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah untuk dipakai pada bab berikutnya, "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 7: Faktor Marin Temperatur dan Keandalan Statistik Hasil Uji Lelah</h2></summary>
+<p><strong>Catatan:</strong> Dua faktor akhir inti Marin: penyesuaian suhu operasi (k_d) dan jaminan peluang selamat statistik (k_e).</p>
+<details><summary><h3>A. Faktor Temperatur k_d untuk Baja pada Suhu Ruang hingga 550 C</h3></summary>
+<p><strong>Catatan:</strong> Menyesuaikan batas daya tahan terhadap perubahan sifat elastis dan luluh baja karena suhu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengambil nilai k_d dari tabel Shigley Table 6-4 (dan polinomial pendekatan).</p>
+<h4>Poin bahasan</h4><ul><li>Suhu ruang (20 C): k_d = 1,000.</li><li>Suhu 100 C: k_d ~ 1,020; 250 C: ~ 1,020; 350 C: ~ 0,975.</li><li>Suhu 500 C: k_d turun tajam ke ~ 0,768 (dan makin curam di atas 550 C).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>k_d = S_T / S_RT (rasio kekuatan tarik pada suhu T terhadap suhu ruang).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bila S_ut pada suhu operasi tidak tersedia, gunakan k_d Tabel 6-4 Shigley.</p>
+<h4>Contoh &amp; latihan</h4><p>Komponen baja pada suhu operasi 450 C mengalami penurunan k_d sekitar 0,843 (turun 15,7% batas daya tahan dibanding suhu ruang). Latihan: pada suhu ruang 20 C, berapa nilai k_d? (kunci: 1,000).</p>
+<h4>Batas Cakupan</h4><p>Di atas 0,4*T_m, evaluasi creep (Buku 45) wajib ditambahkan.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 4–6 dalam rantai faktor Marin.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table 6-4.</p>
+</details>
+<details><summary><h3>B. Faktor Keandalan k_e dan Tabel Peluang Selamat</h3></summary>
+<p><strong>Catatan:</strong> Menurunkan S_e dari rata-rata 50% menuju tingkat keyakinan rekayasa 90%, 99%, atau 99,9%.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih k_e sesuai tingkat risiko kegagalan komponen.</p>
+<h4>Poin bahasan</h4><ul><li>50%: k_e = 1,000 (nilai uji rata-rata).</li><li>90%: k_e = 0,897; 95%: k_e = 0,868.</li><li>99%: k_e = 0,814; 99,9%: k_e = 0,753.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>k_e = 1 - 0,08 * z_a (simpangan baku diasumsikan 8% dari S_e').</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih persentase keandalan berdasarkan konsekuensi keselamatan (poros biasa 90–99%, komponen kritis >= 99,9%).</p>
+<h4>Contoh &amp; latihan</h4><p>Mengubah target keandalan dari 50% ke 99% langsung mengurangi S_e sebesar 18,6%. Latihan: hitung S_e bila S_e sebelum k_e adalah 250 MPa dan target keandalan 99,9% (kunci: 188,3 MPa).</p>
+<h4>Batas Cakupan</h4><p>Asumsi standar deviasi 8% berlaku bila data statistik spesifik material tidak tersedia.</p>
+<h4>Keterkaitan</h4><p>Menindaklanjuti Bab 1D.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table 6-5; MSTECH (2026).</p>
+</details>
+<details><summary><h3>C. Keandalan Sistem Seri Beberapa Komponen Kritis</h3></summary>
+<p><strong>Catatan:</strong> Menunjukkan mengapa 4 komponen masing-masing 99% hanya memberi keandalan sistem 96%.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan target keandalan per komponen dari target sistem utuh.</p>
+<h4>Poin bahasan</h4><ul><li>R_sistem = R_1 * R_2 * ... * R_n (sistem seri).</li><li>Bila 10 komponen sama pentingnya, tiap komponen butuh R = (R_sistem)^(1/10).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>R_komponen = (R_sistem)^(1/n).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung R_komponen terlebih dahulu sebelum membaca k_e Tabel 6-5.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk poros dengan 3 bahu kritis yang harus memiliki keandalan total 99%, tiap bahu wajib mencapai (0,99)^(1/3) = 99,67% (k_e sekitar 0,78). Latihan: hitung R_sistem dua komponen seri masing-masing 95% (kunci: 90,25%).</p>
+<h4>Batas Cakupan</h4><p>Asumsi kegagalan tiap titik saling bebas.</p>
+<h4>Keterkaitan</h4><p>Penerapan nyata pada poros banyak bahu.</p>
+<p><strong>Sumber:</strong> Norton (2020), Bab 6.</p>
+</details>
+<details><summary><h3>D. Faktor Lain-Lain k_f (Miscellaneous Effects)</h3></summary>
+<p><strong>Catatan:</strong> Menampung efek non-standar yang tidak masuk k_a sampai k_e.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali faktor yang mengubah S_e secara signifikan di luar 5 faktor utama.</p>
+<h4>Poin bahasan</h4><ul><li>Tegangan sisa (shot peening/rolling -> k_f > 1; las tarik -> k_f < 1).</li><li>Pelapisan krom keras/nikel (bisa menurunkan S_e 20–50% bila tanpa baking).</li><li>Korosi aktif (Bab 17).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>k_f = faktor efek lain-lain (jangan tertukar dengan K_f konsentrasi lelah!).</p>
+<h4>Rumus &amp; prosedur</h4><p>Setel k_f = 1,0 bila tidak ada efek khusus yang terkuantifikasi; gunakan data pengujian bila ada.</p>
+<h4>Contoh &amp; latihan</h4><p>Hati-hati perbedaan kapitalisasi: k_f kecil = faktor Marin lain-lain; K_f besar = faktor konsentrasi tegangan lelah! Latihan: sebutkan perbedaan fungsi k_f vs K_f.</p>
+<h4>Batas Cakupan</h4><p>Menutup enam faktor Marin.</p>
+<h4>Keterkaitan</h4><p>Transisi langsung ke Bab 8 (K_f).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-9.</p>
+</details>
+<details><summary><h3>E. Checklist Penulisan Lengkap Enam Faktor Marin</h3></summary>
+<p><strong>Catatan:</strong> Format dokumentasi standar agar tidak ada faktor yang diam-diam terlewat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyajikan S_e dengan jejak audit lengkap.</p>
+<h4>Poin bahasan</h4><ul><li>Cantumkan S_e', k_a, k_b, k_c, k_d, k_e, k_f, dan hasil akhir S_e.</li><li>Tulis asumsi suhu dan target keandalan.</li><li>Verifikasi setiap faktor memakai satuan tepat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Template audit faktor Marin.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis semua enam faktor secara eksplisit meskipun nilainya 1,0.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 'S_e = 0,828 * 0,862 * 1 * 1 * 0,814 * 1 * 300 = 174,3 MPa (machined, d=30 mm, lentur, 20 C, R=99%).' Latihan: hitung ulang jika k_e diubah ke 95% (0,868) (kunci: 185,9 MPa).</p>
+<h4>Batas Cakupan</h4><p>Standar dokumentasi internal.</p>
+<h4>Keterkaitan</h4><p>Dipakai pada Bab 14 dan 15.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-9.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 8: Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan; Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan; Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan; Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemakaian Kf dari Kt dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pemakaian Kf dari Kt</li>
-    <li>Pokok q pada Perhitungan Kelelahan pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: pembulatan ke arah aman, skala sumbu grafik, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — pemakaian Kf dari Kt; q pada Perhitungan Kelelahan: Pembacaan Tabel; grafik Standar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan yang memuat pemakaian Kf dari Kt: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemakaian Kf dari Kt diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Ke depan, hasilnya diteruskan ke "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Rankine tegangan normal maksimum untuk material getas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pembacaan Tabel dan Grafik Standar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises 15 persen lebih akurat pada geser murni); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Pada akhir subbab, pembaca sanggup membedakan pemakaian Kf dari Kt dari q pada Perhitungan Kelelahan: Kriteria Batas Aman dan memilih pendekatan yang tepat untuk masing-masing di dalam pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk pemakaian Kf dari Kt</li>
-    <li>Pokok q pada Perhitungan Kelelahan pada subbab ini</li>
-    <li>Kegiatan pokok: memeriksa kriteria kekakuan terpisah dari kriteria kekuatan</li>
-    <li>Data kunci: batas suhu operasi, tegangan luluh material, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (pemakaian Kf dari Kt; q pada Perhitungan Kelelahan: Kriteria Batas Aman; faktor Keamanannya) diurai lebih dulu, sebab kekeliruan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan yang memuat pemakaian Kf dari Kt: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemakaian Kf dari Kt diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Pada akhir subbab, pembaca sanggup membedakan pemakaian Kf dari Kt dari q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah dan memilih pendekatan yang tepat untuk masing-masing di dalam pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk pemakaian Kf dari Kt</li>
-    <li>Pokok q pada Perhitungan Kelelahan pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: umur pakai tersisa, jadwal pemeriksaan berkala, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — pemakaian Kf dari Kt; q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan yang memuat pemakaian Kf dari Kt: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemakaian Kf dari Kt diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemakaian Kf dari Kt dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk pemakaian Kf dari Kt</li>
-    <li>Pokok q pada Perhitungan Kelelahan pada subbab ini</li>
-    <li>Kegiatan pokok: memastikan ketersediaan suku cadang selama umur mesin</li>
-    <li>Data kunci: alternatif merek setara, kode seri katalog, kapasitas beban dinamis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — pemakaian Kf dari Kt; q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemakaian Kf dari Kt dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemakaian Kf dari Kt yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemakaian Kf dari Kt dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk pemakaian Kf dari Kt</li>
-    <li>Pokok q pada Perhitungan Kelelahan pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: pembanding dua kriteria, data ukur lapangan, rumus perkiraan kasar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — pemakaian Kf dari Kt; q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan diringkas oleh pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pemakaian Kf dari Kt dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pemakaian Kf dari Kt yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem von Mises: energi distorsi menyamai uji tarik uniaksial, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pemakaian Kf dari Kt dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk pemakaian Kf dari Kt</li>
-    <li>Pokok q pada Perhitungan Kelelahan pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: koreksi setempat yang sah, koreksi setempat yang sah, satuan tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — pemakaian Kf dari Kt; q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan yang memuat pemakaian Kf dari Kt: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pemakaian Kf dari Kt diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan untuk dipakai pada bab berikutnya, "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Tresca: kegagalan saat tegangan geser maksimum tercapai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details><summary><h2>Bab 8: Pemakaian Kf dari Kt dan q pada Perhitungan Kelelahan</h2></summary>
+<p><strong>Catatan:</strong> Menyambungkan output Buku 39 (Kt, q, Kf) ke dalam persamaan tegangan siklik komponen bertakik.</p>
+<details><summary><h3>A. Menerapkan K_f pada Amplitudo Tegangan Siklik (sigma_a,lokal = K_f * sigma_a,nom)</h3></summary>
+<p><strong>Catatan:</strong> Menunjukkan bahwa K_f adalah pengganda tegangan siklik lokal di akar takik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung tegangan amplitudo efektif untuk evaluasi S_e.</p>
+<h4>Poin bahasan</h4><ul><li>K_f = 1 + q * (K_t - 1) (dari Buku 39).</li><li>sigma_a,lokal = K_f * sigma_a,nom.</li><li>Cek umur tak terhingga: n_f = S_e / (K_f * sigma_a,nom) untuk sigma_m = 0.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>K_f = faktor konsentrasi tegangan lelah; n_f = faktor keamanan lelah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan K_f (bukan membagi S_e dengan K_f sekaligus mengalikan sigma_a, pilih satu sisi saja!).</p>
+<h4>Contoh &amp; latihan</h4><p>Poros dengan S_e = 180 MPa, K_f = 1,60, dan sigma_a,nom = 80 MPa memberi sigma_a,lokal = 128 MPa dan n_f = 180 / 128 = 1,41. Latihan: hitung n_f bila K_f turun ke 1,25 (kunci: 1,80).</p>
+<h4>Batas Cakupan</h4><p>Rumus penurunan K_t dan q lengkap tidak diulang (ada di Buku 39).</p>
+<h4>Keterkaitan</h4><p>Jembatan resmi dari Buku 39 ke Buku 42.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-10 & 6-11.</p>
+</details>
+<details><summary><h3>B. Menghindari Kesalahan Memakai K_f Ganda di Dua Sisi Persamaan</h3></summary>
+<p><strong>Catatan:</strong> Mencegah pembagian S_e oleh K_f sekaligus perkalian sigma_a oleh K_f.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga konsistensi konvensi Shigley (K_f di sisi tegangan).</p>
+<h4>Poin bahasan</h4><ul><li>Benar: n_f = S_e / (K_f * sigma_a).</li><li>Salah: n_f = (S_e / K_f) / (K_f * sigma_a) -> penalti K_f^2!</li><li>Shigley 11th ed. meletakkan K_f di sisi tegangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Konsistensi sisi penerapan K_f.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu terapkan K_f pada sigma_a (dan K_fs pada tau_a) agar konsisten dengan kriteria Buku 43.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada K_f = 1,8, kesalahan menerapkan di dua sisi menghasilkan penalti 3,24x sehingga ukuran poros membengkak jauh melampaui kebutuhan. Latihan: kapan K_f diletakkan sebagai pembagi S_e? (kunci: hanya sebagai pendekatan alternatif lama bila tidak dikalikan ke tegangan).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada seluruh soal Buku 42 dan 43.</p>
+<h4>Keterkaitan</h4><p>Menghindari kesalahan fatal perancang pemula.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-10.</p>
+</details>
+<details><summary><h3>C. Penerapan K_fs pada Kelelahan Torsi Bolak-Balik</h3></summary>
+<p><strong>Catatan:</strong> Menggunakan K_fs dan tau_a untuk memeriksa alur pasak dan bahu poros.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memisahkan faktor geser K_fs dari faktor lentur K_f.</p>
+<h4>Poin bahasan</h4><ul><li>K_fs = 1 + q_s * (K_ts - 1).</li><li>n_f,torsi = S_se / (K_fs * tau_a,nom).</li><li>S_se sudah memuat k_c = 0,59.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>S_se = batas daya tahan geser terkoreksi (MPa).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan tau_a dibandingkan langsung dengan S_se (tanpa membagi sqrt(3) lagi).</p>
+<h4>Contoh &amp; latihan</h4><p>Poros beralur pasak dengan S_se = 110 MPa, K_fs = 2,20, tau_a,nom = 35 MPa memberi tau_a,lokal = 77 MPa dan n_f = 1,43. Latihan: hitung n_f bila tau_a,nom naik menjadi 55 MPa (kunci: 0,91, GAGAL!).</p>
+<h4>Batas Cakupan</h4><p>Torsi berfluktuasi dengan tau_m != 0 diselesaikan di Buku 43.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Subbab 4D.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-14.</p>
+</details>
+<details><summary><h3>D. Sensitivitas Umur Terbatas terhadap K_f (Garis Basquin Takik)</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan secara singkat bahwa pada N = 10^3 siklus efek takik K_f lebih kecil daripada di 10^6 siklus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali batas aman konservatif memakai K_f penuh di semua umur HCF.</p>
+<h4>Poin bahasan</h4><ul><li>Pada material liat 10^3 siklus, luluh lokal menumpulkan efek K_f.</li><li>Konservatif aman: kalikan K_f pada sigma_a sepanjang 10^3 <= N <= 10^6.</li><li>Bila butuh presisi tinggi, gunakan faktor K_f' dari Shigley Fig. 6-22.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pendekatan konservatif K_f pada umur terbatas.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pakai K_f konstan sepanjang kurva S-N untuk keamanan tahap awal.</p>
+<h4>Contoh &amp; latihan</h4><p>Penggunaan K_f konstan pada N = 10^4 siklus memberikan prediksi umur yang lebih aman dibanding tanpa K_f. Latihan: pada umur berapa efek K_f paling merusak, 10^3 atau 10^6 siklus? (kunci: 10^6 siklus).</p>
+<h4>Batas Cakupan</h4><p>Evaluasi regangan-umur presisi di luar cakupan buku.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 3C.</p>
+<p><strong>Sumber:</strong> Dowling (2013), Sec. 9.8; Budynas & Nisbett (2020).</p>
+</details>
+<details><summary><h3>E. Ringkasan Integrasi Buku 39 ke Buku 42</h3></summary>
+<p><strong>Catatan:</strong> Checklist tiga langkah memastikan K_f siap pakai.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan geometri takik ke batas daya tahan.</p>
+<h4>Poin bahasan</h4><ul><li>Ambil K_t dan q dari Buku 39.</li><li>Hitung K_f dan K_fs.</li><li>Kalikan sekali saja ke tegangan amplitudo nominal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Alur antarmuka Buku 39 -> 42.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cantumkan sumber K_t/q di dekat perhitungan sigma_a,lokal.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros tanpa takik memiliki K_f = 1,0; begitu ada bahu atau alur pasak, K_f langsung menjadi salah satu faktor penurun keamanan terbesar. Latihan: apakah material rapuh memakai q mendekati 0 atau 1? (kunci: besi cor kelabu q rendah karena takik alami grafit; keramik sangat sensitif terhadap retak).</p>
+<h4>Batas Cakupan</h4><p>Batas tugas Buku 42 selesai di penyiapan tegangan lokal dan S_e.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 9 (tegangan amplitudo dan rata-rata).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-10.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 9: Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas; Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas; Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas; Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tegangan Amplitudo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk tegangan Amplitudo</li>
-    <li>Pokok tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat syarat pelumasan awal dan perkakas pemasangannya</li>
-    <li>Data kunci: alasan kandidat gugur, perkakas pemasangan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — tegangan Amplitudo; tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas diambil kasus yang memuat tegangan Amplitudo, lalu tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tegangan Amplitudo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemilihan Komponen dari Katalog Pabrikan meletakkan bekal bagi seluruh rangkaian tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Ke depan, hasilnya diteruskan ke "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Pada akhir subbab, pembaca sanggup membedakan tegangan Amplitudo dari tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dan memilih pendekatan yang tepat untuk masing-masing di dalam tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk tegangan Amplitudo</li>
-    <li>Pokok tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: sumber selisih utama, rumus perkiraan kasar, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (tegangan Amplitudo; tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas yang memuat tegangan Amplitudo: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tegangan Amplitudo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tegangan Amplitudo — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk tegangan Amplitudo</li>
-    <li>Pokok tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun daftar periksa satu halaman sebelum gambar dilepas</li>
-    <li>Data kunci: arah beban terbalik, arah beban terbalik, daftar periksa satu halaman</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (tegangan Amplitudo; tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas diambil kasus yang memuat tegangan Amplitudo, lalu tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tegangan Amplitudo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara tegangan Amplitudo dan tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Pada akhir subbab, pembaca sanggup membedakan tegangan Amplitudo dari tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan memilih pendekatan yang tepat untuk masing-masing di dalam tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk tegangan Amplitudo</li>
-    <li>Pokok tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: biaya dan ketersediaan, syarat pembatal keputusan, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (tegangan Amplitudo; tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas diambil kasus yang memuat tegangan Amplitudo, lalu tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tegangan Amplitudo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Pada akhir subbab, pembaca sanggup membedakan tegangan Amplitudo dari tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi dan memilih pendekatan yang tepat untuk masing-masing di dalam tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk tegangan Amplitudo</li>
-    <li>Pokok tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: diameter nominal (mm), lebar muka (mm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — tegangan Amplitudo; tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas yang memuat tegangan Amplitudo: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tegangan Amplitudo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil tegangan Amplitudo dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk tegangan Amplitudo</li>
-    <li>Pokok tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membedakan bentuk sederhana awal dan bentuk lengkap akhir</li>
-    <li>Data kunci: kondisi tumpuan ujung, koefisien gesek permukaan kontak, beban kerja terukur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — tegangan Amplitudo; tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas diambil kasus yang memuat tegangan Amplitudo, lalu tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tegangan Amplitudo dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Pada akhir subbab, pembaca sanggup membedakan tegangan Amplitudo dari tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah dan memilih pendekatan yang tepat untuk masing-masing di dalam tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk tegangan Amplitudo</li>
-    <li>Pokok tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan angka akhir beserta margin terhadap batasnya</li>
-    <li>Data kunci: pengulangan hitung bila margin tipis, data beban dan putaran, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — tegangan Amplitudo; tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tegangan Amplitudo dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tegangan Amplitudo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas untuk dipakai pada bab berikutnya, "Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine tegangan normal maksimum untuk material getas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<details><summary><h2>Bab 9: Tegangan Amplitudo dan Tegangan Rata-Rata pada Siklus Berfluktuasi Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Pengantar singkat mengapa tegangan rata-rata tarik memperpendek umur lelah sedangkan tekan justru memperpanjangnya.</p>
+<details><summary><h3>A. Efek Merusak Tegangan Rata-Rata Tarik (sigma_m &gt; 0)</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan mekanisme pembukaan ujung retak mikro oleh beban tarik statik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami mengapa kurva S-N murni R = -1 terlalu optimistis saat sigma_m > 0.</p>
+<h4>Poin bahasan</h4><ul><li>Tegangan tarik rata-rata menjaga muka retak mikro terbuka.</li><li>Menurunkan amplitudo tegangan izin di bawah S_e.</li><li>Kritis pada baut, pegas tarik, dan batang hubung.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pasangan (sigma_m, sigma_a).</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu tandai bila sigma_m > 0 dan teruskan evaluasinya ke kriteria Goodman/Gerber di Buku 43.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah poros yang aman pada R = -1 (sigma_m = 0, sigma_a = 150 MPa) dapat gagal dini bila ditambah gaya tarik statik sigma_m = +200 MPa. Latihan: apakah sigma_m > 0 menaikkan atau menurunkan amplitudo izin? (kunci: menurunkan).</p>
+<h4>Batas Cakupan</h4><p>Rumus penuh Goodman, Gerber, dan Soderberg berada di Buku 43.</p>
+<h4>Keterkaitan</h4><p>Jembatan langsung menuju Bab 13 dan Buku 43.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-12; Dowling (2013), Sec. 9.4.</p>
+</details>
+<details><summary><h3>B. Efek Menguntungkan Tegangan Rata-Rata Tekan (sigma_m &lt; 0)</h3></summary>
+<p><strong>Catatan:</strong> Menunjukkan mekanisme penutupan retak oleh beban tekan rata-rata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami alasan praktis konservatif mengabaikan bonus tekan di desain awal.</p>
+<h4>Poin bahasan</h4><ul><li>Tekan rata-rata menutup permukaan retak mikro dan menahan perambatan.</li><li>Standar konservatif Shigley: abaikan pengaruh tekan (perlakukan sigma_m = 0).</li><li>Tetap wajib cek batas luluh tekan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Crack closure effect pada sigma_m < 0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk desain awal konservatif, gunakan saja n_f = S_e / sigma_a saat sigma_m < 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Pegas tekan otomotif dirancang beroperasi pada tegangan tekan berulang (R > 1) sehingga jauh lebih tahan lelah dibanding pegas tarik sama. Latihan: apa batas kegagalan lain yang wajib dicek bila sigma_m tekan sangat besar? (kunci: luluh tekan dan tekuk).</p>
+<h4>Batas Cakupan</h4><p>Analisis penuh tekan di Buku 43.</p>
+<h4>Keterkaitan</h4><p>Terkait langsung dengan tegangan sisa tekan Bab 10.</p>
+<p><strong>Sumber:</strong> Juvinall & Marshek (2020), Sec. 8.8.</p>
+</details>
+<details><summary><h3>C. Mengenali Garis Beban Statik vs Dinamik dari Komponen</h3></summary>
+<p><strong>Catatan:</strong> Memetakan jenis siklus nyata pada empat komponen mesin harian.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memisahkan komponen ke rezim sigma_m = 0 vs sigma_m != 0.</p>
+<h4>Poin bahasan</h4><ul><li>Poros lentur putar: sigma_m = 0.</li><li>Gigi roda gigi: sigma_m = sigma_a (R = 0).</li><li>Baut preload: sigma_m >> sigma_a.</li><li>Kabel lift: sigma_m > 0 besar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pemetaan komponen ke bidang (sigma_m, sigma_a).</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat nilai (sigma_m, sigma_a) untuk setiap komponen sebelum memilih apakah Buku 42 cukup atau perlu Buku 43.</p>
+<h4>Contoh &amp; latihan</h4><p>Mengetahui bahwa poros berputar murni memiliki sigma_m = 0 menghemat waktu karena tidak memerlukan koreksi Goodman. Latihan: komponen mana yang punya rasio sigma_m/sigma_a paling besar? (kunci: baut dengan preload tinggi).</p>
+<h4>Batas Cakupan</h4><p>Pengantar konseptual.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 2D.</p>
+<p><strong>Sumber:</strong> Norton (2020), Bab 6.</p>
+</details>
+<details><summary><h3>D. Cek Cepat Luluh Siklus Pertama (Langer Static Check)</h3></summary>
+<p><strong>Catatan:</strong> Memastikan tegangan puncak sigma_max = sigma_m + sigma_a tidak melampaui batas luluh S_y.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah kegagalan statik diam-diam pada siklus pertama.</p>
+<h4>Poin bahasan</h4><ul><li>n_y = S_y / (sigma_m + sigma_a).</li><li>Penting pada beban berfluktuasi dengan sigma_m besar.</li><li>Wajib dicek berdampingan dengan faktor aman lelah n_f.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>n_y = faktor keamanan luluh siklus pertama.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu hitung n_y di samping n_f bila sigma_m != 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja S_y = 350 MPa dengan sigma_m = 250 MPa dan sigma_a = 120 MPa memberi sigma_max = 370 MPa -> langsung meluluh pada siklus pertama (n_y = 0,95)! Latihan: hitung n_y bila S_y = 400 MPa (kunci: 1,08).</p>
+<h4>Batas Cakupan</h4><p>Diperdalam bersama garis Goodman di Buku 43.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan kembali Buku 38.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-12.</p>
+</details>
+<details><summary><h3>E. Ringkasan Batas Pengantar Bab 9</h3></summary>
+<p><strong>Catatan:</strong> Menyatakan secara tegas batas Buku 42 dan serah terima ke Buku 43.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Tidak menduplikasi rumus Goodman di Buku 42.</p>
+<h4>Poin bahasan</h4><ul><li>Buku 42: fokus siklus dan batas daya tahan S_e.</li><li>Buku 43: seluruh kriteria tegangan rata-rata.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Peta batas cakupan Buku 42 -> 43.</p>
+<h4>Rumus &amp; prosedur</h4><p>Serahkan pasangan (S_e, S_ut, S_y, sigma_a, sigma_m) ke Buku 43.</p>
+<h4>Contoh &amp; latihan</h4><p>Satu lembar serah terima rapi mencegah pengulangan dan menjaga konsistensi proyek. Latihan: sebutkan dua kriteria utama yang akan dipelajari di Buku 43 (kunci: Goodman dan Gerber).</p>
+<h4>Batas Cakupan</h4><p>Pengantar sekilas.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 10 (tegangan sisa).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-12.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 10: Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas; Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas; Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas; Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Tegangan Sisa Tarik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk pengaruh Tegangan Sisa Tarik</li>
-    <li>Pokok tekan Permukaan terhadap Umur Lelah Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: alasan kandidat gugur, tanggal serta pemberi persetujuan, alasan kandidat gugur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — pengaruh Tegangan Sisa Tarik; tekan Permukaan terhadap Umur Lelah Sekilas: Keputusan Desain Akhir; alasan Teknisnya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas yang memuat pengaruh Tegangan Sisa Tarik: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Tegangan Sisa Tarik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah keputusan desain akhir pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya meletakkan bekal bagi seluruh rangkaian pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Ke depan, hasilnya diteruskan ke "Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pengaruh Tegangan Sisa Tarik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk pengaruh Tegangan Sisa Tarik</li>
-    <li>Pokok tekan Permukaan terhadap Umur Lelah Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memperbarui daftar notasi terhadap buku pegangan rujukan</li>
-    <li>Data kunci: tegangan izin (MPa), diameter nominal (mm), putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — pengaruh Tegangan Sisa Tarik; tekan Permukaan terhadap Umur Lelah Sekilas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Tegangan Sisa Tarik dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Tegangan Sisa Tarik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Tegangan Sisa Tarik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk pengaruh Tegangan Sisa Tarik</li>
-    <li>Pokok tekan Permukaan terhadap Umur Lelah Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menurunkan pemakaian persamaan dari bentuk umumnya</li>
-    <li>Data kunci: asumsi beban statis ekivalen, kondisi tumpuan ujung, rentang putaran operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — pengaruh Tegangan Sisa Tarik; tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas yang memuat pengaruh Tegangan Sisa Tarik: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Tegangan Sisa Tarik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pengaruh Tegangan Sisa Tarik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk pengaruh Tegangan Sisa Tarik</li>
-    <li>Pokok tekan Permukaan terhadap Umur Lelah Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemilihan ukuran awal dari tabel, pemilihan ukuran awal dari tabel, pemeriksaan tegangan yang terjadi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — pengaruh Tegangan Sisa Tarik; tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pengaruh Tegangan Sisa Tarik dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pengaruh Tegangan Sisa Tarik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah prosedur hitung bertahap pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine tegangan normal maksimum untuk material getas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pengaruh Tegangan Sisa Tarik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk pengaruh Tegangan Sisa Tarik</li>
-    <li>Pokok tekan Permukaan terhadap Umur Lelah Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: satuan kepala kolom, pembulatan ke arah aman, skala sumbu grafik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Pembacaan Tabel dan Grafik Standar, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (pengaruh Tegangan Sisa Tarik; tekan Permukaan terhadap Umur Lelah Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Pembacaan Tabel dan Grafik Standar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Pembacaan Tabel dan Grafik Standar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas yang memuat pengaruh Tegangan Sisa Tarik: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Pembacaan Tabel dan Grafik Standar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pengaruh Tegangan Sisa Tarik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Pembacaan Tabel dan Grafik Standar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pembacaan tabel dan grafik standar pada pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas untuk dipakai pada bab berikutnya, "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h2>Bab 10: Pengaruh Tegangan Sisa Tarik dan Tekan Permukaan terhadap Umur Lelah Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Menjelaskan secara kualitatif mengapa tegangan sisa tekan memperpanjang umur lelah sementara tegangan sisa tarik memotongnya tajam.</p>
+<details><summary><h3>A. Tegangan Sisa sebagai Tegangan Rata-Rata Tersembunyi</h3></summary>
+<p><strong>Catatan:</strong> Memetakan sigma_sisa ke sumbu sigma_m dalam mekanisme kelelahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami efek menguntungkan shot peening dan efek merusak pengelasan tanpa stress-relief.</p>
+<h4>Poin bahasan</h4><ul><li>sigma_m,eff = sigma_m,beban + sigma_sisa.</li><li>Tegangan sisa tekan (negatif) menutup retak mikro permukaan.</li><li>Tegangan sisa tarik (positif) membuka retak mikro permukaan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>sigma_sisa permukaan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rancang proses akhir agar permukaan kritis selalu berada di kondisi sisa tekan.</p>
+<h4>Contoh &amp; latihan</h4><p>Komponen dengan tegangan sisa tarik +150 MPa akibat pendinginan cepat berperilaku seolah memikul beban tarik konstan tambahan sebesar 150 MPa sejak awal! Latihan: mengapa retak lelah sering berawal tepat di tepi manik las? (kunci: kombinasi takik geometri dan tegangan sisa tarik las).</p>
+<h4>Batas Cakupan</h4><p>Pemodelan profil tegangan sisa mendalam berada di rumpun Material/Manufaktur.</p>
+<h4>Keterkaitan</h4><p>Melengkapi faktor k_f (Bab 7D) dan Bab 17 Buku 39.</p>
+<p><strong>Sumber:</strong> ASM Handbook Vol. 5; Dowling (2013), Sec. 9.6.</p>
+</details>
+<details><summary><h3>B. Manfaat Shot Peening dan Cold Rolling pada Komponen Kritis</h3></summary>
+<p><strong>Catatan:</strong> Meningkatkan umur lelah tanpa mengubah dimensi makro komponen.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami komponen mesin mana yang paling diuntungkan oleh shot peening.</p>
+<h4>Poin bahasan</h4><ul><li>Pegas koil, batang penghubung, poros engkol, dan roda gigi.</li><li>Meningkatkan batas daya tahan aktual sekitar 15% hingga 40% pada baja.</li><li>Paling efektif pada bagian bertakik dan berbeban lentur.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Lapisan tegangan sisa tekan tipis (0,1–0,5 mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cantumkan intensitas Almen dan cakupan 100% pada gambar komponen kritis.</p>
+<h4>Contoh &amp; latihan</h4><p>Pegas katup mesin otomotif hampir selalu di-shot peening karena umur pakainya ratusan juta siklus pada tegangan tinggi. Latihan: mengapa shot peening kurang efektif pada beban tarik aksial murni? (kunci: karena tegangan maksimum tersebar di seluruh inti, bukan hanya permukaan).</p>
+<h4>Batas Cakupan</h4><p>Detail kontrol proses di rumpun Manufaktur.</p>
+<h4>Keterkaitan</h4><p>Terkait langsung dengan k_f > 1 (Bab 7D).</p>
+<p><strong>Sumber:</strong> SAE J443 / AMS 2430.</p>
+</details>
+<details><summary><h3>C. Bahaya Tegangan Sisa Tarik dari Pengelasan, Gerinda Panas, dan Pelapisan</h3></summary>
+<p><strong>Catatan:</strong> Mewaspadai tiga proses manufaktur yang paling sering merusak umur lelah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan tindakan koreksi sederhana (stress relief / baking).</p>
+<h4>Poin bahasan</h4><ul><li>Pengelasan tanpa PWHT meninggalkan tegangan sisa tarik mendekati S_y.</li><li>Grinding burn meninggalkan retak mikro dan tarik lokal.</li><li>Electroplating krom keras tanpa baking memicu embrittlement hidrogen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>PWHT = Post-Weld Heat Treatment.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hindari menempatkan lasan pada zona momen lentur maksimum bila memungkinkan.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah poros yang dilas ulang (weld build-up) di area bahu tanpa perlakuan panas sering patah dalam beberapa minggu operasi karena tegangan sisa tarik. Latihan: sebutkan satu proses pemulihan tegangan sisa pasca-pengelasan baja.</p>
+<h4>Batas Cakupan</h4><p>Detail batas sambungan las dibahas di Bab 18.</p>
+<h4>Keterkaitan</h4><p>Mengarah ke Bab 18.</p>
+<p><strong>Sumber:</strong> ASM Handbook Vol. 11; AWS D1.1.</p>
+</details>
+<details><summary><h3>D. Relaksasi Tegangan Sisa akibat Beban Tinggi atau Suhu Tinggi</h3></summary>
+<p><strong>Catatan:</strong> Mengingatkan bahwa tegangan sisa tekan bukan jaminan abadi bila terjadi luluh ulang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari ketergantungan berlebih pada shot peening di lingkungan panas.</p>
+<h4>Poin bahasan</h4><ul><li>Bila sigma_beban + sigma_sisa melampaui S_y, lapisan tekan meluluh dan relaksasi.</li><li>Pada suhu tinggi (> 300–400 C untuk baja), tegangan sisa berangsur hilang.</li><li>Tidak semua peningkatan umur lelah bertahan di mesin panas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Relaksasi tegangan sisa termal/mekanis.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi batas atas beban kejut dan suhu operasi sebelum mengklaim bonus k_f > 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros yang telah di-shot peening lalu mengalami satu beban benturan keras berpotensi kehilangan sebagian perlindungan sisa tekannya. Latihan: mengapa komponen pegas di atas suhu batas relaksasinya kehilangan daya tahan?</p>
+<h4>Batas Cakupan</h4><p>Pengantar konseptual.</p>
+<h4>Keterkaitan</h4><p>Menjaga konservatisme desain.</p>
+<p><strong>Sumber:</strong> Dowling (2013), Sec. 9.6.</p>
+</details>
+<details><summary><h3>E. Ringkasan Praktis Tegangan Sisa dalam Perhitungan Awal</h3></summary>
+<p><strong>Catatan:</strong> Aturan sederhana kapan boleh dan tidak boleh memakai bonus tegangan sisa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga keamanan tahap desain awal.</p>
+<h4>Poin bahasan</h4><ul><li>Desain awal konservatif: setel k_f = 1,0 meski komponen di-shot peening.</li><li>Gunakan bonus hanya setelah didukung data uji komponen resmi.</li><li>Selalu terapkan penalti jika komponen mengalami pengelasan atau pelapisan krom tanpa baking.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Prinsip konservatif k_f = 1,0.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jadikan shot peening sebagai margin keamanan tambahan yang tak tertulis dalam desain awal.</p>
+<h4>Contoh &amp; latihan</h4><p>Merancang lulus tanpa bonus shot peening lalu tetap memesan shot peening untuk produksi massal memberi keandalan lapangan yang sangat tinggi. Latihan: proses mana yang umumnya memicu penalti k_f < 1? (kunci: pengelasan tarik tanpa PWHT, pelapisan krom keras).</p>
+<h4>Batas Cakupan</h4><p>Menutup pengantar tegangan sisa.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 11 (poros berputar lentur murni).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-9.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 11: Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik; Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik; Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik; Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik</li>
-    <li>Kegiatan pokok: mengonversi satuan pada awal langkah hitung</li>
-    <li>Data kunci: ukuran akhir siap gambar, pembulatan ukuran ke standar, pemeriksaan defleksi atau kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik diambil kasus yang memuat kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah, lalu kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah meletakkan bekal bagi seluruh rangkaian kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Ke depan, hasilnya diteruskan ke "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik</li>
-    <li>Kegiatan pokok: membaca kurva tanpa meneruskan keluar rentang datanya</li>
-    <li>Data kunci: skala sumbu grafik, pembulatan ke arah aman, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pembacaan tabel dan grafik standar untuk kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik</li>
-    <li>Kegiatan pokok: menaikkan faktor pada bagian yang tak terperiksa selama layanan</li>
-    <li>Data kunci: tegangan luluh material, batas defleksi fungsional, kriteria kekakuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik diambil kasus yang memuat kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman, lalu kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah batas aman dan faktor keamanan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Pada akhir subbab, pembaca sanggup membedakan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: pola kegagalan tipikal, jadwal pemeriksaan berkala, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik yang memuat kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Pada akhir subbab, pembaca sanggup membedakan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: kapasitas beban dinamis, kelas toleransi komponen, ketersediaan suku cadang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik diambil kasus yang memuat kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan, lalu kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik</li>
-    <li>Kegiatan pokok: mencatat angka pembanding, tanggal, dan nama pemeriksa</li>
-    <li>Data kunci: sumber selisih utama, pemeriksaan orde besaran, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan) diurai lebih dulu, sebab kekeliruan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik yang memuat kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik untuk dipakai pada bab berikutnya, "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine tegangan normal maksimum untuk material getas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details><summary><h2>Bab 11: Kelelahan pada Poros Berputar dengan Lentur Murni Bolak-Balik</h2></summary>
+<p><strong>Catatan:</strong> Aplikasi langsung seluruh konsep Buku 42 pada poros berputar berbeban lentur tetap (sigma_m = 0).</p>
+<details><summary><h3>A. Mengapa Momen Lentur Tetap Menjadi Tegangan Bolak-Balik pada Poros Berputar</h3></summary>
+<p><strong>Catatan:</strong> Memvisualisasikan serat permukaan poros berpindah dari puncak tarik ke puncak tekan tiap setengah putaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung sigma_a dari momen lentur statik M.</p>
+<h4>Poin bahasan</h4><ul><li>Di puncak atas: tarik (+Mc/I); setengah putaran kemudian di bawah: tekan (-Mc/I).</li><li>Menghasilkan R = -1 sempurna (sigma_m = 0).</li><li>sigma_a = 32*M / (pi*d^3).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>M = momen lentur resultan konstan (N*mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung M dari resultan vektor sqrt(M_y^2 + M_z^2), lalu hitung sigma_a = 32*M/(pi*d^3).</p>
+<h4>Contoh &amp; latihan</h4><p>Poros d = 30 mm menahan M = 250 N*m -> sigma_a,nom = 94,31 MPa (berputar bolak-balik penuh!). Latihan: hitung sigma_a,nom bila d diperbesar menjadi 35 mm (kunci: 59,39 MPa).</p>
+<h4>Batas Cakupan</h4><p>Khusus lentur murni tanpa torsi konstan tambahan (torsi + lentur di Buku 43).</p>
+<h4>Keterkaitan</h4><p>Menerapkan langsung Bab 2C.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 7-4.</p>
+</details>
+<details><summary><h3>B. Menentukan Faktor Keamanan Kelelahan Umur Tak Terhingga (n_f)</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan tegangan lokal K_f * sigma_a,nom terhadap batas daya tahan terkoreksi S_e.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung n_f dan memverifikasi kelayakan poros berputar.</p>
+<h4>Poin bahasan</h4><ul><li>n_f = S_e / (K_f * sigma_a,nom).</li><li>Umumnya target desain mesin n_f >= 1,5 hingga 2,0.</li><li>S_e dihitung menggunakan seluruh faktor Marin.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>n_f = faktor keamanan kelelahan (tak berdimensi).</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah: hitung S_e (Marin), ambil K_f (Buku 39), hitung sigma_a,nom, lalu bagi n_f = S_e/(K_f*sigma_a,nom).</p>
+<h4>Contoh &amp; latihan</h4><p>Bila S_e = 174 MPa, K_f = 1,40, dan sigma_a,nom = 94,3 MPa, maka n_f = 1,32 (< 1,5, margin tipis!). Latihan: hitung n_f bila S_e naik menjadi 220 MPa (kunci: 1,67).</p>
+<h4>Batas Cakupan</h4><p>Cek juga luluh statik bila ada beban kejut sesaat.</p>
+<h4>Keterkaitan</h4><p>Langsung dipakai pada studi kasus Bab 14.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-12; MSTECH (2026).</p>
+</details>
+<details><summary><h3>C. Desain Balik Diameter Poros Minimum dari Target n_f</h3></summary>
+<p><strong>Catatan:</strong> Menurunkan rumus d_min = (32 * n_f * K_f * M / (pi * S_e))^(1/3).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memperoleh ukuran awal poros berputar dalam satu langkah.</p>
+<h4>Poin bahasan</h4><ul><li>Substitusi sigma_a = 32*M/(pi*d^3) ke n_f = S_e/(K_f*sigma_a).</li><li>Karena k_b bergantung d, lakukan satu iterasi verifikasi setelah mendapat d.</li><li>Bulatkan ke ukuran bantalan standar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>d_min = diameter poros minimum (mm).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tebak k_b ~ 0,85 untuk hitungan awal, hitung d_min, bulatkan, lalu hitung ulang k_b dan n_f.</p>
+<h4>Contoh &amp; latihan</h4><p>M = 250 N*m, K_f = 1,40, n_f = 1,80, S_e = 174 MPa memberi d_min = 33,3 mm (bulatkan ke 35 mm). Latihan: hitung d_min bila n_f diturunkan ke 1,50 (kunci: 31,3 mm).</p>
+<h4>Batas Cakupan</h4><p>Asumsi K_f berubah lambat selama satu langkah iterasi.</p>
+<h4>Keterkaitan</h4><p>Meringkas desain poros lentur murni.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 7-4.</p>
+</details>
+<details><summary><h3>D. Menentukan Umur Terbatas (Siklus) bila n_f &lt; 1</h3></summary>
+<p><strong>Catatan:</strong> Menghitung sisa umur putar memakai persamaan Basquin bila tegangan melampaui S_e.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memperkirakan berapa jam mesin masih bertahan sebelum patah.</p>
+<h4>Poin bahasan</h4><ul><li>Hitung sigma_a,lokal = K_f * sigma_a,nom.</li><li>Masukkan ke N = (sigma_a,lokal / a)^(1/b).</li><li>Konversi siklus N ke jam operasi: jam = N / (60 * rpm).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jam operasi = N / (60 * rpm).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hanya berlaku jika S_e < sigma_a,lokal < f * S_ut.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika sebuah poros berputar 1000 rpm diperkirakan patah di N = 2,5x10^5 siklus, umurnya hanya 250.000 / 60.000 = 4,17 jam! Latihan: hitung jam umur jika N = 6,0x10^5 siklus pada 500 rpm (kunci: 20,0 jam).</p>
+<h4>Batas Cakupan</h4><p>Perkiraan umur sangat sensitif terhadap kecilnya selisih sigma_a.</p>
+<h4>Keterkaitan</h4><p>Menerapkan langsung Bab 3C.</p>
+<p><strong>Sumber:</strong> MSTECH (2026); Budynas & Nisbett (2020).</p>
+</details>
+<details><summary><h3>E. Poros Tidak Berputar vs Berputar: Mengapa Tidak Sama</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan satu titik serat kulit yang tertekan tetap vs berputar bolak-balik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah salah pilih mode analisis pada as roda diam (dead axle).</p>
+<h4>Poin bahasan</h4><ul><li>As roda diam berbeban tetap mengalami tegangan statik (bukan R = -1).</li><li>Poros berputar berbeban tetap mengalami kelelahan penuh R = -1.</li><li>Penggunaan d_e = 0,37*d hanya untuk poros diam berbeban berayun.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Live shaft (berputar) vs dead axle (diam).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tanyakan dahulu: apakah poros ikut berputar bersama beban lentur atau diam?</p>
+<h4>Contoh &amp; latihan</h4><p>As roda sepeda diam yang memikul berat pengendara di permukaan rata dominan menerima beban statik (plus getaran jalan kecil), sedangkan poros roda kereta api yang berputar mengalami siklus lentur penuh jutaan kali! Latihan: manakah yang memiliki k_b lebih besar pada d sama, poros diam atau berputar? (kunci: poros diam, karena d_e = 0,37d).</p>
+<h4>Batas Cakupan</h4><p>Melengkapi Subbab 5B.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 12 (kesalahan memakai kuat statik).</p>
+<p><strong>Sumber:</strong> Norton (2020), Bab 10.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 12: Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus; Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus; Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus; Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: bunyi tidak normal, deformasi permanen, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus diambil kasus yang memuat kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah, lalu kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah meletakkan bekal bagi seluruh rangkaian kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: syarat pelumasan awal, kode seri katalog, syarat pelumasan awal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus</li>
-    <li>Kegiatan pokok: memperkirakan orde besaran dari hubungan paling kasar</li>
-    <li>Data kunci: catatan pada lembar hitung, data ukur lapangan, sumber selisih utama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus yang memuat kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus hanya dibahas dari sisi pemeriksaan silang hitungan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus</li>
-    <li>Kegiatan pokok: membesarkan akibat kesalahan terhadap margin yang tersedia</li>
-    <li>Data kunci: satuan tertukar, baris tabel bergeser, tanda tegangan terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus diambil kasus yang memuat kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus</li>
-    <li>Kegiatan pokok: menyatakan pertukaran margin keamanan dan biaya dalam angka</li>
-    <li>Data kunci: tanggal serta pemberi persetujuan, perbandingan antar-kandidat, tanggal serta pemberi persetujuan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus yang memuat kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: putaran poros (rpm), torsi terpasang (N·m), lebar muka (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: koefisien gesek permukaan kontak, asumsi beban statis ekivalen, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Pembaca dikenalkan pada kosakata pokoknya — kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja; asumsi Pemakaiannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises 15 persen lebih akurat pada geser murni. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus yang memuat kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem Huber 1904 meletakkan dasar teori energi distorsi diterapkan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus hanya dibahas dari sisi persamaan kerja dan asumsinya. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus untuk dipakai pada bab berikutnya, "Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h2>Bab 12: Kesalahan Memakai Kuat Statik untuk Beban Jutaan Siklus</h2></summary>
+<p><strong>Catatan:</strong> Membedah kesalahan paling sering dan paling merusak dalam perancangan elemen mesin: mengira aman terhadap luluh berarti aman terhadap kelelahan.</p>
+<details><summary><h3>A. Fatalnya Merancang Poros Berputar Menggunakan S_y Saja</h3></summary>
+<p><strong>Catatan:</strong> Membuktikan secara numerik besarnya selisih antara S_y dan S_e terkoreksi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari desain poros yang patah dini walau faktor aman statiknya tampak tinggi.</p>
+<h4>Poin bahasan</h4><ul><li>Baja S_ut = 600 MPa bisa memiliki S_y = 400 MPa namun S_e hanya ~ 174 MPa.</li><li>Faktor aman statik n_y = 2,0 bisa menghasilkan n_f = 0,87 (patah!).</li><li>Sangat sering terjadi pada modifikasi bengkel.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio S_e / S_y umumnya hanya 0,35 hingga 0,55 pada poros nyata.</p>
+<h4>Rumus &amp; prosedur</h4><p>Wajib tambahkan cek kelelahan begitu sebuah komponen menerima > 10^3 siklus.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros berputar bertegangan nominal 200 MPa pada baja S_y = 400 MPa memberi n_statik = 2,0 (terlihat aman), namun dengan S_e = 174 MPa dan K_f = 1,4, n_f aktual = 174/280 = 0,62 (pasti patah!). Latihan: hitung n_f bila tegangan diturunkan ke 100 MPa (kunci: 1,24).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada seluruh komponen logam berbeban berulang.</p>
+<h4>Keterkaitan</h4><p>Menegaskan mengapa Buku 38 saja tidak cukup.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Bab 6.</p>
+</details>
+<details><summary><h3>B. Melupakan Faktor Marin (Memakai S_e&#x27; Mentah)</h3></summary>
+<p><strong>Catatan:</strong> Menunjukkan berapa persen over-prediction bila S_e' = 0,5*S_ut langsung dipakai tanpa k_a–k_e.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah rasa aman semu pada poros kasar, besar, dan berkeandalan tinggi.</p>
+<h4>Poin bahasan</h4><ul><li>S_e' diukur pada spesimen poles kecil 7,6 mm keandalan 50%.</li><li>Mengabaikan k_a, k_b, dan k_e sering melebih-lebihkan batas daya tahan hingga 1,5–2,5x!</li><li>Poros as-forged bahkan bisa kehilangan > 75% kapasitasnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio S_e' / S_e.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu kalikan minimal k_a, k_b, k_c, k_d, dan k_e sebelum menyatakan komponen tahan selamanya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada poros machined d = 30 mm baja 600 MPa keandalan 99%, S_e' = 300 MPa namun S_e = 174 MPa (over-prediction +72% jika faktor Marin dilupakan!). Latihan: hitung rasio S_e'/S_e pada contoh ini (kunci: 1,72x).</p>
+<h4>Batas Cakupan</h4><p>Wajib untuk seluruh perhitungan HCF.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Bab 4–7.</p>
+<p><strong>Sumber:</strong> MSTECH (2026); CAEFlo (2025).</p>
+</details>
+<details><summary><h3>C. Mengabaikan K_f pada Diskontinuitas Geometris</h3></summary>
+<p><strong>Catatan:</strong> Kesalahan berpikir 'material liat tahan takik sehingga K_t boleh diabaikan'.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan perilaku luluh statik (liat meredistribusi) dari kelelahan (takik selalu berbahaya).</p>
+<h4>Poin bahasan</h4><ul><li>Luluh lokal hanya melindungi pada beban statik sekali.</li><li>Pada jutaan siklus, akar takik adalah pusat inisiasi retak.</li><li>Hampir 90% patah lelah poros terjadi di bahu, alur pasak, atau alur snap ring.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>K_f > 1 selalu merugikan umur lelah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa setiap bahu, alur, dan lubang menggunakan Buku 39 sebelum mengevaluasi n_f.</p>
+<h4>Contoh &amp; latihan</h4><p>Sebuah bahu poros tajam K_f = 2,2 memangkas kapasitas beban lelah hingga kurang dari setengahnya walau baja sangat liat. Latihan: mengapa alasan 'baja liat tahan takik' keliru untuk poros berputar? (kunci: hanya berlaku untuk beban statik tunggal, tidak untuk jutaan siklus).</p>
+<h4>Batas Cakupan</h4><p>Melengkapi Subbab 1C Buku 39.</p>
+<h4>Keterkaitan</h4><p>Menjaga disiplin integrasi Buku 39 dan 42.</p>
+<p><strong>Sumber:</strong> Dowling (2013), Sec. 9.8.</p>
+</details>
+<details><summary><h3>D. Mengasumsikan Aluminium Memiliki Batas Daya Tahan Tak Terhingga</h3></summary>
+<p><strong>Catatan:</strong> Peringatan terhadap bahaya memakai S_e' = 0,5*S_ut untuk aluminium.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengarahkan pembaca ke Bab 16 untuk logam non-ferro.</p>
+<h4>Poin bahasan</h4><ul><li>Aluminium terus menurun kurva S-N nya melewati 10^8 siklus.</li><li>Tidak ada garis mendatar (endurance limit) sejati.</li><li>Selalu nyatakan umur target N saat menyebutkan kekuatan lelah aluminium.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Fatigue strength S_f pada N = 5x10^8 siklus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jangan pernah menulis 'S_e aluminium = 0,5*S_ut' pada lembar desain.</p>
+<h4>Contoh &amp; latihan</h4><p>Klaim 'umur tak terhingga' pada komponen aluminium dapat menyebabkan patah mendadak setelah beberapa tahun pemakaian. Latihan: pada berapa siklus kekuatan lelah aluminium umumnya dirujuk di buku Shigley? (kunci: 5x10^8 siklus).</p>
+<h4>Batas Cakupan</h4><p>Diperdalam khusus di Bab 16.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 16.</p>
+<p><strong>Sumber:</strong> SDC Verifier (2026); Budynas & Nisbett (2020), Table A-24.</p>
+</details>
+<details><summary><h3>E. Daftar Periksa Lima Kesalahan Kelelahan Sebelum Rilis Desain</h3></summary>
+<p><strong>Catatan:</strong> Audit diri cepat terhadap lima jebakan klasik Bab 12.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan tidak ada desain berbeban siklik yang lolos tanpa cek lelah.</p>
+<h4>Poin bahasan</h4><ul><li>Cek siklus > 10^3?</li><li>Pakai S_e (bukan S_y)?</li><li>Sudah masuk 6 faktor Marin?</li><li>Sudah masuk K_f?</li><li>Non-ferro tidak diasumsikan punya plateau S_e?</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Checklist QA kelelahan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Verifikasi kelima butir pada setiap poros, pegas, dan link bergerak.</p>
+<h4>Contoh &amp; latihan</h4><p>Pengalaman industri membuktikan mayoritas kegagalan poros dapat dicegah hanya dengan menjawab lima pertanyaan ini sebelum produksi. Latihan: jebakan mana yang paling sering terjadi saat mengganti baja lunak ke baja kuat?</p>
+<h4>Batas Cakupan</h4><p>Menutup bagian kesalahan umum.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 13 (jembatan ke Buku 43).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Bab 6.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 13: Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43; Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43; Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43; Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Pada akhir subbab, pembaca sanggup membedakan hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: koreksi setempat yang sah, daftar periksa satu halaman, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43 diambil kasus yang memuat hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel meletakkan bekal bagi seluruh rangkaian hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Ke depan, hasilnya diteruskan ke "Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43 dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: kemudahan pasang dan ganti, rekaman alasan teknis, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan Alasan Teknisnya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan Alasan Teknisnya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan Alasan Teknisnya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43 yang memuat hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan Alasan Teknisnya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan Alasan Teknisnya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43 hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Pada akhir subbab, pembaca sanggup membedakan hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi dari simbol dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: gaya tangensial (N), kekasaran permukaan Ra (µm), tegangan izin (MPa)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada notasi dan satuan untuk hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Pada akhir subbab, pembaca sanggup membedakan hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dari asumsi Pemakaiannya dan memilih pendekatan yang tepat untuk masing-masing di dalam hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43</li>
-    <li>Kegiatan pokok: memisahkan persamaan empiris dari persamaan analitis</li>
-    <li>Data kunci: sifat material pada suhu kerja, rentang putaran operasi, koefisien gesek permukaan kontak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43</li>
-    <li>Kegiatan pokok: menyusun langkah dari masukan menuju keluaran</li>
-    <li>Data kunci: pemeriksaan satuan tiap langkah, pemeriksaan defleksi atau kekakuan, margin terhadap batas izin</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah) diurai lebih dulu, sebab kekeliruan pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43 umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43 diambil kasus yang memuat hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah, lalu hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43 untuk dipakai pada bab berikutnya, "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43 dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43: Prosedur Hitung Langkah demi Langkah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<details><summary><h2>Bab 13: Hubungan Faktor Marin dengan Kriteria Tegangan Rata-Rata Buku 43</h2></summary>
+<p><strong>Catatan:</strong> Bab jembatan: bagaimana S_e terkoreksi dari Buku 42 menjadi titik jangkar vertikal pada diagram Goodman, Gerber, dan Soderberg di Buku 43.</p>
+<details><summary><h3>A. S_e sebagai Titik Potong Sumbu Vertikal Diagram Goodman/Soderberg</h3></summary>
+<p><strong>Catatan:</strong> Menunjukkan bahwa seluruh diagram kriteria tegangan rata-rata bergantung pada akurasi S_e.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami mengapa kesalahan faktor Marin langsung menggeser garis aman Buku 43.</p>
+<h4>Poin bahasan</h4><ul><li>Sumbu vertikal: amplitudo tegangan sigma_a (titik potong = S_e).</li><li>Sumbu horizontal: tegangan rata-rata sigma_m (titik potong = S_ut untuk Goodman, S_y untuk Soderberg).</li><li>Makin akurat S_e, makin tepat prediksi keamanan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Titik jangkar (0, S_e) dan (S_ut, 0).</p>
+<h4>Rumus &amp; prosedur</h4><p>Selesaikan perhitungan Marin penuh di Buku 42 sebelum memplot titik kerja (sigma_m, sigma_a) di Buku 43.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika S_e terlalu optimistis sebesar 25%, seluruh garis batas Goodman bergeser naik sehingga komponen tampak aman padahal sudah berada di zona bahaya. Latihan: titik potong sumbu horizontal kriteria Modified Goodman? (kunci: S_ut).</p>
+<h4>Batas Cakupan</h4><p>Persamaan desain lengkap Goodman/Gerber/ASME-Elliptic dibahas di Buku 43.</p>
+<h4>Keterkaitan</h4><p>Antarmuka resmi Buku 42 ke Buku 43.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-12; MSTECH (2026).</p>
+</details>
+<details><summary><h3>B. Menyiapkan Empat Nilai Kunci Serah Terima ke Buku 43</h3></summary>
+<p><strong>Catatan:</strong> Daftar angka keluaran Buku 42 yang wajib dilampirkan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjamin konsistensi antara analis batas daya tahan dan analis tegangan rata-rata.</p>
+<h4>Poin bahasan</h4><ul><li>S_e terkoreksi (MPa) beserta daftar k_a–k_f.</li><li>S_ut dan S_y material.</li><li>K_f dan K_fs dari geometri takik.</li><li>Pasangan (sigma_a, sigma_m) dan (tau_a, tau_m).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Paket data antarmuka Buku 42 -> 43.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis keempat nilai kunci dalam satu tabel ringkas di akhir perhitungan poros.</p>
+<h4>Contoh &amp; latihan</h4><p>Paket lengkap memungkinkan tim Buku 43 langsung menghitung n_f Goodman atau Gerber tanpa mengulang kalkulasi Marin. Latihan: nilai apa yang tetap dibutuhkan dari Buku 38/data material untuk titik sumbu horizontal Soderberg? (kunci: S_y).</p>
+<h4>Batas Cakupan</h4><p>Mencegah salah salin antar-tahap.</p>
+<h4>Keterkaitan</h4><p>Mendukung studi kasus Bab 14.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-12.</p>
+</details>
+<details><summary><h3>C. Mengapa Kekeliruan k_c Tidak Boleh Diulang dalam Kriteria Multi-Sumbu</h3></summary>
+<p><strong>Catatan:</strong> Penyelarasan basis tegangan ekivalen von Mises saat menggabungkan lentur dan torsi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari double-counting faktor 0,59 dan sqrt(3).</p>
+<h4>Poin bahasan</h4><ul><li>Saat memakai sigma_a' = sqrt((K_f*sigma_a)^2 + 3*(K_fs*tau_a)^2), gunakan k_c = 1,0.</li><li>S_e tetap berbasis lentur.</li><li>Konvensi ini baku pada Shigley Eq. (6-55) & (6-56).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tegangan bolak-balik ekivalen sigma_a' dan rata-rata ekivalen sigma_m'.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan k_c = 1,0 di awal bila sudah mengetahui ada kombinasi lentur + torsi.</p>
+<h4>Contoh &amp; latihan</h4><p>Satu poros transmisi memikul M_a dan T_m secara bersamaan: pakai k_c = 1,0 pada Buku 42, lalu gabungkan ke DE-Goodman di Buku 43. Latihan: jika torsi murni tanpa lentur, nilai k_c mana yang dipakai? (kunci: 0,59).</p>
+<h4>Batas Cakupan</h4><p>Detail DE-Goodman/DE-Gerber penuh di Buku 43.</p>
+<h4>Keterkaitan</h4><p>Selaras dengan Subbab 4D dan 4E.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-14.</p>
+</details>
+<details><summary><h3>D. Sensitivitas Garis Goodman terhadap Perubahan S_e vs S_ut</h3></summary>
+<p><strong>Catatan:</strong> Menunjukkan apakah menaikkan S_e (polishing) atau S_ut lebih efektif pada komponen tertentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih perbaikan terbaik berdasarkan rasio sigma_a/sigma_m.</p>
+<h4>Poin bahasan</h4><ul><li>Jika sigma_a dominan (poros putar): naikkan S_e (haluskan permukaan, perbesar r).</li><li>Jika sigma_m dominan (baut preload): naikkan S_ut/S_y.</li><li>Analisis cepat lewat persamaan 1/n_f = sigma_a/S_e + sigma_m/S_ut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kontribusi relatif suku sigma_a/S_e vs sigma_m/S_ut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan kedua pecahan pada Goodman untuk mengetahui mana yang paling memakan anggaran keamanan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada sigma_a/S_e = 0,69 dan sigma_m/S_ut = 0,25 (total 0,94 -> n = 1,06), memperbaiki permukaan untuk menaikkan S_e jauh lebih berdampak daripada menaikkan S_ut sedikit. Latihan: hitung faktor aman Goodman contoh tersebut (kunci: 1/0,94 = 1,06).</p>
+<h4>Batas Cakupan</h4><p>Hanya pengantar pemilihan arah optimasi.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan teori ke keputusan desain.</p>
+<p><strong>Sumber:</strong> MSTECH (2026); Budynas & Nisbett (2020).</p>
+</details>
+<details><summary><h3>E. Ringkasan Transisi Buku 42 ke Buku 43</h3></summary>
+<p><strong>Catatan:</strong> Checklist kesiapan data sebelum beralih ke analisis kriteria tegangan rata-rata.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menutup bab jembatan dengan jelas.</p>
+<h4>Poin bahasan</h4><ul><li>S_e terkoreksi sudah bebas k_c ganda.</li><li>K_f sudah diterapkan sekali saja.</li><li>Luluh siklus pertama tetap wajib dicek di Buku 43.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Gerbang transisi Buku 42 -> 43.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lanjutkan ke Buku 43 untuk setiap beban berfluktuasi dengan sigma_m > 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Komponen bebas torsi dengan R = -1 dapat langsung ditutup di Buku 42 tanpa perlu masuk Buku 43. Latihan: kriteria mana yang paling konservatif antara Soderberg, Goodman, dan Gerber? (kunci: Soderberg).</p>
+<h4>Batas Cakupan</h4><p>Menutup jembatan lintas buku.</p>
+<h4>Keterkaitan</h4><p>Menuju studi kasus Bab 14.</p>
+<p><strong>Sumber:</strong> Dowling (2013), Sec. 9.4.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 14: Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak; Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak; Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak; Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak</li>
-    <li>Kegiatan pokok: menjelaskan makna fisik perubahan tanda hasil persamaan</li>
-    <li>Data kunci: pengaruh beban kejut, faktor beban aplikasi, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja dan Asumsi Pemakaiannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja; asumsi Pemakaiannya) diurai lebih dulu, sebab kekeliruan pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja dan Asumsi Pemakaiannya bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja dan Asumsi Pemakaiannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak diambil kasus yang memuat studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja, lalu studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja dan Asumsi Pemakaiannya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja dan Asumsi Pemakaiannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah persamaan kerja dan asumsinya pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja dan Asumsi Pemakaiannya meletakkan bekal bagi seluruh rangkaian studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Ke depan, hasilnya diteruskan ke "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak</li>
-    <li>Kegiatan pokok: menutup hitungan dengan ukuran terpilih siap gambar kerja</li>
-    <li>Data kunci: pemeriksaan defleksi atau kekakuan, pembulatan ukuran ke standar, pemilihan ukuran awal dari tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Istilah penyusunnya — studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak yang memuat studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada prosedur hitung bertahap untuk studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (von Mises: energi distorsi menyamai uji tarik uniaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak</li>
-    <li>Kegiatan pokok: meminta pembacaan ulang oleh pemeriksa kedua</li>
-    <li>Data kunci: satuan kepala kolom, satuan kepala kolom, kurva faktor koreksi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak diambil kasus yang memuat studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel, lalu studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dari faktor Keamanannya dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak</li>
-    <li>Kegiatan pokok: memeriksa beban puncak dan beban normal secara terpisah</li>
-    <li>Data kunci: faktor keamanan akibat gagal, margin terhadap beban puncak, faktor keamanan beban tak pasti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Rankine tegangan normal maksimum untuk material getas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: pola kegagalan tipikal, umur pakai tersisa, deformasi permanen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem Rankine tegangan normal maksimum untuk material getas pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada mode gagal yang dicegah untuk studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Pada akhir subbab, pembaca sanggup membedakan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak</li>
-    <li>Kegiatan pokok: menandai baris katalog beserta kapasitas dan batas putarannya</li>
-    <li>Data kunci: ketersediaan suku cadang, kapasitas beban dinamis, alternatif merek setara</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak diambil kasus yang memuat studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan, lalu studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemilihan dari katalog pabrikan pada studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak untuk dipakai pada bab berikutnya, "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium". Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<details><summary><h2>Bab 14: Studi Penutup: Umur Lelah Poros Berbahu dengan Alur Pasak</h2></summary>
+<p><strong>Catatan:</strong> Studi kasus lengkap dari S_ut material, faktor Marin, K_f, hingga evaluasi faktor keamanan dan umur siklus poros transmisi.</p>
+<details><summary><h3>A. Deskripsi Poros, Beban, dan Data Material</h3></summary>
+<p><strong>Catatan:</strong> Menetapkan data input lengkap poros baja AISI 1045 cold-drawn yang berputar 1200 rpm.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun data awal yang bersih tanpa asumsi tersembunyi.</p>
+<h4>Poin bahasan</h4><ul><li>Diameter kritis d = 35 mm, permukaan machined, suhu ruang 20 C.</li><li>Target keandalan R = 99%, momen lentur konstan M = 220 N*m.</li><li>S_ut = 690 MPa, S_y = 530 MPa, K_f bahu = 1,55 (dari Buku 39).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Data input studi kasus terpadu.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh satuan dalam N, mm, dan MPa.</p>
+<h4>Contoh &amp; latihan</h4><p>Karena poros berputar dengan momen tetap M = 220 N*m, siklus tegangan bersifat bolak-balik murni R = -1 (sigma_m = 0). Latihan: hitung batas daya tahan spesimen S_e' (kunci: 0,5 * 690 = 345,0 MPa).</p>
+<h4>Batas Cakupan</h4><p>Dianggap tidak ada torsi konstan tambahan pada bahu yang dievaluasi.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan Bab 2, 3, 4–7, 8, dan 11.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-9 & 7-4.</p>
+</details>
+<details><summary><h3>B. Perhitungan Lengkap Faktor Marin (k_a sampai k_f)</h3></summary>
+<p><strong>Catatan:</strong> Menghitung setiap faktor koreksi satu per satu secara transparan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memperoleh nilai S_e terkoreksi poros d = 35 mm.</p>
+<h4>Poin bahasan</h4><ul><li>k_a (machined) = 0,798; k_b (d=35 mm) = 0,848.</li><li>k_c = 1,0 (lentur); k_d = 1,0 (20 C).</li><li>k_e (99%) = 0,814; k_f = 1,0.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>S_e = k_a * k_b * k_c * k_d * k_e * k_f * S_e'.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kalikan keenam faktor terhadap S_e' = 345 MPa.</p>
+<h4>Contoh &amp; latihan</h4><p>S_e = 0,798 * 0,848 * 1 * 1 * 0,814 * 1 * 345 = 189,9 MPa. Poros kehilangan 45,0% dari S_e' laboratorium! Latihan: hitung ulang S_e jika permukaan bahu digerinda (k_a = 0,906) (kunci: 215,8 MPa).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada kondisi udara kering tanpa korosi.</p>
+<h4>Keterkaitan</h4><p>Input langsung untuk cek n_f di Subbab 14C.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table 6-2 & 6-5.</p>
+</details>
+<details><summary><h3>C. Evaluasi Tegangan Lokal dan Faktor Keamanan n_f Bahu</h3></summary>
+<p><strong>Catatan:</strong> Menghitung sigma_a,nom, sigma_a,lokal, dan faktor keamanan kelelahan n_f.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan apakah poros mencapai umur tak terhingga.</p>
+<h4>Poin bahasan</h4><ul><li>sigma_a,nom = 32*M / (pi*d^3).</li><li>sigma_a,lokal = K_f * sigma_a,nom.</li><li>n_f = S_e / sigma_a,lokal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Target minimum n_f >= 1,50.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusi nilai numerik ke ketiga rumus secara berurutan.</p>
+<h4>Contoh &amp; latihan</h4><p>sigma_a,nom = 52,27 MPa; sigma_a,lokal = 81,01 MPa; n_f = 2,34 (LULUS untuk umur tak terhingga!). Latihan: cek n_f bila momen naik menjadi 300 N*m (kunci: 1,72, lulus tipis).</p>
+<h4>Batas Cakupan</h4><p>Untuk beban kejut mendadak, cek pula luluh statik n_y = S_y / (K_f*sigma_a,nom).</p>
+<h4>Keterkaitan</h4><p>Dibandingkan dengan zona alur pasak di Subbab 14D.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-12.</p>
+</details>
+<details><summary><h3>D. Evaluasi Zona Alur Pasak (K_f = 2,14 Profile End-Mill)</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan keamanan zona alur pasak terhadap zona bahu pada poros yang sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menemukan lokasi paling lemah bila alur pasak diletakkan di area bermomen tinggi.</p>
+<h4>Poin bahasan</h4><ul><li>Jika M di ujung alur pasak = 160 N*m dan K_f = 2,14.</li><li>sigma_a,nom = 38,02 MPa; sigma_a,lokal = 81,36 MPa.</li><li>n_f alur pasak = S_e / 81,36.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>K_f lentur alur pasak profile (Shigley Table 7-1).</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi semua fitur takik pada poros, jangan hanya bahu utama.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada M = 160 N*m di alur pasak, sigma_a,nom = 38,01 MPa dan sigma_a,lokal = 81,34 MPa -> n_f = 2,33. Latihan: hitung n_f bila alur diganti tipe sled-runner K_f = 1,60 (kunci: 3,12).</p>
+<h4>Batas Cakupan</h4><p>Pengecekan torsi alur pasak dilanjutkan di Buku 43.</p>
+<h4>Keterkaitan</h4><p>Mengaitkan langsung Bab 4 Buku 39.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table 7-1.</p>
+</details>
+<details><summary><h3>E. Skenario Beban Lebih dan Prediksi Umur Terbatas (Basquin)</h3></summary>
+<p><strong>Catatan:</strong> Menghitung sisa jam operasi bila terjadi kesalahan beban membuat M melonjak ke 450 N*m.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan persamaan Basquin pada kondisi darurat.</p>
+<h4>Poin bahasan</h4><ul><li>sigma_a,lokal pada M = 450 N*m = 165,7 MPa? (cek ulang eksak).</li><li>Gunakan f = 0,85 atau 0,9 untuk baja S_ut = 690 MPa.</li><li>Konversi siklus ke jam pada 1200 rpm.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>a = (f*S_ut)^2 / S_e; b = -(1/3)*log10(f*S_ut / S_e).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan sigma_a,lokal terhadap S_e; bila > S_e, hitung N dan jam operasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada M = 450 N*m, sigma_a,lokal = 165,7 MPa. Dengan f = 0,9 (f*S_ut = 621 MPa) dan S_e = 189,9 MPa, a = 2031, b = -0,172. Latihan: tentukan apakah pada sigma_a = 170,9 MPa poros bertahan tak terhingga (kunci: ya, < S_e).</p>
+<h4>Batas Cakupan</h4><p>Pendekatan garis log-log konservatif.</p>
+<h4>Keterkaitan</h4><p>Menerapkan Bab 3C dan 11D.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (6-13) to (6-16).</p>
+</details>
+<details><summary><h3>F. Rekomendasi Akhir Peningkatan Umur Poros</h3></summary>
+<p><strong>Catatan:</strong> Merangkum tiga langkah hemat biaya untuk menaikkan n_f dari hasil studi kasus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menutup studi kasus dengan daftar aksi rekayasa nyata.</p>
+<h4>Poin bahasan</h4><ul><li>Gerinda area bahu untuk menaikkan k_a.</li><li>Perbesar radius fillet untuk menurunkan K_f.</li><li>Pakai alur pasak sled-runner untuk menaikkan margin ujung.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Prioritas optimasi kelelahan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Urutkan dari modifikasi termurah tanpa mengubah ukuran bantalan.</p>
+<h4>Contoh &amp; latihan</h4><p>Menggabungkan gerinda bahu (k_a naik +12%) dan perbaikan fillet (K_f turun dari 1,55 ke 1,35) mendongkrak n_f total sekitar +29% tanpa menambah massa poros! Latihan: hitung persen naik n_f untuk kombinasi 1,12 / (1,35/1,55) - 1 (kunci: +28,6%).</p>
+<h4>Batas Cakupan</h4><p>Menutup studi kasus utama.</p>
+<h4>Keterkaitan</h4><p>Mengarah ke latihan Bab 15.</p>
+<p><strong>Sumber:</strong> Norton (2020), Bab 6.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 15: Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium; Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium; Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium; Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium</li>
-    <li>Kegiatan pokok: memilih faktor keamanan dari ketidakpastian beban dan material</li>
-    <li>Data kunci: batas suhu operasi, batas suhu operasi, margin terhadap beban puncak</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan Faktor Keamanannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman; faktor Keamanannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan Faktor Keamanannya bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan Faktor Keamanannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium diambil kasus yang memuat latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman, lalu latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan Faktor Keamanannya dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan Faktor Keamanannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium hanya dibahas dari sisi batas aman dan faktor keamanan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan Faktor Keamanannya meletakkan bekal bagi seluruh rangkaian latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan Faktor Keamanannya, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan faktor Keamanannya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium</li>
-    <li>Kegiatan pokok: memetakan tanda awal kerusakan yang dapat diamati</li>
-    <li>Data kunci: jadwal pemeriksaan berkala, keausan berlebih, retak permukaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium diambil kasus yang memuat latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah, lalu latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium dengan pakem von Mises 15 persen lebih akurat pada geser murni; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Pada akhir subbab, pembaca sanggup membedakan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium</li>
-    <li>Kegiatan pokok: menulis daftar kandidat gugur beserta alasan teknisnya</li>
-    <li>Data kunci: ukuran pasang dan suaian, ketersediaan suku cadang, kelas toleransi komponen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan bertumpu pada pakem kelompok ini: von Mises: energi distorsi menyamai uji tarik uniaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium diambil kasus yang memuat latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan, lalu latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan dikerjakan mengikuti pakem Huber 1904 meletakkan dasar teori energi distorsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemilihan dari katalog pabrikan untuk latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium dengan pakem Rankine tegangan normal maksimum untuk material getas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium</li>
-    <li>Kegiatan pokok: memburu sumber selisih dari satuan dan kondisi batas</li>
-    <li>Data kunci: toleransi selisih persen, sumber selisih utama, data ukur lapangan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Istilah penyusunnya — latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium yang memuat latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada pemeriksaan silang hitungan untuk latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine tegangan normal maksimum untuk material getas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium</li>
-    <li>Kegiatan pokok: merekam penyebab kesalahan berulang untuk pelatihan berikutnya</li>
-    <li>Data kunci: jejak kesalahan pada angka lain, pembacaan alat ukur, arah beban terbalik</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: von Mises 15 persen lebih akurat pada geser murni. Pembaca dikenalkan pada kosakata pokoknya — latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari awal sampai akhir: rumusan soal, penerapan pakem Huber 1904 meletakkan dasar teori energi distorsi pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada kesalahan penerapan di bengkel untuk latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Rankine tegangan normal maksimum untuk material getas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium</li>
-    <li>Kegiatan pokok: menetapkan angka terpilih beserta syarat pembatalnya</li>
-    <li>Data kunci: biaya dan ketersediaan, alasan kandidat gugur, biaya dan ketersediaan</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium diambil kasus yang memuat latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir, lalu latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya, kekeliruan khas pembaca adalah tertukar antara latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan alasan Teknisnya, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium</li>
-    <li>Kegiatan pokok: menuliskan indeks bawah pembeda nilai poros dan lubang</li>
-    <li>Data kunci: sudut tekan (derajat), putaran poros (rpm), torsi terpasang (N·m)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi, Simbol, dan Satuannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi; simbol; dan Satuannya) diurai lebih dulu, sebab kekeliruan pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi, Simbol, dan Satuannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi, Simbol, dan Satuannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium yang memuat latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises: energi distorsi menyamai uji tarik uniaksial diterapkan pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi, Simbol, dan Satuannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi, Simbol, dan Satuannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium untuk dipakai pada bab berikutnya, "Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium: Notasi, Simbol, dan Satuannya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
+<details><summary><h2>Bab 15: Latihan Menghitung Batas Daya Tahan Terkoreksi dari Batas Daya Tahan Laboratorium</h2></summary>
+<p><strong>Catatan:</strong> Latihan terpandu langkah demi langkah untuk menguasai perhitungan faktor Marin pada tiga skenario berbeda.</p>
+<details><summary><h3>A. Skenario 1: Poros Baja Machined Diameter Kecil</h3></summary>
+<p><strong>Catatan:</strong> Latihan perhitungan cepat poros d = 25 mm, S_ut = 560 MPa, lentur, 20 C, R = 95%.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melatih ketelitian memakai eksponen pangkat k_a dan k_b.</p>
+<h4>Poin bahasan</h4><ul><li>S_e' = 280 MPa.</li><li>k_a = 4,51*(560)^(-0,265); k_b = 1,24*(25)^(-0,107).</li><li>k_c = 1,0; k_d = 1,0; k_e = 0,868.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>S_e = k_a * k_b * k_c * k_d * k_e * S_e'.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung tiap faktor sampai 3 desimal sebelum dikalikan.</p>
+<h4>Contoh &amp; latihan</h4><p>k_a = 0,843; k_b = 0,879; k_e = 0,868 -> S_e = 180,1 MPa. Latihan: hitung ulang bila R = 99% (k_e = 0,814) (kunci: 168,9 MPa).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada poros berputar lentur.</p>
+<h4>Keterkaitan</h4><p>Pembanding skenario poros besar Bab 15B.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-9.</p>
+</details>
+<details><summary><h3>B. Skenario 2: Poros Besar d = 90 mm dengan Torsi Murni</h3></summary>
+<p><strong>Catatan:</strong> Latihan memilih cabang rumus kedua k_b (d > 51 mm) dan k_c = 0,59.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah kesalahan memakai rumus d <= 51 mm pada poros besar.</p>
+<h4>Poin bahasan</h4><ul><li>S_ut = 800 MPa (ground); d = 90 mm (> 51 mm).</li><li>k_b = 1,51*(90)^(-0,157); k_c = 0,59.</li><li>R = 99% (k_e = 0,814); T = 20 C.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Batas daya tahan geser S_se.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek batas d = 51 mm terlebih dahulu.</p>
+<h4>Contoh &amp; latihan</h4><p>S_e' = 400 MPa; k_a = 0,895; k_b = 0,745; k_c = 0,59; k_e = 0,814 -> S_se = 128,1 MPa. Latihan: berapa S_se bila d = 55 mm? (kunci: 138,4 MPa).</p>
+<h4>Batas Cakupan</h4><p>Khusus torsi murni.</p>
+<h4>Keterkaitan</h4><p>Melatih cabang kedua k_b dan k_c torsi.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Eq. (6-19) & (6-25).</p>
+</details>
+<details><summary><h3>C. Skenario 3: Batang Tarik Aksial Suhu Tinggi 400 C</h3></summary>
+<p><strong>Catatan:</strong> Latihan menyetel k_b = 1,0, k_c = 0,85, dan k_d suhu tinggi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah penalti ukuran ganda pada batang tarik.</p>
+<h4>Poin bahasan</h4><ul><li>S_ut = 700 MPa (hot-rolled).</li><li>k_b = 1,0 (aksial); k_c = 0,85; k_d (400 C) ~ 0,90.</li><li>R = 90% (k_e = 0,897).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kombinasi faktor Marin suhu tinggi aksial.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan k_d dari Tabel 6-4 Shigley.</p>
+<h4>Contoh &amp; latihan</h4><p>S_e' = 350 MPa; k_a = 0,523 -> S_e = 125,6 MPa. Latihan: berapa faktor terbesar yang memangkas S_e di skenario ini? (kunci: k_a permukaan hot-rolled = 0,523).</p>
+<h4>Batas Cakupan</h4><p>Cek creep di Buku 45 untuk operasi kontinu suhu tinggi.</p>
+<h4>Keterkaitan</h4><p>Melengkapi latihan semua mode beban.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table 6-2 & 6-4.</p>
+</details>
+<details><summary><h3>D. Latihan Membandingkan Efisiensi Ganti Permukaan vs Ganti Grade Baja</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan S_e baja 600 MPa ground vs baja 1000 MPa hot-rolled.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan bahwa permukaan halus sering mengalahkan mutu baja lebih tinggi.</p>
+<h4>Poin bahasan</h4><ul><li>Baja 600 MPa ground: k_a * S_e'.</li><li>Baja 1000 MPa hot-rolled: k_a * S_e'.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Produk k_a * S_e'.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung keduanya berdampingan sebelum membeli bahan baku mahal.</p>
+<h4>Contoh &amp; latihan</h4><p>600 MPa ground memberi 275,2 MPa, sedangkan 1000 MPa hot-rolled hanya memberi 202,4 MPa! Latihan: berapa persen lebih tinggi baja 600 MPa ground dibanding 1000 MPa hot-rolled? (kunci: +36,0%).</p>
+<h4>Batas Cakupan</h4><p>Menunjukkan nilai ekonomi finishing permukaan.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Subbab 6B.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table 6-2.</p>
+</details>
+<details><summary><h3>E. Latihan Uji Kewajaran Nilai S_e Akhir</h3></summary>
+<p><strong>Catatan:</strong> Menangkap kesalahan salah hitung pangkat dengan memeriksa rasio S_e / S_ut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menolak otomatis hasil angka tidak masuk akal sebelum masuk laporan.</p>
+<h4>Poin bahasan</h4><ul><li>Untuk baja mesin umum, rasio S_e / S_ut biasanya 0,20 sampai 0,40.</li><li>Jika rasio > 0,50 -> hampir pasti ada faktor Marin terlewat.</li><li>Jika rasio < 0,10 -> cek kemungkinan salah tanda atau k_a ekstrem.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Uji kewajaran S_e / S_ut.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung S_e / S_ut setiap kali selesai menyelesaikan rantai faktor Marin.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada contoh MSTECH (S_ut = 600 MPa, S_e = 174 MPa), rasio S_e/S_ut = 0,29 (sangat wajar!). Latihan: jika seseorang mendapat S_e = 380 MPa untuk baja S_ut = 600 MPa, status auditnya? (kunci: tidak mungkin/salah hitung, > 0,5*S_ut).</p>
+<h4>Batas Cakupan</h4><p>Pengecualian kecil pada baja dengan perlakuan sisa tekan khusus.</p>
+<h4>Keterkaitan</h4><p>Menutup latihan numerik inti.</p>
+<p><strong>Sumber:</strong> MSTECH (2026).</p>
+</details>
+<details><summary><h3>F. Ringkasan Lembar Kerja Cepat Perhitungan Marin</h3></summary>
+<p><strong>Catatan:</strong> Satu daftar langkah baku untuk ditiru pada spreadsheet.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mempercepat desain komponen baja berulang.</p>
+<h4>Poin bahasan</h4><ul><li>Input: S_ut, d, proses, mode beban, suhu, R%.</li><li>Rumus: S_e', k_a, k_b, k_c, k_d, k_e, k_f.</li><li>Output: S_e dan rasio S_e/S_ut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Template kalkulator Marin.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan template ini sebagai lembar kerja standar tim desain.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan template teruji, risiko salah ketik eksponen negatif pada kalkulator saku dapat ditekan hingga nol. Latihan: sebutkan dua faktor Marin yang paling sering terlupa saat memakai spreadsheet lama (kunci: k_e keandalan dan cabang k_b > 51 mm).</p>
+<h4>Batas Cakupan</h4><p>Khusus baja karbon dan baja paduan.</p>
+<h4>Keterkaitan</h4><p>Menuju material non-ferro Bab 16.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Sec. 6-9.</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 16: Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring; Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring; Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring; Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil material Tanpa Batas Daya Tahan Jelas: Aluminium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk material Tanpa Batas Daya Tahan Jelas: Aluminium</li>
-    <li>Pokok kurva S-N Miring pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: pembanding dua kriteria, nama pemeriksa dan tanggal, keputusan terima atau hitung ulang</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — material Tanpa Batas Daya Tahan Jelas: Aluminium; kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring yang memuat material Tanpa Batas Daya Tahan Jelas: Aluminium: diketahui dan ditanyakan ditulis lebih dulu, pakem Tresca: kegagalan saat tegangan geser maksimum tercapai diterapkan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada material Tanpa Batas Daya Tahan Jelas: Aluminium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan meletakkan bekal bagi seluruh rangkaian material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Ke depan, hasilnya diteruskan ke "Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai material Tanpa Batas Daya Tahan Jelas: Aluminium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk material Tanpa Batas Daya Tahan Jelas: Aluminium</li>
-    <li>Pokok kurva S-N Miring pada subbab ini</li>
-    <li>Kegiatan pokok: menempatkan deteksi dini sebelum tahap perakitan dimulai</li>
-    <li>Data kunci: daftar periksa satu halaman, diameter dalam dan luar tertukar, diameter dalam dan luar tertukar</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (material Tanpa Batas Daya Tahan Jelas: Aluminium; kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Huber 1904 meletakkan dasar teori energi distorsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring yang memuat material Tanpa Batas Daya Tahan Jelas: Aluminium: diketahui dan ditanyakan ditulis lebih dulu, pakem von Mises 15 persen lebih akurat pada geser murni diterapkan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada material Tanpa Batas Daya Tahan Jelas: Aluminium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring hanya dibahas dari sisi kesalahan penerapan di bengkel. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Tresca: kegagalan saat tegangan geser maksimum tercapai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Huber 1904 meletakkan dasar teori energi distorsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil material Tanpa Batas Daya Tahan Jelas: Aluminium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk material Tanpa Batas Daya Tahan Jelas: Aluminium</li>
-    <li>Pokok kurva S-N Miring pada subbab ini</li>
-    <li>Kegiatan pokok: menutup keputusan dengan tanggal dan pemberi persetujuannya</li>
-    <li>Data kunci: perbandingan antar-kandidat, kemudahan pasang dan ganti, kemudahan pasang dan ganti</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Keputusan Desain Akhir dan Alasan Teknisnya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — material Tanpa Batas Daya Tahan Jelas: Aluminium; kurva S-N Miring: Keputusan Desain Akhir; alasan Teknisnya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Keputusan Desain Akhir dan Alasan Teknisnya bertumpu pada pakem kelompok ini: Tresca: kegagalan saat tegangan geser maksimum tercapai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Keputusan Desain Akhir dan Alasan Teknisnya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring diambil kasus yang memuat material Tanpa Batas Daya Tahan Jelas: Aluminium, lalu material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Keputusan Desain Akhir dan Alasan Teknisnya dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data material Tanpa Batas Daya Tahan Jelas: Aluminium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Keputusan Desain Akhir dan Alasan Teknisnya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring hanya dibahas dari sisi keputusan desain akhir. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Notasi, Simbol, dan Satuannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil material Tanpa Batas Daya Tahan Jelas: Aluminium dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk material Tanpa Batas Daya Tahan Jelas: Aluminium</li>
-    <li>Pokok kurva S-N Miring pada subbab ini</li>
-    <li>Kegiatan pokok: menetapkan penulisan huruf Yunani dan cara bacanya</li>
-    <li>Data kunci: gaya tangensial (N), modul atau diametral pitch, putaran poros (rpm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (material Tanpa Batas Daya Tahan Jelas: Aluminium; kurva S-N Miring: Notasi; simbol) diurai lebih dulu, sebab kekeliruan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring diambil kasus yang memuat material Tanpa Batas Daya Tahan Jelas: Aluminium, lalu material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data material Tanpa Batas Daya Tahan Jelas: Aluminium dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah notasi dan satuan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Keputusan Desain Akhir dan Alasan Teknisnya" sebagai bekal masuk; tanpa bekal itu, material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Notasi, Simbol, dan Satuannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring dengan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai material Tanpa Batas Daya Tahan Jelas: Aluminium — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk material Tanpa Batas Daya Tahan Jelas: Aluminium</li>
-    <li>Pokok kurva S-N Miring pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat nomor persamaan rujukan pada buku pegangan</li>
-    <li>Data kunci: distribusi beban tidak merata, distribusi beban tidak merata, faktor beban aplikasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Persamaan Kerja dan Asumsi Pemakaiannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — material Tanpa Batas Daya Tahan Jelas: Aluminium; kurva S-N Miring: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: von Mises: energi distorsi menyamai uji tarik uniaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Persamaan Kerja dan Asumsi Pemakaiannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Persamaan Kerja dan Asumsi Pemakaiannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring yang memuat material Tanpa Batas Daya Tahan Jelas: Aluminium: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Persamaan Kerja dan Asumsi Pemakaiannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada material Tanpa Batas Daya Tahan Jelas: Aluminium diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Persamaan Kerja dan Asumsi Pemakaiannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring untuk dipakai pada bab berikutnya, "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas". Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<details><summary><h2>Bab 16: Material Tanpa Batas Daya Tahan Jelas: Aluminium dan Kurva S-N Miring</h2></summary>
+<p><strong>Catatan:</strong> Mengapa aluminium, tembaga, dan banyak paduan non-ferro tidak memiliki garis mendatar endurance limit.</p>
+<details><summary><h3>A. Bentuk Kurva S-N Aluminium yang Terus Menurun</h3></summary>
+<p><strong>Catatan:</strong> Membandingkan kurva datar baja vs kurva miring tak berbatas aluminium hingga 10^9 siklus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami bahwa desain aluminium selalu berbasis umur terbatas (finite life).</p>
+<h4>Poin bahasan</h4><ul><li>Tidak ada ambang tegangan aman selamanya untuk paduan aluminium.</li><li>Kurva S-N terus melandai bahkan melewati 10^8 siklus.</li><li>Istilah yang benar adalah 'fatigue strength S_f at N cycles'.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>S_f(5x10^8) = kekuatan lelah acuan aluminium pada 500 juta siklus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan target siklus N sepanjang umur mesin terlebih dahulu sebelum memilih tegangan izin aluminium.</p>
+<h4>Contoh &amp; latihan</h4><p>Aluminium 6061-T6 memiliki kekuatan lelah sekitar 96–140 MPa tergantung siklus acuan (10^7 vs 5x10^8) dan kondisi uji; nilainya terus turun bila N dinaikkan. Latihan: mengapa komponen pesawat aluminium wajib memiliki jadwal inspeksi berkala? (kunci: tidak punya batas daya tahan sejati).</p>
+<h4>Batas Cakupan</h4><p>Berlaku pula untuk magnesium, kuningan, dan sebagian baja tahan karat austenitik.</p>
+<h4>Keterkaitan</h4><p>Menindaklanjuti peringatan Bab 12D.</p>
+<p><strong>Sumber:</strong> SDC Verifier (2026); Budynas & Nisbett (2020), Table A-24.</p>
+</details>
+<details><summary><h3>B. Rujukan Nilai Tipikal Kekuatan Lelah Paduan Aluminium Umum</h3></summary>
+<p><strong>Catatan:</strong> Angka pendekatan katalog untuk paduan teknik populer (6061-T6 dan 7075-T6).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyadari perbedaan jauh rasio S_f / S_ut aluminium dibanding baja.</p>
+<h4>Poin bahasan</h4><ul><li>6061-T6: S_ut ~ 310 MPa, S_f(5x10^8) ~ 96 MPa (rasio ~ 0,31).</li><li>7075-T6: S_ut ~ 570 MPa, S_f(5x10^8) ~ 159 MPa (rasio ~ 0,28).</li><li>Jauh di bawah aturan 0,5*S_ut milik baja!</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio kelelahan aluminium ~ 0,28–0,35.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil nilai S_f resmi dari lembar data pabrikan/MMPDS/Table A-24 Shigley.</p>
+<h4>Contoh &amp; latihan</h4><p>Menggunakan aturan baja 0,5*S_ut pada aluminium 7075-T6 akan menghasilkan 285 MPa padahal kekuatan lelah 5x10^8 siklusnya hanya ~159 MPa (error +79%!). Latihan: hitung rasio S_f/S_ut untuk 7075-T6 di atas (kunci: 0,279).</p>
+<h4>Batas Cakupan</h4><p>Nilai dapat bervariasi antar-batch dan arah ekstrusi.</p>
+<h4>Keterkaitan</h4><p>Pembanding langsung terhadap Bab 3B.</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), Table A-24; ASM Handbook Vol. 2.</p>
+</details>
+<details><summary><h3>C. Desain Komponen Aluminium Berbasis Target Umur N</h3></summary>
+<p><strong>Catatan:</strong> Memetakan jam kerja mesin ke N siklus, lalu memverifikasi tegangan izin.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjalankan prinsip safe-life pada struktur ringan.</p>
+<h4>Poin bahasan</h4><ul><li>Hitung N_desain = rpm * 60 * jam.</li><li>Tambahkan faktor keamanan pada umur (misal 3x–5x siklus) atau pada tegangan.</li><li>Lakukan pengujian kupon untuk komponen keselamatan jiwa.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Konsep safe-life vs fail-safe.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pada desain kritis aluminium, terapkan safe-life dengan inspeksi NDT periodik.</p>
+<h4>Contoh &amp; latihan</h4><p>Lengan robot aluminium yang beroperasi 500 siklus/jam selama 10.000 jam menempuh 5x10^6 siklus, masih jauh di bawah 5x10^8 sehingga bisa memakai tegangan kerja lebih tinggi dari nilai acuan 5x10^8. Latihan: mana yang lebih kritis, 5x10^6 atau 5x10^8 siklus pada aluminium?</p>
+<h4>Batas Cakupan</h4><p>Pendekatan damage-tolerant penuh berada di Buku 46.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan Bab 2E ke desain ringan.</p>
+<p><strong>Sumber:</strong> Dowling (2013), Sec. 9.5.</p>
+</details>
+<details><summary><h3>D. Sensitivitas Aluminium terhadap Anodisasi dan Korosi</h3></summary>
+<p><strong>Catatan:</strong> Mengingatkan bahwa lapisan anodisasi keras tipis getas dapat menurunkan umur lelah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga agar pelapisan anti-karat tidak justru menjadi inisiator retak.</p>
+<h4>Poin bahasan</h4><ul><li>Hard anodizing bisa memicu retak mikro getas di lapisan luar.</li><li>Pertahankan ketebalan tipis bila komponen mengalami siklus tinggi.</li><li>Tetap cegah korosi sumuran.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Retak mikro lapisan oksida anodik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji kembali atau terapkan shot peening sebelum hard anodizing pada komponen dinamis aluminium.</p>
+<h4>Contoh &amp; latihan</h4><p>Pelapisan anodik tebal pada braket aluminium bergetar mampu menurunkan umur lelah dibanding permukaan polos terpoles. Latihan: sebutkan manfaat utama anodisasi standar pada aluminium luar ruangan (kunci: ketahanan korosi).</p>
+<h4>Batas Cakupan</h4><p>Detail kimia anodisasi di rumpun Material.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan pembahasan korosi Bab 17.</p>
+<p><strong>Sumber:</strong> ASM Handbook Vol. 5.</p>
+</details>
+<details><summary><h3>E. Ringkasan Perbandingan Desain Lelah Baja vs Aluminium</h3></summary>
+<p><strong>Catatan:</strong> Tabel keputusan cepat untuk memisahkan aturan baja dan aluminium.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah perpindahan mentah rumus Marin baja ke aluminium.</p>
+<h4>Poin bahasan</h4><ul><li>Baja: punya plateau ~10^6 siklus, S_e' ~ 0,5*S_ut.</li><li>Aluminium: kurva terus turun, S_f(5x10^8) ~ 0,28–0,31*S_ut.</li><li>Aluminium wajib punya target umur N eksplisit.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Beda filosofi ferrous vs non-ferrous.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu verifikasi jenis logam sebelum memilih kurva S-N.</p>
+<h4>Contoh &amp; latihan</h4><p>Memahami perbedaan mendasar ini mencegah kesalahan paling umum pada perancangan komponen ringan UAV, robotika, dan otomotif. Latihan: apakah titanium memiliki batas daya tahan? (kunci: ya, banyak paduan titanium menunjukkan plateau seperti baja).</p>
+<h4>Batas Cakupan</h4><p>Menutup bahasan non-ferro.</p>
+<h4>Keterkaitan</h4><p>Menuju Bab 17 (korosi dan air laut).</p>
+<p><strong>Sumber:</strong> SDC Verifier (2026); Callister & Rethwisch (2020).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 17: Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas; Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas; Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas; Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Notasi, Simbol, dan Satuannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Notasi, Simbol, dan Satuannya secara tepat dalam rangkaian permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai permukaan Terkorosi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Notasi dan satuan untuk permukaan Terkorosi</li>
-    <li>Pokok air Laut sebagai Perusak Batas Daya Tahan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menyatakan satuan sudut, putaran, dan torsi secara eksplisit</li>
-    <li>Data kunci: diameter nominal (mm), lebar muka (mm), diameter nominal (mm)</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Notasi, Simbol, dan Satuannya dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises: energi distorsi menyamai uji tarik uniaksial. Istilah penyusunnya — permukaan Terkorosi; air Laut sebagai Perusak Batas Daya Tahan Sekilas: Notasi; simbol — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Notasi, Simbol, dan Satuannya bertumpu pada pakem kelompok ini: Rankine tegangan normal maksimum untuk material getas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Notasi, Simbol, dan Satuannya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas diambil kasus yang memuat permukaan Terkorosi, lalu permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Notasi, Simbol, dan Satuannya dikerjakan mengikuti pakem von Mises 15 persen lebih akurat pada geser murni sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data permukaan Terkorosi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Notasi, Simbol, dan Satuannya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas hanya dibahas dari sisi notasi dan satuan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Notasi, Simbol, dan Satuannya meletakkan bekal bagi seluruh rangkaian permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Ke depan, hasilnya diteruskan ke "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas dengan pakem Huber 1904 meletakkan dasar teori energi distorsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya secara tepat dalam rangkaian permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Pada akhir subbab, pembaca sanggup membedakan permukaan Terkorosi dari air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan memilih pendekatan yang tepat untuk masing-masing di dalam permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Persamaan kerja dan asumsinya untuk permukaan Terkorosi</li>
-    <li>Pokok air Laut sebagai Perusak Batas Daya Tahan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat asumsi beban, tumpuan, dan material pendampingnya</li>
-    <li>Data kunci: rentang putaran operasi, batas tegangan izin, pengaruh beban kejut</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Huber 1904 meletakkan dasar teori energi distorsi. Istilah penyusunnya — permukaan Terkorosi; air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja; asumsi Pemakaiannya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus permukaan Terkorosi dari awal sampai akhir: rumusan soal, penerapan pakem von Mises: energi distorsi menyamai uji tarik uniaksial pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data permukaan Terkorosi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada persamaan kerja dan asumsinya untuk permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Notasi, Simbol, dan Satuannya" sebagai bekal masuk; tanpa bekal itu, permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah secara tepat dalam rangkaian permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil permukaan Terkorosi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Prosedur hitung bertahap untuk permukaan Terkorosi</li>
-    <li>Pokok air Laut sebagai Perusak Batas Daya Tahan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: menulis urutan hitung agar dapat diulang perancang lain</li>
-    <li>Data kunci: pencatatan hasil antara, pemeriksaan defleksi atau kekakuan, pengulangan hitung bila margin tipis</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — permukaan Terkorosi; air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah bertumpu pada pakem kelompok ini: von Mises 15 persen lebih akurat pada geser murni. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas diambil kasus yang memuat permukaan Terkorosi, lalu permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah dikerjakan mengikuti pakem von Mises: energi distorsi menyamai uji tarik uniaksial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data permukaan Terkorosi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas hanya dibahas dari sisi prosedur hitung bertahap. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Persamaan Kerja dan Asumsi Pemakaiannya" sebagai bekal masuk; tanpa bekal itu, permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel dan Grafik Standar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah, kekeliruan khas pembaca adalah tertukar antara permukaan Terkorosi dan air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil permukaan Terkorosi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk permukaan Terkorosi</li>
-    <li>Pokok air Laut sebagai Perusak Batas Daya Tahan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memilih baris tabel dari perpotongan dua besaran penentu</li>
-    <li>Data kunci: kolom putaran atau ukuran, kurva faktor koreksi, daerah larangan ekstrapolasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel dan Grafik Standar dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — von Mises 15 persen lebih akurat pada geser murni. Unsur istilah yang menyusunnya (permukaan Terkorosi; air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel; grafik Standar) diurai lebih dulu, sebab kekeliruan pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel dan Grafik Standar bertumpu pada pakem kelompok ini: Huber 1904 meletakkan dasar teori energi distorsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel dan Grafik Standar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas diambil kasus yang memuat permukaan Terkorosi, lalu permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel dan Grafik Standar dikerjakan mengikuti pakem Rankine tegangan normal maksimum untuk material getas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data permukaan Terkorosi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel dan Grafik Standar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Prosedur Hitung Langkah demi Langkah" sebagai bekal masuk; tanpa bekal itu, permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel dan Grafik Standar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas dengan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai permukaan Terkorosi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk permukaan Terkorosi</li>
-    <li>Pokok air Laut sebagai Perusak Batas Daya Tahan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: faktor keamanan beban tak pasti, tegangan kerja terbesar, batas defleksi fungsional</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — permukaan Terkorosi; air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas yang memuat permukaan Terkorosi: diketahui dan ditanyakan ditulis lebih dulu, pakem Rankine tegangan normal maksimum untuk material getas diterapkan pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada permukaan Terkorosi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises: energi distorsi menyamai uji tarik uniaksial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai permukaan Terkorosi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk permukaan Terkorosi</li>
-    <li>Pokok air Laut sebagai Perusak Batas Daya Tahan Sekilas pada subbab ini</li>
-    <li>Kegiatan pokok: memilih perubahan desain pencegah yang paling menurunkan risiko</li>
-    <li>Data kunci: bunyi tidak normal, retak permukaan, pola kegagalan tipikal</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Unsur istilah yang menyusunnya (permukaan Terkorosi; air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah) diurai lebih dulu, sebab kekeliruan pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus permukaan Terkorosi dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data permukaan Terkorosi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas untuk dipakai pada bab berikutnya, "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas". Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem Huber 1904 meletakkan dasar teori energi distorsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h2>Bab 17: Permukaan Terkorosi dan Air Laut sebagai Perusak Batas Daya Tahan Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Mengulas mengapa lingkungan korosif melenyapkan dataran batas daya tahan baja dan menuntut proteksi khusus.</p>
+<details><summary><h3>A. Mekanisme Sinergi Korosi-Lelah (Corrosion Fatigue)</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan serangan ganda elektrokimia dan tegangan siklik pada ujung retak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengapa efek korosi + beban siklik jauh lebih parah daripada keduanya terpisah.</p>
+<h4>Poin bahasan</h4><ul><li>Lapisan oksida pelindung robek oleh regangan siklik.</li><li>Logam telanjang di ujung retak langsung teroksidasi cepat.</li><li>Baja karbon kehilangan garis mendatar endurance limit di air laut!</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Corrosion fatigue = retak lelah terakselerasi lingkungan korosif.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jangan pernah menggunakan S_e udara kering untuk struktur lepas pantai atau pompa air asin.</p>
+<h4>Contoh &amp; latihan</h4><p>Baja karbon polos yang aman pada 200 MPa di udara kering dapat patah hanya pada 50–80 MPa di dalam air laut tanpa perlindungan. Latihan: apakah frekuensi siklus lambat memperparah korosi-lelah? (kunci: ya, karena korosi punya lebih banyak waktu bekerja tiap siklus).</p>
+<h4>Batas Cakupan</h4><p>Detail laju korosi kimia berada di rumpun Ilmu Material/Kimia.</p>
+<h4>Keterkaitan</h4><p>Memperdalam pengantar Bab 6D.</p>
+<p><strong>Sumber:</strong> Callister & Rethwisch (2020), Sec. 8.10; DNV-RP-C203.</p>
+</details>
+<details><summary><h3>B. Penurunan Tajam Batas Daya Tahan pada Air Tawar vs Air Laut</h3></summary>
+<p><strong>Catatan:</strong> Perbandingan kualitatif tingkat keparahan lingkungan terhadap baja karbon.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali kapan proteksi katodik atau cat epoksi wajib dipasang.</p>
+<h4>Poin bahasan</h4><ul><li>Air tawar saja mampu memangkas batas lelah baja hingga separuhnya.</li><li>Air laut mengandung ion klorida agresif yang memicu pitting tajam.</li><li>Kenaikan suhu air mempercepat laju serangan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sumuran korosi (pitting).</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan perancangan khusus berdasar kurva S-N air laut (misal standar lepas pantai DNV-RP-C203).</p>
+<h4>Contoh &amp; latihan</h4><p>Poros baling-baling kapal tidak boleh memakai baja karbon polos tanpa sleeve perunggu/stainless atau proteksi katodik. Latihan: ion apa di air laut yang sangat agresif memicu pitting? (kunci: klorida).</p>
+<h4>Batas Cakupan</h4><p>Standar penuh lepas pantai di DNV-RP-C203.</p>
+<h4>Keterkaitan</h4><p>Menunjukkan batas validitas seluruh faktor k_a udara.</p>
+<p><strong>Sumber:</strong> DNV-RP-C203 (Fatigue Design of Offshore Steel Structures).</p>
+</details>
+<details><summary><h3>C. Mitigasi Praktis: Proteksi Katodik, Coating, dan Pemilihan Material</h3></summary>
+<p><strong>Catatan:</strong> Tiga lapis pertahanan untuk mengembalikan umur lelah di lingkungan basah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih proteksi ekonomis untuk pompa dan struktur maritim.</p>
+<h4>Poin bahasan</h4><ul><li>Anoda korban seng/aluminium (proteksi katodik).</li><li>Coating epoksi/krom-nikel tahan retak tanpa celah.</li><li>Pemilihan baja tahan karat duplex atau paduan nikel.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sacrificial anode (anoda korban).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan proteksi katodik aktif kontinu karena satu goresan pada cat di air laut memicu pitting cepat.</p>
+<h4>Contoh &amp; latihan</h4><p>Poros pompa air laut industri sering memakai stainless steel duplex atau pelapisan tahan korosi sekaligus mengisolasi celah air diam (crevice). Latihan: sebutkan satu risiko bila coating pelindung mengelupas di satu titik kecil saja.</p>
+<h4>Batas Cakupan</h4><p>Biaya perawatan periodik perlu dihitung dalam desain.</p>
+<h4>Keterkaitan</h4><p>Melengkapi Bab 10.</p>
+<p><strong>Sumber:</strong> ASM Handbook Vol. 13A, Corrosion.</p>
+</details>
+<details><summary><h3>D. Celah Sempit (Crevice) dan Air Diam sebagai Perangkap Korosi</h3></summary>
+<p><strong>Catatan:</strong> Menghindari desain baut/bushing yang menahan kantong air asin di dekat takik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menempatkan lubang drainase dan seal penahan air.</p>
+<h4>Poin bahasan</h4><ul><li>Air tergenang di celah hub-poros memicu crevice corrosion yang cepat.</li><li>Kombinasi celah + takik bahu sangat berbahaya.</li><li>Gunakan seal lip kedap atau gemuk anti-air.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Crevice corrosion pada antarmuka poros-hub.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sediakan lubang pembuangan air pada rangka luar ruangan agar tak ada genangan permanen.</p>
+<h4>Contoh &amp; latihan</h4><p>Banyak poros pompa industri patah tepat di ujung dudukan sleeve karena air laut menyelinap ke celah mikro di bawah O-ring yang aus. Latihan: cara murah mencegah air tergenang di dalam profil kotak rangka luar? (kunci: las tutup rapat atau beri lubang drainase bawah).</p>
+<h4>Batas Cakupan</h4><p>Aspek desain detail kelautan.</p>
+<h4>Keterkaitan</h4><p>Koneksi praktis ke pemeliharaan mesin.</p>
+<p><strong>Sumber:</strong> API 610, 12th ed.</p>
+</details>
+<details><summary><h3>E. Ringkasan Kewaspadaan Lingkungan Basah</h3></summary>
+<p><strong>Catatan:</strong> Tiga rambu bahaya sebelum memakai angka S_e buku teks.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencegah salah asumsi lingkungan kerja.</p>
+<h4>Poin bahasan</h4><ul><li>Komponen terkena hujan/embun terus-menerus?</li><li>Kontak langsung air tawar, air laut, atau cairan asam?</li><li>Terdapat celah retensi air dekat takik?</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Uji kelayakan asumsi lingkungan udara kering.</p>
+<h4>Rumus &amp; prosedur</h4><p>Rujuk standar khusus (DNV/ASME) bila salah satu rambu menyala.</p>
+<h4>Contoh &amp; latihan</h4><p>Jangan pernah mencampur nilai k_a kering Shigley ke dalam desain dermaga tanpa faktor reduksi lingkungan resmi. Latihan: sebutkan satu standar rujukan kelelahan lepas pantai (kunci: DNV-RP-C203).</p>
+<h4>Batas Cakupan</h4><p>Menutup bahasan lingkungan korosif.</p>
+<h4>Keterkaitan</h4><p>Menuju bab penutup sambungan las Bab 18.</p>
+<p><strong>Sumber:</strong> DNV-RP-C203; Callister & Rethwisch (2020).</p>
+</details>
 </details>
 
-<details>
-<summary><h2>Bab 18: Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Kurva yang Menentukan Umur: Kelelahan, Batas Daya Tahan, dan Faktor Marin" (rumpun Kekuatan Material dan Teori Kegagalan). Isi bab bergerak melalui batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas; Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas; Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas; Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelelahan, kurva S-N, dan faktor Marin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dan Grafik Standar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dan Grafik Standar secara tepat dalam rangkaian batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pembacaan tabel dan grafik standar untuk batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas</li>
-    <li>Kegiatan pokok: membaca skala logaritmik memakai perbandingan nilai</li>
-    <li>Data kunci: skala sumbu grafik, kurva faktor koreksi, catatan kaki tabel</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dan Grafik Standar sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Istilah penyusunnya — batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel; grafik Standar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dan Grafik Standar diringkas oleh pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dan Grafik Standar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dan Grafik Standar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dan Grafik Standar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas hanya dibahas dari sisi pembacaan tabel dan grafik standar. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dan Grafik Standar meletakkan bekal bagi seluruh rangkaian batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Ke depan, hasilnya diteruskan ke "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan Faktor Keamanannya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dan Grafik Standar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan Faktor Keamanannya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan Faktor Keamanannya secara tepat dalam rangkaian batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Batas aman dan faktor keamanan untuk batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas</li>
-    <li>Kegiatan pokok: mencatat penolakan beserta angka pelanggarannya</li>
-    <li>Data kunci: tegangan luluh material, tegangan luluh material, batas suhu operasi</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman; faktor Keamanannya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan Faktor Keamanannya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas yang memuat batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan Faktor Keamanannya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan Faktor Keamanannya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada batas aman dan faktor keamanan untuk batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pembacaan Tabel dan Grafik Standar" sebagai bekal masuk; tanpa bekal itu, batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan Faktor Keamanannya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem von Mises 15 persen lebih akurat pada geser murni dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah secara tepat dalam rangkaian batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Pada akhir subbab, pembaca sanggup membedakan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Mode gagal yang dicegah untuk batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas</li>
-    <li>Kegiatan pokok: mengurutkan penyebab lapangan dari yang termudah diperiksa</li>
-    <li>Data kunci: keausan berlebih, deformasi permanen, keausan berlebih</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Istilah penyusunnya — batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas hanya dibahas dari sisi mode gagal yang dicegah. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kriteria Batas Aman dan Faktor Keamanannya" sebagai bekal masuk; tanpa bekal itu, batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan secara tepat dalam rangkaian batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemilihan dari katalog pabrikan untuk batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas</li>
-    <li>Kegiatan pokok: membaca kode katalog dari seri sampai kelas bebannya</li>
-    <li>Data kunci: kode seri katalog, syarat pelumasan awal, batas putaran katalog</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Pembaca dikenalkan pada kosakata pokoknya — batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan diringkas oleh pakem kelompok berikut: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari awal sampai akhir: rumusan soal, penerapan pakem Tresca: kegagalan saat tegangan geser maksimum tercapai pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas hanya dibahas dari sisi pemilihan dari katalog pabrikan. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Mode Gagal yang Harus Dicegah" sebagai bekal masuk; tanpa bekal itu, batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises 15 persen lebih akurat pada geser murni; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan secara tepat dalam rangkaian batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Pada akhir subbab, pembaca sanggup membedakan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pemeriksaan silang hitungan untuk batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas</li>
-    <li>Kegiatan pokok: menyatakan kedua hasil bertemu dalam sebaran data masukan</li>
-    <li>Data kunci: sumber selisih utama, sumber selisih utama, toleransi selisih persen</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, dibaca persis dalam pakem kelompok Kekuatan Material dan Teori Kegagalan: Tresca: kegagalan saat tegangan geser maksimum tercapai. Pembaca dikenalkan pada kosakata pokoknya — batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Rankine tegangan normal maksimum untuk material getas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas yang memuat batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan: diketahui dan ditanyakan ditulis lebih dulu, pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial diterapkan pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pemeriksaan silang hitungan pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemilihan Komponen dari Katalog Pabrikan" sebagai bekal masuk; tanpa bekal itu, batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Konstruksi dan Perancangan Mekanikal, pokok ini bertumpu pada pakem Huber 1904 meletakkan dasar teori energi distorsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Rankine tegangan normal maksimum untuk material getas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel secara tepat dalam rangkaian batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Pada akhir subbab, pembaca sanggup membedakan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Kesalahan penerapan di bengkel untuk batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas</li>
-    <li>Kegiatan pokok: menandai diameter dalam dan luar yang kerap tertukar</li>
-    <li>Data kunci: pembacaan alat ukur, satuan tertukar, koreksi setempat yang sah</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dipahami mengikuti pakem kelompok Kekuatan Material dan Teori Kegagalan — Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel) diurai lebih dulu, sebab kekeliruan pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel bertumpu pada pakem kelompok ini: tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas diambil kasus yang memuat batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, lalu batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dikerjakan mengikuti pakem Tresca: kegagalan saat tegangan geser maksimum tercapai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah kesalahan penerapan di bengkel pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Pemeriksaan Silang terhadap Hitungan Tangan" sebagai bekal masuk; tanpa bekal itu, batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Konstruksi dan Perancangan Mekanikal, subbab ini menempati simpul yang menghubungkan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas dengan pakem von Mises: energi distorsi menyamai uji tarik uniaksial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel, kekeliruan khas pembaca adalah tertukar antara batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya secara tepat dalam rangkaian batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Keputusan desain akhir untuk batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas</li>
-    <li>Kegiatan pokok: merekam alasan keputusan untuk revisi berikutnya</li>
-    <li>Data kunci: alasan kandidat gugur, penentu akhir suku cadang, perbandingan antar-kandidat</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagaimana dirumuskan pakem kelompok Kekuatan Material dan Teori Kegagalan: Rankine tegangan normal maksimum untuk material getas. Unsur istilah yang menyusunnya (batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir; alasan Teknisnya) diurai lebih dulu, sebab kekeliruan pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya diringkas oleh pakem kelompok berikut: Tresca: kegagalan saat tegangan geser maksimum tercapai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dari awal sampai akhir: rumusan soal, penerapan pakem tegangan utama sigma1 dan sigma2 mereduksi keadaan multiaksial pada batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berhenti pada keputusan desain akhir untuk batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas. Hal-hal di luar itu, termasuk perluasan ke kriteria tegangan rata–amplitudo secara lengkap (milik Buku 43 (Konstruksi dan Perancangan Mekanikal)), retak lelah dan hukum Paris (milik Buku 46 (Konstruksi dan Perancangan Mekanikal)), dan kelelahan multiaksial mendalam, mengikuti rujukan yang tertulis pada Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Kesalahan Penerapan yang Lazim Terjadi di Bengkel" sebagai bekal masuk; tanpa bekal itu, batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Kekuatan Material dan Teori Kegagalan. Kedudukan subbab ini pada cabang Konstruksi dan Perancangan Mekanikal ditopang oleh pakem von Mises: energi distorsi menyamai uji tarik uniaksial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas: Keputusan Desain Akhir dan Alasan Teknisnya sebagai bahan mentahnya.</p>
-
-  </details>
-
+<details><summary><h2>Bab 18: Batas Analisis Kelelahan Tegangan Nominal untuk Sambungan Las Sekilas</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup menegaskan mengapa sambungan las tidak dapat dianalisis dengan faktor Marin/S_ut biasa dan wajib memakai kelas detail FAT.</p>
+<details><summary><h3>A. Mengapa Kekuatan Lelah Sambungan Las Hampir Tidak Bergantung S_ut Baja</h3></summary>
+<p><strong>Catatan:</strong> Menjelaskan paradoks bahwa las pada baja mutu tinggi punya umur lelah nyaris sama dengan baja biasa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghindari salah pakai rumus S_e' = 0,5*S_ut untuk sambungan las.</p>
+<h4>Poin bahasan</h4><ul><li>Kaki las (weld toe) mengandung takik tajam alami dan inklusi terak mikro.</li><li>Zona HAZ membawa tegangan sisa tarik mendekati S_y.</li><li>Umur didominasi perambatan retak, bukan inisiasi!</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Weld toe = kaki ujung las; HAZ = Heat-Affected Zone.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jangan pernah menghitung sambungan las dengan faktor Marin polos; gunakan kelas detail FAT (Eurocode 3 / IIW).</p>
+<h4>Contoh &amp; latihan</h4><p>Menaikkan baja struktur las dari S_ut = 430 MPa ke 800 MPa hampir tidak menaikkan umur lelah sambungan fillet weld as-welded! Latihan: mengapa? (kunci: didominasi cacat mikro kaki las dan tegangan sisa tarik).</p>
+<h4>Batas Cakupan</h4><p>Rincian prosedur pengelasan berada di rumpun Manufaktur.</p>
+<h4>Keterkaitan</h4><p>Menegaskan batas akhir Buku 42.</p>
+<p><strong>Sumber:</strong> IIW Recommendations (Hobbacher, 2016); MSTECH (2026).</p>
+</details>
+<details><summary><h3>B. Konsep Kelas Detail (FAT Class) pada Eurocode 3 dan IIW</h3></summary>
+<p><strong>Catatan:</strong> Mengenal angka referensi rentang tegangan Delta_sigma_C pada 2 x 10^6 siklus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca makna praktis kategori FAT 36 hingga FAT 125.</p>
+<h4>Poin bahasan</h4><ul><li>Angka FAT menyatakan rentang tegangan izin (MPa) pada N = 2x10^6 siklus.</li><li>Las butt weld rata digerinda memiliki FAT jauh lebih tinggi daripada fillet weld melintang.</li><li>Kurva S-N las memiliki kemiringan baku m = 3.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>FAT / Detail Category pada N = 2x10^6 siklus.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih geometri sambungan las dari tabel Eurocode 3 / IIW sesuai kategori kelas detailnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Sambungan las butt yang diratakan dan lolos uji radiografi dapat mencapai FAT 112–125, sedangkan pelat pengaku las sudut melintang bisa turun ke FAT 50–80. Latihan: mana yang lebih tahan lelah, las tumpul rata (butt ground) atau las sudut melintang?</p>
+<h4>Batas Cakupan</h4><p>Perhitungan penuh las multi-sumbu mengikuti IIW/Eurocode 3.</p>
+<h4>Keterkaitan</h4><p>Menutup pembanding terhadap komponen tak dilas Bab 1–16.</p>
+<p><strong>Sumber:</strong> EN 1993-1-9 (Eurocode 3); IIW (Hobbacher, 2016).</p>
+</details>
+<details><summary><h3>C. Mengapa Penggerindaan Kaki Las dan PWHT Meningkatkan Umur</h3></summary>
+<p><strong>Catatan:</strong> Memahami teknik pasca-las sederhana untuk menghilangkan takik dan tegangan sisa tarik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengetahui opsi perbaikan bila sambungan las gagal kelelahan.</p>
+<h4>Poin bahasan</h4><ul><li>Weld toe grinding menghaluskan sudut tajam kaki las.</li><li>Peening kaki las (HFMI/UIT) menyuntikkan tegangan sisa tekan.</li><li>PWHT memangkas tegangan sisa tarik mendekati nol.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>HFMI = High-Frequency Mechanical Impact treatment.</p>
+<h4>Rumus &amp; prosedur</h4><p>Prioritaskan menghilangkan takik kaki las sebelum menambah tebal lasan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada sambungan las rangka truk atau boom derek, memoles kaki las searah beban dapat menaikkan kapasitas lelah lebih besar daripada sekadar menambah ketebalan throat las. Latihan: sebutkan dua cacat mikro yang dihilangkan saat weld toe grinding.</p>
+<h4>Batas Cakupan</h4><p>Pengantar ringkas pasca-las.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan kembali ke Bab 10.</p>
+<p><strong>Sumber:</strong> IIW Recommendations (2016); AWS D1.1.</p>
+</details>
+<details><summary><h3>D. Menghindari Sambungan Las pada Area Momen Lentur Maksimum</h3></summary>
+<p><strong>Catatan:</strong> Aturan tata letak dasar agar komponen berbeban siklik tetap awet.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memindahkan sambungan las ke zona tegangan nominal rendah.</p>
+<h4>Poin bahasan</h4><ul><li>Las hanya dipasang di dekat tumpuan bermomen kecil bila memungkinkan.</li><li>Jangan mengelas dudukan aksesoris kecil di tengah balok berbeban tinggi.</li><li>Cegah berhenti-mulai las di sudut kritis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Prinsip penempatan las.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pindahkan posisi las jauh dari puncak diagram momen.</p>
+<h4>Contoh &amp; latihan</h4><p>Mengelas satu braket kecil untuk klem kabel di tengah bentang poros atau boom crane bisa memangkas umur lelahnya menjadi sepersepuluh akibat efek kaki las! Latihan: mengapa klem baut lebih aman daripada klem las pada boom derek?</p>
+<h4>Batas Cakupan</h4><p>Prinsip desain detail mekanikal.</p>
+<h4>Keterkaitan</h4><p>Menjaga konservatisme struktur bergetar.</p>
+<p><strong>Sumber:</strong> AWS D1.1; EN 1993-1-9.</p>
+</details>
+<details><summary><h3>E. Peta Lanjut Estafet Pengetahuan: Menuju Buku 43 dan 46</h3></summary>
+<p><strong>Catatan:</strong> Menyimpulkan cakupan lengkap 18 bab Buku 42 dan mengarahkan langkah estafet berikutnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menempatkan Buku 42 secara tepat dalam rumpun Kekuatan Material dan Teori Kegagalan.</p>
+<h4>Poin bahasan</h4><ul><li>Buku 42: batas daya tahan S_e, faktor Marin, K_f, dan S-N dasar.</li><li>Buku 43: kriteria tegangan rata-rata Goodman, Gerber, Soderberg, dan beban gabungan.</li><li>Buku 45: kegagalan creep suhu tinggi.</li><li>Buku 46: mekanika retakan dan laju tumbuh retak las.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Peta lengkap seri kelelahan dan kegagalan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lanjutkan ke Buku 43 untuk setiap komponen yang memikul kombinasi sigma_a dan sigma_m > 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Seluruh perhitungan Marin dan K_f dari Buku 42 langsung menjadi bahan baku utama Buku 43. Latihan: buku mana yang membahas kriteria tegangan rata-rata Goodman? (kunci: Buku 43).</p>
+<h4>Batas Cakupan</h4><p>Penutup seluruh cakupan Buku 42.</p>
+<h4>Keterkaitan</h4><p>Membuka transisi menuju Buku 43 (Baris 50).</p>
+<p><strong>Sumber:</strong> Budynas & Nisbett (2020), 11th ed.; Dowling (2013), 4th ed.</p>
+</details>
 </details>
