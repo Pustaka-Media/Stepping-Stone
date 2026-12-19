@@ -2,4363 +2,2470 @@
 
 <h2>Daftar Bab Buku 05</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku 05 pemodelan eksperimen dan interpolasi polinomial rendah; kriteria pencocokan galat menjadi milik Buku 06, inferensi regresi beserta uji statistiknya menjadi milik cabang Statistika Buku 19–23.</p>
+<p><strong>Bidang:</strong> 01. MATEMATIKA | <strong>Cabang:</strong> 08. Matematika Terapan | <strong>Rumpun:</strong> 01. Fondasi dan Kerangka Pemodelan | <strong>Berkas:</strong> Blueprint Buku 05.md</p>
+
+<p><strong>Batas Cakupan:</strong> Buku 05 membahas pemodelan eksperimen sederhana, penyusunan tabel data, perataan ulangan, serta interpolasi polinomial derajat rendah (linear, kuadratik, beda terbagi Newton, dan Lagrange) beserta analisis galat praktis; kriteria pencocokan galat (*least squares*) menjadi milik Buku 06, sedangkan inferensi regresi beserta uji statistiknya menjadi milik cabang Statistika Buku 19–23 [S1][S3].</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan percobaan dalam pemodelan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui mengubah masukan mengamati keluaran; Contoh percobaan pendinginan; Mencatat data; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan percobaan dalam pemodelan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Gagasan Percobaan dalam Pemodelan</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka meletakkan peran data pengamatan dan eksperimen terkendali sebelum memasuki interpolasi polinomial rendah [S1].</p>
   <details>
-  <summary><h3>A. Mengubah masukan mengamati keluaran</h3></summary>
-
+  <summary><h3>A. Hubungan eksperimen fisik dan model matematis</h3></summary>
+  <p><strong>Catatan:</strong> Bagaimana data ukur menjembatani teori abstrak dan nilai lapangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah masukan mengamati keluaran secara tepat dalam rangkaian gagasan percobaan dalam pemodelan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengubah masukan mengamati keluaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan data pengamatan, model interpolasi, dan model fisis [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengubah masukan mengamati keluaran dalam gagasan percobaan dalam pemodelan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Siklus perumusan-ukur-interpolasi-uji</li>
+    <li>Data diskret $(x_i, y_i)$</li>
+    <li>Perbedaan interpolasi tepat vs aproksimasi</li>
+    <li>Batas peran Buku 05 terhadap Buku 06</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengubah masukan mengamati keluaran, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — mengubah masukan mengamati keluaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan percobaan dalam pemodelan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Data eksperimen terdiri atas pasangan terurut $(x_i, y_i)$ untuk $i=0,1,\dots,n$ dengan simpul $x_i$ berbeda [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengubah masukan mengamati keluaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengubah masukan mengamati keluaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Identifikasi variabel bebas $x$ (diatur) dan variabel terikat $y$ (diukur) sebelum menyusun tabel data [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan percobaan dalam pemodelan yang memuat mengubah masukan mengamati keluaran: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada mengubah masukan mengamati keluaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengubah masukan mengamati keluaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengubah masukan mengamati keluaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Uji peregangan pegas menghasilkan $(0\,\text{N}, 0\,\text{cm}), (5\,\text{N}, 2{,}1\,\text{cm}), (10\,\text{N}, 4{,}0\,\text{cm})$. Latihan: tentukan apakah tujuan lebih cocok interpolasi atau pencocokan galat Buku 06 [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan percobaan dalam pemodelan. Ruang subbab berikutnya ("Contoh percobaan pendinginan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kriteria pencocokan galat kuadrat terkecil menjadi milik Buku 06 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengubah masukan mengamati keluaran meletakkan bekal bagi seluruh rangkaian gagasan percobaan dalam pemodelan. Ke depan, hasilnya diteruskan ke "Contoh percobaan pendinginan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar bagi penyusunan tabel Bab 2 dan interpolasi Bab 5–8 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengubah masukan mengamati keluaran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (program linier titik pojok, infeasible-unbounded, simpleks slack-surplus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai interpolasi derajat tinggi pada data yang sarat derau acak [S3].</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh percobaan pendinginan</h3></summary>
-
+  <summary><h3>B. Variabel bebas, terikat, dan kontrol</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan faktor yang diubah, yang diukur, dan yang dijaga konstan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh percobaan pendinginan secara tepat dalam rangkaian gagasan percobaan dalam pemodelan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh percobaan pendinginan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mendefinisikan ketiga jenis variabel dalam satu lembar eksperimen [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh percobaan pendinginan dalam gagasan percobaan dalam pemodelan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Variabel bebas ($x$)</li>
+    <li>Variabel terikat ($y$)</li>
+    <li>Variabel kontrol (suhu, tekanan, alat)</li>
+    <li>Pencegahan faktor perancu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh percobaan pendinginan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh percobaan pendinginan) diurai lebih dulu, sebab kekeliruan pada gagasan percobaan dalam pemodelan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Eksperimen satu faktor mengubah $x$, mencatat $y(x)$, dan menahan seluruh parameter pengganggu tetap [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh percobaan pendinginan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh percobaan pendinginan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis satu daftar kecil berisi nilai variabel kontrol tepat di atas tabel pengamatan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan percobaan dalam pemodelan yang memuat contoh percobaan pendinginan: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada contoh percobaan pendinginan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh percobaan pendinginan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh percobaan pendinginan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Saat mengkalibrasi sensor tekanan ($x$) terhadap tegangan keluaran ($y$), suhu ruang dijaga pada $25^\circ$C sebagai variabel kontrol. Latihan: identifikasi ketiga variabel pada uji laju alir pipa [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan percobaan dalam pemodelan. Ruang subbab sebelumnya ("Mengubah masukan mengamati keluaran") dan subbab berikutnya ("Mencatat data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rancangan eksperimen faktorial multi-arah lanjut dibahas di Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah masukan mengamati keluaran" sebagai bekal masuk; tanpa bekal itu, contoh percobaan pendinginan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan perancangan Bab 3 [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh percobaan pendinginan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengubah suhu ruang di tengah seri pengukuran tanpa mencatatnya [S4].</p>
   </details>
-
   <details>
-  <summary><h3>C. Mencatat data</h3></summary>
-
+  <summary><h3>C. Konsep interpolasi vs ekstrapolasi</h3></summary>
+  <p><strong>Catatan:</strong> Garis batas tegas antara menaksir di dalam $[x_0, x_n]$ dan di luarnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat data secara tepat dalam rangkaian gagasan percobaan dalam pemodelan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membedakan keamanan interpolasi dari risiko ekstrapolasi [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat data dalam gagasan percobaan dalam pemodelan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Interpolasi: $x_0 \le x \le x_n$</li>
+    <li>Ekstrapolasi: $x < x_0$ atau $x > x_n$</li>
+    <li>Pertumbuhan galat cepat di luar rentang</li>
+    <li>Peringatan pelaporan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat data, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (mencatat data) diurai lebih dulu, sebab kekeliruan pada gagasan percobaan dalam pemodelan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Interpolasi menaksir $f(x)$ untuk $x \in [x_0, x_n]$, sedangkan ekstrapolasi menaksir di luar $[x_0, x_n]$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selalu cek posisi titik target $x$ terhadap batas $x_{\min}$ dan $x_{\max}$ data sebelum memakai polinomial [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan percobaan dalam pemodelan yang memuat mencatat data: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada mencatat data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dari data suhu pukul 08.00–16.00, menaksir suhu pukul 11.00 adalah interpolasi; menaksir pukul 23.00 adalah ekstrapolasi berisiko tinggi. Latihan: beri dua contoh dari tabel kalibrasi [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan percobaan dalam pemodelan. Ruang subbab sebelumnya ("Contoh percobaan pendinginan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Peramalan deret waktu berada pada cabang Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh percobaan pendinginan" sebagai bekal masuk; tanpa bekal itu, mencatat data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan percobaan dalam pemodelan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan percobaan dalam pemodelan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan percobaan dalam pemodelan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan percobaan dalam pemodelan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan percobaan dalam pemodelan. Ruang subbab sebelumnya ("Mencatat data") dan subbab berikutnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat data" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data percobaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menata data percobaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data percobaan secara tepat dalam rangkaian gagasan percobaan dalam pemodelan. Pada akhir subbab, pembaca sanggup membedakan latihan menata data percobaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan percobaan dalam pemodelan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data percobaan dalam gagasan percobaan dalam pemodelan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menata data percobaan dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (latihan menata data percobaan) diurai lebih dulu, sebab kekeliruan pada gagasan percobaan dalam pemodelan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menata data percobaan bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menata data percobaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan percobaan dalam pemodelan diambil kasus yang memuat latihan menata data percobaan, lalu latihan menata data percobaan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menata data percobaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menata data percobaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan percobaan dalam pemodelan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data percobaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan percobaan dalam pemodelan dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Rambu utama Bab 9 (galat) dan Bab 15 (menaksir nilai antara) [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menata data percobaan, kekeliruan khas pembaca adalah tertukar antara latihan menata data percobaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyajikan hasil ekstrapolasi jauh dengan tingkat keyakinan sama seperti interpolasi [S3].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa titik interpolasi</h3></summary>
-
+  <summary><h3>D. Galat sistematik dan galat acak pengukuran</h3></summary>
+  <p><strong>Catatan:</strong> Memahami sumber selisih antara nilai ukur $y_i$ dan nilai sejati $f(x_i)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian gagasan percobaan dalam pemodelan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik interpolasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan bias alat ukur dari fluktuasi acak pembacaan [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik interpolasi dalam gagasan percobaan dalam pemodelan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Galat sistematik (nol bergeser/kalibrasi)</li>
+    <li>Galat acak (berubah tiap ulangan)</li>
+    <li>Cara mendeteksi masing-masing</li>
+    <li>Dampak pada polinomial interpolasi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik interpolasi sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa titik interpolasi) diurai lebih dulu, sebab kekeliruan pada gagasan percobaan dalam pemodelan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai ukur memenuhi $y_i = f(x_i) + b + \varepsilon_i$ dengan $b$ bias sistematik dan $\varepsilon_i$ galat acak [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik interpolasi diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa titik interpolasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji titik nol alat untuk mendeteksi bias $b$, lalu lakukan pengulangan untuk melihat besar sebaran $\varepsilon_i$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik interpolasi dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada memeriksa titik interpolasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik interpolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik interpolasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Timbangan yang selalu membaca $+0{,}2$ g saat kosong mengandung bias sistematik; bacaan $10{,}1; 9{,}9; 10{,}0$ g menggambarkan galat acak. Latihan: jelaskan efek bias pada interpolasi linear [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan percobaan dalam pemodelan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis uji hipotesis dan ANOVA berada di cabang Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data percobaan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan percobaan dalam pemodelan untuk dipakai pada bab berikutnya, "Menyusun tabel data". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik interpolasi sebagai bahan mentahnya.</p>
-
+  <p>Menopang Bab 4 (pengulangan dan sebaran data) [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pengulangan pengukuran menghilangkan galat sistematik kalibrasi [S4].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Kapan polinomial derajat rendah lebih aman</h3></summary>
+  <p><strong>Catatan:</strong> Alasan memilih derajat 1 atau 2 dibanding derajat tinggi untuk data lapangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan bahaya osilasi Runge dan penguatan derau pada derajat tinggi [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Polinomial linear ($d=1$) stabil dan monoton</li>
+    <li>Polinomial kuadratik ($d=2$) menangkap kelengkungan</li>
+    <li>Osilasi berlebihan derajat tinggi</li>
+    <li>Prinsip parsimoni</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Interpolasi polinomial berderajat rendah ($d \le 2$ atau $3$) membatasi lonjakan galat lokal pada data berjarak seragam [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Mulai dari derajat 1, naikkan ke derajat 2 hanya bila selisih beda kedua signifikan dan konsisten [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk tiga titik data kalibrasi $(1, 2{,}0), (2, 4{,}1), (3, 6{,}0)$, garis linear sudah memadai; memaksa kurva derajat tinggi pada 10 titik berderau memicu gelombang palsu di tepi rentang. Latihan: bandingkan jumlah parameter $d=1$ vs $d=5$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Spline kubik lanjut dibahas singkat sebagai catatan pembanding, bukan inti Buku 05 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Kompas desain bagi Bab 5–8 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semakin tinggi derajat polinomial selalu semakin akurat untuk semua data [S3].</p>
+  </details>
+  <details>
+  <summary><h3>F. Batas cakupan Buku 05 terhadap Buku 06 dan Statistika</h3></summary>
+  <p><strong>Catatan:</strong> Peta pemisahan agar tidak tumpang tindih dengan buku tetangga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merujuk pertanyaan yang tepat ke buku yang sesuai [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Buku 05: eksperimen & interpolasi derajat rendah</li>
+    <li>Buku 06: kriteria pencocokan galat (least squares)</li>
+    <li>Statistika Buku 19–23: regresi dan uji inferensi</li>
+    <li>Konsistensi istilah</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Polinomial interpolasi *wajib melewati* setiap titik $(x_i, y_i)$, berbeda dari kurva pencocokan Buku 06 yang meminimalkan galat total [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah soal menuntut $P(x_i) = y_i$ tepat (Buku 05) atau meminimalkan $\sum [y_i - f(x_i)]^2$ (Buku 06) [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk tabel debit sungai eksak gunakan interpolasi Buku 05; untuk ribuan titik sensor berderau gunakan pencocokan Buku 06. Latihan: klasifikasikan dua kasus pengukuran lab [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Inferensi selang kepercayaan regresi sepenuhnya milik cabang Statistika [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga batas cakupan Rumpun 01 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung uji-$t$ koefisien regresi pada data yang hanya berisi tiga titik interpolasi [S3].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Menyusun tabel data</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui kolom masukan; Kolom keluaran; Satuan tiap kolom; Contoh pengisian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun tabel data sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Menyusun Tabel Data</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membakukan cara mencatat, mengurutkan, membersihkan, dan mendokumentasikan tabel data eksperimen [S4].</p>
   <details>
-  <summary><h3>A. Kolom masukan</h3></summary>
-
+  <summary><h3>A. Kolom wajib dan satuan pada tabel pengamatan</h3></summary>
+  <p><strong>Catatan:</strong> Struktur tabel rapi dengan header berlabel satuan jelas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom masukan secara tepat dalam rangkaian menyusun tabel data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom masukan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu merancang tabel pengamatan yang mudah diolah ulang tanpa ambiguitas [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom masukan dalam menyusun tabel data</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Nomor urut dan waktu ukur</li>
+    <li>Kolom $x$ dan $y$ beserta satuan SI</li>
+    <li>Catatan kondisi lingkungan</li>
+    <li>Kolom tanda anomali</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom masukan, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — kolom masukan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap kolom numerik wajib memuat nama peubah dan satuan baku dalam tanda kurung, misalnya `Suhu (°C)` [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom masukan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom masukan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis satuan satu kali di header agar tiap sel hanya berisi angka murni siap hitung [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun tabel data yang memuat kolom masukan: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada kolom masukan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom masukan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom masukan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Header benar: `Debit Q (m^3/s)` dengan sel `1,42`. Hindari menulis `1,42 m3/s` di dalam tiap sel karena menghambat pengolahan. Latihan: perbaiki satu contoh tabel acak [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun tabel data. Ruang subbab berikutnya ("Kolom keluaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Basis data relasional besar di luar Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom masukan meletakkan bekal bagi seluruh rangkaian menyusun tabel data. Ke depan, hasilnya diteruskan ke "Kolom keluaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar bagi tabel beda terbagi Bab 10 [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom masukan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menulis angka tanpa satuan di kolom maupun judul tabel [S4].</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom keluaran</h3></summary>
-
+  <summary><h3>B. Pengurutan simpul $x_i$ menaik dan penanganan simpul ganda</h3></summary>
+  <p><strong>Catatan:</strong> Syarat agar tabel siap diinterpolasi secara unik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom keluaran secara tepat dalam rangkaian menyusun tabel data. Pada akhir subbab, pembaca sanggup membedakan kolom keluaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun tabel data.</p>
-
+  <p>Pembaca mampu mengurutkan $x_0 < x_1 < \dots < x_n$ dan menggabungkan pengukuran kembar [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom keluaran dalam menyusun tabel data</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Urutan ketat $x_0 < x_1 < \dots < x_n$</li>
+    <li>Larangan $x_i = x_j$ pada interpolasi fungsi</li>
+    <li>Perataan ulangan pada $x$ identik</li>
+    <li>Pemisahan kolom ulangan mentah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom keluaran, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — kolom keluaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun tabel data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Polinomial interpolasi unik mensyaratkan seluruh simpul $x_i$ saling berbeda ($x_i \ne x_j$ untuk $i \ne j$) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom keluaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom keluaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutkan baris berdasarkan $x_i$ menaik, lalu rata-ratakan nilai $y$ pada $x_i$ yang sama sebelum interpolasi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun tabel data yang memuat kolom keluaran: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada kolom keluaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom keluaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom keluaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika terdapat $(2; 4{,}1)$ dan $(2; 4{,}3)$, gabungkan menjadi simpul tunggal $(2; 4{,}2)$ agar penyebut $x_j - x_i$ tidak bernilai nol. Latihan: rapikan 5 baris data tak terurut [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun tabel data dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom masukan") dan subbab berikutnya ("Satuan tiap kolom") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Data multi-nilai (*hysteresis* kurva naik-turun) dipisahkan ke dua tabel [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom masukan" sebagai bekal masuk; tanpa bekal itu, kolom keluaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Satuan tiap kolom", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat mutlak Bab 5–8 [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom keluaran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghitung interpolasi Lagrange dengan dua baris memiliki $x_i$ identik sehingga pembagian nol muncul [S3].</p>
   </details>
-
   <details>
-  <summary><h3>C. Satuan tiap kolom</h3></summary>
-
+  <summary><h3>C. Angka penting dan aturan pembulatan saat pencatatan</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga ketelitian asli alat ukur tanpa menambah digit semu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satuan tiap kolom secara tepat dalam rangkaian menyusun tabel data. Pada akhir subbab, pembaca sanggup membedakan satuan tiap kolom dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun tabel data.</p>
-
+  <p>Pembaca mampu mencatat hasil ukur sesuai resolusi instrumen [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok satuan tiap kolom dalam menyusun tabel data</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Resolusi alat ukur (misal $0{,}1$ mm)</li>
+    <li>Perbedaan angka pasti vs taksiran</li>
+    <li>Simpan digit ekstra saat menghitung</li>
+    <li>Pembulatan hanya di laporan akhir</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: satuan tiap kolom dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — satuan tiap kolom — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Angka hasil ukur ditulis sampai digit resolusi alat ditambah paling banyak satu digit taksiran [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada satuan tiap kolom bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal satuan tiap kolom dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Catat seluruh digit yang sah dari alat, lalu pertahankan minimal 6 desimal di perhitungan antara interpolasi [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun tabel data diambil kasus yang memuat satuan tiap kolom, lalu satuan tiap kolom dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data satuan tiap kolom dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga satuan tiap kolom harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Penggaris berskala $1$ mm dilaporkan sebagai $12{,}4$ cm (bukan $12{,}4000$ cm). Saat menghitung beda terbagi, simpan penuh semua desimal. Latihan: bulatkan hasil interpolasi ke 2 desimal sesuai data [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun tabel data. Ruang subbab sebelumnya ("Kolom keluaran") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Standar ketidakpastian GUM ISO dibahas terpisah [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom keluaran" sebagai bekal masuk; tanpa bekal itu, satuan tiap kolom kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menyusun tabel data dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mencegah galat pembulatan Bab 11 [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada satuan tiap kolom, kekeliruan khas pembaca adalah tertukar antara satuan tiap kolom dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membulatkan tabel beda terbagi terlalu awal hingga merusak koefisien derajat dua [S3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Contoh pengisian</h3></summary>
-
+  <summary><h3>D. Deteksi data hilang (*missing values*) dan nilai ekstrem</h3></summary>
+  <p><strong>Catatan:</strong> Cara menandai baris kosong atau *outlier* tanpa menghapus jejak mentah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian menyusun tabel data. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memisahkan data mentah dari data terverifikasi siap hitung [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam menyusun tabel data</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penandaan baris kosong tanpa diisi nol</li>
+    <li>Deteksi lonjakan ganjil via beda pertama</li>
+    <li>Pencatatan alasan eksklusi data</li>
+    <li>Penyimpanan cadangan data mentah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun tabel data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai kosong bukan angka nol; data pencilan hanya dikeluarkan setelah diperiksa penyebab fisiknya [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung selisih $\Delta y_i / \Delta x_i$ cepat; lonjakan tanda berlawanan tajam menandakan potensi salah catat [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada deret $(1, 10), (2, 20), (3, 300), (4, 40)$, nilai $300$ hampir pasti salah ketik koma dari $30$. Tandai di kolom catatan sebelum verifikasi log lab. Latihan: periksa 5 baris data debit [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun tabel data. Ruang subbab sebelumnya ("Satuan tiap kolom") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji statistik pencilan Grubbs berada di cabang Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satuan tiap kolom" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
+  <p>Menjaga mutu masukan Bab 14 (kalibrasi alat) [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti baris sensor gagal dengan angka `0` sehingga kurva anjlok tajam [S4].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik interpolasi</h3></summary>
-
+  <summary><h3>E. Ringkasan rentang dan jarak antarsimpul</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $h_i = x_{i+1} - x_i$ untuk memilih metode interpolasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian menyusun tabel data. Pada akhir subbab, pembaca sanggup membedakan memeriksa titik interpolasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun tabel data.</p>
-
+  <p>Pembaca mampu membedakan tabel berspasi seragam vs tidak seragam [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik interpolasi dalam menyusun tabel data</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi $h_i = x_{i+1} - x_i$</li>
+    <li>Rentang $[x_{\min}, x_{\max}]$</li>
+    <li>Identifikasi celah terlalu lebar</li>
+    <li>Pemilihan metode sesuai spasi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik interpolasi sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa titik interpolasi) diurai lebih dulu, sebab kekeliruan pada menyusun tabel data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tabel dikatakan seragam apabila $h_i = h$ konstan untuk seluruh $i = 0, \dots, n-1$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik interpolasi diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa titik interpolasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tambahkan kolom $h_i = x_{i+1}-x_i$ di samping $x_i$ untuk memeriksa keseragaman serta celah terbesar [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik interpolasi dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada memeriksa titik interpolasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik interpolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik interpolasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada simpul $x = [0, 2, 4, 7, 10]$, jaraknya $h = [2, 2, 3, 3]$ (tidak seragam), sehingga gunakan beda terbagi Newton atau Lagrange. Latihan: cek seragam tidaknya $[1{,}5; 2{,}0; 2{,}5; 3{,}0]$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun tabel data. Ruang subbab sebelumnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas transformasi koordinat Chebyshev di luar catatan singkat [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun tabel data untuk dipakai pada bab berikutnya, "Perancangan percobaan sederhana". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik interpolasi sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 2 menuju rancangan eksperimen Bab 3 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan rumus beda maju seragam pada simpul yang jaraknya tidak sama [S3].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Perancangan percobaan sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui satu peubah berubah; Peubah lain dijaga; Contoh percobaan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perancangan percobaan sederhana sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Perancangan Percobaan Sederhana</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memandu penentuan rentang, jumlah titik, dan jarak simpul sebelum pengambilan data dilakukan [S1].</p>
   <details>
-  <summary><h3>A. Satu peubah berubah</h3></summary>
-
+  <summary><h3>A. Menentukan rentang ukur $[x_{\min}, x_{\max}]$</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan seluruh titik yang akan diinterpolasi jatuh di dalam rentang uji.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satu peubah berubah secara tepat dalam rangkaian perancangan percobaan sederhana. Pada akhir subbab, pembaca sanggup membedakan satu peubah berubah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perancangan percobaan sederhana.</p>
-
+  <p>Pembaca mampu menetapkan batas bawah dan atas pengujian agar terhindar dari ekstrapolasi [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok satu peubah berubah dalam perancangan percobaan sederhana</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tambahan margin di kedua ujung</li>
+    <li>Batas aman instrumen ukur</li>
+    <li>Keselarasan dengan kondisi operasi nyata</li>
+    <li>Daftar titik sasaran</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah satu peubah berubah, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (satu peubah berubah) diurai lebih dulu, sebab kekeliruan pada perancangan percobaan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rentang eksperimen ideal memenuhi $x_{\min} < x_{\text{target}} < x_{\max}$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks satu peubah berubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada satu peubah berubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Petakan lebih dulu kisaran penggunaan alat di lapangan lalu tambahkan sedikit margin di kiri dan kanan [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perancangan percobaan sederhana yang memuat satu peubah berubah: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada satu peubah berubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada satu peubah berubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada satu peubah berubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika alat akan dipakai pada suhu $20$–$80^\circ$C, uji kalibrasi minimal dari $10$–$90^\circ$C. Latihan: tentukan rentang uji sensor jarak yang dipakai pada $0{,}5$–$3$ m [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perancangan percobaan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Peubah lain dijaga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengujian destruktif batas patah material berada di Teknik Mesin [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, satu peubah berubah meletakkan bekal bagi seluruh rangkaian perancangan percobaan sederhana. Ke depan, hasilnya diteruskan ke "Peubah lain dijaga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjalankan prinsip Bab 1C sejak tahap rencana [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada satu peubah berubah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Hanya mengkalibrasi alat di $30$–$60^\circ$C lalu memakainya pada $85^\circ$C [S1].</p>
   </details>
-
   <details>
-  <summary><h3>B. Peubah lain dijaga</h3></summary>
-
+  <summary><h3>B. Menentukan jarak simpul ($h$) dan jumlah titik ($n+1$)</h3></summary>
+  <p><strong>Catatan:</strong> Menyeimbangkan ketelitian interpolasi terhadap biaya/waktu pengukuran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peubah lain dijaga secara tepat dalam rangkaian perancangan percobaan sederhana. Pada akhir subbab, pembaca sanggup membedakan peubah lain dijaga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perancangan percobaan sederhana.</p>
-
+  <p>Pembaca mampu memilih jumlah simpul yang cukup untuk menangkap kelengkungan kurva [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok peubah lain dijaga dalam perancangan percobaan sederhana</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Minimum 2 titik untuk linear, 3 untuk kuadratik</li>
+    <li>Rapatkan simpul di area melengkung tajam</li>
+    <li>Biaya tiap kali pengukuran</li>
+    <li>Batas pengurangan galat</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peubah lain dijaga dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — peubah lain dijaga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perancangan percobaan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Memperkecil jarak simpul $h$ menjadi $h/2$ menurunkan galat linear hingga sekitar $1/4$ ($O(h^2)$) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peubah lain dijaga bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peubah lain dijaga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bagi rentang dengan jumlah titik terencana, lalu rapat-kan sampel di sub-rentang yang gradiennya berubah cepat [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perancangan percobaan sederhana diambil kasus yang memuat peubah lain dijaga, lalu peubah lain dijaga dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peubah lain dijaga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peubah lain dijaga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk kurva melengkung di $[0, 10]$, menempatkan 6 titik dengan $h=2$ memberi galat jauh lebih kecil dibanding 3 titik ($h=5$). Latihan: bandingkan faktor $(h/2)^2$ vs $(h/2)^3$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perancangan percobaan sederhana. Ruang subbab sebelumnya ("Satu peubah berubah") dan subbab berikutnya ("Contoh percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Optimasi desain D-optimal berada di Statistika Lanjut [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satu peubah berubah" sebagai bekal masuk; tanpa bekal itu, peubah lain dijaga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh percobaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan perancangan percobaan sederhana dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh percobaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh percobaan secara tepat dalam rangkaian perancangan percobaan sederhana. Pada akhir subbab, pembaca sanggup membedakan contoh percobaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perancangan percobaan sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh percobaan dalam perancangan percobaan sederhana</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh percobaan sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — contoh percobaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perancangan percobaan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh percobaan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh percobaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh percobaan dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada contoh percobaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh percobaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh percobaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perancangan percobaan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Peubah lain dijaga") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peubah lain dijaga" sebagai bekal masuk; tanpa bekal itu, contoh percobaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh percobaan sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan teori galat Bab 9 ke rencana kerja [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh percobaan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perancangan percobaan sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengambil titik terlalu jarang di area belokan tajam sehingga kurva terpotong lurus [S3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Pemilihan posisi simpul di tepi rentang</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi galat batas saat memilih titik pada polinomial derajat 2–3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian perancangan percobaan sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan manfaat merapatkan titik dekat batas $x_{\min}$ dan $x_{\max}$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam perancangan percobaan sederhana</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Sifat galat lebih besar di ujung selang</li>
+    <li>Ide simpul Chebyshev (pengantar kualitatif)</li>
+    <li>Pencegahan osilasi tepi</li>
+    <li>Penempatan praktis di laboratorium</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perancangan percobaan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada interpolasi polinomial, memadatkan simpul dekat ujung $[a,b]$ menekan nilai maksimum $\max |\prod (x-x_i)|$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tambahkan satu titik dekat batas bawah dan atas bila kelengkungan tepi signifikan [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perancangan percobaan sederhana yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk 4 titik pada $[0, 10]$, menempatkan di $0, 2, 8, 10$ lebih menekan galat tepi dibandingkan hanya menumpuk di $3, 4, 5, 6$. Latihan: cek posisi target $x=1$ pada kedua pilihan [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perancangan percobaan sederhana. Ruang subbab sebelumnya ("Contoh percobaan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penurunan formal polinomial Chebyshev dibahas di Analisis Numerik lanjut [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh percobaan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjaga ketelitian Bab 9C [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengelompokkan seluruh titik uji di tengah rentang saja [S3].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Urutan pengambilan data acak untuk mencegah bias drift</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi pengaruh perubahan suhu/baterai bertahap selama percobaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian perancangan percobaan sederhana. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perancangan percobaan sederhana.</p>
-
+  <p>Pembaca mampu menyusun urutan pengukuran acak sederhana sebelum mencatat ke tabel urut [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam perancangan percobaan sederhana</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Masalah *drift* waktu pada alat ukur</li>
+    <li>Urutan acak saat pengukuran</li>
+    <li>Pengurutan ulang ke $x_i$ menaik saat analisis</li>
+    <li>Pemeriksaan ulang titik awal di akhir sesi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada perancangan percobaan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengacakan urutan ukur memisahkan perubahan akibat $x$ dari perubahan lambat akibat waktu $t$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lakukan pengukuran dalam urutan acak, lalu urutkan kembali berdasarkan $x_i$ menaik saat menyusun tabel Bab 2B [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Alih-alih mengukur $10, 20, 30, 40$ kg secara berurutan, ukur $30, 10, 40, 20$ lalu ulangi $10$ kg di akhir untuk cek *drift*. Latihan: susun urutan acak untuk 6 beban uji [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perancangan percobaan sederhana. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis blok acak lengkap (RCBD) milik Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perancangan percobaan sederhana untuk dipakai pada bab berikutnya, "Pengulangan dan sebaran data". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Mencegah bias sistematik Bab 1D [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur berurutan dari kecil ke besar sehingga *drift* baterai tampak seperti kelengkungan fisik [S4].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Daftar periksa kesiapan eksperimen sebelum mulai</h3></summary>
+  <p><strong>Catatan:</strong> Lima verifikasi cepat sebelum mengambil data pertama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun protokol ringkas satu halaman untuk uji kalibrasi [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kalibrasi nol alat ukur</li>
+    <li>Rentang $[x_{\min}, x_{\max}]$ tertulis</li>
+    <li>Jumlah ulangan per titik ($r \ge 3$)</li>
+    <li>Format tabel Bab 2A siap pakai</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Protokol sah mencantumkan tujuan, rentang, daftar titik $x_i$, jumlah ulangan, dan kondisi kontrol [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji satu titik percobaan (*pilot point*) untuk memastikan instrumen membaca stabil sebelum seluruh seri diambil [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kalibrasi termometer, cek titik es ($0^\circ$C) sebagai uji awal sebelum melangkah ke seri $20, 40, 60, 80^\circ$C. Latihan: buat checklist uji kalibrasi pengukur debit [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Standar akreditasi lab ISO/IEC 17025 di luar lingkup Buku 05 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 3 menuju pengolahan ulangan Bab 4 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengambil seluruh data tanpa uji nol alat terlebih dahulu [S1].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Pengulangan dan sebaran data</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui mengulang pengukuran; Mencatat sebaran; Contoh pengukuran panjang; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengulangan dan sebaran data sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Pengulangan dan Sebaran Data</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara merangkum pengulangan ukur pada setiap simpul $x_i$ menjadi nilai representatif siap interpolasi [S4].</p>
   <details>
-  <summary><h3>A. Mengulang pengukuran</h3></summary>
-
+  <summary><h3>A. Nilai rata-rata per simpul sebagai input interpolasi</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum $r$ kali pengulangan menjadi satu nilai $\bar{y}_i$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengulang pengukuran secara tepat dalam rangkaian pengulangan dan sebaran data. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengulang pengukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung rata-rata aritmetika per titik simpul [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengulang pengukuran dalam pengulangan dan sebaran data</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rumus $\bar{y}_i = \frac{1}{r}\sum_{j=1}^r y_{ij}$</li>
+    <li>Manfaat perataan menekan galat acak</li>
+    <li>Konsistensi jumlah ulangan $r$</li>
+    <li>Penghindaran simpul ganda</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengulang pengukuran dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — mengulang pengukuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengulangan dan sebaran data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Estimasi nilai di simpul $x_i$ dari $r$ ulangan independen adalah rata-rata $\bar{y}_i = \frac{1}{r}\sum_{j=1}^r y_{ij}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengulang pengukuran bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengulang pengukuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung $\bar{y}_i$ setiap baris simpul, lalu gunakan pasangan $(x_i, \bar{y}_i)$ sebagai masukan Bab 5–8 [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengulangan dan sebaran data diambil kasus yang memuat mengulang pengukuran, lalu mengulang pengukuran dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengulang pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengulang pengukuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tiga ulangan pada $x=4$: $12{,}1; 11{,}9; 12{,}0$ memberi $\bar{y} = 12{,}0$. Latihan: hitung rata-rata dari $5{,}2; 5{,}4; 5{,}1; 5{,}3$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengulangan dan sebaran data. Ruang subbab berikutnya ("Mencatat sebaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Estimator robust seperti *trimmed mean* dibahas di Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengulang pengukuran meletakkan bekal bagi seluruh rangkaian pengulangan dan sebaran data. Ke depan, hasilnya diteruskan ke "Mencatat sebaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pengulangan dan sebaran data dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengatasi aturan simpul berbeda Bab 2B [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai satu ulangan terakhir saja dan membuang hasil ulangan lainnya [S4].</p>
   </details>
-
   <details>
-  <summary><h3>B. Mencatat sebaran</h3></summary>
-
+  <summary><h3>B. Rentang sebaran (*range*) dan simpangan baku sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur kestabilan bacaan pada setiap titik simpul.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sebaran secara tepat dalam rangkaian pengulangan dan sebaran data. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat sebaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung rentang $R_i = y_{\max}-y_{\min}$ dan $s_i$ [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat sebaran dalam pengulangan dan sebaran data</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rentang $R_i = y_{\max}-y_{\min}$</li>
+    <li>Simpangan baku sampel $s_i$</li>
+    <li>Makna $s_i$ kecil vs besar</li>
+    <li>Pembandingan kestabilan antar-simpul</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebaran sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — mencatat sebaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengulangan dan sebaran data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Simpangan baku sampel $s_i = \sqrt{\frac{1}{r-1}\sum_{j=1}^r (y_{ij} - \bar{y}_i)^2}$ mengukur sebaran acak di simpul $x_i$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat sebaran diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat sebaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung selisih tiap bacaan terhadap $\bar{y}_i$, kuadratkan, bagi $r-1$, lalu tarik akar [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat sebaran dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada mencatat sebaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat sebaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat sebaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk bacaan $12{,}1; 11{,}9; 12{,}0$: $R = 0{,}2$, $s = \sqrt{(0{,}01+0{,}01)/2} = 0{,}10$. Latihan: hitung $R$ dan $s$ bagi $5{,}2; 5{,}4; 5{,}1; 5{,}3$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengulangan dan sebaran data. Ruang subbab sebelumnya ("Mengulang pengukuran") dan subbab berikutnya ("Contoh pengukuran panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teori distribusi-$t$ untuk selang kepercayaan dibahas di cabang Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengulang pengukuran" sebagai bekal masuk; tanpa bekal itu, mencatat sebaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengukuran panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebaran sebagai bahan mentahnya.</p>
-
+  <p>Dasar deteksi ketidakstabilan alat ukur [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi jumlah kuadrat dengan $r$ bukan $r-1$ pada simpangan baku sampel kecil [S4].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengukuran panjang</h3></summary>
-
+  <summary><h3>C. Ketidakpastian rata-rata (*standard error* sederhana)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bahwa mengulang $r$ kali mengecilkan galat acak sebesar $1/\sqrt{r}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengukuran panjang secara tepat dalam rangkaian pengulangan dan sebaran data. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengukuran panjang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $SE_i = s_i / \sqrt{r}$ secara cepat [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengukuran panjang dalam pengulangan dan sebaran data</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus $SE = s / \sqrt{r}$</li>
+    <li>Mengapa $4\times$ ulangan membagi galat menjadi $1/2$</li>
+    <li>Perbandingan $SE$ dengan resolusi alat</li>
+    <li>Batas efektivitas ulangan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengukuran panjang sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (contoh pengukuran panjang) diurai lebih dulu, sebab kekeliruan pada pengulangan dan sebaran data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ketidakpastian rata-rata sampel memenuhi $SE_i = s_i / \sqrt{r}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengukuran panjang diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengukuran panjang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bagi simpangan baku $s_i$ dengan akar jumlah ulangan $\sqrt{r}$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengukuran panjang dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada contoh pengukuran panjang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengukuran panjang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengukuran panjang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dengan $s=0{,}10$ dan $r=4$, $SE = 0{,}05$. Untuk menurunkannya menjadi $0{,}025$, diperlukan $r=16$ ulangan. Latihan: hitung $SE$ untuk $s=0{,}12$ dan $r=9$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pengulangan dan sebaran data. Ruang subbab sebelumnya ("Mencatat sebaran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Propagasi ketidakpastian lanjutan ada di Fisika/Statistika [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sebaran" sebagai bekal masuk; tanpa bekal itu, contoh pengukuran panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengukuran panjang sebagai bahan mentahnya.</p>
-
+  <p>Menjadi panduan memilih $r$ pada Bab 3E [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menggandakan ulangan dari 2 ke 4 menghilangkan seluruh galat acak [S4].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Menandai data ulangan yang menyimpang jauh</h3></summary>
+  <p><strong>Catatan:</strong> Mengidentifikasi satu ulangan cacat akibat gangguan sesaat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pengulangan dan sebaran data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memutuskan kapan mengulang kembali pengukuran satu simpul [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam pengulangan dan sebaran data</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ciri lonjakan akibat getaran/salah baca</li>
+    <li>Pengecekan ulang log eksperimen</li>
+    <li>Penggantian titik dengan pengukuran ulang penuh</li>
+    <li>Transparansi pencatatan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengulangan dan sebaran data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika satu bacaan berbeda tajam melebihi $3$ kali rentang bacaan lain tanpa sebab fisik wajar, lakukan verifikasi ulang di simpul tersebut [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Simpan bacaan asli di kolom catatan sebelum menggantinya dengan seri ulangan terverifikasi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengulangan dan sebaran data yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bacaan $(10{,}0;\, 10{,}1;\, 14{,}8)$ menunjukkan potensi salah baca angka puluhan/desimal pada bacaan ketiga. Latihan: sebutkan langkah verifikasi sebelum membuang $14{,}8$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengulangan dan sebaran data. Ruang subbab sebelumnya ("Contoh pengukuran panjang") dan subbab berikutnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji Dixon Q formal berada di cabang Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengukuran panjang" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data percobaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi Bab 2D [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus data yang tak disukai tanpa mencatat alasannya di log [S4].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data percobaan</h3></summary>
-
+  <summary><h3>E. Tabel ringkas $(x_i, \bar{y}_i, s_i)$ siap interpolasi</h3></summary>
+  <p><strong>Catatan:</strong> Format standar penghubung tahap eksperimen ke tahap interpolasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data percobaan secara tepat dalam rangkaian pengulangan dan sebaran data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menata data percobaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengonversi tabel data mentah berulangan ke tabel simpul bersih [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menata data percobaan dalam pengulangan dan sebaran data</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kolom $x_i$, $\bar{y}_i$, $s_i$, $r$</li>
+    <li>Urutan $x_i$ menaik</li>
+    <li>Indikator apakah $s_i$ cukup kecil untuk interpolasi</li>
+    <li>Peralihan ke Buku 06 bila $s_i$ besar</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menata data percobaan dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (latihan menata data percobaan) diurai lebih dulu, sebab kekeliruan pada pengulangan dan sebaran data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tabel ringkas $(x_i, \bar{y}_i)$ siap diinterpolasi bila seluruh $x_i$ berbeda dan $s_i$ kecil relatif terhadap beda antar-simpul $|\bar{y}_{i+1}-\bar{y}_i|$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menata data percobaan bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menata data percobaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan $s_i$ terhadap selisih tetangga $|\Delta y|$; jika $s_i \ll |\Delta y|$, interpolasi aman [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengulangan dan sebaran data diambil kasus yang memuat latihan menata data percobaan, lalu latihan menata data percobaan dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menata data percobaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menata data percobaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika $\bar{y}_1 = 10{,}0$ ($s=0{,}1$) dan $\bar{y}_2 = 15{,}0$ ($s=0{,}1$), maka $s \ll 5{,}0$ sehingga interpolasi linear/kuadratik sangat aman. Latihan: nilai kelayakan bila $s=2{,}0$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengulangan dan sebaran data dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemodelan regresi berbobot berada di Buku 06 / Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data percobaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pengulangan dan sebaran data dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup blok eksperimen Bab 1–4 menuju interpolasi Bab 5 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan interpolasi tepat melewati $\bar{y}_i$ meski sebaran $s_i$ lebih besar dari selisih antar-titik [S3].</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik interpolasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian pengulangan dan sebaran data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik interpolasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik interpolasi dalam pengulangan dan sebaran data</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik interpolasi, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik interpolasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pengulangan dan sebaran data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik interpolasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik interpolasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengulangan dan sebaran data yang memuat memeriksa titik interpolasi: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada memeriksa titik interpolasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik interpolasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik interpolasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengulangan dan sebaran data. Ruang subbab sebelumnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data percobaan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengulangan dan sebaran data untuk dipakai pada bab berikutnya, "Interpolasi linear". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Interpolasi linear</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui dua titik terdekat; Rumus sisipan; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan interpolasi linear sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Interpolasi Linear</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan dan melatih metode paling dasar dan paling stabil: menghubungkan dua titik berdekatan dengan garis lurus [S3].</p>
   <details>
-  <summary><h3>A. Dua titik terdekat</h3></summary>
-
+  <summary><h3>A. Penurunan rumus interpolasi linear $P_1(x)$</h3></summary>
+  <p><strong>Catatan:</strong> Persamaan garis lurus melalui $(x_0, y_0)$ dan $(x_1, y_1)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua titik terdekat secara tepat dalam rangkaian interpolasi linear. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua titik terdekat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menurunkan dan memakai bentuk Newton maupun rasio sebanding [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dua titik terdekat dalam interpolasi linear</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kemiringan $m = (y_1 - y_0)/(x_1 - x_0)$</li>
+    <li>Bentuk $P_1(x) = y_0 + m(x - x_0)$</li>
+    <li>Bentuk rata-rata tertimbang $(1-t)y_0 + t y_1$</li>
+    <li>Syarat $x_0 \le x \le x_1$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua titik terdekat dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — dua titik terdekat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi linear, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk $x_0 < x_1$, polinomial interpolasi linear adalah $P_1(x) = y_0 + \frac{y_1 - y_0}{x_1 - x_0}(x - x_0)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua titik terdekat bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua titik terdekat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Cari pasangan titik pengapit $x_0 \le x \le x_1$, hitung kemiringan $m$, lalu evaluasi $y_0 + m(x - x_0)$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpolasi linear diambil kasus yang memuat dua titik terdekat, lalu dua titik terdekat dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua titik terdekat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua titik terdekat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Antara $(2, 10)$ dan $(6, 22)$, di $x=3$: $m = 12/4 = 3$, maka $P_1(3) = 10 + 3(3-2) = 13$. Latihan: hitung $P_1(5)$ dan cek nilai antara $10$ dan $22$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini interpolasi linear dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Rumus sisipan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Estimasi galat orde $h^2$ dibahas khusus di Bab 9A [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua titik terdekat meletakkan bekal bagi seluruh rangkaian interpolasi linear. Ke depan, hasilnya diteruskan ke "Rumus sisipan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan interpolasi linear dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Rumus sisipan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus sisipan secara tepat dalam rangkaian interpolasi linear. Pada akhir subbab, pembaca sanggup membedakan rumus sisipan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam interpolasi linear.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rumus sisipan dalam interpolasi linear</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rumus sisipan, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (rumus sisipan) diurai lebih dulu, sebab kekeliruan pada interpolasi linear umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rumus sisipan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rumus sisipan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpolasi linear yang memuat rumus sisipan: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada rumus sisipan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rumus sisipan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rumus sisipan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini interpolasi linear dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua titik terdekat") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua titik terdekat" sebagai bekal masuk; tanpa bekal itu, rumus sisipan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Landasan bagi interpolasi kuadratik Bab 6 dan piecewise linear Bab 17 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rumus sisipan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai dua titik yang tidak mengapit $x$ sehingga berubah menjadi ekstrapolasi [S3].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Bentuk parameter $t = (x - x_0)/(x_1 - x_0)$</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan interpolasi menjadi bobot antara $0$ dan $1$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian interpolasi linear. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $P_1(x) = (1-t)y_0 + t y_1$ secara mental [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam interpolasi linear</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Posisi relatif $t \in [0, 1]$</li>
+    <li>Arti $t=0$ ($y_0$), $t=0{,}5$ (tengah), $t=1$ ($y_1$)</li>
+    <li>Uji cepat kewajaran hasil</li>
+    <li>Penggunaan di tabel referensi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi linear. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dengan $t = \frac{x - x_0}{x_1 - x_0} \in [0,1]$, berlaku $P_1(x) = (1-t)y_0 + t y_1$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung fraksi jarak $t$, lalu ambil campuran bobot $y_0$ dan $y_1$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Antara $(10, 40)$ dan $(14, 60)$, titik $x=11$ berada di $t=1/4 = 0{,}25$, sehingga $P_1(11) = 0{,}75(40) + 0{,}25(60) = 45$. Latihan: hitung di $t=0{,}75$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi linear. Ruang subbab sebelumnya ("Rumus sisipan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Interpolasi bilinear 2D hanya disebut sebagai perluasan singkat [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus sisipan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Memudahkan perhitungan tabel cepat Bab 12 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar bobot menjadi $t y_0 + (1-t) y_1$ sehingga hasil condong ke sisi berlawanan [S4].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Interpolasi linear sepotong-sepotong (*piecewise linear*)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan banyak simpul menjadi garis patah berurutan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian interpolasi linear. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memilih segmen pengapit tepat $[x_i, x_{i+1}]$ pada tabel panjang [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam interpolasi linear</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi per segmen $[x_i, x_{i+1}]$</li>
+    <li>Kontinuitas di tiap simpul</li>
+    <li>Kemiringan bisa berubah tajam di simpul</li>
+    <li>Stabil terhadap osilasi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi linear, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Fungsi *piecewise linear* memakai garis lurus berbeda pada tiap interval $[x_i, x_{i+1}]$ sehingga tetap kontinu di seluruh $[x_0, x_n]$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cari indeks $i$ sehingga $x_i \le x \le x_{i+1}$, lalu terapkan rumus Bab 5A hanya pada pasangan itu [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpolasi linear yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tabel $(0,0), (2,4), (5,16)$: untuk $x=1$ pakai $[0,2]$ memberi $2$; untuk $x=3$ pakai $[2,5]$ memberi $4 + 4(1) = 8$. Latihan: hitung $x=4$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi linear. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Turunan di simpul tidak kontinu (untuk mulus diperlukan spline kubik) [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi fondasi gabungan linear-kuadratik Bab 17 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung kemiringan dari ujung awal $(x_0, y_0)$ dan akhir $(x_n, y_n)$ saja [S3].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik interpolasi</h3></summary>
-
+  <summary><h3>D. Interpolasi balik (*inverse linear interpolation*)</h3></summary>
+  <p><strong>Catatan:</strong> Mencari nilai $x$ ketika nilai target $y^*$ diketahui.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian interpolasi linear. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik interpolasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membalik rumus linear pada segmen monoton [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik interpolasi dalam interpolasi linear</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Syarat $y_0 \ne y_1$ dan $y^*$ di antara $y_0, y_1$</li>
+    <li>Rumus $x = x_0 + \frac{y^* - y_0}{y_1 - y_0}(x_1 - x_0)$</li>
+    <li>Aplikasi mencari waktu mencapai suhu/debit target</li>
+    <li>Uji substitusi balik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik interpolasi sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik interpolasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi linear, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada interval monoton dengan $y_0 \ne y_1$, taksiran balik ialah $x = x_0 + \frac{y^* - y_0}{y_1 - y_0}(x_1 - x_0)$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik interpolasi diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa titik interpolasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tukar peran $x$ dan $y$ pada segmen yang mengapit $y^*$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik interpolasi dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada memeriksa titik interpolasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik interpolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik interpolasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $(2, 10)$ dan $(6, 22)$, target $y^* = 16$ memberi $x = 2 + (6/12)(4) = 4$. Latihan: cari $x$ untuk $y^* = 19$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi linear. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bila tabel tidak monoton, dapat muncul lebih dari satu solusi $x$ [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal interpolasi linear untuk dipakai pada bab berikutnya, "Interpolasi kuadratik". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik interpolasi sebagai bahan mentahnya.</p>
-
+  <p>Berguna pada pembacaan terbalik tabel kalibrasi Bab 14 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan nilai $y_1 - y_0$ ke nol pada segmen mendatar [S4].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Sifat invariansi terhadap pergeseran dan ketelitian</h3></summary>
+  <p><strong>Catatan:</strong> Menguji hasil linear tidak melebihi batas $[\min(y_0,y_1), \max(y_0,y_1)]$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengecek cepat kelayakan output interpolasi linear [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sifat konveks terjaga di antara $y_0$ dan $y_1$</li>
+    <li>Kapan interpolasi linear bernilai eksak (fungsi linear)</li>
+    <li>Batas galat nol pada garis lurus</li>
+    <li>Cek konsistensi urutan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk setiap $x \in [x_0, x_1]$, selalu berlaku $\min(y_0, y_1) \le P_1(x) \le \max(y_0, y_1)$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan angka hasil selalu berada di dalam rentang kedua nilai $y$ pengapit [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika $(x_0,y_0)=(4, 15)$ dan $(x_1,y_1)=(8, 25)$, hasil $P_1(5) = 17{,}5$ berada wajar di dalam $[15, 25]$. Latihan: cek mengapa $P_1(x)$ tidak mungkin menghasilkan $28$ untuk $x\in[4,8]$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menjamin akurasi tinggi pada kurva melengkung tajam (lihat Bab 6) [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 menuju interpolasi kuadratik Bab 6 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima jawaban di luar rentang $[y_0, y_1]$ akibat salah tanda $x - x_0$ [S3].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Interpolasi kuadratik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui tiga titik; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan interpolasi kuadratik sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Interpolasi Kuadratik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menaikkan ketelitian ke polinomial derajat dua melalui tiga titik data yang tidak segaris [S3].</p>
   <details>
-  <summary><h3>A. Tiga titik</h3></summary>
-
+  <summary><h3>A. Syarat tiga titik unik dan bentuk standar $ax^2+bx+c$</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan koefisien parabola lewat sistem linear $3\times 3$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tiga titik secara tepat dalam rangkaian interpolasi kuadratik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tiga titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun dan menyelesaikan persamaan parabola melalui tiga simpul [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tiga titik dalam interpolasi kuadratik</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tiga titik $(x_0,y_0),(x_1,y_1),(x_2,y_2)$ berbeda</li>
+    <li>Sistem linear $a x_i^2 + b x_i + c = y_i$</li>
+    <li>Kapan $a=0$ (berubah menjadi garis lurus)</li>
+    <li>Bandingkan efisiensi vs Newton/Lagrange</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti tiga titik sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (tiga titik) diurai lebih dulu, sebab kekeliruan pada interpolasi kuadratik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Terdapat tepat satu polinomial berderajat paling tinggi dua yang melewati tiga simpul berbeda $(x_i, y_i)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur tiga titik diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi tiga titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Substitusikan ketiga titik ke $ax^2+bx+c=y$, eliminasi $c$ terlebih dulu, lalu selesaikan $a$ dan $b$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus tiga titik dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada tiga titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data tiga titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang tiga titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Melalui $(0,1), (1,2), (2,5)$: $c=1$, $a+b=1$, $4a+2b=4$ memberi $a=1, b=0, c=1$, yaitu $P_2(x)=x^2+1$. Latihan: evaluasi $P_2(1{,}5)$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam interpolasi kuadratik. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Untuk $n > 3$ titik, gunakan bentuk Newton (Bab 7) atau Lagrange (Bab 8) [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tiga titik meletakkan bekal bagi seluruh rangkaian interpolasi kuadratik. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil tiga titik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian interpolasi kuadratik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam interpolasi kuadratik</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi kuadratik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpolasi kuadratik diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam interpolasi kuadratik. Ruang subbab sebelumnya ("Tiga titik") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tiga titik" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan interpolasi kuadratik dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Jembatan ke Bab 7–8 dan latihan Bab 13 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencoba membentuk parabola dari dua titik saja atau tiga titik dengan dua $x$ identik [S3].</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Bentuk Newton untuk polinomial kuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan satu suku koreksi kelengkungan ke interpolasi linear.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian interpolasi kuadratik. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam interpolasi kuadratik.</p>
-
+  <p>Pembaca mampu menulis $P_2(x) = b_0 + b_1(x-x_0) + b_2(x-x_0)(x-x_1)$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam interpolasi kuadratik</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Koefisien $b_0 = y_0$</li>
+    <li>$b_1 = (y_1-y_0)/(x_1-x_0)$</li>
+    <li>$b_2 = \frac{y_2-y_1}{x_2-x_1} - b_1$ dibagi $(x_2-x_0)$</li>
+    <li>Keunggulan bisa dipakai bertahap</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi kuadratik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bentuk Newton derajat dua menambahkan koreksi $b_2(x-x_0)(x-x_1)$ tepat di atas hasil linear $P_1(x)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung $P_1(x)$ dari dua titik pertama, hitung $b_2$ memakai titik ketiga, lalu tambahkan koreksinya [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $(0,1),(1,2),(2,5)$: $b_0=1, b_1=1, b_2=(3-1)/(2-0)=1$, memberi $P_2(x)=1+(x)+x(x-1)=x^2+1$. Latihan: hitung koreksi pada $x=1{,}5$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini interpolasi kuadratik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Generalisasi ke derajat $n$ ada di Bab 7 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian interpolasi kuadratik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam interpolasi kuadratik</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi kuadratik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam interpolasi kuadratik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Memudahkan transisi ke tabel beda terbagi Bab 10 [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam interpolasi kuadratik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membagi selisih kemiringan dengan $(x_2-x_1)$ bukan $(x_2-x_0)$ saat menghitung $b_2$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Memilih tiga simpul terbaik untuk satu titik target</h3></summary>
+  <p><strong>Catatan:</strong> Mana tiga titik dari tabel besar yang memberi galat paling kecil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian interpolasi kuadratik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memilih tiga titik pengapit terdekat bagi $x$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam interpolasi kuadratik</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pilih 2 titik kiri + 1 kanan atau 1 kiri + 2 kanan</li>
+    <li>Prioritaskan jarak terjauh $|x - x_k|$ paling kecil</li>
+    <li>Mengapit $x$ di tengah rentang 3 titik</li>
+    <li>Efek mengurangi galat Bab 9B</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi kuadratik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tiga simpul terbaik adalah tiga simpul berurutan yang paling dekat dan mengapit $x$ sedekat mungkin di pusatnya [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji dua kandidat jendela 3-titik (misal $[x_1,x_2,x_3]$ vs $[x_2,x_3,x_4]$) lalu pilih yang meminimalkan $|(x-x_a)(x-x_b)(x-x_c)|$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpolasi kuadratik diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $x=2{,}2$ pada simpul $0, 1, 2, 3, 4$, pilih $(1, 2, 3)$ karena $|(2{,}2-1)(2{,}2-2)(2{,}2-3)| = 0{,}192$, jauh lebih kecil dibanding $(0,1,2)$. Latihan: uji untuk $x=2{,}8$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi kuadratik. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Optimasi jarak simpul penuh di luar cakupan [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal interpolasi kuadratik untuk dipakai pada bab berikutnya, "Interpolasi beda terbagi". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan interpolasi kuadratik dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dipakai langsung di Bab 13 dan Bab 18 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Selalu mengambil tiga titik paling awal tabel $(x_0, x_1, x_2)$ meski target di ujung kanan [S3].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Keunggulan akurasi kuadratik dibanding linear</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua hasil taksiran pada fungsi lengkung (misal $\sin x$ atau $\sqrt{x}$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengukur penyusutan galat dari $P_1(x)$ ke $P_2(x)$ [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji pada fungsi diketahui</li>
+    <li>Selisih $|P_2(x)-P_1(x)|$ sebagai indikator kelengkungan</li>
+    <li>Kapan $P_2$ hampir tidak berbeda dari $P_1$</li>
+    <li>Evaluasi biaya hitung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $|P_2(x) - P_1(x)|$ kecil terhadap toleransi soal, interpolasi linear sudah cukup [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $P_1(x)$ dan $P_2(x)$ berdampingan lalu catat besar koreksi kelengkungannya [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menaksir $\sqrt{2}$ dari $(1,1)$ dan $(4,2)$ memberi $P_1(2)=1{,}333$ (galat $0{,}081$); menambah $(9,3)$ memberi $P_2(2)=1{,}400$ (galat $0{,}014$, turun drastis!). Latihan: taksir $\sqrt{5}$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis orde konvergensi formal berada di Bab 9 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendasari Bab 17 (gabungan linear-kuadratik) [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung koreksi $b_2$ tetapi lupa menambahkannya ke $P_1(x)$ [S3].</p>
+  </details>
+  <details>
+  <summary><h3>E. Kewaspadaan *overshoot* pada parabola dekat titik puncak</h3></summary>
+  <p><strong>Catatan:</strong> Ketika interpolasi kuadratik melampaui nilai batas fisik data.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi lonjakan tak wajar $P_2(x)$ di dekat perubahan curam [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fenomena *overshoot* di luar $[y_{\min}, y_{\max}]$</li>
+    <li>Contoh kurva tangga/monoton</li>
+    <li>Mengapa $P_1$ tidak pernah *overshoot*</li>
+    <li>Tindakan: kembali ke linear atau tambah titik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Berbeda dari linear, parabola dapat menghasilkan nilai di luar rentang data lokal ($P_2(x) > \max y_i$) [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu bandingkan hasil $P_2(x)$ dengan sifat monoton/batas fisik besaran yang dimodelkan [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada data konsentrasi yang selalu $\ge 0$, bila $P_2$ menghasilkan nilai negatif di celah data landai, turunkan ke interpolasi linear pada segmen itu. Latihan: beri contoh data $(0,0),(1,10),(2,10)$ di $x=1{,}5$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Interpolasi monoton Hermite/PCHIP tidak dibahas mendalam di Buku 05 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 menuju metode umum Bab 7 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan prediksi konsentrasi negatif dari parabola tanpa koreksi fisik [S3].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 7: Interpolasi beda terbagi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui menyusun tabel beda; Contoh empat titik; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan interpolasi beda terbagi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Interpolasi Beda Terbagi Newton</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengembangkan bentuk Newton ke derajat sebarang menggunakan rumus rekursif beda terbagi [S3].</p>
   <details>
-  <summary><h3>A. Menyusun tabel beda</h3></summary>
-
+  <summary><h3>A. Definisi beda terbagi orde ke-$k$</h3></summary>
+  <p><strong>Catatan:</strong> Notasi $f[x_i, \dots, x_{i+k}]$ sebagai generalisasi kemiringan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun tabel beda secara tepat dalam rangkaian interpolasi beda terbagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun tabel beda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung beda terbagi orde 0, 1, 2, dan 3 secara rekursif [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun tabel beda dalam interpolasi beda terbagi</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Orde 0: $f[x_i] = y_i$</li>
+    <li>Orde 1: $f[x_i,x_{i+1}] = (y_{i+1}-y_i)/(x_{i+1}-x_i)$</li>
+    <li>Orde $k$: selisih orde $k-1$ dibagi rentang ujung $x_{i+k}-x_i$</li>
+    <li>Simetri terhadap urutan simpul</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun tabel beda sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — menyusun tabel beda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi beda terbagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Beda terbagi orde ke-$k$ didefinisikan rekursif sebagai $f[x_i,\dots,x_{i+k}] = \frac{f[x_{i+1},\dots,x_{i+k}] - f[x_i,\dots,x_{i+k-1}]}{x_{i+k} - x_i}$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun tabel beda diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun tabel beda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selalu perhatikan indeks ujung penyebut ($x_{i+k} - x_i$) yang makin melebar tiap kolom orde naik [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun tabel beda dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada menyusun tabel beda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun tabel beda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun tabel beda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $(1,2),(2,5),(4,17)$: $f[1,2]=3$, $f[2,4]=6$, sehingga $f[1,2,4]=(6-3)/(4-1)=1$. Latihan: tambahkan $(5,26)$ dan hitung $f[1,2,4,5]$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini interpolasi beda terbagi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh empat titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Beda terbagi simpul berimpit (Hermite) di luar lingkup Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun tabel beda meletakkan bekal bagi seluruh rangkaian interpolasi beda terbagi. Ke depan, hasilnya diteruskan ke "Contoh empat titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun tabel beda sebagai bahan mentahnya.</p>
-
+  <p>Landasan langsung tabel Bab 10 [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun tabel beda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam interpolasi beda terbagi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membagi selisih orde dua dengan jarak tetangga $(x_{i+1}-x_i)$ alih-alih jarak ujung $(x_{i+k}-x_i)$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh empat titik</h3></summary>
-
+  <summary><h3>B. Rumus umum polinomial Newton $P_n(x)$</h3></summary>
+  <p><strong>Catatan:</strong> Merangkai diagonal teratas tabel beda terbagi menjadi satu polinomial.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh empat titik secara tepat dalam rangkaian interpolasi beda terbagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh empat titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun $P_n(x)$ dari koefisien diagonal $f[x_0,\dots,x_k]$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh empat titik dalam interpolasi beda terbagi</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Bentuk $P_n(x) = \sum_{k=0}^n f[x_0,\dots,x_k]\prod_{j=0}^{k-1}(x-x_j)$</li>
+    <li>Sifat bertahap (*incremental*)</li>
+    <li>Mudah menambah satu titik baru</li>
+    <li>Evaluasi efisien bersarang (Horner)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh empat titik dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — contoh empat titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi beda terbagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Koefisien polinomial Newton tepat merupakan elemen teratas setiap kolom tabel beda terbagi [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh empat titik bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh empat titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis suku derajat 0, lalu tambahkan berturut-turut setiap produk $(x-x_0)\cdots(x-x_{k-1})$ dikali koefisien diagonalnya [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpolasi beda terbagi diambil kasus yang memuat contoh empat titik, lalu contoh empat titik dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh empat titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh empat titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dari contoh Bab 7A: $P_2(x) = 2 + 3(x-1) + 1(x-1)(x-2) = x^2+1$. Di $x=3$, $P_2(3) = 2 + 6 + 2 = 10$. Latihan: cek nilai pada ketiga simpul awal [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini interpolasi beda terbagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun tabel beda") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis stabilitas floating point orde tinggi dibahas pada Analisis Numerik lanjut [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun tabel beda" sebagai bekal masuk; tanpa bekal itu, contoh empat titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan interpolasi beda terbagi dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperluas Bab 6B ke derajat $n$ umum [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil elemen baris paling bawah tetapi masih mengalikannya dengan $(x-x_0)$ bukan $(x-x_n)$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Menambah simpul baru tanpa menghitung ulang dari awal</h3></summary>
+  <p><strong>Catatan:</strong> Keunggulan utama metode Newton dibanding bentuk Lagrange.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian interpolasi beda terbagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menaikkan $P_2(x)$ menjadi $P_3(x)$ dengan menambah satu suku saja [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam interpolasi beda terbagi</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>$P_{k+1}(x) = P_k(x) + f[x_0,\dots,x_{k+1}]\prod_{j=0}^k(x-x_j)$</li>
+    <li>Hemat waktu saat data baru masuk</li>
+    <li>Cek besarnya suku tambahan</li>
+    <li>Penentuan kapan berhenti menambah derajat</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi beda terbagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Penambahan titik baru $(x_{n+1}, y_{n+1})$ hanya menambah satu diagonal bawah di tabel tanpa mengubah koefisien lama [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung satu diagonal beda terbagi baru, tambahkan suku derajat $n+1$ ke $P_n(x)$ sebelumnya [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpolasi beda terbagi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Menambahkan $(5,26)$ pada Bab 7B: $f[2,4,5]=(9-6)/(5-2)=1$, maka $f[1,2,4,5]=(1-1)/(5-1)=0$, artinya $P_3(x)=P_2(x)=x^2+1$ sudah eksak! Latihan: uji bila $y(5)=30$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi beda terbagi. Ruang subbab sebelumnya ("Contoh empat titik") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas metode Neville rekursif penuh [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh empat titik" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Keunggulan praktis untuk eksperimen bertahap [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung ulang seluruh sistem linear dari nol setiap kali ada satu titik tambahan [S3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Evaluasi cepat menggunakan bentuk bersarang (Horner)</h3></summary>
+  <p><strong>Catatan:</strong> Mengurangi jumlah perkalian saat menghitung $P_n(x)$ secara manual.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian interpolasi beda terbagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menulis ulang $P_3(x)$ dalam bentuk kurung bersarang [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam interpolasi beda terbagi</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Bentuk $b_0 + (x-x_0)[b_1 + (x-x_1)(b_2 + b_3(x-x_2))]$</li>
+    <li>Mulai dari kurung paling dalam</li>
+    <li>Minimalisasi operasi kali</li>
+    <li>Pencegahan salah urutan tanda</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi beda terbagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bentuk bersarang mengevaluasi $P_n(x)$ hanya dengan $n$ perkalian dan $2n$ penjumlahan/pengurangan [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Inisialisasi $p = b_n$, lalu ulangi $p \leftarrow p(x - x_k) + b_k$ mundur dari $k=n-1$ sampai $0$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpolasi beda terbagi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $P_2(x) = 2 + (x-1)[3 + 1(x-2)]$ di $x=3$: kurung dalam $3+1(1)=4$, lalu $2+2(4)=10$. Latihan: terapkan untuk $P_3(x)$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi beda terbagi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Optimasi kompilator kode berada di Ilmu Komputer [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data percobaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan efisiensi latihan Bab 13–14 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah memasangkan simpul $(x-x_k)$ dengan koefisien $b_k$ saat menyusun kurung [S3].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data percobaan</h3></summary>
-
+  <summary><h3>E. Hubungan beda terbagi dengan turunan ke-$k$</h3></summary>
+  <p><strong>Catatan:</strong> Mengapa $f[x_0,\dots,x_k] = f^{(k)}(\xi)/k!$ menghubungkan data dan kalkulus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data percobaan secara tepat dalam rangkaian interpolasi beda terbagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menata data percobaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menafsirkan koefisien beda terbagi kecil sebagai indikasi kurva mulus [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menata data percobaan dalam interpolasi beda terbagi</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Teorema Nilai Rata-Rata untuk beda terbagi</li>
+    <li>Orde 1 mendekati $f'$, orde 2 mendekati $f''/2$</li>
+    <li>Kriteria berhenti praktis</li>
+    <li>Jembatan ke rumus galat Bab 9</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menata data percobaan, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — latihan menata data percobaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi beda terbagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika $f \in C^k[a,b]$, maka terdapat $\xi \in (a,b)$ sehingga $f[x_0,\dots,x_k] = f^{(k)}(\xi)/k!$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menata data percobaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menata data percobaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Amati kolom beda terbagi tertinggi; jika nilainya mendekati nol, polinomial derajat sebelumnya sudah memadai [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpolasi beda terbagi yang memuat latihan menata data percobaan: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada latihan menata data percobaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menata data percobaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menata data percobaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $f(x)=x^2+1$, $f''(x)/2 = 1$ sehingga seluruh beda terbagi orde dua tepat $1$ dan orde tiga tepat $0$. Latihan: prediksi nilai kolom orde dua untuk $f(x)=3x^2-2x+7$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi beda terbagi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembuktian formal Rolle berulang dirujuk ke buku sumber [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menata data percobaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pengantar langsung bagi Bab 9 (galat interpolasi) [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pembagi $k!$ saat membandingkan beda terbagi orde dua dengan turunan kedua $f''$ [S3].</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik interpolasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian interpolasi beda terbagi. Pada akhir subbab, pembaca sanggup membedakan memeriksa titik interpolasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam interpolasi beda terbagi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik interpolasi dalam interpolasi beda terbagi</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik interpolasi, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik interpolasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi beda terbagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik interpolasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik interpolasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpolasi beda terbagi yang memuat memeriksa titik interpolasi: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa titik interpolasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik interpolasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik interpolasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini interpolasi beda terbagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data percobaan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal interpolasi beda terbagi untuk dipakai pada bab berikutnya, "Interpolasi Lagrange". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Interpolasi Lagrange</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui bentuk polinom langsung; Contoh tiga titik; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan interpolasi Lagrange sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menyajikan formulasi basis simetris Lagrange serta membuktikan keunikannya setara dengan polinomial Newton [S3].</p>
   <details>
-  <summary><h3>A. Bentuk polinom langsung</h3></summary>
-
+  <summary><h3>A. Fungsi basis Lagrange $L_{n,k}(x)$</h3></summary>
+  <p><strong>Catatan:</strong> Merancang polinomial bernilai $1$ di simpul $x_k$ dan $0$ di semua simpul lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk polinom langsung secara tepat dalam rangkaian interpolasi Lagrange. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bentuk polinom langsung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menulis dan mengevaluasi $L_{n,k}(x)$ untuk $n=1$ dan $n=2$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bentuk polinom langsung dalam interpolasi Lagrange</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Definisi produk $L_{n,k}(x) = \prod_{j\ne k} \frac{x-x_j}{x_k-x_j}$</li>
+    <li>Sifat Kronecker $L_{n,k}(x_i) = \delta_{ik}$</li>
+    <li>Derajat setiap basis sama dengan $n$</li>
+    <li>Jumlah semua basis $\sum L_{n,k}(x) = 1$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah bentuk polinom langsung, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (bentuk polinom langsung) diurai lebih dulu, sebab kekeliruan pada interpolasi Lagrange umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Basis Lagrange ke-$k$ didefinisikan $L_{n,k}(x) = \prod_{j=0, j\ne k}^{n} \frac{x - x_j}{x_k - x_j}$ sehingga bernilai $1$ di $x_k$ dan $0$ di $x_j$ ($j\ne k$) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks bentuk polinom langsung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada bentuk polinom langsung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis pembilang dengan semua $(x-x_j)$ kecuali $j=k$, lalu penyebutnya dengan mengganti $x$ menjadi $x_k$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpolasi Lagrange yang memuat bentuk polinom langsung: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada bentuk polinom langsung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada bentuk polinom langsung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada bentuk polinom langsung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk simpul $x = [1, 2, 4]$ di $x=3$: $L_0(3)=\frac{(3-2)(3-4)}{(1-2)(1-4)}=-\frac{1}{3}$, $L_1(3)=\frac{(3-1)(3-4)}{(2-1)(2-4)}=1$, $L_2(3)=\frac{(3-1)(3-2)}{(4-1)(4-2)}=\frac{1}{3}$. Cek jumlah: $-1/3+1+1/3=1$. Latihan: evaluasi di $x=2$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini interpolasi Lagrange dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh tiga titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Formula barysentrik Lagrange dibahas pada Analisis Numerik lanjut [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk polinom langsung meletakkan bekal bagi seluruh rangkaian interpolasi Lagrange. Ke depan, hasilnya diteruskan ke "Contoh tiga titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar bagi Bab 8B–E [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada bentuk polinom langsung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Ikut memasukkan faktor $(x-x_k)/(x_k-x_k)$ sehingga terjadi pembagian nol [S3].</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh tiga titik</h3></summary>
-
+  <summary><h3>B. Menyusun polinomial Lagrange $P_n(x) = \sum y_k L_{n,k}(x)$</h3></summary>
+  <p><strong>Catatan:</strong> Mengalikan tiap basis dengan nilai $y_k$ pasangannya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tiga titik secara tepat dalam rangkaian interpolasi Lagrange. Pada akhir subbab, pembaca sanggup membedakan contoh tiga titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam interpolasi Lagrange.</p>
-
+  <p>Pembaca mampu menghitung $P_2(x)$ langsung tanpa tabel beda terbagi [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh tiga titik dalam interpolasi Lagrange</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penjumlahan berbobot $y_k L_{n,k}(x)$</li>
+    <li>Tidak perlu mengurutkan $x_k$</li>
+    <li>Keterbacaan langsung peran tiap $y_k$</li>
+    <li>Uji balik di simpul awal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh tiga titik dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — contoh tiga titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi Lagrange. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Polinomial interpolasi Lagrange adalah $P_n(x) = \sum_{k=0}^{n} y_k L_{n,k}(x)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh tiga titik bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh tiga titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung semua basis $L_k(x)$ pada titik target $x$, cek jumlahnya sama dengan $1$, lalu jumlahkan $y_k L_k(x)$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpolasi Lagrange diambil kasus yang memuat contoh tiga titik, lalu contoh tiga titik dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh tiga titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh tiga titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Melanjutkan Bab 8A dengan $y = [2, 5, 17]$ di $x=3$: $P_2(3) = 2(-1/3) + 5(1) + 17(1/3) = 5 + 15/3 = 10$ (identik dengan Newton Bab 7B!). Latihan: hitung $P_2(2{,}5)$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi Lagrange. Ruang subbab sebelumnya ("Bentuk polinom langsung") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kurang efisien saat titik baru sering ditambah (gunakan Newton Bab 7C) [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk polinom langsung" sebagai bekal masuk; tanpa bekal itu, contoh tiga titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan interpolasi Lagrange dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian interpolasi Lagrange. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam interpolasi Lagrange</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi Lagrange. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam interpolasi Lagrange. Ruang subbab sebelumnya ("Contoh tiga titik") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tiga titik" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Pasangan sejajar dari Bab 7B [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam interpolasi Lagrange. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mengecek $\sum L_k(x) = 1$ sebelum mengalikan dengan $y_k$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Teorema keunikan polinomial interpolasi</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa bentuk Newton, Lagrange, dan SPL selalu menghasilkan kurva identik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian interpolasi Lagrange. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa dua metode berbeda wajib memberi angka akhir sama [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam interpolasi Lagrange</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Bukti selisih $Q(x) = P(x) - R(x)$ memiliki $n+1$ akar</li>
+    <li>Polinomial derajat $\le n$ dengan $n+1$ akar wajib nol identik</li>
+    <li>Penggunaan praktis untuk verifikasi silang</li>
+    <li>Konfirmasi $P_{\text{Newton}}(x) \equiv P_{\text{Lagrange}}(x)$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi Lagrange, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk $n+1$ simpul berbeda, terdapat *tepat satu* polinomial berderajat $\le n$ yang melewati seluruh titik $(x_k, y_k)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan Newton untuk menghitung dan Lagrange pada satu titik sebagai uji silang independen [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpolasi Lagrange diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bab 7B dan Bab 8B sama-sama menghasilkan $P_2(3) = 10$ dari $(1,2),(2,5),(4,17)$ karena keunikan polinomial. Latihan: buktikan $P_1$ Lagrange identik dengan $P_1$ Bab 5A [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi Lagrange. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teorema keunikan tidak berlaku bila dua simpul berimpit [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan interpolasi Lagrange dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Jaminan konsistensi Bab 6, 7, dan 8 [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira perbedaan angka antara Newton dan Lagrange disebabkan sifat kedua metode berbeda [S3].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik interpolasi</h3></summary>
-
+  <summary><h3>D. Perbandingan efisiensi Newton vs Lagrange</h3></summary>
+  <p><strong>Catatan:</strong> Kapan memilih satu metode dibanding lainnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian interpolasi Lagrange. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik interpolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memilih metode paling tepat sesuai konteks pemakaian [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik interpolasi dalam interpolasi Lagrange</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Newton: unggul saat titik sering bertambah</li>
+    <li>Lagrange: unggul saat banyak dataset berbagi simpul $x$ sama</li>
+    <li>Uji jumlah operasi aritmetika</li>
+    <li>Kepraktisan hitungan tangan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik interpolasi sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik interpolasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi Lagrange, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bila simpul $x_k$ tetap tetapi $y_k$ berganti-ganti, basis Lagrange $L_k(x)$ cukup dihitung sekali [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik interpolasi diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa titik interpolasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pilih Newton untuk eksplorasi derajat bertahap; pilih Lagrange untuk tabel tetap dengan banyak seri $y$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik interpolasi dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa titik interpolasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik interpolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik interpolasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika lima sensor berbeda diuji pada beban $x=[1,2,4]$ yang sama, cukup hitung $L_k(3)$ satu kali lalu kalikan dengan tiap seri $y$. Latihan: pilih metode terbaik untuk eksperimen yang terus menambah titik [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini interpolasi Lagrange dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Implementasi vektor GPU berada di Ilmu Komputer [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal interpolasi Lagrange untuk dipakai pada bab berikutnya, "Galat interpolasi". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik interpolasi sebagai bahan mentahnya.</p>
-
+  <p>Membantu keputusan praktis Bab 14–18 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung ulang basis Lagrange dari nol setiap kali derajat dinaikkan [S3].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Evaluasi numerik sifat bobot $\sum L_{n,k}(x) = 1$</h3></summary>
+  <p><strong>Catatan:</strong> Alat cek cepat paling ampuh saat mengerjakan soal Lagrange.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi salah hitung tanda minus pada basis Lagrange secara instan [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji jumlah basis $\sum L_k(x) = 1$</li>
+    <li>Gejala bobot melebihi batas wajar saat ekstrapolasi</li>
+    <li>Contoh deteksi salah tanda penyebut</li>
+    <li>Integrasi ke kebiasaan audit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas $\sum_{k=0}^n L_{n,k}(x) = 1$ berlaku untuk setiap bilangan riil $x$ karena $f(x)=1$ direproduksi eksak [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu jumlahkan semua $L_k(x)$ sebelum mengalikan dengan $y_k$; jika jumlah $\ne 1$, segera periksa tanda faktor penyebut [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika basis terbaca $(-1/3, +1, -1/3)$, jumlahnya $+1/3 \ne 1$, langsung mengungkap salah tanda di suku ketiga. Latihan: cek jumlah basis pada $x=1{,}5$ untuk $[1,2,4]$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mendeteksi tertukarnya dua nilai $y_k$ [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8 menuju analisis galat Bab 9 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengalikan $y_k$ tanpa memverifikasi $\sum L_k(x)=1$ [S3].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Galat interpolasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui titik di luar jangkauan; Jarak titik; Contoh pembanding; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan galat interpolasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Galat Interpolasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan rumus sisa galat polinomial dan batas atas praktis untuk memperkirakan ketelitian hasil [S3].</p>
   <details>
-  <summary><h3>A. Titik di luar jangkauan</h3></summary>
-
+  <summary><h3>A. Rumus galat interpolasi $E_n(x)$ dan faktor nodal</h3></summary>
+  <p><strong>Catatan:</strong> Bentuk sisa $f(x) - P_n(x) = \frac{f^{(n+1)}(\xi)}{(n+1)!}\prod (x-x_k)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan titik di luar jangkauan secara tepat dalam rangkaian galat interpolasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil titik di luar jangkauan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menuliskan dan menafsirkan dua komponen utama galat interpolasi [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok titik di luar jangkauan dalam galat interpolasi</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Faktor turunan $f^{(n+1)}(\xi)/(n+1)!$</li>
+    <li>Faktor nodal $\omega(x) = \prod_{k=0}^n (x-x_k)$</li>
+    <li>Galat nol tepat di setiap simpul $x_k$</li>
+    <li>Peran selang $\xi \in (x_0, x_n)$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti titik di luar jangkauan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — titik di luar jangkauan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam galat interpolasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika $f \in C^{n+1}[a,b]$, maka $f(x) - P_n(x) = \frac{f^{(n+1)}(\xi)}{(n+1)!} \prod_{k=0}^{n}(x - x_k)$ untuk suatu $\xi \in (a,b)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur titik di luar jangkauan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi titik di luar jangkauan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pisahkan taksiran batas atas $M = \max |f^{(n+1)}|$ dari evaluasi eksak $|\omega(x)|$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus titik di luar jangkauan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada titik di luar jangkauan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data titik di luar jangkauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang titik di luar jangkauan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk interpolasi linear ($n=1$) pada $[0, h]$ dengan $M = \max |f''|$, batas galat maksimum di titik tengah $h/2$ ialah $\frac{M}{2}(h/2)^2 = \frac{Mh^2}{8}$. Latihan: hitung batas galat linear $\sin x$ pada $[0, 0{,}2]$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini galat interpolasi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Jarak titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukti teorema via fungsi bantu Rolle dirujuk penuh ke Burden dkk. [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, titik di luar jangkauan meletakkan bekal bagi seluruh rangkaian galat interpolasi. Ke depan, hasilnya diteruskan ke "Jarak titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil titik di luar jangkauan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Jarak titik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak titik secara tepat dalam rangkaian galat interpolasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jarak titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jarak titik dalam galat interpolasi</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jarak titik, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (jarak titik) diurai lebih dulu, sebab kekeliruan pada galat interpolasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jarak titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jarak titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang galat interpolasi yang memuat jarak titik: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada jarak titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jarak titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jarak titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam galat interpolasi. Ruang subbab sebelumnya ("Titik di luar jangkauan") dan subbab berikutnya ("Contoh pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Titik di luar jangkauan" sebagai bekal masuk; tanpa bekal itu, jarak titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pembanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian galat interpolasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam galat interpolasi</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam galat interpolasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang galat interpolasi yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini galat interpolasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jarak titik") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak titik" sebagai bekal masuk; tanpa bekal itu, contoh pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian galat interpolasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam galat interpolasi</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di galat interpolasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi galat interpolasi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini galat interpolasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan galat interpolasi dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Landasan bagi Bab 9B–E [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghapus tanda faktorial $(n+1)!$ dari penyebut rumus galat [S3].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>B. Batas atas galat linear dan kuadratik berspasi seragam</h3></summary>
+  <p><strong>Catatan:</strong> Rumus ringkas $Mh^2/8$ dan $Mh^3/(9\sqrt{3})$ untuk spasi tetap $h$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian galat interpolasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung ukuran langkah $h$ maksimum agar galat memenuhi toleransi $\varepsilon$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam galat interpolasi</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Linear: $|E_1(x)| \le M_2 h^2 / 8$</li>
+    <li>Kuadratik: $|E_2(x)| \le \frac{M_3 h^3}{9\sqrt{3}}$</li>
+    <li>Pencarian $h$ dari toleransi $\varepsilon$</li>
+    <li>Pengurangan drastis saat $h$ diperkecil</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada galat interpolasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada spasi seragam $h$, memperkecil $h \to h/2$ menurunkan batas galat linear $4\times$ dan kuadratik $8\times$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selesaikan pertidaksamaan $M_2 h^2 / 8 \le \varepsilon$ terhadap $h$ untuk merencanakan tabel [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang galat interpolasi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $e^x$ di $[0,1]$ ($M_2 = e \approx 2{,}7183$) dan target $\varepsilon = 0{,}001$: $h \le \sqrt{8(0{,}001)/e} \approx 0{,}054$. Latihan: hitung $h$ jika memakai kuadratik [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam galat interpolasi. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rumus berlaku hanya bila fungsi cukup mulus ($C^{n+1}$) [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal galat interpolasi untuk dipakai pada bab berikutnya, "Tabel beda terbagi". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendukung keputusan jarak simpul Bab 3B [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira membagi $h$ dengan 2 hanya menurunkan galat linear menjadi setengahnya [S3].</p>
   </details>
-
+  <details>
+  <summary><h3>C. Mengapa galat membesar tajam saat ekstrapolasi</h3></summary>
+  <p><strong>Catatan:</strong> Pertumbuhan cepat faktor nodal $|\prod (x-x_k)|$ di luar $[x_0, x_n]$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan ukuran faktor nodal di dalam vs di luar rentang data [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Semua faktor $(x-x_k)$ searah tanda di luar rentang</li>
+    <li>Lonjakan pangkat $|x - x_c|^{n+1}$</li>
+    <li>Contoh numerik di $x$ sedikit di luar batas</li>
+    <li>Alasan melarang ekstrapolasi jauh</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $x > x_n$, seluruh suku $(x-x_k)$ bernilai positif sekaligus sehingga $|\omega(x)|$ tumbuh seperti $x^{n+1}$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi $|\omega(x)|$ di satu titik tengah dan satu titik di luar batas untuk melihat lompatan galat [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada simpul $x=[0, 1, 2]$: di tengah $x=0{,}5$, $|\omega(0{,}5)| = 0{,}375$; di luar $x=3$, $|\omega(3)| = 6$ ($16\times$ lebih besar!). Latihan: cek pada $x=4$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis asimptotik fungsi Runge penuh di buku referensi [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Bukti kuantitatif dari peringatan Bab 1C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka jarak $1$ satuan di luar $x_n$ seaman jarak $1$ satuan di dalam rentang [S3].</p>
+  </details>
+  <details>
+  <summary><h3>D. Menaksir galat praktis bila rumus $f(x)$ tidak diketahui</h3></summary>
+  <p><strong>Catatan:</strong> Memakai selisih $|P_{n+1}(x) - P_n(x)|$ sebagai estimasi praktis galat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai ketelitian interpolasi pada data eksperimen murni [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Beda antara $P_1(x)$ dan $P_2(x)$</li>
+    <li>Kaitan dengan beda terbagi orde $n+1$</li>
+    <li>Kewaspadaan bila data berderau</li>
+    <li>Pelaporan estimasi galat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada data eksperimen mulus tanpa rumus tertutup, $|E_n(x)| \approx |f[x_0,\dots,x_{n+1}] \prod_{k=0}^n (x-x_k)|$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung satu tingkat derajat lebih tinggi di titik $x$ yang sama dan pakai selisihnya sebagai taksiran galat [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada Bab 6D ($\sqrt{2}$), selisih $|P_2(2) - P_1(2)| = |1{,}400 - 1{,}333| = 0{,}067$ dekat dengan galat linear sebenarnya $0{,}081$. Latihan: terapkan pada $\sqrt{5}$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Estimasi selisih tidak menjamin batas atas mutlak bila fungsi berosilasi [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 7C dan Bab 15 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan galat tepat nol karena rumus $f(x)$ tidak diketahui [S3].</p>
+  </details>
+  <details>
+  <summary><h3>E. Perbandingan galat interpolasi terhadap galat data ukur</h3></summary>
+  <p><strong>Catatan:</strong> Menyeimbangkan ketelitian metode terhadap derau sensor $s$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghindari pemborosan menaikkan derajat bila galat alat sudah lebih besar [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Galat total = galat pemotongan + galat data</li>
+    <li>Kapan $s > E_n$ membuat derajat tinggi sia-sia</li>
+    <li>Toleransi praktis laboratorium</li>
+    <li>Keputusan berhenti di linear/kuadratik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada manfaat menaikkan derajat polinomial apabila batas galat pemotongan $E_n$ sudah jauh di bawah simpangan baku alat $s$ [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan $|P_2 - P_1|$ terhadap ketidakpastian $SE$ alat ukur Bab 4C [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika sensor berderau $s=0{,}1$ dan $|P_2 - P_1| = 0{,}005$, menaikkan ke derajat 3 hanya memperbesar penguatan derau. Latihan: putuskan derajat tepat saat $s=0{,}002$ dan $|P_2 - P_1| = 0{,}05$ [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teori *smoothing spline* dibahas pada Buku 06 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 menuju tabel beda terbagi Bab 10 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menaikkan derajat polinomial menjadi 6 untuk mengejar 4 desimal pada data berderau 1 desimal [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Tabel beda terbagi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui kolom tingkat; Kolom nilai beda; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel beda terbagi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Tabel Beda Terbagi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membakukan penyusunan, pembacaan diagonal, dan audit kesalahan pada tabel beda terbagi Newton [S3].</p>
   <details>
-  <summary><h3>A. Kolom tingkat</h3></summary>
-
+  <summary><h3>A. Tata letak kolom bertingkat tabel beda terbagi</h3></summary>
+  <p><strong>Catatan:</strong> Format standar kolom $x_i$, $f[x_i]$, orde 1, orde 2, dan orde 3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom tingkat secara tepat dalam rangkaian tabel beda terbagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom tingkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membangun tabel beda terbagi rapi tanpa bergeser baris [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom tingkat dalam tabel beda terbagi</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penempatan di antara dua baris sebelumnya</li>
+    <li>Label penyebut tiap kolom</li>
+    <li>Pemberian kotak pada diagonal atas</li>
+    <li>Penggunaan kertas berpetak</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom tingkat sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — kolom tingkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel beda terbagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kolom orde ke-$k$ mempunyai $n+1-k$ entri yang dihitung dari dua entri bersebelahan di kolom orde $k-1$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom tingkat diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom tingkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis setiap nilai baru di tengah vertikal antara kedua nilai induknya lalu cantumkan pasangan indeks ujungnya [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom tingkat dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada kolom tingkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom tingkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom tingkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk 4 titik diperlukan kolom orde 0 (4 angka), orde 1 (3 angka), orde 2 (2 angka), dan orde 3 (1 angka). Latihan: buat kerangka kosong untuk 5 titik [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel beda terbagi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom nilai beda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas tabel beda maju/mundur seragam Gregory-Newton secara terpisah [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom tingkat meletakkan bekal bagi seluruh rangkaian tabel beda terbagi. Ke depan, hasilnya diteruskan ke "Kolom nilai beda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom tingkat sebagai bahan mentahnya.</p>
-
+  <p>Alat bantu visual langsung Bab 7 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom tingkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel beda terbagi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggeser baris ke atas secara tidak konsisten sehingga salah memasangkan penyebut $x_j - x_i$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom nilai beda</h3></summary>
-
+  <summary><h3>B. Membaca koefisien diagonal atas dan diagonal bawah</h3></summary>
+  <p><strong>Catatan:</strong> Dua cara membaca tabel yang sama untuk titik target di kiri atau kanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom nilai beda secara tepat dalam rangkaian tabel beda terbagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom nilai beda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun polinomial maju (diagonal atas) maupun mundur (diagonal bawah) [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom nilai beda dalam tabel beda terbagi</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Diagonal atas: mulai dari $x_0$ (target dekat kiri)</li>
+    <li>Diagonal bawah: mulai dari $x_n$ (target dekat kanan)</li>
+    <li>Kesesuaian urutan $(x-x_j)$</li>
+    <li>Hasil identik keduanya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom nilai beda dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — kolom nilai beda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel beda terbagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Diagonal atas membangun Newton maju $f[x_0]+f[x_0,x_1](x-x_0)+\dots$, sedangkan diagonal bawah membangun Newton mundur [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom nilai beda bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom nilai beda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pilih diagonal atas bila $x$ dekat $x_0$, atau diagonal bawah bila $x$ dekat $x_n$, agar suku koreksi cepat mengecil [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel beda terbagi diambil kasus yang memuat kolom nilai beda, lalu kolom nilai beda dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom nilai beda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom nilai beda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada simpul $[1,2,4]$ dengan $y=[2,5,17]$, diagonal bawah memberi $17 + 6(x-4) + 1(x-4)(x-2)$, di $x=3$ menghasilkan $17 - 6 - 1 = 10$. Latihan: cek di $x=1$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel beda terbagi. Ruang subbab sebelumnya ("Kolom tingkat") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bentuk pusat Stirling/Bessel berada di Analisis Numerik klasik [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom tingkat" sebagai bekal masuk; tanpa bekal itu, kolom nilai beda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel beda terbagi dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi Bab 7B [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai angka diagonal bawah tetapi tetap mengalikannya dengan $(x-x_0)$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Mendeteksi satu salah catat data dari pola osilasi tabel</h3></summary>
+  <p><strong>Catatan:</strong> Trik klasik mendeteksi galat ketik lewat penyebaran tanda selang-seling.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel beda terbagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu melacak baris yang mengandung salah ketik dari kolom orde dua/tiga [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel beda terbagi</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Efek galat $\varepsilon$ menyebar menjadi $+\varepsilon, -2\varepsilon, +\varepsilon$</li>
+    <li>Pola segitiga penyebaran galat</li>
+    <li>Penunjukan baris sumber</li>
+    <li>Verifikasi ulang data mentah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel beda terbagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Satu galat $\varepsilon$ pada satu nilai $y_i$ berlipat koefisien binomial dengan tanda berganti-ganti pada kolom beda berikutnya [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cari nilai paling ekstrem yang berganti tanda ($+ - +$) di kolom orde 2–3 lalu tarik garis diagonal mundur ke baris $y_i$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel beda terbagi yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada data $y=[1,4,9,17,25]$ (satu angka $16$ salah jadi $17$): beda pertama $[3,5,8,8]$, beda kedua $[2,3,0]$ (mencurigakan di baris tengah $x=3$). Latihan: cari salah ketik di $[0,1,8,26,64]$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel beda terbagi. Ruang subbab sebelumnya ("Kolom nilai beda") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya efektif pada data spasi cukup teratur dan mulus [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom nilai beda" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Alat audit bagi Bab 2D [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memakai kolom orde tiga yang berosilasi tajam tanpa memeriksa baris data sumbernya [S3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Menghitung selisih ketelitian saat menambah satu kolom</h3></summary>
+  <p><strong>Catatan:</strong> Menyimpan tabel sampai kolom mana sebelum dihentikan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel beda terbagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghentikan pembuatan tabel saat kolom baru mendekati derau ukur [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel beda terbagi</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Bandingkan orde $k$ terhadap nol/derau</li>
+    <li>Hindari membuang waktu pada kolom $0{,}000$</li>
+    <li>Menyimpan versi ringkas</li>
+    <li>Dokumentasi keputusan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel beda terbagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika seluruh entri kolom orde $k$ bernilai sangat kecil dibanding skala data atau derau ukur, derajat $k-1$ sudah mencukupi [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa magnitudo maksimum tiap kolom baru sebelum memutuskan membuat kolom berikutnya [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel beda terbagi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bila kolom orde 2 bernilai `[0.001, -0.001]` pada data bernilai ribuan, interpolasi linear sudah sangat presisi. Latihan: tentukan kapan berhenti pada tabel debit [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel beda terbagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemilihan derajat berbasis AIC/BIC berada di Statistika [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data percobaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel beda terbagi dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Bab 9E dan Bab 10 [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuat tabel sampai kolom ke-6 padahal kolom ke-3 sudah berisi fluktuasi derau acak [S4].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data percobaan</h3></summary>
-
+  <summary><h3>E. Checklist audit akhir tabel beda terbagi</h3></summary>
+  <p><strong>Catatan:</strong> Empat uji cepat agar tabel bebas galat aritmetika.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data percobaan secara tepat dalam rangkaian tabel beda terbagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menata data percobaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memverifikasi tabelnya sendiri dengan substitusi satu simpul akhir [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menata data percobaan dalam tabel beda terbagi</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Cek semua penyebut ($x_{i+k}-x_i$)</li>
+    <li>Cek satu simpul $x_n$ pada $P_n$</li>
+    <li>Cek konsistensi tanda negatif</li>
+    <li>Cek jumlah desimal tersimpan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menata data percobaan, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — latihan menata data percobaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel beda terbagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tabel terverifikasi apabila $P_n(x_n) = y_n$ tepat (hingga batas pembulatan) memakai koefisien diagonal atas [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menata data percobaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menata data percobaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Substitusikan titik paling bawah $x_n$ ke polinomial Newton diagonal atas; bila hasilnya sama dengan $y_n$, hampir pasti seluruh tabel benar [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel beda terbagi yang memuat latihan menata data percobaan: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada latihan menata data percobaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menata data percobaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menata data percobaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $P_2(x)=2+3(x-1)+1(x-1)(x-2)$, cek $x_2=4$: $2+3(3)+1(3)(2)=17=y_2$ (lulus!). Latihan: cek tabel 4 titik Anda sendiri [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel beda terbagi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Verifikasi perangkat lunak otomatis di luar Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data percobaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 10 menuju daftar jebakan Bab 11 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tidak pernah menguji satu titik ujung ke polinomial hasil tabel [S3].</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik interpolasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian tabel beda terbagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik interpolasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik interpolasi dalam tabel beda terbagi</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa titik interpolasi dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa titik interpolasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel beda terbagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa titik interpolasi bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa titik interpolasi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel beda terbagi diambil kasus yang memuat memeriksa titik interpolasi, lalu memeriksa titik interpolasi dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa titik interpolasi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa titik interpolasi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel beda terbagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data percobaan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel beda terbagi untuk dipakai pada bab berikutnya, "Kesalahan umum interpolasi". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel beda terbagi dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan umum interpolasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui memakai titik berjauhan; Mengekstrapolasi jauh; Salah urutan titik; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum interpolasi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Kesalahan Umum Interpolasi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum lima kesalahan paling sering terjadi dalam interpolasi polinomial beserta cara mencegahnya [S3].</p>
   <details>
-  <summary><h3>A. Memakai titik berjauhan</h3></summary>
-
+  <summary><h3>A. Salah memakai simpul di luar titik target (ekstrapolasi terselubung)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung menggunakan tiga titik awal padahal $x$ di ujung akhir.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai titik berjauhan secara tepat dalam rangkaian kesalahan umum interpolasi. Pada akhir subbab, pembaca sanggup membedakan memakai titik berjauhan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum interpolasi.</p>
-
+  <p>Pembaca mampu memilih jendela simpul yang mengapit titik target [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai titik berjauhan dalam kesalahan umum interpolasi</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gejala $x$ tidak berada di $[x_a, x_b]$</li>
+    <li>Dampak galat membengkak</li>
+    <li>Trik cek $x_{\min}^{\text{jendela}} \le x \le x_{\max}^{\text{jendela}}$</li>
+    <li>Koreksi cepat</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memakai titik berjauhan, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memakai titik berjauhan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum interpolasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Selalu wajib memenuhi $x_{\min}^{\text{jendela}} \le x \le x_{\max}^{\text{jendela}}$ sebelum mengevaluasi $P_n(x)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memakai titik berjauhan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memakai titik berjauhan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutkan tabel dan lingkari dulu simpul pengapit terdekat sebelum menulis rumus [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum interpolasi yang memuat memakai titik berjauhan: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memakai titik berjauhan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memakai titik berjauhan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memakai titik berjauhan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada simpul $[10, 20, 30, 40]$, untuk $x=35$ pakai $[20,30,40]$, bukan $[10,20,30]$. Latihan: cek jendela terbaik untuk $x=12$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum interpolasi. Ruang subbab berikutnya ("Mengekstrapolasi jauh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan pembahasan peramalan deret waktu [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai titik berjauhan meletakkan bekal bagi seluruh rangkaian kesalahan umum interpolasi. Ke depan, hasilnya diteruskan ke "Mengekstrapolasi jauh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Peringatan langsung dari Bab 6C dan Bab 9C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin tiga baris teratas tabel secara mekanis tanpa melihat letak $x$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>B. Mengekstrapolasi jauh</h3></summary>
-
+  <summary><h3>B. Simpul ganda ($x_i = x_j$) menyebabkan pembagian nol</h3></summary>
+  <p><strong>Catatan:</strong> Memasukkan dua hasil ulangan di $x$ sama ke rumus Lagrange/Newton.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengekstrapolasi jauh secara tepat dalam rangkaian kesalahan umum interpolasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengekstrapolasi jauh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membersihkan simpul kembar memakai perataan Bab 4A [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengekstrapolasi jauh dalam kesalahan umum interpolasi</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Munculnya $0$ di penyebut $x_k - x_j$</li>
+    <li>Kegagalan keunikan polinomial</li>
+    <li>Solusi perataan $\bar{y}_i$</li>
+    <li>Kasus nilai $y$ sama vs beda</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengekstrapolasi jauh dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — mengekstrapolasi jauh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum interpolasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Interpolasi fungsi mengharuskan seluruh simpul berbeda; dua nilai $y$ berbeda di satu $x$ bukan sebuah fungsi [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengekstrapolasi jauh bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengekstrapolasi jauh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gabungkan baris ber-$x$ sama menjadi satu baris rata-rata sebelum memulai interpolasi [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum interpolasi diambil kasus yang memuat mengekstrapolasi jauh, lalu mengekstrapolasi jauh dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengekstrapolasi jauh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengekstrapolasi jauh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Data $(5, 10)$ dan $(5, 12)$ digabung menjadi $(5, 11)$ sebelum dimasukkan ke tabel beda terbagi. Latihan: bersihkan tabel 6 baris dengan dua duplikat [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum interpolasi. Ruang subbab sebelumnya ("Memakai titik berjauhan") dan subbab berikutnya ("Salah urutan titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Interpolasi Hermite (memakai $f'(x)$ saat titik berimpit) di luar Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai titik berjauhan" sebagai bekal masuk; tanpa bekal itu, mengekstrapolasi jauh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah urutan titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum interpolasi dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pengingat Bab 2B [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus salah satu baris secara acak alih-alih merata-ratakannya [S3].</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah urutan titik</h3></summary>
-
+  <summary><h3>C. Mengabaikan derau data dan memaksa kurva melewati semua titik</h3></summary>
+  <p><strong>Catatan:</strong> Gejala *overfitting* pada interpolasi derajat tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah urutan titik secara tepat dalam rangkaian kesalahan umum interpolasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah urutan titik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengenali kapan harus beralih ke pencocokan Buku 06 [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah urutan titik dalam kesalahan umum interpolasi</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kurva bergetar naik-turun di antara simpul</li>
+    <li>Sensitivitas tinggi terhadap 0,1% perubahan $y$</li>
+    <li>Alternatif derajat rendah atau *least squares*</li>
+    <li>Kriteria pemilih</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah urutan titik dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (salah urutan titik) diurai lebih dulu, sebab kekeliruan pada kesalahan umum interpolasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada data berderau signifikan, interpolasi tepat meneruskan seluruh derau ke dalam prediksi di antara simpul [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah urutan titik bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah urutan titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa apakah kurva berubah ekstrem di antara dua titik mulus; jika ya, alihkan ke Buku 06 [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum interpolasi diambil kasus yang memuat salah urutan titik, lalu salah urutan titik dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah urutan titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah urutan titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Menarik polinomial derajat 8 melewati 9 titik bacaan suhu yang berfluktuasi $\pm 0{,}5^\circ$C menciptakan puncak palsu di antara jam ukur. Latihan: sebutkan dua solusi lebih aman [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum interpolasi. Ruang subbab sebelumnya ("Mengekstrapolasi jauh") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Algoritma *least squares* lengkap ada di Buku 06 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengekstrapolasi jauh" sebagai bekal masuk; tanpa bekal itu, salah urutan titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum interpolasi dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pengingat Bab 1E dan Bab 9E [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira melewati seluruh titik data otomatis berarti model terbaik [S1].</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Salah tanda pada selisih $(x_k - x_j)$ dan $(x - x_j)$</h3></summary>
+  <p><strong>Catatan:</strong> Kekeliruan aljabar paling umum pada perhitungan manual Lagrange/Newton.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum interpolasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menggunakan dua uji cepat untuk menangkap salah tanda seketika [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum interpolasi</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Uji $\sum L_k(x) = 1$</li>
+    <li>Uji $P_n(x_n) = y_n$</li>
+    <li>Tanda negatif ganda</li>
+    <li>Kebiasaan menulis tanda kurung penuh</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum interpolasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kesalahan satu tanda minus di faktor $(x_k - x_j)$ membalik kontribusi seluruh suku terkait [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan uji jumlah basis pada Lagrange dan uji titik akhir pada Newton [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum interpolasi diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Menulis $(2-4) = 2$ alih-alih $-2$ merusak nilai $P_2(x)$ sepenuhnya. Latihan: temukan salah tanda pada satu perhitungan contoh Lagrange [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum interpolasi. Ruang subbab sebelumnya ("Salah urutan titik") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup kesalahan kode pemrograman [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah urutan titik" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum interpolasi dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Merangkum uji Bab 8E dan Bab 10E [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan jawaban interpolasi tanpa menguji satu simpul pun [S3].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik interpolasi</h3></summary>
-
+  <summary><h3>E. Pembulatan dini pada kemiringan dan beda terbagi</h3></summary>
+  <p><strong>Catatan:</strong> Memotong $f[x_i, x_{i+1}]$ ke dua desimal sebelum menghitung kolom berikutnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian kesalahan umum interpolasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik interpolasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menjaga presisi antara agar beda terbagi orde tinggi tetap sah [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik interpolasi dalam kesalahan umum interpolasi</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perbesaran galat saat dibagi $x_{i+k}-x_i$ kecil</li>
+    <li>Aturan simpan $\ge 6$ desimal</li>
+    <li>Dampak *catastrophic cancellation*</li>
+    <li>Pembulatan hanya di output akhir</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik interpolasi, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa titik interpolasi) diurai lebih dulu, sebab kekeliruan pada kesalahan umum interpolasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pengurangan dua beda terbagi hampir sama yang sudah dibulatkan kehilangan angka penting (*cancellation*) [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik interpolasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik interpolasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Simpan seluruh desimal di kalkulator/spreadsheet selama menyusun tabel, lalu bulatkan hanya $P_n(x)$ akhir [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum interpolasi yang memuat memeriksa titik interpolasi: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memeriksa titik interpolasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik interpolasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik interpolasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika $f[1,2]=1{,}2345$ dan $f[2,3]=1{,}2398$ dibulatkan menjadi $1{,}23$ dan $1{,}24$, selisihnya menjadi $0{,}01$ bukan $0{,}0053$ (galat hampir $100\%$!). Latihan: hitung efeknya pada $f[1,2,3]$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum interpolasi. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis galat aritmetika mesin lengkap berada di Analisis Numerik [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum interpolasi untuk dipakai pada bab berikutnya, "Latihan interpolasi linear". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 11 menuju latihan Bab 12–13 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan tiap kolom tabel ke 2 angka di belakang koma secara berantai [S3].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan interpolasi linear</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui soal tabel; Soal grafik; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan interpolasi linear sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Latihan Interpolasi Linear</h2></summary>
+<p><strong>Catatan:</strong> Bab ini berisi lima paket latihan berjenjang untuk mengasah kecepatan interpolasi linear maju dan balik [S4].</p>
   <details>
-  <summary><h3>A. Soal tabel</h3></summary>
-
+  <summary><h3>A. Latihan dasar dua titik berurutan</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $P_1(x)$ untuk lima pasangan data berbeda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tabel secara tepat dalam rangkaian latihan interpolasi linear. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyelesaikan interpolasi linear secara cepat dan tepat [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal tabel dalam latihan interpolasi linear</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Data suhu, tegangan, dan jarak</li>
+    <li>Bentuk Newton vs bobot $t$</li>
+    <li>Cek berada di $[y_0,y_1]$</li>
+    <li>Ketelitian 2–3 desimal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal tabel sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — soal tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan interpolasi linear. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rumus baku $P_1(x) = y_0 + \frac{y_1-y_0}{x_1-x_0}(x-x_0)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal tabel diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal tabel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung $t=(x-x_0)/(x_1-x_0)$ lalu evaluasi $(1-t)y_0+ty_1$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal tabel dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada soal tabel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal tabel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Antara $(10, 120)$ dan $(20, 160)$, di $x=13$ ($t=0{,}3$) diperoleh $P_1(13)=132$. Latihan: hitung di $x=17{,}5$ dan $x=11$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan interpolasi linear dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal grafik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya berlaku dalam segmen $[x_0, x_1]$ [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal tabel meletakkan bekal bagi seluruh rangkaian latihan interpolasi linear. Ke depan, hasilnya diteruskan ke "Soal grafik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal tabel sebagai bahan mentahnya.</p>
-
+  <p>Latihan Bab 5A–B [S3].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal tabel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan interpolasi linear. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mengurangkan $x_0$ sehingga mengalikan kemiringan dengan $x$ langsung [S3].</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal grafik</h3></summary>
-
+  <summary><h3>B. Latihan pemilihan segmen pada tabel panjang</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan interval pengapit $[x_i, x_{i+1}]$ yang tepat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal grafik secara tepat dalam rangkaian latihan interpolasi linear. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal grafik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengerjakan *piecewise linear* tanpa salah baris [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal grafik dalam latihan interpolasi linear</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tabel 6–8 baris</li>
+    <li>Empat titik target berbeda</li>
+    <li>Uji kontinuitas di simpul</li>
+    <li>Verifikasi batas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal grafik dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (soal grafik) diurai lebih dulu, sebab kekeliruan pada latihan interpolasi linear umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Gunakan tepat pasangan $x_i \le x \le x_{i+1}$ untuk setiap target $x$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal grafik bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal grafik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lingkari dua baris pengapit sebelum menulis perhitungan tiap target [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan interpolasi linear diambil kasus yang memuat soal grafik, lalu soal grafik dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal grafik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal grafik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tabel $(0,0),(2,6),(5,18),(10,48)$: target $x=7$ memakai $[5,10]$, memberi $18 + 6(2) = 30$. Latihan: hitung untuk $x=1$ dan $x=4$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan interpolasi linear. Ruang subbab sebelumnya ("Soal tabel") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak melibatkan interpolasi spline [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tabel" sebagai bekal masuk; tanpa bekal itu, soal grafik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan interpolasi linear dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan interpolasi linear. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan interpolasi linear</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan interpolasi linear, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan interpolasi linear. Ruang subbab sebelumnya ("Soal grafik") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal grafik" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <p>Latihan Bab 5C [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan interpolasi linear. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah memilih $[2,5]$ untuk target $x=7$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>C. Latihan interpolasi balik (*inverse*)</h3></summary>
+  <p><strong>Catatan:</strong> Mencari $x$ dari nilai target $y^*$ pada data monoton.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan interpolasi linear. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membalik persamaan linear dengan akurat [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan interpolasi linear</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Cari waktu atau suhu dari bacaan sensor</li>
+    <li>Uji $y^*$ di antara $y_0, y_1$</li>
+    <li>Uji substitusi balik</li>
+    <li>Catatan satuan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan interpolasi linear umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Rumus balik $x = x_0 + \frac{y^*-y_0}{y_1-y_0}(x_1-x_0)$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung fraksi di sumbu $y$ lalu proyeksikan ke sumbu $x$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan interpolasi linear diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $(20^\circ\text{C}, 100\,\Omega)$ dan $(30^\circ\text{C}, 140\,\Omega)$, hambatan $116\,\Omega$ setara suhu $20 + (16/40)(10) = 24^\circ$C. Latihan: cari suhu untuk $130\,\Omega$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan interpolasi linear. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk segmen monoton ($y_1 \ne y_0$) [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan interpolasi linear dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan interpolasi linear. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan interpolasi linear.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan interpolasi linear</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada latihan interpolasi linear umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan interpolasi linear yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan interpolasi linear. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan interpolasi linear untuk dipakai pada bab berikutnya, "Latihan interpolasi kuadratik". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Latihan Bab 5D [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menukar pembilang $y^*-y_0$ dengan $y_1-y^*$ [S4].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Latihan tabel standar (misal uap atau densitas air)</h3></summary>
+  <p><strong>Catatan:</strong> Membaca dan menginterpolasi angka desimal pada tabel fisika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menginterpolasi nilai densitas air pada suhu tak tercantum [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Data densitas pada $20, 25, 30^\circ$C</li>
+    <li>Presisi 4–5 angka desimal</li>
+    <li>Pengecekan tren turun</li>
+    <li>Pelaporan satuan $\text{kg/m}^3$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simpan seluruh desimal tabel selama pengurangan dan pembagian [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $t$ tepat lalu terapkan pada nilai tabel tanpa pembulatan antara [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Densitas air $998{,}2$ ($20^\circ$C) dan $997{,}0$ ($25^\circ$C); di $22^\circ$C ($t=0{,}4$) diperoleh $998{,}2 - 0{,}4(1{,}2) = 997{,}72\,\text{kg/m}^3$. Latihan: hitung untuk $24^\circ$C [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas interpolasi dua variabel tabel uap penuh [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan fisika nyata Bab 5 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda saat nilai $y$ menurun ketika $x$ meningkat [S1].</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan verifikasi batas galat linear $Mh^2/8$</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan galat aktual dengan batas atas teoritis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan $|E_1(x)| \le M_2 h^2/8$ selalu dipenuhi [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi uji $f(x)=x^2$ dan $\sin x$</li>
+    <li>Hitung $M_2 = \max |f''|$</li>
+    <li>Bandingkan galat aktual vs batas</li>
+    <li>Uji dampak $h/2$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk fungsi mulus, galat aktual tidak pernah melampaui $M_2 h^2 / 8$ pada selang $[x_0, x_0+h]$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $P_1$ di titik tengah, kurangi nilai sejati, lalu bandingkan dengan $M_2 h^2/8$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $f(x)=x^2$ di $[1,3]$ ($h=2, M_2=2$), $P_1(2)=5$ vs $f(2)=4$, galat $=1$ tepat sama dengan batas $2(4)/8=1$. Latihan: cek pada $[1, 2]$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku bila $f''$ diketahui atau ditaksir [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 menuju latihan kuadratik Bab 13 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa faktor $1/8$ sehingga batas terlalu longgar [S3].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan interpolasi kuadratik</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui soal tabel; Soal grafik; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan interpolasi kuadratik sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Latihan Interpolasi Kuadratik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih penyusunan $P_2(x)$ menggunakan bentuk SPL, Newton, dan Lagrange secara berdampingan [S3].</p>
   <details>
-  <summary><h3>A. Soal tabel</h3></summary>
-
+  <summary><h3>A. Latihan menyelesaikan $P_2(x)$ dengan metode SPL</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan koefisien $a, b, c$ dari tiga titik bersih.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tabel secara tepat dalam rangkaian latihan interpolasi kuadratik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun dan memecahkan parabola baku [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal tabel dalam latihan interpolasi kuadratik</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tiga titik bulat</li>
+    <li>Eliminasi $c$ terlebih dulu</li>
+    <li>Uji ketiga titik</li>
+    <li>Evaluasi titik antara</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal tabel sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — soal tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan interpolasi kuadratik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Parabola $ax^2+bx+c$ unik untuk tiga simpul berbeda [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal tabel diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal tabel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Substitusikan ketiga pasangan $(x_i,y_i)$, eliminasi variabel berurutan, lalu uji balik [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal tabel dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada soal tabel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal tabel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal tabel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Melalui $(1, 3), (2, 8), (3, 17)$: diperoleh $P_2(x) = 2x^2 - x + 2$. Latihan: evaluasi $P_2(2{,}5)$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan interpolasi kuadratik. Ruang subbab berikutnya ("Soal grafik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak dianjurkan untuk $n \ge 4$ titik [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal tabel meletakkan bekal bagi seluruh rangkaian latihan interpolasi kuadratik. Ke depan, hasilnya diteruskan ke "Soal grafik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal tabel sebagai bahan mentahnya.</p>
-
+  <p>Latihan Bab 6A [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah substitusi tanda pada koordinat $x$ negatif [S3].</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal grafik</h3></summary>
-
+  <summary><h3>B. Latihan bentuk Newton dan beda terbagi orde dua</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun $P_2(x)$ dari tabel mini tiga baris.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal grafik secara tepat dalam rangkaian latihan interpolasi kuadratik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal grafik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $b_0, b_1, b_2$ secara cepat [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal grafik dalam latihan interpolasi kuadratik</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Data spasi tak seragam</li>
+    <li>Rumus $b_2$ dengan penyebut $(x_2-x_0)$</li>
+    <li>Suku koreksi atas $P_1$</li>
+    <li>Uji titik ketiga</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal grafik dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — soal grafik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan interpolasi kuadratik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai $P_2(x)$ sama persis dengan $P_1(x) + b_2(x-x_0)(x-x_1)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal grafik bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal grafik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis tabel mini 3 baris, ambil diagonal atas, lalu evaluasi [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan interpolasi kuadratik diambil kasus yang memuat soal grafik, lalu soal grafik dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal grafik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal grafik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $(0, 2), (1, 5), (3, 17)$: $b_0=2, b_1=3, b_2=(6-3)/(3-0)=1$, sehingga $P_2(x)=2+3x+x(x-1)=x^2+2x+2$. Latihan: hitung $P_2(2)$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan interpolasi kuadratik. Ruang subbab sebelumnya ("Soal tabel") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perluasan orde 3 ada di Bab 7 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tabel" sebagai bekal masuk; tanpa bekal itu, soal grafik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan interpolasi kuadratik dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan Bab 6B dan Bab 7A [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi $b_2$ dengan $x_2 - x_1 = 2$ bukan $x_2 - x_0 = 3$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan bentuk Lagrange tiga titik</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi $P_2(x)$ langsung pada satu titik $x$ tanpa menyederhanakan aljabar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan interpolasi kuadratik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung tiga basis $L_0, L_1, L_2$ dan mengecek jumlahnya $=1$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan interpolasi kuadratik</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Simpul tak seragam</li>
+    <li>Uji $\sum L_k = 1$</li>
+    <li>Perkalian bobot $y_k$</li>
+    <li>Uji cocok dengan Newton</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan interpolasi kuadratik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dengan $\sum L_k(x) = 1$, $P_2(x) = y_0 L_0(x) + y_1 L_1(x) + y_2 L_2(x)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung langsung ketiga pecahan numerik di titik $x$ target [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan interpolasi kuadratik diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk Bab 13B di $x=2$: $L_0=-1/3, L_1=1, L_2=1/3$; $P_2(2)=2(-1/3)+5(1)+17(1/3)=10$ (cocok dengan $2^2+2(2)+2=10$). Latihan: hitung di $x=1{,}5$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan interpolasi kuadratik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal grafik") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Basis orde tinggi tidak dibahas rinci [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal grafik" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan interpolasi kuadratik dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan Bab 8A–B [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengecek jumlah ketiga basis sebelum mengalikan $y_k$ [S3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan memilih tiga titik terbaik dari tabel enam baris</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan jendela 3-titik yang meminimalkan faktor nodal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan interpolasi kuadratik. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan interpolasi kuadratik.</p>
-
+  <p>Pembaca mampu membandingkan dua kandidat jendela sebelum menghitung [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan interpolasi kuadratik</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tabel 6 baris</li>
+    <li>Bandingkan $|\omega(x)|$ dua jendela</li>
+    <li>Pilih jendela pengapit terbaik</li>
+    <li>Bandingkan hasil keduanya</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan interpolasi kuadratik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jendela terbaik meminimalkan $|(x-x_a)(x-x_b)(x-x_c)|$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji jendela $[i-1,i,i+1]$ vs $[i,i+1,i+2]$ saat target di antara $x_i$ dan $x_{i+1}$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Simpul $[0, 1, 2, 3, 4, 5]$, target $x=3{,}2$: jendela $(2,3,4)$ memberi $|\omega| = 0{,}192$; jendela $(3,4,5)$ memberi $0{,}288$. Maka pilih $(2,3,4)$. Latihan: uji target $x=3{,}7$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan interpolasi kuadratik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memakai *cubic spline* [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data percobaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
+  <p>Latihan Bab 6C [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai jendela paling tepi saat target dekat pusat [S3].</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data percobaan</h3></summary>
-
+  <summary><h3>E. Latihan membandingkan hasil linear vs kuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Menilai besarnya koreksi kelengkungan dan bahaya *overshoot*.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data percobaan secara tepat dalam rangkaian latihan interpolasi kuadratik. Pada akhir subbab, pembaca sanggup membedakan latihan menata data percobaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan interpolasi kuadratik.</p>
-
+  <p>Pembaca mampu memutuskan apakah $P_2$ lebih baik daripada $P_1$ pada tiga data uji [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menata data percobaan dalam latihan interpolasi kuadratik</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hitung $P_1(x)$ dan $P_2(x)$ berdampingan</li>
+    <li>Catat selisih $|P_2-P_1|$</li>
+    <li>Periksa apakah terjadi *overshoot*</li>
+    <li>Kesimpulan akhir</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menata data percobaan sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — latihan menata data percobaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan interpolasi kuadratik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pemilihan model akhir mempertimbangkan baik pengurangan galat maupun kewajaran fisik kurva [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menata data percobaan diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menata data percobaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Selalu laporkan $P_1$, $P_2$, dan satu kalimat penilaian fisik [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menata data percobaan dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada latihan menata data percobaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menata data percobaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menata data percobaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $(0,0),(1,1),(2,4)$ di $x=1{,}5$: $P_1=2{,}5$, $P_2=2{,}25$ (koreksi $-0{,}25$, tepat menyamai $1{,}5^2$). Latihan: uji pada data mendatar $(0,0),(1,5),(2,5)$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan interpolasi kuadratik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 13 menuju kalibrasi alat Bab 14 [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menata data percobaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menata data percobaan sebagai bahan mentahnya.</p>
-
+  <p>Sintesis Bab 5–8 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan peringatan *overshoot* saat memilih parabola [S3].</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik interpolasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian latihan interpolasi kuadratik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik interpolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik interpolasi dalam latihan interpolasi kuadratik</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik interpolasi sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa titik interpolasi) diurai lebih dulu, sebab kekeliruan pada latihan interpolasi kuadratik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik interpolasi diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa titik interpolasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik interpolasi dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada memeriksa titik interpolasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik interpolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik interpolasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan interpolasi kuadratik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data percobaan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan interpolasi kuadratik untuk dipakai pada bab berikutnya, "Soal cerita kalibrasi alat". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik interpolasi sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal cerita kalibrasi alat</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca data ukur; Menginterpolasi; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita kalibrasi alat sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Soal Cerita Kalibrasi Alat</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan seluruh alur eksperimen dan interpolasi pada kalibrasi sensor termistor/tekanan [S4].</p>
   <details>
-  <summary><h3>A. Membaca data ukur</h3></summary>
-
+  <summary><h3>A. Merancang titik uji kalibrasi terhadap standar acuan</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan 5 titik acuan pada rentang kerja alat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data ukur secara tepat dalam rangkaian soal cerita kalibrasi alat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data ukur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyusun protokol kalibrasi berulangan ($r=3$) [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data ukur dalam soal cerita kalibrasi alat</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Standar acuan terkalibrasi</li>
+    <li>Rentang $[x_{\min}, x_{\max}]$</li>
+    <li>Minimal 3 ulangan tiap titik</li>
+    <li>Pencegahan *drift* suhu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data ukur sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (membaca data ukur) diurai lebih dulu, sebab kekeliruan pada soal cerita kalibrasi alat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kurva kalibrasi memetakan pembacaan mentah sensor ($x$) ke nilai fisik benar ($y$) [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data ukur diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data ukur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Rencanakan titik uji merata ditambah satu titik uji cek di tengah yang tidak dipakai membuat kurva [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data ukur dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada membaca data ukur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data ukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data ukur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sensor tekanan 0–100 kPa diuji pada $0, 25, 50, 75, 100$ kPa dengan 3 ulangan acak, ditambah satu titik cek di $40$ kPa. Latihan: rancang untuk sensor suhu $0$–$120^\circ$C [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita kalibrasi alat. Ruang subbab berikutnya ("Menginterpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sertifikasi metrologi resmi di luar Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data ukur meletakkan bekal bagi seluruh rangkaian soal cerita kalibrasi alat. Ke depan, hasilnya diteruskan ke "Menginterpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data ukur sebagai bahan mentahnya.</p>
-
+  <p>Penerapan Bab 3 dan Bab 4 [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca data ukur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita kalibrasi alat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan seluruh titik untuk interpolasi tanpa menyisakan satu titik uji cek [S4].</p>
   </details>
-
   <details>
-  <summary><h3>B. Menginterpolasi</h3></summary>
-
+  <summary><h3>B. Mengolah ulangan dan memeriksa bias titik nol</h3></summary>
+  <p><strong>Catatan:</strong> Merata-ratakan bacaan serta memisahkan *zero offset*.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menginterpolasi secara tepat dalam rangkaian soal cerita kalibrasi alat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menginterpolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $\bar{y}_i, s_i$ dan mengoreksi geseran nol [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menginterpolasi dalam soal cerita kalibrasi alat</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Rata-rata tiap simpul</li>
+    <li>Uji bacaan saat masukan nol</li>
+    <li>Pengurangan bias konstan</li>
+    <li>Verifikasi stabilitas $s_i$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menginterpolasi sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — menginterpolasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita kalibrasi alat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Koreksi *offset* menggeser seluruh bacaan sebesar $-b_0$ agar titik nol sesuai acuan [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menginterpolasi diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menginterpolasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa titik $0$ terlebih dulu sebelum menyusun tabel beda terbagi kalibrasi [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menginterpolasi dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada menginterpolasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menginterpolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menginterpolasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika saat $0$ kPa sensor konsisten membaca $1{,}2$ mV, maka nilai terkalibrasi dikurangi *offset* $1{,}2$ mV sebelum interpolasi. Latihan: hitung ulang 3 titik setelah koreksi *offset* [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita kalibrasi alat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data ukur") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kompensasi suhu otomatis mikrokontroler di luar Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data ukur" sebagai bekal masuk; tanpa bekal itu, menginterpolasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menginterpolasi sebagai bahan mentahnya.</p>
-
+  <p>Penerapan Bab 1D dan Bab 4A–B [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menginterpolasi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita kalibrasi alat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan *offset* nol sehingga seluruh hasil bacaan bias tetap [S4].</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Membangun kurva kalibrasi linear vs kuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Menaksir nilai benar di antara dua titik kalibrasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita kalibrasi alat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membandingkan akurasi $P_1$ dan $P_2$ pada titik uji cek [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita kalibrasi alat</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hitung $P_1(40)$ dan $P_2(40)$</li>
+    <li>Bandingkan dengan nilai standar</li>
+    <li>Pilih derajat paling efisien</li>
+    <li>Catat galat maksimum</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita kalibrasi alat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kurva kalibrasi dipilih dari metode berderajat terendah yang galatnya di bawah toleransi instrumen [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Uji prediksi di titik cek independen ($x_{\text{cek}}$) untuk menilai performa nyata [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada kalibrasi $(0,0),(50,2{,}4),(100,5{,}0)$ V: di $x=40$, $P_1$ memberi $1{,}92$ V; $P_2$ memberi $1{,}904$ V. Bandingkan keduanya terhadap standar terukur $1{,}905$ V ($P_2$ menang jelas). Latihan: uji di $x=75$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita kalibrasi alat. Ruang subbab sebelumnya ("Menginterpolasi") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pencocokan kurva global polinomial ada di Buku 06 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menginterpolasi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Penerapan Bab 5–6 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih metode semata dari teori tanpa mengujinya pada satu titik cek independen [S3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Pembacaan balik (*inverse*) saat sensor dipakai di lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi tegangan terbaca di lapangan kembali menjadi tekanan kPa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita kalibrasi alat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjalankan interpolasi balik linear atau kuadratik pada tabel kalibrasi [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam soal cerita kalibrasi alat</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tukar peran $(V \to \text{kPa})$</li>
+    <li>Pastikan kurva monoton</li>
+    <li>Cek rentang sah</li>
+    <li>Pelaporan satu angka + toleransi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita kalibrasi alat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk sensor monoton, tabel balik $(y_i, x_i)$ memungkinkan konversi langsung dari sinyal listrik ke besaran fisik [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Lakukan interpolasi balik pada segmen yang mengapit sinyal lapangan $y^*$ [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita kalibrasi alat yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika $(25, 1{,}20)$ dan $(50, 2{,}40)$ (kPa, V), maka sinyal lapangan $1{,}68$ V setara $25 + (0{,}48/1{,}20)(25) = 35$ kPa. Latihan: cari tekanan untuk $2{,}10$ V [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita kalibrasi alat. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas pemecahan akar kuadratik numerik lanjutan [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan Bab 5D [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan sinyal lapangan $6{,}0$ V (di luar rentang uji $0$–$5{,}0$ V) tanpa peringatan [S4].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik interpolasi</h3></summary>
-
+  <summary><h3>E. Dokumentasi laporan kalibrasi ringkas</h3></summary>
+  <p><strong>Catatan:</strong> Satu lembar bukti hasil kalibrasi siap dipakai di lab.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian soal cerita kalibrasi alat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa titik interpolasi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun laporan berisi tabel data, rumus interpolasi, batas rentang, dan galat uji [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik interpolasi dalam soal cerita kalibrasi alat</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rentang kalibrasi sah</li>
+    <li>Metode interpolasi terpilih</li>
+    <li>Galat pada titik cek</li>
+    <li>Tanggal dan kondisi uji</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik interpolasi sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik interpolasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita kalibrasi alat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Laporan kalibrasi lengkap menyatakan rentang valid $[x_{\min}, x_{\max}]$, metode, serta taksiran ketidakpastian [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik interpolasi diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa titik interpolasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ringkas semua hasil dalam satu tabel standar disertai catatan larangan ekstrapolasi [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik interpolasi dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada memeriksa titik interpolasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik interpolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik interpolasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Ringkasan mencantumkan: 'Rentang 0–100 kPa, kuadratik Newton, galat titik cek $0{,}001$ V ($pprox 0{,}02$ kPa), dilarang ekstrapolasi.' Latihan: buat ringkasan untuk sensor suhu [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita kalibrasi alat. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup Bab 14 menuju menaksir nilai antara Bab 15 [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita kalibrasi alat untuk dipakai pada bab berikutnya, "Menaksir nilai antara". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik interpolasi sebagai bahan mentahnya.</p>
-
+  <p>Penerapan menyeluruh Bab 1–13 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengedarkan tabel kalibrasi tanpa mencantumkan batas maksimum rentang ujinya [S4].</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Menaksir nilai antara</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir nilai antara sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Menaksir Nilai Antara</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan estimasi cepat dan verifikasi kewajaran ketika membaca tabel di antara dua baris [S3].</p>
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Estimasi mental cepat memakai proporsi titik tengah</h3></summary>
+  <p><strong>Catatan:</strong> Memperkirakan $y$ di seperempat, setengah, atau tiga perempat segmen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir nilai antara. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menaksir nilai antara dalam hitungan detik tanpa kalkulator [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir nilai antara</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Titik tengah $(y_0+y_1)/2$</li>
+    <li>Seperempat dan tiga perempat</li>
+    <li>Koreksi kelengkungan kasar</li>
+    <li>Uji batas wajar</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir nilai antara, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Titik tengah linear ialah $\frac{y_0+y_1}{2}$, sedangkan koreksi parabola pada tengah $[x_0,x_2]$ mendekati $-\frac{1}{8}\Delta^2 y$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tentukan posisi relatif $t$ secara kasar lalu bulatkan ke $0{,}25, 0{,}5$, atau $0{,}75$ untuk uji kewajaran awal [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir nilai antara diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Antara $(10, 80)$ dan $(20, 120)$, nilai $x=15$ tepat di $100$ dan $x=12{,}5$ di $90$. Latihan: taksir mental di $x=18$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir nilai antara. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan hitungan presisi laporan akhir [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir nilai antara. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir nilai antara dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Pendamping mental Bab 5B [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pembanding, kekeliruan khas pembaca adalah tertukar antara contoh pembanding dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menebak angka melampaui salah satu nilai pengapit [S4].</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Menilai kelengkungan dari beda pertama dan kedua</h3></summary>
+  <p><strong>Catatan:</strong> Membaca apakah kurva cekung ke atas, ke bawah, atau hampir lurus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir nilai antara. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir nilai antara.</p>
-
+  <p>Pembaca mampu memprediksi apakah hasil linear akan lebih besar atau lebih kecil dari nilai asli [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir nilai antara</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Beda kedua positif (cekung atas): linear terlalu tinggi</li>
+    <li>Beda kedua negatif (cekung bawah): linear terlalu rendah</li>
+    <li>Beda kedua nol: linear eksak</li>
+    <li>Penggunaan praktis</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir nilai antara umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada fungsi cekung atas ($f'' > 0$), garis tali busur $P_1(x)$ selalu berada di *atas* kurva sejati $f(x)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lihat tanda beda kedua di sekitar segmen untuk segera tahu arah bias interpolasi linear [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Karena $f(x)=x^2$ cekung ke atas, interpolasi linear di antara $(2,4)$ dan $(4,16)$ memberi $P_1(3)=10 > 9$ (terlalu tinggi). Latihan: cek arah bias untuk $\sqrt{x}$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai antara dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis infleksi kalkulus dibahas di Calculus [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir nilai antara. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir nilai antara</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir nilai antara, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir nilai antara diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir nilai antara. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir nilai antara dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir nilai antara. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir nilai antara</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir nilai antara. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir nilai antara diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir nilai antara. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data percobaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir nilai antara dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menata data percobaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data percobaan secara tepat dalam rangkaian menaksir nilai antara. Pada akhir subbab, pembaca sanggup membedakan latihan menata data percobaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir nilai antara.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data percobaan dalam menaksir nilai antara</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menata data percobaan, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — latihan menata data percobaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir nilai antara. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menata data percobaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menata data percobaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir nilai antara yang memuat latihan menata data percobaan: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada latihan menata data percobaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menata data percobaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menata data percobaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai antara dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data percobaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir nilai antara untuk dipakai pada bab berikutnya, "Interpolasi dan keputusan teknis". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Intuisi visual Bab 9A [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menata data percobaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira interpolasi linear selalu memberi nilai terlalu rendah pada semua kurva [S3].</p>
   </details>
-
+  <details>
+  <summary><h3>C. Mengapit nilai antara menggunakan dua metode berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Memakai $P_1$ dan $P_2$ untuk membentuk rentang perkiraan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menuliskan taksiran sekaligus indikator ketelitian dari selisih keduanya [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung $P_1$ dan $P_2$</li>
+    <li>Catat rentang perubahan</li>
+    <li>Taksiran galat $\approx |P_2-P_1|$</li>
+    <li>Kapan menambah $P_3$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selisih $|P_2(x) - P_1(x)|$ berfungsi sebagai indikator perubahan orde lokal di titik $x$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika selisih $|P_2 - P_1|$ kecil terhadap toleransi soal, berhenti; jika besar, periksa apakah perlu merapatkan data [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Antara $P_1=10{,}0$ dan $P_2=9{,}1$ (selisih $0{,}9$ cukup besar), ada kelengkungan kuat sehingga perlu memverifikasi $P_2$ atau menambah simpul tengah. Latihan: tafsirkan jika $P_1=10{,}0$ dan $P_2=9{,}98$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan interval kepercayaan probabilistik [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan Bab 9D [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap selisih besar antara $P_1$ dan $P_2$ sebagai hal normal tanpa diselidiki [S3].</p>
+  </details>
+  <details>
+  <summary><h3>D. Menaksir laju perubahan lokal (kemiringan) di antara simpul</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung pendekatan $f'(x)$ dari beda pertama dan polinomial kuadratik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menaksir kecepatan/kemiringan di titik antara dua data [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Beda maju/mundur/pusat</li>
+    <li>Kemiringan dari turunan $P_2'(x)$</li>
+    <li>Perbedaan akurasi beda pusat</li>
+    <li>Satuan turunan $y/x$</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Turunan interpolasi linear $P_1'$ konstan di segmen, sedangkan $P_2'(x) = b_1 + b_2(2x - x_0 - x_1)$ berubah linear [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan turunan $P_2'(x)$ di titik antara agar mendapat laju perubahan yang jauh lebih halus daripada beda maju [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dari $(1,1),(2,4),(3,9)$ ($b_1=3, b_2=1$), $P_2'(x) = 3 + (2x-3) = 2x$; di $x=2$, laju tepat $4$. Latihan: hitung $P_2'(1{,}5)$ [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Diferensiasi numerik tingkat tinggi (ekstrapolasi Richardson) di Analisis Numerik [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan ke cabang Calculus [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan satuan turunan ($	ext{unit } y / 	ext{unit } x$) saat melaporkannya [S3].</p>
+  </details>
+  <details>
+  <summary><h3>E. Evaluasi kewajaran terhadap batas fisik masalah</h3></summary>
+  <p><strong>Catatan:</strong> Validasi terakhir sebelum angka masuk ke keputusan teknis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyaring hasil interpolasi yang melanggar hukum kekekalan/batas positif [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek tanda positif (massa, debit, konsentrasi)</li>
+    <li>Cek batas atas (efisiensi $\le 100\%$)</li>
+    <li>Cek monotonisitas fisik</li>
+    <li>Tindakan koreksi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil interpolasi sah secara fisik bila mematuhi batas domain alami besaran target [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan output numerik dengan kendala fisik; bila melanggar, turunkan derajat atau periksa simpul [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika efisiensi mesin pada tiga titik $[0{,}90; 0{,}98; 0{,}95]$ menghasilkan prediksi kuadratik $1{,}02$ ($102\%$), itu melanggar batas fisik $100\%$. Latihan: saran perbaikan terbaik untuk kasus ini [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 15 menuju keputusan teknis Bab 16 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 6E [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meneruskan prediksi efisiensi $102\%$ ke dokumen desain [S4].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Interpolasi dan keputusan teknis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan interpolasi dan keputusan teknis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Interpolasi dan Keputusan Teknis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menunjukkan bagaimana ketelitian interpolasi memengaruhi pilihan desain, ambang keselamatan, dan biaya [S1].</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Membandingkan risiko kurang taksir vs lebih taksir</h3></summary>
+  <p><strong>Catatan:</strong> Dampak asimetris galat interpolasi pada keputusan teknik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian interpolasi dan keputusan teknis. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam interpolasi dan keputusan teknis.</p>
-
+  <p>Pembaca mampu menambahkan margin aman berdasarkan batas galat $E_n$ [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam interpolasi dan keputusan teknis</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Margin keselamatan berbasis $E_n$</li>
+    <li>Efek kurang taksir kapasitas pompa</li>
+    <li>Efek lebih taksir biaya</li>
+    <li>Pelaporan nilai nominal + batas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi dan keputusan teknis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Nilai desain konservatif ditetapkan sebagai $y_{\text{desain}} = P_n(x) \pm E_{\max}$ sesuai arah risiko [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tentukan apakah risiko lebih bahaya bila nilai asli lebih tinggi atau lebih rendah dari taksiran, lalu terapkan margin [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpolasi dan keputusan teknis yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika hasil interpolasi debit banjir $42\,\text{m}^3/\text{s}$ dengan taksiran galat $\pm 2\,\text{m}^3/\text{s}$, gunakan $44\,\text{m}^3/\text{s}$ untuk desain tanggul. Latihan: tentukan nilai aman bila mengestimasi daya tahan kabel [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam interpolasi dan keputusan teknis. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis keandalan probabilistik di luar Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian interpolasi dan keputusan teknis. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian interpolasi dan keputusan teknis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam interpolasi dan keputusan teknis</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi dan keputusan teknis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi dan keputusan teknis. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian interpolasi dan keputusan teknis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam interpolasi dan keputusan teknis</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi dan keputusan teknis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpolasi dan keputusan teknis yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi dan keputusan teknis. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 9 ke keputusan nyata [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai angka interpolasi pas-pasan sebagai batas desain tanpa margin galat [S1].</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>B. Menentukan nilai ambang (*threshold*) via interpolasi balik</h3></summary>
+  <p><strong>Catatan:</strong> Mencari titik operasi maksimum sebelum parameter melampaui batas izin.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian interpolasi dan keputusan teknis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menentukan batas masukan $x_{\text{batas}}$ dari $y_{\text{izin}}$ [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam interpolasi dan keputusan teknis</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Batas suhu/tekanan izin</li>
+    <li>Interpolasi balik linear aman</li>
+    <li>Pengecekan sisi konservatif</li>
+    <li>Peringatan saat dekat ujung rentang</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi dan keputusan teknis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai ambang $x_{\text{batas}}$ memenuhi $P_n(x_{\text{batas}}) = y_{\text{izin}}$ [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan interpolasi balik pada segmen yang mengapit $y_{\text{izin}}$ lalu uji substitusi kembali [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika batas tegangan izin tercapai di antara beban $40$ kN ($180$ MPa) dan $50$ kN ($230$ MPa) dengan batas $200$ MPa, diperoleh beban aman $44$ kN. Latihan: cek nilai tegangan di $44$ kN [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam interpolasi dan keputusan teknis. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan pengganti uji beban destruktif standar [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data percobaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menata data percobaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data percobaan secara tepat dalam rangkaian interpolasi dan keputusan teknis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menata data percobaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data percobaan dalam interpolasi dan keputusan teknis</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menata data percobaan dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — latihan menata data percobaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interpolasi dan keputusan teknis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menata data percobaan bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menata data percobaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interpolasi dan keputusan teknis diambil kasus yang memuat latihan menata data percobaan, lalu latihan menata data percobaan dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menata data percobaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menata data percobaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam interpolasi dan keputusan teknis. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data percobaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan interpolasi dan keputusan teknis dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan Bab 5D dan Bab 12C [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menata data percobaan, kekeliruan khas pembaca adalah tertukar antara latihan menata data percobaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membulatkan beban aman $44{,}8$ kN ke atas menjadi $45$ kN hingga melewati batas izin [S4].</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa titik interpolasi</h3></summary>
-
+  <summary><h3>C. Keputusan menambah pengukuran baru vs memakai data ada</h3></summary>
+  <p><strong>Catatan:</strong> Kapan biaya uji lab tambahan sepadan dengan pengurangan galat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian interpolasi dan keputusan teknis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik interpolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membandingkan $|P_2-P_1|$ terhadap sensitivitas biaya proyek [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik interpolasi dalam interpolasi dan keputusan teknis</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Biaya tambahan satu titik ukur</li>
+    <li>Penghematan dari berkurangnya margin galat</li>
+    <li>Identifikasi celah data terlebar</li>
+    <li>Prioritas titik baru</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik interpolasi, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa titik interpolasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam interpolasi dan keputusan teknis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengukuran tambahan di titik tengah $x_m = (x_i+x_{i+1})/2$ dibenarkan bila nilai pengurangan risiko melampaui biaya uji [S1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik interpolasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik interpolasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tempatkan satu titik baru di selang ber-selisih $|P_2 - P_1|$ paling besar untuk hasil paling efisien [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interpolasi dan keputusan teknis yang memuat memeriksa titik interpolasi: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada memeriksa titik interpolasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik interpolasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik interpolasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika ketidakpastian $2\,\text{m}^3/\text{s}$ memaksa pembesaran beton senilai Rp50 juta sementara satu uji debit hanya Rp3 juta, penambahan titik ukur jelas menguntungkan. Latihan: pilih lokasi titik baru terbaik pada tabel 4 baris [S1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini interpolasi dan keputusan teknis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menata data percobaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis nilai informasi Bayesian berada di Statistika Lanjut [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data percobaan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal interpolasi dan keputusan teknis untuk dipakai pada bab berikutnya, "Gabungan linear dan kuadratik". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait Bab 3B [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa titik interpolasi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menambah titik uji di area yang sudah rapat alih-alih di celah paling lebar [S1].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Dokumentasi asumsi agar keputusan dapat diaudit ulang</h3></summary>
+  <p><strong>Catatan:</strong> Menyimpan tabel asal, pilihan metode, dan batas berlaku di laporan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun jejak audit perhitungan interpolasi dalam lima baris [S4].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Versi tabel dan tanggal ambil</li>
+    <li>Simpul yang dipakai</li>
+    <li>Metode dan derajat polinomial</li>
+    <li>Taksiran galat dan batas berlaku</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil interpolasi dapat direproduksi bila $(x_k, y_k)$, metode, dan target $x$ dicatat lengkap [S4].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lampirkan daftar simpul yang benar-benar dipakai di samping setiap angka hasil akhir [S1].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Catatan ringkas: 'Taksiran $x=35$: linear pada $(30; 12{,}4)$ dan $(40; 18{,}0)$ memberi $15{,}2$ (tabel v2).' Latihan: lengkapi format audit untuk satu nilai kuadratik [S4].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sistem manajemen dokumen mutu eksternal di luar buku [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan Bab 18 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis angka hasil interpolasi tanpa menyebutkan baris tabel sumbernya [S4].</p>
+  </details>
+  <details>
+  <summary><h3>E. Kriteria transisi ke Buku 06 (pencocokan galat)</h3></summary>
+  <p><strong>Catatan:</strong> Kapan masalah sudah melewati wilayah interpolasi Buku 05.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali tiga sinyal untuk berpindah ke pencocokan kurva [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Derau data besar ($s$ tinggi)</li>
+    <li>Jumlah titik sangat banyak ($n > 15$)</li>
+    <li>Butuh rumus global sederhana sepanjang rentang</li>
+    <li>Kebutuhan uji statistik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gunakan Buku 06 apabila data mengandung derau berarti atau dibutuhkan satu model sederhana berparameter sedikit untuk banyak titik [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa rasio $s/|\Delta y|$ dan jumlah titik $n$ sebelum memaksakan interpolasi [S3].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk 50 titik sensor harian yang berfluktuasi acak, pencocokan *least squares* Buku 06 jauh lebih berguna dibanding polinomial derajat 49. Latihan: putuskan Buku 05 vs 06 untuk dua kasus baru [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Detail metode *least squares* menjadi isi Buku 06 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 menuju gabungan Bab 17 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyusun interpolasi tunggal derajat tinggi untuk puluhan data sensor berderau [S1].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan linear dan kuadratik</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca soal; Memilih cara; Menghitung; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan linear dan kuadratik sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Gabungan Linear dan Kuadratik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih strategi hibrida: memakai linear di zona lurus/aman dan kuadratik di zona melengkung tajam [S3].</p>
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
-
+  <summary><h3>A. Pemetaan segmen lurus vs segmen melengkung</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan kolom beda kedua untuk membagi tabel menjadi zona linear dan kuadratik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan linear dan kuadratik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca soal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memetakan sub-rentang berdasarkan besar $|\Delta^2 y|$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam gabungan linear dan kuadratik</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hitung beda kedua sepanjang tabel</li>
+    <li>Zona $|\Delta^2 y|$ kecil: linear cukup</li>
+    <li>Zona $|\Delta^2 y|$ besar: naikkan ke kuadratik</li>
+    <li>Peta warna/label tabel</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca soal, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (membaca soal) diurai lebih dulu, sebab kekeliruan pada gabungan linear dan kuadratik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ambang $|P_2 - P_1| \le \varepsilon$ memisahkan zona linear dari zona yang memerlukan koreksi kuadratik [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca soal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca soal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tandai setiap segmen `[L]` (linear) atau `[K]` (kuadratik) sebelum memproses banyak titik target [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan linear dan kuadratik yang memuat membaca soal: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada membaca soal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca soal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca soal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada kurva kalibrasi yang lurus di $0$–$60$ namun melengkung di $60$–$100$, cukup gunakan linear di bawah $60$ dan kuadratik di atas $60$. Latihan: tandai zona pada 6 titik contoh [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan linear dan kuadratik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memilih cara") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Metode adaptif otomatis penuh (spline kubik) dirujuk ke buku numerik [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan linear dan kuadratik. Ke depan, hasilnya diteruskan ke "Memilih cara", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memilih cara</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih cara secara tepat dalam rangkaian gabungan linear dan kuadratik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih cara tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih cara dalam gabungan linear dan kuadratik</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih cara sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — memilih cara — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan linear dan kuadratik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih cara diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih cara pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih cara dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memilih cara, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih cara yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih cara dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan linear dan kuadratik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, memilih cara kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih cara sebagai bahan mentahnya.</p>
-
+  <p>Menyatukan Bab 5C dan Bab 6D [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memilih cara rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan linear dan kuadratik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai rumus kuadratik di zona yang jelas sudah lurus sempurna tanpa manfaat tambahan [S3].</p>
   </details>
-
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
+  <summary><h3>B. Menjaga kontinuitas di titik sambung antar-segmen</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan kedua segmen bertemu persis di simpul bersama $x_s$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian gabungan linear dan kuadratik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memverifikasi nilai kiri dan kanan sama di titik peralihan [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam gabungan linear dan kuadratik</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Nilai batas kiri $P_1(x_s) = y_s$</li>
+    <li>Nilai batas kanan $P_2(x_s) = y_s$</li>
+    <li>Mengapa lonjakan nilai tidak terjadi</li>
+    <li>Peringatan kemiringan bisa sedikit patah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada gabungan linear dan kuadratik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Karena kedua polinomial interpolasi melewati $(x_s, y_s)$, fungsi gabungan otomatis kontinu di $x_s$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Evaluasi kedua potongan tepat di $x_s$ untuk memastikan nilai sama persis $y_s$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan linear dan kuadratik diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika segmen $[0,2]$ linear dan $[2,4,6]$ kuadratik sama-sama memakai $(2, 5)$, keduanya bertemu tepat di $5$. Latihan: bandingkan kemiringan kiri dan kanan di $x=2$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan linear dan kuadratik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih cara") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kontinuitas turunan pertama ($C^1$) membutuhkan spline kubik/Hermite [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih cara" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan linear dan kuadratik dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan langsung Bab 5C [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai dua titik tidak bersebelahan sehingga muncul lompatan di titik sambung [S3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>C. Menggunakan selisih $|P_2-P_1|$ sebagai sakelar otomatis</h3></summary>
+  <p><strong>Catatan:</strong> Aturan sederhana menentukan metode pada tiap titik target $x$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan linear dan kuadratik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjalankan prosedur keputusan 2 langkah secara konsisten [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam gabungan linear dan kuadratik</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hitung $P_1(x)$ lebih dulu</li>
+    <li>Hitung koreksi $b_2(x-x_0)(x-x_1)$</li>
+    <li>Jika kecil, cukup $P_1$; jika besar, terima $P_2$</li>
+    <li>Uji *overshoot*</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada gabungan linear dan kuadratik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jika $|b_2(x-x_0)(x-x_1)| \le \varepsilon$, koreksi kuadratik tidak signifikan sehingga $P_1$ sudah memadai [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung suku koreksi terlebih dahulu sebelum mengevaluasi apakah perlu beralih ke kuadratik [S3].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bila toleransi $\varepsilon = 0{,}05$ dan koreksi kuadratik di $x$ hanya $0{,}01$, hasil linear diterima. Jika koreksi $0{,}28$ dan bebas *overshoot*, terima $P_2$. Latihan: terapkan pada dua titik uji [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan linear dan kuadratik. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa titik interpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas toleransi adaptif integrasi numerik [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik interpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
+  <p>Menyatukan Bab 6B dan Bab 9D [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan linear dan kuadratik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan uji *overshoot* ketika menerima $P_2$ [S4].</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik interpolasi</h3></summary>
-
+  <summary><h3>D. Menghindari *overshoot* dengan kembali ke linear (*fallback*)</h3></summary>
+  <p><strong>Catatan:</strong> Pengaman praktis ketika parabola melampaui batas fisik lokal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik interpolasi secara tepat dalam rangkaian gabungan linear dan kuadratik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik interpolasi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan aturan *fallback* ke $P_1(x)$ secara konsisten [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik interpolasi dalam gabungan linear dan kuadratik</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Deteksi keluar dari $[y_{\min}, y_{\max}]$ lokal</li>
+    <li>Cek pelanggaran sifat monoton</li>
+    <li>Ganti kembali ke $P_1(x)$</li>
+    <li>Catat alasan di log</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik interpolasi, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik interpolasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan linear dan kuadratik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Aturan *fallback* mengembalikan taksiran ke $P_1(x)$ setiap kali $P_2(x)$ melanggar batas fisik atau monotonisitas tegas [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik interpolasi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik interpolasi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Sertakan satu cek `if P2 di luar batas: pakai P1` pada lembar kerja Anda [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan linear dan kuadratik yang memuat memeriksa titik interpolasi: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada memeriksa titik interpolasi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik interpolasi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik interpolasi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada data konsentrasi monoton $(0,0), (1,8), (2,8)$, $P_2(1{,}5)=9$ (melampaui batas 8); aturan *fallback* mengembalikannya ke $P_1(1{,}5)=8$. Latihan: terapkan pada $(0,0),(1,1),(2,1)$ [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan linear dan kuadratik. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Filter monotonisasi PCHIP berada di luar lingkup Buku 05 [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa titik interpolasi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan linear dan kuadratik untuk dipakai pada bab berikutnya, "Kajian kasus tabel debit sungai". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengokohkan Bab 6E [S3].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan nilai melampaui batas fisik hanya demi mempertahankan derajat dua [S4].</p>
   </details>
-
+  <details>
+  <summary><h3>E. Ringkasan tabel panduan pemilihan linear vs kuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Satu tabel keputusan cepat untuk seluruh jenis data.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih strategi hibrida tepat dalam satu lirikan [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Baris data lurus ($\Delta^2 y \approx 0$)</li>
+    <li>Baris data melengkung mulus</li>
+    <li>Baris dekat batas fisik/berderau</li>
+    <li>Baris banyak titik ($n>15$)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemilihan metode merangkum tiga kriteria: kelengkungan, tingkat derau, dan batas fisik [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan tabel ini sebagai panduan awal sebelum mengerjakan kajian kasus Bab 18 [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Data debit sungai yang naik tajam di muka air tinggi ditangani kuadratik di bagian atas dan linear di bagian rendah. Latihan: klasifikasikan tiga profil tabel fisika [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 17 menuju kasus akhir Bab 18 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Sintesis Bab 5–16 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan satu aturan kaku untuk semua bentuk data tanpa memeriksa profil kelengkungannya [S1].</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus tabel debit sungai</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pemodelan Eksperimen dan Interpolasi" (Bidang Matematika, cabang Matematika Terapan, kelompok 01. Fondasi dan Kerangka Pemodelan). Isi bab bergerak melalui membaca data; Menginterpolasi; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus tabel debit sungai sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Kajian Kasus Tabel Debit Sungai</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup menyatukan penyusunan tabel, interpolasi linear, kuadratik Newton, Lagrange, dan analisis galat pada kurva debit sungai (*rating curve*) [S3].</p>
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Penyusunan tabel tinggi muka air ($h$) vs debit ($Q$)</h3></summary>
+  <p><strong>Catatan:</strong> Merapikan data hasil pengukuran lapangan menjadi tabel simpul bersih.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus tabel debit sungai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu merata-ratakan ulangan dan mengecek urutan $h_i$ menaik [S4].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus tabel debit sungai</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Data $h$ (m) dan $Q$ ($\text{m}^3/\text{s}$)</li>
+    <li>Uji simpul unik dan urut</li>
+    <li>Periksa kerapatan jarak $\Delta h$</li>
+    <li>Kesiapan tabel</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus tabel debit sungai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kurva debit (*stage-discharge*) memetakan tinggi muka air $h$ ke debit sungai $Q(h)$ yang monoton naik [S4].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Urutkan $h_i$ menaik, gabungkan ulangan di $h$ sama, dan catat jarak $\Delta h_i$ antar-simpul [S1].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus tabel debit sungai yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tabel bersih: $(0{,}5;\, 4{,}0)$, $(1{,}0;\, 11{,}0)$, $(1{,}5;\, 22{,}0)$, $(2{,}5;\, 56{,}0)$, $(3{,}5;\, 108{,}0)$ (m, $\text{m}^3/\text{s}$). Spasi tidak seragam ($0{,}5; 0{,}5; 1{,}0; 1{,}0$). Latihan: cek sifat monoton naik [S4].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus tabel debit sungai. Ruang subbab berikutnya ("Menginterpolasi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemodelan hidraulika penampang saluran penuh berada di Teknik Sipil [S4].</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus tabel debit sungai. Ke depan, hasilnya diteruskan ke "Menginterpolasi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menginterpolasi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menginterpolasi secara tepat dalam rangkaian kajian kasus tabel debit sungai. Pada akhir subbab, pembaca sanggup membedakan menginterpolasi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus tabel debit sungai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menginterpolasi dalam kajian kasus tabel debit sungai</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menginterpolasi sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — menginterpolasi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus tabel debit sungai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menginterpolasi diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menginterpolasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menginterpolasi dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menginterpolasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menginterpolasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menginterpolasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus tabel debit sungai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menginterpolasi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menginterpolasi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus tabel debit sungai. Pada akhir subbab, pembaca sanggup membedakan menghitung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus tabel debit sungai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam kajian kasus tabel debit sungai</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — menghitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus tabel debit sungai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus tabel debit sungai. Ruang subbab sebelumnya ("Menginterpolasi") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menginterpolasi" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
+  <p>Penerapan penuh Bab 2 dan Bab 4 [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus tabel debit sungai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memakai rumus spasi seragam pada tabel yang jaraknya berubah dari $0{,}5$ ke $1{,}0$ m [S3].</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Interpolasi linear untuk membaca debit di $h = 2{,}0$ m</h3></summary>
+  <p><strong>Catatan:</strong> Estimasi cepat tahap pertama pada segmen $[1{,}5;\, 2{,}5]$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus tabel debit sungai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $P_1(2{,}0)$ dan mengenali arah biasnya [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus tabel debit sungai</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pilih segmen $[1{,}5;\, 2{,}5]$</li>
+    <li>Titik tengah $t = 0{,}5$</li>
+    <li>Hitung $P_1(2{,}0)$</li>
+    <li>Arah bias cekung ke atas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus tabel debit sungai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Karena kurva debit sungai umumnya cekung ke atas ($Q \propto h^p, p>1$), interpolasi linear cenderung sedikit *terlalu tinggi* [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung rata-rata pada titik tengah $[1{,}5; 2{,}5]$ lalu catat arah biasnya [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada segmen $(1{,}5; 22)$ dan $(2{,}5; 56)$, nilai $h=2{,}0$ memberi $P_1(2{,}0) = (22+56)/2 = 39{,}0\,\text{m}^3/\text{s}$. Latihan: hitung $P_1(1{,}25)$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus tabel debit sungai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum mengoreksi kelengkungan parabola (lihat subbab C) [S3].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Penerapan Bab 5A–B dan Bab 15B [S1].</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus tabel debit sungai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjadikan $39{,}0\,\text{m}^3/\text{s}$ sebagai angka pasti tanpa cek kelengkungan [S3].</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Interpolasi kuadratik Newton pada $h = 2{,}0$ m</h3></summary>
+  <p><strong>Catatan:</strong> Meningkatkan ketelitian memakai tiga simpul terbaik $(1{,}0; 1{,}5; 2{,}5)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus tabel debit sungai. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menyusun tabel beda terbagi mini dan menghitung $P_2(2{,}0)$ [S3].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus tabel debit sungai</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pilih tiga titik $(1{,}0;11), (1{,}5;22), (2{,}5;56)$</li>
+    <li>Hitung $f[1{,}0;1{,}5]=22, f[1{,}5;2{,}5]=34$</li>
+    <li>Hitung $b_2 = (34-22)/(2{,}5-1{,}0)=8$</li>
+    <li>Evaluasi $P_2(2{,}0)$</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus tabel debit sungai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Polinomial Newton adalah $P_2(h) = 11 + 22(h-1{,}0) + 8(h-1{,}0)(h-1{,}5)$ [S3].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Evaluasi $P_2$ di $h=2{,}0$ dan bandingkan koreksinya terhadap $P_1(2{,}0)$ [S4].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus tabel debit sungai diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Di $h=2{,}0$: $P_2(2{,}0) = 11 + 22(1{,}0) + 8(1{,}0)(0{,}5) = 37{,}0\,\text{m}^3/\text{s}$ (koreksi $-2{,}0$ dari $P_1=39{,}0$, sesuai prediksi bias cekung atas!). Latihan: cek $P_2(2{,}5)=56$ [S3].</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus tabel debit sungai. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hukum daya empiris $Q=ah^b$ via regresi log-log ada di Buku 06 [S1].</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Fondasi dan Kerangka Pemodelan. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus tabel debit sungai dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan Bab 7A–B dan Bab 10 [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi $b_2$ dengan $1{,}0$ bukan $1{,}5$ ($2{,}5 - 1{,}0$) [S3].</p>
   </details>
-
+  <details>
+  <summary><h3>D. Verifikasi silang dengan Lagrange dan evaluasi batas risiko</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan $P_{\text{Lagrange}}(2{,}0) = 37{,}0$ serta menilai bahaya ekstrapolasi $h=4{,}5$ m.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi hasil dan memperingatkan larangan ekstrapolasi banjir [S3].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Hitung tiga basis $L_k(2{,}0)$</li>
+    <li>Cek $\sum L_k = 1$</li>
+    <li>Cocokkan $P_2(2{,}0) = 37{,}0$</li>
+    <li>Peringatan ekstrapolasi di $h=4{,}5$ m</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keunikan polinomial menjamin $P_{\text{Lagrange}}(2{,}0) = P_{\text{Newton}}(2{,}0) = 37{,}0\,\text{m}^3/\text{s}$ [S3].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung basis Lagrange pada $h=2{,}0$ sebagai uji silang lalu cantumkan margin aman pada laporan [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $(1{,}0; 1{,}5; 2{,}5)$ di $h=2{,}0$: $L_0 = \frac{(0{,}5)(-0{,}5)}{(-0{,}5)(-1{,}5)} = -\frac{1}{3}$, $L_1 = \frac{(1{,}0)(-0{,}5)}{(0{,}5)(-1{,}0)} = 1$, $L_2 = \frac{(1{,}0)(0{,}5)}{(1{,}5)(1{,}0)} = \frac{1}{3}$; $P_2 = 11(-\frac{1}{3}) + 22(1) + 56(\frac{1}{3}) = 22 + 15 = 37{,}0$. Ekstrapolasi ke $h=4{,}5$ m dilarang karena di luar rentang $[0{,}5; 3{,}5]$. Latihan: cek jumlah basis [S3].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemodelan banjir ekstrem masuk ke Hidrologi/Statistika Ekstrem [S1].</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan Bab 8B–E dan Bab 9C [S4].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengekstrapolasi tabel debit hingga banjir $h=4{,}5$ m tanpa pengukuran lapangan baru [S3].</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar periksa akhir pemodelan eksperimen dan interpolasi</h3></summary>
+  <p><strong>Catatan:</strong> Tujuh uji mutu penutup Buku 05 sebelum beralih ke Buku 06.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit seluruh alur eksperimen-tabel-interpolasi secara mandiri [S1].</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek 1–2: variabel kontrol, satuan SI, dan simpul unik urut</li>
+    <li>Cek 3–4: perataan ulangan dan larangan ekstrapolasi</li>
+    <li>Cek 5–6: presisi $\ge 6$ desimal dan uji $\sum L_k = 1$</li>
+    <li>Cek 7: kewajaran fisik, koreksi kelengkungan, dan batas Buku 06</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan lulus audit apabila seluruh simpul bersih, metode bebas *overshoot*, dan uji silang dua bentuk polinomial cocok [S1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Centang ketujuh cek berurutan sebelum menyerahkan tabel interpolasi atau kurva kalibrasi [S4].</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kasus debit sungai memenuhi: (1) satuan SI; (2) $h$ urut & unik; (3) $h=2{,}0$ di dalam $[0{,}5;3{,}5]$; (4) Newton & Lagrange keduanya $37{,}0\,\text{m}^3/\text{s}$; (5) koreksi $-2{,}0$ masuk akal; (6) $\sum L_k=1$; (7) larangan ekstrapolasi $4{,}5$ m tertulis jelas. Latihan: audit Bab 14 [S1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Buku 05; tahap selanjutnya adalah kriteria pencocokan galat pada Buku 06 [S3].</p>
+  <h4>Keterkaitan</h4>
+  <p>Sintesis seluruh Bab 1–18 Buku 05 [S1].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerbitkan angka debit hasil interpolasi tanpa menyertakan rentang sah tabel maupun hasil uji silang [S4].</p>
+  </details>
 </details>
+
+<h2>Daftar Pustaka Terverifikasi</h2>
+
+<ul>
+  <li><strong>[S1]</strong> Giordano, F. R., Fox, W. P., &amp; Horton, S. B. (2014). <em>A First Course in Mathematical Modeling</em> (ed. ke-5). Brooks/Cole, Cengage Learning. ISBN: 978-1-285-05090-4. (Perancangan model berbasis data, validasi eksperimen, dan pemilihan model.)</li>
+  <li><strong>[S3]</strong> Burden, R. L., Faires, J. D., &amp; Burden, A. M. (2016). <em>Numerical Analysis</em> (ed. ke-10). Cengage Learning. ISBN: 978-1-305-25366-7. (Bab 3: interpolasi Lagrange, beda terbagi Newton, keunikan polinomial, dan batas galat interpolasi.)</li>
+  <li><strong>[S4]</strong> Meerschaert, M. M. (2013). <em>Mathematical Modeling</em> (ed. ke-4). Academic Press. ISBN: 978-0-12-386912-8. (Pengolahan tabel data eksperimen, pengulangan pengukuran, sebaran galat acak, dan kalibrasi.)</li>
+</ul>
