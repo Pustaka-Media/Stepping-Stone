@@ -703,7 +703,7 @@
 <details><summary><h3>A. Mengurangi dan menambah nilai</h3></summary>
 <p><strong>Brief:</strong> Merumuskan aturan pembaruan tiga kategori sel matriks dengan nilai $\theta > 0$.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menerapkan operasi $-	heta$, tetap, dan $+	heta$ secara tepat pada ketiga himpunan sel.</p>
+<p>Pembaca mampu menerapkan operasi $-\theta$, tetap, dan $+\theta$ secara tepat pada ketiga himpunan sel.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Cari $\theta = \min_{(i,j)\in U} c_{ij} > 0$ dari seluruh sel tak tertutup.</li><li>Kurangkan $\theta$ pada semua sel tak tertutup ($U$).</li><li>Tambahkan $\theta$ pada sel perpotongan dua garis ($S_2$); biarkan sel satu garis ($S_1$) tetap.</li></ul>
 <h4>Definisi &amp; notasi</h4>
@@ -743,9 +743,9 @@
 <details><summary><h3>C. Memeriksa hasil</h3></summary>
 <p><strong>Brief:</strong> Memverifikasi keutuhan matriks pasca perbaikan agar bebas entri negatif dan tetap ekuivalen.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat menguji apakah operasi $-	heta / +	heta$ tidak merusak kesepadanan solusi.</p>
+<p>Pembaca dapat menguji apakah operasi $-\theta / +\theta$ tidak merusak kesepadanan solusi.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Pastikan seluruh sel tetap $\ge 0$ (nilai $-	heta$ dilakukan hanya terhadap sel $\ge \theta$).</li><li>Pastikan muncul minimal satu nol baru di himpunan $U$.</li><li>Pastikan tidak ada nol pada sel $S_1$ yang berubah menjadi non-nol.</li></ul>
+<ul><li>Pastikan seluruh sel tetap $\ge 0$ (nilai $-\theta$ dilakukan hanya terhadap sel $\ge \theta$).</li><li>Pastikan muncul minimal satu nol baru di himpunan $U$.</li><li>Pastikan tidak ada nol pada sel $S_1$ yang berubah menjadi non-nol.</li></ul>
 <h4>Definisi &amp; notasi</h4>
 <p>Operasi ini setara dengan mengurangi semua baris tak tertutup sebesar $\theta$ lalu menambah semua kolom tertutup sebesar $\theta$.</p>
 <h4>Rumus &amp; prosedur</h4>
@@ -1197,7 +1197,7 @@
 <h4>Keterkaitan</h4>
 <p>Diuji kelayakannya pada Subbab C; Sumber: Taha (2017), Bab 5.</p>
 <h4>Kesalahan umum</h4>
-<p>Mengurangkan $999$ dalam operasi $-	heta$ secara keliru sehingga mengaburkan status larangan.</p>
+<p>Mengurangkan $999$ dalam operasi $-\theta$ secara keliru sehingga mengaburkan status larangan.</p>
 </details>
 
 <details><summary><h3>C. Memeriksa hasil</h3></summary>
@@ -1308,7 +1308,7 @@
 <details><summary><h3>C. Salah menambah nilai</h3></summary>
 <p><strong>Brief:</strong> Mengidentifikasi kesalahan tanda ketika memodifikasi sel perpotongan $S_2$ atau sel satu garis $S_1$.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menangkap galat aritmetika $+	heta$ vs $-	heta$ seketika.</p>
+<p>Pembaca mampu menangkap galat aritmetika $+\theta$ vs $-\theta$ seketika.</p>
 <h4>Poin bahasan</h4>
 <ul><li>Kesalahan 1: mengurangi sel $S_1$ (tertutup 1 garis) sebesar $\theta$.</li><li>Kesalahan 2: lupa menambah sel perpotongan $S_2$ sebesar $\theta$ (atau malah menguranginya).</li><li>Akibat: identitas invarian biaya rusak sehingga solusi optimal bergeser.</li></ul>
 <h4>Definisi &amp; notasi</h4>
