@@ -1,4962 +1,3045 @@
 <h1>Eksplorasi Data: Pandas dan NumPy</h1>
 
+<p><strong>Identitas Blueprint:</strong> Bidang <code>08. ILMU KOMPUTER</code> &rsaquo; Cabang <code>02. Basis Data dan Sains Data</code> &rsaquo; Rumpun <code>Sains Data dan Statistika Terapan</code> &rsaquo; <code>Blueprint Buku 22.md</code>.</p>
+<p><strong>Batas Cakupan:</strong> EDA (pandas: DataFrame, groupby, merge; NumPy: array, broadcasting; Matplotlib/seaborn); aplikasi (data cleaning, analisis, visualisasi); aplikasi di industri (data analyst). TIDAK membahas statistik inferensial (dibahas di Buku 19)</p>
+<p><strong>Target Pembaca &amp; Prasyarat:</strong> Analis data pemula hingga menengah, mahasiswa sains data, business analyst, dan praktisi Python yang telah memahami sintaks dasar pemrograman Python serta statistika deskriptif elementer.</p>
+
 <h2>Daftar Bab Buku 22</h2>
 
-<p><strong>Batas Cakupan:</strong> EDA (pandas: DataFrame, groupby, merge; NumPy: array, broadcasting; matplotlib/seaborn); aplikasi (data cleaning, analisis, visualisasi); aplikasi di industri (data analyst). TIDAK membahas statistik inferensial (dibahas di Buku 19)</p>
-
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy</h2></summary>
+<summary><h2>Bab 1: Peta Kerja Eksplorasi Data di Python</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka memposisikan Exploratory Data Analysis (EDA) sebagai fondasi sebelum pemodelan, memetakan peran NumPy, pandas, Matplotlib, dan seaborn dalam alur kerja analis data.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>A. Mengapa eksplorasi data mendahului pemodelan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengapa eksplorasi data mendahului pemodelan — Membedakan tujuan EDA untuk menemukan pola, anomali, dan cacat skema dari tahap uji hipotesis atau pelatihan model.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 1A: Membedakan tujuan EDA untuk menemukan pola, anomali, dan cacat skema dari tahap uji hipotesis atau pelatihan model.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok hubungan dasar peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Siklus EDA Tukey, inspeksi struktur awal, deteksi nilai ekstrem, perumusan pertanyaan bisnis, dan validasi asumsi data mentah.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EDA merujuk pada ringkasan numerik dan grafis sebelum inferensi; skema tabel menyatakan nama kolom, tipe data, dan kardinalitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah awal standar: (1) muat tabel, (2) periksa dimensi baris-kolom, (3) audit tipe dan nilai kosong, (4) hitung ringkasan per kolom, (5) plot distribusi kunci.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada dataset 12.400 transaksi ritel, audit awal menemukan 380 baris bernilai harga negatif akibat retur. Menghapusnya sebelum rata-rata menggeser mean omzet dari Rp148.500 menjadi Rp156.200. Latihan: Tulis 4 pertanyaan eksplorasi awal untuk tabel log pelanggan berisi kolom id_user, tanggal_daftar, dan nilai_belanja.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pengujian hipotesis formal seperti uji-t atau ANOVA (dibahas di Buku 19).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi kerangka orientasi bagi seluruh operasi array, DataFrame, pembersihan, dan visualisasi pada Bab 2–18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA membandingkan rata-rata lebih dari dua kelompok); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Langsung melatih model prediksi tanpa memeriksa duplikasi, satuan mata uang, atau transaksi retur.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
+  <summary><h3>B. Ekosistem pustaka: NumPy, pandas, Matplotlib, dan seaborn</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Ekosistem pustaka: NumPy, pandas, Matplotlib, dan seaborn — Memetakan tanggung jawab teknis masing-masing pustaka dan bagaimana objek datanya saling terhubung.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1B: Memetakan tanggung jawab teknis masing-masing pustaka dan bagaimana objek datanya saling terhubung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>ndarray homogen di NumPy, Series dan DataFrame berlabel di pandas, Figure-Axes di Matplotlib, serta antarmuka statistik tingkat tinggi di seaborn.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>NumPy menyimpan blok memori kontinu bertipe tunggal (dtype); pandas membungkus ndarray dengan Index baris dan label kolom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pola konversi antar lapisan: baca CSV ke DataFrame pandas, ekstrak matriks numerik dengan df.to_numpy() untuk aljabar cepat, lalu kirim Series atau DataFrame rapi ke seaborn/Matplotlib.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Sebuah matriks fitur berukuran 5.000 baris x 8 kolom bertipe float64 memakan memori sekitar 5.000 x 8 x 8 = 320.000 byte (312,5 KB) di NumPy. Latihan: Hitung estimasi memori blok NumPy float32 untuk 100.000 baris dan 12 kolom fitur.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada empat pustaka inti EDA; tidak membandingkan Spark, Polars, atau Dask secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjembatani struktur kode Bab 2–4 (NumPy) ke Bab 5–13 (pandas) dan Bab 14–16 (visualisasi).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA membandingkan rata-rata lebih dari dua kelompok); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai perulangan Python murni untuk agregasi numerik besar padahal tersedia operasi vektorisasi.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>C. Lingkungan kerja notebook, skrip, dan keterulangan hasil</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Lingkungan kerja notebook, skrip, dan keterulangan hasil — Menata lingkungan virtual, penguncian versi pustaka, dan pemisahan sel eksplorasi dari skrip produksi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1C: Menata lingkungan virtual, penguncian versi pustaka, dan pemisahan sel eksplorasi dari skrip produksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Manajemen environment conda/venv, struktur folder proyek (data/raw, data/clean, notebooks), seed acak, dan pencatatan versi paket.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Seed tetap rng = np.random.default_rng(42) menjamin sampel acak atau jitter plot menghasilkan urutan identik di mesin lain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Struktur minimal proyek EDA: jalankan pip freeze atau conda env export, simpan data mentah sebagai read-only, tulis transformasi ke folder terpisah, dan reset kernel sebelum ekspor laporan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Menguji pengambilan 20% sampel dari 1.000 baris menggunakan default_rng(42) menghasilkan tepat 200 baris yang sama pada tiga komputer berbeda. Latihan: Rancang daftar periksa 5 poin agar notebook EDA rekan tim dapat dijalankan ulang tanpa galat jalur berkas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas orkestrasi pipeline terjadwal seperti Airflow atau CI/CD produksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung reproduksibilitas studi kasus industri pada Bab 17 dan penyiapan artefak Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengedit berkas CSV mentah secara manual di aplikasi spreadsheet sehingga perubahan tidak terlacak.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>D. Anatomi pertanyaan analitik yang tajam</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Anatomi pertanyaan analitik yang tajam — Mengubah keluhan bisnis yang kabur menjadi pertanyaan terukur yang dapat dijawab dengan tabel dan grafik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 1D: Mengubah keluhan bisnis yang kabur menjadi pertanyaan terukur yang dapat dijawab dengan tabel dan grafik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Operasionalisasi metrik, pembagian segmen, penentuan jendela waktu, pembanding baseline, dan pembedaan fakta dari hipotesis.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Metrik rasio R = pembilang / penyebut menuntut definisi cakupan yang identik pada kedua komponen (mis. pengguna aktif harian vs bulanan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Templat rumusan pertanyaan: [Metrik terukur] + [Segmen/dimensi] + [Rentang waktu] + [Pembanding]. Verifikasi ketersediaan kolom untuk setiap komponen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pertanyaan 'kenapa penjualan turun?' dipersempit menjadi 'apakah nilai transaksi rata-rata produk elektronik di Jawa Barat turun lebih dari 10% pada kuartal IV dibanding kuartal III?'. Latihan: Ubah pertanyaan kabur 'pelanggan mana yang loyal?' menjadi 2 pertanyaan analitik terukur.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kerangka kausal eksperimen A/B (dibahas di Buku 21).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengarahkan pemilihan agregasi groupby (Bab 11) dan jenis grafik (Bab 14–15).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menumpuk puluhan grafik otomatis tanpa mengaitkannya dengan satu keputusan bisnis yang jelas.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+  <summary><h3>E. Prinsip data rapi (tidy data) untuk analisis cepat</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Prinsip data rapi (tidy data) untuk analisis cepat — Menilai apakah bentuk tabel memenuhi aturan satu variabel per kolom, satu observasi per baris, dan satu nilai per sel.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 1E: Menilai apakah bentuk tabel memenuhi aturan satu variabel per kolom, satu observasi per baris, dan satu nilai per sel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Format panjang (long) vs lebar (wide), header yang memuat nilai kategori, kolom gabungan yang perlu dipecah, dan kesiapan tabel untuk seaborn.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tabel rapi memiliki dimensi N observasi x P variabel sehingga setiap pemetaan x, y, hue pada grafik langsung menunjuk satu nama kolom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Audit bentuk tabel: periksa apakah nama kolom berisi angka tahun atau nama bulan; jika ya, jadwalkan transformasi melt() agar menjadi kolom waktu tunggal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Tabel penjualan 3 cabang dengan kolom Jan, Feb, Mar (3 baris x 4 kolom) diubah menjadi format rapi berisi 9 baris x 3 kolom (cabang, bulan, penjualan). Latihan: Sebutkan ukuran baris dan kolom hasil melt() jika ada 25 cabang selama 12 bulan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Transformasi reshape rinci dipraktikkan penuh pada Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: eksplorasi Data: Pandas dan NumPy untuk dipakai pada bab berikutnya, "Aplikasi di industri (data analyst)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi syarat teknis utama sebelum visualisasi multi-panel di Bab 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menjaga tabel laporan lebar berisi subtotal di tengah baris sehingga merusak perhitungan rata-rata otomatis.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Aplikasi di industri (data analyst)</h2></summary>
+<summary><h2>Bab 2: Fondasi Array NumPy dan Tipe Data Numerik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini; Mekanisme aplikasi di industri (data analyst) langkah demi langkah; Penerapan aplikasi di industri (data analyst) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi di industri (data analyst). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aplikasi di industri (data analyst) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian aplikasi di industri (data analyst). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (data analyst) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi di industri (data analyst).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi di industri (data analyst) dalam aplikasi di industri (data analyst)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri (data analyst), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (data analyst) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi di industri (data analyst), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri (data analyst).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri (data analyst), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi di industri (data analyst) yang memuat aplikasi di industri (data analyst): diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada aplikasi di industri (data analyst) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri (data analyst) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri (data analyst), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi di industri (data analyst). Ruang subbab berikutnya ("Mekanisme aplikasi di industri (data analyst) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri (data analyst) meletakkan bekal bagi seluruh rangkaian aplikasi di industri (data analyst). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi di industri (data analyst) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membedah struktur ndarray, tipe data numerik, pemakaian memori, dan cara membuat array terstruktur untuk komputasi cepat.</p>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi di industri (data analyst) langkah demi langkah</h3></summary>
+  <summary><h3>A. Struktur ndarray: dimensi, shape, size, dan strides</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Struktur ndarray: dimensi, shape, size, dan strides — Membaca metadata fisik sebuah array multidimensi untuk memahami bagaimana indeks dipetakan ke blok memori.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian aplikasi di industri (data analyst). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (data analyst) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 2A: Membaca metadata fisik sebuah array multidimensi untuk memahami bagaimana indeks dipetakan ke blok memori.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi di industri (data analyst) langkah demi langkah dalam aplikasi di industri (data analyst)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Perbedaan ndim, shape, size, itemsize, nbytes, serta konsep strides dalam tata letak baris-utama (C-order) dan kolom-utama (F-order).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri (data analyst), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>nbytes = size x itemsize; untuk array C-order 2D berbentuk (M, N) dengan itemsize B, strides = (N*B, B) byte.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri (data analyst).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri (data analyst), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Buat array, cetak tuple shape dan strides, lalu bandingkan dengan hasil transpose (.T) untuk melihat bahwa transpose mengubah metadata strides tanpa menyalin blok memori.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi di industri (data analyst) yang memuat aplikasi di industri (data analyst): diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada aplikasi di industri (data analyst) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri (data analyst) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri (data analyst), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Array float64 berbentuk (4, 5) memiliki size = 20, itemsize = 8, nbytes = 160 byte, dan strides = (40, 8) pada urutan C. Latihan: Tentukan strides array int32 berbentuk (3, 6) pada C-order dan F-order.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi di industri (data analyst) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas ekstensi Cython atau manipulasi pointer C secara langsung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi di industri (data analyst) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar pemahaman view vs copy pada Bab 3 dan broadcasting pada Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri (data analyst) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (uji chi-kuadrat menguji hubungan variabel kategorikal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengasumsikan transpose selalu menyalin data dan tidak sadar perubahan pada view ikut mengubah array asal.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Penerapan aplikasi di industri (data analyst) pada kasus nyata</h3></summary>
+  <summary><h3>B. Pembuatan array terstruktur dan pemilihan dtype</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pembuatan array terstruktur dan pemilihan dtype — Memilih fungsi konstruksi yang tepat serta tipe numerik yang efisien tanpa kehilangan presisi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian aplikasi di industri (data analyst). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (data analyst) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 2B: Memilih fungsi konstruksi yang tepat serta tipe numerik yang efisien tanpa kehilangan presisi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi di industri (data analyst) pada kasus nyata dalam aplikasi di industri (data analyst)</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>np.array, np.zeros, np.ones, np.arange, np.linspace, np.full, keluarga int8–int64, uint, float32 vs float64, dan bool.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rentang int8 adalah [-128, 127], sedangkan uint8 mencakup [0, 255]; float32 memberi sekitar 7 digit desimal presisi, float64 sekitar 15–16 digit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan np.linspace(start, stop, num) saat jumlah titik harus pasti, dan np.arange(start, stop, step) untuk langkah bilangan bulat. Tetapkan dtype eksplisit saat memori terbatas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Menyimpan 1.000.000 nilai skor integer 0–100 sebagai uint8 hanya butuh 1 MB, dibandingkan 8 MB pada int64 (hemat 87,5%). Latihan: Hitung penghematan memori bila kolom umur pelanggan berisi 500.000 entri diturunkan dari int64 ke uint8.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi di industri (data analyst) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi di industri (data analyst) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas tipe desimal finansial presisi arbitrer (module decimal Python).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri (data analyst) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan aplikasi di industri (data analyst) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi acuan langsung bagi efisiensi tipe kolom DataFrame pada Bab 6 dan Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri (data analyst), kekeliruan khas pembaca adalah tertukar antara aplikasi di industri (data analyst) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai np.arange dengan langkah pecahan (mis. 0.1) lalu terkejut karena titik akhir ikut masuk atau meleset akibat pembulatan biner.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>C. Overflow bilangan bulat, presisi titik mengambang, dan nilai khusus</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian aplikasi di industri (data analyst). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (data analyst) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam aplikasi di industri (data analyst)</li>
-    <li>Pokok kegagalan model aplikasi di industri (data analyst) pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Penerapan aplikasi di industri (data analyst) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi di industri (data analyst) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan aplikasi di industri (data analyst) dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Overflow bilangan bulat, presisi titik mengambang, dan nilai khusus — Mendeteksi kesalahan diam-diam akibat overflow integer, galat pembulatan float, serta kemunculan NaN dan inf.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian aplikasi di industri (data analyst). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (data analyst) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 2C: Mendeteksi kesalahan diam-diam akibat overflow integer, galat pembulatan float, serta kemunculan NaN dan inf.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi di industri (data analyst) dalam aplikasi di industri (data analyst)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Wrap-around overflow integer, representasi IEEE-754, np.isclose, np.allclose, np.nan, np.inf, dan perbedaan NaN != NaN.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (data analyst) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk membandingkan dua bilangan titik mengambang a dan b, gunakan |a - b| &lt;= atol + rtol * |b| melalui np.isclose.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (data analyst) diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (data analyst) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa kesehatan numerik matriks sebelum agregasi menggunakan np.isfinite(arr).all(), np.isnan(arr).sum(), dan hindari perbandingan kesetaraan langsung == pada float.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (data analyst) dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada aplikasi di industri (data analyst), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (data analyst) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (data analyst) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada uint8, operasi np.uint8(250) + np.uint8(10) menghasilkan 4 akibat wrap-around modulo 256. Di sisi lain, 0.1 + 0.2 menghasilkan 0.30000000000000004 pada float64. Latihan: Tulis aturan pengecekan toleransi untuk memverifikasi total bobot portofolio sama dengan 1,0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan detail bit-level mantissa dan eksponen IEEE-754.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi di industri (data analyst) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (data analyst) sebagai bahan mentahnya.</p>
+  <p>Mencegah bug diam-diam saat melakukan penjumlahan besar atau deteksi data hilang di Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri (data analyst) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi di industri (data analyst). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai operator == np.nan yang selalu mengembalikan False sehingga nilai hilang gagal terhitung.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  </details>
+
+  <details>
+  <summary><h3>D. Konversi tipe (casting) dan dampak penyalinan memori</h3></summary>
+
+  <p><strong>Brief:</strong> Konversi tipe (casting) dan dampak penyalinan memori — Melakukan konversi tipe data secara aman sambil memahami kapan astype() membuat salinan baru.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 2D: Melakukan konversi tipe data secara aman sambil memahami kapan astype() membuat salinan baru.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>astype(), promosi tipe otomatis (upcasting), truncating saat float ke int, dan aturan unsafe vs safe casting.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada operasi aritmatika antara int64 dan float64, NumPy menaikkan tipe ke float64 agar tidak kehilangan pecahan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji terlebih dahulu apakah casting aman dengan np.can_cast(from_dtype, to_dtype, casting='safe'); saat memaksa konversi float ke int, lakukan pembulatan eksplisit np.round() lebih dulu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Mengonversi array [1.9, 2.7, -1.8] memakai astype(int) memotong bagian desimal menjadi [1, 2, -1], bukan membulatkan ke [2, 3, -2]. Latihan: Prediksi tipe akhir dari ekspresi np.array([1, 2], dtype=np.int16) + np.array([0.5, 1.5], dtype=np.float32).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan kategorikal dan tipe nullable pandas dibahas terpisah pada Bab 6 dan Bab 9.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi kemampuan optimasi skema sebelum operasi vektorisasi di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah kolom float yang memuat NaN langsung ke int sehingga memunculkan galat nilai tak valid.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pembangkit bilangan acak modern (Generator API)</h3></summary>
+
+  <p><strong>Brief:</strong> Pembangkit bilangan acak modern (Generator API) — Membangkitkan data sintetis, sampel acak, dan simulasi sederhana menggunakan np.random.default_rng().</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 2E: Membangkitkan data sintetis, sampel acak, dan simulasi sederhana menggunakan np.random.default_rng().</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Generator vs fungsi warisan np.random.seed, distribusi uniform, normal, choice (replace=True/False), dan permutation.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>rng = np.random.default_rng(seed) menciptakan objek generator independen yang aman dipakai lintas fungsi tanpa memengaruhi state global.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan seed di awal skrip, panggil rng.normal(loc, scale, size) atau rng.choice(pop, size, replace=False) untuk sampling tanpa pengembalian.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Mengambil 30 responden acak tanpa duplikasi dari daftar 200 id pelanggan memakai rng.choice(200, size=30, replace=False) menjamin 30 nilai unik. Latihan: Jelaskan mengapa fungsi choice dengan replace=True tidak cocok untuk membagi dataset latih dan uji.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teori distribusi probabilitas Bayesian dan inferensi dibahas mendalam di Buku 23.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Digunakan pada uji performa dan pembuatan dataset contoh di Bab 13 dan Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan fungsi warisan np.random.seed global di dalam modul yang dipanggil bersamaan sehingga hasil sulit direproduksi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst)</h2></summary>
+<summary><h2>Bab 3: Pengindeksan, Slicing, dan Pemfilteran Array</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui penerapan aplikasi di industri (data analyst) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi di industri (data analyst); Salah tafsir yang lazim mengenai aplikasi di industri (data analyst); Pertanyaan terbuka terkait aplikasi di industri (data analyst). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas teknik mengakses subset array secara tepat sambil menghindari jebakan mutasi tak sengaja antara view dan copy.</p>
 
   <details>
-  <summary><h3>A. Penerapan aplikasi di industri (data analyst) pada kasus nyata</h3></summary>
+  <summary><h3>A. Pengindeksan dasar dan slicing pada array 1D dan 2D</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pengindeksan dasar dan slicing pada array 1D dan 2D — Mengambil elemen tunggal, baris, kolom, dan blok submatriks dengan sintaks start:stop:step.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (data analyst) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 3A: Mengambil elemen tunggal, baris, kolom, dan blok submatriks dengan sintaks start:stop:step.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi di industri (data analyst) pada kasus nyata dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Indeks berbasis nol, indeks negatif dari belakang, aturan interval setengah terbuka [start, stop), dan pemilihan sumbu [baris, kolom].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (data analyst) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (data analyst) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Irisan arr[i:j:k] mengakses posisi i, i+k, ... selama kurang dari j; indeks negatif -1 merujuk ke elemen terakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (data analyst) diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (data analyst) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan satu pasang kurung siku arr[r1:r2, c1:c2] alih-alih pengindeksan berantai arr[r1:r2][c1:c2] agar lebih jelas dan cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (data analyst) dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada aplikasi di industri (data analyst), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (data analyst) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (data analyst) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada matriks penjualan 12 bulan x 4 wilayah, irisan mat[9:12, 0:2] memilih kuartal IV untuk dua wilayah pertama (shape (3, 2)). Latihan: Tuliskan irisan untuk mengambil semua baris genap dari kolom terakhir matriks shape (10, 5).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sintaks label pandas .loc/.iloc (dibahas di Bab 7).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri (data analyst) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (data analyst) sebagai bahan mentahnya.</p>
+  <p>Menjadi prasyarat bagi pengindeksan berbasis posisi di pandas.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri (data analyst) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem interval kepercayaan adalah margin keamanan bagi eksekutif, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa bahwa batas stop tidak disertakan sehingga irisan 0:3 hanya mengembalikan 3 elemen, bukan 4.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>B. Perbedaan view vs copy dan risiko mutasi tersembunyi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (data analyst) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst)</li>
-    <li>Pokok kegagalan model aplikasi di industri (data analyst) pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi di industri (data analyst) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Penerapan aplikasi di industri (data analyst) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi di industri (data analyst) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Perbedaan view vs copy dan risiko mutasi tersembunyi — Mengidentifikasi apakah suatu operasi pengindeksan berbagi memori dengan array asal atau membuat salinan independen.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (data analyst) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 3B: Mengidentifikasi apakah suatu operasi pengindeksan berbagi memori dengan array asal atau membuat salinan independen.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi di industri (data analyst) dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Slicing dasar menghasilkan view, boolean dan fancy indexing menghasilkan copy, atribut .base, dan np.shares_memory().</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (data analyst) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika np.shares_memory(a, b) bernilai True, perubahan b[0] = 99 ikut mengubah elemen terkait di a.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu panggil .copy() secara eksplisit ketika berniat memodifikasi subset tanpa merusak tabel sumber, lalu verifikasi dengan np.shares_memory().</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Menetapkan sub = arr[:3]; sub[0] = -999 akan mengubah arr[0] menjadi -999. Dengan sub = arr[:3].copy(), arr[0] tetap utuh. Latihan: Prediksi apakah b = a[::2] dan c = a[[0, 2, 4]] berbagi memori dengan array a.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Copy-on-Write khusus pandas dibahas pada Bab 7 dan Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mencegah efek samping saat membersihkan subset data pada Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri (data analyst), kekeliruan khas pembaca adalah tertukar antara aplikasi di industri (data analyst) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengubah irisan sementara untuk pengujian nilai ekstrem dan tanpa sadar mengotori dataset utama.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>C. Boolean masking dan kombinasi kondisi majemuk</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Boolean masking dan kombinasi kondisi majemuk — Menyaring array dengan ekspresi logika bervektor menggunakan operator bitwise &amp; | ~.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (data analyst) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst).</p>
+  <p>Hasil belajar 3C: Menyaring array dengan ekspresi logika bervektor menggunakan operator bitwise &amp; | ~.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi di industri (data analyst) dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Mask boolean berdimensi sama, prioritas operator Python vs bitwise, dan larangan memakai kata kunci and/or/not pada array.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk dua mask m1 dan m2, irisan ditulis (m1) &amp; (m2), gabungan (m1) | (m2), dan negasi ~m1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bungkus setiap perbandingan dalam tanda kurung agar prioritas operator bitwise tidak memicu galat ambiguitas kebenaran array.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dari 500 nilai transaksi, mask (nilai &gt;= 100000) &amp; (nilai &lt;= 500000) memilih hanya transaksi kelas menengah untuk perhitungan median. Latihan: Perbaiki ekspresi rusak nilai &gt; 50 and nilai &lt; 100 menjadi mask NumPy yang sah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Query string pandas (df.query) dibahas pada Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi inti penyaringan anomali dan penentuan ambang IQR pada Bab 16.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kondisi tanpa tanda kurung sehingga Python mengevaluasi bitwise sebelum operator perbandingan.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>D. Fancy indexing dengan daftar indeks integer</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Fancy indexing dengan daftar indeks integer — Mengambil dan mengurutkan ulang elemen tidak berurutan menggunakan array posisi integer.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (data analyst) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 3D: Mengambil dan mengurutkan ulang elemen tidak berurutan menggunakan array posisi integer.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi di industri (data analyst) dalam sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Indeks daftar 1D, pasangan indeks baris-kolom pada 2D, pengurutan hasil argsort(), dan sifat hasil yang selalu berupa copy.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (data analyst) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika rows = [0, 2] dan cols = [1, 3], ekspresi mat[rows, cols] mengembalikan pasangan elemen (0,1) dan (2,3), bukan submatriks 2x2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk mengambil submatriks persegi dari daftar baris dan kolom, gunakan np.ix_(rows, cols) agar indeks diperlakukan sebagai kisi (grid).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Mengurutkan skor [72, 95, 68, 88] dari tertinggi memakai idx = np.argsort(skor)[::-1] menghasilkan urutan indeks [1, 3, 0, 2] dan skor [95, 88, 72, 68]. Latihan: Jelaskan beda hasil antara mat[[0, 2], [1, 3]] dan mat[np.ix_([0, 2], [1, 3])].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pengindeksan tensor multi-indeks tingkat lanjut di pustaka deep learning.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami aplikasi di industri (data analyst)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi di industri (data analyst) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung pemilihan sampel terurut dan pemeringkatan hasil agregasi.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan mat[[0, 2], [1, 3]] mengembalikan 4 elemen submatriks padahal hanya mengembalikan 2 elemen diagonal.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Fungsi pemilihan kondisional: np.where dan np.select</h3></summary>
+
+  <p><strong>Brief:</strong> Fungsi pemilihan kondisional: np.where dan np.select — Membuat kolom atau array label baru berdasarkan satu atau banyak syarat tanpa perulangan if-else.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 3E: Membuat kolom atau array label baru berdasarkan satu atau banyak syarat tanpa perulangan if-else.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>np.where(kondisi, nilai_benar, nilai_salah), np.select(daftar_kondisi, daftar_pilihan, default), dan pencarian indeks np.nonzero.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>np.where(cond) dengan satu argumen mengembalikan tuple indeks di mana cond bernilai True.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan np.where untuk kondisi biner dan np.select untuk 3+ kategori berjenjang agar logika tetap terbaca dan tervektorisasi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Mengelompokkan nilai belanja menjadi 'Rendah' (&lt;100k), 'Sedang' (100k–500k), dan 'Tinggi' (&gt;500k) diselesaikan dalam satu panggilan np.select(). Latihan: Tulis aturan np.where untuk mengganti semua nilai suhu sensor di atas 100 menjadi NaN.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fungsi map/apply berbasis objek string dibahas di Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Sangat sering dipasangkan dengan pembuatan fitur baru di DataFrame pandas.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk np.where bersarang hingga lima lapis sehingga sulit diaudit dibanding np.select.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Perbandingan pendekatan dalam memahami aplikasi di industri (data analyst)</h2></summary>
+<summary><h2>Bab 4: Vektorisasi, Broadcasting, dan Operasi Sumbu</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung aplikasi di industri (data analyst); Penerapan aplikasi di industri (data analyst) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi di industri (data analyst). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri (data analyst) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi di industri (data analyst) dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (data analyst) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (data analyst) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (data analyst) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (data analyst) dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada aplikasi di industri (data analyst), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (data analyst) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (data analyst) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri (data analyst) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (data analyst) sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini menjelaskan mesin kinerja NumPy: bagaimana operasi elemen-demi-elemen, aturan broadcasting, dan agregasi sumbu bekerja tanpa loop lambat.</p>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>A. Universal functions (ufuncs) dan eliminasi loop Python</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (data analyst) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi di industri (data analyst) pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi di industri (data analyst) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi di industri (data analyst) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan aplikasi di industri (data analyst) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Universal functions (ufuncs) dan eliminasi loop Python — Mengganti perulangan for berbasis Python dengan fungsi terkompilasi elemen-demi-elemen.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri (data analyst) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 4A: Mengganti perulangan for berbasis Python dengan fungsi terkompilasi elemen-demi-elemen.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi di industri (data analyst) pada kasus nyata dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Ufunc unary (np.log, np.exp, np.sqrt, np.abs) dan binary (np.add, np.maximum), serta overhead tipe dinamis di loop Python.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi di industri (data analyst) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Vektorisasi memindahkan perulangan dari interpreter Python ke kode C kontinu sehingga memangkas biaya pengecekan tipe per elemen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Identifikasi pola for x in arr yang hanya menghitung rumus seragam per elemen, lalu terjemahkan langsung ke ekspresi ufunc; ukur selisih waktu dengan time.perf_counter().</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Menghitung skor transformasi log1p pada 100.000 nilai transaksi menggunakan np.log1p(arr) memproses seluruh array dalam satu operasi vektor, jauh lebih cepat dibanding list comprehension math.log1p. Latihan: Terjemahkan rumus z = (x - mu) / sigma untuk vektor x menjadi ekspresi NumPy tanpa loop.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kompilasi JIT Numba atau akselerasi GPU.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar efisiensi transformasi kolom di pandas Bab 10 dan Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri (data analyst), kekeliruan khas pembaca adalah tertukar antara aplikasi di industri (data analyst) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai np.vectorize dengan harapan mendapat kecepatan C, padahal ia hanya pembungkus loop Python.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>B. Tiga aturan broadcasting dan kompatibilitas shape</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (data analyst) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst)</li>
-    <li>Pokok kegagalan model aplikasi di industri (data analyst) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri (data analyst), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (data analyst) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi di industri (data analyst), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri (data analyst).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri (data analyst), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) yang memuat aplikasi di industri (data analyst): diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada aplikasi di industri (data analyst) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri (data analyst) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri (data analyst), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Penerapan aplikasi di industri (data analyst) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi di industri (data analyst) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Tiga aturan broadcasting dan kompatibilitas shape — Memprediksi apakah dua array berdimensi berbeda dapat dioperasikan bersama tanpa menyalin data.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (data analyst) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 4B: Memprediksi apakah dua array berdimensi berbeda dapat dioperasikan bersama tanpa menyalin data.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi di industri (data analyst) dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Penyelarasan dimensi dari kanan ke kiri, penyisipan dimensi berukuran 1 di depan, dan syarat kesamaan atau salah satu bernilai 1.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Shape (4, 3) dan (3,) cocok karena (3,) diperluas menjadi (1, 3) lalu disiarkan ke (4, 3); shape (4, 3) dan (4,) gagal tanpa reshape menjadi (4, 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tulis kedua tuple shape rata kanan sebelum menjalankan operasi. Jika tidak cocok, gunakan reshape(-1, 1) atau np.newaxis agar sumbu penyelarasan eksplisit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk menormalisasi setiap baris matriks (100, 5) dengan rata-rata per baris ber-shape (100,), ubah rata-rata menjadi (100, 1) memakai mean[:, np.newaxis] sebelum pengurangan. Latihan: Tentukan apakah pasangan shape (8, 1, 6) dan (7, 1) kompatibel, dan hitung shape hasilnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Operasi tensor Einstein summation (einsum) di luar cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dipakai untuk standarisasi fitur, pembobotan matriks, dan penyelarasan indeks.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi di industri (data analyst), kekeliruan khas pembaca adalah tertukar antara aplikasi di industri (data analyst) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis pengurangan matriks (N, N) - vektor (N,) dan mengira pengurangan dilakukan per baris padahal disiarkan per kolom.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>C. Agregasi berbasis sumbu (axis=0 vs axis=1)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Agregasi berbasis sumbu (axis=0 vs axis=1) — Menghindari kebingungan arah penyusutan array saat memanggil sum, mean, std, min, dan max.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (data analyst) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst).</p>
+  <p>Hasil belajar 4C: Menghindari kebingungan arah penyusutan array saat memanggil sum, mean, std, min, dan max.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di industri (data analyst) dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst)</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Prinsip 'sumbu yang disebutkan adalah sumbu yang diciutkan', parameter keepdims=True, serta argmin/argmax.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (data analyst) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi di industri (data analyst) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada matriks (M baris, N kolom), sum(axis=0) menciutkan baris menghasilkan panjang N; sum(axis=1) menciutkan kolom menghasilkan panjang M.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (data analyst) diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (data analyst) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tambahkan keepdims=True bila hasil agregasi akan langsung dipakai kembali dalam operasi broadcasting terhadap matriks asal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (data analyst) dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada aplikasi di industri (data analyst), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (data analyst) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (data analyst) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Matriks kehadiran 30 siswa x 10 sesi: mean(axis=0) memberi tingkat kehadiran per sesi (10 nilai), sedangkan mean(axis=1) memberi tingkat kehadiran per siswa (30 nilai). Latihan: Sebutkan shape hasil dari np.max(X, axis=1, keepdims=True) jika X berukuran (12, 7).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Agregasi berkelompok berdasarkan label kategori dibahas pada Bab 11 (groupby).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (data analyst) sebagai bahan mentahnya.</p>
+  <p>Menjadi jembatan konseptual ke argumen axis di pandas DataFrame.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung rata-rata baris tetapi menulis axis=0 karena keliru mengira 0 selalu berarti sepanjang baris.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>D. Mengubah bentuk array: reshape, ravel, flatten, dan stack</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengubah bentuk array: reshape, ravel, flatten, dan stack — Menata ulang tata letak dimensi serta menggabungkan beberapa array secara vertikal atau horizontal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri (data analyst). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri (data analyst) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 4D: Menata ulang tata letak dimensi serta menggabungkan beberapa array secara vertikal atau horizontal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi di industri (data analyst) dalam perbandingan pendekatan dalam memahami aplikasi di industri (data analyst)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>reshape dengan dimensi -1 otomatis, perbedaan ravel() (umumnya view) vs flatten() (selalu copy), concatenate, vstack, hstack.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Total elemen sebelum dan sesudah reshape harus identik: prod(shape_lama) == prod(shape_baru).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan reshape(-1, k) untuk membentuk kolom tetap berjumlah k, dan periksa dimensi sebelum memanggil np.concatenate([a, b], axis=...).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Vektor 24 angka bulanan diubah menjadi matriks 2 tahun x 12 bulan dengan arr.reshape(2, 12) atau (-1, 12). Latihan: Jelaskan perbedaan perilaku memori antara arr.ravel() dan arr.flatten() bila hasilnya dimodifikasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Operasi pivot/melt berlabel dibahas di Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi di industri (data analyst) dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan bentuk masukan yang disyaratkan fungsi statistik atau visualisasi heatmap.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira np.concatenate dua array 1D secara otomatis membuat matriks 2D padahal harus menggunakan np.vstack atau np.column_stack.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Penanganan NaN dalam agregasi dan fungsi nan-safe</h3></summary>
+
+  <p><strong>Brief:</strong> Penanganan NaN dalam agregasi dan fungsi nan-safe — Menghitung ringkasan numerik dengan benar ketika sebagian elemen array bernilai hilang.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 4E: Menghitung ringkasan numerik dengan benar ketika sebagian elemen array bernilai hilang.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan np.mean vs np.nanmean, np.nansum, np.nanstd, np.nanmedian, dan risiko rata-rata saat seluruh irisan berisi NaN.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Satu saja elemen NaN pada array menyebabkan np.mean(arr) mengembalikan NaN; np.nanmean() mengecualikan NaN dari pembilang maupun penyebut.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Audit jumlah NaN terlebih dahulu, lalu gunakan varian nan* hanya bila pengecualian secara substantif memang sah dan catat proporsi data yang dikecualikan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk array [10.0, 20.0, np.nan, 30.0], np.mean memberi nan, sedangkan np.nanmean memberi 20.0 (60 dibagi 3). Latihan: Hitung selisih penyebut antara np.nanmean dan mengganti NaN dengan 0 pada contoh di atas.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Strategi imputasi statistis dibahas mendalam pada Bab 9.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kehilangan informasi ringkasan pada data sensor dan survei.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti semua NaN dengan nol secara membabi buta sehingga mendistorsi rata-rata suhu atau penghasilan ke bawah.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge</h2></summary>
+<summary><h2>Bab 5: Struktur Inti pandas: Series, DataFrame, dan Index</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge; Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge; Pertanyaan terbuka terkait EDA (pandas: DataFrame, groupby, merge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge. Pada akhir subbab, pembaca sanggup membedakan EDA (pandas: DataFrame dari groupby dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian EDA (pandas: DataFrame dalam pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDA (pandas: DataFrame, groupby, merge sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — EDA (pandas: DataFrame; groupby; merge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDA (pandas: DataFrame, groupby, merge diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDA (pandas: DataFrame, groupby, merge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDA (pandas: DataFrame dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada EDA (pandas: DataFrame, groupby, merge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDA (pandas: DataFrame yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDA (pandas: DataFrame, groupby, merge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EDA (pandas: DataFrame, groupby, merge meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDA (pandas: DataFrame, groupby, merge sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memindahkan fokus dari array numerik murni ke tabel berlabel heterogen yang menjadi tulang punggung analisis data sehari-hari.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>A. Series: vektor berlabel dan penyelarasan indeks otomatis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Series: vektor berlabel dan penyelarasan indeks otomatis — Memahami Series sebagai gabungan nilai NumPy dan Index eksplisit beserta implikasi penyelarasan label.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDA (pandas: DataFrame tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 5A: Memahami Series sebagai gabungan nilai NumPy dan Index eksplisit beserta implikasi penyelarasan label.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok hubungan dasar EDA (pandas: DataFrame pada subbab ini</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Atribut .values/.to_numpy(), .index, .name, pengaksesan berdasarkan label, dan hasil NaN ketika dua Series dijumlahkan dengan indeks berbeda.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDA (pandas: DataFrame, groupby, merge, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (EDA (pandas: DataFrame; groupby; merge) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada s1 + s2, pandas mencocokkan nilai berdasarkan label indeks yang sama, bukan urutan posisi baris.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDA (pandas: DataFrame, groupby, merge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu periksa s1.index.equals(s2.index) sebelum aritmatika antar Series, atau gunakan metode s1.add(s2, fill_value=0) bila label hilang berarti nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge yang memuat EDA (pandas: DataFrame: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada EDA (pandas: DataFrame, groupby, merge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDA (pandas: DataFrame diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: s1 = Series({'A': 10, 'B': 20}) ditambah s2 = Series({'B': 5, 'C': 15}) menghasilkan A=NaN, B=25, C=NaN. Latihan: Tentukan hasil s1.add(s2, fill_value=0) pada contoh yang sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge. Ruang subbab sebelumnya ("Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas operasi deret waktu berindeks DatetimeIndex (dibahas di Bab 12).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi batu loncatan untuk memahami perilaku setiap kolom tunggal di dalam DataFrame.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EDA (pandas: DataFrame, groupby, merge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (klasifikasi memprediksi kategori; regresi memprediksi angka); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengasumsikan penjumlahan dua Series berurutan posisi seperti NumPy sehingga menghasilkan banyak NaN tak terduga.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>B. DataFrame: konstruksi tabel dan inspeksi awal</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> DataFrame: konstruksi tabel dan inspeksi awal — Membangun DataFrame dari kamus, daftar, atau array serta melakukan pemeriksaan struktur awal secara disiplin.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDA (pandas: DataFrame dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 5B: Membangun DataFrame dari kamus, daftar, atau array serta melakukan pemeriksaan struktur awal secara disiplin.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung EDA (pandas: DataFrame pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>df.head(), df.tail(), df.sample(), df.shape, df.columns, df.info(), dan df.describe(include='all').</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDA (pandas: DataFrame, groupby, merge sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (EDA (pandas: DataFrame; groupby; merge) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>DataFrame memetakan setiap nama kolom ke satu objek Series yang berbagi Index baris yang sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDA (pandas: DataFrame, groupby, merge diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDA (pandas: DataFrame, groupby, merge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rutinitas 4 baris saat menerima dataset baru: df.shape, df.info(), df.isna().sum(), dan df.describe().T untuk melihat skala numerik dan nilai hilang sekaligus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDA (pandas: DataFrame dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada EDA (pandas: DataFrame, groupby, merge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDA (pandas: DataFrame yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDA (pandas: DataFrame, groupby, merge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Dari hasil df.info() pada tabel 50.000 baris, terlihat kolom tanggal bertipe object (teks) dan kolom diskon memiliki 48.200 entri non-null (berarti 1.800 baris kosong). Latihan: Sebutkan 3 informasi berbeda yang hanya terlihat di df.info() dan tidak muncul di df.head().</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge") dan subbab berikutnya ("Pertanyaan terbuka terkait EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pemuatan berkas skala besar secara bertahap (dibahas di Bab 6).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDA (pandas: DataFrame, groupby, merge sebagai bahan mentahnya.</p>
+  <p>Menjadi prosedur pembuka standar pada setiap studi kasus analisis di Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memanggil df.head(5) dan langsung menyimpulkan tidak ada data kosong atau anomali tipe di baris bawah.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>C. Objek Index, sifat immutable, dan duplikasi label</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Objek Index, sifat immutable, dan duplikasi label — Mengatur indeks baris dan kolom dengan aman serta memahami dampak label duplikat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDA (pandas: DataFrame tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 5C: Mengatur indeks baris dan kolom dengan aman serta memahami dampak label duplikat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait EDA (pandas: DataFrame dalam pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>set_index(), reset_index(drop=...), is_unique, duplikasi indeks, dan alasan Index tidak dapat dimutasi per elemen.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDA (pandas: DataFrame, groupby, merge dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — EDA (pandas: DataFrame; groupby; merge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>index.is_unique bernilai False menandakan pencarian .loc[label] dapat mengembalikan banyak baris (DataFrame), bukan satu baris (Series).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDA (pandas: DataFrame, groupby, merge bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDA (pandas: DataFrame, groupby, merge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pastikan kunci pengenal seperti id_transaksi unik sebelum menjadikannya indeks; bila perlu mengganti satu label, gunakan df.rename() alih-alih penugasan langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge diambil kasus yang memuat EDA (pandas: DataFrame, lalu EDA (pandas: DataFrame, groupby, merge dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDA (pandas: DataFrame dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDA (pandas: DataFrame, groupby, merge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada tabel yang memiliki dua baris berindeks 'ID-09', pemanggilan df.loc['ID-09'] mengembalikan DataFrame 2 baris sehingga kode yang mengharapkan nilai skalar akan gagal. Latihan: Apa fungsi parameter drop=True pada df.reset_index(drop=True)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>MultiIndex hierarkis dibahas lebih lanjut pada Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung keakuratan penggabungan (merge/join) pada Bab 11.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan indeks lama ikut menjadi kolom 'index' atau 'Unnamed: 0' saat menyimpan berkas berulang kali.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>D. Memilih kolom, mengganti nama, dan menyusun ulang skema</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Memilih kolom, mengganti nama, dan menyusun ulang skema — Merapikan nama kolom agar konsisten, bebas spasi aneh, dan mudah diakses dalam kode.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDA (pandas: DataFrame tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 5D: Merapikan nama kolom agar konsisten, bebas spasi aneh, dan mudah diakses dalam kode.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame dalam pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>df['kol'] vs df[['k1','k2']], df.rename(columns=...), pembersihan string kolom, df.drop(columns=...), dan df.reindex().</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDA (pandas: DataFrame, groupby, merge, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (EDA (pandas: DataFrame; groupby; merge) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Akses df['kol'] mengembalikan Series (1D), sedangkan df[['kol']] mengembalikan DataFrame (2D).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDA (pandas: DataFrame, groupby, merge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Standarkan nama kolom ke lowercase_snake_case segera setelah memuat berkas menggunakan .str.strip().str.lower().str.replace(' ', '_').</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge yang memuat EDA (pandas: DataFrame: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA membandingkan rata-rata lebih dari dua kelompok diterapkan pada EDA (pandas: DataFrame, groupby, merge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDA (pandas: DataFrame diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Kolom 'Total Belanja (Rp) ' dibersihkan menjadi 'total_belanja_rp' sehingga bebas dari galat spasi tersembunyi di ujung nama. Latihan: Sebutkan bahaya mengakses kolom memakai notasi titik df.data bila terdapat metode DataFrame dengan nama yang sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembersihan isi nilai sel (bukan nama kolom) dibahas di Bab 9–10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait EDA (pandas: DataFrame, groupby, merge" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar EDA (pandas: DataFrame, groupby, merge untuk dipakai pada bab berikutnya, "Mekanisme di balik EDA (pandas: DataFrame, groupby, merge". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mencegah kesalahan KeyError sepanjang skrip analisis dan visualisasi.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengakses nama kolom dengan notasi titik (df.count) sehingga bentrok dengan nama metode bawaan DataFrame.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan cepat: value_counts, nunique, dan describe</h3></summary>
+
+  <p><strong>Brief:</strong> Ringkasan cepat: value_counts, nunique, dan describe — Menggali profil awal kolom kategorikal dan numerik dengan satu baris ekspresi pandas.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 5E: Menggali profil awal kolom kategorikal dan numerik dengan satu baris ekspresi pandas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>value_counts(normalize=True, dropna=False), nunique(), mode(), serta argumen percentiles pada describe().</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan normalize=True, value_counts() menampilkan proporsi relatif f_i / N yang berjumlah 1,0 ketika NaN ikut dihitung.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu sertakan dropna=False saat memeriksa sebaran kategori agar proporsi nilai kosong langsung terlihat bersama kategori dominan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kolom kota dengan 10.000 baris menampilkan Jakarta 42%, Bandung 18%, Surabaya 15%, lain-lain 20%, dan NaN 5%. Proporsi kosong segera terdeteksi sebelum agregasi. Latihan: Mengapa kolom dengan nunique() = 1 tidak informatif untuk segmentasi pelanggan?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ukuran asosiasi statistik dan uji chi-square dibahas di Buku 18–19.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi langkah utama inspeksi univariat pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan value_counts() bawaan tanpa dropna=False sehingga 30% data hilang luput dari perhatian analis.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Mekanisme di balik EDA (pandas: DataFrame, groupby, merge</h2></summary>
+<summary><h2>Bab 6: Membaca, Menyimpan, dan Optimasi Berkas Data</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini; Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata; Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge; Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik EDA (pandas: DataFrame, groupby, merge sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian mekanisme di balik EDA (pandas: DataFrame, groupby, merge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDA (pandas: DataFrame dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian EDA (pandas: DataFrame dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDA (pandas: DataFrame, groupby, merge dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (EDA (pandas: DataFrame; groupby; merge) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik EDA (pandas: DataFrame, groupby, merge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDA (pandas: DataFrame, groupby, merge bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDA (pandas: DataFrame, groupby, merge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik EDA (pandas: DataFrame, groupby, merge diambil kasus yang memuat EDA (pandas: DataFrame, lalu EDA (pandas: DataFrame, groupby, merge dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDA (pandas: DataFrame dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDA (pandas: DataFrame, groupby, merge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge. Ruang subbab berikutnya ("Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EDA (pandas: DataFrame, groupby, merge meletakkan bekal bagi seluruh rangkaian mekanisme di balik EDA (pandas: DataFrame, groupby, merge. Ke depan, hasilnya diteruskan ke "Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik EDA (pandas: DataFrame, groupby, merge dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membekali analis dengan teknik mengimpor CSV, Excel, JSON, dan Parquet secara akurat serta memangkas konsumsi memori.</p>
 
   <details>
-  <summary><h3>B. Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata</h3></summary>
+  <summary><h3>A. Membaca CSV berantakan secara akurat</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membaca CSV berantakan secara akurat — Mengatasi masalah umum berkas teks seperti pemisah titik koma, encoding non-UTF-8, dan format desimal lokal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian mekanisme di balik EDA (pandas: DataFrame, groupby, merge. Pada akhir subbab, pembaca sanggup membedakan EDA (pandas: DataFrame dari groupby dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge.</p>
+  <p>Hasil belajar 6A: Mengatasi masalah umum berkas teks seperti pemisah titik koma, encoding non-UTF-8, dan format desimal lokal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EDA (pandas: DataFrame dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>sep, encoding ('utf-8', 'latin-1'), decimal, thousands, na_values, usecols, dtype, dan parse_dates.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDA (pandas: DataFrame, groupby, merge, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (EDA (pandas: DataFrame; groupby; merge) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik EDA (pandas: DataFrame, groupby, merge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada berkas ekspor regional Indonesia/Eropa, pemisah kolom sering berupa ';' dan pemisah desimal berupa ','.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDA (pandas: DataFrame, groupby, merge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji 10 baris pertama berkas dengan nrows=10 untuk memastikan sep, encoding, dan dtype kolom kode pos atau nomor telepon (wajib str) agar angka nol di depan tidak hilang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik EDA (pandas: DataFrame, groupby, merge yang memuat EDA (pandas: DataFrame: diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada EDA (pandas: DataFrame, groupby, merge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDA (pandas: DataFrame diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Membaca nomor telepon '08123456789' sebagai int64 menghilangkan nol di depan menjadi 8123456789; menambahkan dtype={'telepon': str} menjaga keasliannya. Latihan: Sebutkan kombinasi parameter read_csv() untuk berkas berpemisah tab dengan kode kosong '-'.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik EDA (pandas: DataFrame, groupby, merge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas ekstraksi data dari web scraping HTML.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pintu masuk seluruh alur kerja pembersihan data pada Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EDA (pandas: DataFrame, groupby, merge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA membandingkan rata-rata lebih dari dua kelompok); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membiarkan pandas menebak tipe kolom ID berangka nol di depan sehingga merusak kunci join pada Bab 11.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>B. Excel multi-sheet dan JSON bersarang</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Excel multi-sheet dan JSON bersarang — Mengimpor buku kerja spreadsheet multi-lembar serta meratakan struktur JSON bertingkat menjadi tabel.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian mekanisme di balik EDA (pandas: DataFrame, groupby, merge. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EDA (pandas: DataFrame — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 6B: Mengimpor buku kerja spreadsheet multi-lembar serta meratakan struktur JSON bertingkat menjadi tabel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok kegagalan model EDA (pandas: DataFrame pada subbab ini</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>read_excel(sheet_name=...), skiprows, pd.json_normalize(), dan penanganan catatan kaki di akhir lembar spreadsheet.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDA (pandas: DataFrame, groupby, merge sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — EDA (pandas: DataFrame; groupby; merge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>json_normalize mengubah kunci bertingkat {'user': {'kota': 'Medan'}} menjadi kolom datar 'user.kota'.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDA (pandas: DataFrame, groupby, merge diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDA (pandas: DataFrame, groupby, merge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa daftar nama sheet menggunakan pd.ExcelFile(path).sheet_names terlebih dahulu; untuk JSON bersarang, tentukan record_path dan meta secara eksplisit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDA (pandas: DataFrame dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada EDA (pandas: DataFrame, groupby, merge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDA (pandas: DataFrame yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDA (pandas: DataFrame, groupby, merge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Berkas JSON berisi 150 pesanan dengan array item di dalamnya diratakan dengan json_normalize(data, record_path='items', meta=['order_id']) menjadi 420 baris item siap dianalisis. Latihan: Kapan format data JSON lebih tepat dipertahankan daripada dipaksa rata ke satu tabel CSV?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik EDA (pandas: DataFrame, groupby, merge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas desain API REST atau autentikasi web (dibahas di rumpun rekayasa data).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDA (pandas: DataFrame, groupby, merge sebagai bahan mentahnya.</p>
+  <p>Mendukung data ekspor operasional dan respons API yang umum ditemui analis data.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membaca sheet pertama Excel tanpa memeriksa apakah header sebenarnya berada di baris ke-4.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>C. Format kolumnar Parquet dibanding CSV untuk kinerja EDA</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Format kolumnar Parquet dibanding CSV untuk kinerja EDA — Memilih format penyimpanan perantara yang menjaga tipe data sekaligus mempercepat waktu muat.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian mekanisme di balik EDA (pandas: DataFrame, groupby, merge. Pada akhir subbab, pembaca sanggup membedakan EDA (pandas: DataFrame dari groupby dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge.</p>
+  <p>Hasil belajar 6C: Memilih format penyimpanan perantara yang menjaga tipe data sekaligus mempercepat waktu muat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Perbandingan CSV (teks polos, tanpa skema) vs Parquet (biner kolumnar, kompresi Snappy/Zstd, skema melekat), dan parameter index=False.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDA (pandas: DataFrame, groupby, merge dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — EDA (pandas: DataFrame; groupby; merge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik EDA (pandas: DataFrame, groupby, merge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Parquet menyimpan data per kolom sehingga membaca 3 dari 50 kolom jauh lebih cepat dan hemat memori daripada mem-parsing seluruh berkas teks CSV.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDA (pandas: DataFrame, groupby, merge bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDA (pandas: DataFrame, groupby, merge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Simpan hasil pembersihan sebagai berkas Parquet menggunakan df.to_parquet('clean.parquet', index=False); ekspor ke CSV hanya bila diperlukan pihak nonteknis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik EDA (pandas: DataFrame, groupby, merge diambil kasus yang memuat EDA (pandas: DataFrame, lalu EDA (pandas: DataFrame, groupby, merge dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDA (pandas: DataFrame dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDA (pandas: DataFrame, groupby, merge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dataset 1 juta baris yang berukuran 180 MB di CSV dapat menyusut menjadi sekitar 32 MB di Parquet dan mempertahankan tipe category serta datetime tanpa perlu parse ulang. Latihan: Sebutkan 2 alasan mengapa tipe category hilang saat DataFrame disimpan ke CSV.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge") dan subbab berikutnya ("Sintesis sementara mengenai EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas format tabel terdistribusi seperti Delta Lake atau Iceberg.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik EDA (pandas: DataFrame, groupby, merge dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Meningkatkan kecepatan iterasi saat mengerjakan studi kasus besar di Bab 13 dan Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan CSV tanpa index=False sehingga setiap pembacaan ulang memunculkan kolom tambahan 'Unnamed: 0'.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Sintesis sementara mengenai EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>D. Membaca berkas besar dengan chunksize dan usecols</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membaca berkas besar dengan chunksize dan usecols — Menghindari kehabisan memori RAM saat mengeksplorasi berkas yang melampaui kapasitas mesin lokal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian mekanisme di balik EDA (pandas: DataFrame, groupby, merge. Pada akhir subbab, pembaca sanggup membedakan EDA (pandas: DataFrame dari groupby dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge.</p>
+  <p>Hasil belajar 6D: Menghindari kehabisan memori RAM saat mengeksplorasi berkas yang melampaui kapasitas mesin lokal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai EDA (pandas: DataFrame dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Parameter chunksize untuk iterasi bertahap, penyaringan kolom lebih awal melalui usecols, dan pola agregasi inkremental.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDA (pandas: DataFrame, groupby, merge dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — EDA (pandas: DataFrame; groupby; merge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik EDA (pandas: DataFrame, groupby, merge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Total RAM puncak dengan chunksize C kira-kira sebanding dengan ukuran satu potongan C baris plus objek ringkasan akhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDA (pandas: DataFrame, groupby, merge bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDA (pandas: DataFrame, groupby, merge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pilih hanya kolom yang diperlukan via usecols, iterasi potongan dengan for chunk in pd.read_csv(..., chunksize=100_000), agregasi tiap potongan, lalu gabungkan hasilnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik EDA (pandas: DataFrame, groupby, merge diambil kasus yang memuat EDA (pandas: DataFrame, lalu EDA (pandas: DataFrame, groupby, merge dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDA (pandas: DataFrame dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDA (pandas: DataFrame, groupby, merge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Untuk menghitung total transaksi per kota dari berkas 40 juta baris pada laptop 8 GB RAM, gunakan chunksize=500_000 dan jumlahkan value_counts() tiap potongan ke satu Series akumulator. Latihan: Mengapa rata-rata global tidak boleh dihitung dengan mengambil rata-rata sederhana dari rata-rata tiap chunk?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik EDA (pandas: DataFrame, groupby, merge. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemrosesan paralel lintas klaster tidak dibahas di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik EDA (pandas: DataFrame, groupby, merge untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada matplotlib/seaborn)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan mekanisme di balik EDA (pandas: DataFrame, groupby, merge dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi teknik efisiensi memori pandas pada Bab 13.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membaca seluruh berkas 5 GB ke RAM sekaligus lalu mengalami crash kernel notebook.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Penghematan memori lewat downcasting dan tipe category</h3></summary>
+
+  <p><strong>Brief:</strong> Penghematan memori lewat downcasting dan tipe category — Mengukur dan memangkas pemakaian memori DataFrame tanpa mengubah makna analisis.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 6E: Mengukur dan memangkas pemakaian memori DataFrame tanpa mengubah makna analisis.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>df.memory_usage(deep=True), konversi string berulang menjadi dtype 'category', serta pd.to_numeric(..., downcast=...).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tipe category mengganti string berulang dengan kode integer kecil plus satu kamus kategori unik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan rasio nunique()/len(df); jika kolom teks memiliki kardinalitas rendah (mis. &lt; 5% unik), ubah ke category dan verifikasi penurunan memori dengan memory_usage(deep=True).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kolom 'status_pesanan' dengan 500.000 baris berisi hanya 4 nilai teks unik menyusut dari sekitar 32 MB (object) menjadi sekitar 0,5 MB (category). Latihan: Kapan konversi ke tipe category justru memperbesar ukuran memori sebuah kolom?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Optimasi indeks basis data SQL tidak dibahas di buku ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mencegah perlambatan saat melakukan groupby dan merge pada Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai df.memory_usage() tanpa deep=True sehingga mengabaikan beban memori sebenarnya dari string Python di kolom object.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Parameter penentu dan sensitivitasnya pada matplotlib/seaborn)</h2></summary>
+<summary><h2>Bab 7: Seleksi, Pemfilteran, dan Transformasi Baris-Kolom</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar matplotlib/seaborn); Bukti, data, dan contoh pendukung matplotlib/seaborn); Batas keabsahan dan kegagalan model matplotlib/seaborn); Salah tafsir yang lazim mengenai matplotlib/seaborn). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada matplotlib/seaborn) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memantapkan disiplin pengaksesan .loc/.iloc yang bebas dari peringatan SettingWithCopyWarning sekaligus rapi dibaca.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar matplotlib/seaborn)</h3></summary>
+  <summary><h3>A. Seleksi eksplisit dengan .loc dan .iloc</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Seleksi eksplisit dengan .loc dan .iloc — Membedakan akses berbasis label inklusif (.loc) dari akses berbasis posisi integer eksklusif (.iloc).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 7A: Membedakan akses berbasis label inklusif (.loc) dari akses berbasis posisi integer eksklusif (.iloc).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada matplotlib/seaborn)</li>
-    <li>Pokok hubungan dasar matplotlib/seaborn) pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Aturan batas akhir inklusif pada .loc['a':'c'] vs eksklusif pada .iloc[0:3], serta larangan mencampur label dan integer di satu indeks.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>.loc[baris_label, kolom_label] menggunakan label nama; .iloc[baris_pos, kolom_pos] menggunakan urutan posisi 0..N-1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Biasakan menulis kedua sumbu secara eksplisit (mis. df.loc[mask, ['kol_a', 'kol_b']]) agar niat pemilihan baris dan kolom selalu jelas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Jika DataFrame memiliki indeks [10, 20, 30, 40], df.loc[10:30] mengembalikan 3 baris (10, 20, 30), sedangkan df.iloc[0:2] hanya mengembalikan 2 baris (10, 20). Latihan: Prediksi jumlah baris hasil df.loc[0:5] vs df.iloc[0:5] pada indeks default RangeIndex(0, 10).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengindeksan multi-level dibahas di Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matplotlib/seaborn) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada matplotlib/seaborn). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada matplotlib/seaborn) dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghindari bug baris hilang atau bergeser saat memfilter dataset di Bab 9–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada matplotlib/seaborn), kekeliruan khas pembaca adalah tertukar antara matplotlib/seaborn) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memakai df.loc[0:5] dengan asumsi mengembalikan 5 baris padahal .loc bersifat inklusif sehingga mengembalikan 6 baris.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung matplotlib/seaborn)</h3></summary>
+  <summary><h3>B. Pemfilteran majemuk: isin, between, dan query</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada matplotlib/seaborn)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung matplotlib/seaborn) pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar matplotlib/seaborn)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada matplotlib/seaborn) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model matplotlib/seaborn)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pemfilteran majemuk: isin, between, dan query — Menulis syarat seleksi baris yang ringkas, mudah dibaca, dan tahan galat untuk banyak kondisi sekaligus.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada matplotlib/seaborn).</p>
+  <p>Hasil belajar 7B: Menulis syarat seleksi baris yang ringkas, mudah dibaca, dan tahan galat untuk banyak kondisi sekaligus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada matplotlib/seaborn)</li>
-    <li>Pokok kegagalan model matplotlib/seaborn) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Operasi &amp; | ~, .isin(daftar), .between(bawah, atas, inclusive='both'), dan sintaks ekspresi df.query().</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — matplotlib/seaborn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada matplotlib/seaborn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>df.query('harga &gt;= @batas and kota in @daftar_kota') memungkinkan rujukan variabel lokal Python memakai prefiks @.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan .isin() daripada merangkai banyak syarat == dengan |, dan pakai .query() ketika filter melibatkan 3+ kolom agar tetap mudah diaudit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Menyaring pesanan bernilai Rp50.000 hingga Rp250.000 di 3 kota utama lebih ringkas ditulis df[df['nilai'].between(50_000, 250_000) &amp; df['kota'].isin(['Jakarta','Bandung','Surabaya'])]. Latihan: Terjemahkan filter tersebut ke dalam bentuk df.query().</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung matplotlib/seaborn)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas sintaks SQL WHERE (dibahas di rumpun basis data).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai matplotlib/seaborn)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada matplotlib/seaborn).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai matplotlib/seaborn) dalam parameter penentu dan sensitivitasnya pada matplotlib/seaborn)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model matplotlib/seaborn)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada matplotlib/seaborn) dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan setiap kali membandingkan segmen dalam EDA dan visualisasi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada matplotlib/seaborn), kekeliruan khas pembaca adalah tertukar antara matplotlib/seaborn) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa memberi tanda kurung pada setiap syarat ketika menggabungkan &amp; dan | dalam filter pandas.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)</h3></summary>
+  <summary><h3>C. Menghindari SettingWithCopyWarning dan chained assignment</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menghindari SettingWithCopyWarning dan chained assignment — Memahami mengapa pengubahan berantai df[mask]['kol'] = x gagal atau memicu peringatan di pandas.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada matplotlib/seaborn). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matplotlib/seaborn) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 7C: Memahami mengapa pengubahan berantai df[mask]['kol'] = x gagal atau memicu peringatan di pandas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam matplotlib/seaborn) dalam parameter penentu dan sensitivitasnya pada matplotlib/seaborn)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Chained indexing vs satu langkah .loc[mask, 'kol'] = x, salinan eksplisit .copy(), dan gambaran singkat perilaku Copy-on-Write (CoW).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — matplotlib/seaborn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada matplotlib/seaborn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Operasi df[mask]['kol'] = nilai mengeksekusi __getitem__ lalu __setitem__, yang berisiko menulis ke salinan sementara.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ubah selalu menjadi penugasan tunggal df.loc[mask, 'kol'] = nilai. Saat membuat DataFrame subset terpisah yang akan dimodifikasi, akhiri dengan .copy().</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Menulis df[df['umur'] &lt; 0]['umur'] = np.nan tidak selalu mengubah df asli. Memperbaikinya menjadi df.loc[df['umur'] &lt; 0, 'umur'] = np.nan menjamin perubahan tersimpan di df. Latihan: Perbaiki potongan kode df.dropna()['skor'] = 0 agar aman dan bebas peringatan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai matplotlib/seaborn)") dan subbab berikutnya ("Sintesis sementara mengenai matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail internal refcount C pandas berada di luar cakupan praktis EDA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
+  <p>Memastikan langkah pembersihan Bab 9 benar-benar mengubah tabel target.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mematikan peringatan SettingWithCopyWarning dengan pd.options.mode.chained_assignment = None tanpa memperbaiki kodenya.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai matplotlib/seaborn)</h3></summary>
+  <summary><h3>D. Pengurutan data dan pemeringkatan: sort_values dan rank</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pengurutan data dan pemeringkatan: sort_values dan rank — Mengurutkan tabel berdasarkan banyak kolom serta memberi peringkat yang benar saat terjadi nilai kembar (ties).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 7D: Mengurutkan tabel berdasarkan banyak kolom serta memberi peringkat yang benar saat terjadi nilai kembar (ties).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai matplotlib/seaborn) dalam parameter penentu dan sensitivitasnya pada matplotlib/seaborn)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>sort_values(by, ascending, na_position), nlargest/nsmallest, dan metode rank ('average', 'min', 'dense', 'first').</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — uji chi-kuadrat menguji hubungan variabel kategorikal. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Metode 'min' memberi peringkat 1, 2, 2, 4 untuk nilai kembar; metode 'dense' memberi 1, 2, 2, 3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan nlargest(k, col) alih-alih mengurutkan seluruh tabel bila hanya butuh k baris teratas; selalu tentukan na_position='last' saat menampilkan ranking.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Skor empat cabang [90, 85, 85, 70] mendapat peringkat [1, 2, 2, 4] pada method='min' dan [1, 2, 2, 3] pada method='dense'. Latihan: Tuliskan kode pandas untuk menampilkan 5 produk dengan margin tertinggi dari setiap kategori.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada matplotlib/seaborn). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma sorting internal seperti timsort atau quicksort.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada matplotlib/seaborn) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami matplotlib/seaborn)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada matplotlib/seaborn) dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung pembuatan diagram batang terurut pada Bab 14.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan baris teratas tanpa menyadari posisi nilai NaN default di bagian bawah atau urutan tie yang acak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pembuatan kolom baru yang rapi dengan assign dan pipe</h3></summary>
+
+  <p><strong>Brief:</strong> Pembuatan kolom baru yang rapi dengan assign dan pipe — Menyusun alur transformasi tabel berantai (method chaining) yang mudah dibaca dari atas ke bawah.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 7E: Menyusun alur transformasi tabel berantai (method chaining) yang mudah dibaca dari atas ke bawah.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>df.assign(kolom_baru=lambda d: ...), df.pipe(fungsi, argumen), dan keuntungan tidak mencemari namespace dengan variabel sementara df1, df2, df3.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>df.pipe(f, k=2) ekuivalen secara fungsional dengan f(df, k=2) tetapi menjaga alur baca kiri-ke-kanan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kelompokkan transformasi yang saling berkaitan dalam satu blok kurung (df.pipe(...).query(...).assign(...)) dengan satu operasi per baris.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Alur pembersihan tabel pesanan menggunakan .query('qty &gt; 0').assign(omzet=lambda d: d['qty']*d['harga'], kelas=lambda d: np.where(d['omzet']&gt;=100_000,'Besar','Kecil')) menyelesaikan tiga langkah tanpa mutasi tempat. Latihan: Ubah tiga langkah penugasan bertahap menjadi satu blok method chaining.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kerangka orkestrasi DAG.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Meningkatkan keterbacaan skrip analisis menyeluruh pada Bab 17–18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat rantai terlalu panjang (20+ baris) tanpa komentar singkat atau pemeriksaan jumlah baris di titik kritis.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Perbandingan pendekatan dalam memahami matplotlib/seaborn)</h2></summary>
+<summary><h2>Bab 8: Statistika Deskriptif dan Pengukuran Sebaran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung matplotlib/seaborn); Salah tafsir yang lazim mengenai matplotlib/seaborn); Pertanyaan terbuka terkait matplotlib/seaborn). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami matplotlib/seaborn) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian matplotlib/seaborn) dalam perbandingan pendekatan dalam memahami matplotlib/seaborn)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — matplotlib/seaborn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami matplotlib/seaborn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami matplotlib/seaborn). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matplotlib/seaborn) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami matplotlib/seaborn). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan konsep pemusatan, penyebaran, kemencengan, dan korelasi menjadi kode EDA yang tepat sasaran dan tidak mudah tertipu outlier.</p>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung matplotlib/seaborn)</h3></summary>
+  <summary><h3>A. Ukuran pemusatan: mean, median, dan trimmed mean</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami matplotlib/seaborn).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami matplotlib/seaborn)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung matplotlib/seaborn) pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matplotlib/seaborn), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matplotlib/seaborn).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matplotlib/seaborn), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami matplotlib/seaborn) yang memuat matplotlib/seaborn): diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada matplotlib/seaborn) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matplotlib/seaborn) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matplotlib/seaborn), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem data pemahaman mendahului pemodelan dalam CRISP-DM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai matplotlib/seaborn)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Ukuran pemusatan: mean, median, dan trimmed mean — Memilih ukuran pusat yang mewakili data berdasarkan bentuk distribusi dan keberadaan nilai ekstrem.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami matplotlib/seaborn). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matplotlib/seaborn) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 8A: Memilih ukuran pusat yang mewakili data berdasarkan bentuk distribusi dan keberadaan nilai ekstrem.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai matplotlib/seaborn) dalam perbandingan pendekatan dalam memahami matplotlib/seaborn)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Sensitivitas mean terhadap outlier, ketangguhan median, perbandingan mean vs median untuk mendeteksi skew, dan rata-rata terpangkas (trimmed mean).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Mean = (sum x_i)/N; median adalah persentil ke-50; jika mean jauh lebih besar dari median, distribusi umumnya menceng kanan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Laporkan mean dan median secara berdampingan untuk semua metrik uang, waktu tunggu, atau ukuran sesi; periksa rasio mean/median.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Lima gaji karyawan [5, 5, 6, 6, 48] juta memiliki mean Rp14 juta tetapi median Rp6 juta. Mean melebihi median lebih dari dua kali lipat karena satu outlier. Latihan: Hitung mean dan median jika satu nilai 48 juta diganti menjadi 8 juta.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung matplotlib/seaborn)") dan subbab berikutnya ("Pertanyaan terbuka terkait matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Estimasi interval kepercayaan mean dibahas pada Buku 18–19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
+  <p>Menjadi tolok ukur utama saat memilih strategi imputasi Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada matplotlib/seaborn) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami matplotlib/seaborn). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji chi-kuadrat menguji hubungan variabel kategorikal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melaporkan hanya rata-rata pendapatan atau waktu pengiriman tanpa median sehingga memberi gambaran menyesatkan kepada manajemen.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait matplotlib/seaborn)</h3></summary>
+  <summary><h3>B. Ukuran penyebaran: range, IQR, variansi, dan simpangan baku</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami matplotlib/seaborn). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matplotlib/seaborn) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait matplotlib/seaborn) dalam perbandingan pendekatan dalam memahami matplotlib/seaborn)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai matplotlib/seaborn)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan matplotlib/seaborn)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Ukuran penyebaran: range, IQR, variansi, dan simpangan baku — Mengukur seberapa jauh data menyebar di sekitar titik pusat menggunakan metrik klasik maupun tahan outlier.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami matplotlib/seaborn).</p>
+  <p>Hasil belajar 8B: Mengukur seberapa jauh data menyebar di sekitar titik pusat menggunakan metrik klasik maupun tahan outlier.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan matplotlib/seaborn) dalam perbandingan pendekatan dalam memahami matplotlib/seaborn)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Rentang (max-min), kuartil Q1/Q3, IQR = Q3 - Q1, simpangan baku sampel (ddof=1 di pandas vs ddof=0 di NumPy), dan koefisien variasi CV.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matplotlib/seaborn), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Secara default df.std() menggunakan pembagi N-1 (ddof=1, sampel), sedangkan np.std() menggunakan pembagi N (ddof=0, populasi).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matplotlib/seaborn).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matplotlib/seaborn), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan ddof=1 secara konsisten untuk data sampel; sandingkan IQR bersama median dan std bersama mean.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami matplotlib/seaborn) yang memuat matplotlib/seaborn): diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada matplotlib/seaborn) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matplotlib/seaborn) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matplotlib/seaborn), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Untuk data [2, 4, 4, 4, 5, 5, 7, 9], np.std (ddof=0) memberi 2,000, sedangkan pd.Series.std (ddof=1) memberi 2,138. Latihan: Jelaskan mengapa perbedaan ddof=0 vs ddof=1 menyusut ketika N = 10.000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait matplotlib/seaborn)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji kesamaan variansi seperti uji Levene dibahas di Buku 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi input langsung bagi penentuan batas pagar outlier IQR pada Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada matplotlib/seaborn) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencampur hasil np.std dan pd.Series.std dalam satu tabel perbandingan tanpa menyamakan parameter ddof.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)</h3></summary>
+  <summary><h3>C. Kemencengan (skewness), kurtosis, dan bentuk distribusi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Kemencengan (skewness), kurtosis, dan bentuk distribusi — Mendeteksi ketidaksimetrian dan ketebalan ekor distribusi secara numerik sebelum memilih transformasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami matplotlib/seaborn). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matplotlib/seaborn) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 8C: Mendeteksi ketidaksimetrian dan ketebalan ekor distribusi secara numerik sebelum memilih transformasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam matplotlib/seaborn) dalam perbandingan pendekatan dalam memahami matplotlib/seaborn)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>df.skew(), df.kurt(), ekor kanan/kiri, serta transformasi log1p dan akar kuadrat untuk meredam kemencengan positif.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Pembaca dikenalkan pada kosakata pokoknya — matplotlib/seaborn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami matplotlib/seaborn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Skewness = 0 menandakan distribusi simetris; skewness &gt; 1 sering mengindikasikan ekor kanan berat yang layak diperiksa dengan skala log.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: data pemahaman mendahului pemodelan dalam CRISP-DM. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung df.skew(), lalu selalu konfirmasi secara visual dengan histogram atau boxplot agar nilai skewness tunggal tidak menipu akibat data bimodal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Nilai transaksi harian dengan skew = 4,2 menjadi 0,3 setelah ditransformasikan dengan np.log1p(transaksi), sehingga lebih terbaca pada grafik distribusi. Latihan: Mengapa np.log1p(x) lebih aman dipakai daripada np.log(x) untuk kolom jumlah pembelian?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan matplotlib/seaborn)") dan subbab berikutnya ("Sintesis sementara mengenai matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji normalitas formal seperti Shapiro-Wilk dibahas di Buku 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami matplotlib/seaborn) dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membantu pemilihan sumbu skala log pada Matplotlib dan seaborn (Bab 14–15).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan distribusi berbentuk lonceng normal hanya karena nilai skewness mendekati nol padahal datanya bermodus dua.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
   <details>
-  <summary><h3>G. Sintesis sementara mengenai matplotlib/seaborn)</h3></summary>
+  <summary><h3>D. Korelasi Pearson, Spearman, dan jebakan hubungan nonlinier</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Korelasi Pearson, Spearman, dan jebakan hubungan nonlinier — Mengukur arah dan kekuatan asosiasi dua variabel numerik sekaligus mewaspadai hubungan melengkung dan kausalitas palsu.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami matplotlib/seaborn). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matplotlib/seaborn) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 8D: Mengukur arah dan kekuatan asosiasi dua variabel numerik sekaligus mewaspadai hubungan melengkung dan kausalitas palsu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai matplotlib/seaborn) dalam perbandingan pendekatan dalam memahami matplotlib/seaborn)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>df.corr(method='pearson'), method='spearman', korelasi nol pada pola kuadratik, dan prinsip korelasi bukan kausalitas.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pearson mengukur kekuatan hubungan linear [-1, 1]; Spearman menghitung Pearson pada peringkat data sehingga tahan terhadap hubungan monoton nonlinier dan outlier.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung kedua koefisien Pearson dan Spearman untuk pasangan kunci, lalu wajib tampilkan scatter plot untuk memeriksa apakah polanya melengkung atau terpengaruh satu titik ekstrem.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk x = [-3, -2, -1, 0, 1, 2, 3] dan y = x^2, korelasi Pearson bernilai tepat 0,0 meskipun hubungan x dan y bersifat deterministik sempurna. Latihan: Kapan nilai Spearman jauh lebih tinggi daripada Pearson pada data nyata?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami matplotlib/seaborn). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis regresi linear berganda dibahas pada Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami matplotlib/seaborn) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
+  <p>Menjadi fondasi matriks korelasi dan heatmap pada Bab 15–16.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus atau memilih variabel hanya dari nilai Pearson tanpa memvisualisasikan scatter plot (sindrom kuartet Anscombe).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Kuantil, persentil, dan tabel silang frekuensi (crosstab)</h3></summary>
+
+  <p><strong>Brief:</strong> Kuantil, persentil, dan tabel silang frekuensi (crosstab) — Meringkas posisi relatif observasi dan hubungan awal antar dua variabel kategorikal.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 8E: Meringkas posisi relatif observasi dan hubungan awal antar dua variabel kategorikal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>df.quantile([0.05, 0.25, 0.5, 0.75, 0.95]), pd.crosstab(a, b, normalize='index'), dan perbandingan proporsi antar segmen.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>pd.crosstab(..., normalize='index') menghasilkan proporsi bersyarat P(kolom | baris) sehingga setiap baris berjumlah 1,0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan persentil ke-95 atau ke-99 untuk menilai SLA layanan (mis. waktu muat aplikasi), dan pakai crosstab ternormalisasi baris saat ukuran segmen tidak seimbang.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika 80% pengguna berasal dari Android dan 20% dari iOS, crosstab hitungan mentah akan tampak didominasi Android; normalize='index' menunjukkan tingkat konversi sesungguhnya per sistem operasi. Latihan: Bedakan makna normalize='index', 'columns', dan 'all' pada pd.crosstab.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Uji independensi Chi-Square dibahas pada Buku 19.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan perbandingan kategorikal pada Bab 11 dan Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan jumlah mentah dua segmen yang berukuran sangat berbeda lalu keliru menyimpulkan segmen lebih besar punya tingkat konversi lebih baik.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi)</h2></summary>
+<summary><h2>Bab 9: Pembersihan Data: Nilai Hilang, Duplikat, dan Anomali</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui penerapan aplikasi (data cleaning, analisis, visualisasi) pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi (data cleaning, analisis, visualisasi); Pertanyaan terbuka terkait aplikasi (data cleaning, analisis, visualisasi); Sejarah singkat pemahaman tentang aplikasi (data cleaning, analisis, visualisasi). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memandu keputusan teknis dan etis saat menghadapi sel kosong, baris ganda, inkonsistensi kategori, serta outlier.</p>
 
   <details>
-  <summary><h3>A. Penerapan aplikasi (data cleaning, analisis, visualisasi) pada kasus nyata</h3></summary>
+  <summary><h3>A. Mendiagnosis pola dan mekanisme nilai hilang</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mendiagnosis pola dan mekanisme nilai hilang — Mengukur proporsi data kosong per kolom dan per baris sebelum memilih strategi penanganan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data cleaning, analisis, visualisasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Pada akhir subbab, pembaca sanggup membedakan aplikasi (data cleaning dari analisis dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi).</p>
+  <p>Hasil belajar 9A: Mengukur proporsi data kosong per kolom dan per baris sebelum memilih strategi penanganan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (data cleaning dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi)</li>
-    <li>Pokok analisis pada subbab ini</li>
-    <li>Pokok visualisasi) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>df.isna().mean(), nilai hilang tersamar ('-', 'N/A', 0, -1), serta konsep ringkas MCAR, MAR, dan MNAR.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data cleaning, analisis, visualisasi) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi (data cleaning; analisis; visualisasi)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Proporsi hilang kolom c adalah p_c = df[c].isna().sum() / len(df).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data cleaning, analisis, visualisasi) bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data cleaning, analisis, visualisasi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Buat ringkasan persentase nilai kosong per kolom, cek korelasi antar indikator kekosongan (df.isna().astype(int).corr()), dan petakan nilai placeholder teks menjadi NaN saat pembacaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) diambil kasus yang memuat aplikasi (data cleaning, lalu aplikasi (data cleaning, analisis, visualisasi) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data cleaning dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data cleaning, analisis, visualisasi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dalam tabel survei 2.000 baris, kolom gaji kosong sebanyak 35% dan kekosongannya terkonsentrasi pada kelompok berpendapatan tinggi (indikasi MNAR). Menghapus baris itu akan membiaskan rata-rata gaji ke bawah. Latihan: Sebutkan 3 contoh nilai placeholder yang sering luput dari isna().</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (data cleaning, analisis, visualisasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Imputasi berganda berbasis model (MICE) berada di luar cakupan EDA dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (data cleaning, analisis, visualisasi) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (data cleaning, analisis, visualisasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi langkah wajib sebelum agregasi Bab 11 atau visualisasi Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (data cleaning, analisis, visualisasi), kekeliruan khas pembaca adalah tertukar antara aplikasi (data cleaning dan analisis, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap semua sel kosong adalah kesalahan input acak dan langsung memanggil df.dropna() pada seluruh tabel.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai aplikasi (data cleaning, analisis, visualisasi)</h3></summary>
+  <summary><h3>B. Strategi penghapusan vs imputasi nilai kosong</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Strategi penghapusan vs imputasi nilai kosong — Memilih antara menghapus baris/kolom, mengisi konstanta, mean/median, atau nilai berbasis grup.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data cleaning, analisis, visualisasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (data cleaning tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 9B: Memilih antara menghapus baris/kolom, mengisi konstanta, mean/median, atau nilai berbasis grup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (data cleaning dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi)</li>
-    <li>Pokok analisis pada subbab ini</li>
-    <li>Pokok visualisasi) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>df.dropna(subset=...), df.fillna(), imputasi median per kelompok (groupby transform), serta penambahan kolom indikator is_missing.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (data cleaning, analisis, visualisasi) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi (data cleaning; analisis; visualisasi)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Imputasi median grup mempertahankan pusat lokal tiap segmen tanpa menggeser distribusi keseluruhan seserius imputasi mean global.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (data cleaning, analisis, visualisasi) diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (data cleaning, analisis, visualisasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Catat jumlah baris sebelum dan sesudah dropna(); gunakan kolom flag boolean (mis. harga_was_null) jika fakta kekosongan sendiri memiliki makna bisnis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (data cleaning dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada aplikasi (data cleaning, analisis, visualisasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (data cleaning yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (data cleaning, analisis, visualisasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Mengisi 200 harga produk yang kosong dengan median kategori masing-masing (mis. Laptop Rp9.500.000, Mouse Rp150.000) jauh lebih masuk akal daripada median global Rp600.000. Latihan: Kapan forward fill (ffill) tepat dipakai dan kapan berbahaya?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Ruang subbab sebelumnya ("Penerapan aplikasi (data cleaning, analisis, visualisasi) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (data cleaning, analisis, visualisasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas imputasi berbasis KNN atau pembelajaran mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (data cleaning, analisis, visualisasi) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (data cleaning, analisis, visualisasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (data cleaning, analisis, visualisasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (data cleaning, analisis, visualisasi) sebagai bahan mentahnya.</p>
+  <p>Menjaga keutuhan data sebelum langkah transformasi fitur Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (data cleaning, analisis, visualisasi) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji chi-kuadrat menguji hubungan variabel kategorikal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai ffill() pada tabel pelanggan yang tidak diurutkan berdasarkan waktu sehingga menyalin kota satu pelanggan ke pelanggan lain.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait aplikasi (data cleaning, analisis, visualisasi)</h3></summary>
+  <summary><h3>C. Mendeteksi dan menghapus baris duplikat</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mendeteksi dan menghapus baris duplikat — Membedakan duplikat persis (exact) dari duplikat parsial berdasarkan kunci bisnis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data cleaning, analisis, visualisasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (data cleaning — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 9C: Membedakan duplikat persis (exact) dari duplikat parsial berdasarkan kunci bisnis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi (data cleaning dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi)</li>
-    <li>Pokok analisis pada subbab ini</li>
-    <li>Pokok visualisasi) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>df.duplicated(subset=..., keep='first'|'last'|False) dan df.drop_duplicates().</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data cleaning, analisis, visualisasi) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi (data cleaning; analisis; visualisasi) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>keep=False menandai seluruh anggota kelompok duplikat sehingga analis dapat memeriksa perbedaannya sebelum memutuskan mana yang dipertahankan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data cleaning, analisis, visualisasi) bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data cleaning, analisis, visualisasi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu inspeksi contoh baris duplikat menggunakan df[df.duplicated(subset=['order_id'], keep=False)].sort_values('order_id') sebelum menghapusnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) diambil kasus yang memuat aplikasi (data cleaning, lalu aplikasi (data cleaning, analisis, visualisasi) dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data cleaning dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data cleaning, analisis, visualisasi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dari 1.000 baris log pembayaran, ditemukan 18 pasang duplikat dengan order_id sama tetapi timestamp berbeda 2 detik (double-click). Mempertahankan keep='last' setelah sort timestamp menyimpan status final. Latihan: Berapa baris tersisa jika sebuah tabel 10 baris berisi 3 baris identik dan Anda memanggil drop_duplicates(keep=False)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (data cleaning, analisis, visualisasi)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (data cleaning, analisis, visualisasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fuzzy matching duplikat nama pelanggan lintas tabel dibahas secara ringkas di Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (data cleaning, analisis, visualisasi)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data cleaning, analisis, visualisasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (data cleaning, analisis, visualisasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mencegah penggandaan omzet saat menghitung total atau melakukan merge di Bab 11.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memanggil df.drop_duplicates() tanpa subset dan tanpa memeriksa mengapa duplikat tersebut muncul.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi (data cleaning, analisis, visualisasi)</h3></summary>
+  <summary><h3>D. Deteksi outlier: metode IQR, z-score, dan validasi domain</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Deteksi outlier: metode IQR, z-score, dan validasi domain — Menemukan nilai ekstrem secara statistik lalu memverifikasi apakah ia kesalahan input atau fenomena nyata.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data cleaning, analisis, visualisasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (data cleaning — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 9D: Menemukan nilai ekstrem secara statistik lalu memverifikasi apakah ia kesalahan input atau fenomena nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (data cleaning dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi)</li>
-    <li>Pokok analisis pada subbab ini</li>
-    <li>Pokok visualisasi) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pagar Tukey [Q1 - 1.5*IQR, Q3 + 1.5*IQR], batas z-score |z| &gt; 3, dan perbedaan outlier kesalahan sensor vs transaksi VIP asli.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (data cleaning, analisis, visualisasi) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi (data cleaning; analisis; visualisasi)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Batas bawah = Q1 - 1.5 x IQR; batas atas = Q3 + 1.5 x IQR. Metode IQR lebih tahan dibanding z-score karena rata-rata dan std sendiri terpengaruh outlier.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (data cleaning, analisis, visualisasi) diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (data cleaning, analisis, visualisasi) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tampilkan nilai yang melewati batas pagar, periksa konteks bisnisnya, lalu putuskan salah satu dari: perbaiki salah ketik, pertahankan dengan metrik median, atau lakukan winsorizing/clip().</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (data cleaning dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada aplikasi (data cleaning, analisis, visualisasi), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (data cleaning yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (data cleaning, analisis, visualisasi) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pada data durasi pengiriman dengan Q1=2 hari dan Q3=4 hari (IQR=2), pagar atas adalah 4 + 3 = 7 hari. Pengiriman 45 hari saat libur nasional mungkin valid sebagai anomali layanan, bukan salah ketik. Latihan: Hitung pagar bawah dan atas IQR jika Q1=120 dan Q3=180.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (data cleaning, analisis, visualisasi)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (data cleaning, analisis, visualisasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Deteksi anomali multivariat (Isolation Forest) tidak dibahas di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (data cleaning, analisis, visualisasi)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data cleaning, analisis, visualisasi) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (data cleaning, analisis, visualisasi)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (data cleaning, analisis, visualisasi) sebagai bahan mentahnya.</p>
+  <p>Mempersiapkan pembuatan boxplot dan analisis sensitivitas di Bab 16–17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus otomatis semua baris di luar 1.5*IQR sehingga membuang transaksi pelanggan terbesar yang paling bernilai.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi (data cleaning, analisis, visualisasi)</h3></summary>
+  <summary><h3>E. Normalisasi nilai kategorikal, typo, dan pemetaan ulang</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Normalisasi nilai kategorikal, typo, dan pemetaan ulang — Menyeragamkan variasi penulisan label yang sebenarnya merujuk ke kategori yang sama.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (data cleaning, analisis, visualisasi) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (data cleaning tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 9E: Menyeragamkan variasi penulisan label yang sebenarnya merujuk ke kategori yang sama.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (data cleaning dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi)</li>
-    <li>Pokok analisis pada subbab ini</li>
-    <li>Pokok visualisasi) pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Spasi ganda, huruf besar/kecil, df.replace(), df.map(), dan penggabungan kategori langka ke 'Lainnya'.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (data cleaning, analisis, visualisasi) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi (data cleaning; analisis; visualisasi)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Perbedaan antara map() (mengubah nilai tak dikenal menjadi NaN) vs replace() (mempertahankan nilai yang tidak ada di kamus).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (data cleaning, analisis, visualisasi) bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (data cleaning, analisis, visualisasi) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa daftar lengkap nilai unik sorted(df[col].dropna().unique()), bersihkan spasi/kapitalisasi dulu, lalu terapkan kamus replace() untuk sinonim.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) diambil kasus yang memuat aplikasi (data cleaning, lalu aplikasi (data cleaning, analisis, visualisasi) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (data cleaning dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (data cleaning, analisis, visualisasi) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Label ['Jkt', 'Jakarta', 'jakarta ', 'DKI Jakarta'] diseragamkan menjadi satu kategori 'Jakarta', memangkas kategori unik kota dari 4 menjadi 1. Latihan: Mengapa memakai Series.map(kamus) secara ceroboh dapat menciptakan nilai NaN baru secara diam-diam?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (data cleaning, analisis, visualisasi)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standarisasi alamat geospasial otomatis berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (data cleaning, analisis, visualisasi)" sebagai bekal masuk; tanpa bekal itu, aplikasi (data cleaning, analisis, visualisasi) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi (data cleaning, analisis, visualisasi) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mencegah terpecahnya satu kelompok menjadi banyak batang terpisah pada groupby dan grafik.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menggambar diagram batang sebelum membersihkan variasi kapitalisasi kategori.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge</h2></summary>
+<summary><h2>Bab 10: Manipulasi Teks (.str) dan Pengelompokan Nilai</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini; Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah; Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge; Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Pada akhir subbab, pembaca sanggup membedakan EDA (pandas: DataFrame dari groupby dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian EDA (pandas: DataFrame dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDA (pandas: DataFrame, groupby, merge dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (EDA (pandas: DataFrame; groupby; merge) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDA (pandas: DataFrame, groupby, merge bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDA (pandas: DataFrame, groupby, merge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge diambil kasus yang memuat EDA (pandas: DataFrame, lalu EDA (pandas: DataFrame, groupby, merge dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDA (pandas: DataFrame dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDA (pandas: DataFrame, groupby, merge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Ruang subbab berikutnya ("Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EDA (pandas: DataFrame, groupby, merge meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Ke depan, hasilnya diteruskan ke "Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini membekali analis dengan operasi string bervektor, regex dasar, serta teknik binning variabel kontinu ke dalam segmen bermakna.</p>
 
   <details>
-  <summary><h3>B. Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah</h3></summary>
+  <summary><h3>A. Pembersihan string bervektor dengan aksesor .str</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pembersihan string bervektor dengan aksesor .str — Menyeragamkan teks di ratusan ribu baris secara efisien tanpa menulis perulangan Python.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDA (pandas: DataFrame dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 10A: Menyeragamkan teks di ratusan ribu baris secara efisien tanpa menulis perulangan Python.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme EDA (pandas: DataFrame dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>.str.strip(), .str.lower(), .str.title(), .str.replace(), .str.split(expand=True), dan penanganan aman terhadap NaN.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDA (pandas: DataFrame, groupby, merge, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (EDA (pandas: DataFrame; groupby; merge) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Aksesor .str menerapkan metode string elemen-demi-elemen sambil meneruskan nilai NaN tanpa melempar AttributeError.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDA (pandas: DataFrame, groupby, merge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bersihkan spasi tepi dan spasi ganda dulu sebelum melakukan pemisahan kolom atau pencocokan kunci kategori.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge yang memuat EDA (pandas: DataFrame: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada EDA (pandas: DataFrame, groupby, merge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDA (pandas: DataFrame diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Mengubah kolom harga teks 'Rp 1.250.000' menjadi integer 1250000 memakai .str.replace(r'[^0-9]', '', regex=True).astype('int64'). Latihan: Tulis rantai .str untuk memecah kolom 'Kota, Provinsi' menjadi dua kolom terpisah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemrosesan bahasa alami (NLP) lanjutan tidak dibahas di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan kolom kategori yang bersih untuk groupby Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EDA (pandas: DataFrame, groupby, merge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan .str.contains() tanpa parameter na=False sehingga memunculkan galat saat memfilter baris yang memiliki nilai kosong.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>B. Ekstraksi pola menggunakan ekspresi reguler (regex) praktis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EDA (pandas: DataFrame — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung EDA (pandas: DataFrame pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDA (pandas: DataFrame, groupby, merge, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — EDA (pandas: DataFrame; groupby; merge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDA (pandas: DataFrame, groupby, merge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge yang memuat EDA (pandas: DataFrame: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada EDA (pandas: DataFrame, groupby, merge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDA (pandas: DataFrame diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Ruang subbab sebelumnya ("Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Ekstraksi pola menggunakan ekspresi reguler (regex) praktis — Mengambil kode pos, domain email, atau kode SKU dari kolom teks tidak terstruktur.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Pada akhir subbab, pembaca sanggup membedakan EDA (pandas: DataFrame dari groupby dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge.</p>
+  <p>Hasil belajar 10B: Mengambil kode pos, domain email, atau kode SKU dari kolom teks tidak terstruktur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok kegagalan model EDA (pandas: DataFrame pada subbab ini</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>.str.extract(pola), .str.findall(), .str.contains(), karakter kelas \d, \w, +, ?, dan parameter raw string r'...'.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDA (pandas: DataFrame, groupby, merge, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Istilah penyusunnya — EDA (pandas: DataFrame; groupby; merge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Grup penangkap (...) di dalam .str.extract() menentukan substring yang diekstrak menjadi kolom DataFrame baru.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDA (pandas: DataFrame, groupby, merge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji pola regex pada 5–10 contoh baris nyata termasuk kasus pinggiran (edge case) sebelum menerapkannya pada seluruh tabel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge yang memuat EDA (pandas: DataFrame: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada EDA (pandas: DataFrame, groupby, merge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDA (pandas: DataFrame diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dari teks 'INV-2026-00412 / Cabang BDG', pola r'INV-(\d{4})-(\d+)' mengekstrak tahun '2026' dan nomor urut '00412' ke dua kolom terpisah. Latihan: Tulis regex untuk mengekstrak nama domain dari alamat email sederhana.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas fitur lookbehind kompleks atau parser tata bahasa formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung EDA (pandas: DataFrame, groupby, merge" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem data pemahaman mendahului pemodelan dalam CRISP-DM dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan EDA (pandas: DataFrame, groupby, merge</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Pada akhir subbab, pembaca sanggup membedakan EDA (pandas: DataFrame dari groupby dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan EDA (pandas: DataFrame dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDA (pandas: DataFrame, groupby, merge dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — EDA (pandas: DataFrame; groupby; merge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDA (pandas: DataFrame, groupby, merge bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDA (pandas: DataFrame, groupby, merge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge diambil kasus yang memuat EDA (pandas: DataFrame, lalu EDA (pandas: DataFrame, groupby, merge dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDA (pandas: DataFrame dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDA (pandas: DataFrame, groupby, merge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model EDA (pandas: DataFrame, groupby, merge" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membantu pemulihan atribut bisnis dari kolom catatan bebas atau deskripsi produk.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada EDA (pandas: DataFrame, groupby, merge, kekeliruan khas pembaca adalah tertukar antara EDA (pandas: DataFrame dan groupby, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa memakai awalan raw string r'' sehingga backslash \d ditafsirkan sebagai escape karakter Python.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>C. Diskritisasi dan binning: pd.cut vs pd.qcut</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Diskritisasi dan binning: pd.cut vs pd.qcut — Mengubah variabel kontinu seperti umur atau nilai belanja menjadi kelompok interval yang mudah dibaca.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDA (pandas: DataFrame tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 10C: Mengubah variabel kontinu seperti umur atau nilai belanja menjadi kelompok interval yang mudah dibaca.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>pd.cut (lebar interval tetap / batas manual) vs pd.qcut (jumlah observasi seimbang per kuantil), serta label berurutan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti EDA (pandas: DataFrame, groupby, merge sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — EDA (pandas: DataFrame; groupby; merge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>pd.cut membagi rentang nilai berdasarkan batas x_0 &lt; x_1 &lt; ... &lt; x_k; pd.qcut membagi berdasarkan persentil sampel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur EDA (pandas: DataFrame, groupby, merge diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi EDA (pandas: DataFrame, groupby, merge pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan pd.cut untuk ambang bisnis tetap (mis. kelompok umur 18–24, 25–34), dan pd.qcut untuk membagi pelanggan ke kuartil/desil yang setara jumlahnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus EDA (pandas: DataFrame dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada EDA (pandas: DataFrame, groupby, merge, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data EDA (pandas: DataFrame yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang EDA (pandas: DataFrame, groupby, merge dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Membagi 1.000 pelanggan memakai pd.qcut(belanja, q=4, labels=['Q1','Q2','Q3','Q4']) menempatkan sekitar 250 pelanggan di tiap kuartil. Latihan: Kapan pd.qcut gagal dengan ValueError 'Bin edges must be unique'?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik optimal binning untuk credit scoring tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan EDA (pandas: DataFrame, groupby, merge" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada EDA (pandas: DataFrame, groupby, merge untuk dipakai pada bab berikutnya, "Teknik analisis terkait matplotlib/seaborn)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil EDA (pandas: DataFrame, groupby, merge sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar segmentasi RFM pada studi kasus Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahartikan hasil pd.qcut sebagai interval rupiah yang sama lebarnya padahal lebar tiap kuantil berbeda jauh.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  </details>
+
+  <details>
+  <summary><h3>D. Variabel indikator dan encoding cepat untuk EDA</h3></summary>
+
+  <p><strong>Brief:</strong> Variabel indikator dan encoding cepat untuk EDA — Mengubah kolom kategori menjadi kolom biner 0/1 guna memeriksa korelasi atau proporsi kejadian.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 10D: Mengubah kolom kategori menjadi kolom biner 0/1 guna memeriksa korelasi atau proporsi kejadian.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>pd.get_dummies(drop_first=..., dtype=int), pemetaan biner, dan risiko ledakan dimensi pada kategori berkardinalitas tinggi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebuah kolom kategori dengan K nilai unik menghasilkan K kolom biner (atau K-1 bila drop_first=True).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Batasi get_dummies pada kolom berkardinalitas rendah (mis. K &lt;= 10) saat eksplorasi korelasi agar tabel tetap ringkas dan mudah ditafsirkan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Kolom metode pembayaran berisi 4 nilai unik (QRIS, Transfer, Kartu, COD) dikonversi menjadi 4 kolom biner sehingga rata-rata tiap kolom langsung menunjukkan pangsa pemakaiannya (mis. QRIS = 0,48 atau 48%). Latihan: Hitung jumlah kolom hasil get_dummies untuk kolom berisi 500 kode kecamatan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pipeline feature encoding scikit-learn untuk pemodelan dibahas di Buku 20.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memungkinkan perhitungan matriks korelasi antara kategori tertentu dan variabel target numerik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan get_dummies pada kolom ID pelanggan sehingga menghasilkan puluhan ribu kolom dan menghabiskan RAM.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pengenalan ringkas fungsi apply, map, dan alternatif vektorisasinya</h3></summary>
+
+  <p><strong>Brief:</strong> Pengenalan ringkas fungsi apply, map, dan alternatif vektorisasinya — Menentukan kapan transformasi berbasis fungsi Python diperlukan dan kapan harus diganti operasi bervektor.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 10E: Menentukan kapan transformasi berbasis fungsi Python diperlukan dan kapan harus diganti operasi bervektor.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan Series.map, DataFrame.apply(axis=0/1), biaya loop interpreter per baris, dan alternatif np.where / .str.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>apply(axis=1) berjalan pada kecepatan loop Python per baris sehingga puluhan kali lebih lambat dibanding ekspresi aritmatika kolom.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perlakukan apply(axis=1) sebagai pilihan terakhir untuk logika bisnis bercabang rumit yang tidak dapat dinyatakan sebagai kombinasi kolom atau np.select.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menghitung diskon 10% bila qty &gt;= 5 lebih cepat ditulis np.where(df['qty'] &gt;= 5, df['harga']*0.9, df['harga']) daripada df.apply(lambda r: ..., axis=1). Latihan: Sebutkan 2 tanda kode yang menandakan penggunaan apply sebenarnya tidak perlu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kompilasi paralel Pandarallel atau Numba berada di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga performa pipeline pembersihan saat ukuran tabel bertambah pada Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai apply(lambda x: x['a'] + x['b'], axis=1) untuk penjumlahan dua kolom sederhana.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://jakevdp.github.io/PythonDataScienceHandbook/">Python Data Science Handbook (Jake VanderPlas)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Teknik analisis terkait matplotlib/seaborn)</h2></summary>
+<summary><h2>Bab 11: Agregasi Split-Apply-Combine dan Penggabungan Tabel</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar matplotlib/seaborn); Salah tafsir yang lazim mengenai matplotlib/seaborn); Pertanyaan terbuka terkait matplotlib/seaborn). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik analisis terkait matplotlib/seaborn) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian teknik analisis terkait matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian matplotlib/seaborn) dalam teknik analisis terkait matplotlib/seaborn)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait matplotlib/seaborn). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matplotlib/seaborn) meletakkan bekal bagi seluruh rangkaian teknik analisis terkait matplotlib/seaborn). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab inti rekayasa tabel pandas ini mengupas tuntas mekanisme groupby, agg, transform, filter, serta operasi merge/join/concat yang bebas duplikasi siluman.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar matplotlib/seaborn)</h3></summary>
+  <summary><h3>A. Pola split-apply-combine dengan groupby dan named aggregation</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pola split-apply-combine dengan groupby dan named aggregation — Meringkas data menurut satu atau beberapa dimensi kategori menggunakan sintaks agregasi bernama yang jelas.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian teknik analisis terkait matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 11A: Meringkas data menurut satu atau beberapa dimensi kategori menggunakan sintaks agregasi bernama yang jelas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam teknik analisis terkait matplotlib/seaborn)</li>
-    <li>Pokok hubungan dasar matplotlib/seaborn) pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>df.groupby(..., observed=True), .agg(nama_baru=('kolom', 'fungsi')), dan perbedaan as_index=True vs False.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Split memecah tabel menurut kunci unik, Apply menghitung fungsi per kelompok, dan Combine merakit tabel hasil ringkasan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan named aggregation agar nama kolom hasil langsung deskriptif tanpa MultiIndex kolom berlapis; sertakan observed=True bila mengelompokkan kolom bertipe category.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: df.groupby('cabang', as_index=False).agg(total_omzet=('omzet','sum'), jumlah_trx=('order_id','nunique'), rata_omzet=('omzet','mean')) menghasilkan tabel ringkas 1 baris per cabang. Latihan: Mengapa count('kolom') bisa berbeda nilainya dengan size()?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait matplotlib/seaborn). Ruang subbab sebelumnya ("Pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fungsi jendela SQL OVER/PARTITION dibahas di rumpun basis data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
+  <p>Menjadi mesin utama pembuatan tabel ringkasan bisnis pada Bab 16–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada matplotlib/seaborn) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait matplotlib/seaborn). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji chi-kuadrat menguji hubungan variabel kategorikal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggabungkan kolom yang tidak dikelompokkan dalam ringkasan lalu lupa bahwa nilai NaN dikecualikan secara diam-diam oleh groupby().</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai matplotlib/seaborn)</h3></summary>
+  <summary><h3>B. Transformasi per kelompok dengan transform() vs agg()</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Transformasi per kelompok dengan transform() vs agg() — Menempelkan hasil perhitungan tingkat kelompok kembali ke setiap baris asli tanpa menyusutkan jumlah baris.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian teknik analisis terkait matplotlib/seaborn). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matplotlib/seaborn) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 11B: Menempelkan hasil perhitungan tingkat kelompok kembali ke setiap baris asli tanpa menyusutkan jumlah baris.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai matplotlib/seaborn) dalam teknik analisis terkait matplotlib/seaborn)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Perbedaan bentuk keluaran agg (1 baris per grup) vs transform (N baris persis seperti tabel asal), serta kegunaannya untuk pangsa dan imputasi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika df memiliki N baris, df.groupby(k)[v].transform('sum') selalu menghasilkan Series sepanjang N yang sejajar baris-demi-baris dengan df.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan transform() untuk menghitung kontribusi persen terhadap total cabang, selisih dari rata-rata kelompok, atau imputasi median per kategori.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Untuk menghitung pangsa penjualan tiap produk terhadap kategorinya, tulis df['pangsa'] = df['omzet'] / df.groupby('kategori')['omzet'].transform('sum'). Pada kategori bernilai total Rp10 juta, produk Rp2,5 juta bernilai 0,25. Latihan: Tulis ekspresi transform untuk menghitung z-score harga produk di dalam masing-masing kategori.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait matplotlib/seaborn). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar matplotlib/seaborn)") dan subbab berikutnya ("Pertanyaan terbuka terkait matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fungsi window bergulir berbasis waktu dibahas di Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
+  <p>Digunakan langsung untuk imputasi grup (Bab 9) dan deteksi anomali lokal per cabang.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada matplotlib/seaborn) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik analisis terkait matplotlib/seaborn). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data pemahaman mendahului pemodelan dalam CRISP-DM, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencoba mengembalikan nilai skalar hasil agg() langsung ke kolom DataFrame asal sehingga menghasilkan mayoritas NaN.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait matplotlib/seaborn)</h3></summary>
+  <summary><h3>C. Menyaring kelompok secara utuh dengan groupby().filter()</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menyaring kelompok secara utuh dengan groupby().filter() — Membuang seluruh kelompok yang tidak memenuhi syarat ukuran sampel atau ambang aktivitas.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian teknik analisis terkait matplotlib/seaborn). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matplotlib/seaborn) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 11C: Membuang seluruh kelompok yang tidak memenuhi syarat ukuran sampel atau ambang aktivitas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait matplotlib/seaborn) dalam teknik analisis terkait matplotlib/seaborn)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Predikat boolean per grup, pengembalian DataFrame asli untuk grup yang lolos, dan penentuan ukuran sampel minimum.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — klasifikasi memprediksi kategori; regresi memprediksi angka. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik analisis terkait matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>df.groupby('kota').filter(lambda g: len(g) &gt;= 30) mempertahankan semua baris milik kota yang memiliki minimal 30 observasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Saring grup terlalu kecil sebelum membandingkan metrik persentase antar cabang agar angka ekstrem dari sampel 2–3 baris tidak menyesatkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dari 40 toko, 7 toko baru hanya memiliki kurang dari 10 transaksi. Menyaring dengan filter(lambda g: len(g) &gt;= 10) menyisakan 33 toko mapan agar perbandingan rata-rata omzet adil. Latihan: Tuliskan alternatif filter jumlah baris per grup menggunakan transform('size') &gt;= 10.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait matplotlib/seaborn). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai matplotlib/seaborn)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengujian signifikansi sampel kecil dibahas di Buku 19 dan Buku 21.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan teknik analisis terkait matplotlib/seaborn) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga keandalan grafik perbandingan segmen pada Bab 14–15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyaring baris secara individu alih-alih kelompok ketika tujuan analisis adalah mengecualikan kelompok bervolume rendah.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang matplotlib/seaborn)</h3></summary>
+  <summary><h3>D. Menggabungkan tabel relasional dengan pd.merge()</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Menggabungkan tabel relasional dengan pd.merge() — Memadukan dua tabel berdasarkan kunci bersama sambil mengontrol jenis join dan mencegah ledakan baris.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian teknik analisis terkait matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait matplotlib/seaborn).</p>
+  <p>Hasil belajar 11D: Memadukan dua tabel berdasarkan kunci bersama sambil mengontrol jenis join dan mencegah ledakan baris.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang matplotlib/seaborn) dalam teknik analisis terkait matplotlib/seaborn)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>how='inner'|'left'|'right'|'outer', argumen on vs left_on/right_on, indicator=True, suffixes, dan parameter validate.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — matplotlib/seaborn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait matplotlib/seaborn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada relasi 1-ke-banyak (1:m), left merge mempertahankan jumlah baris tabel kiri; pada relasi banyak-ke-banyak (m:m) yang tak disengaja, jumlah baris meledak menjadi hasil kali kartu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu sertakan validate='one_to_one' atau 'many_to_one' dan cetak df_hasil.shape sebelum-sesudah merge untuk menangkap duplikasi kunci seketika.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Menggabungkan tabel 1.000 transaksi (kiri) dengan tabel master 50 produk (kanan) seharusnya menghasilkan tepat 1.000 baris. Jika hasilnya 1.045 baris, berarti ada duplikat kode produk di tabel kanan. Latihan: Apa kegunaan menambahkan indicator=True saat menjalankan outer merge?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik analisis terkait matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optimasi hash join dan nested loop join di mesin SQL berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait matplotlib/seaborn) untuk dipakai pada bab berikutnya, "Studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
+  <p>Menjadi tahap krusial dalam menyatukan tabel transaksi, pelanggan, dan produk pada Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Melakukan merge tanpa memeriksa apakah kunci memiliki tipe data identik (mis. int vs str) atau spasi tersembunyi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Menumpuk dan menyelaraskan tabel dengan pd.concat()</h3></summary>
+
+  <p><strong>Brief:</strong> Menumpuk dan menyelaraskan tabel dengan pd.concat() — Menggabungkan banyak berkas bulanan yang berskema sama secara vertikal maupun menyandingkan tabel secara horizontal.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 11E: Menggabungkan banyak berkas bulanan yang berskema sama secara vertikal maupun menyandingkan tabel secara horizontal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>axis=0 (vertikal) vs axis=1 (horizontal), ignore_index=True, join='outer'|'inner', dan argumen keys untuk penanda asal berkas.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>pd.concat([jan, feb, mar], ignore_index=True) menumpuk tiga tabel baris demi baris dan mereset indeks menjadi 0..N-1.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan daftar nama kolom seluruh tabel seragam sebelum concat(axis=0); gunakan dict atau keys=[...] bila butuh mengetahui dari berkas mana tiap baris berasal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menumpuk 12 berkas CSV bulanan berisi rata-rata 5.000 baris per bulan menghasilkan DataFrame tahunan 60.000 baris yang rapi setelah ignore_index=True. Latihan: Apa yang terjadi pada kolom 'promo' jika hanya berkas Desember yang memilikinya saat concat dengan join='outer'?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Operasi UNION ALL berbasis SQL dibahas di rumpun basis data.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Digunakan bersama glob untuk merakit dataset multi-periode.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan ignore_index=True sehingga indeks 0, 1, 2 muncul 12 kali dan mengacaukan operasi .loc.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  </details>
+
+  <details>
+  <summary><h3>F. Memeriksa kehilangan baris dan rekonsiliasi pasca-merge</h3></summary>
+
+  <p><strong>Brief:</strong> Memeriksa kehilangan baris dan rekonsiliasi pasca-merge — Membangun kebiasaan audit wajib setelah setiap penggabungan tabel untuk menjaga keakuratan angka bisnis.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 11F: Membangun kebiasaan audit wajib setelah setiap penggabungan tabel untuk menjaga keakuratan angka bisnis.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pengecekan baris tidak cocok (_merge == 'left_only'), rekonsiliasi total uang sebelum-sesudah merge, dan pelaporan tingkat kecocokan kunci.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio kecocokan kunci = jumlah baris 'both' / total baris tabel kiri.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan tiga asersi singkat pasca-merge: cek total baris, cek total nilai numerik utama (sum), dan hitung proporsi baris tidak berpasangan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Setelah left merge 10.000 pesanan dengan tabel pelanggan, nilai indicator menunjukkan 9.850 'both' dan 150 'left_only' (1,5% transaksi tamu tanpa akun). Nilai omzet tetap sama persis Rp1,25 miliar. Latihan: Mengapa membandingkan total omzet sebelum dan sesudah inner merge penting untuk menghindari bias laporan?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Audit lineage pipeline terdistribusi dibahas di rumpun rekayasa data.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi keandalan penggabungan sebelum menyimpulkan analisis di Bab 17–18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyajikan laporan dari hasil inner merge tanpa sadar telah membuang 15% transaksi yang ID pelanggannya belum terdaftar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata</h2></summary>
+<summary><h2>Bab 12: Membentuk Ulang Tabel dan Analisis Deret Waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge; Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah; Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai EDA (pandas: DataFrame — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian EDA (pandas: DataFrame dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDA (pandas: DataFrame, groupby, merge dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — EDA (pandas: DataFrame; groupby; merge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDA (pandas: DataFrame, groupby, merge bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDA (pandas: DataFrame, groupby, merge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata diambil kasus yang memuat EDA (pandas: DataFrame, lalu EDA (pandas: DataFrame, groupby, merge dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDA (pandas: DataFrame dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDA (pandas: DataFrame, groupby, merge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, EDA (pandas: DataFrame, groupby, merge meletakkan bekal bagi seluruh rangkaian studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memandu transformasi bentuk tabel (pivot/melt), manajemen indeks hierarkis, serta operasi penanggalan dan jendela waktu di pandas.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>A. Mengubah bentuk tabel: pivot, pivot_table, dan melt</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mengubah bentuk tabel: pivot, pivot_table, dan melt — Berpindah secara mulus antara format lebar (laporan baca manusia) dan format panjang (siap plot dan agregasi).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDA (pandas: DataFrame tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 12A: Berpindah secara mulus antara format lebar (laporan baca manusia) dan format panjang (siap plot dan agregasi).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata</li>
-    <li>Pokok hubungan dasar EDA (pandas: DataFrame pada subbab ini</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Perbedaan pivot (wajib pasangan indeks-kolom unik) vs pivot_table (mendukung agregasi aggfunc), serta pd.melt() untuk memutar balik ke format rapi.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDA (pandas: DataFrame, groupby, merge dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Unsur istilah yang menyusunnya (EDA (pandas: DataFrame; groupby; merge) diurai lebih dulu, sebab kekeliruan pada studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>pivot_table(index=r, columns=c, values=v, aggfunc='sum', fill_value=0) meringkas data ke kisi 2D.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDA (pandas: DataFrame, groupby, merge bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDA (pandas: DataFrame, groupby, merge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Simpan tabel kerja dalam format panjang (tidy) memakai melt() untuk plotting seaborn, dan cetak pivot_table() hanya untuk sajian ringkasan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata diambil kasus yang memuat EDA (pandas: DataFrame, lalu EDA (pandas: DataFrame, groupby, merge dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDA (pandas: DataFrame dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDA (pandas: DataFrame, groupby, merge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Tabel transaksi 2.400 baris diringkas menjadi pivot_table omzet bulanan (12 kolom) x 5 wilayah (5 baris) dengan total margin margins=True. Latihan: Mengapa df.pivot() melempar ValueError 'Index contains duplicate entries' pada data transaksi harian mentah?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pivot dinamis di BI tools seperti Tableau atau Looker.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian EDA (pandas: DataFrame, groupby, merge dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata dengan pakem data pemahaman mendahului pemodelan dalam CRISP-DM; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mempersiapkan data untuk heatmap Bab 15 dan laporan ringkasan Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada EDA (pandas: DataFrame, groupby, merge, kekeliruan khas pembaca adalah tertukar antara EDA (pandas: DataFrame dan groupby, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan hasil pivot_table yang berisi banyak NaN tanpa mengisi 0 ketika memang tidak ada transaksi pada kombinasi tersebut.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah</h3></summary>
+  <summary><h3>B. MultiIndex hierarkis, stack, dan unstack</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> MultiIndex hierarkis, stack, dan unstack — Membaca, mengakses, dan meratakan tabel dengan indeks baris atau kolom bertingkat dua atau lebih.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok EDA (pandas: DataFrame tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 12B: Membaca, mengakses, dan meratakan tabel dengan indeks baris atau kolom bertingkat dua atau lebih.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme EDA (pandas: DataFrame dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Atribut levels, akses .loc[(lvl1, lvl2)], swaplevel(), stack(), unstack(), dan meratakan kolom hasil groupby ganda.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDA (pandas: DataFrame, groupby, merge, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — EDA (pandas: DataFrame; groupby; merge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>unstack() memutar level indeks baris terdalam menjadi label kolom; stack() melakukan kebalikannya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDA (pandas: DataFrame, groupby, merge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Setelah selesai melakukan agregasi bertingkat, pertimbangkan meratakan kembali indeks dengan reset_index() agar kolom kembali datar dan mudah dipakai di seaborn.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata yang memuat EDA (pandas: DataFrame: diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada EDA (pandas: DataFrame, groupby, merge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDA (pandas: DataFrame diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Series berindeks ganda (tahun, kuartal) berisi 12 baris diputar dengan .unstack() menjadi tabel 3 tahun x 4 kuartal yang mudah dibandingkan antar tahun. Latihan: Apa kegunaan metode .xs('Q4', level='kuartal') pada MultiIndex?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge") dan subbab berikutnya ("Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Representasi kubus OLAP multidimensi berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar EDA (pandas: DataFrame, groupby, merge" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan keluaran agregasi multi-kunci Bab 11 ke visualisasi tabel panas.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EDA (pandas: DataFrame, groupby, merge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA membandingkan rata-rata lebih dari dua kelompok); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membiarkan kolom MultiIndex ganda tanpa meratakannya sehingga sintaks plot df['omzet'] gagal menemukan kolom.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata</h3></summary>
+  <summary><h3>C. Parsing tanggal, DatetimeIndex, dan ekstraksi komponen waktu (.dt)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Parsing tanggal, DatetimeIndex, dan ekstraksi komponen waktu (.dt) — Mengubah kolom teks tanggal menjadi tipe datetime64 yang sah beserta manajemen zona waktu dasar.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan EDA (pandas: DataFrame dari groupby dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata.</p>
+  <p>Hasil belajar 12C: Mengubah kolom teks tanggal menjadi tipe datetime64 yang sah beserta manajemen zona waktu dasar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan EDA (pandas: DataFrame dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>pd.to_datetime(format=..., errors='coerce'), aksesor .dt (year, month, day_name, quarter, is_weekend), dan tz_localize/tz_convert.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDA (pandas: DataFrame, groupby, merge dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — EDA (pandas: DataFrame; groupby; merge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>errors='coerce' mengubah string tanggal rusak (mis. '31-02-2026') menjadi NaT agar terdeteksi alih-alih menghentikan skrip.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDA (pandas: DataFrame, groupby, merge bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDA (pandas: DataFrame, groupby, merge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tetapkan format tanggal eksplisit (mis. '%d/%m/%Y') bila berhadapan dengan format lokal Indonesia agar tidak tertukar antara hari dan bulan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata diambil kasus yang memuat EDA (pandas: DataFrame, lalu EDA (pandas: DataFrame, groupby, merge dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDA (pandas: DataFrame dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDA (pandas: DataFrame, groupby, merge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Tanggal '04/07/2026' dapat terbaca 7 April atau 4 Juli bila format tidak ditetapkan. Menulis format='%d/%m/%Y' memastikan nilainya 4 Juli 2026. Latihan: Sebutkan jumlah baris NaT yang harus diaudit sesudah menjalankan pd.to_datetime(..., errors='coerce').</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori deret waktu lanjutan seperti ARIMA/SARIMA tidak dibahas di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme EDA (pandas: DataFrame, groupby, merge langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi prasyarat utama resampling dan analisis tren di subbab berikutnya.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada EDA (pandas: DataFrame, groupby, merge, kekeliruan khas pembaca adalah tertukar antara EDA (pandas: DataFrame dan groupby, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membiarkan kolom tanggal bertipe object string sehingga pengurutan menempatkan '10/01/2026' di depan '2/01/2026'.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>D. Resampling frekuensi dan perhitungan pertumbuhan (shift, pct_change)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Resampling frekuensi dan perhitungan pertumbuhan (shift, pct_change) — Mengubah granulitas waktu harian menjadi mingguan atau bulanan serta mengukur laju perubahan antar periode.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDA (pandas: DataFrame dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 12D: Mengubah granulitas waktu harian menjadi mingguan atau bulanan serta mengukur laju perubahan antar periode.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan EDA (pandas: DataFrame dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>resample('ME'), resample('W-MON'), offset alias modern, diff(), shift(k), dan pct_change().</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah EDA (pandas: DataFrame, groupby, merge, dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — EDA (pandas: DataFrame; groupby; merge — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pertumbuhan periode ke periode: pct_change() = (x_t - x_{t-1}) / x_{t-1}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks EDA (pandas: DataFrame, groupby, merge.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Urutkan DataFrame berdasarkan kolom tanggal terlebih dahulu sebelum memanggil shift() atau pct_change(), dan periksa periode parsial di awal/akhir data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata yang memuat EDA (pandas: DataFrame: diketahui dan ditanyakan ditulis lebih dulu, pakem data pemahaman mendahului pemodelan dalam CRISP-DM diterapkan pada EDA (pandas: DataFrame, groupby, merge baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada EDA (pandas: DataFrame diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada EDA (pandas: DataFrame, groupby, merge, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Jika omzet Januari Rp200 juta dan Februari Rp240 juta, pct_change() menghasilkan +0,20 (+20%). Latihan: Bagaimana cara menghitung pertumbuhan tahunan (YoY) pada data bulanan menggunakan shift()?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Ruang subbab sebelumnya ("Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas dekomposisi musiman STL atau peramalan deret waktu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan EDA (pandas: DataFrame, groupby, merge pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi tulang punggung visualisasi garis tren pada Bab 14–16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada EDA (pandas: DataFrame, groupby, merge ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai-p mengukur kekuatan bukti melawan hipotesis nol); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memanggil pct_change() pada data yang masih terurut terbalik (terbaru di atas) sehingga arah pertumbuhan berbalik tanda.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame, groupby, merge</h3></summary>
+  <summary><h3>E. Jendela bergerak (rolling) dan akumulasi (expanding, ewm)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Jendela bergerak (rolling) dan akumulasi (expanding, ewm) — Meratakan derau harian memakai rata-rata bergerak dan menghitung metrik kumulatif sepanjang waktu.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan EDA (pandas: DataFrame, groupby, merge secara tepat dalam rangkaian studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil EDA (pandas: DataFrame dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 12E: Meratakan derau harian memakai rata-rata bergerak dan menghitung metrik kumulatif sepanjang waktu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam EDA (pandas: DataFrame dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata</li>
-    <li>Pokok groupby pada subbab ini</li>
-    <li>Pokok merge pada subbab ini</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>rolling(window=7, min_periods=1), expanding().sum(), serta pemahaman awal rata-rata tertimbang eksponensial ewm().</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: EDA (pandas: DataFrame, groupby, merge dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — EDA (pandas: DataFrame; groupby; merge — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rata-rata bergerak k-hari pada waktu t merata-ratakan nilai dari t-k+1 hingga t.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada EDA (pandas: DataFrame, groupby, merge bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal EDA (pandas: DataFrame, groupby, merge dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pilih jendela kelipatan 7 untuk data harian agar menghilangkan siklus akhir pekan; gunakan min_periods sesuai toleransi terhadap celah awal deret.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata diambil kasus yang memuat EDA (pandas: DataFrame, lalu EDA (pandas: DataFrame, groupby, merge dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data EDA (pandas: DataFrame dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga EDA (pandas: DataFrame, groupby, merge harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Trafik harian aplikasi yang melonjak tiap Sabtu-Minggu tampak stabil saat diratakan dengan rolling(7).mean(). Latihan: Jelaskan perbedaan output antara rolling(7).mean() dengan min_periods=7 dan min_periods=1 pada 6 hari pertama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan EDA (pandas: DataFrame, groupby, merge") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model filter Kalman dan smoothing sinyal lanjutan tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan EDA (pandas: DataFrame, groupby, merge" sebagai bekal masuk; tanpa bekal itu, EDA (pandas: DataFrame, groupby, merge kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi di industri (data analyst)". Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan studi kasus: EDA (pandas: DataFrame, groupby, merge pada sistem nyata dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperjelas narasi tren pada grafik deret waktu di Bab 14 dan studi kasus Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung rolling(7) pada data yang memiliki hari kosong (missing date) sehingga jendela 7 baris sebenarnya mencakup 12 hari kalender.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Salah tafsir yang lazim tentang aplikasi di industri (data analyst)</h2></summary>
+<summary><h2>Bab 13: Efisiensi Kinerja, Pengujian Kualitas, dan Skalabilitas Lokal</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini; Mekanisme aplikasi di industri (data analyst) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi di industri (data analyst); Batas keabsahan dan kegagalan model aplikasi di industri (data analyst). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi di industri (data analyst) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri (data analyst). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (data analyst) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi di industri (data analyst) dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (data analyst) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (data analyst) diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (data analyst) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (data analyst) dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada aplikasi di industri (data analyst), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (data analyst) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (data analyst) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aplikasi di industri (data analyst) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi di industri (data analyst) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri (data analyst) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi di industri (data analyst). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi di industri (data analyst) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (data analyst) sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini mengajarkan cara mengukur bottleneck kode EDA, menjaga kualitas data secara otomatis, dan bekerja nyaman pada ratusan ribu hingga jutaan baris di laptop.</p>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi di industri (data analyst) langkah demi langkah</h3></summary>
+  <summary><h3>A. Pengukuran waktu eksekusi dan identifikasi bottleneck</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Pengukuran waktu eksekusi dan identifikasi bottleneck — Mengukur durasi setiap tahap transformasi secara objektif sebelum mengoptimalkan kode.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri (data analyst). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (data analyst) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst).</p>
+  <p>Hasil belajar 13A: Mengukur durasi setiap tahap transformasi secara objektif sebelum mengoptimalkan kode.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi di industri (data analyst) langkah demi langkah dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>time.perf_counter(), %timeit di notebook, memisahkan waktu I/O baca berkas dari waktu komputasi RAM.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (data analyst) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi di industri (data analyst) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Aturan praktis: ukur dulu (baseline), temukan tahap penyita waktu terbesar, baru lakukan perbaikan terarah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (data analyst) diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (data analyst) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Catat durasi baca berkas, pembersihan, agregasi, dan plotting dalam detik agar dampak optimasi terlihat terukur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (data analyst) dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada aplikasi di industri (data analyst), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (data analyst) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (data analyst) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Mengganti pembacaan CSV 180 MB (4,8 detik) menjadi Parquet (0,35 detik) memangkas waktu I/O lebih dari 13 kali lipat. Latihan: Mengapa %timeit lebih akurat daripada satu kali pengukuran time.perf_counter() untuk operasi mikrodetik?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aplikasi di industri (data analyst) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Profiling tingkat instruksi C atau flamegraph sistem tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri (data analyst) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (data analyst) sebagai bahan mentahnya.</p>
+  <p>Menjadi acuan keputusan teknis antara memakai NumPy, pandas vektorisasi, atau chunking.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri (data analyst) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghabiskan waktu mengoptimalkan baris kode yang hanya menyumbang 1% dari total durasi eksekusi.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>B. Strategi vektorisasi lanjutan dan eval() pada pandas</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri (data analyst). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (data analyst) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi di industri (data analyst) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi di industri (data analyst) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: interval kepercayaan adalah margin keamanan bagi eksekutif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Mekanisme aplikasi di industri (data analyst) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri (data analyst) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi di industri (data analyst) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Strategi vektorisasi lanjutan dan eval() pada pandas — Mempercepat perhitungan aritmatika besar menggunakan kolom NumPy dan ekspresi pd.eval().</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri (data analyst). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri (data analyst) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 13B: Mempercepat perhitungan aritmatika besar menggunakan kolom NumPy dan ekspresi pd.eval().</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst)</li>
-    <li>Pokok kegagalan model aplikasi di industri (data analyst) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Akses .to_numpy() untuk perhitungan padat, pd.eval() untuk mengurangi alokasi array perantara, dan hindari iterrows().</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri (data analyst), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>iterrows() membungkus setiap baris menjadi objek Series baru berulang kali sehingga ratusan kali lebih lambat dibanding operasi kolom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri (data analyst).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri (data analyst), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ganti iterrows() dengan operasi kolom, np.where/np.select, atau penggabungan merge; uji pd.eval() untuk ekspresi multi-kolom pada tabel &gt; 100.000 baris.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi di industri (data analyst) yang memuat aplikasi di industri (data analyst): diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada aplikasi di industri (data analyst) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri (data analyst) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri (data analyst), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada tabel 500.000 baris, perhitungan margin = (harga - biaya) / harga berjalan sekitar puluhan milidetik secara vektorisasi dibandingkan belasan detik dengan iterrows(). Latihan: Mengapa itertuples() masih jauh lebih cepat daripada iterrows() ketika iterasi tidak terhindarkan?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kompilasi ekstensi Rust atau C++.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri (data analyst). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (data analyst) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi di industri (data analyst) dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst)</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (data analyst) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi di industri (data analyst) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (data analyst) diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (data analyst) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (data analyst) dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada aplikasi di industri (data analyst), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (data analyst) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (data analyst) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (data analyst) sebagai bahan mentahnya.</p>
+  <p>Menyempurnakan pola transformasi dari Bab 4 dan Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri (data analyst) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji chi-kuadrat menguji hubungan variabel kategorikal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mempertahankan loop iterrows() dari prototipe awal pada dataset produksi yang ukurannya naik seratus kali lipat.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>C. Penulisan assertion dan pemeriksaan kualitas data otomatis</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Penulisan assertion dan pemeriksaan kualitas data otomatis — Membangun gerbang validasi sederhana di dalam skrip EDA agar cacat data terdeteksi lebih awal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri (data analyst). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (data analyst) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 13C: Membangun gerbang validasi sederhana di dalam skrip EDA agar cacat data terdeteksi lebih awal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi di industri (data analyst) dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst)</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pernyataan assert untuk rentang nilai, keunikan kunci primer, proporsi null maksimal, dan skema kolom wajib.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri (data analyst), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi di industri (data analyst) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Contoh aturan: assert df['order_id'].is_unique and (df['qty'] &gt; 0).all().</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri (data analyst).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri (data analyst), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kumpulkan pemeriksaan ke dalam satu fungsi cek_kualitas(df) dan jalankan segera setelah pembacaan serta sebelum menyimpan dataset bersih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi di industri (data analyst) yang memuat aplikasi di industri (data analyst): diketahui dan ditanyakan ditulis lebih dulu, pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol diterapkan pada aplikasi di industri (data analyst) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri (data analyst) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri (data analyst), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Menambahkan assert df['tanggal'].notna().mean() &gt;= 0.99 langsung menghentikan pipeline ketika berkas ekspor baru mengubah format tanggal secara diam-diam. Latihan: Tulis 4 aturan assertion untuk tabel transaksi e-commerce.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kerangka pengujian terpadu seperti Great Expectations dibahas di rumpun rekayasa data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi di industri (data analyst) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem uji chi-kuadrat menguji hubungan variabel kategorikal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjamin data yang masuk ke grafik Bab 14–16 bebas anomali senyap.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan inspeksi visual manual semata sehingga perubahan skema pada pembaruan data bulanan lolos tak terdeteksi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
+  </details>
+
+  <details>
+  <summary><h3>D. Strategi manajemen memori dan pencegahan salinan berlebihan</h3></summary>
+
+  <p><strong>Brief:</strong> Strategi manajemen memori dan pencegahan salinan berlebihan — Menekan pemakaian RAM puncak selama rantai transformasi agar notebook tetap responsif.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 13D: Menekan pemakaian RAM puncak selama rantai transformasi agar notebook tetap responsif.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Membuang kolom tak terpakai lebih awal, menghapus objek antara (del), gc.collect(), dan efek downcast.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konsumsi RAM puncak sering mencapai 2–3 kali ukuran DataFrame asal selama operasi merge atau pengurutan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Baca hanya kolom relevan via usecols, ubah kolom teks berulang ke category, lalu simpan hasil antara ke Parquet sebelum langkah berat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada dataset 2 juta baris dengan 40 kolom, memilih 10 kolom analisis dan mengubah 3 kolom kategori menurunkan RAM dari 1,4 GB menjadi sekitar 180 MB. Latihan: Urutkan dampak penghematan memori antara usecols, category, dan downcast float64 ke float32.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Manajemen memori terdistribusi lintas node berada di luar cakupan buku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperluas teknik Bab 6 ke skenario pengerjaan proyek penuh.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan salinan df_temp1 sampai df_temp10 tetap hidup di memori notebook sambil mengeluhkan laptop lambat.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Mengetahui kapan harus beralih dari pandas ke alat lain</h3></summary>
+
+  <p><strong>Brief:</strong> Mengetahui kapan harus beralih dari pandas ke alat lain — Mengenali batas praktis pandas lokal agar analis tahu kapan SQL, DuckDB, Polars, atau Spark lebih sesuai.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 13E: Mengenali batas praktis pandas lokal agar analis tahu kapan SQL, DuckDB, Polars, atau Spark lebih sesuai.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Heuristik rasio ukuran berkas terhadap RAM (aturan 3x–5x), kebutuhan pemrosesan berjuta-juta baris per menit, dan keunggulan SQL untuk filter awal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika ukuran berkas mentah melampaui sepertiga RAM tersedia, komputasi di memori penuh pandas rentan melambat atau gagal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dorong filter dan agregasi awal ke SQL/DuckDB bila data tersimpan di gudang data, lalu tarik tabel hasil ringkas ke pandas untuk EDA dan visualisasi tajam.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Alih-alih menarik 80 juta baris log klik ke laptop untuk di-groupby, jalankan agregasi harian di SQL menghasilkan 730 baris lalu eksplorasi pola musiman di pandas. Latihan: Sebutkan 2 tanda teknis bahwa sebuah pekerjaan pandas sudah saatnya memindahkan agregasi awalnya ke basis data.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tutorial mendalam Spark, Polars, dan DuckDB dibahas di rumpun rekayasa data.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memberi perspektif realistis saat mengakhiri alur komputasi sebelum masuk ke visualisasi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan pandas memuat data puluhan gigabyte secara lokal padahal sumber aslinya sudah berada di server SQL.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst)</h2></summary>
+<summary><h2>Bab 14: Visualisasi Dasar dengan Matplotlib (API Berorientasi Objek)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi di industri (data analyst); Mekanisme aplikasi di industri (data analyst) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi di industri (data analyst); Batas keabsahan dan kegagalan model aplikasi di industri (data analyst). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengajarkan arsitektur Figure dan Axes di Matplotlib agar setiap grafik mudah dikustomisasi, rapi, dan siap diterbitkan dalam laporan.</p>
 
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>A. Arsitektur Figure, Axes, dan keunggulan antarmuka OOP</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Arsitektur Figure, Axes, dan keunggulan antarmuka OOP — Membedakan antarmuka negara pyplot (plt.plot) dari antarmuka berorientasi objek (fig, ax = plt.subplots()).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (data analyst) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 14A: Membedakan antarmuka negara pyplot (plt.plot) dari antarmuka berorientasi objek (fig, ax = plt.subplots()).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst)</li>
-    <li>Pokok hubungan dasar aplikasi di industri (data analyst) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Hierarki Figure (kanvas), Axes (area plot tunggal), Axis (sumbu x/y), Artists, dan penataan banyak panel.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri (data analyst), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Satu objek Figure dapat menampung satu atau banyak objek Axes independen dalam kisi baris x kolom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri (data analyst).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri (data analyst), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu mulai grafik dengan fig, ax = plt.subplots(figsize=(w, h)) dan panggil metode langsung pada ax (ax.set_title, ax.set_xlabel) agar mudah diubah menjadi multi-panel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) yang memuat aplikasi di industri (data analyst): diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada aplikasi di industri (data analyst) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri (data analyst) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri (data analyst), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Membuat kisi 2 baris x 2 kolom dengan fig, axes = plt.subplots(2, 2, figsize=(10, 7), constrained_layout=True) mencegah label sumbu antar panel saling menumpuk. Latihan: Mengapa metode ax.set_title() lebih disukai dibanding plt.title() pada grafik multi-panel?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Ruang subbab berikutnya ("Mekanisme aplikasi di industri (data analyst) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Animasi interaktif dan backend GUI desktop tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi di industri (data analyst) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi di industri (data analyst) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi fondasi kustomisasi bagi seluruh grafik seaborn pada Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri (data analyst) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (interval kepercayaan adalah margin keamanan bagi eksekutif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencampur panggilan plt.* dan ax.* secara acak sehingga perubahan label jatuh pada panel yang keliru.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Mekanisme aplikasi di industri (data analyst) langkah demi langkah</h3></summary>
+  <summary><h3>B. Grafik garis, batang, dan batang horizontal untuk perbandingan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Grafik garis, batang, dan batang horizontal untuk perbandingan — Memilih dan menyusun grafik dasar guna menampilkan tren waktu dan peringkat kategori secara jujur.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (data analyst) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst).</p>
+  <p>Hasil belajar 14B: Memilih dan menyusun grafik dasar guna menampilkan tren waktu dan peringkat kategori secara jujur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi di industri (data analyst) langkah demi langkah dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>ax.plot() untuk deret waktu, ax.bar() vs ax.barh() untuk kategori berlabel panjang, serta kewajiban sumbu y mulai dari nol pada diagram batang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (data analyst) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (data analyst) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada diagram batang, panjang batang merepresentasikan nilai; memotong sumbu y di atas nol mendistorsi perbandingan rasio secara visual.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (data analyst) diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (data analyst) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan barh() terurut untuk kategori lebih dari 5 item agar teks terbaca horizontal tanpa diputar miring; tambahkan label nilai bila jumlah batang ringkas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (data analyst) dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada aplikasi di industri (data analyst), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (data analyst) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (data analyst) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Membandingkan omzet 6 cabang dari Rp92 juta hingga Rp105 juta dengan sumbu y dimulai dari Rp90 juta membuat perbedaan 14% tampak seolah 300% lebih besar. Memulai dari 0 menjaga kejujuran skala. Latihan: Kapan grafik garis boleh tidak dimulai dari nol?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri (data analyst)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dashboard interaktif web dibahas di Buku 24–26.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (data analyst) sebagai bahan mentahnya.</p>
+  <p>Menjadi blok bangunan utama visualisasi univariat dan tren pada Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri (data analyst) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai diagram lingkaran (pie chart) untuk membandingkan 10 kategori yang nilainya hampir sama.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>C. Histogram dan scatter plot untuk melihat sebaran serta hubungan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (data analyst) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi di industri (data analyst) pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Mekanisme aplikasi di industri (data analyst) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri (data analyst) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) dengan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Histogram dan scatter plot untuk melihat sebaran serta hubungan — Mengungkap bentuk distribusi satu variabel dan pola pasangan dua variabel numerik.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri (data analyst) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 14C: Mengungkap bentuk distribusi satu variabel dan pola pasangan dua variabel numerik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst)</li>
-    <li>Pokok kegagalan model aplikasi di industri (data analyst) pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>ax.hist(bins=...), pemilihan jumlah bin, ax.scatter(alpha=..., s=...), dan penanganan overplotting pada ribuan titik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (data analyst) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (aplikasi di industri (data analyst)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Parameter alpha dalam [0, 1] mengatur transparansi titik sehingga area padat tampil lebih gelap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (data analyst) diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (data analyst) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji minimal 2 ukuran bin berbeda (mis. bins=20 dan bins=50) saat memeriksa histogram agar puncak sempit atau celah tidak tersembunyi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (data analyst) dari awal sampai akhir: rumusan soal, penerapan pakem klasifikasi memprediksi kategori; regresi memprediksi angka pada aplikasi di industri (data analyst), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (data analyst) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (data analyst) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Scatter plot 20.000 titik pelanggan tanpa transparansi membentuk gumpalan hitam pekat; menurunkan alpha=0.15 dan ukuran s=10 langsung memperlihatkan dua klaster padat yang berbeda. Latihan: Mengapa satu ukuran bin saja dapat menyembunyikan distribusi bimodal?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Plot kepadatan heksagonal dan KDE lanjutan dibahas di Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (data analyst) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri (data analyst) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi di industri (data analyst) dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri (data analyst) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi di industri (data analyst) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi di industri (data analyst) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi di industri (data analyst) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri (data analyst) dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada aplikasi di industri (data analyst), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri (data analyst) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi di industri (data analyst) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri (data analyst) sebagai bahan mentahnya.</p>
+  <p>Menjadi alat verifikasi visual bagi korelasi dan skewness dari Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi di industri (data analyst) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem klasifikasi memprediksi kategori; regresi memprediksi angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menafsirkan histogram yang terlalu sedikit binnya (mis. bins=4) sebagai distribusi seragam.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang aplikasi di industri (data analyst)</h3></summary>
+  <summary><h3>D. Kustomisasi warna, tipografi, anotasi, dan skala log</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri (data analyst) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi di industri (data analyst) dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri (data analyst) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — aplikasi di industri (data analyst) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi di industri (data analyst) bertumpu pada pakem kelompok ini: ANOVA membandingkan rata-rata lebih dari dua kelompok. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi di industri (data analyst) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) diambil kasus yang memuat aplikasi di industri (data analyst), lalu aplikasi di industri (data analyst) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri (data analyst) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri (data analyst) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan aplikasi di industri (data analyst)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Kustomisasi warna, tipografi, anotasi, dan skala log — Meningkatkan kejelasan pesan grafik lewat hirarki visual, penandaan titik penting, dan format angka lokal.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri (data analyst) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri (data analyst) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 14D: Meningkatkan kejelasan pesan grafik lewat hirarki visual, penandaan titik penting, dan format angka lokal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi di industri (data analyst) dalam parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst)</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
+  <p>Anotasi ax.annotate(), ax.axvline()/axhline() untuk garis referensi, FuncFormatter untuk satuan Rupiah/persen, dan set_yscale('log').</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri (data analyst), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri (data analyst) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Palet warna aman buta warna (mis. Viridis, Okabe-Ito) memastikan kategori tetap terbedakan bagi seluruh pembaca.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri (data analyst).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri (data analyst), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sorot satu seri utama dengan warna kontras dan redam seri pembanding ke abu-abu netral; tulis judul yang memuat temuan utama, bukan sekadar 'Grafik Penjualan'.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) yang memuat aplikasi di industri (data analyst): diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada aplikasi di industri (data analyst) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri (data analyst) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri (data analyst), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Menambahkan garis putus-putus ax.axhline(target, linestyle='--') dan satu anotasi 'Lonjakan Harbolnas 12.12' membuat grafik tren bulanan terbaca dalam 3 detik. Latihan: Sebutkan 2 kasus data bisnis di mana sumbu skala logaritmik jauh lebih informatif daripada skala linear.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di industri (data analyst)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain infografis cetak dan tata letak Adobe Illustrator tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi di industri (data analyst)" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri (data analyst) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada aplikasi di industri (data analyst) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan matplotlib/seaborn)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mempersiapkan visual yang siap masuk ke laporan presentasi Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri (data analyst) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA membandingkan rata-rata lebih dari dua kelompok); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memenuhi grafik dengan warna pelangi mencolok, garis kisi tebal, dan legenda yang menutupi titik data.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Menyimpan grafik tajam untuk laporan dan presentasi</h3></summary>
+
+  <p><strong>Brief:</strong> Menyimpan grafik tajam untuk laporan dan presentasi — Mengekspor gambar dengan resolusi, rasio aspek, dan margin rapi tanpa terpotong.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 14E: Mengekspor gambar dengan resolusi, rasio aspek, dan margin rapi tanpa terpotong.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>fig.savefig(path, dpi=300, bbox_inches='tight'), perbedaan raster PNG vs vektor SVG/PDF, dan ukuran kanvas proporsional.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Resolusi 300 DPI pada lebar 6 inci menghasilkan gambar selebar 1.800 piksel yang tajam untuk cetak maupun slide.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu simpan dengan bbox_inches='tight' dan periksa langsung berkas gambar hasil ekspor sebelum memasukkannya ke laporan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menyimpan diagram tren sebagai 'tren_omzet.png' dengan dpi=300 dan transparent=False memastikan latar putih bersih saat ditempel di dokumen gelap maupun terang. Latihan: Kapan format SVG lebih unggul daripada PNG untuk publikasi web atau artikel teknis?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pembuatan PDF otomatis banyak halaman.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup siklus pembuatan grafik individual sebelum beralih ke seaborn.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil tangkapan layar grafik kecil di notebook sehingga tulisan sumbu tampak buram saat diperbesar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Contoh penerapan gagasan matplotlib/seaborn)</h2></summary>
+<summary><h2>Bab 15: Visualisasi Statistik Tingkat Tinggi dengan seaborn</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme matplotlib/seaborn) langkah demi langkah; Bukti, data, dan contoh pendukung matplotlib/seaborn); Penerapan matplotlib/seaborn) pada kasus nyata; Batas keabsahan dan kegagalan model matplotlib/seaborn). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan matplotlib/seaborn) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memanfaatkan kekuatan seaborn di atas data rapi pandas untuk menggali distribusi, hubungan kategori, matriks korelasi, dan kisi multi-panel dengan kode ringkas.</p>
 
   <details>
-  <summary><h3>A. Mekanisme matplotlib/seaborn) langkah demi langkah</h3></summary>
+  <summary><h3>A. Filosofi data rapi dan antarmuka axes-level vs figure-level</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Filosofi data rapi dan antarmuka axes-level vs figure-level — Memahami perbedaan fungsi axes-level (histplot, boxplot) dari fungsi figure-level (displot, relplot, catplot).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian contoh penerapan gagasan matplotlib/seaborn). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matplotlib/seaborn) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 15A: Memahami perbedaan fungsi axes-level (histplot, boxplot) dari fungsi figure-level (displot, relplot, catplot).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme matplotlib/seaborn) langkah demi langkah dalam contoh penerapan gagasan matplotlib/seaborn)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pemetaan x, y, hue, style, size ke nama kolom DataFrame; kembalian objek Axes vs FacetGrid.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — matplotlib/seaborn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan matplotlib/seaborn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Fungsi axes-level menerima argumen ax=... untuk ditempatkan di grid plt.subplots(); fungsi figure-level membuat Figure dan grid sendiri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan fungsi axes-level ketika ingin menyatukan beberapa jenis grafik berbeda dalam satu kanvas, dan figure-level saat butuh pemecahan panel otomatis berdasarkan col/row.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem data pemahaman mendahului pemodelan dalam CRISP-DM sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: sns.scatterplot(data=df, x='usia', y='belanja', hue='segmen', ax=ax) memetakan tiga variabel sekaligus dan tetap kompatibel penuh dengan kustomisasi ax.set_title(). Latihan: Mengapa passing parameter ax= pada sns.relplot() memunculkan peringatan atau diabaikan?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Antarmuka baru seaborn.objects yang masih berkembang dibahas sangat ringkas sebagai wawasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matplotlib/seaborn) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan matplotlib/seaborn). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan matplotlib/seaborn) dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan langsung konsep data rapi Bab 1 ke eksplorasi visual cepat.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada matplotlib/seaborn), kekeliruan khas pembaca adalah tertukar antara matplotlib/seaborn) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengirim tabel format lebar hasil pivot mentah ke fungsi relplot/catplot sehingga sulit memetakan kategori hue.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung matplotlib/seaborn)</h3></summary>
+  <summary><h3>B. Membandingkan distribusi: histplot, kdeplot, boxplot, dan violinplot</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian contoh penerapan gagasan matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan matplotlib/seaborn).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan matplotlib/seaborn)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung matplotlib/seaborn) pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; kerangka kerja terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan matplotlib/seaborn). Ruang subbab sebelumnya ("Mekanisme matplotlib/seaborn) langkah demi langkah") dan subbab berikutnya ("Penerapan matplotlib/seaborn) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme matplotlib/seaborn) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan matplotlib/seaborn) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan matplotlib/seaborn) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Membandingkan distribusi: histplot, kdeplot, boxplot, dan violinplot — Memilih representasi distribusi yang tepat untuk melihat pemusatan, sebaran, ekor, dan multimodality.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian contoh penerapan gagasan matplotlib/seaborn). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matplotlib/seaborn) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 15B: Memilih representasi distribusi yang tepat untuk melihat pemusatan, sebaran, ekor, dan multimodality.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan matplotlib/seaborn) pada kasus nyata dalam contoh penerapan gagasan matplotlib/seaborn)</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Perbandingan kekuatan boxplot (ringkas kuartil/outlier, menyembunyikan dua puncak) vs violinplot (menampakkan kepadatan) vs histplot/ecdfplot.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matplotlib/seaborn), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Pembaca dikenalkan pada kosakata pokoknya — matplotlib/seaborn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan matplotlib/seaborn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Fungsi ECDF menampilkan proporsi kumulatif data &lt;= x secara eksak tanpa memerlukan pilihan bin atau bandwidth KDE.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matplotlib/seaborn).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matplotlib/seaborn), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pasangkan boxplot dengan stripplot atau gunakan violinplot ketika mencurigai sebaran memiliki dua kelompok tersembunyi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan matplotlib/seaborn) yang memuat matplotlib/seaborn): diketahui dan ditanyakan ditulis lebih dulu, pakem interval kepercayaan adalah margin keamanan bagi eksekutif diterapkan pada matplotlib/seaborn) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matplotlib/seaborn) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matplotlib/seaborn), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dua kota sama-sama memiliki median waktu kirim 3 hari pada boxplot, namun violinplot memperlihatkan kota A terkonsentrasi di 3 hari sedangkan kota B terbelah di 1 hari dan 5 hari. Latihan: Kapan grafik KDE bisa menyesatkan pada dataset berukuran kecil (N &lt; 30)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan matplotlib/seaborn). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung matplotlib/seaborn)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Estimasi kepadatan kernel parametrik non-visual tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkaya pemeriksaan outlier dan skewness dari Bab 8–9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada matplotlib/seaborn) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (uji chi-kuadrat menguji hubungan variabel kategorikal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan barplot rata-rata untuk membandingkan distribusi miring tanpa memperlihatkan sebaran atau jumlah observasi.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a>; <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model matplotlib/seaborn)</h3></summary>
+  <summary><h3>C. Hubungan multivariat: scatterplot, regplot, dan pairplot</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Hubungan multivariat: scatterplot, regplot, dan pairplot — Mengeksplorasi hubungan antar beberapa variabel numerik secara serentak.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian contoh penerapan gagasan matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 15C: Mengeksplorasi hubungan antar beberapa variabel numerik secara serentak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam contoh penerapan gagasan matplotlib/seaborn)</li>
-    <li>Pokok kegagalan model matplotlib/seaborn) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>sns.scatterplot dengan hue/style/size, sns.regplot/lmplot untuk garis tren linear cepat, dan sns.pairplot(corner=True).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>corner=True pada pairplot menyembunyikan segitiga duplikat sehingga menghemat separuh ruang gambar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Batasi pairplot pada 4–6 variabel numerik inti agar setiap panel tetap cukup besar dan waktu render cepat; gunakan sampling jika N &gt; 10.000.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Pada dataset 5 kolom fitur pelanggan, sns.pairplot(df[kol].sample(1000), hue='churn', corner=True) segera mengungkap pasangan kolom mana yang memisahkan pelanggan bertahan dan berhenti. Latihan: Apa tanda visual pada regplot yang menunjukkan model garis lurus tidak cocok?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan matplotlib/seaborn). Ruang subbab sebelumnya ("Penerapan matplotlib/seaborn) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan regresi berganda, residual, dan regularisasi dibahas penuh di Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan matplotlib/seaborn) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan matplotlib/seaborn) dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi alat penyaringan fitur awal sebelum pemodelan.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan pairplot pada 20 kolom sekaligus sehingga menghasilkan 400 grafik mikroskopis tak terbaca.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)</h3></summary>
+  <summary><h3>D. Matriks korelasi dan heatmap yang bersih</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Matriks korelasi dan heatmap yang bersih — Menyajikan pola asosiasi dan tabel silang 2D dalam format warna yang mudah dipindai.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian contoh penerapan gagasan matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan matplotlib/seaborn).</p>
+  <p>Hasil belajar 15D: Menyajikan pola asosiasi dan tabel silang 2D dalam format warna yang mudah dipindai.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam matplotlib/seaborn) dalam contoh penerapan gagasan matplotlib/seaborn)</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>sns.heatmap(corr, annot=True, fmt='.2f', cmap='coolwarm', center=0, mask=triu), dan pemilihan palet diverging vs sequential.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matplotlib/seaborn), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: interval kepercayaan adalah margin keamanan bagi eksekutif. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Palet diverging dengan center=0 menandai korelasi nol sebagai warna netral, positif dan negatif dengan dua rona kontras.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matplotlib/seaborn).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matplotlib/seaborn), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan topeng segitiga atas np.triu() pada matriks korelasi simetris agar setiap angka hanya ditampilkan sekali; pakai palet sequential untuk tabel hitungan positif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan matplotlib/seaborn) yang memuat matplotlib/seaborn): diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada matplotlib/seaborn) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matplotlib/seaborn) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matplotlib/seaborn), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pada matriks korelasi 8 x 8 (64 sel), menerapkan mask segitiga atas dan menghapus diagonal menyisakan hanya 28 pasangan unik yang jauh lebih bersih dibaca. Latihan: Mengapa memakai palet pelangi untuk heatmap omzet dapat menipu pembaca?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan matplotlib/seaborn). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis klaster hierarkis clustermap dibahas sebagai opsi eksplorasi lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan matplotlib/seaborn) untuk dipakai pada bab berikutnya, "Model teoretis untuk matplotlib/seaborn)". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyajikan secara visual temuan korelasi Bab 8 dan tabel pivot Bab 12.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menetapkan center=0 pada palet diverging sehingga korelasi +0,1 tampak berwarna netral dan mendistorsi interpretasi.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a>; <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Kisi multi-panel (FacetGrid) untuk perbandingan antar segmen</h3></summary>
+
+  <p><strong>Brief:</strong> Kisi multi-panel (FacetGrid) untuk perbandingan antar segmen — Memecah satu pertanyaan visual menjadi beberapa sub-grafik berskala sumbu seragam menurut kategori.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 15E: Memecah satu pertanyaan visual menjadi beberapa sub-grafik berskala sumbu seragam menurut kategori.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>FacetGrid, relplot/catplot dengan parameter col, row, col_wrap, serta penyelarasan skala sumbu sharex/sharey.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skala sumbu seragam (default sharey=True) memungkinkan perbandingan visual langsung tinggi kurva antar sub-panel.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Batasi jumlah facet pada 6–12 panel; gunakan col_wrap agar grid mengalir rapi secara vertikal pada halaman laporan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memplot tren konversi harian di 6 wilayah menggunakan sns.relplot(..., col='wilayah', col_wrap=3, kind='line') segera menyorot wilayah mana yang stagnan dibanding rata-rata nasional. Latihan: Kapan sharey=False justru tepat digunakan pada kisi multi-panel?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas visualisasi interaktif berbasis Plotly atau Bokeh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengungkap efek interaksi dan paradoks Simpson antar segmen (Bab 16).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mematikan penyelarasan sumbu y tanpa catatan jelas sehingga pembaca mengira volume panel kecil setara panel besar.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Model teoretis untuk matplotlib/seaborn)</h2></summary>
+<summary><h2>Bab 16: Alur Kerja EDA Sistematis: Univariat hingga Multivariat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar matplotlib/seaborn); Bukti, data, dan contoh pendukung matplotlib/seaborn); Penerapan matplotlib/seaborn) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk matplotlib/seaborn) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian model teoretis untuk matplotlib/seaborn). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matplotlib/seaborn) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian matplotlib/seaborn) dalam model teoretis untuk matplotlib/seaborn)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matplotlib/seaborn) meletakkan bekal bagi seluruh rangkaian model teoretis untuk matplotlib/seaborn). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini merangkai seluruh alat NumPy, pandas, Matplotlib, dan seaborn menjadi satu protokol analisis terstruktur untuk membongkar pola nyata sekaligus menghindari bias.</p>
 
   <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar matplotlib/seaborn)</h3></summary>
+  <summary><h3>A. Audit univariat menyeluruh untuk numerik dan kategorikal</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Audit univariat menyeluruh untuk numerik dan kategorikal — Memeriksa distribusi, kelengkapan, dan kejanggalan setiap kolom tunggal sebelum mengaitkan antar kolom.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian model teoretis untuk matplotlib/seaborn). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matplotlib/seaborn) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 16A: Memeriksa distribusi, kelengkapan, dan kejanggalan setiap kolom tunggal sebelum mengaitkan antar kolom.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk matplotlib/seaborn)</li>
-    <li>Pokok hubungan dasar matplotlib/seaborn) pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Profil otomatis per kolom: tipe data, % null, kardinalitas, min/Q1/median/Q3/max, mean/std, dan frekuensi kategori teratas.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matplotlib/seaborn), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kolom konstan (nunique == 1) atau kolom dengan null &gt; 80% umumnya tidak informatif tanpa sumber pemulihan tambahan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matplotlib/seaborn).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matplotlib/seaborn), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Buat fungsi ringkas profil_kolom(df) dan periksa daftar kolom yang berpotensi bermasalah terlebih dahulu sebelum menggali korelasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk matplotlib/seaborn) yang memuat matplotlib/seaborn): diketahui dan ditanyakan ditulis lebih dulu, pakem klasifikasi memprediksi kategori; regresi memprediksi angka diterapkan pada matplotlib/seaborn) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matplotlib/seaborn) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matplotlib/seaborn), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Audit univariat terhadap 18 kolom data pinjaman langsung menemukan kolom 'tgl_lunas' kosong 72% (wajar karena pinjaman aktif) dan kolom 'kode_cabang' memuat nilai '999' sebagai kode tak dikenal. Latihan: Tentukan daftar 5 metrik wajib untuk profil kolom numerik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk matplotlib/seaborn). Ruang subbab sebelumnya ("Pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas perkakas auto-EDA pihak ketiga yang menyembunyikan logika kode.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian matplotlib/seaborn) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem ANOVA membandingkan rata-rata lebih dari dua kelompok dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi tahap pertama protokol lengkap yang dipraktikkan pada Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada matplotlib/seaborn) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (uji chi-kuadrat menguji hubungan variabel kategorikal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melompati audit univariat dan langsung membuat heatmap korelasi dari data yang masih memuat kode -999.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung matplotlib/seaborn)</h3></summary>
+  <summary><h3>B. Analisis bivariat dan perbandingan antar segmen</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian model teoretis untuk matplotlib/seaborn). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matplotlib/seaborn) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam model teoretis untuk matplotlib/seaborn)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung matplotlib/seaborn) pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Pembaca dikenalkan pada kosakata pokoknya — matplotlib/seaborn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk matplotlib/seaborn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk matplotlib/seaborn). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar matplotlib/seaborn)") dan subbab berikutnya ("Penerapan matplotlib/seaborn) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan matplotlib/seaborn) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem uji chi-kuadrat menguji hubungan variabel kategorikal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan matplotlib/seaborn) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Analisis bivariat dan perbandingan antar segmen — Menguji hubungan antara variabel target dengan fitur kategorikal maupun numerik secara seimbang.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian model teoretis untuk matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk matplotlib/seaborn).</p>
+  <p>Hasil belajar 16B: Menguji hubungan antara variabel target dengan fitur kategorikal maupun numerik secara seimbang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan matplotlib/seaborn) pada kasus nyata dalam model teoretis untuk matplotlib/seaborn)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pasangan numerik-numerik (scatter + Pearson/Spearman), numerik-kategorikal (boxplot + median/IQR), kategorikal-kategorikal (crosstab % baris).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matplotlib/seaborn), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: ANOVA membandingkan rata-rata lebih dari dua kelompok. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Efek selisih relatif membandingkan (metrik_grup - metrik_baseline) / metrik_baseline.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matplotlib/seaborn).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matplotlib/seaborn), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sertakan ukuran sampel (n) pada setiap grup di samping rata-rata/median agar pembaca dapat menilai kestabilan angkanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk matplotlib/seaborn) yang memuat matplotlib/seaborn): diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada matplotlib/seaborn) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matplotlib/seaborn) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matplotlib/seaborn), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Membandingkan tingkat pembatalan pesanan antar 4 metode pembayaran menemukan COD memiliki pembatalan 14,2% (n=3.100), sedangkan QRIS hanya 2,1% (n=5.400). Latihan: Grafik apa yang paling cocok untuk pasangan fitur 'durasi_layanan' (numerik) dan 'status_churn' (biner)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk matplotlib/seaborn). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung matplotlib/seaborn)") dan subbab berikutnya ("Pertanyaan terbuka terkait matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengujian hipotesis p-value formal dibahas di Buku 19 dan Buku 21.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem interval kepercayaan adalah margin keamanan bagi eksekutif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengungkap kandidat pendorong utama bisnis sebelum pemeriksaan multivariat.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada matplotlib/seaborn) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menarik kesimpulan dari grup berisi n=4 yang kebetulan memiliki tingkat kegagalan 50%.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait matplotlib/seaborn)</h3></summary>
+  <summary><h3>C. Mewaspadai paradoks Simpson dan variabel perancu</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian model teoretis untuk matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk matplotlib/seaborn).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait matplotlib/seaborn) dalam model teoretis untuk matplotlib/seaborn)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — interval kepercayaan adalah margin keamanan bagi eksekutif. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: uji chi-kuadrat menguji hubungan variabel kategorikal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk matplotlib/seaborn). Ruang subbab sebelumnya ("Penerapan matplotlib/seaborn) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan matplotlib/seaborn) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan model teoretis untuk matplotlib/seaborn) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan matplotlib/seaborn)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Mewaspadai paradoks Simpson dan variabel perancu — Mendeteksi situasi ketika tren agregat berbalik arah setelah data dipecah menurut sub-kelompok.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian model teoretis untuk matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 16C: Mendeteksi situasi ketika tren agregat berbalik arah setelah data dipecah menurut sub-kelompok.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan matplotlib/seaborn) dalam model teoretis untuk matplotlib/seaborn)</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Agregasi tidak seimbang, variabel pengacau (confounder), dan cara memeriksanya lewat crosstab serta FacetGrid.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: klasifikasi memprediksi kategori; regresi memprediksi angka. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bila P(sukses|A, G) &gt; P(sukses|B, G) untuk setiap kelompok G, namun secara gabungan P(sukses|A) &lt; P(sukses|B), itulah paradoks Simpson.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Setiap kali menemukan perbedaan mengejutkan antar dua kelompok, pecah kembali analisis menurut minimal satu variabel konteks (wilayah, perangkat, waktu, atau segmen pelanggan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Aplikasi tampak mengalami penurunan tingkat konversi global dari 4,0% ke 3,8%, padahal konversi di desktop naik (5,0% ke 5,2%) dan di mobile naik (2,5% ke 2,6%); penyebabnya porsi trafik mobile berkonversi rendah melonjak dari 40% ke 70%. Latihan: Jelaskan langkah pandas untuk mendeteksi perubahan komposisi trafik seperti contoh tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait matplotlib/seaborn)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Diagram kausal DAG formal di luar cakupan EDA deskriptif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem data pemahaman mendahului pemodelan dalam CRISP-DM; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
+  <p>Menghubungkan kemampuan crosstab (Bab 8) dan FacetGrid (Bab 15) untuk melindungi keputusan bisnis.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada matplotlib/seaborn) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk matplotlib/seaborn). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melaporkan angka rata-rata gabungan tanpa memeriksa pergeseran bauran segmen.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
   <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam matplotlib/seaborn)</h3></summary>
+  <summary><h3>D. Analisis kohort retensi dasar dengan pandas</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Analisis kohort retensi dasar dengan pandas — Mengukur berapa persen kelompok pengguna baru yang kembali bertransaksi pada bulan-bulan berikutnya.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian model teoretis untuk matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 16D: Mengukur berapa persen kelompok pengguna baru yang kembali bertransaksi pada bulan-bulan berikutnya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam matplotlib/seaborn) dalam model teoretis untuk matplotlib/seaborn)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Penentuan bulan akuisisi (cohort_month), indeks umur kohort (cohort_index), pivot_table nunique pengguna, dan heatmap persentase.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Retensi bulan ke-k = jumlah pengguna aktif pada bulan (t_0 + k) dibagi jumlah pengguna pada bulan akuisisi t_0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan .dt.to_period('M') untuk mengelompokkan bulan akuisisi, hitung selisih bulan dari aktivitas pertama, pivot lalu bagi tiap baris dengan kolom indeks 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Kohort Januari 2026 berisi 1.000 pelanggan baru; 420 berbelanja lagi pada Februari (retensi bulan ke-1 = 42%) dan 310 pada Maret (bulan ke-2 = 31%). Latihan: Mengapa kolom terakhir tiap baris kohort pada bulan berjalan harus diberi catatan 'belum penuh'?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk matplotlib/seaborn). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model prediksi Customer Lifetime Value (CLV) probabilistik dibahas di buku lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk matplotlib/seaborn) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang matplotlib/seaborn)". Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
+  <p>Menjadi aplikasi nyata penggabungan groupby, tanggal, pivot_table, dan heatmap.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membagi seluruh kolom retensi dengan total pengguna semua bulan alih-alih ukuran awal masing-masing kohort.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
+  </details>
+
+  <details>
+  <summary><h3>E. Mencatat temuan, batasan data, dan hipotesis tindak lanjut</h3></summary>
+
+  <p><strong>Brief:</strong> Mencatat temuan, batasan data, dan hipotesis tindak lanjut — Memisahkan fakta yang terbukti di data dari dugaan sebab-akibat yang masih memerlukan eksperimen lanjutan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Hasil belajar 16E: Memisahkan fakta yang terbukti di data dari dugaan sebab-akibat yang masih memerlukan eksperimen lanjutan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Struktur log temuan: Fakta + Bukti Angka + Grafik Pendukung + Kemungkinan Bias + Rekomendasi Validasi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laporan EDA yang jujur mencantumkan jumlah baris yang dibuang, periode data, dan daftar pertanyaan yang belum terjawab.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis satu paragraf batasan data tepat sebelum ringkasan rekomendasi agar pemangku kepentingan memahami konteks kepastian temuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Temuan 'pengguna yang mengaktifkan notifikasi berbelanja 2x lebih sering' diberi catatan bahwa korelasi tersebut mungkin disebabkan bias seleksi pengguna setia, sehingga disarankan uji A/B pengingat. Latihan: Tulis 1 contoh pernyataan fakta dan 1 hipotesis lanjutan dari penurunan penjualan akhir bulan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Desain eksperimen A/B dibahas menyeluruh di Buku 21.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan kualitas menuju penulisan laporan pada Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan dugaan kausal sebagai kepastian bisnis tanpa catatan batasan sampel.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Batas keabsahan uraian tentang matplotlib/seaborn)</h2></summary>
+<summary><h2>Bab 17: Studi Kasus Industri Analis Data End-to-End</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui mekanisme matplotlib/seaborn) langkah demi langkah; Bukti, data, dan contoh pendukung matplotlib/seaborn); Salah tafsir yang lazim mengenai matplotlib/seaborn); Pertanyaan terbuka terkait matplotlib/seaborn). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang matplotlib/seaborn) sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mempraktikkan seluruh alur kerja EDA dari data mentah hingga temuan bisnis konkret pada dua skenario industri nyata.</p>
 
   <details>
-  <summary><h3>A. Mekanisme matplotlib/seaborn) langkah demi langkah</h3></summary>
+  <summary><h3>A. Studi kasus 1: persiapan dan audit dataset e-commerce multi-tabel</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Studi kasus 1: persiapan dan audit dataset e-commerce multi-tabel — Menyatukan tabel pesanan, item transaksi, pelanggan, dan produk ke satu tabel analitik bersih.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian batas keabsahan uraian tentang matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang matplotlib/seaborn).</p>
+  <p>Hasil belajar 17A: Menyatukan tabel pesanan, item transaksi, pelanggan, dan produk ke satu tabel analitik bersih.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme matplotlib/seaborn) langkah demi langkah dalam batas keabsahan uraian tentang matplotlib/seaborn)</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; dimensi hitung terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pemeriksaan skema 4 tabel, pembersihan duplikasi/retur, validasi tipe tanggal, dan rekonsiliasi omzet pasca-merge.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — uji chi-kuadrat menguji hubungan variabel kategorikal. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tingkat pembatalan = pesanan batal / total pesanan; nilai rata-rata pesanan (AOV) = total omzet bersih / jumlah pesanan sukses.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bersihkan setiap tabel terpisah dulu, validasi keunikan kunci tabel dimensi (produk, pelanggan), baru lakukan left merge ke tabel fakta item pesanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem interval kepercayaan adalah margin keamanan bagi eksekutif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dari 50.000 baris transaksi awal, audit menandai 1.200 transaksi batal dan 350 duplikat log; setelah rekonsiliasi tersisa 48.450 baris bersih senilai Rp7,26 miliar. Latihan: Buat daftar 3 pemeriksaan konsistensi harga yang perlu dijalankan setelah menggabungkan tabel item dan produk.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang matplotlib/seaborn). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas orkestrasi ETL otomatis di server cloud.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matplotlib/seaborn) meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang matplotlib/seaborn). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang matplotlib/seaborn) dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengintegrasikan teknik Bab 6, Bab 9, dan Bab 11 dalam satu alur utuh.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada matplotlib/seaborn), kekeliruan khas pembaca adalah tertukar antara matplotlib/seaborn) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Langsung menggabungkan empat tabel besar lalu membersihkan duplikat setelahnya sehingga omzet melambung ganda.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a></p>
   </details>
 
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung matplotlib/seaborn)</h3></summary>
+  <summary><h3>B. Studi kasus 1: segmentasi RFM pelanggan menggunakan pandas</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian batas keabsahan uraian tentang matplotlib/seaborn). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai matplotlib/seaborn) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang matplotlib/seaborn)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung matplotlib/seaborn) pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; dimensi hitung terkait: interval kepercayaan adalah margin keamanan bagi eksekutif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: interval kepercayaan adalah margin keamanan bagi eksekutif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang matplotlib/seaborn). Ruang subbab sebelumnya ("Mekanisme matplotlib/seaborn) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme matplotlib/seaborn) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai matplotlib/seaborn)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Studi kasus 1: segmentasi RFM pelanggan menggunakan pandas — Mengelompokkan pelanggan berdasarkan kebaruan (Recency), frekuensi (Frequency), dan nilai belanja (Monetary).</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian batas keabsahan uraian tentang matplotlib/seaborn). Pada akhir subbab, pembaca sanggup membedakan matplotlib/seaborn) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang matplotlib/seaborn).</p>
+  <p>Hasil belajar 17B: Mengelompokkan pelanggan berdasarkan kebaruan (Recency), frekuensi (Frequency), dan nilai belanja (Monetary).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai matplotlib/seaborn) dalam batas keabsahan uraian tentang matplotlib/seaborn)</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Perhitungan R, F, M via groupby, pemberian skor kuartil via qcut, dan pemetaan label segmen bisnis.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matplotlib/seaborn), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Istilah penyusunnya — matplotlib/seaborn) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang matplotlib/seaborn). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Recency = (tanggal_acuan - tanggal_belanja_terakhir).days; semakin kecil nilai R semakin aktif pelanggan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matplotlib/seaborn).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matplotlib/seaborn), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tetapkan tanggal acuan 1 hari setelah transaksi maksimum pada dataset; perhatikan kemungkinan duplikasi batas kuartil pada Frequency dengan rank(method='first').</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang matplotlib/seaborn) yang memuat matplotlib/seaborn): diketahui dan ditanyakan ditulis lebih dulu, pakem uji chi-kuadrat menguji hubungan variabel kategorikal diterapkan pada matplotlib/seaborn) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matplotlib/seaborn) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matplotlib/seaborn), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Pelanggan dengan R=4 hari (skor 4), F=9 transaksi (skor 4), dan M=Rp4,8 juta (skor 4) masuk segmen 'Juara', sedangkan R=140 hari (skor 1) masuk 'Berisiko Hilang'. Latihan: Mengapa label skor Recency perlu dibalik (4 untuk hari terkecil) dibanding Frequency dan Monetary?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang matplotlib/seaborn). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung matplotlib/seaborn)") dan subbab berikutnya ("Pertanyaan terbuka terkait matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Segmentasi klaster K-Means dibahas di buku pembelajaran mesin.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memanfaatkan groupby, tanggal, qcut, dan visualisasi distribusi secara terpadu.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada matplotlib/seaborn) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data pemahaman mendahului pemodelan dalam CRISP-DM); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan tanggal komputer hari ini (today) untuk menghitung Recency pada dataset historis tahun lalu.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait matplotlib/seaborn)</h3></summary>
+  <summary><h3>C. Studi kasus 1: pola musiman, produk pendorong, dan kanal akuisisi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Studi kasus 1: pola musiman, produk pendorong, dan kanal akuisisi — Mengevaluasi tren omzet bulanan, kontribusi Pareto 80/20 produk, serta performa tiap kanal pemasaran.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian batas keabsahan uraian tentang matplotlib/seaborn). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil matplotlib/seaborn) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 17C: Mengevaluasi tren omzet bulanan, kontribusi Pareto 80/20 produk, serta performa tiap kanal pemasaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait matplotlib/seaborn) dalam batas keabsahan uraian tentang matplotlib/seaborn)</li>
-    <li>Kerangka: nilai-p mengukur kekuatan bukti melawan hipotesis nol; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Resampling bulanan, persentase kontribusi kumulatif (cumsum), identifikasi kategori penyumbang margin, dan perbandingan AOV per kanal.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matplotlib/seaborn) dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — ANOVA membandingkan rata-rata lebih dari dua kelompok. Pembaca dikenalkan pada kosakata pokoknya — matplotlib/seaborn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang matplotlib/seaborn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kontribusi kumulatif produk ke-k = cumsum(omzet_terurut) / sum(omzet_total).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matplotlib/seaborn) bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matplotlib/seaborn) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Urutkan produk dari omzet tertinggi, hitung persentase kumulatifnya, lalu visualisasikan bersama rata-rata bergerak tren bulanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang matplotlib/seaborn) diambil kasus yang memuat matplotlib/seaborn), lalu matplotlib/seaborn) dikerjakan mengikuti pakem uji chi-kuadrat menguji hubungan variabel kategorikal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matplotlib/seaborn) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matplotlib/seaborn) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Dari 200 SKU aktif, 34 SKU teratas (17%) menyumbang tepat 80,4% dari total pendapatan kuartalan. Latihan: Mengapa melihat omzet saja tanpa margin dapat menyesatkan rekomendasi promosi produk?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang matplotlib/seaborn). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai matplotlib/seaborn)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optimasi stok dan peramalan inventori berada di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang matplotlib/seaborn) dengan pakem klasifikasi memprediksi kategori; regresi memprediksi angka; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyambungkan teknik Bab 12 dan Bab 14–15 ke pertanyaan bisnis nyata.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan omzet total antar bulan tanpa menormalisasi jumlah hari kalender (Februari vs Januari).</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang matplotlib/seaborn)</h3></summary>
+  <summary><h3>D. Studi kasus 2: EDA operasional layanan dan waktu respons (SLA)</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Studi kasus 2: EDA operasional layanan dan waktu respons (SLA) — Menganalisis tiket dukungan pelanggan, waktu tunggu, serta persentase pelanggaran target layanan.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian batas keabsahan uraian tentang matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 17D: Menganalisis tiket dukungan pelanggan, waktu tunggu, serta persentase pelanggaran target layanan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang matplotlib/seaborn) dalam batas keabsahan uraian tentang matplotlib/seaborn)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Distribusi miring waktu penyelesaian, persentil ke-50/90/95, identifikasi jam sibuk (heatmap hari x jam), dan perbandingan antar tim.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti matplotlib/seaborn) sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Unsur istilah yang menyusunnya (matplotlib/seaborn)) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang matplotlib/seaborn) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kepatuhan SLA = jumlah tiket selesai &lt;= batas_jam / total tiket selesai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur matplotlib/seaborn) diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi matplotlib/seaborn) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan median dan persentil ke-95 alih-alih rata-rata untuk waktu tunggu, serta susun heatmap jam-hari dari pivot_table untuk memetakan kebutuhan staf.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus matplotlib/seaborn) dari awal sampai akhir: rumusan soal, penerapan pakem data pemahaman mendahului pemodelan dalam CRISP-DM pada matplotlib/seaborn), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data matplotlib/seaborn) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang matplotlib/seaborn) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Rata-rata waktu respons terlihat aman (3,2 jam), namun persentil ke-95 mencapai 18,5 jam akibat antrean tiket akhir pekan tanpa staf piket. Latihan: Sebutkan 2 metrik yang perlu dipantau bersama tingkat kepatuhan SLA agar agen tidak terburu-buru menutup tiket tanpa solusi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait matplotlib/seaborn)") dan subbab berikutnya ("Sintesis sementara mengenai matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori antrean matematis (M/M/1) tidak dibahas di buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai matplotlib/seaborn)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil matplotlib/seaborn) sebagai bahan mentahnya.</p>
+  <p>Menunjukkan penerapan EDA di luar konteks penjualan ritel.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menilai performa tim layanan hanya dari rata-rata durasi sehingga menutupi ekor keluhan panjang.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Sintesis sementara mengenai matplotlib/seaborn)</h3></summary>
+  <summary><h3>E. Refleksi kualitas keputusan dan penentuan metrik pantauan lanjut</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Refleksi kualitas keputusan dan penentuan metrik pantauan lanjut — Menerjemahkan temuan dua studi kasus menjadi metrik pantauan berkala dan eksperimen verifikasi.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matplotlib/seaborn) secara tepat dalam rangkaian batas keabsahan uraian tentang matplotlib/seaborn). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matplotlib/seaborn) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hasil belajar 17E: Menerjemahkan temuan dua studi kasus menjadi metrik pantauan berkala dan eksperimen verifikasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai matplotlib/seaborn) dalam batas keabsahan uraian tentang matplotlib/seaborn)</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Membedakan metrik laporan sesaat dari KPI pantauan, penentuan ambang peringatan, dan pencatatan asumsi dataset.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah matplotlib/seaborn), dibaca persis dalam pakem kelompok Sains Data dan Statistika Terapan: uji chi-kuadrat menguji hubungan variabel kategorikal. Pembaca dikenalkan pada kosakata pokoknya — matplotlib/seaborn) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang matplotlib/seaborn), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Satu temuan prioritas sebaiknya berujung pada tepat satu rekomendasi terukur beserta pemilik tindakan dan indikator keberhasilan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: data pemahaman mendahului pemodelan dalam CRISP-DM. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks matplotlib/seaborn).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada matplotlib/seaborn), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Susun ringkasan tiga kolom: Temuan Utama, Bukti Angka/Visual, dan Langkah Uji Berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang matplotlib/seaborn) yang memuat matplotlib/seaborn): diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA membandingkan rata-rata lebih dari dua kelompok diterapkan pada matplotlib/seaborn) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada matplotlib/seaborn) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada matplotlib/seaborn), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Dari lonjakan tiket hari Senin pukul 09.00–11.00 (42% dari total mingguan), rekomendasi konkretnya menambah 2 agen paruh waktu pada jam tersebut dan memantau persentil ke-95 selama 4 minggu. Latihan: Rumuskan satu KPI pemantauan pasca-tindakan untuk segmen 'Berisiko Hilang' pada studi kasus RFM.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang matplotlib/seaborn) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang matplotlib/seaborn)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perancangan arsitektur dashboard produksi dibahas di Buku 24–26.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang matplotlib/seaborn)" sebagai bekal masuk; tanpa bekal itu, matplotlib/seaborn) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang matplotlib/seaborn) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy". Pada peta cabang Basis Data dan Sains Data, pokok ini bertumpu pada pakem klasifikasi memprediksi kategori; regresi memprediksi angka dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan bahan inti bagi pengemasan komunikasi di Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan daftar 15 grafik tanpa menyimpulkan satu tindakan prioritas yang paling berdampak.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy</h2></summary>
+<summary><h2>Bab 18: Sintesis, Pelaporan Analitik, dan Langkah Berikutnya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Eksplorasi Data: Pandas dan NumPy" (Bidang Ilmu Komputer, cabang Basis Data dan Sains Data, kelompok Sains Data dan Statistika Terapan). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini; Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; kerangka kerja terkait: nilai-p mengukur kekuatan bukti melawan hipotesis nol</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: ANOVA membandingkan rata-rata lebih dari dua kelompok. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem klasifikasi memprediksi kategori; regresi memprediksi angka; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab penutup menyatukan keterampilan teknis dengan komunikasi hasil EDA yang tajam, dokumentasi reproduksibel, serta peta belajar lanjutan di rumpun sains data.</p>
 
   <details>
-  <summary><h3>B. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
+  <summary><h3>A. Merapikan notebook eksplorasi menjadi laporan yang terbaca</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Merapikan notebook eksplorasi menjadi laporan yang terbaca — Menyusun urutan narasi dari konteks bisnis, temuan utama, hingga lampiran teknis agar mudah dipahami pembaca nonteknis.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 18A: Menyusun urutan narasi dari konteks bisnis, temuan utama, hingga lampiran teknis agar mudah dipahami pembaca nonteknis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: data pemahaman mendahului pemodelan dalam CRISP-DM; dimensi hitung terkait: ANOVA membandingkan rata-rata lebih dari dua kelompok</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pola piramida terbalik, penghapusan sel gagal atau output panjang, pemisahan kode utilitas ke file .py, dan penggunaan judul deskriptif.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Struktur laporan efektif: Ringkasan Eksekutif (3–5 kalimat) -&gt; 3 Temuan Utama dengan Grafik -&gt; Batasan Data -&gt; Langkah Lanjut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jalankan Kernel Restart &amp; Run All sebelum membagikan notebook, dan pastikan setiap grafik punya judul kesimpulan serta keterangan sumber periode data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem uji chi-kuadrat menguji hubungan variabel kategorikal pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Mengubah judul sel dari 'Plot 3' menjadi 'Retensi bulan ke-2 turun dari 38% menjadi 24% pada pengguna promo' membuat pembaca langsung menangkap inti temuan. Latihan: Susun ulang 5 poin temuan mentah menjadi satu ringkasan eksekutif 4 kalimat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pembuatan aplikasi web interaktif Streamlit atau Dash.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem interval kepercayaan adalah margin keamanan bagi eksekutif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Menutup alur proyek industri dari Bab 17 dengan standar siap presentasi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengirim notebook berantakan sepanjang 80 sel berisi traceback error dan kode coba-coba kepada manajer.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>B. Prinsip desain grafik yang jujur dan tahan salah tafsir</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Prinsip desain grafik yang jujur dan tahan salah tafsir — Mengaudit visualisasi akhir dari distorsi skala, dekorasi berlebihan, dan ambiguitas label.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 18B: Mengaudit visualisasi akhir dari distorsi skala, dekorasi berlebihan, dan ambiguitas label.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; kerangka kerja terkait: uji chi-kuadrat menguji hubungan variabel kategorikal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
+  <p>Daftar periksa kejujuran visual: sumbu nol pada batang, satuan jelas, periode waktu tercantum, ukuran sampel (n), dan warna konsisten.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rasio data-tinta (data-ink ratio) tinggi dicapai dengan menghapus bingkai ganda, efek 3D, dan garis kisi yang tidak membantu pembacaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: klasifikasi memprediksi kategori; regresi memprediksi angka. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Lakukan uji 5 detik: minta rekan membaca grafik tanpa penjelasan lisan; jika ia tidak dapat menyebutkan kesimpulan utamanya, sederhanakan teks dan warna.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Menambahkan teks 'n = 1.240 transaksi (Jan–Des 2026), satuan dalam jutaan Rupiah' di subjudul mencegah salah tafsir skala dan periode. Latihan: Sebutkan 3 cacat visual paling sering ditemui pada laporan bisnis yang dapat diperbaiki di Matplotlib.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Estetika desain grafis cetak tingkat lanjut tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Menyempurnakan keterampilan teknis dari Bab 14–15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem klasifikasi memprediksi kategori; regresi memprediksi angka, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memakai dua sumbu y dengan skala berbeda untuk memaksa dua garis yang tidak berkaitan tampak seolah berkorelasi kuat.</p>
 
+  <p><strong>Sumber:</strong> <a href="https://matplotlib.org/stable/index.html">Dokumentasi Resmi Matplotlib</a>; <a href="https://seaborn.pydata.org/">Dokumentasi Resmi seaborn</a></p>
   </details>
 
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>C. Daftar periksa etika data, privasi, dan dokumentasi asumsi</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Daftar periksa etika data, privasi, dan dokumentasi asumsi — Memastikan praktik EDA menghormati kerahasiaan data pribadi dan transparansi keterbatasan sampel.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy.</p>
+  <p>Hasil belajar 18C: Memastikan praktik EDA menghormati kerahasiaan data pribadi dan transparansi keterbatasan sampel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait sintesis dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: interval kepercayaan adalah margin keamanan bagi eksekutif; dimensi hitung terkait: klasifikasi memprediksi kategori; regresi memprediksi angka</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Anonimisasi ID/nama/email sebelum berbagi grafik atau sampel CSV, kepatuhan izin penggunaan data, dan pencatatan jejak filter.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>PII (Personally Identifiable Information) mencakup atribut yang dapat mengidentifikasi individu secara langsung atau gabungan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: klasifikasi memprediksi kategori; regresi memprediksi angka. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ganti nama/email dengan hash atau buang kolom identitas sebelum membuat tangkapan layar maupun ekspor laporan; catat semua aturan pembersihan baris.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Sebelum membagikan contoh baris anomali kepada tim produk, hapus kolom nomor telepon dan alamat email lalu gunakan ID internal teranonimisasi. Latihan: Sebutkan 3 contoh data yang wajib disamarkan sebelum notebook diunggah ke repositori publik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kajian hukum perlindungan data pribadi secara rinci dibahas pada ranah hukum dan kepatuhan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy dengan pakem uji chi-kuadrat menguji hubungan variabel kategorikal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi disiplin validasi kualitas data dari Bab 13.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengunggah berkas CSV pelanggan asli lengkap dengan nomor kontak ke repositori Git publik.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a></p>
   </details>
 
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>D. Glosarium cepat pola kode pandas dan NumPy paling sering dipakai</h3></summary>
 
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Glosarium cepat pola kode pandas dan NumPy paling sering dipakai — Merangkum perintah esensial menjadi lembar referensi satu halaman untuk mempercepat pekerjaan harian.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hasil belajar 18D: Merangkum perintah esensial menjadi lembar referensi satu halaman untuk mempercepat pekerjaan harian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: klasifikasi memprediksi kategori; regresi memprediksi angka; dimensi hitung terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pola seleksi (.loc/.iloc/query), pembersihan (isna/fillna/drop_duplicates), agregasi (groupby.agg/transform), reshape (merge/pivot_table/melt), dan plot.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Konsistensi pola (method chaining, tipe eksplisit, validasi merge) mengurangi kesalahan berulang antar proyek.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Kelompokkan potongan kode andalan ke modul helper pribadi dengan docstring singkat dan contoh uji unit sederhana.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem klasifikasi memprediksi kategori; regresi memprediksi angka sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Satu fungsi helper audit_df(df) yang mencetak shape, memori MB, % null, dan jumlah duplikat dapat menghemat waktu awal di setiap proyek baru. Latihan: Tuliskan 5 pola kode satu baris yang paling sering Anda gunakan ulang saat eksplorasi data.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan dokumentasi resmi API terbaru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy dengan pakem ANOVA membandingkan rata-rata lebih dari dua kelompok; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengikat seluruh keterampilan Bab 2–16 sebagai referensi praktis jangka panjang.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin kode dari forum tanpa memahami efek default seperti inplace, dropna, atau ddof.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
   </details>
 
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
+  <summary><h3>E. Jembatan belajar ke probabilitas, visualisasi BI, dan pemodelan</h3></summary>
 
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: uji chi-kuadrat menguji hubungan variabel kategorikal; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Sains Data dan Statistika Terapan — data pemahaman mendahului pemodelan dalam CRISP-DM. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: nilai-p mengukur kekuatan bukti melawan hipotesis nol. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem ANOVA membandingkan rata-rata lebih dari dua kelompok sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Basis Data dan Sains Data, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy dengan pakem interval kepercayaan adalah margin keamanan bagi eksekutif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
+  <p><strong>Brief:</strong> Jembatan belajar ke probabilitas, visualisasi BI, dan pemodelan — Memetakan rute pengembangan keterampilan pembaca setelah menuntaskan fondasi eksplorasi data.</p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil belajar 18E: Memetakan rute pengembangan keterampilan pembaca setelah menuntaskan fondasi eksplorasi data.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: ANOVA membandingkan rata-rata lebih dari dua kelompok; kerangka kerja terkait: data pemahaman mendahului pemodelan dalam CRISP-DM</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Kaitan EDA menuju penalaran probabilitas/Bayes (Buku 23), visualisasi bisnis/BI (Buku 24–26), serta regresi/eksperimen (Buku 20–21).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Sains Data dan Statistika Terapan: data pemahaman mendahului pemodelan dalam CRISP-DM. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>EDA yang rapi menyuplai fitur tervalidasi, asumsi sebaran, dan hipotesis bisnis bagi tahap pemodelan statistik maupun pembelajaran mesin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: uji chi-kuadrat menguji hubungan variabel kategorikal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bangun satu portofolio EDA end-to-end dengan dataset terbuka, simpan kode bersih dan laporan singkat, lalu lanjutkan ke pemodelan probabilistik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem interval kepercayaan adalah margin keamanan bagi eksekutif pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Pembaca yang telah menguasai manipulasi pandas siap melanjutkan ke Buku 23 untuk memodelkan ketidakpastian dengan teorema Bayes dan distribusi peluang, atau Buku 24 untuk membangun dashboard bisnis. Latihan: Pilih 1 dataset terbuka yang Anda minati dan susun rencana EDA 5 langkah menggunakan daftar periksa buku ini.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: eksplorasi Data: Pandas dan NumPy. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Materi detail probabilitas dan pemodelan lanjutan dibahas di buku masing-masing.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Sains Data dan Statistika Terapan. Kedudukan subbab ini pada cabang Basis Data dan Sains Data ditopang oleh pakem nilai-p mengukur kekuatan bukti melawan hipotesis nol; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+  <p>Menutup Buku 22 secara mulus menuju Buku 23 dan rumpun visualisasi data.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap selesai belajar sains data hanya setelah menguasai sintaks library tanpa melatih penalaran statistik.</p>
+
+  <p><strong>Sumber:</strong> <a href="https://www.oreilly.com/library/view/python-for-data/9781098104023/">Python for Data Analysis, 3rd Edition (Wes McKinney)</a>; <a href="https://pandas.pydata.org/docs/">Dokumentasi Resmi pandas</a>; <a href="https://numpy.org/doc/stable/">Dokumentasi Resmi NumPy</a></p>
   </details>
 
 </details>
