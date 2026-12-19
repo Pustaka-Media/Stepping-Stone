@@ -1,8 +1,8 @@
-<h1>Blueprint Buku 20 — Regresi: Linear, Logistic, dan Ridge</h1>
+<h1>Regresi: Linear, Logistic, dan Ridge</h1>
 
 <p><strong>Identitas Blueprint:</strong> Bidang <code>08. ILMU KOMPUTER</code> &rsaquo; Cabang <code>02. Basis Data dan Sains Data</code> &rsaquo; Rumpun <code>Sains Data dan Statistika Terapan</code> &rsaquo; <code>Blueprint Buku 20.md</code>.</p>
 <p><strong>Batas Cakupan:</strong> Regresi (linear: OLS, residual; logistic: sigmoid; regularisasi: ridge, lasso, elastic net; multicollinearity; VIF); aplikasi (prediksi, scoring, risiko). TIDAK membahas machine learning (dibahas di Buku 06-11, rumpun Pembelajaran Mesin Klasik)</p>
-<p><strong>Target Pembaca &amp; Prasyarat:</strong> Mahasiswa sains data, analis data, analis risiko kredit, dan praktisi statistika terapan yang telah menguasai statistik deskriptif (Buku 18) dan statistik inferensial (Buku 19) untuk membangun, mendiagnosis, dan mengevaluasi model regresi linear, logistik, serta teregularisasi.</p>
+<p><strong>Target Pembaca &amp; Prasyarat:</strong> Mahasiswa statistika/ilmu data, analis data, dan praktisi yang sudah menguasai aljabar linear dasar, kalkulus turunan parsial, statistika deskriptif, dan pemrograman Python dasar.</p>
 
 <h2>Daftar Bab Buku 20</h2>
 
@@ -29,7 +29,7 @@
   <p>Langkah pemodelan: (1) identifikasi tipe Y; (2) nyatakan E[Y|X] = f(X); (3) periksa sumber variasi epsilon; (4) ukur deviasi prediksi r = Y - f_hat(X).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika model harga sewa menghasilkan f_hat(X) = Rp4.500.000/bulan dan harga aktual Rp4.850.000, maka galat observasi r = 4.850.000 - 4.500.000 = +Rp350.000.</p>
+  <p>Jika model harga sewa menghasilkan f_hat(X) = Rp4.500.000/bulan dan harga aktual Rp4.850.000, maka galat observasi r = 4.850.000 - 4.500.000 = +Rp350.000. Latihan: Dari persamaan Y = 12 + 3X + e, hitung nilai E[Y|X=5] dan residual e jika observasi nyata bernilai Y = 31.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas konsep dasar regresi parametrik; tidak membahas regresi non-parametrik atau pohon keputusan (Buku 06-11).</p>
@@ -61,7 +61,7 @@
   <p>Bandingkan dua kriteria: (a) p-value dan interval kepercayaan koefisien untuk penjelasan; (b) galat validasi silang untuk keputusan prediksi operasional.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tim risiko memilih model linear sederhana dengan RMSE validasi 0,42 karena koefisien wajib diaudit regulator dibanding model kompleks ber-RMSE 0,40.</p>
+  <p>Tim risiko memilih model linear sederhana dengan RMSE validasi 0,42 karena koefisien wajib diaudit regulator dibanding model kompleks ber-RMSE 0,40. Latihan: Tentukan apakah target &#x27;memprediksi keterlambatan kirim&#x27; atau &#x27;mengukur efek diskon 10% terhadap omzet&#x27; bersifat prediktif atau eksplanatori, lalu sebutkan 1 metrik utama masing-masing.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan pipeline MLOps produksi; fokus pada keputusan desain statistik.</p>
@@ -93,7 +93,7 @@
   <p>Pohon keputusan pemilihan: jika Y kontinu tanpa kolinearitas berat gunakan OLS; jika Y biner gunakan logistik; jika p besar atau VIF tinggi tambahkan penalti L2/L1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dataset gagal bayar (Y in {0,1}, n=10.000, p=25) diarahkan ke regresi logistik teregularisasi, bukan OLS biasa.</p>
+  <p>Dataset gagal bayar (Y in {0,1}, n=10.000, p=25) diarahkan ke regresi logistik teregularisasi, bukan OLS biasa. Latihan: Klasifikasikan 3 kasus (estimasi harga rumah, peluang gagal bayar biner, dan regresi dengan 120 fitur berkorelasi pada n = 100) ke model linear, logistik, atau teregularisasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas multinomial neural network, SVM, atau random forest (Buku 06-11).</p>
@@ -125,7 +125,7 @@
   <p>Urutan wajib: (1) split 80/20 atau 70/30; (2) fit scaler hanya pada train; (3) estimasi model; (4) audit residual/VIF; (5) evaluasi akhir pada test.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari 1.000 baris data transaksi, 800 baris masuk set latih dan 200 baris masuk set uji; rata-rata normalisasi x dihitung murni dari 800 baris latih.</p>
+  <p>Dari 1.000 baris data transaksi, 800 baris masuk set latih dan 200 baris masuk set uji; rata-rata normalisasi x dihitung murni dari 800 baris latih. Latihan: Susun urutan 5 tahap alur kerja pada dataset n = 1.000 agar standardisasi fitur tidak membocorkan informasi data uji.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas orkestrasi data warehouse (Buku 15) atau data quality pipeline (Buku 17).</p>
@@ -157,7 +157,7 @@
   <p>Prosedur audit domain: (1) periksa min-max tiap prediktor; (2) tandai input baru di luar rentang; (3) laporkan ketidakpastian ekstra jika terpaksa diprediksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Model biaya pengiriman yang dilatih untuk jarak 5-150 km ditandai berisiko saat dipakai memprediksi pengiriman 600 km tanpa validasi tambahan.</p>
+  <p>Model biaya pengiriman yang dilatih untuk jarak 5-150 km ditandai berisiko saat dipakai memprediksi pengiriman 600 km tanpa validasi tambahan. Latihan: Sebuah model skor kredit menunjukkan rasio persetujuan 80% pada kelompok A dan 56% pada kelompok B; hitung disparitas rasio persetujuannya dan usulkan 1 langkah mitigasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas regulasi privasi data spesifik atau tata kelola hukum kecerdasan buatan secara mendalam.</p>
@@ -196,7 +196,7 @@
   <p>Interpretasikan b_1 sebagai rata-rata perubahan Y untuk setiap kenaikan 1 satuan x; periksa apakah x = 0 berada dalam domain data yang masuk akal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Persamaan y_hat = 120 + 8,5x (harga dalam jutaan rupiah, luas x dalam m^2) berarti setiap tambahan 10 m^2 menaikkan estimasi harga sebesar Rp85 juta.</p>
+  <p>Persamaan y_hat = 120 + 8,5x (harga dalam jutaan rupiah, luas x dalam m^2) berarti setiap tambahan 10 m^2 menaikkan estimasi harga sebesar Rp85 juta. Latihan: Jika garis regresi harga (juta Rp) adalah Y_hat = 150 + 4,2X dengan X luas (m^2), hitung prediksi untuk X = 60 dan jelaskan arti koefisien 4,2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Terbatas pada satu variabel prediktor numerik; perluasan multivariabel dibahas di Bab 4.</p>
@@ -228,7 +228,7 @@
   <p>Langkah hitung: (1) hitung x_bar dan y_bar; (2) hitung S_xx = sum (x_i - x_bar)^2 dan S_xy = sum (x_i - x_bar)(y_i - y_bar); (3) hitung b_1 = S_xy / S_xx dan b_0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan x_bar = 4, y_bar = 10, S_xx = 10, S_xy = 25, diperoleh b_1 = 25 / 10 = 2,5 dan b_0 = 10 - 2,5(4) = 0.</p>
+  <p>Dengan x_bar = 4, y_bar = 10, S_xx = 10, S_xy = 25, diperoleh b_1 = 25 / 10 = 2,5 dan b_0 = 10 - 2,5(4) = 0. Latihan: Diberikan pasangan (X,Y) = {(1,3),(2,5),(3,8)}; hitung S_xx, S_xy, b_1, dan b_0 dengan rumus OLS.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas solusi kuadrat terkecil terbobot (WLS) atau estimasi robust (M-estimator).</p>
@@ -260,7 +260,7 @@
   <p>Langkah hitung: (1) hitung TSS dan RSS; (2) pastikan ESS = TSS - RSS; (3) hitung R^2 = ESS / TSS; (4) verifikasi 0 &lt;= R^2 &lt;= 1 (bila ada intersep).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika TSS = 400 dan RSS = 64, maka ESS = 400 - 64 = 336 dan R^2 = 336 / 400 = 0,84 (84% variasi Y dijelaskan oleh model).</p>
+  <p>Jika TSS = 400 dan RSS = 64, maka ESS = 400 - 64 = 336 dan R^2 = 336 / 400 = 0,84 (84% variasi Y dijelaskan oleh model). Latihan: Jika TSS = 400 dan RSS = 96, hitung ESS dan R^2 lalu jelaskan proporsi varians yang tidak dijelaskan model.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan Adjusted R^2 untuk banyak prediktor ditempatkan pada Bab 4.</p>
@@ -292,7 +292,7 @@
   <p>Langkah: (1) bagi RSS dengan df = n - 2 (syarat n &gt; 2); (2) akar hasil untuk RSE; (3) bagi dengan sqrt(S_xx) untuk memperoleh SE(b_1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan n = 22, RSS = 80, dan S_xx = 100, diperoleh RSE = sqrt(80 / 20) = sqrt(4) = 2,0 dan SE(b_1) = 2,0 / sqrt(100) = 0,20.</p>
+  <p>Dengan n = 22, RSS = 80, dan S_xx = 100, diperoleh RSE = sqrt(80 / 20) = sqrt(4) = 2,0 dan SE(b_1) = 2,0 / sqrt(100) = 0,20. Latihan: Dengan n = 22 dan RSS = 180 pada regresi sederhana, hitung RSE dan tafsirkan besarnya galat tipikal prediksi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Asumsi homoskedastisitas diperlukan agar rumus SE klasik valid; heteroskedastisitas dibahas di Bab 6.</p>
@@ -324,7 +324,7 @@
   <p>Checklist verifikasi numerik pasca-estimasi: hitung sum e_i dan sum x_i * e_i; keduanya harus mendekati nol dalam toleransi pembulatan numerik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk residual e = [+1, -2, +1] pada x = [1, 2, 3], sum e_i = 0 dan sum x_i * e_i = 1(1) + 2(-2) + 3(1) = 0.</p>
+  <p>Untuk residual e = [+1, -2, +1] pada x = [1, 2, 3], sum e_i = 0 dan sum x_i * e_i = 1(1) + 2(-2) + 3(1) = 0. Latihan: Jika residual 4 observasi pertama adalah [-2,1; 0,8; 1,5; -0,9], hitung residual ke-5 agar jumlah residual OLS sama dengan nol.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Sifat sum e_i = 0 tidak lagi dijamin jika model dipaksa tanpa intersep (regresi melalui titik asal).</p>
@@ -363,7 +363,7 @@
   <p>Prosedur: (1) tetapkan H0: beta_1 = 0 dan alpha; (2) hitung t = b_1 / SE(b_1); (3) bandingkan |t| dengan t_{alpha/2, n-2} atau baca p-value.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika b_1 = 0,60 dan SE(b_1) = 0,20 pada n = 22 (df = 20), maka t = 0,60 / 0,20 = 3,00; pada alpha = 0,05 (t_kritis = 2,086), H0 ditolak.</p>
+  <p>Jika b_1 = 0,60 dan SE(b_1) = 0,20 pada n = 22 (df = 20), maka t = 0,60 / 0,20 = 3,00; pada alpha = 0,05 (t_kritis = 2,086), H0 ditolak. Latihan: Untuk b_1 = 2,40 dan SE(b_1) = 0,80 pada n = 32 (df = 30), hitung statistik t dan putuskan apakah H0: beta_1 = 0 ditolak pada alpha = 5%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan galat independen dan berdistribusi mendekati normal untuk validitas eksak pada sampel kecil.</p>
@@ -395,7 +395,7 @@
   <p>Langkah: (1) pilih alpha (umumnya 0,05); (2) cari t_{0,025, n-2}; (3) hitung batas bawah dan atas; (4) periksa apakah nilai 0 termuat di dalamnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan b_1 = 2,50, SE(b_1) = 0,40, dan t_{0,025, 28} = 2,048, diperoleh CI 95% = 2,50 +/- 0,819 = [1,681; 3,319].</p>
+  <p>Dengan b_1 = 2,50, SE(b_1) = 0,40, dan t_{0,025, 28} = 2,048, diperoleh CI 95% = 2,50 +/- 0,819 = [1,681; 3,319]. Latihan: Hitung interval kepercayaan 95% untuk beta_1 jika b_1 = 1,50, SE(b_1) = 0,40, dan t_kritis = 2,04.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada interval Wald/t simetris; interval bootstrap tidak dibahas mendalam di buku ini.</p>
@@ -427,7 +427,7 @@
   <p>Hitung y_hat_0 = b_0 + b_1 * x_0, lalu bentuk interval y_hat_0 +/- t_{alpha/2, n-2} * SE(y_hat_mean | x_0).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada n = 25, RSE = 4, S_xx = 100, x_bar = 10, dan x_0 = 15, SE = 4 * sqrt(1/25 + 25/100) = 4 * sqrt(0,29) = 2,154.</p>
+  <p>Pada n = 25, RSE = 4, S_xx = 100, x_bar = 10, dan x_0 = 15, SE = 4 * sqrt(1/25 + 25/100) = 4 * sqrt(0,29) = 2,154. Latihan: Pada x_0 = 10, diketahui y_hat = 50 dan SE(mean) = 1,8 dengan t_kritis = 2,0; hitung rentang interval kepercayaan 95% rata-rata bersyarat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk rata-rata subpopulasi pada x_0, bukan untuk satu individu baru.</p>
@@ -459,7 +459,7 @@
   <p>Hitung prediksi titik y_hat_0, hitung SE_pred dengan suku tambahan 1, lalu kalikan dengan t_{alpha/2, n-2}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan parameter sama seperti Subbab 3C (n=25, RSE=4, S_xx=100, x_0=15), SE_pred = 4 * sqrt(1 + 0,04 + 0,25) = 4 * sqrt(1,29) = 4,543.</p>
+  <p>Dengan parameter sama seperti Subbab 3C (n=25, RSE=4, S_xx=100, x_0=15), SE_pred = 4 * sqrt(1 + 0,04 + 0,25) = 4 * sqrt(1,29) = 4,543. Latihan: Jika RSE = 6,0 dan SE(mean) = 1,8, hitung SE(pred) dan bandingkan lebarnya terhadap interval kepercayaan rata-rata pada tingkat 95%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Sangat peka terhadap pelanggaran normalitas dan heteroskedastisitas pada ekor distribusi.</p>
@@ -491,7 +491,7 @@
   <p>Susun tabel ANOVA satu prediktor, hitung F = ESS / (RSS / (n - 2)), dan verifikasi F sama dengan kuadrat statistik t kemiringan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika ESS = 36, RSS = 80, dan n = 22 (df_res = 20), maka MSR = 36, MSE = 4, F = 9,00, tepat sama dengan t = 3,00 yang dikuadratkan.</p>
+  <p>Jika ESS = 36, RSS = 80, dan n = 22 (df_res = 20), maka MSR = 36, MSE = 4, F = 9,00, tepat sama dengan t = 3,00 yang dikuadratkan. Latihan: Sebuah regresi sederhana menghasilkan t = 3,50 untuk beta_1; hitung nilai F global yang ekuivalen dan sebutkan derajat bebasnya (df1, df2).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pada regresi berganda (Bab 4), uji F global tidak lagi sama dengan kuadrat uji-t parsial tunggal.</p>
@@ -530,7 +530,7 @@
   <p>Langkah: (1) identifikasi variabel kontrol relevan; (2) estimasi model penuh; (3) tafsirkan setiap b_j dalam konteks seluruh prediktor lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Model penjualan = 50 + 4,2(iklan_digital) + 1,8(diskon) menyatakan kenaikan 1 unit iklan digital menaikkan rata-rata penjualan 4,2 unit saat diskon tetap.</p>
+  <p>Model penjualan = 50 + 4,2(iklan_digital) + 1,8(diskon) menyatakan kenaikan 1 unit iklan digital menaikkan rata-rata penjualan 4,2 unit saat diskon tetap. Latihan: Pada model Y_hat = 20 + 3,0X_1 - 1,2X_2, hitung perubahan prediksi jika X_1 naik 4 unit sementara X_2 naik 2 unit.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membuktikan kausalitas penuh jika terdapat variabel perancu penting yang belum teramati (omitted variable bias).</p>
@@ -562,7 +562,7 @@
   <p>Prosedur verifikasi: (1) pastikan rank kolom X = p + 1; (2) pastikan n &gt; p + 1; (3) hitung kondisi matriks (condition number) sebelum inversi langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika X^T X = [[4, 0], [0, 2]] dan X^T y = [8, 6]^T, maka beta_hat = [8/4, 6/2]^T = [2, 3]^T.</p>
+  <p>Jika X^T X = [[4, 0], [0, 2]] dan X^T y = [8, 6]^T, maka beta_hat = [8/4, 6/2]^T = [2, 3]^T. Latihan: Diberikan matriks X berukuran 100 x 5 (termasuk kolom konstanta), tentukan dimensi X^T X, X^T y, dan vektor koefisien beta_hat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dalam praktik komputasi, dekomposisi QR atau SVD digunakan alih-alih menginverskan (X^T X) secara eksplisit demi kestabilan numerik.</p>
@@ -594,7 +594,7 @@
   <p>Langkah: (1) fit model tereduksi tanpa q variabel; (2) fit model penuh; (3) hitung pengurangan RSS dibagi q; (4) bagi dengan MSE model penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada n = 100, p = 5, q = 2, RSS_red = 260, dan RSS_full = 235: numerator = (260 - 235)/2 = 12,5; MSE = 235/94 = 2,5; F = 12,5 / 2,5 = 5,00.</p>
+  <p>Pada n = 100, p = 5, q = 2, RSS_red = 260, dan RSS_full = 235: numerator = (260 - 235)/2 = 12,5; MSE = 235/94 = 2,5; F = 12,5 / 2,5 = 5,00. Latihan: Model tereduksi (p_r = 2) punya RSS = 520 dan model penuh (p_f = 5) punya RSS = 460 dengan n = 66; hitung statistik F parsial.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya valid jika model tereduksi benar-benar bersarang (subset) di dalam model penuh pada sampel yang identik.</p>
@@ -626,7 +626,7 @@
   <p>Bandingkan model pada dataset yang sama: pilih R^2_adj lebih tinggi atau AIC/BIC lebih rendah; catat BIC menghukum kompleksitas lebih berat saat n &gt; 7.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Model dengan n = 50, p = 4, R^2 = 0,80 menghasilkan R^2_adj = 1 - (0,20 * 49 / 45) = 1 - 0,2178 = 0,7822.</p>
+  <p>Model dengan n = 50, p = 4, R^2 = 0,80 menghasilkan R^2_adj = 1 - (0,20 * 49 / 45) = 1 - 0,2178 = 0,7822. Latihan: Bandingkan Model A (R^2 = 0,72; p = 3) dan Model B (R^2 = 0,73; p = 10) pada n = 50 dengan menghitung Adjusted R^2 keduanya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>AIC dan BIC hanya valid untuk perbandingan antar-model yang memiliki variabel respons Y dan transformasi yang identik.</p>
@@ -658,7 +658,7 @@
   <p>Evaluasi tanda bias: kalikan tanda dugaan beta_2 dengan tanda korelasi antara x_1 dan x_2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika beta_2 = +3,0 dan delta_12 = +0,5, maka bias yang merembes ke estimasi b_1 adalah +3,0 * 0,5 = +1,5 (overestimasi).</p>
+  <p>Jika beta_2 = +3,0 dan delta_12 = +0,5, maka bias yang merembes ke estimasi b_1 adalah +3,0 * 0,5 = +1,5 (overestimasi). Latihan: Jika beta_2 &gt; 0 dan korelasi antara X_1 dan X_2 bernilai negatif, tentukan arah bias koefisien X_1 ketika X_2 dihilangkan dari model.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup metode variabel instrumen (IV) atau regresi panel ekonometrika lanjut.</p>
@@ -697,7 +697,7 @@
   <p>Langkah: (1) pilih baseline yang bermakna; (2) bentuk k - 1 kolom dummy; (3) pastikan tidak ada kolinearitas eksak dengan kolom konstanta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk variabel wilayah (Barat, Tengah, Timur), jadikan Barat baseline; koefisien d_Tengah = +12 berarti rata-rata Tengah 12 unit di atas Barat.</p>
+  <p>Untuk variabel wilayah (Barat, Tengah, Timur), jadikan Barat baseline; koefisien d_Tengah = +12 berarti rata-rata Tengah 12 unit di atas Barat. Latihan: Untuk variabel &#x27;wilayah&#x27; dengan 4 kategori (Barat, Tengah, Timur, Utara), berapa banyak kolom dummy yang dibutuhkan pada model berintersep dan jelaskan maknanya jika seluruh dummy bernilai 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pada model Ridge/Lasso (Bab 13-14), seluruh k kolom sering dipertahankan karena penalti menghilangkan singularitas, tetapi penafsiran tetap bergantung baseline.</p>
@@ -729,7 +729,7 @@
   <p>Langkah: (1) selalu sertakan x dan d sebagai efek utama; (2) tambahkan x*d; (3) uji H0: beta_3 = 0 untuk memutuskan apakah kemiringan berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika model = 10 + 2x + 5d + 1,5(x*d), maka saat d=1 persamaannya menjadi 15 + 3,5x (intersep naik 5, kemiringan naik 1,5).</p>
+  <p>Jika model = 10 + 2x + 5d + 1,5(x*d), maka saat d=1 persamaannya menjadi 15 + 3,5x (intersep naik 5, kemiringan naik 1,5). Latihan: Pada Y_hat = 10 + 2X + 4D + 1,5(X*D), hitung kemiringan garis terhadap X saat D = 0 dan saat D = 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hindari menambah interaksi orde tinggi yang tidak didukung teori karena cepat menghabiskan derajat bebas.</p>
@@ -761,7 +761,7 @@
   <p>Langkah: (1) kurangkan rata-rata masing-masing prediktor; (2) bentuk suku perkalian dari variabel terpusat; (3) evaluasi efek marginal dY/dx_1 = b_1 + b_3 x_{2c}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika b_1 = 2,0 dan b_3 = 0,5, maka pada x_{2c} = +4, efek marginal x_1 adalah 2,0 + 0,5(4) = 4,0.</p>
+  <p>Jika b_1 = 2,0 dan b_3 = 0,5, maka pada x_{2c} = +4, efek marginal x_1 adalah 2,0 + 0,5(4) = 4,0. Latihan: Ubah X_1 = [10, 20, 30] menjadi X_1 terpusat (X_1 - rata-rata) dan jelaskan bagaimana pemusatan mengubah interpretasi koefisien utama pada suku interaksi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mean-centering memperbaiki stabilitas interpretasi dan VIF artifisial, tetapi tidak mengubah nilai prediksi y_hat atau nilai p interaksi.</p>
@@ -793,7 +793,7 @@
   <p>Gunakan rumus eksak perubahan persen untuk log-linear: %Delta Y = 100 * (exp(beta_1) - 1) ketika |beta_1| &gt; 0,10.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika koefisien log-linear b_1 = 0,20, maka kenaikan 1 unit X menaikkan Y sebesar 100 * (exp(0,20) - 1) = 100 * (1,2214 - 1) = 22,14% (bukan 20%).</p>
+  <p>Jika koefisien log-linear b_1 = 0,20, maka kenaikan 1 unit X menaikkan Y sebesar 100 * (exp(0,20) - 1) = 100 * (1,2214 - 1) = 22,14% (bukan 20%). Latihan: Pada model log(Y) = 3,0 + 0,04X, hitung perkiraan persentase kenaikan Y ketika X naik 5 unit.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Transformasi log tidak berlaku untuk nilai nol atau negatif tanpa penanganan khusus.</p>
@@ -825,7 +825,7 @@
   <p>Gunakan polinomial derajat 2 atau 3 yang terpusat; periksa pola residual dan hindari ekstrapolasi di luar batas sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika y_hat = 10 + 8x - 0,5x^2, maka turunan pertama 8 - x = 0 memberikan puncak prediksi di x* = 8 dengan y_hat = 10 + 64 - 32 = 42.</p>
+  <p>Jika y_hat = 10 + 8x - 0,5x^2, maka turunan pertama 8 - x = 0 memberikan puncak prediksi di x* = 8 dengan y_hat = 10 + 64 - 32 = 42. Latihan: Untuk Y_hat = 5 + 8X - 0,5X^2, tentukan titik puncak X* tempat prediksi mencapai nilai maksimum.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Spline kompleks, GAM, dan kernel regression berada di luar cakupan buku ini.</p>
@@ -864,7 +864,7 @@
   <p>Audit setiap asumsi satu per satu sebelum mengandalkan p-value atau interval kepercayaan standar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika varians galat seragam sigma^2 = 9 pada seluruh level X, estimator OLS memiliki varians minimum dibanding estimator linear tak bias alternatif.</p>
+  <p>Ketika varians galat seragam sigma^2 = 9 pada seluruh level X, estimator OLS memiliki varians minimum dibanding estimator linear tak bias alternatif. Latihan: Sebutkan 1 pelanggaran asumsi Gauss-Markov yang membuat estimator OLS tetap tak bias namun tidak lagi memiliki varians minimum (tidak BLUE).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Normalitas tidak diperlukan untuk sifat BLUE, tetapi diperlukan untuk validitas eksak uji-t dan uji-F sampel kecil.</p>
@@ -896,7 +896,7 @@
   <p>Langkah: (1) plot e_i pada sumbu Y dan y_hat_i pada sumbu X; (2) tambahkan garis nol dan kurva penghalus tren; (3) jika melengkung, coba transformasi atau suku kuadratik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Residual rata-rata positif di ujung kiri dan kanan (+5) namun negatif di tengah (-6) mengindikasikan hubungan kuadratik yang belum dimodelkan.</p>
+  <p>Residual rata-rata positif di ujung kiri dan kanan (+5) namun negatif di tengah (-6) mengindikasikan hubungan kuadratik yang belum dimodelkan. Latihan: Jika residual untuk X rendah negatif, X menengah positif, dan X tinggi negatif (n = 50), diagnosis pola non-linearitas dan usulkan 1 transformasi fitur.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pengujian non-parametrik kernel secara mendalam.</p>
@@ -928,7 +928,7 @@
   <p>Langkah: (1) periksa pola corong di plot residual; (2) jalankan uji Breusch-Pagan; (3) bila p &lt; 0,05, gunakan standard error robust (misalnya HC3 di statsmodels).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada model pendapatan vs tabungan, deviasi residual melonjak dari Rp200.000 di pendapatan rendah menjadi Rp3.000.000 di pendapatan tinggi, sehingga SE klasik terlalu sempit.</p>
+  <p>Pada model pendapatan vs tabungan, deviasi residual melonjak dari Rp200.000 di pendapatan rendah menjadi Rp3.000.000 di pendapatan tinggi, sehingga SE klasik terlalu sempit. Latihan: Jika varians residual naik dari 4 pada prediksi rendah menjadi 36 pada prediksi tinggi, jelaskan dampaknya pada p-value OLS biasa dan usulkan jenis standard error pengganti.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Heteroskedastisitas tidak membuat b_hat bias, tetapi merusak validitas uji-t/F standar jika tidak dikoreksi.</p>
@@ -960,7 +960,7 @@
   <p>Periksa histogram dan Q-Q plot secara visual sebelum bergantung pada uji formal yang terlalu sensitif pada sampel besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika titik kuantil kanan atas berada jauh di atas garis diagonal, maka distribusi residual menceng kanan (ekor kanan berat) sehingga interval prediksi simetris berisiko bias.</p>
+  <p>Jika titik kuantil kanan atas berada jauh di atas garis diagonal, maka distribusi residual menceng kanan (ekor kanan berat) sehingga interval prediksi simetris berisiko bias. Latihan: Misalkan plot Q-Q residual pada n = 40 menunjukkan ekor kanan jauh di atas garis diagonal; tentukan arah kemiringan (skewness) dan 1 uji formal normalitas yang tepat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Yang wajib diperiksa adalah normalitas residual, bukan normalitas variabel mentah X atau Y.</p>
@@ -992,7 +992,7 @@
   <p>Langkah: (1) pastikan data terurut kronologis; (2) hitung DW; (3) DW jauh di bawah 2 menandakan autokorelasi positif, jauh di atas 2 negatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika korelasi residual lag-1 sebesar rho_1 = 0,60, maka perkiraan Durbin-Watson adalah DW approx 2 * (1 - 0,60) = 0,80 (peringatan autokorelasi positif kuat).</p>
+  <p>Jika korelasi residual lag-1 sebesar rho_1 = 0,60, maka perkiraan Durbin-Watson adalah DW approx 2 * (1 - 0,60) = 0,80 (peringatan autokorelasi positif kuat). Latihan: Dari statistik Durbin-Watson DW = 0,48 pada deret waktu bulanan (n = 60), hitung pendekatan korelasi lag-1 (rho_hat ≈ 1 - DW/2) dan tafsirkan arahnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pemodelan deret waktu ARIMA/SARIMAX berada di luar cakupan buku ini.</p>
@@ -1031,7 +1031,7 @@
   <p>Hitung residual terstudentisasi untuk semua baris; tandai pengamatan dengan |r_i| &gt; 3 sebagai kandidat outlier respons untuk ditinjau.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika e_i = 9,0, RSE = 2,5, dan h_ii = 0,19, maka r_i = 9,0 / (2,5 * sqrt(0,81)) = 9,0 / (2,5 * 0,9) = +4,00 (outlier kuat).</p>
+  <p>Jika e_i = 9,0, RSE = 2,5, dan h_ii = 0,19, maka r_i = 9,0 / (2,5 * sqrt(0,81)) = 9,0 / (2,5 * 0,9) = +4,00 (outlier kuat). Latihan: Jika observasi ke-15 memiliki residual terstudentisasi t_i = 3,8 pada n = 80, tentukan apakah observasi tersebut layak ditandai sebagai outlier respons.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak otomatis membuang outlier tanpa verifikasi kualitas data atau sebab fisik.</p>
@@ -1063,7 +1063,7 @@
   <p>Langkah: (1) hitung diagonal matriks H = X(X^T X)^{-1} X^T; (2) hitung ambang 2*(p+1)/n; (3) periksa observasi yang melampaui ambang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk model dengan p = 4 dan n = 100, rata-rata leverage adalah 5/100 = 0,05 dan ambang peringatan 2 * 0,05 = 0,10.</p>
+  <p>Untuk model dengan p = 4 dan n = 100, rata-rata leverage adalah 5/100 = 0,05 dan ambang peringatan 2 * 0,05 = 0,10. Latihan: Pada regresi dengan p = 4 prediktor (5 parameter termasuk intersep) dan n = 50, hitung ambang leverage umum 2(p+1)/n dan evaluasi observasi dengan h_ii = 0,28.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Titik ber-leverage tinggi belum tentu berpengaruh buruk jika letaknya masih segaris dengan pola utama data.</p>
@@ -1095,7 +1095,7 @@
   <p>Hitung D_i untuk tiap observasi; prioritaskan investigasi pada baris dengan D_i &gt; 4/n (indikasi awal) atau D_i &gt; 1 (pengaruh sangat kuat).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika p = 3 (p+1 = 4), r_i = 4,0, dan h_ii = 0,20, maka D_i = (16 / 4) * (0,20 / 0,80) = 4 * 0,25 = 1,00.</p>
+  <p>Jika p = 3 (p+1 = 4), r_i = 4,0, dan h_ii = 0,20, maka D_i = (16 / 4) * (0,20 / 0,80) = 4 * 0,25 = 1,00. Latihan: Untuk observasi dengan Cook&#x27;s Distance D_i = 1,15 pada n = 60, bandingkan terhadap ambang praktis 4/n dan 1,0 lalu tentukan prioritas pemeriksaan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Cook&#x27;s Distance mengukur pengaruh agregat; tidak merinci koefisien spesifik mana yang paling bergeser (gunakan DFBETAS).</p>
@@ -1127,7 +1127,7 @@
   <p>Langkah: (1) identifikasi baris D_i tinggi; (2) periksa |DFBETAS_ij| &gt; 2/sqrt(n); (3) dokumentasikan koefisien yang bergeser tanda atau signifikansi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada sampel n = 100, ambang peringatan DFBETAS adalah 2 / sqrt(100) = 0,20.</p>
+  <p>Pada sampel n = 100, ambang peringatan DFBETAS adalah 2 / sqrt(100) = 0,20. Latihan: Pada model dengan n = 100, hitung ambang umum |DFBETAS| &gt; 2/sqrt(n) dan evaluasi sebuah titik dengan DFBETAS = -0,31 pada koefisien X_1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perhitungan ulang eksak satu per satu mahal pada dataset jutaan baris, sehingga dipakai pendekatan analitik matriks.</p>
@@ -1159,7 +1159,7 @@
   <p>Urutan keputusan: (1) audit sumber data untuk salah ketik; (2) koreksi bila terbukti salah; (3) jika asli, laporkan model penuh dan model pembanding atau gunakan transformasi/regularisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penghapusan 1 entri salah ketik (luas rumah 5.000 m^2 alih-alih 500 m^2) mengubah b_1 dari 0,8 menjadi 4,2 dan menurunkan RSS sebesar 62%.</p>
+  <p>Penghapusan 1 entri salah ketik (luas rumah 5.000 m^2 alih-alih 500 m^2) mengubah b_1 dari 0,8 menjadi 4,2 dan menurunkan RSS sebesar 62%. Latihan: Susun 1 tabel ringkas perbandingan koefisien (dengan vs tanpa titik berpengaruh, misalnya b_1 = 2,40 vs b_1 = 1,75) untuk dokumentasi transparansi laporan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup metode regresi robust (Huber/RANSAC) secara mendalam.</p>
@@ -1198,7 +1198,7 @@
   <p>Identifikasi gejala: uji F global sangat signifikan namun hampir semua uji-t individual tidak signifikan, atau tanda koefisien berlawanan dengan teori.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Memasukkan suhu dalam Celsius dan Fahrenheit sekaligus (F = 32 + 1,8C) menciptakan multikolinearitas sempurna dan rank X berkurang satu.</p>
+  <p>Memasukkan suhu dalam Celsius dan Fahrenheit sekaligus (F = 32 + 1,8C) menciptakan multikolinearitas sempurna dan rank X berkurang satu. Latihan: Jika X_3 = 2X_1 + 3X_2 tepat tanpa galat, tentukan rank matriks X (4 kolom dengan intersep) dan jelaskan mengapa (X^T X)^(-1) tidak ada.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Multikolinearitas tidak merusak akurasi prediksi dalam rentang korelasi historis, tetapi merusak stabilitas estimasi koefisien.</p>
@@ -1230,7 +1230,7 @@
   <p>Langkah: (1) regresi bantu x_j terhadap semua prediktor lain; (2) ambil R^2_j; (3) hitung VIF_j = 1 / (1 - R^2_j); (4) evaluasi ambang (&gt; 5 sedang-tinggi, &gt; 10 berat).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika R^2_j = 0,80, maka Tolerance = 0,20 dan VIF_j = 1 / 0,20 = 5,0 (SE membengkak sqrt(5) = 2,236 kali); jika R^2_j = 0,90 maka VIF_j = 10,0.</p>
+  <p>Jika R^2_j = 0,80, maka Tolerance = 0,20 dan VIF_j = 1 / 0,20 = 5,0 (SE membengkak sqrt(5) = 2,236 kali); jika R^2_j = 0,90 maka VIF_j = 10,0. Latihan: Jika regresi pembantu prediktor X_j terhadap prediktor lain menghasilkan R_j^2 = 0,92, hitung VIF_j dan simpulkan tingkat inflasi standard error-nya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Catatan implementasi statsmodels: wajib menyertakan kolom konstanta pada matriks eksogen atau mengatur standardisasi agar VIF tidak melambung palsu.</p>
@@ -1262,7 +1262,7 @@
   <p>Langkah: (1) standardisasi seluruh kolom prediktor (mean 0, std 1); (2) hitung nilai singular via SVD; (3) evaluasi kappa(X).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika nilai singular terbesar sigma_max = 12,0 dan terkecil sigma_min = 0,3, maka kappa(X) = 12,0 / 0,3 = 40,0 (indikasi masalah pengondisian numerik).</p>
+  <p>Jika nilai singular terbesar sigma_max = 12,0 dan terkecil sigma_min = 0,3, maka kappa(X) = 12,0 / 0,3 = 40,0 (indikasi masalah pengondisian numerik). Latihan: Diketahui nilai singular terbesar sigma_max = 120 dan terkecil sigma_min = 0,8 pada matriks terstandar; hitung condition number dan nilai tingkat keparahannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membedakan sendiri variabel mana yang berpasangan tanpa dekomposisi proporsi varians.</p>
@@ -1294,7 +1294,7 @@
   <p>Uji stabilitas dengan membandingkan koefisien model pada dua subsampel acak berbeda; selisih besar mengonfirmasi instabilitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat korelasi r meningkat dari 0,0 ke 0,95, faktor pembengkakan 1 / (1 - r^2) melonjak dari 1,0 menjadi 1 / 0,0975 = 10,26 kali.</p>
+  <p>Saat korelasi r meningkat dari 0,0 ke 0,95, faktor pembengkakan 1 / (1 - r^2) melonjak dari 1,0 menjadi 1 / 0,0975 = 10,26 kali. Latihan: Ketika SE(b_1) membengkak dari 0,5 menjadi 2,5 akibat VIF = 25 sementara b_1 = 3,0, bandingkan statistik t sebelum dan sesudah multikolinearitas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik bootstrap penuh; fokus pada mekanisme analitik dan evaluasi praktis.</p>
@@ -1326,7 +1326,7 @@
   <p>Langkah: (1) identifikasi gugus VIF &gt; 5; (2) periksa apakah berasal dari definisi ulang variabel; (3) uji apakah kombinasi rasio masuk akal; (4) bila tidak, terapkan regularisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menghapus luas_tanah_kaki_persegi ketika luas_tanah_m2 sudah ada menurunkan VIF dari tak terhingga menjadi 1,2.</p>
+  <p>Menghapus luas_tanah_kaki_persegi ketika luas_tanah_m2 sudah ada menurunkan VIF dari tak terhingga menjadi 1,2. Latihan: Dua prediktor &#x27;luas tanah&#x27; dan &#x27;luas bangunan&#x27; memiliki korelasi r = 0,94 dan VIF &gt; 12; tentukan 2 opsi mitigasi domain sebelum beralih ke regularisasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>PCA/PCR (Principal Component Regression) tidak dibahas rinci di bab ini agar tetap fokus pada ruang fitur asli.</p>
@@ -1365,7 +1365,7 @@
   <p>Demonstrasikan kegagalan LPM dengan mengevaluasi nilai prediksi pada titik ekstrem x_0 di luar rentang pusat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika LPM p_hat = -0,10 + 0,04x dievaluasi pada x = 30, diperoleh p_hat = 1,10 (&gt; 1), yang tidak sah sebagai probabilitas.</p>
+  <p>Jika LPM p_hat = -0,10 + 0,04x dievaluasi pada x = 30, diperoleh p_hat = 1,10 (&gt; 1), yang tidak sah sebagai probabilitas. Latihan: Pada LPM P_hat = -0,10 + 0,03X, hitung nilai prediksi pada X = 0 dan X = 40 lalu tunjukkan mengapa keduanya melanggar batas probabilitas.</p>
 
   <h4>Batas Cakupan</h4>
   <p>LPM kadang dipakai sebagai aproksimasi cepat di tengah distribusi, tetapi bukan fokus utama bab ini.</p>
@@ -1397,7 +1397,7 @@
   <p>Langkah hitung: (1) hitung skor linear z; (2) hitung exp(-z); (3) hitung p = 1 / (1 + exp(-z)); (4) verifikasi 0 &lt; p &lt; 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk z = 0, p = 0,50; untuk z = +2,0, exp(-2) = 0,1353, sehingga p = 1 / 1,1353 = 0,8808 (88,08%).</p>
+  <p>Untuk z = 0, p = 0,50; untuk z = +2,0, exp(-2) = 0,1353, sehingga p = 1 / 1,1353 = 0,8808 (88,08%). Latihan: Hitung nilai fungsi sigmoid p = 1/(1 + exp(-z)) untuk z = -2,0, z = 0, dan z = +2,0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model logistik multikelas (softmax/multinomial) hanya disinggung ringkas sebagai perluasan.</p>
@@ -1429,7 +1429,7 @@
   <p>Konversi dua arah: dari p = 0,80 ke odds = 0,80 / 0,20 = 4,0 dan logit = ln(4,0) = 1,3863; balik dengan sigmoid(1,3863) = 0,80.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika p = 0,25, maka odds = 0,25 / 0,75 = 1/3 approx 0,3333 dan logit(0,25) = ln(1/3) = -1,0986.</p>
+  <p>Jika p = 0,25, maka odds = 0,25 / 0,75 = 1/3 approx 0,3333 dan logit(0,25) = ln(1/3) = -1,0986. Latihan: Ubah probabilitas p = 0,80 menjadi nilai odds dan log-odds (logit).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Persyaratan linearitas dalam regresi logistik berlaku pada ruang log-odds, bukan ruang probabilitas mentah.</p>
@@ -1461,7 +1461,7 @@
   <p>Audit awal: (1) periksa rasio event per variabel (EPV &gt;= 10 sebagai patokan konservatif); (2) periksa tabel silang kategori untuk sel nol; (3) gunakan regularisasi bila muncul separasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 100 data dengan hanya 10 kejadian gagal bayar (y=1), memasukkan 8 prediktor menghasilkan EPV = 10 / 8 = 1,25 (berisiko overfitting berat).</p>
+  <p>Pada 100 data dengan hanya 10 kejadian gagal bayar (y=1), memasukkan 8 prediktor menghasilkan EPV = 10 / 8 = 1,25 (berisiko overfitting berat). Latihan: Jika seluruh observasi kelas 1 memiliki X &gt; 10 dan kelas 0 memiliki X &lt;= 10, jelaskan apa yang terjadi pada estimasi MLE koefisien beta_1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas regresi Firth bias-reduction secara mendalam; mitigasi diarahkan ke regularisasi L2.</p>
@@ -1493,7 +1493,7 @@
   <p>Evaluasi: jika nilai numerik aktual penting (misalnya jumlah kerugian rupiah), modelkan dengan regresi linear; jika keputusan ya/tidak berdasarkan probabilitas, gunakan logistik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Memprediksi besar klaim asuransi (Rp) tepat memakai regresi linear/teregularisasi, sedangkan memprediksi apakah polis mengajukan klaim (ya/tidak) tepat memakai logistik.</p>
+  <p>Memprediksi besar klaim asuransi (Rp) tepat memakai regresi linear/teregularisasi, sedangkan memprediksi apakah polis mengajukan klaim (ya/tidak) tepat memakai logistik. Latihan: Pada tingkat gagal bayar 2%, bandingkan 1 kelebihan operasional regresi logistik dibanding OLS dan 1 syarat ukuran sampel minimum agar koefisien stabil.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pemodelan Tweedie atau two-part hurdle model tingkat lanjut.</p>
@@ -1532,7 +1532,7 @@
   <p>Prosedur: (1) definisikan p_i = sigmoid(x_i^T beta); (2) hitung log-loss tiap baris; (3) perbarui beta secara iteratif dengan gradien dan Hessian hingga ||Delta beta|| &lt; tol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk y = 1 dan p = 0,80, kontribusi log-loss = -ln(0,80) = 0,2231; jika p turun ke 0,20, log-loss melonjak ke -ln(0,20) = 1,6094.</p>
+  <p>Untuk y = 1 dan p = 0,80, kontribusi log-loss = -ln(0,80) = 0,2231; jika p turun ke 0,20, log-loss melonjak ke -ln(0,20) = 1,6094. Latihan: Hitung kontribusi log-loss untuk satu observasi y = 1 dengan probabilitas prediksi p_hat = 0,80 dan bandingkan jika p_hat = 0,20.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penurunan matematis Hessian multivariabel diberikan ringkas; optimasi stokastik dalam deep learning dibahas di rumpun lain.</p>
@@ -1564,7 +1564,7 @@
   <p>Hitung OR = exp(b_j), lalu nyatakan perubahan persen odds sebagai 100 * (OR - 1)% untuk kenaikan 1 satuan x_j.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika b_1 = 0,4055 dan SE = 0,10, maka OR = exp(0,4055) = 1,50 (+50% odds) dengan CI 95% = [exp(0,2095), exp(0,6015)] = [1,233; 1,825].</p>
+  <p>Jika b_1 = 0,4055 dan SE = 0,10, maka OR = exp(0,4055) = 1,50 (+50% odds) dengan CI 95% = [exp(0,2095), exp(0,6015)] = [1,233; 1,825]. Latihan: Jika koefisien log-odds suatu fitur adalah b_1 = 0,693, hitung Odds Ratio (OR) dan tafsirkan untuk kenaikan 1 unit fitur.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Odds Ratio bukan Relative Risk (RR), terutama ketika kejadian respons umum terjadi (&gt; 10%).</p>
@@ -1596,7 +1596,7 @@
   <p>Untuk taksiran cepat dampak terbesar (aturan bagi 4), bagi beta_j dengan 4; untuk estimasi akurat, rata-ratakan ME_j pada seluruh sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika beta_1 = 0,80, maka batas maksimum efek marginal di p = 0,50 adalah 0,80 * 0,25 = +0,20 (+20 poin persentase); di p = 0,10 efeknya hanya 0,80 * 0,09 = +0,072.</p>
+  <p>Jika beta_1 = 0,80, maka batas maksimum efek marginal di p = 0,50 adalah 0,80 * 0,25 = +0,20 (+20 poin persentase); di p = 0,10 efeknya hanya 0,80 * 0,09 = +0,072. Latihan: Diketahui beta_1 = 0,80 dan probabilitas prediksi pada titik rata-rata p_hat = 0,50; hitung efek marginal pada probabilitas (MEM) menggunakan beta_1 * p_hat * (1 - p_hat).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berlaku lokal untuk perubahan kecil x_j; untuk variabel dummy gunakan selisih diskrit P(Y=1|d=1) - P(Y=1|d=0).</p>
@@ -1628,7 +1628,7 @@
   <p>Untuk membandingkan model bersarang dengan q parameter tambahan, hitung selisih deviance dan bandingkan terhadap distribusi chi-square berderajat bebas q.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika l_red = -320,0 dan l_full = -314,5 dengan q = 2, maka LRT = -2 * (-320,0 - (-314,5)) = 11,0 (p &lt; 0,005 pada chi^2_2).</p>
+  <p>Jika l_red = -320,0 dan l_full = -314,5 dengan q = 2, maka LRT = -2 * (-320,0 - (-314,5)) = 11,0 (p &lt; 0,005 pada chi^2_2). Latihan: Jika Deviance model null = 400 dan Deviance model penuh = 340 dengan selisih 3 parameter, hitung statistik LRT dan bandingkan dengan chi-kuadrat kritis df=3 (7,81).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pada kasus separasi kuasi-sempurna, uji Wald dapat gagal (Hauck-Donner effect), sehingga LRT lebih tepercaya.</p>
@@ -1639,7 +1639,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menggunakan uji-t dengan derajat bebas n - p - 1 sebagai pengganti chi-square/z pada output standar logistik.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.statlearning.com/">An Introduction to Statistical Learning (ISLR/ISLP Official Site)</a>; <a href="https://www.statsmodels.org/">statsmodels Documentation (v0.15.0)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.statlearning.com/">An Introduction to Statistical Learning (ISLR/ISLP Official Site)</a>; <a href="https://www.statsmodels.org/">statsmodels Documentation</a></p>
   </details>
 
   <details>
@@ -1660,7 +1660,7 @@
   <p>Hitung l_null (hanya intersep) dan l_model, lalu hitung rasio pengurangan log-likelihood; gunakan hanya untuk membandingkan model pada data yang identik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika l_null = -500 dan l_model = -375, maka R^2_McFadden = 1 - (-375 / -500) = 1 - 0,75 = 0,25.</p>
+  <p>Jika l_null = -500 dan l_model = -375, maka R^2_McFadden = 1 - (-375 / -500) = 1 - 0,75 = 0,25. Latihan: Dengan log-likelihood model null = -200 dan model penuh = -140, hitung nilai Pseudo R^2 McFadden dan jelaskan mengapa nilainya tidak sebanding langsung dengan R^2 OLS.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak memiliki makna proporsi varians respons terjelaskan seperti R^2 pada Bab 2.</p>
@@ -1671,7 +1671,7 @@
   <h4>Kesalahan umum</h4>
   <p>Menolak model logistik ber-McFadden R^2 = 0,28 karena mengira nilai tersebut buruk dibanding standar R^2 = 0,80 di OLS.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/">statsmodels Documentation (v0.15.0)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/">statsmodels Documentation</a></p>
   </details>
 
 </details>
@@ -1699,7 +1699,7 @@
   <p>Tetapkan ambang tau (default 0,50), susun tabel 2x2 TP/FP/TN/FN, lalu hitung Precision, Recall, Specificity, dan F1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari TP = 80, FP = 20, FN = 20, TN = 880: Akurasi = 96%, Precision = 80/100 = 0,80, Recall = 80/100 = 0,80, dan F1 = 0,80.</p>
+  <p>Dari TP = 80, FP = 20, FN = 20, TN = 880: Akurasi = 96%, Precision = 80/100 = 0,80, Recall = 80/100 = 0,80, dan F1 = 0,80. Latihan: Dari TP = 40, FP = 10, FN = 20, dan TN = 130, hitung akurasi, presisi, recall, dan F1-score.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menggunakan akurasi sebagai metrik tunggal pada dataset tidak seimbang (misalnya fraud &lt; 2%).</p>
@@ -1731,7 +1731,7 @@
   <p>Urutkan skor probabilitas dari tinggi ke rendah, geser ambang tau dari 1 ke 0 untuk membentuk kurva ROC, lalu hitung luas di bawah kurva.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Model scoring dengan AUC = 0,84 berarti jika dipilih satu gagal bayar dan satu lancar secara acak, skor gagal bayar lebih tinggi 84% dari waktu.</p>
+  <p>Model scoring dengan AUC = 0,84 berarti jika dipilih satu gagal bayar dan satu lancar secara acak, skor gagal bayar lebih tinggi 84% dari waktu. Latihan: Jika suatu model menghasilkan TPR = 0,80 pada FPR = 0,20 (satu titik ambang), sketsakan posisinya relatif terhadap garis acak dan jelaskan makna ROC-AUC = 0,85.</p>
 
   <h4>Batas Cakupan</h4>
   <p>AUC tinggi tidak menjamin probabilitas terkalibrasi baik dan dapat tampak terlalu optimistis pada kelas sangat timpang.</p>
@@ -1763,7 +1763,7 @@
   <p>Ketika prevalensi kelas positif di bawah 10%, wajib laporkan kurva PR dan Average Precision bersama ROC-AUC.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada populasi fraud 1%, model acak memberi ROC-AUC = 0,50 tetapi baseline PR-AUC = 0,01; model dengan PR-AUC = 0,35 bekerja 35 kali lebih baik dari acak.</p>
+  <p>Pada populasi fraud 1%, model acak memberi ROC-AUC = 0,50 tetapi baseline PR-AUC = 0,01; model dengan PR-AUC = 0,35 bekerja 35 kali lebih baik dari acak. Latihan: Pada dataset dengan prevalensi positif 5% (95% negatif), hitung baseline PR-AUC model acak dan jelaskan mengapa PR-AUC lebih informatif dari ROC-AUC.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai PR-AUC antar-dataset berbeda tidak bisa dibandingkan langsung bila prevalensi kelas positifnya berbeda.</p>
@@ -1795,7 +1795,7 @@
   <p>Hitung kuadrat selisih tiap probabilitas dengan label y in {0, 1}, rata-ratakan, dan bandingkan terhadap baseline konstan pi*(1-pi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk p_hat = [0,9; 0,2; 0,7; 0,1] dan y = [1, 0, 1, 0], Brier = (0,01 + 0,04 + 0,09 + 0,01) / 4 = 0,15 / 4 = 0,0375.</p>
+  <p>Untuk p_hat = [0,9; 0,2; 0,7; 0,1] dan y = [1, 0, 1, 0], Brier = (0,01 + 0,04 + 0,09 + 0,01) / 4 = 0,15 / 4 = 0,0375. Latihan: Hitung Brier Score untuk 3 observasi dengan (y, p_hat) = {(1; 0,9), (0; 0,2), (1; 0,6)}.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Brier Score lebih halus terhadap prediksi ekstrem yang salah dibanding log-loss yang memberi penalti tak terbatas saat p menuju 0.</p>
@@ -1827,7 +1827,7 @@
   <p>Kelompokkan skor ke 10 bin kuantil, hitung rata-rata p_hat dan proporsi aktual y pada tiap bin, lalu plot terhadap garis diagonal y = x.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika bin prediksi rata-rata 0,30 mencatat tingkat gagal bayar aktual 0,42 (12 poin lebih tinggi), model mengalami under-prediction risiko.</p>
+  <p>Jika bin prediksi rata-rata 0,30 mencatat tingkat gagal bayar aktual 0,42 (12 poin lebih tinggi), model mengalami under-prediction risiko. Latihan: Dalam satu desil berisi 200 sampel, rata-rata prediksi probabilitas adalah 0,35 namun rasio kejadian aktual 0,22; hitung galat kalibrasi absolut pada desil tersebut dan tentukan apakah model overconfident.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Metode kalibrasi non-parametrik lanjut (isotonic regression) berada di luar lingkup buku ini.</p>
@@ -1859,7 +1859,7 @@
   <p>Langkah: (1) tetapkan biaya moneter FP dan FN bersama tim bisnis; (2) hitung tau* teoritis; (3) verifikasi total biaya pada data validasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika biaya salah menolak nasabah baik C_FP = Rp1.000.000 dan biaya meloloskan gagal bayar C_FN = Rp9.000.000, maka tau* = 1 / (1 + 9) = 0,10.</p>
+  <p>Jika biaya salah menolak nasabah baik C_FP = Rp1.000.000 dan biaya meloloskan gagal bayar C_FN = Rp9.000.000, maka tau* = 1 / (1 + 9) = 0,10. Latihan: Jika biaya False Negative (FN) adalah Rp10 juta dan biaya False Positive (FP) adalah Rp2 juta, hitung ambang probabilitas optimal teoretis p* = C_FP / (C_FP + C_FN).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perhitungan mengasumsikan probabilitas model sudah terkalibrasi dengan baik (Subbab 11E).</p>
@@ -1898,7 +1898,7 @@
   <p>Evaluasi model pada set latih dan set validasi: jika galat latih sangat kecil tetapi galat validasi besar, model berada pada rezim varians tinggi (overfitting).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika Bias = 1,0, Var = 4,0, dan Var(epsilon) = 2,0, total MSE prediksi = 1,0^2 + 4,0 + 2,0 = 7,0.</p>
+  <p>Jika Bias = 1,0, Var = 4,0, dan Var(epsilon) = 2,0, total MSE prediksi = 1,0^2 + 4,0 + 2,0 = 7,0. Latihan: Jika Bias = 1,5, Variance = 4,0, dan Irreducible Error (sigma^2) = 2,25, hitung total galat prediksi yang diharapkan (MSE).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada regresi parametrik; analisis ensemble bagging/boosting dibahas di Buku 06-11.</p>
@@ -1930,7 +1930,7 @@
   <p>Pantau rasio n/p dan selisih RMSE latih vs validasi; bila p besar atau selisih melebar tajam, wajib tambahkan penalti regularisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan n = 30 dan p = 29, OLS biasa mencapai R^2 latih = 1,00 secara matematis meskipun seluruh prediktor murni derau acak.</p>
+  <p>Dengan n = 30 dan p = 29, OLS biasa mencapai R^2 latih = 1,00 secara matematis meskipun seluruh prediktor murni derau acak. Latihan: Diberikan galat latih R^2 = 0,98 dan galat validasi silang R^2 = 0,41 pada p = 85 dan n = 95; diagnosis fenomena yang terjadi dan usulkan 2 langkah perbaikan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas double descent pada jaringan saraf dalam.</p>
@@ -1962,7 +1962,7 @@
   <p>Amati efek lambda: saat lambda = 0 solusi kembali ke OLS; saat lambda meningkat menuju tak terhingga seluruh koefisien menyusut menuju nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk beta = [3, 4], norm L1 = |3| + |4| = 7 sedangkan kuadrat norm L2 = 3^2 + 4^2 = 25.</p>
+  <p>Untuk beta = [3, 4], norm L1 = |3| + |4| = 7 sedangkan kuadrat norm L2 = 3^2 + 4^2 = 25. Latihan: Untuk vektor koefisien b = [3, -4], hitung penalti norm L1 dan kuadrat norm L2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Intersep beta_0 tidak pernah ikut dikenai penalti regularisasi agar prediksi tidak bergeser terhadap rata-rata target.</p>
@@ -1994,7 +1994,7 @@
   <p>Urutan wajib di pipeline: (1) split train-test; (2) StandardScaler fit pada X_train; (3) transform X_train dan X_test; (4) fit model teregularisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika gaji dalam rupiah (skala 10^7) dan jumlah anak (skala 10^0) tidak distandardisasi, koefisien gaji otomatis kecil sehingga nyaris tidak terkena penalti dibanding jumlah anak.</p>
+  <p>Jika gaji dalam rupiah (skala 10^7) dan jumlah anak (skala 10^0) tidak distandardisasi, koefisien gaji otomatis kecil sehingga nyaris tidak terkena penalti dibanding jumlah anak. Latihan: Fitur A berskala 0–1 (sd = 0,2) dan fitur B berskala 0–100.000 (sd = 25.000); jelaskan fitur mana yang jauh lebih berat dikenai penalti Ridge jika tidak distandardisasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Transformasi balik koefisien ke satuan asli dapat dilakukan secara aljabar untuk pelaporan bisnis.</p>
@@ -2026,7 +2026,7 @@
   <p>Langkah: (1) kunci set uji; (2) jalankan K-fold (umumnya K=5 atau K=10) di dalam set latih; (3) masukkan scaler di dalam tiap lipatan CV.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan 5-fold CV menghasilkan RMSE = [2,1; 2,3; 2,0; 2,2; 2,4], rata-rata CV RMSE = 11,0 / 5 = 2,20.</p>
+  <p>Dengan 5-fold CV menghasilkan RMSE = [2,1; 2,3; 2,0; 2,2; 2,4], rata-rata CV RMSE = 11,0 / 5 = 2,20. Latihan: Pada K = 5 fold dengan RMSE tiap fold [4,2; 3,8; 4,5; 4,0; 3,5], hitung rata-rata RMSE dan simpangan bakunya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk data deret waktu diperlukan time-series split berurutan, bukan pengacakan acak.</p>
@@ -2065,7 +2065,7 @@
   <p>Langkah: (1) pusatkan y dan standardisasi X; (2) tambahkan alpha pada diagonal X^T X; (3) selesaikan sistem linear (ideal dengan SVD atau Cholesky).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika X^T X = [[4, 0], [0, 1]], X^T y = [8, 4]^T, dan alpha = 1: diagonal menjadi [5, 2], sehingga w_hat_ridge = [8/5, 4/2]^T = [1,60; 2,00]^T (menyusut dari OLS [2, 4]).</p>
+  <p>Jika X^T X = [[4, 0], [0, 1]], X^T y = [8, 4]^T, dan alpha = 1: diagonal menjadi [5, 2], sehingga w_hat_ridge = [8/5, 4/2]^T = [1,60; 2,00]^T (menyusut dari OLS [2, 4]). Latihan: Untuk matriks diagonal X^T X = diag(4, 1) dan alpha = 2, hitung faktor penyusutan pada tiap dimensi (d_j / (d_j + alpha)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perhatikan konvensi faktor 1/(2n) di pustaka berbeda saat membandingkan besaran alpha antar-alat.</p>
@@ -2097,7 +2097,7 @@
   <p>Plot nilai tiap koefisien terhadap log(alpha) untuk memantau titik di mana arah dan proporsi koefisien mulai stabil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada desain ortogonal dengan w_OLS = 4,0 dan alpha = 3,0, koefisien Ridge menjadi 4,0 / (1 + 3,0) = 1,00.</p>
+  <p>Pada desain ortogonal dengan w_OLS = 4,0 dan alpha = 3,0, koefisien Ridge menjadi 4,0 / (1 + 3,0) = 1,00. Latihan: Jika koefisien OLS b_1 = 6,0 dan nilai eigen tunggal X^T X = 10, hitung nilai koefisien Ridge pada alpha = 2 dan alpha = 10.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ridge tidak melakukan seleksi variabel otomatis menjadi nol.</p>
@@ -2129,7 +2129,7 @@
   <p>Hitung nilai singular d_j dari X terpusat, substitusi ke rumus untuk tiap kandidat alpha, lalu amati penurunan df dari p menuju 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan dua nilai singular d_1 = 4 (d_1^2=16), d_2 = 2 (d_2^2=4), dan alpha = 4: df = 16/20 + 4/8 = 0,80 + 0,50 = 1,30 (turun dari 2,00).</p>
+  <p>Dengan dua nilai singular d_1 = 4 (d_1^2=16), d_2 = 2 (d_2^2=4), dan alpha = 4: df = 16/20 + 4/8 = 0,80 + 0,50 = 1,30 (turun dari 2,00). Latihan: Diberikan nilai eigen X^T X = {9, 4, 1} dan alpha = 1, hitung derajat bebas efektif df(alpha) = sum(lambda_j / (lambda_j + alpha)).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Komponen kecil (d_j kecil) disusutkan jauh lebih kuat dibanding komponen utama bervarians besar.</p>
@@ -2161,7 +2161,7 @@
   <p>Gunakan solver=&#x27;auto&#x27; sebagai default, beralih ke &#x27;svd&#x27; saat condition number tinggi, atau &#x27;lsqr&#x27;/&#x27;sag&#x27; untuk jutaan baris.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada matriks 500.000 baris x 5.000 kolom yang 98% kosong (sparse), solver &#x27;lsqr&#x27; menghindari pembentukan matriks X^T X padat 5.000x5.000.</p>
+  <p>Pada matriks 500.000 baris x 5.000 kolom yang 98% kosong (sparse), solver &#x27;lsqr&#x27; menghindari pembentukan matriks X^T X padat 5.000x5.000. Latihan: Pilih solver Ridge paling cocok antara &#x27;cholesky&#x27;, &#x27;sag&#x27;, dan &#x27;lsqr&#x27; untuk matriks jarang (sparse) berukuran 200.000 x 15.000 serta jelaskan alasannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Parameter sag/saga memerlukan penyetaraan skala fitur agar konvergensi terjamin cepat.</p>
@@ -2193,7 +2193,7 @@
   <p>Langkah: (1) buat grid np.logspace(-3, 4, 50); (2) jalankan RidgeCV di dalam pipeline terstandardisasi; (3) periksa apakah optimum tidak menempel di ujung grid.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika nilai alpha optimal ditemukan di 10.000 (batas atas grid), perluas grid ke 10^6 agar minimum sejati tertangkap.</p>
+  <p>Jika nilai alpha optimal ditemukan di 10.000 (batas atas grid), perluas grid ke 10^6 agar minimum sejati tertangkap. Latihan: Dari 3 kandidat alpha = [0,1; 1,0; 10,0] dengan MSE validasi silang [18,4; 16,9; 19,2], pilih alpha optimal dan sebutkan alasan memakai skala logaritmik.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk data berkelompok atau deret waktu, gunakan K-fold khusus alih-alih GCV standar.</p>
@@ -2232,7 +2232,7 @@
   <p>Bandingkan dengan Ridge: titik singgung elips kontur RSS lebih sering jatuh tepat di sudut sumbu (w_j = 0) pada kendala belah ketupat L1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika dari 30 kandidat fitur Lasso menyusutkan 22 koefisien menjadi tepat 0,0, model akhir hanya memakai 8 fitur aktif yang lebih mudah diaudit.</p>
+  <p>Jika dari 30 kandidat fitur Lasso menyusutkan 22 koefisien menjadi tepat 0,0, model akhir hanya memakai 8 fitur aktif yang lebih mudah diaudit. Latihan: Pada 10 fitur dengan hanya 3 fitur benar-benar berpengaruh, jelaskan mengapa penalti L1 dapat membuat 7 koefisien tepat bernilai 0 sementara Ridge tidak.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Sifat solusi jarang membuat Lasso unggul untuk seleksi fitur, tetapi bisa kurang stabil saat fitur sangat berkorelasi.</p>
@@ -2264,7 +2264,7 @@
   <p>Untuk tiap fitur j terstandardisasi: (1) hitung korelasi parsial rho_j terhadap residual tanpa j; (2) terapkan soft-thresholding dengan ambang alpha.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika korelasi parsial rho_j = 0,25 dan alpha = 0,10, maka w_j = 0,25 - 0,10 = 0,15; jika rho_j = 0,08 (&lt; 0,10), maka w_j = 0,00 tepat.</p>
+  <p>Jika korelasi parsial rho_j = 0,25 dan alpha = 0,10, maka w_j = 0,25 - 0,10 = 0,15; jika rho_j = 0,08 (&lt; 0,10), maka w_j = 0,00 tepat. Latihan: Hitung hasil operator soft-thresholding S(z, gamma) untuk z = 3,5, z = -1,2, dan z = 0,4 jika gamma = 1,0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk data tidak ortogonal, proses diulang hingga celah dualitas (duality gap) di bawah tol.</p>
@@ -2296,7 +2296,7 @@
   <p>Uji stabilitas seleksi fitur dengan menjalankan Lasso pada beberapa pembagian CV dan menghitung frekuensi tiap fitur terpilih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada dua fitur identik X_1 dan X_2 (r = 0,99), sampel A mungkin memilih X_1 (0,8) dan X_2 (0), sementara sampel B berbalik memilih X_1 (0) dan X_2 (0,8).</p>
+  <p>Pada dua fitur identik X_1 dan X_2 (r = 0,99), sampel A mungkin memilih X_1 (0,8) dan X_2 (0), sementara sampel B berbalik memilih X_1 (0) dan X_2 (0,8). Latihan: Jika fitur X_1 dan X_2 memiliki korelasi r = 0,98, jelaskan risiko ketidakstabilan pemilihan fitur pada Lasso dan sebutkan 1 model alternatifnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Masalah ini diselesaikan langsung oleh Elastic Net pada Bab 15.</p>
@@ -2328,7 +2328,7 @@
   <p>Langkah: (1) hitung alpha_max dari korelasi fitur-target; (2) bangun lintasan nilai alpha menurun (misalnya rasio eps = 1e-3); (3) amati urutan masuknya variabel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika n = 100 dan hasil maksimum |X_j^T (y - y_bar)| = 50, maka alpha_max = 50 / 100 = 0,50 (untuk alpha &gt;= 0,50 seluruh bobot bernilai 0).</p>
+  <p>Jika n = 100 dan hasil maksimum |X_j^T (y - y_bar)| = 50, maka alpha_max = 50 / 100 = 0,50 (untuk alpha &gt;= 0,50 seluruh bobot bernilai 0). Latihan: Diberikan n = 100 dan nilai maksimum |X_j^T y| = 150 pada data terpusat/terstandar, hitung batas atas alpha_max = (1/n) * max |X_j^T y|.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pada alpha = 0 jangan memakai kelas Lasso karena masalah konvergensi numerik; gunakan LinearRegression.</p>
@@ -2360,7 +2360,7 @@
   <p>Langkah aman: (1) gunakan separuh data untuk seleksi fitur dengan Lasso; (2) estimasi ulang OLS dan uji-t pada separuh data sisanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika fitur X_3 terpilih Lasso dengan koefisien tersusut 0,45 akibat alpha = 0,10, estimasi ulang OLS pada data baru memberi estimasi tak bias sekitar 0,55.</p>
+  <p>Jika fitur X_3 terpilih Lasso dengan koefisien tersusut 0,45 akibat alpha = 0,10, estimasi ulang OLS pada data baru memberi estimasi tak bias sekitar 0,55. Latihan: Setelah Lasso memilih 4 dari 30 fitur pada data latih, jelaskan urutan pemisahan data (sample splitting) agar inferensi OLS pasca-seleksi tidak terlalu optimistis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Uji-t standar pada data yang sama tempat Lasso dijalankan menghasilkan p-value yang terlalu optimistis.</p>
@@ -2399,7 +2399,7 @@
   <p>Gunakan l1_ratio = 1 untuk Lasso murni, mendekati 0 untuk efek Ridge, dan rentang 0,1-0,9 untuk kombinasi seimbang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika alpha = 0,20 dan l1_ratio = 0,70, bobot penalti L1 = 0,20 * 0,70 = 0,14 dan koefisien kuadrat L2 = 0,5 * 0,20 * 0,30 = 0,03.</p>
+  <p>Jika alpha = 0,20 dan l1_ratio = 0,70, bobot penalti L1 = 0,20 * 0,70 = 0,14 dan koefisien kuadrat L2 = 0,5 * 0,20 * 0,30 = 0,03. Latihan: Dengan b = [2, -3], alpha = 0,5, dan l1_ratio = 0,4, hitung total nilai penalti Elastic Net: alpha * [rho * ||b||_1 + 0,5 * (1 - rho) * ||b||_2^2].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dokumentasi scikit-learn mencatat nilai l1_ratio &lt;= 0,01 kurang andal secara numerik tanpa rangkaian alpha khusus.</p>
@@ -2431,7 +2431,7 @@
   <p>Uji grouping effect dengan membandingkan besar bobot dua fitur berkorelasi tinggi r &gt; 0,90 di bawah Lasso vs Elastic Net.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua indikator keuangan berkorelasi r = 0,95 mendapat bobot [0,52; 0,49] pada Elastic Net dibanding [0,99; 0,00] yang labil pada Lasso.</p>
+  <p>Dua indikator keuangan berkorelasi r = 0,95 mendapat bobot [0,52; 0,49] pada Elastic Net dibanding [0,99; 0,00] yang labil pada Lasso. Latihan: Jelaskan perbedaan perilaku koefisien Elastic Net (l1_ratio = 0,5) vs Lasso murni (l1_ratio = 1,0) pada 3 fitur yang saling berkorelasi r = 0,95.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hasil grouping tetap dipengaruhi penyetaraan skala fitur sebelum estimasi.</p>
@@ -2463,7 +2463,7 @@
   <p>Langkah: (1) temukan CV_min dan SE-nya pada alpha*; (2) tarik ambang horizontal CV_min + SE; (3) ambil alpha terbesar di bawah ambang tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika CV_min RMSE = 2,00 dengan SE = 0,10, batas atas adalah 2,10; jika alpha = 0,50 memberi RMSE = 2,08 dengan 6 fitur (vs 14 fitur pada alpha = 0,10), pilih alpha = 0,50.</p>
+  <p>Jika CV_min RMSE = 2,00 dengan SE = 0,10, batas atas adalah 2,10; jika alpha = 0,50 memberi RMSE = 2,08 dengan 6 fitur (vs 14 fitur pada alpha = 0,10), pilih alpha = 0,50. Latihan: Jika MSE minimum validasi silang adalah 12,0 (SE = 0,8) pada alpha = 0,1, kandidat alpha manakah yang dipilih aturan 1-SE antara alpha = 0,5 (MSE = 12,6) dan alpha = 2,0 (MSE = 13,5)?</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk kompetisi prediksi murni dengan sinyal kuat, kadang minimum absolut lebih disukai daripada one-SE rule.</p>
@@ -2486,7 +2486,7 @@
   <p>Hasil belajar 15D: Menerapkan penalti L2, L1, dan Elastic Net langsung pada fungsi biaya log-loss regresi logistik.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Perubahan parameter scikit-learn (alpha vs C yang telah dideprekasi di v1.10); hubungan C = 1/alpha; solver saga untuk Elastic Net.</p>
+  <p>Parameter regularisasi scikit-learn C = 1/alpha pada rilis stabil umum (serta penyesuaian ke alpha pada rilis terbaru yang memigrasikan antarmuka C); solver saga untuk Elastic Net.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Objektif: (1/n) * sum logloss + alpha * l1_ratio / n * ||w||_1 + 0,5 * alpha * (1 - l1_ratio) / n * ||w||_2^2.</p>
@@ -2495,7 +2495,7 @@
   <p>Gunakan parameter alpha &gt;= 0 pada versi scikit-learn modern (atau catat C = 1/alpha pada kode lama); gunakan solver=&#x27;saga&#x27; bila memakai Elastic Net.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Nilai alpha = 0,10 bersesuaian dengan C = 1 / 0,10 = 10 (regularisasi lebih lemah); alpha = 10 bersesuaian dengan C = 0,10 (regularisasi lebih kuat).</p>
+  <p>Nilai alpha = 0,10 bersesuaian dengan C = 1 / 0,10 = 10 (regularisasi lebih lemah); alpha = 10 bersesuaian dengan C = 0,10 (regularisasi lebih kuat). Latihan: Konversikan nilai kekuatan regularisasi alpha = 0,25 menjadi parameter kebalikan C pada LogisticRegression scikit-learn stabil (C = 1 / alpha) dan jelaskan arah penyusutannya saat C diperkecil.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Catatan versi sangat penting: pada scikit-learn v1.10, parameter C dinyatakan deprecated dan digantikan alpha.</p>
@@ -2527,7 +2527,7 @@
   <p>Gunakan matriks perbandingan untuk membenarkan secara tertulis mengapa satu model dipilih atas alternatif lainnya pada laporan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada studi kasus p = 40 fitur transaksi yang saling berkorelasi (VIF &gt; 15), Elastic Net mengungguli OLS (RMSE 0,68 vs 0,94) dan lebih stabil dari Lasso.</p>
+  <p>Pada studi kasus p = 40 fitur transaksi yang saling berkorelasi (VIF &gt; 15), Elastic Net mengungguli OLS (RMSE 0,68 vs 0,94) dan lebih stabil dari Lasso. Latihan: Tentukan model terbaik (OLS, Ridge, Lasso, atau Elastic Net) untuk kondisi p = 500, n = 120, fitur mengelompok dalam klaster berkorelasi tinggi, dan sertakan 1 alasannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup perbandingan langsung terhadap Gradient Boosting atau Random Forest (Buku 06-11).</p>
@@ -2566,10 +2566,10 @@
   <p>Gunakan statsmodels.formula.api (smf.ols / smf.logit) saat audit p-value dan residual dibutuhkan; gunakan sklearn.pipeline.Pipeline untuk validasi silang dan produksi skor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Lupa memanggil sm.add_constant(X) di sm.OLS(y, X) memaksa garis melewati titik (0,0) dan mengubah nilai R^2 secara drastis.</p>
+  <p>Lupa memanggil sm.add_constant(X) di sm.OLS(y, X) memaksa garis melewati titik (0,0) dan mengubah nilai R^2 secara drastis. Latihan: Pilih pustaka utama (statsmodels atau scikit-learn) untuk (a) mengaudit p-value dan interval kepercayaan kebijakan publik, serta (b) menyetel alpha dengan Pipeline untuk prediksi produksi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada Python statsmodels v0.15 dan scikit-learn v1.10; tidak membahas ekosistem R atau Julia secara terpisah.</p>
+  <p>Fokus pada pustaka Python statsmodels dan scikit-learn rilis stabil terkini (mencatat perbedaan minor parameter antar-versi bila ada); tidak membahas ekosistem R atau Julia secara terpisah.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi panduan teknis langsung bagi implementasi Bab 17 dan Bab 18.</p>
@@ -2577,7 +2577,7 @@
   <h4>Kesalahan umum</h4>
   <p>Membandingkan koefisien default LogisticRegression scikit-learn langsung dengan sm.Logit tanpa menonaktifkan penalti regularisasi.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLS.html">statsmodels Documentation: OLS Linear Regression</a>; <a href="https://www.statsmodels.org/">statsmodels Documentation (v0.15.0)</a>; <a href="https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html">scikit-learn Documentation: LogisticRegression</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLS.html">statsmodels Documentation: OLS Linear Regression</a>; <a href="https://www.statsmodels.org/">statsmodels Documentation</a>; <a href="https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html">scikit-learn Documentation: LogisticRegression</a></p>
   </details>
 
   <details>
@@ -2598,7 +2598,7 @@
   <p>Langkah: (1) definisikan formula atau matriks X dengan konstanta; (2) panggil .fit() dan cetak .summary(); (3) bandingkan SE klasik vs HC3 bila heteroskedastisitas terdeteksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada model pendapatan dengan heteroskedastisitas, SE b_1 naik dari 0,12 (klasik) menjadi 0,19 (HC3), mengubah t dari 2,50 menjadi 1,58 (tidak lagi signifikan pada 5%).</p>
+  <p>Pada model pendapatan dengan heteroskedastisitas, SE b_1 naik dari 0,12 (klasik) menjadi 0,19 (HC3), mengubah t dari 2,50 menjadi 1,58 (tidak lagi signifikan pada 5%). Latihan: Dari cuplikan output summary() dengan R^2 = 0,68, Prob(F-statistic) = 0,0002, dan Condition No. = 450, tuliskan 2 temuan utama yang wajib dilaporkan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup model campuran (MixedLM) atau deret waktu state-space statsmodels.</p>
@@ -2609,7 +2609,7 @@
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan pesan peringatan &#x27;Notes: [2] The condition number is large&#x27; pada bagian bawah tabel summary().</p>
 
-  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLS.html">statsmodels Documentation: OLS Linear Regression</a>; <a href="https://www.statsmodels.org/">statsmodels Documentation (v0.15.0)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLS.html">statsmodels Documentation: OLS Linear Regression</a>; <a href="https://www.statsmodels.org/">statsmodels Documentation</a></p>
   </details>
 
   <details>
@@ -2621,16 +2621,16 @@
   <p>Hasil belajar 16C: Mengotomatiskan pemeriksaan multikolinearitas dan observasi berpengaruh dalam satu fungsi audit.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Penggunaan variance_inflation_factor dengan parameter standardize=True; akses influence = model.get_influence().</p>
+  <p>Penggunaan variance_inflation_factor(exog, exog_idx) setelah menyertakan kolom konstanta (sm.add_constant) dan/atau menstandardisasi matriks exog bila diperlukan; akses influence = model.get_influence().</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>statsmodels.stats.outliers_influence.variance_inflation_factor(exog, exog_idx, standardize=True).</p>
+  <p>statsmodels.stats.outliers_influence.variance_inflation_factor(exog, exog_idx). Catatan kompatibilitas: standar rilis statsmodels seri 0.14.x hanya menerima (exog, exog_idx) tanpa parameter standardize; pastikan kolom konstanta ditambahkan dengan sm.add_constant sebelum menghitung VIF (beberapa rilis lebih baru dapat menyediakan opsi tambahan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Pastikan exog memuat kolom konstanta, hitung VIF tiap prediktor non-konstanta, lalu ekstrak cooks_distance dari get_influence().</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Fungsi audit menandai kolom x_3 karena VIF = 12,4 (&gt; 10) dan baris ke-47 karena Cook&#x27;s Distance = 1,18 (&gt; 1).</p>
+  <p>Fungsi audit menandai kolom x_3 karena VIF = 12,4 (&gt; 10) dan baris ke-47 karena Cook&#x27;s Distance = 1,18 (&gt; 1). Latihan: Tuliskan 3 baris kode Python yang memanggil variance_inflation_factor(X_const, i) dengan sm.add_constant(X) terlebih dahulu serta mengekstrak cooks_distance dari get_influence().</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk model logistik, VIF dari matriks eksogen memeriksa kolinearitas fitur asli, bukan matriks berbobot IRLS.</p>
@@ -2662,7 +2662,7 @@
   <p>Langkah: (1) bungkus scaler/encoder dan estimator di Pipeline; (2) jalankan GridSearchCV atau RidgeCV/ElasticNetCV; (3) evaluasi sekali saja di X_test.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menentukan param_grid = {&#x27;model__alpha&#x27;: np.logspace(-3, 3, 25)} mencari 25 titik alpha across 5-fold CV (125 fit total) tanpa kebocoran skala.</p>
+  <p>Menentukan param_grid = {&#x27;model__alpha&#x27;: np.logspace(-3, 3, 25)} mencari 25 titik alpha across 5-fold CV (125 fit total) tanpa kebocoran skala. Latihan: Rancang urutan langkah Pipeline scikit-learn berisi SimpleImputer, StandardScaler, dan RidgeCV lalu jelaskan mengapa fit() tidak boleh dipanggil pada data uji.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pelacakan eksperimen MLOps (MLflow/W&amp;B).</p>
@@ -2694,7 +2694,7 @@
   <p>Tulis skrip verifikasi yang memeriksa satu baris referensi, menguji input batas ekstrem, dan menyimpan koefisien/metadata versi paket.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Unit test gagal secara cepat ketika kolom input baru bertukar urutan atau memuat nilai tak terhingga sebelum skor kredit dikirim ke layanan produksi.</p>
+  <p>Unit test gagal secara cepat ketika kolom input baru bertukar urutan atau memuat nilai tak terhingga sebelum skor kredit dikirim ke layanan produksi. Latihan: Tuliskan 2 asersi pengujian unit (assert) untuk memastikan keluaran model probabilitas berada di rentang [0, 1] dan tidak mengandung nilai NaN.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pengujian perangkat lunak menyeluruh (CI/CD, mocking) dibahas pada rumpun Pengujian Perangkat Lunak dan QA (Buku 24-29).</p>
@@ -2733,7 +2733,7 @@
   <p>Langkah: (1) uji log(Y) untuk meredam skewness; (2) tangani fitur fasilitas dengan Elastic Net; (3) laporkan galat dalam satuan rupiah asli (RMSE/MAE).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Model log-harga properti menurunkan RMSE validasi dari Rp185 juta (OLS mentah dengan VIF 18) menjadi Rp132 juta (Elastic Net).</p>
+  <p>Model log-harga properti menurunkan RMSE validasi dari Rp185 juta (OLS mentah dengan VIF 18) menjadi Rp132 juta (Elastic Net). Latihan: Pada prediksi harga properti dengan RMSE log-harga = 0,12, perkirakan kisaran persentase galat harga pada skala asli (sekitar exp(0,12) - 1).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Peramalan deret waktu musiman ARIMA/Prophet berada di luar lingkup buku ini.</p>
@@ -2765,7 +2765,7 @@
   <p>Tentukan target skor (misalnya 600 pada odds 20:1) dan PDO (misalnya 20 poin), lalu hitung Factor = 20 / 0,6931 = 28,85 dan Offset = 600 - Factor * ln(20) = 513,56.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika odds lancar terhadap gagal bayar naik dua kali lipat dari 20:1 ke 40:1, skor kredit naik tepat sebesar 20 poin dari 600 menjadi 620.</p>
+  <p>Jika odds lancar terhadap gagal bayar naik dua kali lipat dari 20:1 ke 40:1, skor kredit naik tepat sebesar 20 poin dari 600 menjadi 620. Latihan: Dengan parameter PDO = 20, base score = 600 pada base odds = 50:1, hitung Factor = PDO / ln(2) dan Offset untuk konversi log-odds ke poin skor.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teknik binning Weight of Evidence (WoE) tingkat lanjut dibahas ringkas sebagai pelengkap standar industri perbankan.</p>
@@ -2797,7 +2797,7 @@
   <p>Hitung PD dari regresi logistik terkalibrasi, kalikan dengan estimasi LGD dan EAD tiap pinjaman, lalu bandingkan terhadap margin keuntungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk pinjaman EAD = Rp100.000.000, LGD = 40%, dan PD prediksi = 5%, Expected Loss = 0,05 * 0,40 * 100.000.000 = Rp2.000.000.</p>
+  <p>Untuk pinjaman EAD = Rp100.000.000, LGD = 40%, dan PD prediksi = 5%, Expected Loss = 0,05 * 0,40 * 100.000.000 = Rp2.000.000. Latihan: Jika PD = 0,04, LGD = 0,45, dan EAD = Rp200 juta, hitung Expected Loss (EL) per fasilitas kredit tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model estimasi LGD penuh dengan distribusi beta/two-stage berada di luar cakupan buku.</p>
@@ -2829,7 +2829,7 @@
   <p>Urutkan pelanggan dari PD/churn tertinggi, bagi menjadi 10 desil, hitung jumlah churn yang tertangkap pada 20% pelanggan teratas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika churn rata-rata 5% dan desil teratas mencatat 20% churn, maka Lift = 20% / 5% = 4,0x (empat kali lebih efisien dari target acak).</p>
+  <p>Jika churn rata-rata 5% dan desil teratas mencatat 20% churn, maka Lift = 20% / 5% = 4,0x (empat kali lebih efisien dari target acak). Latihan: Sebuah kampanye retensi menargetkan 500 pelanggan dengan peluang churn rata-rata 0,30, margin Rp1 juta/pelanggan, dan biaya insentif Rp150 ribu/pelanggan; hitung ekspektasi nilai bersih jika tingkat keberhasilan retensi 25%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pemodelan uplift/kausal kuesioner eksperimen.</p>
@@ -2861,7 +2861,7 @@
   <p>Bandingkan distribusi skor bulanan produksi terhadap distribusi validasi awal menggunakan binning kuantil tetap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika satu bin memiliki Expected = 0,10 dan Actual = 0,20, kontribusinya adalah (0,20 - 0,10) * ln(0,20 / 0,10) = +0,0693.</p>
+  <p>Jika satu bin memiliki Expected = 0,10 dan Actual = 0,20, kontribusinya adalah (0,20 - 0,10) * ln(0,20 / 0,10) = +0,0693. Latihan: Jika proporsi aktual di suatu bin adalah 0,18 dan proporsi referensi 0,10, hitung kontribusi bin tersebut terhadap PSI: (0,18 - 0,10) * ln(0,18 / 0,10).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Integrasi alerting otomatis pada pipeline data dibahas pada Buku 17.</p>
@@ -2900,7 +2900,7 @@
   <p>Langkah: (1) bangun baseline dan OLS; (2) audit VIF, Cook&#x27;s Distance, Q-Q plot, dan HC3; (3) latih Ridge/Lasso/Elastic Net via CV; (4) pilih pemenang dan uji sekali di test set.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada studi kasus p = 18 fitur, baseline RMSE = 14,5, OLS RMSE = 6,8 (tapi 4 fitur VIF &gt; 10), dan Ridge optimal RMSE = 5,4 (penurunan 20,6% dari OLS).</p>
+  <p>Pada studi kasus p = 18 fitur, baseline RMSE = 14,5, OLS RMSE = 6,8 (tapi 4 fitur VIF &gt; 10), dan Ridge optimal RMSE = 5,4 (penurunan 20,6% dari OLS). Latihan: Rancang tabel pembanding akhir 4 model (OLS, Ridge, Lasso, Elastic Net) yang mencantumkan RMSE validasi silang, jumlah fitur aktif, dan parameter regularisasi terpilih.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Seluruh langkah menggunakan pustaka statistik standar tanpa beralih ke algoritma tree-based (Buku 06-11).</p>
@@ -2932,7 +2932,7 @@
   <p>Langkah: (1) audit prevalensi dan EPV; (2) bandingkan model logistik L2/L1/Elastic Net dengan 5-fold Stratified CV; (3) laporkan ROC-AUC, PR-AUC, Brier Score, dan kurva kalibrasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Model logistik L2 terpilih meraih ROC-AUC = 0,83, PR-AUC = 0,44 (prevalensi 8%), Brier = 0,061, dan menurunkan biaya salah klasifikasi 28% pada ambang tau* = 0,15.</p>
+  <p>Model logistik L2 terpilih meraih ROC-AUC = 0,83, PR-AUC = 0,44 (prevalensi 8%), Brier = 0,061, dan menurunkan biaya salah klasifikasi 28% pada ambang tau* = 0,15. Latihan: Susun daftar periksa 4 item evaluasi akhir model regresi logistik (ROC-AUC, PR-AUC, Brier Score, dan ambang biaya optimal) beserta alasan memilih ambang tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model multikelas hanya disebut sebagai opsi ekstensi masa depan.</p>
@@ -2943,7 +2943,7 @@
   <h4>Kesalahan umum</h4>
   <p>Melaporkan ROC-AUC tinggi saja tanpa menyertakan Brier Score atau uji kalibrasi pada model risiko.</p>
 
-  <p><strong>Sumber:</strong> <a href="https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html">scikit-learn Documentation: LogisticRegression</a>; <a href="https://www.statsmodels.org/">statsmodels Documentation (v0.15.0)</a></p>
+  <p><strong>Sumber:</strong> <a href="https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html">scikit-learn Documentation: LogisticRegression</a>; <a href="https://www.statsmodels.org/">statsmodels Documentation</a></p>
   </details>
 
   <details>
@@ -2964,7 +2964,7 @@
   <p>Jalankan audit pra-rilis dengan mencentang setiap butir sebelum menyerahkan laporan kepada pemangku kepentingan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penguncian random_state = 42 serta penyimpanan tabel koefisien dan parameter scaler memungkinkan reproduksi skor tepat hingga 6 angka desimal.</p>
+  <p>Penguncian random_state = 42 serta penyimpanan tabel koefisien dan parameter scaler memungkinkan reproduksi skor tepat hingga 6 angka desimal. Latihan: Tuliskan 3 butir verifikasi reproduksibilitas (seed acak tetap, versi pustaka tercatat, dan pemisahan train/test terkunci) untuk paket eksperimen n = 5.000.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas tata kelola arsip enterprise berskala besar.</p>
@@ -2996,7 +2996,7 @@
   <p>Sertakan tiga elemen wajib di bagian depan: (1) kinerja dibanding baseline; (2) faktor pendorong utama beserta rentang ketidakpastian; (3) batas domain penerapan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ringkasan menyatakan: model memangkas potensi gagal bayar Rp1,4 miliar/kuartal dengan tingkat penolakan nasabah lancar tetap di bawah 6%.</p>
+  <p>Ringkasan menyatakan: model memangkas potensi gagal bayar Rp1,4 miliar/kuartal dengan tingkat penolakan nasabah lancar tetap di bawah 6%. Latihan: Ringkas temuan model regresi (R^2 uji = 0,74, RMSE = Rp12 juta, fitur teratas = luas &amp; lokasi) dalam 2 kalimat eksekutif non-teknis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menulis kode HTML laporan dashboard interaktif.</p>
@@ -3028,7 +3028,7 @@
   <p>Gunakan residual sistematis yang tetap kuat setelah transformasi dan interaksi sebagai kriteria objektif untuk menjajaki model non-linear pada rumpun lanjutan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Apabila hubungan antara fitur dan target berbentuk interaksi berlapis kompleks tanpa bentuk analitik jelas, tim beralih menguji Random Forest sebagai pembanding di proyek terpisah.</p>
+  <p>Apabila hubungan antara fitur dan target berbentuk interaksi berlapis kompleks tanpa bentuk analitik jelas, tim beralih menguji Random Forest sebagai pembanding di proyek terpisah. Latihan: Identifikasi 1 pola hubungan non-linear atau interaksi tingkat tinggi yang membuat tim perlu beralih dari regresi linear/logistik ke metode pohon keputusan di Buku 06–11.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menjelaskan algoritma pelatihan pohon keputusan atau SVM di buku ini demi menjaga batas cakupan ketat.</p>
