@@ -52,7 +52,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Eliminasi <em>t</em> melalui <em>dy/dx = g(x, y)/f(x, y)</em> atau hitung pasangan nilai pada <em>t</em> = 0, 1, 2 untuk melihat arah gerak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem <em>dx/dt = &minus;2x</em>, <em>dy/dt = &minus;y</em> melalui (2, 4) memberi <em>y = 2x<sup>1/2</sup></em> menuju asal. Latihan: cari persamaan orbit <em>dx/dt = x</em>, <em>dy/dt = &minus;2y</em> melalui (1, 1).</p>
+  <p>Contoh: sistem <em>dx/dt = &minus;2x</em>, <em>dy/dt = &minus;y</em> melalui (2, 4) memberi <em>y<sup>2</sup> = 8x</em> (cabang positif <em>y = 2&radic;2 x<sup>1/2</sup></em>) menuju asal. Latihan: cari persamaan orbit <em>dx/dt = x</em>, <em>dy/dt = &minus;2y</em> melalui (1, 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Menekankan interpretasi geometri; teknik faktor integrasi analitik berada di cabang Calculus.</p>
   <h4>Keterkaitan</h4>
@@ -626,7 +626,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Cari titik tempat panah pada dua sisi berseberangan menunjuk masuk sedangkan dua sisi tegak lurusnya menunjuk keluar, lalu tandai garis masuk/keluarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sistem <em>dx/dt = x</em>, <em>dy/dt = &minus;2y</em> menarik sepanjang sumbu <em>y</em> dan menolak sepanjang sumbu <em>x</em>, menghasilkan orbit hiperbolik <em>xy<sup>1/2</sup> = C</em>. Latihan: gambar empat sektor panah di sekitar (0, 0).</p>
+  <p>Contoh: sistem <em>dx/dt = x</em>, <em>dy/dt = &minus;2y</em> menarik sepanjang sumbu <em>y</em> dan menolak sepanjang sumbu <em>x</em>, menghasilkan orbit hiperbolik <em>x<sup>2</sup>y = C</em>. Latihan: gambar empat sektor panah di sekitar (0, 0).</p>
   <h4>Batas Cakupan</h4>
   <p>Teorema manifold stabil-takstabil non-linear tidak dibuktikan di buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -958,7 +958,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mulai dari menggambar nulklina dan arah panahnya, tandai titik pelana, tarik separatris dengan garis tebal berbeda, lalu arsir kedua wilayah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua wilayah arsir pada sistem persaingan menuju (3, 0) dan (0, 2) dipisahkan oleh kurva melewati (1, 1). Latihan: lengkapi arsir daerah tarikan untuk sistem <em>dx/dt = x(2 &minus; x &minus; y)</em>, <em>dy/dt = y(2 &minus; x &minus; y)</em> atau modifikasinya <em>dy/dt = y(3 &minus; 2x &minus; y)</em>.</p>
+  <p>Contoh: dua wilayah arsir pada sistem persaingan menuju (3, 0) dan (0, 2) dipisahkan oleh kurva melewati (1, 1). Latihan: lengkapi arsir daerah tarikan untuk sistem <em>dx/dt = x(2 &minus; x &minus; y)</em>, <em>dy/dt = y(3 &minus; 2x &minus; y)</em>.</p>
   <h4>Batas Cakupan</h4>
   <p>Bifurkasi yang menghilangkan salah satu daerah tarikan hanya dibahas konseptual di Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -2342,7 +2342,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan satu lembar kertas berpetak: separuh kiri untuk peta gabungan, separuh kanan untuk tabel tanda, titik tetap, dan simpulan tiga kalimat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ringkasan sistem Subbab A menyatakan keberadaan simpul tak stabil di asal, pelana di (2, 0), dan penarik berosilasi di (1, 1). Latihan: susun satu halaman penuh untuk <em>dx/dt = x(3 &minus; x &minus; y)</em>, <em>dy/dt = y(x &minus; 1)</em>.</p>
+  <p>Contoh: ringkasan sistem Subbab A menyatakan keberadaan titik pelana di asal, pelana di (2, 0), dan penarik berosilasi di (1, 1). Latihan: susun satu halaman penuh untuk <em>dx/dt = x(3 &minus; x &minus; y)</em>, <em>dy/dt = y(x &minus; 1)</em>.</p>
   <h4>Batas Cakupan</h4>
   <p>Evaluasi numerik presisi tinggi dapat dilanjutkan menggunakan perangkat komputasi.</p>
   <h4>Keterkaitan</h4>
