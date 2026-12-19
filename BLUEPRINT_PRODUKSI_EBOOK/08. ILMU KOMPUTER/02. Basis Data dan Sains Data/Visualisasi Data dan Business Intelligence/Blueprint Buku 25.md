@@ -34,7 +34,7 @@
 <h4>Tujuan</h4><p>Menjamin keakuratan angka KPI dengan mengunci tingkat rincian baris pada setiap tahap penggabungan tabel fakta dan dimensi.</p>
 <h4>Poin bahasan</h4><ul><li>Definisi kunci primer unik dan pengujian kardinalitas hubungan satu-ke-banyak atau banyak-ke-banyak.</li><li>Mekanisme terjadinya fanout yang menggandakan nilai metrik moneter saat dua tabel rincian digabungkan langsung.</li><li>Strategi pre-aggregation di dalam CTE sebelum melakukan penggabungan lintas domain fakta.</li><li>Uji paritas jumlah baris (<code>COUNT(*)</code>) dan total nilai (<code>SUM</code>) sebelum dan sesudah setiap JOIN.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Fanout (chasm/fan trap) adalah ledakan jumlah baris hasil JOIN ketika satu baris pada sisi kiri cocok dengan banyak baris pada sisi kanan sehingga metrik penjumlahan membengkak semu.</p>
-<h4>Rumus &amp; prosedur</h4><p>1. Jalankan <code>SELECT kunci, COUNT(<em>) FROM tbl GROUP BY 1 HAVING COUNT(</em>) > 1</code> untuk memverifikasi keunikan. 2. Agregasikan masing-masing tabel anak ke grain yang sama (misal per <code>customer_id, bulan</code>). 3. Gabungkan CTE hasil agregasi. 4. Bandingkan total <code>SUM(nominal)</code> sebelum dan sesudah JOIN.</p>
+<h4>Rumus &amp; prosedur</h4><p>1. Jalankan <code>SELECT kunci, COUNT(*) FROM tbl GROUP BY 1 HAVING COUNT(*) &gt; 1</code> untuk memverifikasi keunikan. 2. Agregasikan masing-masing tabel anak ke grain yang sama (misal per <code>customer_id, bulan</code>). 3. Gabungkan CTE hasil agregasi. 4. Bandingkan total <code>SUM(nominal)</code> sebelum dan sesudah JOIN.</p>
 <h4>Contoh &amp; latihan</h4><p>Satu order Rp200.000 dengan 2 item dan 2 cicilan pembayaran (Rp100.000 x 2) saat di-JOIN langsung menghasilkan 2 x 2 = 4 baris sehingga SUM(nilai_order) membengkak menjadi Rp800.000 (4x lipat). Setelah pre-aggregation per order_id, total kembali tepat Rp200.000. Latihan: audit 2 kueri multi-join dan uji paritas SUM sebelum serta sesudah agregasi.</p>
 <h4>Batas Cakupan</h4><p>Desain fisik star schema di antarmuka Power BI berada pada Buku 24; di sini fokus sepenuhnya pada kueri SQL.</p>
 <h4>Keterkaitan</h4><p>Menjadi prasyarat wajib sebelum membangun tabel metrik multidimensi di Bab 3 dan Bab 12. Sumber: Tanimura (2021, Bab 2: Preparing Data — pemeriksaan grain dan join).</p>
@@ -113,7 +113,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1. Jalankan ringkasan <code>MIN</code>, <code>P25</code>, <code>P50</code>, <code>P75</code>, <code>P95</code>, dan <code>MAX</code> pada kolom target. 2. Hitung selisih <code>P75 - P25</code> (IQR) sebagai ukuran sebaran yang tahan outlier. 3. Tandai baris di atas <code>P75 + 1.5 * IQR</code> bila diperlukan untuk tinjauan anomali. 4. Sajikan berdampingan dengan <code>AVG</code> agar pemangku kepentingan melihat kemencengan data.</p>
 <h4>Contoh &amp; latihan</h4><p>Rata-rata durasi pengiriman tercatat 3,8 hari, namun P90 mencapai 9 hari akibat beberapa rute antarpulau. Latihan: bangun kueri distribusi waktu penyelesaian tiket layanan pelanggan per kota.</p>
 <h4>Batas Cakupan</h4><p>Tidak mengulas pemodelan distribusi probabilitas teoritis atau uji normalitas statistik.</p>
-<h4>Keterkaitan</h4><p>Melengkapi analisis kinerja transaksi serta SLA di Bab 17 dan Bab 18. Sumber: BigQuery Docs (Approximate aggregate functions — APPROX_QUANTILES); PostgreSQL Docs (7.2).</p>
+<h4>Keterkaitan</h4><p>Melengkapi analisis kinerja transaksi serta SLA di Bab 17 dan Bab 18. Sumber: BigQuery Docs (Approximate aggregate functions — APPROX_QUANTILES); PostgreSQL Docs (7.2 Table Expressions — klausa agregat &amp; filter).</p>
 <h4>Kesalahan umum</h4><p>Menggunakan rata-rata tunggal sebagai target SLA sehingga mengabaikan keluhan 10% pelanggan terlambat.</p>
 </details>
 <details>
@@ -177,7 +177,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1. Sertakan <code>GROUPING(dimensi)</code> pada klausa SELECT. 2. Gunakan nilainya untuk memberi label <code>'Semua'</code> pada baris agregat tanpa mengubah data NULL asli. 3. Tambahkan kolom <code>level_id</code> berbasis <code>GROUPING_ID</code> agar dashboard dapat memisahkan baris total dari detail.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada data pelanggan, sebagian baris memiliki <code>kota IS NULL</code> karena pengguna belum mengisi alamat. Latihan: bedakan baris <code>kota IS NULL</code> asli dari subtotal nasional menggunakan <code>GROUPING(kota)</code>.</p>
 <h4>Batas Cakupan</h4><p>Dukungan sintaks <code>GROUPING_ID</code> sedikit berbeda antar dialek; fokus utama pada PostgreSQL dan ANSI SQL.</p>
-<h4>Keterkaitan</h4><p>Melengkapi desain kueri <code>ROLLUP</code> dan <code>CUBE</code> pada Bab 3B dan 3.3. Sumber: PostgreSQL Docs (7.2.4 GROUPING SETS — fungsi GROUPING dan GROUPING_ID).</p>
+<h4>Keterkaitan</h4><p>Melengkapi desain kueri <code>ROLLUP</code> dan <code>CUBE</code> pada Bab 3B dan Bab 3C. Sumber: PostgreSQL Docs (7.2.4 GROUPING SETS — fungsi GROUPING dan GROUPING_ID).</p>
 <h4>Kesalahan umum</h4><p>Menggunakan <code>COALESCE(kota, 'Total')</code> tanpa <code>GROUPING()</code> sehingga data pelanggan tanpa alamat ikut diberi label Total.</p>
 </details>
 <details>
@@ -269,7 +269,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1. Tulis anchor member yang memilih simpul akar (misal <code>parent_id IS NULL</code>). 2. Tulis recursive member yang melakukan <code>JOIN</code> dari tabel sumber ke nama CTE sendiri. 3. Tambahkan penghitung <code>depth + 1</code> dan syarat pengaman <code>WHERE depth < 20</code>. 4. Uji pada sampel pohon kecil.</p>
 <h4>Contoh &amp; latihan</h4><p>Menampilkan jalur pelaporan karyawan dari direktur utama hingga staf operasional. Latihan: tulis kueri rekursif yang mencetak ID, nama, dan level kedalaman setiap simpul.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas algoritma graf kompleks seperti shortest path berbobot atau deteksi komunitas.</p>
-<h4>Keterkaitan</h4><p>Menjadi prasyarat bagi roll-up anggaran dan hierarki wilayah pada Bab 5B hingga 5.3. Sumber: PostgreSQL Docs (7.8.2 Recursive Queries).</p>
+<h4>Keterkaitan</h4><p>Menjadi prasyarat bagi roll-up anggaran dan hierarki wilayah pada Bab 5B hingga Bab 5C. Sumber: PostgreSQL Docs (7.8.2 Recursive Queries).</p>
 <h4>Kesalahan umum</h4><p>Melupakan kondisi pengaman kedalaman pada data yang mengandung referensi melingkar sehingga kueri macet.</p>
 </details>
 <details>
@@ -395,7 +395,7 @@
 <h4>Poin bahasan</h4><ul><li><code>ROW_NUMBER()</code>: nomor urut unik berkesinambungan (1, 2, 3, 4) tanpa jeda meski ada nilai sama.</li><li><code>RANK()</code>: angka sama untuk nilai imbang dengan jeda peringkat berikutnya (1, 2, 2, 4).</li><li><code>DENSE_RANK()</code>: angka sama untuk nilai imbang tanpa jeda peringkat berikutnya (1, 2, 2, 3).</li><li>Dampak pemilihan fungsi pada laporan bonus sales dan daftar produk terlaris.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Ranking Tie Behavior adalah aturan pemberian nomor urut ketika dua atau lebih baris dalam satu partisi memiliki nilai pengurutan yang identik.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Tanyakan kepada pemilik bisnis apakah dua cabang bernilai sama berhak berbagi peringkat atau tetap diurutkan berdasarkan waktu/ID. 2. Gunakan <code>RANK()</code> untuk kompetisi standar, <code>DENSE_RANK()</code> untuk tingkat podium tanpa lompatan, dan <code>ROW_NUMBER()</code> untuk deduplikasi baris tunggal.</p>
-<h4>Contoh &amp; latihan</h4><p>Dua tenaga penjual membukukan omzet identik Rp150 juta. Dengan <code>RANK()</code>, keduanya menempati posisi 1 dan penjual berikutnya di posisi 3. Latihan: sajikan ketiga fungsi tersebut berdampingan pada satu tabel contoh 10 baris.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh 4 penjual (Rp150 jt, Rp150 jt, Rp120 jt, Rp90 jt): <code>ROW_NUMBER()</code> = 1, 2, 3, 4; <code>RANK()</code> = 1, 1, 3, 4; <code>DENSE_RANK()</code> = 1, 1, 2, 3. Latihan: sajikan ketiga fungsi tersebut berdampingan pada tabel contoh 10 baris beserta dampaknya terhadap bonus Top-2.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas pembobotan skor multikriteria seperti AHP atau TOPSIS.</p>
 <h4>Keterkaitan</h4><p>Menjadi dasar langsung bagi pola Top-N per grup pada Bab 7B dan deduplikasi pada Bab 7C. Sumber: BigQuery Docs (Numbering functions — ROW_NUMBER, RANK, DENSE_RANK).</p>
 <h4>Kesalahan umum</h4><p>Memakai <code>ROW_NUMBER()</code> untuk laporan Top-3 produk terlaris tanpa pemecah seri sehingga produk beromzet sama terpotong acak.</p>
@@ -443,7 +443,7 @@
 <h4>Poin bahasan</h4><ul><li>Rumus <code>PERCENT_RANK()</code> = <code>(rank - 1) / (total_rows - 1)</code> untuk <code>total_rows > 1</code>, dengan rentang <code>[0, 1]</code>; khusus kasus batas <code>total_rows = 1</code>, SQL mengembalikan <code>0</code>.</li><li>Rumus <code>CUME_DIST()</code> = jumlah baris <code><=</code> baris saat ini dibagi total baris dalam partisi.</li><li>Penggunaan untuk mengidentifikasi 10% cabang dengan tingkat keluhan tertinggi secara proporsional.</li><li>Penyajian label persentil yang mudah dipahami manajer non-teknis.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>CUME_DIST adalah fungsi distribusi kumulatif empiris yang menunjukkan proporsi baris dalam partisi yang memiliki nilai kurang dari atau sama dengan baris berjalan.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Tentukan partisi pembanding yang adil (misal bandingkan cabang tipe A sesama tipe A). 2. Hitung <code>PERCENT_RANK()</code> dan <code>CUME_DIST()</code>. 3. Filter kelompok persentil teratas (misal <code>CUME_DIST() >= 0.90</code>) untuk prioritas audit kualitas layanan.</p>
-<h4>Contoh &amp; latihan</h4><p>Kantor pusat menilai kinerja 120 cabang regional tanpa membeda-bedakan jumlah stafnya secara mentah. Latihan: identifikasi cabang yang konsisten berada di atas P80 untuk rasio retensi nasabah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh 5 cabang berurut (skor 60, 70, 80, 90, 100): <code>PERCENT_RANK()</code> = 0,00; 0,25; 0,50; 0,75; 1,00 dan <code>CUME_DIST()</code> = 0,20; 0,40; 0,60; 0,80; 1,00. Latihan: identifikasi cabang di atas P80 untuk rasio retensi nasabah dari 120 cabang.</p>
 <h4>Batas Cakupan</h4><p>Tidak mencakup estimasi kurva densitas kernel atau uji Kolmogorov-Smirnov.</p>
 <h4>Keterkaitan</h4><p>Melengkapi analisis sebaran kuantil <code>PERCENTILE_CONT</code> pada Bab 2D. Sumber: BigQuery Docs (Numbering functions — PERCENT_RANK &amp; CUME_DIST).</p>
 <h4>Kesalahan umum</h4><p>Menafsirkan <code>PERCENT_RANK() = 0</code> sebagai tidak ada data, padahal nilai tersebut menunjukkan baris pertama pada urutan partisi.</p>
@@ -483,7 +483,7 @@
 <h4>Poin bahasan</h4><ul><li>Langkah berurutan: agregasi total per entitas, urutkan turun, hitung kumulatif, bagi dengan total keseluruhan.</li><li>Rumus <code>SUM(omzet) OVER (ORDER BY omzet DESC ROWS UNBOUNDED PRECEDING) / NULLIF(SUM(omzet) OVER (), 0)</code>.</li><li>Klasifikasi ABC (A: <= 80%, B: 80–95%, C: > 95%) menggunakan <code>CASE WHEN</code>.</li><li>Penghindaran salah klasifikasi pada entitas tunggal pertama yang nilainya melebihi 80%.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Analisis Pareto (Klasifikasi ABC) memetakan distribusi kontribusi kumulatif guna memfokuskan pengawasan inventaris atau retensi pada kelompok bernilai terbesar.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Ringkas omzet per SKU dalam rentang evaluasi. 2. Hitung rasio kumulatif berurutan dari omzet terbesar. 3. Gunakan rasio kumulatif baris sebelumnya (<code>COALESCE(lag_cum, 0)</code>) agar SKU yang mendorong melewati ambang 80% tetap masuk kelas A. 4. Hitung jumlah SKU dan nilai omzet tiap kelas.</p>
-<h4>Contoh &amp; latihan</h4><p>Distributor farmasi menemukan 18% SKU menghasilkan 81% total pendapatan nasional. Latihan: susun kueri Pareto per wilayah cabang dan hitung berapa persen jumlah pelanggan di kelas A.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh 4 SKU total Rp100 jt: SKU-1 Rp50 jt (kumulatif 50%, kelas A), SKU-2 Rp31 jt (81%, kelas A karena batas sebelumnya &lt; 80%), SKU-3 Rp14 jt (95%, kelas B), SKU-4 Rp5 jt (100%, kelas C). Latihan: susun kueri Pareto per wilayah cabang.</p>
 <h4>Batas Cakupan</h4><p>Pemilihan tata letak grafik kombinasi batang-garis Pareto dibahas pada Buku 24.</p>
 <h4>Keterkaitan</h4><p>Memperluas pemahaman persentase bagian-terhadap-total dari Bab 6. Sumber: Tanimura (2021, Bab 3 &amp; Bab 8 — kontribusi kumulatif).</p>
 <h4>Kesalahan umum</h4><p>Menghitung kumulatif langsung dari tabel transaksi mentah tanpa mengagregasi per produk terlebih dahulu.</p>
@@ -589,7 +589,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1. Pastikan tabel fakta mencakup sejarah penuh sejak peluncuran atau tandai batas akuisisi. 2. Buat CTE <code>user_cohort</code> dengan <code>MIN(order_month)</code>. 3. Gabungkan kembali ke aktivitas bulanan unik. 4. Hitung <code>period_number</code> sebagai selisih bulan kalender eksak.</p>
 <h4>Contoh &amp; latihan</h4><p>Pelanggan yang bergabung pada Januari dan bertransaksi lagi pada Maret tercatat di <code>cohort_month = '2026-01-01'</code> dan <code>month_index = 2</code>. Latihan: tulis kueri pembentuk pasangan unik <code>(user_id, cohort_month, month_index)</code>.</p>
 <h4>Batas Cakupan</h4><p>Visualisasi heatmap warna matriks retensi dibahas pada Buku 24.</p>
-<h4>Keterkaitan</h4><p>Menjadi prasyarat wajib bagi seluruh metrik retensi, churn, dan LTV pada Bab 10B–10.5. Sumber: Tanimura (2021, Bab 4: Cohort Analysis — indeks periode).</p>
+<h4>Keterkaitan</h4><p>Menjadi prasyarat wajib bagi seluruh metrik retensi, churn, dan LTV pada Bab 10B–10E. Sumber: Tanimura (2021, Bab 4: Cohort Analysis — indeks periode).</p>
 <h4>Kesalahan umum</h4><p>Membagi selisih hari dengan <code>30</code> sehingga aktivitas 1 Februari dan 1 Maret salah terpetakan ke indeks bulan yang sama.</p>
 </details>
 <details>
@@ -599,7 +599,7 @@
 <h4>Poin bahasan</h4><ul><li>Menghitung <code>cohort_size</code> pada <code>month_index = 0</code> menggunakan fungsi jendela <code>FIRST_VALUE</code> atau join CTE.</li><li>Rumus retensi: <code>active_users / NULLIF(cohort_size, 0)</code>.</li><li>Format panjang (<code>cohort_month, month_index, retention_rate</code>) untuk heatmap dinamis di Tableau/Power BI.</li><li>Pemotongan sel masa depan yang belum terjadi agar tidak tampil sebagai penurunan 0% semu.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Triangle Retention Matrix adalah penyajian tingkat keberlangsungan aktivitas kohort dari bulan ke-0 (100%) hingga bulan terakhir yang telah lengkap teramati.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung jumlah pengguna unik per <code>(cohort_month, month_index)</code>. 2. Ekstrak ukuran awal kohort pada indeks 0. 3. Hitung rasio retensi dengan pembagian aman. 4. Pastikan hanya indeks <code><=</code> selisih terhadap bulan laporan terakhir yang ditampilkan.</p>
-<h4>Contoh &amp; latihan</h4><p>Startup edutech mengevaluasi apakah kualitas retensi bulan ke-3 membaik pada kohort semester kedua dibanding semester pertama. Latihan: bangun tabel retensi format panjang dan pivot statis <code>M0</code>–<code>M6</code> memakai agregasi bersyarat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh kohort Januari berisi 100 pengguna (M0 = 100%): 62 aktif di M1 (62%), 48 aktif di M2 (48%), dan 41 aktif di M3 (41%). Latihan: bangun tabel retensi format panjang dan pivot statis <code>M0</code>–<code>M6</code> memakai agregasi bersyarat.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas pemodelan kurva retensi parametrik seperti distribusi Weibull.</p>
 <h4>Keterkaitan</h4><p>Mengaplikasikan conditional aggregation Bab 2 untuk membuat format pivot statis. Sumber: Tanimura (2021, Bab 4: Cohort Analysis — matriks retensi).</p>
 <h4>Kesalahan umum</h4><p>Menggunakan <code>COUNT(*)</code> transaksi alih-alih <code>COUNT(DISTINCT user_id)</code> sehingga rasio retensi dapat menembus angka di atas 100%.</p>
@@ -651,7 +651,7 @@
 <h4>Poin bahasan</h4><ul><li>Open Funnel: pengguna dihitung mencapai tahap B meski tidak melalui tahap A di jendela yang sama.</li><li>Strict Sequential Funnel: tahap B hanya sah bila <code>ts_b > ts_a</code> (dan opsional dalam batas waktu tertentu).</li><li>Penerapan <code>MAX(CASE WHEN event = ... THEN ts END)</code> atau <code>MIN()</code> untuk memeriksa urutan kronologis.</li><li>Dampak selisih angka drop-off di antara kedua pendekatan tersebut pada rapat produk.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Strict Sequential Funnel adalah corong konversi yang hanya menghitung pengguna lanjut ke tahap berikutnya jika stempel waktu tahap tersebut benar-benar terjadi setelah tahap sebelumnya.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Tentukan urutan peristiwa resmi (misal <code>view -> cart -> checkout -> pay</code>). 2. Ambil stempel waktu kemunculan pertama tiap tahap per <code>user_id</code> atau <code>session_id</code>. 3. Tambahkan syarat logis berantai (<code>ts_cart > ts_view</code>, <code>ts_pay > ts_checkout</code>). 4. Hitung jumlah pengguna serta rasio konversi tiap langkah.</p>
-<h4>Contoh &amp; latihan</h4><p>Pengguna aplikasi langsung menekan tombol 'Beli Ulang' dari riwayat tanpa melewati halaman keranjang. Latihan: bandingkan hasil konversi Open Funnel dan Strict Funnel pada log peristiwa simulasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh 100 pengguna melihat produk, 60 menambah ke keranjang, 40 checkout, dan 45 membayar (5 langsung beli ulang): Open Funnel mencatat konversi 45%, sedangkan Strict Sequential Funnel mencatat 40% (tanpa lompatan tahap). Latihan: bandingkan kedua versi pada log simulasi.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas implementasi SDK pelacakan event di aplikasi seluler atau web.</p>
 <h4>Keterkaitan</h4><p>Memanfaatkan teknik agregasi bersyarat Bab 2 dan perbandingan waktu Bab 9. Sumber: Tanimura (2021, Bab 6: Experiment Analysis &amp; Funnel); BigQuery Docs (Window functions).</p>
 <h4>Kesalahan umum</h4><p>Memakai <code>COUNT(DISTINCT user_id)</code> terpisah per tahap sehingga jumlah pembeli bisa tampak lebih tinggi dari jumlah pengunjung keranjang.</p>
@@ -685,7 +685,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengkuantifikasi titik kebocoran utama corong dan mengaitkannya dengan atribut kesalahan teknis atau promo.</p>
 <h4>Poin bahasan</h4><ul><li>Rumus <code>step_conversion</code> (dari tahap sebelumnya) versus <code>overall_conversion</code> (dari puncak corong).</li><li>Penggabungan tahap drop-off ke log kode error pembayaran atau status keranjang kosong.</li><li>Segmentasi corong berdasarkan sistem operasi (Android, iOS, Web) untuk isolasi bug.</li><li>Format tabel yang siap diubah menjadi grafik corong atau diagram batang bertingkat.</li></ul>
-<h4>Definisi &amp; notasi</h4><p>Drop-Off Rate adalah persentase pengguna yang menyelesaikan tahap <i>k</i> namun gagal melanjutkan ke tahap $k+1$ dalam batas waktu analisis.</p>
+<h4>Definisi &amp; notasi</h4><p>Drop-Off Rate adalah persentase pengguna yang menyelesaikan tahap <i>k</i> namun gagal melanjutkan ke tahap <i>k</i>+1 dalam batas waktu analisis.</p>
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung jumlah pengguna unik per tahap berurutan. 2. Tambahkan kolom <code>drop_off_pct = 1 - (tahap_berikutnya / NULLIF(tahap_ini, 0))</code>. 3. Identifikasi baris penyebab keluar terbanyak bagi kelompok yang berhenti. 4. Urutkan prioritas perbaikan berdasarkan dampak volume absolut.</p>
 <h4>Contoh &amp; latihan</h4><p>Drop-off tertinggi terjadi pada tahap verifikasi OTP sebesar 38%, terkonsentrasi pada satu operator seluler. Latihan: tulis kueri breakdown drop-off berdasarkan perangkat dan kode galat terakhir.</p>
 <h4>Batas Cakupan</h4><p>Tidak membahas pengujian A/B inferensial (p-value/sample ratio mismatch) secara statistik.</p>
@@ -717,7 +717,7 @@
 <h4>Rumus &amp; prosedur</h4><p>1. Hitung seluruh komponen KPI pada satu CTE lebar agar pemindaian tabel terjadi satu kali. 2. Putuskan apakah alat BI membutuhkan satu baris per KPI (panjang) atau satu kolom per KPI (lebar). 3. Sertakan kolom <code>metric_unit</code> (<code>currency</code>, <code>percent</code>, <code>count</code>) agar format tampilan tidak keliru.</p>
 <h4>Contoh &amp; latihan</h4><p>Satu halaman ringkasan direksi menampilkan enam KPI utama dengan delta MoM dan persentase terhadap target. Latihan: ubah hasil CTE lebar 4 metrik menjadi tabel scorecard panjang menggunakan <code>CROSS JOIN LATERAL (VALUES ...)</code> pada PostgreSQL.</p>
 <h4>Batas Cakupan</h4><p>Tata letak visual dan skema warna kartu KPI dibahas pada Buku 24 dan Buku 26.</p>
-<h4>Keterkaitan</h4><p>Menjembatani teknik CTE Bab 4 dengan desain tampilan semantik pada Bab 14. Sumber: Tanimura (2021, Bab 8: Creating Complex Data Sets); PostgreSQL Docs (7.2).</p>
+<h4>Keterkaitan</h4><p>Menjembatani teknik CTE Bab 4 dengan desain tampilan semantik pada Bab 14. Sumber: Tanimura (2021, Bab 8: Creating Complex Data Sets); PostgreSQL Docs (7.2 Table Expressions — klausa agregat &amp; filter).</p>
 <h4>Kesalahan umum</h4><p>Menggabungkan nilai Rupiah dan persentase dalam satu kolom numerik tanpa kolom penanda format atau satuan.</p>
 </details>
 <details>
