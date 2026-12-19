@@ -2,4379 +2,1313 @@
 
 <h2>Daftar Bab Buku 03</h2>
 
-<p><strong>Batas Cakupan:</strong> persamaan autonom orde satu — titik seimbang, garis fase, dan klasifikasi sederhana; bifurkasi serta stabilitas nonlinier lanjutan menjadi milik rumpun 06, teori keberadaan serta keunikan solusinya menjadi milik Buku 02.</p>
+<p><strong>Batas Cakupan:</strong> Buku 03 membahas persamaan autonom orde satu — titik seimbang, garis fase, klasifikasi kestabilan sederhana, uji turunan, ambang pemanenan/Allee, waktu tempuh, serta kajian kasus dosis obat berulang; bifurkasi dan stabilitas nonlinier lanjutan menjadi milik rumpun 06, teori keberadaan serta keunikan solusinya menjadi milik Buku 02, dan metode khusus solusi eksak menjadi milik Buku 01.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan persamaan autonom</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui ruas kanan tanpa peubah bebas; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan persamaan autonom sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Gagasan Persamaan Autonom</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan persamaan diferensial autonom orde satu dan sifat dasarnya sebagai landasan untuk membaca garis fase. Pembahasan dibatasi pada definisi, translasi waktu, perbandingan medan arah, kaitan dengan keberadaan dan keunikan, contoh klasik, serta syarat pemisahan peubah.</p>
   <details>
-  <summary><h3>A. Ruas kanan tanpa peubah bebas</h3></summary>
-
+  <summary><h3>A. Definisi Persamaan Autonom</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menetapkan bentuk dan makna persamaan autonom orde satu tanpa ketergantungan eksplisit pada waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ruas kanan tanpa peubah bebas secara tepat dalam rangkaian gagasan persamaan autonom. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ruas kanan tanpa peubah bebas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ruas kanan tanpa peubah bebas dalam gagasan persamaan autonom</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ruas kanan tanpa peubah bebas, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — ruas kanan tanpa peubah bebas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan persamaan autonom. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ruas kanan tanpa peubah bebas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ruas kanan tanpa peubah bebas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan persamaan autonom yang memuat ruas kanan tanpa peubah bebas: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada ruas kanan tanpa peubah bebas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ruas kanan tanpa peubah bebas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ruas kanan tanpa peubah bebas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan persamaan autonom. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ruas kanan tanpa peubah bebas meletakkan bekal bagi seluruh rangkaian gagasan persamaan autonom. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada ruas kanan tanpa peubah bebas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa persamaan autonom orde satu menyatakan laju perubahan suatu keadaan sebagai fungsi dari keadaan itu sendiri. Bentuk umumnya adalah dy/dt = f(y), dengan y sebagai variabel keadaan, t sebagai waktu, dan f sebagai fungsi yang menentukan laju sesaat.</p>
+  <h4>Poin bahasan</h4><p>Persamaan disebut autonom apabila fungsi ruas kanannya tidak memuat t secara eksplisit. Nilai laju pada keadaan y yang sama selalu sama, kapan pun keadaan tersebut tercapai. Istilah “autonom” tidak berarti bahwa solusi tidak bergantung pada waktu: lintasan y(t) tetap berubah terhadap t kecuali laju bernilai nol. Bentuk dy/dt = f(y) juga dapat ditulis y′ = f(y). Persamaan seperti y′ = t + y bukan autonom karena t muncul secara eksplisit, sedangkan y′ = y(1 − y) autonom.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan I suatu interval waktu dan J suatu interval keadaan. Persamaan dy/dt = f(y), dengan f: J → ℝ, disebut persamaan autonom orde satu pada wilayah tersebut. Solusinya adalah fungsi terdiferensialkan y: I → J yang memenuhi y′(t) = f(y(t)) untuk setiap t ∈ I. Nilai awal y(t₀) = y₀ memilih solusi yang melalui keadaan y₀ pada waktu t₀, apabila solusi semacam itu ada. Fungsi f disebut fungsi laju atau medan skalar. Kata “orde satu” menunjukkan bahwa turunan tertinggi yang muncul adalah turunan pertama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menguji keautonomian, tulis dahulu persamaan sebagai turunan keadaan terhadap waktu, lalu periksa seluruh ruas kanan. Jika ruas kanan hanya merupakan fungsi keadaan, persamaan autonom. Jika ruas kanan juga bergantung eksplisit pada waktu, persamaan non-autonom. Perhatikan bahwa keberadaan parameter tetap, seperti λ dalam y′ = λy, tidak menjadikan persamaan non-autonom; parameter itu bukan variabel waktu. Sebaliknya, faktor yang berubah terhadap waktu, seperti e<sup>−t</sup> dalam y′ = e<sup>−t</sup>y, membuat persamaan non-autonom.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = 3y − y², ruas kanan f(y) = 3y − y² hanya bergantung pada y, sehingga persamaan itu autonom. Jika keadaan saat ini y = 2, laju sesaatnya f(2) = 6 − 4 = 2, tanpa perlu mengetahui waktu saat keadaan tersebut dicapai. Sebaliknya, pada y′ = 3y − y² + t, laju pada keadaan y = 2 berubah menurut t, sehingga persamaan non-autonom. Latihan terarah: tentukan apakah y′ = sin(y) + 4 dan y′ = sin(y + t) autonom; nyatakan alasan dengan memeriksa ketergantungan eksplisit pada t.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini hanya mengenalkan bentuk persamaan dan notasinya. Pembahasan tidak mencakup metode penyelesaian umum, pembuktian keberadaan solusi, atau klasifikasi kestabilan.</p>
+  <h4>Keterkaitan</h4><p>Bentuk autonom menjadi prasyarat untuk menyusun garis fase satu dimensi pada bab berikutnya, sebab arah gerak ditentukan oleh tanda f(y) pada setiap keadaan. Pengantar definisi dan notasi persamaan diferensial ini sejalan dengan pembahasan standar persamaan orde satu (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan “tidak bergantung eksplisit pada waktu” dengan “solusinya konstan”. Solusi dapat berubah sepanjang waktu selama f(y) ≠ 0. Jangan pula menganggap parameter tetap sebagai waktu: y′ = λy tetap autonom selama λ tidak berubah terhadap t.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Invariansi Translasi Waktu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa pergeseran waktu pada solusi persamaan autonom tetap menghasilkan solusi, selama fungsi yang digeser berada pada domain persamaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan persamaan autonom. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan persamaan autonom</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan persamaan autonom, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan persamaan autonom. Ruang subbab sebelumnya ("Ruas kanan tanpa peubah bebas") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ruas kanan tanpa peubah bebas" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan dan menafsirkan sifat translasi waktu untuk y′ = f(y). Sifat ini menunjukkan bahwa persamaan autonom tidak membedakan waktu absolut: yang menentukan laju hanya keadaan yang sedang ditempati.</p>
+  <h4>Poin bahasan</h4><p>Jika y(t) solusi, definisikan z(t) = y(t − t₀), dengan t₀ suatu pergeseran tetap. Maka z′(t) = y′(t − t₀) = f(y(t − t₀)) = f(z(t)); jadi z juga memenuhi persamaan yang sama. Kesimpulan berlaku pada setiap interval tempat y(t − t₀) terdefinisi dan nilainya tetap berada di wilayah definisi f. Pergeseran ini mengubah waktu ketika keadaan tertentu dicapai, tetapi tidak mengubah bentuk lintasan keadaan terhadap waktu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Translasi waktu sebesar t₀ mengubah argumen t menjadi t − t₀. Jika y terdefinisi pada I, fungsi z(t) = y(t − t₀) terdefinisi ketika t − t₀ ∈ I. Kesetaraan z′(t) = f(z(t)) merupakan invariansi translasi waktu. Nilai awal z(t₀) = y(0), apabila 0 ∈ I; karena itu pergeseran argumen memindahkan titik acuan waktu tanpa mengubah hukum evolusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan aturan rantai: d[y(t − t₀)]/dt = y′(t − t₀)·d(t − t₀)/dt = y′(t − t₀). Selanjutnya, substitusikan persamaan yang dipenuhi y, yaitu y′(s) = f(y(s)), dengan s = t − t₀. Diperoleh z′(t) = f(y(t − t₀)) = f(z(t)). Langkah pentingnya adalah bahwa fungsi ruas kanan tidak berubah saat argumen waktu digeser; jika persamaan memuat t secara eksplisit, penyamaan ini umumnya gagal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = y, fungsi y(t) = e<sup>t</sup> merupakan solusi. Setelah digeser sebesar t₀ = 2, diperoleh z(t) = y(t − 2) = e<sup>t−2</sup>. Turunannya z′(t) = e<sup>t−2</sup> = z(t), sehingga z juga solusi. Untuk persamaan non-autonom y′ = t, solusi y(t) = t²/2. Pergeseran menghasilkan z(t) = (t − 2)²/2 dan z′(t) = t − 2, bukan t; jadi z bukan solusi persamaan yang sama. Latihan terarah: geser solusi y(t) = 4e<sup>−3t</sup> dari y′ = −3y sebesar t₀ = 1, lalu verifikasi langsung persamaan yang dipenuhi hasilnya.</p>
+  <h4>Batas Cakupan</h4><p>Hasil ini menyatakan invariansi terhadap translasi waktu, bukan invariansi terhadap perubahan skala waktu atau perubahan variabel keadaan. Sifat tersebut juga tidak menyatakan bahwa solusi untuk semua nilai awal pasti ada atau tunggal.</p>
+  <h4>Keterkaitan</h4><p>Translasi waktu menjelaskan mengapa titik awal waktu tertentu tidak mengubah bentuk persamaan autonom. Sifat ini berguna ketika membandingkan solusi yang berbeda hanya dalam waktu pencapaian suatu keadaan (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menggeser nilai y dengan menambahkan konstanta; translasi waktu mengubah argumen fungsi, bukan keadaan. Jangan mengabaikan domain: jika y(t − t₀) tidak terdefinisi untuk suatu t, identitas solusi tidak dapat digunakan pada t tersebut.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Medan Arah Autonom dan Non-Autonom</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan cara membaca medan arah ketika laju bergantung hanya pada keadaan dan ketika laju juga bergantung pada waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan persamaan autonom. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan persamaan autonom.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan persamaan autonom</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan persamaan autonom umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan persamaan autonom yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan persamaan autonom. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan bentuk persamaan dengan geometri medan arah. Pembaca diharapkan dapat mengenali pola kemiringan yang berulang pada persamaan autonom dan membedakannya dari pola yang berubah menurut waktu.</p>
+  <h4>Poin bahasan</h4><p>Untuk y′ = f(y), kemiringan di setiap titik (t, y) adalah f(y). Pada garis horizontal y = c, kemiringan sama untuk semua t karena nilai f(c) tidak berubah. Karena itu, medan arah autonom tampak berulang secara mendatar: setiap titik dengan koordinat keadaan sama memiliki kemiringan yang sama. Pada persamaan non-autonom y′ = g(t, y), kemiringan dapat berubah ketika t berubah meskipun y tetap. Medan arah adalah representasi visual laju lokal, bukan kumpulan solusi lengkap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Medan arah pada bidang (t, y) memasangkan setiap titik dengan kemiringan garis singgung yang ditentukan oleh ruas kanan persamaan. Untuk persamaan autonom, kemiringan di (t, y) adalah f(y). Untuk persamaan non-autonom, kemiringan di (t, y) adalah g(t, y). Isoklin adalah himpunan titik yang memiliki kemiringan sama. Dalam kasus autonom, setiap keadaan y = c merupakan garis horizontal dengan kemiringan konstan f(c), sehingga isoklin dapat berupa garis horizontal atau gabungan beberapa garis horizontal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menggambar atau menafsirkan medan arah autonom, pilih beberapa keadaan c, hitung f(c), lalu tempatkan segmen dengan kemiringan f(c) pada berbagai nilai t di garis y = c. Jika f(c) = 0, segmen mendatar dan keadaan tersebut merupakan titik seimbang. Jika f(c) positif, solusi yang melalui keadaan itu bergerak menuju nilai y yang lebih besar saat t bertambah; jika negatif, solusi bergerak menuju nilai lebih kecil. Untuk medan non-autonom, hitung g(t, c) pada beberapa kombinasi waktu dan keadaan, sebab kemiringan pada y = c dapat berubah sepanjang garis tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada y′ = 2 − y, kemiringan di setiap titik dengan y = 1 adalah 1, sedangkan di setiap titik dengan y = 3 adalah −1; nilai-nilai itu tidak berubah terhadap t. Sebaliknya, pada y′ = t + 2 − y, jika y = 1 maka kemiringannya t + 1, sehingga bernilai 1 pada t = 0 dan 3 pada t = 2. Persamaan pertama autonom, sedangkan yang kedua non-autonom. Latihan terarah: untuk y′ = y² − 1, hitung kemiringan pada y = −2, y = 0, dan y = 2, lalu nyatakan arah gerak lokal di setiap keadaan.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan ini bersifat kualitatif dan tidak mencakup teknik numerik untuk menghitung solusi atau analisis galat. Pembahasan juga belum menyusun klasifikasi kestabilan lengkap berdasarkan tanda fungsi.</p>
+  <h4>Keterkaitan</h4><p>Keseragaman kemiringan pada setiap keadaan merupakan alasan geometris mengapa persamaan autonom dapat diringkas menjadi garis fase yang hanya memuat variabel keadaan. Pembacaan medan arah juga membantu memeriksa hasil penyelesaian analitik (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa semua solusi memiliki kemiringan yang sama hanya karena persamaan autonom; kemiringan berubah jika keadaan y berubah. Jangan membaca segmen medan arah sebagai lintasan lengkap: segmen hanya menunjukkan kemiringan lokal di titik-titik yang digambarkan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Hubungan dengan Keberadaan dan Keunikan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menempatkan analisis persamaan autonom di atas landasan teorema keberadaan dan keunikan yang dibahas dalam Buku 02.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan persamaan autonom. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan persamaan autonom</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan persamaan autonom, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan persamaan autonom diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan persamaan autonom. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar garis fase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gagasan persamaan autonom dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa garis fase dan klasifikasi gerak hanya dapat ditafsirkan dengan tepat setelah diketahui bahwa solusi lokal memang ada dan, pada kondisi yang sesuai, unik. Teorema tersebut merupakan landasan, bukan pokok pembuktian dalam bab ini.</p>
+  <h4>Poin bahasan</h4><p>Untuk masalah nilai awal y′ = f(y), y(t₀) = y₀, teorema keberadaan dan keunikan memberi kondisi yang menjamin solusi lokal melalui data awal tersebut serta menjamin bahwa solusi itu tunggal pada lingkungan yang relevan. Salah satu bentuk kondisi yang umum digunakan adalah f kontinu di sekitar y₀ untuk keberadaan lokal, disertai syarat yang cukup untuk keunikan, misalnya f memenuhi kondisi Lipschitz lokal terhadap y. Syarat-syarat ini tidak boleh diganti dengan dugaan berdasarkan gambar. Jika keunikan gagal, beberapa solusi dapat melalui nilai awal yang sama, sehingga pembacaan lintasan perlu kehati-hatian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Masalah nilai awal memasangkan persamaan diferensial dengan nilai y(t₀) = y₀. Solusi lokal adalah solusi yang terdefinisi pada suatu interval terbuka di sekitar t₀, bukan harus pada seluruh garis waktu. Syarat Lipschitz lokal berarti terdapat konstanta L sehingga |f(u) − f(v)| ≤ L|u − v| untuk u dan v yang cukup dekat dengan y₀. Kondisi ini cukup untuk keunikan lokal; bab ini tidak mengulas pembuktian teorema tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dalam penggunaan praktis, tetapkan fungsi f dan nilai awal y₀, kemudian periksa apakah kondisi teorema yang sesuai berlaku pada lingkungan y₀. Jika f kontinu di lingkungan tersebut, keberadaan lokal dapat dijamin; jika f juga memenuhi syarat keunikan yang memadai, solusi lokalnya tunggal. Setelah landasan ini tersedia, gunakan tanda f(y) untuk menentukan arah gerak dan titik dengan f(y) = 0 untuk mencari keadaan seimbang. Kesimpulan tentang perilaku jangka panjang memerlukan pemeriksaan tambahan, seperti apakah solusi tetap berada dalam wilayah definisi dan dapat diperpanjang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = y², f(y) = y² adalah polinomial, sehingga kontinu dan Lipschitz lokal di sekitar setiap nilai awal terbatas; masalah nilai awal memiliki solusi lokal yang unik. Untuk y′ = √|y| dengan y(0) = 0, fungsi ruas kanan kontinu, tetapi tidak Lipschitz lokal di sekitar 0. Keunikan tidak dijamin; memang y(t) = 0 dan, untuk setiap a ≥ 0, fungsi y(t) = 0 saat t ≤ a serta y(t) = (t − a)²/4 saat t ≥ a memenuhi persamaan dan nilai awal tersebut. Latihan terarah: untuk y′ = 1 + y² dengan y(0) = 0, sebutkan apakah fungsi ruas kanan kontinu dan Lipschitz lokal di sekitar nilai awal, lalu simpulkan apa yang dijamin teorema lokal.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini hanya menjelaskan peran hasil keberadaan dan keunikan sebagai prasyarat konseptual. Pernyataan formal, bukti, syarat tajam, dan kajian solusi maksimal merupakan materi Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Analisis garis fase menggambarkan kemungkinan arah solusi, sedangkan teorema keberadaan dan keunikan menjelaskan apakah lintasan melalui suatu data awal terdefinisi dan tunggal secara lokal. Kedua sudut pandang tersebut saling melengkapi, bukan saling menggantikan (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa solusi unik hanya karena persamaan memiliki bentuk autonom. Keautonomian tidak dengan sendirinya menjamin keberadaan, keunikan, atau solusi global. Jangan pula menyamakan kegagalan syarat cukup dengan kegagalan keunikan: syarat yang tidak terpenuhi berarti teorema tersebut belum memberi kesimpulan, kecuali tersedia contoh atau argumen tambahan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggambar garis fase</h3></summary>
-
+  <summary><h3>E. Contoh Autonom Klasik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bagaimana peluruhan, pertumbuhan logistik, dan pendinginan Newton dapat dinyatakan sebagai persamaan autonom orde satu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar garis fase secara tepat dalam rangkaian gagasan persamaan autonom. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menggambar garis fase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar garis fase dalam gagasan persamaan autonom</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menggambar garis fase sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — latihan menggambar garis fase — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan persamaan autonom. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menggambar garis fase diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menggambar garis fase pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menggambar garis fase dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada latihan menggambar garis fase, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menggambar garis fase yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menggambar garis fase dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan persamaan autonom. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menggambar garis fase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menggambar garis fase sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menggambar garis fase rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan persamaan autonom. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi keadaan, parameter, dan fungsi laju pada tiga model klasik, serta memahami makna tanda ruas kanan tanpa memperluas pembahasan ke pemodelan empiris atau analisis kestabilan lanjutan.</p>
+  <h4>Poin bahasan</h4><p>Pada peluruhan, laju perubahan besaran sebanding dengan besar besaran yang tersisa dan bertanda negatif. Pada model logistik, laju pertumbuhan bergantung pada populasi saat ini serta batas dukung lingkungan. Pada pendinginan Newton, perubahan suhu benda sebanding dengan selisih suhu benda dan suhu lingkungan. Ketiganya autonom jika parameter dan kondisi lingkungan dianggap tetap terhadap waktu. Jika kondisi luar berubah terhadap waktu, bentuk model dapat menjadi non-autonom.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk peluruhan, Q(t) ≥ 0 menyatakan jumlah zat dan k &gt; 0 konstanta laju. Untuk logistik, P(t) menyatakan populasi, r &gt; 0 laju pertumbuhan intrinsik, dan K &gt; 0 kapasitas dukung. Untuk pendinginan, T(t) menyatakan suhu benda, T<sub>a</sub> suhu lingkungan yang tetap, dan k &gt; 0 konstanta pertukaran panas. Parameter dianggap tetap, sehingga waktu hanya muncul sebagai variabel bebas pada fungsi solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Model peluruhan adalah Q′ = −kQ, dengan solusi Q(t) = Q₀e<sup>−kt</sup> untuk Q(0) = Q₀. Model logistik adalah P′ = rP(1 − P/K); untuk P(0) = P₀ &gt; 0, solusinya P(t) = K/[1 + ((K − P₀)/P₀)e<sup>−rt</sup>]. Model pendinginan Newton adalah T′ = −k(T − T<sub>a</sub>), dengan solusi T(t) = T<sub>a</sub> + (T₀ − T<sub>a</sub>)e<sup>−kt</sup>. Setiap bentuk memenuhi y′ = f(y), sebab ruas kanan tidak memuat t secara eksplisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika Q′ = −0,2Q dan Q(0) = 100, maka Q(t) = 100e<sup>−0,2t</sup>; pada t = 5, Q(5) = 100e<sup>−1</sup> ≈ 36,79. Untuk logistik P′ = 0,5P(1 − P/100) dengan P(0) = 20, rumus solusi memberi P(t) = 100/[1 + 4e<sup>−0,5t</sup>]. Pada t = 0 diperoleh 20, dan ketika t bertambah, nilai solusi mendekati 100. Untuk pendinginan T′ = −0,1(T − 20) dengan T(0) = 80, diperoleh T(t) = 20 + 60e<sup>−0,1t</sup>; pada t = 10, T(10) = 20 + 60e<sup>−1</sup> ≈ 42,07. Latihan terarah: tulis model pendinginan autonom untuk benda bersuhu awal 90, lingkungan bersuhu tetap 30, dan konstanta k = 0,2; kemudian tentukan suhu benda setelah 5 satuan waktu.</p>
+  <h4>Batas Cakupan</h4><p>Contoh ini menganggap parameter konstan dan menggunakan model ideal. Pembahasan tidak mencakup estimasi parameter, kecocokan data, perubahan lingkungan, atau analisis kestabilan nonlinier lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Ketiga model memperlihatkan bahwa fenomena berbeda dapat memiliki struktur autonom yang sama: laju ditentukan oleh keadaan saat ini. Titik nol fungsi laju pada model-model tersebut menjadi bahan untuk pembahasan titik seimbang dan garis fase (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menghilangkan tanda negatif pada peluruhan atau pendinginan; tanda tersebut menyatakan penurunan menuju keadaan acuan. Pada model logistik, jangan menyamakan K dengan laju pertumbuhan: K adalah kapasitas dukung, sedangkan r mengatur skala laju perubahan.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa titik seimbang</h3></summary>
-
+  <summary><h3>F. Pemisahan Peubah dan Kurva Solusi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan pemisahan peubah ketika sah dilakukan dan membedakan solusi konstan dari lintasan monoton pada persamaan autonom.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian gagasan persamaan autonom. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa titik seimbang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam gagasan persamaan autonom</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik seimbang, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa titik seimbang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan persamaan autonom. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik seimbang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik seimbang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan persamaan autonom yang memuat memeriksa titik seimbang: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada memeriksa titik seimbang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik seimbang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik seimbang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan persamaan autonom. Ruang subbab sebelumnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar garis fase" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan persamaan autonom untuk dipakai pada bab berikutnya, "Titik seimbang satu dimensi". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa titik seimbang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kapan persamaan y′ = f(y) dapat dipisahkan, memahami perlunya memeriksa titik nol f, dan menghubungkan tanda f(y) dengan sifat naik atau turunnya solusi.</p>
+  <h4>Poin bahasan</h4><p>Jika f(y) ≠ 0 pada wilayah yang dilalui solusi, persamaan dapat ditulis dy/f(y) = dt dan diintegralkan pada wilayah tersebut. Jika f(y*) = 0, fungsi konstan y(t) = y* adalah solusi seimbang. Pembagian dengan f(y) tidak sah pada titik nolnya, sehingga solusi konstan harus dicatat sebelum pemisahan dilakukan. Di dalam interval keadaan yang tidak memuat akar f, tanda f tetap jika f kontinu; solusi yang tetap berada di interval itu monoton naik saat f positif dan monoton turun saat f negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Peubah terpisah adalah bentuk persamaan ketika seluruh faktor yang bergantung pada y dapat ditempatkan bersama dy dan faktor yang bergantung pada t bersama dt. Titik y* dengan f(y*) = 0 disebut titik seimbang, dan fungsi y(t) = y* disebut solusi konstan. Solusi monoton naik berarti nilainya tidak menurun ketika t bertambah; jika f(y(t)) &gt; 0 sepanjang interval, solusi naik ketat pada interval tersebut. Definisi serupa berlaku untuk solusi turun ketika turunannya negatif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pertama adalah mencari semua akar persamaan f(y) = 0 dan mencatat solusi konstan yang terkait. Langkah kedua adalah memilih interval keadaan tanpa akar f. Pada interval tersebut, jika f(y) ≠ 0, pisahkan dan integralkan: ∫dy/f(y) = ∫dt = t + C. Langkah ketiga adalah menerapkan nilai awal untuk menentukan C, lalu memeriksa kembali interval keberlakuan hasil. Pemisahan hanya memberikan bentuk implisit atau eksplisit pada wilayah yang memenuhi syarat; waktu tempuh menuju batas wilayah dapat tak berhingga atau hingga dan harus dihitung dari integral terkait.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = y(2 − y), titik seimbangnya y = 0 dan y = 2. Jika 0 &lt; y &lt; 2, ruas kanan positif, sehingga solusi yang tetap di interval itu naik. Pemisahan memberi dy/[y(2 − y)] = dt. Karena 1/[y(2 − y)] = (1/2)(1/y + 1/(2 − y)), integrasi menghasilkan (1/2)ln|y/(2 − y)| = t + C, atau y/(2 − y) = Ae<sup>2t</sup> pada interval 0 &lt; y &lt; 2. Dengan y(0) = 1, diperoleh A = 1, sehingga y(t) = 2e<sup>2t</sup>/(1 + e<sup>2t</sup>). Solusi ini naik dari 1 menuju 2 ketika t → ∞. Solusi konstan y(t) = 0 dan y(t) = 2 juga harus dicatat; keduanya tidak diperoleh dengan membagi persamaan oleh y(2 − y). Latihan terarah: untuk y′ = y(3 − y) dan y(0) = 1, tentukan tanda turunan pada interval 0 &lt; y &lt; 3, pisahkan peubah, dan nyatakan solusi eksplisitnya.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas pemisahan peubah hanya pada wilayah tempat pembagian yang digunakan sah. Tidak dibahas teknik integral lanjutan, pemisahan pada sistem banyak variabel, atau analisis rinci tentang waktu tempuh dekat titik seimbang.</p>
+  <h4>Keterkaitan</h4><p>Titik nol f dan tanda f pada interval di antaranya menyediakan informasi yang kelak dirangkum dalam garis fase. Pemisahan peubah memberi cara analitik untuk menghitung solusi dan memeriksa kecenderungan yang ditunjukkan oleh tanda tersebut (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan membagi dengan f(y) sebelum memeriksa akar-akarnya, karena langkah itu dapat menghilangkan solusi konstan. Jangan pula menyatakan bahwa setiap solusi monoton pasti mencapai titik seimbang dalam waktu hingga; perilaku waktunya bergantung pada integral dan bentuk f di dekat titik tersebut.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 2: Titik seimbang satu dimensi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui mencari akar ruas kanan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan titik seimbang satu dimensi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menetapkan pengertian titik seimbang pada persamaan autonom orde satu dan menjelaskan cara menemukannya serta hubungannya dengan garis fase. Pembahasan dibatasi pada akar medan skalar, partisi garis bilangan, dan larangan perpotongan dalam kondisi Lipschitz; klasifikasi kestabilan, ambang, waktu tempuh, dan studi dosis obat dibahas pada bagian lain.</p>
   <details>
-  <summary><h3>A. Mencari akar ruas kanan</h3></summary>
-
+  <summary><h3>A. Definisi titik seimbang (ekuilibrium) y* sebagai akar f(y*) = 0</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mendefinisikan titik seimbang sebagai nilai keadaan yang membuat laju perubahan bernilai nol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencari akar ruas kanan secara tepat dalam rangkaian titik seimbang satu dimensi. Pada akhir subbab, pembaca sanggup membedakan mencari akar ruas kanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik seimbang satu dimensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencari akar ruas kanan dalam titik seimbang satu dimensi</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencari akar ruas kanan dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (mencari akar ruas kanan) diurai lebih dulu, sebab kekeliruan pada titik seimbang satu dimensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencari akar ruas kanan bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencari akar ruas kanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik seimbang satu dimensi diambil kasus yang memuat mencari akar ruas kanan, lalu mencari akar ruas kanan dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencari akar ruas kanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencari akar ruas kanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titik seimbang satu dimensi. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencari akar ruas kanan meletakkan bekal bagi seluruh rangkaian titik seimbang satu dimensi. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan titik seimbang satu dimensi dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa titik seimbang ditentukan dari fungsi pada persamaan autonom orde satu, bukan dari nilai waktu tertentu. Pembaca dapat menguji suatu calon nilai dan menemukan semua akar real yang menjadi titik seimbang.</p>
+  <h4>Poin bahasan</h4><p>Persamaan autonom yang dibahas berbentuk y′ = f(y), dengan y sebagai keadaan skalar, t sebagai variabel bebas, dan f sebagai fungsi laju. Bilangan y* disebut titik seimbang jika f(y*) = 0. Istilah ekuilibrium dan titik tetap digunakan untuk gagasan yang sama dalam konteks ini. Karena persamaan tidak bergantung secara eksplisit pada t, syarat tersebut hanya melibatkan nilai keadaan. Jika suatu nilai tidak membuat f bernilai nol, nilai itu bukan titik seimbang. Akar real harus dibedakan dari akar kompleks karena keadaan yang dibahas berada pada garis bilangan riil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk y′ = f(y), himpunan titik seimbang real adalah E = {y* ∈ ℝ : f(y*) = 0}. Simbol y* menyatakan satu nilai tetap, sedangkan solusi y(t) adalah fungsi waktu. Akar berulang tetap merupakan satu nilai titik seimbang; multiplicitasnya dapat memberi informasi tambahan tentang perubahan tanda f, tetapi tidak mengubah definisi. Jika f identik nol pada suatu domain, setiap nilai dalam domain tersebut memenuhi syarat seimbang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menguji calon y*, substitusikan nilai tersebut ke f dan periksa apakah hasilnya nol. Untuk mencari seluruh titik seimbang, susun persamaan aljabar f(y) = 0, tentukan semua akar real yang berada dalam domain model, lalu verifikasi dengan substitusi. Jika domain keadaan dibatasi, misalnya y ≥ 0, akar di luar domain tidak dihitung sebagai keadaan yang diizinkan. Jangan menyimpulkan bahwa setiap nilai yang membuat suatu faktor tampak kecil adalah akar; persamaan harus benar-benar menghasilkan nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan y′ = (y − 2)(y + 1). Syarat seimbang ialah (y − 2)(y + 1) = 0, sehingga y* = 2 atau y* = −1. Substitusi memberi f(2) = 0 dan f(−1) = 0; keduanya adalah titik seimbang real. Jika model secara terpisah mensyaratkan y ≥ 0, hanya y* = 2 yang berada dalam domain yang diizinkan. Latihan terarah: tentukan semua titik seimbang real untuk y′ = (y + 3)(y − 1)², lalu periksa setiap hasil dengan substitusi ke f.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini menetapkan akar fungsi laju sebagai titik seimbang dan tidak membahas syarat umum yang menjamin keberadaan atau keunikan solusi untuk semua data awal. Penanganan domain fisik hanya berupa penyaringan akar sesuai batas yang dinyatakan dalam model.</p>
+  <h4>Keterkaitan</h4><p>Nilai-nilai dalam E menjadi penanda penting pada garis fase. Perilaku solusi di sekitarnya bergantung pada tanda f pada sisi-sisinya, sedangkan hubungan nilai seimbang dengan solusi konstan dijelaskan pada subbab berikutnya (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyamakan titik seimbang dengan solusi lengkap, mengabaikan akar real ketika persamaan dapat difaktorkan, memasukkan akar kompleks ke garis fase real, atau melupakan batas domain keadaan. Akar berulang juga tidak boleh dihitung sebagai beberapa titik berbeda hanya karena muncul dengan pangkat lebih dari satu.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Arti fisis dan matematis solusi konstan y(t) ≡ y*</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan akar f dengan solusi yang mempertahankan keadaan tetap sepanjang waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian titik seimbang satu dimensi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik seimbang satu dimensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam titik seimbang satu dimensi</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada titik seimbang satu dimensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik seimbang satu dimensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencari akar ruas kanan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencari akar ruas kanan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan mengapa setiap titik seimbang menghasilkan solusi konstan dan menafsirkan makna keadaan yang tidak berubah dalam model.</p>
+  <h4>Poin bahasan</h4><p>Jika y* memenuhi f(y*) = 0, fungsi y(t) ≡ y* memiliki turunan y′(t) = 0 untuk setiap t. Persamaan diferensial lalu terpenuhi karena f(y(t)) = f(y*) = 0. Secara matematis, fungsi ini adalah solusi konstan. Secara fisis, model menyatakan bahwa pada keadaan tersebut laju perubahan bersih lenyap. Makna konkretnya mengikuti variabel dan satuan: keadaan dapat berupa konsentrasi, jumlah, suhu, atau besaran lain, tetapi persamaan sendiri hanya menyatakan laju total nol. Laju nol tidak selalu berarti semua proses internal berhenti; proses yang saling mengimbangi dapat menghasilkan perubahan bersih nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi y(t) ≡ y* menegaskan bahwa nilai fungsi sama dengan y* untuk seluruh waktu dalam interval pembahasan. Turunannya adalah nol, bukan sekadar kecil. Sebaliknya, syarat y′ = 0 pada satu saat saja tidak menyatakan bahwa solusi konstan sepanjang waktu. Sebuah keadaan seimbang adalah nilai y*, sedangkan solusi seimbang adalah fungsi konstan yang mengambil nilai tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa kandidat solusi konstan, ambil y(t) = c, hitung y′(t) = 0, kemudian substitusikan ke ruas kanan. Kesamaan berlaku untuk semua waktu tepat ketika f(c) = 0. Jadi, dalam persamaan y′ = f(y), pemeriksaan solusi konstan kembali ke pencarian akar f. Bila kondisi awal tepat sama dengan titik seimbang, solusi konstan memenuhi persamaan dan kondisi awal; pernyataan bahwa solusi itu satu-satunya solusi memerlukan syarat keunikan yang sesuai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pertimbangkan model y′ = 0,4y(1 − y/10), dengan y berupa jumlah terukur yang tidak negatif. Akar fungsi lajunya ialah y* = 0 dan y* = 10. Untuk y(t) ≡ 10, turunan bernilai nol dan ruas kanan menjadi 0,4(10)(1 − 10/10) = 0; dengan demikian fungsi konstan itu memenuhi persamaan. Secara pemodelan, nilai 10 merupakan keadaan dengan laju perubahan bersih nol. Latihan terarah: untuk z′ = 6 − 2z, tentukan fungsi-fungsi konstan yang memenuhi persamaan dan tunjukkan pemeriksaannya melalui substitusi.</p>
+  <h4>Batas Cakupan</h4><p>Penafsiran fisis bergantung pada model yang diberikan dan tidak membuktikan bahwa keadaan seimbang dapat dicapai dari setiap kondisi awal. Pembahasan tentang kestabilan, yakni respons terhadap gangguan kecil, tidak disimpulkan hanya dari fakta bahwa solusi konstan ada.</p>
+  <h4>Keterkaitan</h4><p>Solusi konstan menempati garis horizontal y = y* pada bidang (t, y). Garis-garis tersebut menjadi batas acuan saat membaca arah gerak solusi dan membentuk partisi garis fase yang dibahas kemudian (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut y′ = 0 pada satu waktu sebagai bukti bahwa y tetap konstan. Jangan pula menyimpulkan bahwa suatu keadaan pasti stabil hanya karena ia merupakan solusi konstan; keberadaan dan kestabilan adalah pertanyaan yang berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Metode aljabar dan grafik mencari seluruh titik seimbang riil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyajikan cara aljabar dan grafik untuk mengidentifikasi semua akar real fungsi laju.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian titik seimbang satu dimensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam titik seimbang satu dimensi</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada titik seimbang satu dimensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik seimbang satu dimensi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titik seimbang satu dimensi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan titik seimbang satu dimensi dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan persamaan f(y) = 0 sebagai metode utama dan grafik f sebagai alat bantu untuk memperkirakan serta memeriksa letak titik seimbang.</p>
+  <h4>Poin bahasan</h4><p>Metode aljabar mencakup pemfaktoran, penyederhanaan, dan penyelesaian persamaan pada domain yang ditentukan. Grafik f terhadap y memperlihatkan titik seimbang sebagai perpotongan grafik dengan sumbu horizontal, yaitu tempat f(y) = 0. Grafik dapat membantu menemukan jumlah dan perkiraan lokasi akar, tetapi pembacaan visual tidak selalu memastikan nilai eksak atau memastikan tidak ada akar lain yang tersembunyi. Persamaan yang tidak dapat diselesaikan dengan bentuk tertutup dapat memerlukan pendekatan numerik; hasil pendekatan perlu dibedakan dari akar eksak. Akar berulang tampak menyentuh sumbu tanpa harus melintasinya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Akar real f adalah bilangan r ∈ ℝ yang memenuhi f(r) = 0. Pada grafik y_f = f(y), koordinat mendatar menyatakan keadaan, sedangkan koordinat tegak menyatakan laju; karena itu akar terletak pada sumbu mendatar. Notasi domain D menyatakan himpunan keadaan yang diperbolehkan. Himpunan titik seimbang model adalah akar real yang termasuk D, bukan seluruh akar kompleks polinomial atau akar yang berada di luar domain.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulailah dengan menuliskan f(y) = 0. Faktorkan jika memungkinkan, gunakan aturan hasil kali nol, dan periksa setiap akar dengan substitusi. Untuk bentuk rasional, pastikan penyebut tidak nol dan jangan menganggap nilai yang dikeluarkan dari domain sebagai akar. Selanjutnya, bandingkan hasil aljabar dengan grafik: setiap akar harus cocok dengan perpotongan atau sentuhan pada sumbu. Jika hanya grafik yang tersedia, laporkan akar sebagai perkiraan dan nyatakan keterbatasan ketelitiannya. Terakhir, terapkan batas domain keadaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil f(y) = (y + 2)(y − 1)(y − 4). Persamaan f(y) = 0 memberi tiga akar real, y = −2, y = 1, dan y = 4. Substitusi masing-masing membuat salah satu faktor sama dengan nol, sehingga ketiganya adalah seluruh titik seimbang. Grafik f memotong sumbu pada ketiga nilai itu karena setiap faktor muncul berpangkat ganjil satu. Jika domain model y ≥ 0, akar yang relevan menjadi 1 dan 4. Latihan terarah: cari seluruh akar real dan tentukan akar yang diizinkan jika domainnya y ≥ 0 untuk f(y) = (y − 3)²(y + 1).</p>
+  <h4>Batas Cakupan</h4><p>Metode ini mengidentifikasi letak titik seimbang, bukan arah gerak solusi atau kestabilannya. Teknik numerik lanjutan untuk akar dan pembuktian jumlah akar dalam kasus umum tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Setelah akar ditemukan, urutkan nilainya untuk membagi garis bilangan. Tanda f pada setiap bagian di antara akar kemudian dapat digunakan untuk menggambarkan arah perubahan keadaan pada garis fase (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi membaca perkiraan grafik sebagai nilai eksak, melewatkan akar berulang yang hanya menyentuh sumbu, tidak memeriksa domain, serta menyatakan daftar akar sebagai lengkap tanpa dasar aljabar atau pemeriksaan yang memadai.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Partisi garis bilangan riil menjadi selang terbuka oleh titik seimbang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bagaimana titik seimbang yang telah diurutkan membagi garis keadaan menjadi wilayah-wilayah tanpa akar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian titik seimbang satu dimensi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik seimbang satu dimensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam titik seimbang satu dimensi</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada titik seimbang satu dimensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini titik seimbang satu dimensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun partisi garis bilangan yang menjadi dasar pembacaan tanda fungsi laju pada garis fase satu dimensi.</p>
+  <h4>Poin bahasan</h4><p>Jika titik seimbang terhingga dan berurutan y₁ &lt; y₂ &lt; ⋯ &lt; yₙ, garis bilangan terbagi menjadi selang terbuka (−∞, y₁), (y₁, y₂), …, (yₙ, ∞). Titik seimbang sendiri tidak termasuk dalam selang-selang tersebut. Pada setiap selang yang tidak memuat akar, fungsi kontinu tidak berubah tanda: bila tanda berubah di dalam selang, teorema nilai antara akan memberikan suatu akar di sana. Tanda positif berarti y′ &gt; 0 dan keadaan meningkat; tanda negatif berarti y′ &lt; 0 dan keadaan menurun. Partisi ini mengatur informasi lokal tentang arah, bukan nilai solusi sebagai fungsi waktu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Partisi garis fase adalah daftar titik seimbang dan selang terbuka di antara serta di luarnya. Untuk dua akar a &lt; b, selang tengah ditulis (a, b). Setiap selang dapat diberi tanda + atau − sesuai tanda f(y) di dalamnya. Tanda + mengarahkan panah ke kanan pada sumbu keadaan, sedangkan tanda − mengarahkan panah ke kiri. Konvensi panah tersebut menunjukkan perubahan y terhadap waktu meningkat, bukan pergerakan pada sumbu waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan seluruh akar real dalam domain. Bentuk selang-selang terbuka di antara akar berurutan serta selang luar yang sesuai dengan domain. Pilih satu titik uji di setiap selang, hitung tanda f di titik itu, lalu tetapkan tanda tersebut untuk seluruh selang jika f kontinu dan tidak memiliki akar di dalamnya. Untuk polinomial terfaktor, tanda dapat diperiksa dari tanda setiap faktor. Letakkan tanda akar secara terpisah pada garis fase; jangan menetapkan tanda positif atau negatif pada titik ketika f = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = (y + 1)(y − 2), titik seimbangnya −1 dan 2, sehingga partisinya adalah (−∞, −1), (−1, 2), dan (2, ∞). Pada y = −2, f(−2) = (−1)(−4) = 4 &gt; 0, maka tanda pada selang pertama positif. Pada y = 0, f(0) = (1)(−2) = −2 &lt; 0, maka tanda pada selang tengah negatif. Pada y = 3, f(3) = (4)(1) = 4 &gt; 0, maka tanda pada selang terakhir positif. Latihan terarah: untuk y′ = (y − 1)(y − 4), tuliskan partisi dan tentukan tanda f pada setiap selang dengan satu titik uji per selang.</p>
+  <h4>Batas Cakupan</h4><p>Partisi dan tanda laju tidak memberikan waktu yang diperlukan untuk mencapai suatu keadaan. Kesimpulan tentang arah hanya berlaku pada selang tempat f memiliki tanda yang ditentukan dan tidak menyatakan perilaku di luar domain model.</p>
+  <h4>Keterkaitan</h4><p>Garis fase menggabungkan titik seimbang dengan arah gerak pada selang di antaranya. Informasi tanda ini membantu membaca kecenderungan solusi di sekitar titik seimbang, tetapi klasifikasi kestabilan yang sistematis memerlukan pembahasan tersendiri (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menggunakan satu titik uji untuk beberapa selang yang dipisahkan akar. Jangan menganggap tanda f berubah pada setiap akar, sebab akar berulang dapat mempertahankan tanda. Panah garis fase juga tidak menunjukkan kecepatan kuantitatif atau waktu tempuh.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa titik seimbang</h3></summary>
-
+  <summary><h3>E. Sifat larangan perpotongan kurva solusi dengan garis y = y* (jika f Lipschitz)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerangkan konsekuensi keunikan lokal bahwa solusi tidak dapat melintasi solusi konstan ketika f memenuhi syarat Lipschitz yang sesuai.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian titik seimbang satu dimensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik seimbang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam titik seimbang satu dimensi</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa titik seimbang dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (memeriksa titik seimbang) diurai lebih dulu, sebab kekeliruan pada titik seimbang satu dimensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa titik seimbang bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa titik seimbang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik seimbang satu dimensi diambil kasus yang memuat memeriksa titik seimbang, lalu memeriksa titik seimbang dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa titik seimbang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa titik seimbang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titik seimbang satu dimensi. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal titik seimbang satu dimensi untuk dipakai pada bab berikutnya, "Garis fase dan tanda laju". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan titik seimbang satu dimensi dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa titik seimbang, kekeliruan khas pembaca adalah tertukar antara memeriksa titik seimbang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami peran kondisi Lipschitz pada f dalam mencegah dua kurva solusi berbeda, termasuk kurva seimbang, berpotongan pada titik yang sama di bidang waktu-keadaan.</p>
+  <h4>Poin bahasan</h4><p>Andaikan f Lipschitz lokal terhadap y pada lingkungan yang relevan. Syarat ini mendukung keunikan lokal solusi untuk kondisi awal yang sama. Karena y(t) ≡ y* merupakan solusi saat f(y*) = 0, setiap solusi lain yang mencapai y = y* pada waktu t₀ mempunyai kondisi awal (t₀, y*). Keunikan memaksa solusi tersebut berimpit dengan solusi konstan pada lingkungan waktu tempat kedua solusi terdefinisi; akibatnya, kurva solusi tidak dapat melintasi garis y = y* sebagai kurva yang berbeda. Ini adalah pernyataan bersyarat: tanpa keunikan, lintasan dapat bertemu atau berangkat dari keadaan seimbang dalam cara yang tidak dikecualikan oleh argumen ini.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi f bersifat Lipschitz lokal terhadap y di sekitar y* jika pada suatu lingkungan terdapat konstanta L sehingga |f(u) − f(v)| ≤ L|u − v| untuk semua u dan v di lingkungan itu. Garis y = y* dalam bidang (t, y) adalah lintasan solusi konstan ketika f(y*) = 0. “Tidak berpotongan” berarti solusi yang berbeda tidak dapat mencapai titik pada lintasan itu lalu meneruskannya sebagai kurva berbeda, selama kondisi keunikan berlaku pada wilayah terkait.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa apakah argumen larangan perpotongan berlaku, pastikan terlebih dahulu f(y*) = 0, sehingga solusi konstan memang ada. Lalu pastikan f memenuhi kondisi Lipschitz lokal di sekitar nilai yang dicapai. Jika sebuah solusi memenuhi y(t₀) = y*, bandingkan solusi itu dengan y(t) ≡ y* pada data awal yang sama. Keunikan lokal membuat keduanya berimpit di sekitar t₀; penerapan berulang sepanjang interval bersama yang memenuhi kondisi memberi kesimpulan bahwa solusi tidak dapat menyeberang ke sisi lain melalui y*. Tanpa syarat Lipschitz atau syarat lain yang menjamin keunikan, kesimpulan ini tidak boleh digunakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = 3y, titik seimbangnya y* = 0 dan f(y) = 3y bersifat Lipschitz global karena |f(u) − f(v)| = 3|u − v|. Solusi konstan y(t) ≡ 0 memenuhi persamaan. Solusi dengan kondisi awal y(0) = 2 adalah y(t) = 2e<sup>3t</sup>, yang selalu positif dan tidak memotong y = 0; kondisi awal negatif menghasilkan solusi yang selalu negatif. Sebagai pembanding tentang pentingnya syarat, persamaan y′ = √|y| memiliki solusi seimbang y(t) ≡ 0 dan juga solusi y(t) = 0 untuk t ≤ 0 serta y(t) = t²/4 untuk t ≥ 0. Fungsi ruas kanan tidak Lipschitz lokal di 0, dan solusi pembanding itu berangkat dari garis seimbang. Latihan terarah: untuk y′ = −5y, periksa sifat Lipschitz, tentukan solusi dengan y(0) = −2, dan jelaskan apakah solusi tersebut dapat memotong garis y = 0.</p>
+  <h4>Batas Cakupan</h4><p>Pernyataan larangan perpotongan bergantung pada keunikan dan hanya diterapkan di wilayah yang memenuhi syarat yang diperlukan. Contoh non-Lipschitz menunjukkan batas penerapan argumen, bukan pengganti teori umum keberadaan dan keunikan atau pembahasan rinci solusi nonunik.</p>
+  <h4>Keterkaitan</h4><p>Larangan perpotongan memberi alasan matematis mengapa garis seimbang dapat bertindak sebagai pemisah lintasan solusi dalam kondisi keunikan. Informasi ini melengkapi partisi garis fase tanpa menetapkan klasifikasi kestabilan lanjutan (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan utama ialah menerapkan larangan perpotongan tanpa memeriksa keunikan, mengira Lipschitz berarti f harus linear, atau menganggap dua solusi yang berimpit pada satu keadaan pasti berbeda sebelum dan sesudah titik itu. Dalam kondisi keunikan, data awal yang sama justru memaksa solusi berimpit pada interval keberlakuan yang sesuai.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 3: Garis fase dan tanda laju</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui panah arah gerak; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis fase dan tanda laju sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membangun garis fase dari tanda fungsi laju dan menggunakannya untuk membaca arah gerak, titik seimbang, serta bentuk kualitatif solusi. Pembahasan dibatasi pada persamaan autonom orde satu dan tidak mencakup pembuktian teorema keberadaan, keunikan, atau analisis kestabilan lanjutan.</p>
 
   <details>
-  <summary><h3>A. Panah arah gerak</h3></summary>
-
+  <summary><h3>A. Konstruksi garis fase vertikal/horizontal dari tanda fungsi f(y)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara menyusun garis fase dari persamaan autonom y′ = f(y) dan menentukan letak titik seimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panah arah gerak secara tepat dalam rangkaian garis fase dan tanda laju. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil panah arah gerak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok panah arah gerak dalam garis fase dan tanda laju</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti panah arah gerak sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (panah arah gerak) diurai lebih dulu, sebab kekeliruan pada garis fase dan tanda laju umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur panah arah gerak diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi panah arah gerak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus panah arah gerak dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada panah arah gerak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data panah arah gerak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang panah arah gerak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini garis fase dan tanda laju dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, panah arah gerak meletakkan bekal bagi seluruh rangkaian garis fase dan tanda laju. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil panah arah gerak sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada panah arah gerak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis fase dan tanda laju. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengubah persamaan autonom orde satu menjadi representasi satu dimensi yang menunjukkan nilai-nilai y tempat gerak berhenti dan selang tempat variabel keadaan bergerak. Garis fase merangkum informasi tersebut tanpa perlu mengetahui rumus eksplisit y(t).</p>
+  <h4>Poin bahasan</h4><p>Persamaan autonom berbentuk y′ = f(y), dengan laju perubahan hanya bergantung pada keadaan y, bukan secara eksplisit pada waktu t. Garis fase menempatkan nilai y pada satu garis, menandai akar f(y) = 0, lalu mencatat tanda f(y) pada setiap selang di antara akar berurutan. Garis fase dapat digambar vertikal, dengan y bertambah ke atas, atau horizontal, dengan y bertambah ke kanan. Kedua bentuk setara selama arah nilai y dinyatakan dengan jelas. Pada diagram, titik seimbang ditandai titik penuh atau lingkaran dengan label yang tidak disalahartikan sebagai titik waktu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik y<sub>*</sub> disebut titik seimbang jika f(y<sub>*</sub>) = 0; solusi konstan y(t) = y<sub>*</sub> memenuhi persamaan. Pada garis fase vertikal, panah ke atas berarti y′ &gt; 0 dan panah ke bawah berarti y′ &lt; 0. Pada garis fase horizontal, panah ke kanan berarti y′ &gt; 0 dan panah ke kiri berarti y′ &lt; 0. Selang tanpa akar f adalah subselang tempat tanda laju tidak berubah, asalkan f kontinu di sana.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menyusun garis fase, pertama tulis f(y) dan cari semua akar realnya dalam domain yang ditinjau. Urutkan akar tersebut pada sumbu keadaan. Berikutnya, bagi sumbu menjadi selang yang dipisahkan akar-akar itu, tentukan tanda f pada tiap selang, dan gambar panah sesuai konvensi. Tandai setiap akar sebagai keadaan yang laju sesaatnya nol. Jika domain mempunyai batas, batas tersebut juga perlu ditandai; jangan menganggapnya titik seimbang kecuali persamaan memang mendefinisikan f di sana dan f bernilai nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk y′ = y − 2, akar laju adalah y = 2. Jika y &lt; 2, f(y) &lt; 0 sehingga panah pada garis fase vertikal mengarah ke bawah; jika y &gt; 2, f(y) &gt; 0 sehingga panah mengarah ke atas. Titik y = 2 adalah seimbang. Latihan terarah: buat garis fase untuk y′ = 3 − y. Jawaban: akar y = 3; di bawah 3 laju positif dan panah vertikal ke atas, sedangkan di atas 3 laju negatif dan panah ke bawah.</p>
+  <h4>Batas Cakupan</h4><p>Konstruksi ini menggunakan fungsi laju yang telah diberikan dan tidak membuktikan bahwa solusi ada atau tunggal untuk setiap kondisi awal. Persoalan keberadaan dan keunikan dibahas terpisah. Garis fase juga tidak dengan sendirinya memberikan waktu tepat yang diperlukan untuk berpindah dari satu keadaan ke keadaan lain.</p>
+  <h4>Keterkaitan</h4><p>Garis fase menjadi kerangka untuk membaca arah gerak pada subbab B dan untuk menguji tanda secara sistematis pada subbab C. Prosedur dasar ini sejalan dengan pengenalan persamaan autonom dan titik ekuilibrium (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menukar arti arah panah pada diagram vertikal dan horizontal, menganggap semua akar sebagai keadaan yang dicapai dalam waktu hingga, atau menandai akar tanpa memeriksa apakah akar berada dalam domain model. Arah panah menyatakan perubahan y terhadap waktu, bukan gerak pada sumbu waktu.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Penentuan arah panah naik/turun (kanan/kiri) pada setiap subselang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan tanda y′ dengan arah gerak keadaan pada setiap subselang garis fase.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian garis fase dan tanda laju. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam garis fase dan tanda laju</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis fase dan tanda laju, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini garis fase dan tanda laju dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Panah arah gerak") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panah arah gerak" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menentukan apakah solusi bergerak menuju nilai y yang lebih besar atau lebih kecil, berdasarkan tanda f(y) pada keadaan yang sedang ditempati. Penentuan ini menjadi dasar untuk menggambarkan perilaku kualitatif tanpa menyelesaikan persamaan secara eksplisit.</p>
+  <h4>Poin bahasan</h4><p>Jika f(y) positif pada suatu selang, maka y′ positif selama solusi berada di selang tersebut; keadaan meningkat saat t bertambah. Jika f(y) negatif, keadaan menurun. Karena itu, panah pada garis fase vertikal mengarah ke atas untuk tanda positif dan ke bawah untuk tanda negatif. Pada garis fase horizontal, tanda positif berarti ke kanan dan tanda negatif berarti ke kiri. Tanda ditentukan pada setiap subselang yang dipisahkan oleh titik seimbang atau titik lain tempat fungsi tidak terdefinisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk solusi y(t), laju sesaat adalah y′(t) = f(y(t)). Pernyataan f(y) &gt; 0 pada suatu selang menunjukkan solusi yang berada di selang itu bergerak ke arah nilai y yang lebih besar; f(y) &lt; 0 menunjukkan gerak ke nilai yang lebih kecil. Jika f(y) = 0 di suatu keadaan, laju sesaatnya nol. Pada titik seimbang, solusi konstan yang berawal tepat di sana tetap berada di sana; keadaan tersebut tidak dilewati oleh solusi lain dalam kerangka asumsi keunikan yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap subselang, pilih satu nilai uji c, hitung f(c), lalu catat tandanya. Tanda positif menghasilkan panah naik atau ke kanan; tanda negatif menghasilkan panah turun atau ke kiri. Bila bentuk f mudah dibaca, tandanya dapat ditentukan langsung tanpa substitusi. Setelah panah digambar, periksa bahwa tidak ada akar yang terlewat dan bahwa setiap subselang hanya diberi satu arah. Jika f memiliki diskontinuitas, pisahkan domain pada titik tersebut dan evaluasi kedua sisi secara terpisah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk y′ = (y + 1)(y − 3), akar adalah −1 dan 3. Jika y &lt; −1, kedua faktor negatif sehingga f(y) positif dan panah vertikal ke atas. Jika −1 &lt; y &lt; 3, tanda faktor berlawanan sehingga f(y) negatif dan panah ke bawah. Jika y &gt; 3, kedua faktor positif sehingga f(y) positif dan panah ke atas. Latihan terarah: tentukan arah panah untuk y′ = (y − 2)(y − 5) pada tiga subselangnya. Jawaban: ke atas untuk y &lt; 2, ke bawah untuk 2 &lt; y &lt; 5, dan ke atas untuk y &gt; 5.</p>
+  <h4>Batas Cakupan</h4><p>Arah panah menyatakan arah perubahan, bukan besar kecepatan. Panah yang sama pada dua subselang tidak berarti laju memiliki nilai atau magnitudo yang sama. Pembahasan ini tidak menghitung waktu tempuh secara numerik dan tidak membahas perilaku sistem berdimensi lebih tinggi.</p>
+  <h4>Keterkaitan</h4><p>Setelah arah setiap subselang diketahui, pembaca dapat mengklasifikasikan perilaku di sekitar titik seimbang dan menyusun sketsa solusi. Aturan tanda turunan ini merupakan pembacaan langsung terhadap bentuk autonom (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan arah dari nilai y itu sendiri: keadaan negatif dapat meningkat, dan keadaan positif dapat menurun. Jangan pula menyimpulkan arah hanya dari satu uji titik untuk seluruh garis; setiap selang yang dipisahkan akar perlu diperiksa secara tersendiri.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Uji titik sampel dan analisis faktor tanda untuk polinomial f(y)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan titik sampel dan faktorisasi untuk menentukan tanda fungsi laju polinomial secara efisien.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian garis fase dan tanda laju. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam garis fase dan tanda laju</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis fase dan tanda laju. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis fase dan tanda laju yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam garis fase dan tanda laju. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyusun tabel tanda untuk polinomial f(y), termasuk ketika polinomial memiliki akar berulang, lalu menerjemahkan hasilnya menjadi arah panah garis fase. Metode ini membantu mengurangi kesalahan tanda saat terdapat beberapa akar.</p>
+  <h4>Poin bahasan</h4><p>Akar real polinomial membagi garis keadaan menjadi subselang. Di setiap subselang, polinomial kontinu dan tidak bernilai nol, sehingga tandanya tetap. Tanda dapat diperoleh dengan menguji satu titik pada tiap subselang. Jika polinomial sudah difaktorkan, tanda setiap faktor dapat dikombinasikan. Akar dengan multiplisitas ganjil umumnya menyebabkan tanda berubah saat melewati akar; akar dengan multiplisitas genap tidak mengubah tanda. Kesimpulan ini berlaku pada faktor real dan tetap perlu disesuaikan dengan faktor lain dalam polinomial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Multiplisitas akar r adalah bilangan bulat m sehingga faktor (y − r)<sup>m</sup> muncul dalam faktorisasi. Faktor berpangkat genap bernilai tidak negatif di kedua sisi akarnya dan tidak membalik tanda ketika akar dilewati; faktor berpangkat ganjil membalik tanda. Konstanta pengali juga menentukan tanda keseluruhan. Titik sampel adalah satu nilai yang dipilih di dalam subselang, bukan pada akar, untuk mengevaluasi tanda f.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Faktorkan f(y), temukan dan urutkan akar realnya, lalu bentuk subselang. Untuk tiap subselang, pilih nilai uji yang mudah, substitusikan ke bentuk faktor, dan catat tanda hasil kali. Sebagai pemeriksaan, mulai dari tanda koefisien utama pada selang paling kanan, kemudian telusuri akar dari kanan ke kiri: balik tanda pada akar bermultiplisitas ganjil dan pertahankan tanda pada akar bermultiplisitas genap. Kedua cara harus memberikan tabel tanda yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ambil y′ = (y + 2)(y − 1)<sup>2</sup>. Akar −2 bermultiplisitas satu dan akar 1 bermultiplisitas dua. Untuk y &gt; 1, kedua faktor positif sehingga f positif. Melewati akar 1 ke kiri, tanda tidak berubah; pada −2 &lt; y &lt; 1, f tetap positif. Melewati akar −2, tanda berubah, sehingga f negatif untuk y &lt; −2. Jadi panah vertikal mengarah ke bawah di bawah −2 dan ke atas pada kedua selang di atas −2; y = −2 dan y = 1 adalah titik seimbang. Latihan terarah: susun arah panah untuk y′ = −(y − 1)(y + 1)<sup>2</sup>. Jawaban: untuk y &gt; 1 tandanya negatif; tanda tetap negatif pada −1 &lt; y &lt; 1 karena akar −1 genap; tanda berubah menjadi positif untuk y &lt; −1.</p>
+  <h4>Batas Cakupan</h4><p>Analisis faktor tanda menentukan arah gerak, tetapi tidak mengukur laju atau waktu perjalanan. Jika f memiliki akar yang tidak dapat dinyatakan secara sederhana, akar dapat dibiarkan dalam bentuk simbolik atau diperkirakan dengan metode yang sesuai; tabel tanda tetap harus didasarkan pada urutan akar yang benar.</p>
+  <h4>Keterkaitan</h4><p>Tabel tanda melengkapi konstruksi garis fase dan menyediakan cara sistematis untuk menangani beberapa titik seimbang. Informasi ini kemudian diterjemahkan menjadi sketsa y(t) pada subbab D (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang umum ialah menganggap tanda selalu berganti pada setiap akar, termasuk akar bermultiplisitas genap, atau menghitung tanda faktor tanpa memperhitungkan koefisien pengali. Titik uji yang tepat pada akar tidak sah karena menghasilkan nol, bukan tanda untuk subselang di sekitarnya.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Menerjemahkan garis fase menjadi sketsa grafik y(t) terhadap t</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini mengubah arah pada garis fase menjadi gambaran kualitatif solusi sebagai fungsi waktu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian garis fase dan tanda laju. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam garis fase dan tanda laju</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada garis fase dan tanda laju umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis fase dan tanda laju diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini garis fase dan tanda laju dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan garis fase dan tanda laju dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membuat sketsa y terhadap t yang konsisten dengan kondisi awal, arah panah garis fase, serta titik seimbang yang mungkin didekati atau dijauhi. Sketsa menunjukkan kecenderungan solusi, bukan skala waktu yang presisi.</p>
+  <h4>Poin bahasan</h4><p>Untuk kondisi awal y(t<sub>0</sub>) = y<sub>0</sub>, tempatkan y<sub>0</sub> pada garis fase dan ikuti arah panah saat t bertambah. Jika panah mengarah ke nilai y yang lebih besar, sketsa solusi meningkat; jika mengarah ke nilai lebih kecil, sketsa menurun. Garis horizontal y(t) = y<sub>*</sub> menggambarkan solusi seimbang. Ketika solusi bergerak menuju titik seimbang tanpa mencapainya dalam waktu hingga, sketsa mendekati garis horizontal tersebut secara asimtotik. Perilaku tepatnya bergantung pada persamaan dan asumsi yang mendukung keunikan solusi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafik solusi adalah kurva titik (t, y(t)); sumbu mendatar menyatakan waktu dan sumbu tegak menyatakan keadaan. Kestabilan sederhana ditentukan dari arah panah di kedua sisi titik seimbang: panah menuju titik dari kedua sisi menunjukkan stabil asimtotik lokal dalam gambaran garis fase; panah menjauhi titik dari kedua sisi menunjukkan tidak stabil; panah yang menuju dari satu sisi dan menjauhi dari sisi lain menunjukkan kestabilan satu sisi. Istilah lokal berarti kesimpulan berlaku untuk keadaan awal yang cukup dekat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan kondisi awal dan subselang tempatnya berada. Gunakan arah panah untuk menetapkan apakah y(t) naik atau turun, lalu periksa titik seimbang yang menjadi batas lintasan. Pada sumbu t, gambar kurva halus yang konsisten dengan kecenderungan tersebut; jangan menambahkan osilasi atau perubahan arah yang bertentangan dengan tanda f. Jika f kontinu dan solusi tidak berhenti pada titik selain titik seimbang, tanda tetap pada subselang yang dilalui sehingga arah monoton tetap. Garis fase tidak menentukan kemiringan grafik secara kuantitatif tanpa nilai f(y).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk y′ = 2 − y, titik seimbangnya y = 2. Di bawah 2, laju positif; di atas 2, laju negatif. Maka kondisi awal y<sub>0</sub> ≠ 2 menghasilkan gerak menuju 2 dari kedua sisi: solusi di bawah 2 meningkat, sedangkan solusi di atas 2 menurun. Sketsa y(t) mendekati garis y = 2 saat t bertambah, dan kondisi awal tepat 2 menghasilkan garis konstan. Latihan terarah: untuk y′ = y(y − 1), tentukan kecenderungan sketsa dari kondisi awal y<sub>0</sub> = 1/2. Jawaban: pada 0 &lt; y &lt; 1, laju negatif, sehingga solusi menurun menuju 0; garis fase menunjukkan bahwa 0 menarik dari sisi kanan.</p>
+  <h4>Batas Cakupan</h4><p>Sketsa kualitatif tidak memberikan nilai y(t) pada waktu tertentu, kemiringan numerik, atau waktu tepat saat keadaan mencapai ambang. Klaim bahwa solusi mendekati titik seimbang mengikuti arah panah memerlukan kehati-hatian tentang keberadaan, keunikan, dan domain solusi; pembahasan teorema terkait tidak diulang di sini.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menggabungkan arah panah dan klasifikasi sederhana menjadi gambaran lintasan terhadap waktu. Pembacaan kualitatif tersebut berguna sebagai pemeriksaan sebelum menggunakan integrasi atau perhitungan waktu tempuh (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan garis fase dengan grafik y(t): garis fase hanya memuat keadaan dan arah, sedangkan grafik solusi memuat waktu. Jangan pula menggambar solusi yang melintasi titik seimbang begitu saja atau menyimpulkan bahwa kurva mencapai titik itu pada waktu hingga hanya karena panah mengarah ke sana.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Keunggulan garis fase untuk menganalisis perilaku tanpa integrasi eksplisit</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum kegunaan garis fase untuk menjawab pertanyaan kualitatif, termasuk ambang dan waktu tempuh, tanpa harus memperoleh rumus solusi eksplisit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian garis fase dan tanda laju. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam garis fase dan tanda laju</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada garis fase dan tanda laju umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis fase dan tanda laju diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini garis fase dan tanda laju dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal garis fase dan tanda laju untuk dipakai pada bab berikutnya, "Klasifikasi kestabilan titik". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan garis fase dan tanda laju dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat memilih pertanyaan yang dapat dijawab langsung melalui garis fase dan membedakan kesimpulan kualitatif dari besaran yang membutuhkan perhitungan tambahan. Contoh penerapan mencakup gerak menuju ambang serta model sederhana konsentrasi obat.</p>
+  <h4>Poin bahasan</h4><p>Garis fase dapat menunjukkan keadaan seimbang, arah gerak dari kondisi awal, kecenderungan menuju atau menjauhi keadaan tertentu, dan apakah suatu ambang berada pada lintasan yang mungkin dicapai. Untuk waktu tempuh, pemisahan variabel memberikan rumus integral waktu, tetapi evaluasi integral tetap diperlukan untuk nilai waktu tertentu. Pada model dosis obat, garis fase membantu membaca apakah konsentrasi bertambah atau berkurang pada rentang tertentu dan apakah ada tingkat kesetimbangan. Interpretasi harus mengikuti asumsi model, satuan, domain, dan kondisi awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang H adalah tingkat keadaan yang menjadi batas keputusan, misalnya konsentrasi yang perlu dicapai atau tidak dilampaui. Jika f(y) tidak nol antara y<sub>0</sub> dan H, waktu tempuh dari keadaan awal y<sub>0</sub> ke H, sepanjang lintasan searah gerak, diperoleh secara formal dari pemisahan variabel: T = ∫<sub>y₀</sub><sup>H</sup> dy/f(y). Nilai integral harus ditafsirkan dengan orientasi batas yang sesuai agar waktu positif. Jika lintasan mendekati titik seimbang, integral dapat divergen dan ambang tepat di titik itu mungkin tidak tercapai dalam waktu hingga.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk pertanyaan arah atau kecenderungan, buat garis fase dan ikuti panah dari kondisi awal. Untuk pertanyaan apakah ambang dapat dicapai, periksa apakah lintasan bergerak ke arah ambang dan apakah ada titik seimbang atau batas domain yang menghalangi. Untuk waktu tempuh, pisahkan variabel: dt = dy/f(y), lalu integralkan pada lintasan yang benar. Pada studi dosis obat, nyatakan dahulu model dan parameter; periksa satuan f sebagai perubahan konsentrasi per satuan waktu, kemudian gunakan garis fase untuk membedakan fase peningkatan dan penurunan. Jangan menyamakan ambang yang didekati dengan ambang yang dicapai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: misalkan konsentrasi obat C dalam mg/L mengikuti model sederhana C′ = 2 − C, dengan waktu dalam jam, dan kondisi awal C(0) = 0. Laju bernilai positif untuk C &lt; 2 dan negatif untuk C &gt; 2; C = 2 mg/L adalah kesetimbangan yang menarik dari kedua sisi. Untuk menghitung waktu mencapai ambang H = 1 mg/L, gunakan T = ∫<sub>0</sub><sup>1</sup> dC/(2 − C) = [−ln(2 − C)]<sub>0</sub><sup>1</sup> = ln 2 jam. Ambang 1 mg/L tercapai dalam waktu hingga, sedangkan garis fase saja hanya menunjukkan bahwa konsentrasi meningkat menuju 2 mg/L. Latihan terarah: pada model yang sama, hitung waktu dari C(0) = 0 untuk mencapai H = 3/2 mg/L. Jawaban: T = ∫<sub>0</sub><sup>3/2</sup> dC/(2 − C) = ln 4 jam.</p>
+  <h4>Batas Cakupan</h4><p>Model obat pada contoh hanya ilustrasi matematis, bukan rekomendasi dosis atau nasihat klinis. Model tidak memasukkan penyerapan, kompartemen, variasi pasien, atau parameter farmakologis lain. Garis fase sendiri tidak menyediakan integral waktu, dan analisis ini tidak mencakup bifurkasi atau teori stabilitas nonlinier lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Garis fase merangkum informasi tanda yang telah dibangun pada subbab A–D, sedangkan integral waktu menambahkan kuantitas yang tidak terkandung dalam arah panah saja. Pemisahan antara kesimpulan kualitatif dan perhitungan kuantitatif penting dalam analisis persamaan autonom (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menganggap arah menuju ambang membuktikan waktu tempuhnya berhingga, mengabaikan tanda dan orientasi batas pada integral, atau memberi makna klinis pada parameter contoh tanpa validasi model. Garis fase menjawab ke mana keadaan bergerak; integral waktu menjawab berapa lama perjalanan dalam model yang ditetapkan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Klasifikasi kestabilan titik</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui simpul tarik; Simpul tolak; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan klasifikasi kestabilan titik sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Klasifikasi Kestabilan Titik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengklasifikasikan perilaku solusi persamaan autonom orde satu di sekitar titik seimbang melalui tanda medan arah dan respons terhadap gangguan awal. Pembahasan dibatasi pada kestabilan sederhana, daerah tarikan, dan interpretasi gangguan; teori kestabilan nonlinier lanjutan serta bifurkasi tidak dibahas.</p>
   <details>
-  <summary><h3>A. Simpul tarik</h3></summary>
-
+  <summary><h3>A. Definisi titik seimbang stabil asimtotik (sink / penarik)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan titik seimbang yang mempertahankan solusi di dekatnya sekaligus menarik solusi yang cukup dekat menuju titik tersebut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simpul tarik secara tepat dalam rangkaian klasifikasi kestabilan titik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok simpul tarik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok simpul tarik dalam klasifikasi kestabilan titik</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simpul tarik, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — simpul tarik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi kestabilan titik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simpul tarik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simpul tarik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi kestabilan titik yang memuat simpul tarik: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada simpul tarik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simpul tarik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simpul tarik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi kestabilan titik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Simpul tolak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, simpul tarik meletakkan bekal bagi seluruh rangkaian klasifikasi kestabilan titik. Ke depan, hasilnya diteruskan ke "Simpul tolak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali kestabilan asimtotik lokal pada persamaan autonom skalar, membaca arah gerak solusi di kedua sisi titik seimbang, serta membedakan sifat stabil dari sifat menarik. Istilah <em>sink</em> atau penarik digunakan untuk titik seimbang yang menarik solusi dari kedua sisi dalam suatu lingkungan.</p>
+  <h4>Poin bahasan</h4><p>Persamaan yang dikaji berbentuk <code>x′ = f(x)</code>, dengan <code>f</code> kontinu pada interval yang memuat titik seimbang <code>x*</code>. Titik itu seimbang jika <code>f(x*) = 0</code>; solusi yang berawal tepat di sana tetap konstan. Untuk kestabilan dalam arti Lyapunov, setiap toleransi jarak <code>ε &gt; 0</code> harus memiliki toleransi awal <code>δ &gt; 0</code> sehingga <code>|x(0) − x*| &lt; δ</code> menjamin <code>|x(t) − x*| &lt; ε</code> untuk semua <code>t ≥ 0</code>. Kestabilan asimtotik menambahkan syarat bahwa solusi dari suatu lingkungan awal yang cukup kecil memenuhi <code>x(t) → x*</code> ketika <code>t → ∞</code>. Dengan demikian, sifat menarik memerlukan kestabilan dan konvergensi, bukan hanya gerak mendekat sesaat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang <code>x*</code> disebut stabil asimtotik lokal jika stabil menurut definisi Lyapunov dan terdapat <code>r &gt; 0</code> sehingga setiap solusi dengan <code>|x(0) − x*| &lt; r</code> menuju <code>x*</code> saat waktu bertambah. Pada garis fase satu dimensi, <code>f(x) &gt; 0</code> berarti solusi bergerak ke kanan, sedangkan <code>f(x) &lt; 0</code> berarti bergerak ke kiri. Untuk penarik, panah di sebelah kiri titik mengarah ke kanan dan panah di sebelah kanan mengarah ke kiri. Klasifikasi ini lokal; solusi yang berawal jauh dapat memiliki perilaku berbeda atau tidak termasuk lingkungan tarikan lokal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk mengklasifikasikan titik, selesaikan <code>f(x) = 0</code>, urutkan titik-titik seimbang pada garis bilangan, lalu uji tanda <code>f</code> pada setiap selang di sekitar <code>x*</code>. Pola <code>+ | x* | −</code> menunjukkan gerak menuju titik dari kedua sisi, sehingga titik merupakan penarik. Jika <code>f</code> terdiferensialkan dan <code>f′(x*) &lt; 0</code>, linearisasi <code>u′ ≈ f′(x*)u</code>, dengan <code>u = x − x*</code>, memberi indikator cukup untuk kestabilan asimtotik lokal. Jika <code>f′(x*) = 0</code>, uji turunan pertama tidak menentukan klasifikasi; tanda medan fase tetap harus diperiksa. Untuk kasus penarik hiperbolik, skala waktu pendekatan pada linearisasi ditentukan oleh <code>1/|f′(x*)|</code>, tetapi skala itu bukan waktu tiba yang berhingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil <code>x′ = 2 − x</code>. Persamaan seimbang memberi <code>x* = 2</code>. Untuk <code>x &lt; 2</code>, <code>2 − x &gt; 0</code>, sehingga solusi bergerak naik; untuk <code>x &gt; 2</code>, <code>2 − x &lt; 0</code>, sehingga solusi bergerak turun. Kedua arah menuju 2. Secara langsung, tulis <code>u = x − 2</code>, maka <code>u′ = −u</code> dan <code>u(t) = u(0)e<sup>−t</sup></code>. Jadi <code>x(t) = 2 + (x(0) − 2)e<sup>−t</sup></code> menuju 2 untuk setiap nilai awal, dan titik tersebut stabil asimtotik. Latihan terarah: untuk <code>x′ = 3 − 2x</code>, tentukan titik seimbang, tanda medan pada kedua sisi, dan nilai <code>f′(x*)</code>; simpulkan jenis kestabilannya tanpa menyelesaikan persamaan.</p>
+  <h4>Batas Cakupan</h4><p>Uji turunan pertama hanya menjadi indikator langsung apabila nilainya tidak nol; kasus turunan nol memerlukan analisis tanda atau metode lain yang sesuai. Subbab ini tidak membahas kestabilan sistem berdimensi lebih tinggi, kestabilan asimtotik global secara umum, ataupun bukti teorema keberadaan dan keunikan solusi.</p>
+  <h4>Keterkaitan</h4><p>Klasifikasi penarik menjadi dasar penentuan daerah tarikan pada Subbab D. Konsep keseimbangan dan garis fase mengikuti pengantar analisis persamaan autonom orde satu (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut titik stabil hanya karena <code>f(x*) = 0</code>; syarat itu sekadar menyatakan keseimbangan. Jangan pula menyamakan kestabilan dengan konvergensi: solusi yang tetap dekat belum tentu menuju titik. Tanda <code>f</code> harus diuji pada kedua sisi, karena satu sisi saja tidak cukup untuk menyimpulkan bahwa titik merupakan penarik dua sisi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Simpul tolak</h3></summary>
-
+  <summary><h3>B. Definisi titik seimbang tak stabil (source / penolak)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas titik seimbang yang mendorong solusi menjauh ketika kondisi awal digeser sedikit dari titik itu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simpul tolak secara tepat dalam rangkaian klasifikasi kestabilan titik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai simpul tolak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok simpul tolak dalam klasifikasi kestabilan titik</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simpul tolak, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — simpul tolak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam klasifikasi kestabilan titik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simpul tolak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simpul tolak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi kestabilan titik yang memuat simpul tolak: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada simpul tolak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simpul tolak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simpul tolak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam klasifikasi kestabilan titik. Ruang subbab sebelumnya ("Simpul tarik") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simpul tarik" sebagai bekal masuk; tanpa bekal itu, simpul tolak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengenali ketakstabilan lokal dengan definisi kestabilan, pola panah yang menjauhi titik, dan indikator turunan pertama yang sesuai. Pembahasan menekankan bahwa ketakstabilan berarti adanya gangguan awal sekecil apa pun yang dapat berkembang menjauh, bukan bahwa setiap solusi harus menjauh dengan laju yang sama.</p>
+  <h4>Poin bahasan</h4><p>Titik seimbang <code>x*</code> disebut tak stabil jika gagal memenuhi syarat kestabilan Lyapunov. Secara intuitif, terdapat suatu jarak tetap dari <code>x*</code> yang dapat dicapai solusi dari kondisi awal yang dipilih sedekat apa pun dengan titik tersebut. Untuk pola penolak dua sisi, medan fase mengarah menjauhi titik: di kiri <code>f(x) &lt; 0</code>, sedangkan di kanan <code>f(x) &gt; 0</code>. Solusi yang mulai tepat di <code>x*</code> tetap diam, tetapi solusi yang bergeser sedikit umumnya bergerak menjauh. Solusi konstan itu tidak menjadikan titik stabil, karena definisi kestabilan mencakup semua kondisi awal yang cukup dekat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk persamaan <code>x′ = f(x)</code>, titik <code>x*</code> seimbang apabila <code>f(x*) = 0</code>. Titik tersebut tak stabil jika terdapat <code>ε<sub>0</sub> &gt; 0</code> sehingga untuk setiap <code>δ &gt; 0</code> dapat dipilih kondisi awal dengan <code>|x(0) − x*| &lt; δ</code> yang menghasilkan suatu waktu <code>t ≥ 0</code> dengan <code>|x(t) − x*| ≥ ε<sub>0</sub></code>. Pola <code>− | x* | +</code> menandakan <em>source</em> atau penolak dua sisi. Pola tanda lain dapat menghasilkan ketakstabilan hanya pada salah satu sisi; karena itu istilah penolak dua sisi harus digunakan khusus untuk pola tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Temukan akar <code>f(x) = 0</code>, lalu uji tanda <code>f</code> pada interval tepat di kiri dan kanan akar. Jika tandanya negatif di kiri dan positif di kanan, panah menjauh dan titik merupakan penolak. Jika <code>f′(x*) &gt; 0</code>, persamaan linearisasi <code>u′ = f′(x*)u</code> memiliki solusi <code>u(t) = u(0)e<sup>f′(x*)t</sup></code>, yang membesar untuk setiap <code>u(0) ≠ 0</code>; ini menunjukkan ketakstabilan lokal. Kesimpulan dari turunan tersebut berlaku sebagai uji sederhana ketika <code>f</code> cukup halus di sekitar titik. Bila <code>f′(x*) = 0</code>, jangan menyimpulkan stabil atau tak stabil dari uji itu saja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil <code>x′ = x − 1</code>. Titik seimbangnya <code>x* = 1</code>. Jika <code>x &lt; 1</code>, maka <code>x − 1 &lt; 0</code> dan solusi bergerak ke kiri; jika <code>x &gt; 1</code>, maka <code>x − 1 &gt; 0</code> dan solusi bergerak ke kanan. Karena panah menjauh pada kedua sisi, titik tersebut merupakan penolak. Dengan <code>u = x − 1</code>, diperoleh <code>u′ = u</code>, sehingga <code>u(t) = u(0)e<sup>t</sup></code>. Untuk setiap gangguan awal tak nol, besar gangguan meningkat tanpa batas dalam model ini; titik tidak stabil. Latihan terarah: pada <code>x′ = 4x + 8</code>, cari titik seimbang dan periksa tanda <code>f</code> di kedua sisinya untuk menentukan apakah titik merupakan penolak.</p>
+  <h4>Batas Cakupan</h4><p>Contoh penolak di atas merupakan persamaan linear yang solusinya dapat tumbuh tanpa batas, tetapi pola garis fase lokal tidak menyatakan bahwa setiap model fisis tetap berlaku untuk waktu tak terbatas. Subbab ini tidak menelaah kestabilan struktur maupun pertumbuhan gangguan pada sistem berdimensi banyak.</p>
+  <h4>Keterkaitan</h4><p>Penolak memisahkan arah gerak yang menjauhi titik dan dapat menjadi batas antara daerah tarikan titik-titik penarik. Pembacaan pola tanda yang sama digunakan dalam konstruksi garis fase (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap semua titik dengan <code>f′(x*) &gt; 0</code> harus disebut penolak dua sisi tanpa memeriksa asumsi kehalusan dan lingkungan yang dibahas. Jangan menyimpulkan kestabilan dari perilaku solusi yang berawal tepat pada titik seimbang; yang diuji adalah respons terhadap kondisi awal di dekatnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>C. Definisi titik seimbang semistabil (node / penarik satu sisi)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan titik yang menarik solusi dari satu sisi tetapi menolak solusi dari sisi lainnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian klasifikasi kestabilan titik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam klasifikasi kestabilan titik</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada klasifikasi kestabilan titik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi kestabilan titik yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam klasifikasi kestabilan titik. Ruang subbab sebelumnya ("Simpul tolak") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simpul tolak" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali semikestabilan melalui perubahan tanda medan fase yang tidak berganti arah secara simetris, serta menjelaskan mengapa istilah “stabil asimtotik” tanpa keterangan sisi tidak tepat untuk titik yang hanya menarik dari satu arah.</p>
+  <h4>Poin bahasan</h4><p>Pada persamaan skalar autonom, titik seimbang dapat menarik solusi dari satu sisi dan menjauhkannya dari sisi lain. Titik seperti ini sering disebut semistabil atau penarik satu sisi. Pola <code>+ | x* | +</code> menunjukkan solusi di kiri bergerak ke kanan menuju titik, sedangkan solusi di kanan bergerak ke kanan menjauhinya. Pola <code>− | x* | −</code> menunjukkan solusi di kiri bergerak ke kiri menjauhinya, sedangkan solusi di kanan bergerak ke kiri menuju titik. Dalam kedua pola, titik tidak stabil menurut definisi Lyapunov dua sisi: ada kondisi awal sedekat apa pun dari sisi yang menolak yang kemudian meninggalkan lingkungan tertentu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Semistabilitas dalam konteks ini berarti konvergensi menuju <code>x*</code> dari satu sisi, tetapi tidak dari sisi lainnya. “Menarik satu sisi” menerangkan arah limit solusi, sedangkan “stabil” tanpa keterangan lazimnya merujuk pada syarat Lyapunov untuk semua gangguan kecil di kedua sisi. Oleh sebab itu, klasifikasi harus menyebut sisi penarik dan sisi penolak. Istilah <em>node</em> pada bab ini dipakai secara terbatas sebagai label untuk titik seimbang satu dimensi dengan perilaku satu sisi tersebut, bukan sebagai klaim tentang klasifikasi node pada sistem berdimensi lebih tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika <code>f</code> tidak berubah tanda ketika melewati <code>x*</code>, periksa arah panah pada dua interval yang bersebelahan. Untuk pola <code>+ | x* | +</code>, kedua panah mengarah ke kanan: sisi kiri adalah sisi penarik dan sisi kanan sisi penolak. Untuk pola <code>− | x* | −</code>, kedua panah mengarah ke kiri: sisi kanan adalah sisi penarik dan sisi kiri sisi penolak. Jika <code>f′(x*) = 0</code>, hal itu tidak otomatis berarti titik semistabil; periksa tanda fungsi secara langsung. Tanda yang berlawanan, seperti <code>+ | x* | −</code> atau <code>− | x* | +</code>, masing-masing menunjukkan penarik dua sisi atau penolak dua sisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil <code>x′ = x<sup>2</sup></code>. Titik seimbangnya <code>x* = 0</code>. Untuk setiap <code>x ≠ 0</code>, <code>x′ &gt; 0</code>, sehingga panah di kedua sisi mengarah ke kanan. Jika <code>x(0) &lt; 0</code>, solusi naik menuju 0; jika <code>x(0) &gt; 0</code>, solusi naik menjauhi 0. Pemisahan variabel memberi <code>dx/x<sup>2</sup> = dt</code>, sehingga <code>−1/x = t + C</code> dan, untuk <code>x(0) = x<sub>0</sub> ≠ 0</code>, <code>x(t) = x<sub>0</sub>/(1 − x<sub>0</sub>t)</code> selama penyebut tidak nol. Bila <code>x<sub>0</sub> &lt; 0</code>, solusi terdefinisi untuk semua <code>t ≥ 0</code> dan menuju 0 dari kiri. Bila <code>x<sub>0</sub> &gt; 0</code>, solusi menjauh dan menjadi tak terbatas ketika <code>t</code> mendekati <code>1/x<sub>0</sub></code> dari bawah. Jadi 0 menarik satu sisi, tetapi tidak stabil. Latihan terarah: untuk <code>x′ = −x<sup>2</sup></code>, tentukan sisi penarik dan sisi penolak dengan membuat tabel tanda, lalu jelaskan mengapa titik seimbangnya bukan penarik dua sisi.</p>
+  <h4>Batas Cakupan</h4><p>Istilah semistabil di sini merujuk pada klasifikasi lokal satu dimensi berdasarkan arah solusi. Contoh tidak dimaksudkan untuk membahas perilaku setelah solusi meninggalkan domain model atau untuk menerapkan istilah tersebut pada sistem multidimensi.</p>
+  <h4>Keterkaitan</h4><p>Kasus semistabil menunjukkan mengapa tanda turunan pertama atau label “stabil” saja tidak cukup ketika medan memiliki akar berulang. Pola ini juga penting saat menentukan interval kondisi awal yang benar-benar menuju suatu penarik (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut titik semistabil sebagai penarik dua sisi hanya karena ada solusi yang mendekat. Jangan pula menyebutnya stabil menurut Lyapunov tanpa menguji sisi penolak. Kesamaan tanda <code>f</code> pada kedua sisi berarti arah gerak sama, bukan bahwa gerak dari kedua sisi menuju titik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Daerah tarikan (basin of attraction) untuk setiap penarik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menentukan himpunan kondisi awal yang menghasilkan solusi menuju suatu titik penarik, dengan memperhatikan domain model dan perilaku garis fase.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian klasifikasi kestabilan titik. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi kestabilan titik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam klasifikasi kestabilan titik</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam klasifikasi kestabilan titik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi klasifikasi kestabilan titik diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam klasifikasi kestabilan titik. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar garis fase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan klasifikasi kestabilan titik dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan lingkungan tempat kestabilan asimtotik lokal berlaku dari daerah tarikan yang mungkin lebih luas, serta menemukan interval kondisi awal menuju penarik melalui akar dan tanda medan fase. Daerah tarikan diperlakukan relatif terhadap domain tempat persamaan dan solusinya berlaku.</p>
+  <h4>Poin bahasan</h4><p>Daerah tarikan titik seimbang <code>x*</code> adalah himpunan kondisi awal yang solusinya menuju <code>x*</code> ketika <code>t → ∞</code>. Untuk persamaan skalar, daerah itu sering berupa interval atau gabungan interval. Titik seimbang lain, titik batas domain, atau lokasi tempat solusi tidak dapat diteruskan dapat membatasi daerah tersebut. Garis fase membantu menentukan arah gerak pada setiap selang di antara titik-titik seimbang. Sebuah penarik lokal belum tentu menarik seluruh garis bilangan; sebaliknya, daerah tarikannya dapat jauh lebih besar daripada lingkungan kecil yang digunakan dalam definisi kestabilan lokal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk persamaan <code>x′ = f(x)</code>, tulis <code>𝒜(x*) = {x<sub>0</sub> : solusi dengan x(0) = x<sub>0</sub> terdefinisi untuk semua t ≥ 0 dan x(t) → x*}</code>. Himpunan ini disebut daerah tarikan atau basin of attraction. Syarat solusi terdefinisi untuk seluruh waktu positif penting: solusi yang mengalami ledakan dalam waktu berhingga tidak memenuhi definisi limit saat <code>t → ∞</code>. Jika konteks membatasi keadaan pada domain fisik <code>D</code>, daerah tarikan yang relevan adalah <code>𝒜(x*) ∩ D</code>.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan seluruh titik seimbang dan batas domain, kemudian bagi garis bilangan menjadi selang-selang. Uji tanda <code>f</code> pada setiap selang, gambar arah panah, dan ikuti lintasan setiap kondisi awal. Selang yang panahnya menuju <code>x*</code> dari sisi yang bersangkutan menjadi bagian daerah tarikan, selama solusi tetap terdefinisi. Jangan memasukkan titik seimbang lain: solusi yang berawal di sana tetap konstan. Pada batas yang merupakan penolak, kondisi awal batas itu sendiri juga tidak menuju penarik. Periksa pula apakah terdapat solusi yang keluar dari domain atau mengalami ledakan sebelum waktu tak hingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk <code>x′ = x(1 − x)</code> pada seluruh garis bilangan, titik seimbangnya <code>0</code> dan <code>1</code>. Pada <code>x &lt; 0</code>, kedua faktor memberi <code>f(x) &lt; 0</code>, jadi solusi bergerak ke kiri. Pada <code>0 &lt; x &lt; 1</code>, <code>f(x) &gt; 0</code>, jadi solusi bergerak ke kanan. Pada <code>x &gt; 1</code>, <code>f(x) &lt; 0</code>, jadi solusi bergerak ke kiri. Dengan demikian, 0 adalah penolak dan 1 adalah penarik. Daerah tarikan 1 ialah <code>(0, ∞)</code>: kondisi awal di antara 0 dan 1 bergerak naik menuju 1; kondisi awal di atas 1 bergerak turun menuju 1; sedangkan <code>x<sub>0</sub> = 1</code> tetap di 1. Kondisi awal 0 tetap di 0, dan kondisi awal negatif bergerak menjauhi 1, sehingga keduanya tidak termasuk. Untuk memeriksa limit, pemisahan variabel memberi <code>x(t) = 1/[1 + ((1 − x<sub>0</sub>)/x<sub>0</sub>)e<sup>−t</sup>]</code> bagi <code>x<sub>0</sub> &gt; 0</code>; penyebut tetap positif dan solusi menuju 1. Latihan terarah: untuk <code>x′ = x(2 − x)</code> pada garis bilangan, tentukan titik penarik dan daerah tarikannya dengan menyusun tanda <code>f</code> pada tiga selang yang dipisahkan oleh titik seimbang.</p>
+  <h4>Batas Cakupan</h4><p>Penentuan daerah tarikan melalui garis fase berlaku untuk persamaan skalar pada domain yang ditetapkan. Analisis ini tidak memberikan metode umum untuk menghitung basin pada sistem multidimensi, dan tidak menghapus kebutuhan memeriksa apakah solusi tetap terdefinisi dalam jangka waktu yang diperlukan.</p>
+  <h4>Keterkaitan</h4><p>Daerah tarikan memperluas gambaran lokal tentang penarik menjadi jawaban global pada garis bilangan mengenai kondisi awal mana yang benar-benar menuju keseimbangan. Konsep ini digunakan kembali saat menilai apakah suatu gangguan berada dalam rentang pemulihan (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap daerah tarikan selalu sama dengan seluruh garis bilangan atau sama dengan lingkungan kestabilan lokal. Jangan memasukkan titik penolak atau titik seimbang lain hanya karena terletak pada batas interval. Kesimpulan juga tidak boleh mengabaikan ledakan solusi maupun batas domain fisis.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggambar garis fase</h3></summary>
-
+  <summary><h3>E. Interpretasi fisis gangguan kecil di sekitar titik seimbang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerjemahkan klasifikasi garis fase menjadi perilaku sistem fisis setelah keadaan setimbang mengalami gangguan kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar garis fase secara tepat dalam rangkaian klasifikasi kestabilan titik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menggambar garis fase — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar garis fase dalam klasifikasi kestabilan titik</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar garis fase, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — latihan menggambar garis fase — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi kestabilan titik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar garis fase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar garis fase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi kestabilan titik yang memuat latihan menggambar garis fase: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada latihan menggambar garis fase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar garis fase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar garis fase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam klasifikasi kestabilan titik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar garis fase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar garis fase ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghubungkan tanda perubahan keadaan dengan pemulihan, penyimpangan, atau respons satu sisi pada model fisis, serta menerangkan batas interpretasi tersebut. Dosis obat digunakan sebagai studi ilustratif untuk mengaitkan titik seimbang dengan laju pemberian dan eliminasi, bukan sebagai pedoman klinis.</p>
+  <h4>Poin bahasan</h4><p>Misalkan <code>x(t)</code> menyatakan besaran terukur dan <code>x*</code> keadaan seimbang. Gangguan kecil adalah perubahan awal <code>x(0) = x* + u(0)</code>. Jika titik merupakan penarik, penyimpangan <code>u(t) = x(t) − x*</code> cenderung mengecil; jika penolak, penyimpangan kecil tumbuh; jika semistabil, hasilnya bergantung pada arah gangguan. Interpretasi ini menjelaskan respons kualitatif, bukan dengan sendirinya menjamin model mencakup semua proses fisik. Parameter, satuan, domain, dan mekanisme yang diabaikan harus dinyatakan sebelum hasil dibaca secara kuantitatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam model sederhana konsentrasi obat, <code>C(t)</code> menyatakan konsentrasi dan <code>R</code> laju masukan tetap. Misalkan eliminasi berorde satu dengan konstanta <code>k &gt; 0</code>, sehingga <code>C′ = R − kC</code>. Di sini <code>R</code> memiliki satuan konsentrasi per waktu dan <code>k</code> memiliki satuan kebalikan waktu. Titik seimbang ialah <code>C* = R/k</code>. Untuk <code>R ≥ 0</code>, <code>C*</code> tidak negatif; model menyatakan bahwa laju perubahan konsentrasi merupakan selisih antara masukan dan eliminasi. Konsentrasi aktual tidak boleh ditafsirkan di luar asumsi model dan konteks pengukuran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menguji gangguan, tuliskan <code>C = C* + u</code>. Karena <code>R − kC* = 0</code>, diperoleh <code>u′ = −ku</code> dan <code>u(t) = u(0)e<sup>−kt</sup></code>. Jadi gangguan di atas maupun di bawah keseimbangan berkurang secara eksponensial. Solusi lengkapnya <code>C(t) = C* + (C(0) − C*)e<sup>−kt</sup></code>. Waktu untuk mencapai suatu konsentrasi sasaran <code>C<sub>1</sub></code>, bila sasaran berada pada lintasan dan berbeda dari <code>C*</code>, dapat dihitung dari <code>t = (1/k) ln[(C(0) − C*)/(C<sub>1</sub> − C*)]</code>; rasio di dalam logaritma harus positif dan waktu yang diperoleh harus memenuhi <code>t ≥ 0</code>. Persamaan ini menunjukkan bahwa keadaan seimbang didekati secara asimtotik, bukan dicapai dalam waktu berhingga dari kondisi awal berbeda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan <code>R = 6</code> mg/L per jam dan <code>k = 0,5</code> per jam. Keadaan seimbang ialah <code>C* = 6/0,5 = 12</code> mg/L. Jika konsentrasi awal <code>C(0) = 8</code> mg/L, solusi menjadi <code>C(t) = 12 − 4e<sup>−0,5t</sup></code> mg/L. Karena <code>f(C) = 6 − 0,5C</code> positif untuk <code>C &lt; 12</code> dan negatif untuk <code>C &gt; 12</code>, panah mengarah menuju 12 dari kedua sisi. Waktu untuk mencapai <code>10</code> mg/L diperoleh dari <code>10 = 12 − 4e<sup>−0,5t</sup></code>, sehingga <code>e<sup>−0,5t</sup> = 1/2</code> dan <code>t = 2 ln 2</code> jam, sekitar <code>1,386</code> jam. Konsentrasi 12 mg/L tidak dicapai tepat pada waktu berhingga dari kondisi awal 8 mg/L. Latihan terarah: untuk <code>R = 5</code> mg/L per jam, <code>k = 0,25</code> per jam, dan <code>C(0) = 12</code> mg/L, hitung <code>C*</code>, nyatakan arah perubahan awal, lalu tentukan waktu mencapai <code>16</code> mg/L dengan rumus waktu di atas.</p>
+  <h4>Batas Cakupan</h4><p>Model dosis obat ini hanya ilustrasi matematis masukan konstan dan eliminasi berorde satu dalam satu kompartemen. Model tersebut tidak memperhitungkan penyerapan yang rumit, distribusi antarkompartemen, perubahan fungsi organ, dosis berkala, variasi antarindividu, maupun batas aman klinis; hasilnya bukan rekomendasi pemberian obat.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menggunakan klasifikasi penarik dan solusi menuju keseimbangan untuk menafsirkan gangguan secara fisis. Hubungan antara tanda medan fase, penyimpangan dari keseimbangan, dan respons model merupakan penerapan langsung analisis kualitatif persamaan diferensial (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut konsentrasi seimbang sebagai dosis yang harus diberikan; <code>R</code> adalah laju masukan dalam model, sedangkan <code>C*</code> adalah konsentrasi. Jangan menafsirkan pendekatan asimtotik sebagai pencapaian tepat dalam waktu berhingga. Pastikan satuan <code>R</code>, <code>k</code>, dan <code>C</code> konsisten, serta jangan mengubah ilustrasi model sederhana menjadi klaim klinis.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik seimbang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian klasifikasi kestabilan titik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa titik seimbang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam klasifikasi kestabilan titik</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik seimbang, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (memeriksa titik seimbang) diurai lebih dulu, sebab kekeliruan pada klasifikasi kestabilan titik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik seimbang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik seimbang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi kestabilan titik yang memuat memeriksa titik seimbang: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada memeriksa titik seimbang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik seimbang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik seimbang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi kestabilan titik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar garis fase" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal klasifikasi kestabilan titik untuk dipakai pada bab berikutnya, "Kestabilan melalui uji turunan". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Kestabilan melalui uji turunan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui tanda turunan di sekitar titik; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kestabilan melalui uji turunan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Kestabilan melalui Uji Turunan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kestabilan lokal titik seimbang persamaan autonom orde satu melalui turunan fungsi laju, termasuk batas uji tersebut dan penafsiran tanda medan di sekitarnya. Pembahasan dibatasi pada klasifikasi lokal dan perbandingan laju peluruhan gangguan, bukan teori keberadaan, bifurkasi, atau analisis stabilitas nonlinier lanjutan.</p>
   <details>
-  <summary><h3>A. Tanda turunan di sekitar titik</h3></summary>
-
+  <summary><h3>A. Linearisasi lokal di sekitar y*: u′ ≈ f′(y*)u dengan u = y − y*</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana perilaku persamaan di dekat titik seimbang diperkirakan dengan persamaan linear untuk gangguan kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tanda turunan di sekitar titik secara tepat dalam rangkaian kestabilan melalui uji turunan. Pada akhir subbab, pembaca sanggup membedakan tanda turunan di sekitar titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kestabilan melalui uji turunan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tanda turunan di sekitar titik dalam kestabilan melalui uji turunan</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tanda turunan di sekitar titik, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (tanda turunan di sekitar titik) diurai lebih dulu, sebab kekeliruan pada kestabilan melalui uji turunan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tanda turunan di sekitar titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tanda turunan di sekitar titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kestabilan melalui uji turunan yang memuat tanda turunan di sekitar titik: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada tanda turunan di sekitar titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tanda turunan di sekitar titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tanda turunan di sekitar titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kestabilan melalui uji turunan. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tanda turunan di sekitar titik meletakkan bekal bagi seluruh rangkaian kestabilan melalui uji turunan. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami asal pendekatan linear lokal dan mengenali syarat serta makna setiap sukunya. Linearisasi memberi model sederhana untuk menelaah perubahan kecil di sekitar keadaan seimbang, tetapi bukan pengganti persamaan asli untuk semua keadaan atau semua waktu.</p>
+  <h4>Poin bahasan</h4><p>Untuk persamaan autonom y′ = f(y), titik y* disebut titik seimbang apabila f(y*) = 0. Tetapkan gangguan u = y − y*, sehingga y = y* + u dan u′ = y′. Jika f terdiferensialkan di sekitar y*, ekspansi Taylor memberi f(y* + u) = f(y*) + f′(y*)u + r(u), dengan r(u)/u → 0 ketika u → 0. Karena f(y*) = 0, diperoleh u′ = f′(y*)u + r(u), atau secara pendekatan u′ ≈ f′(y*)u untuk |u| kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simbol y* menyatakan nilai seimbang, u menyatakan simpangan bertanda dari nilai tersebut, dan λ = f′(y*) adalah kemiringan fungsi laju pada titik seimbang. Suku r(u) adalah sisa nonlinear yang menjadi kecil relatif terhadap u saat u mendekati nol. Tanda ≈ menandai pendekatan lokal, bukan kesamaan identik. Jika f′ kontinu di sekitar y*, bentuk sisa Taylor dapat ditulis r(u) = o(u).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membentuk linearisasi, pertama-tama cari y* dari f(y*) = 0. Berikutnya, hitung turunan f′(y*) dan definisikan u = y − y*. Persamaan gangguan yang tepat adalah u′ = f(y* + u); model linearnya ialah u′ = λu. Jika λ ≠ 0, solusi model linear dengan u(0) = u₀ adalah u(t) = u₀e<sup>λt</sup>. Model ini memperkirakan perilaku saat gangguan tetap cukup kecil; jika λ = 0, suku linear lenyap sehingga suku nonlinear perlu diperiksa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk y′ = 6 − 2y, titik seimbang memenuhi 6 − 2y* = 0, sehingga y* = 3. Turunannya f′(y) = −2, jadi λ = −2. Dengan u = y − 3, persamaan tepatnya u′ = −2u dan linearisasinya juga u′ = −2u; untuk u(0) = 0,1 diperoleh u(t) = 0,1e<sup>−2t</sup>. Gangguan positif tetap positif dan mengecil menuju nol. Latihan terarah: Untuk y′ = y(4 − y), tentukan y* = 4, hitung λ, lalu tuliskan persamaan linear gangguan u di sekitar y*.</p>
+  <h4>Batas Cakupan</h4><p>Linearisasi di sini hanya menggambarkan dinamika di lingkungan titik seimbang. Kesimpulan tentang solusi jauh dari y*, perilaku jangka panjang global, dan pembuktian teknis keberadaan serta keunikan solusi tidak diturunkan dari pendekatan Taylor ini.</p>
+  <h4>Keterkaitan</h4><p>Nilai λ yang diperoleh menjadi dasar kriteria pada Subbab B. Jika λ = 0, pendekatan linear tidak memberikan peluruhan ataupun pertumbuhan eksponensial, sehingga Subbab C dan D diperlukan. Makna kestabilan juga dapat diperiksa dengan arah gerak pada garis fase.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menghilangkan syarat f(y*) = 0 ketika menurunkan persamaan gangguan; tanpa syarat itu, y* bukan keadaan seimbang. Jangan pula menyamakan model u′ ≈ λu dengan persamaan asli kecuali ketika suku nonlinear memang nol, seperti pada contoh ini. Gangguan u dapat bernilai positif atau negatif dan tidak sama dengan nilai keadaan y itu sendiri. (Boyce et al., 2017)</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Kriteria stabilitas f′(y*) &lt; 0 (stabil asimtotik) dan f′(y*) &gt; 0 (tak stabil)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merumuskan klasifikasi lokal yang diberikan oleh tanda turunan tak nol di titik seimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kestabilan melalui uji turunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam kestabilan melalui uji turunan</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kestabilan melalui uji turunan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kestabilan melalui uji turunan. Ruang subbab sebelumnya ("Tanda turunan di sekitar titik") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tanda turunan di sekitar titik" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan tanda f′(y*) untuk menentukan apakah gangguan kecil cenderung mereda atau membesar. Kriteria ini berlaku sebagai uji lokal bagi titik seimbang sederhana, bukan sebagai pernyataan otomatis tentang semua nilai awal.</p>
+  <h4>Poin bahasan</h4><p>Jika f′(y*) &lt; 0, solusi model gangguan u′ = f′(y*)u meredam gangguan secara eksponensial. Dalam persamaan autonom skalar yang f terdiferensialkan di sekitar y*, kesimpulan lokalnya ialah y* stabil asimtotik: solusi yang bermula cukup dekat tetap dekat dan mendekati y* ketika waktu bertambah. Jika f′(y*) &gt; 0, gangguan kecil pada model linear membesar dan titik seimbang tak stabil. Tanda turunan yang tidak nol membuat uji ini menentukan klasifikasi lokal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Stabil berarti bahwa untuk setiap lingkungan kecil yang ditetapkan di sekitar y*, ada lingkungan awal yang cukup kecil sehingga solusi yang mulai di dalamnya tetap berada di lingkungan yang ditetapkan selama evolusi. Stabil asimtotik menambahkan bahwa solusi tersebut mendekati y*. Tak stabil berarti syarat tetap dekat itu gagal untuk suatu gangguan sekecil apa pun. Istilah lokal menegaskan bahwa kesimpulan hanya berlaku untuk keadaan awal yang cukup dekat dengan y*.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung f′(y*) setelah menemukan f(y*) = 0. Jika λ = f′(y*) &lt; 0, maka solusi linear u(t) = u₀e<sup>λt</sup> memenuhi |u(t)| = |u₀|e<sup>−|λ|t</sup> dan gangguan mereda. Jika λ &gt; 0, |u(t)| = |u₀|e<sup>λt</sup> bertambah untuk u₀ ≠ 0, yang menandakan ketakstabilan lokal. Pada persamaan nonlinear, bentuk eksponensial ini merupakan pendekatan dekat titik seimbang, sedangkan klasifikasi lokal mengikuti uji turunan untuk λ ≠ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ambil y′ = 2 − y. Titik seimbangnya y* = 2 dan f′(y) = −1, sehingga f′(2) = −1 &lt; 0. Dengan u = y − 2, persamaan gangguannya u′ = −u, maka u(t) = u₀e<sup>−t</sup>; titik y* = 2 stabil asimtotik. Sebaliknya, untuk y′ = y − 2, titik seimbang tetap y* = 2 tetapi f′(2) = 1 &gt; 0; solusi gangguannya u(t) = u₀e<sup>t</sup>, sehingga titik itu tak stabil. Latihan terarah: Untuk y′ = 9 − 3y, temukan titik seimbang, hitung f′ di titik itu, dan klasifikasikan kestabilannya.</p>
+  <h4>Batas Cakupan</h4><p>Uji turunan ini tidak menghasilkan klasifikasi ketika f′(y*) = 0. Nilai turunan yang bertanda tegas juga tidak menentukan ukuran tepat lingkungan tempat kesimpulan berlaku atau waktu global yang dibutuhkan solusi nonlinear untuk mendekati titik seimbang.</p>
+  <h4>Keterkaitan</h4><p>Kriteria ini menerjemahkan linearisasi Subbab A menjadi klasifikasi kestabilan. Jika hasil hitung memberikan nol, gunakan analisis tanda di Subbab C dan D, bukan memaksakan salah satu dari dua kesimpulan di atas. Besar nilai negatif λ dibahas lebih lanjut sebagai ukuran laju peluruhan pada Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan tak stabil hanya karena f′ bernilai negatif; tanda negatif justru menunjukkan kestabilan asimtotik lokal. Sebaliknya, f′ positif menunjukkan gangguan yang membesar. Pastikan turunan dievaluasi pada titik seimbang, bukan pada nilai awal sembarang, dan bedakan klasifikasi lokal dari perilaku global. (Simmons, 2017)</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Kasus degenerasi f′(y*) = 0 dan mengapa uji turunan gagal menyimpulkan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa turunan nol membuat linearisasi kehilangan suku yang menentukan arah gerak, sehingga tanda turunan saja tidak cukup.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kestabilan melalui uji turunan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kestabilan melalui uji turunan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kestabilan melalui uji turunan</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kestabilan melalui uji turunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kestabilan melalui uji turunan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kestabilan melalui uji turunan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menghindari klasifikasi yang keliru ketika f′(y*) = 0 dan memahami perlunya memeriksa bentuk fungsi laju atau tanda medan pada kedua sisi titik seimbang.</p>
+  <h4>Poin bahasan</h4><p>Jika f′(y*) = 0, persamaan linear gangguan menjadi u′ ≈ 0. Persamaan ini tidak menyatakan apakah gangguan akan menjauh, mendekat, atau bergerak menuju titik seimbang dengan laju yang lebih lambat. Suku berorde lebih tinggi dapat menghasilkan perilaku berbeda, meskipun turunan pertama sama-sama nol. Karena itu, hasil “nol” bukan klasifikasi stabil maupun tak stabil; ia menandai bahwa uji turunan tidak menentukan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang degenerat pada uji pertama berarti f(y*) = 0 dan f′(y*) = 0. Dalam koordinat u = y − y*, perilaku ditentukan oleh nilai f(y* + u) untuk u kecil, termasuk tanda dan orde suku pertama yang tidak nol jika tersedia. Keadaan f identik nol di suatu interval bahkan membuat setiap titik interval tersebut seimbang, sehingga tidak ada gerak dari keadaan awal di interval itu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk memperlihatkan kegagalan uji, bandingkan persamaan yang memiliki titik seimbang y* = 0 dan turunan nol. Pada y′ = −y³, f′(0) = 0, tetapi f(y) positif untuk y &lt; 0 dan negatif untuk y &gt; 0; kedua arah medan menunjuk ke nol. Pada y′ = y³, f′(0) = 0 juga, tetapi tanda berlawanan: medan menjauhi nol pada kedua sisi. Maka satu nilai f′(0) tidak membedakan dua perilaku tersebut. Jika fungsi memiliki perluasan Taylor, suku pertama yang tidak nol setelah suku konstan dapat membantu, tetapi tanda medan tetap harus ditafsirkan menurut sisi titik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh lengkap: Untuk y′ = −y³, pemisahan variabel dengan y(0) = y₀ ≠ 0 memberi 1/y² = 1/y₀² + 2t selama solusi berada pada sisi awalnya. Jadi y(t) = y₀/√(1 + 2y₀²t), yang mendekati nol ketika t → ∞; y = 0 juga merupakan solusi seimbang. Titik nol stabil asimtotik, meskipun uji f′(0) = 0 tidak dapat menyimpulkannya. Latihan terarah: Untuk y′ = y² dengan y* = 0, hitung f′(0), tentukan tanda f pada kedua sisi nol, lalu klasifikasikan apakah titik seimbang stabil, tak stabil, atau stabil satu sisi.</p>
+  <h4>Batas Cakupan</h4><p>Kasus ini tidak diklasifikasikan hanya dengan uji turunan pertama. Analisis rinci metode fungsi Lyapunov, bentuk normal, maupun perilaku bifurkasi berada di luar cakupan bab ini; yang digunakan berikutnya ialah pemeriksaan tanda sederhana di sekitar titik seimbang.</p>
+  <h4>Keterkaitan</h4><p>Subbab D memberikan prosedur praktis untuk melengkapi kasus degenerat dengan membaca tanda f di kiri dan kanan y*. Setelah kestabilan diketahui, peluruhan gangguan pada kasus degenerat tidak selalu eksponensial, sehingga perbandingan sederhana berdasarkan f′ hanya berlaku pada kasus yang sesuai.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut f′(y*) = 0 sebagai bukti kestabilan netral atau sebagai bukti ketakstabilan. Jangan menganggap suku nonlinear selalu mengarahkan solusi ke titik seimbang: contoh −y³ dan y³ menunjukkan bahwa perubahan tanda koefisien dapat membalik arah gerak. (Trench, 2013)</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Penggunaan tanda f(y) kiri-kanan untuk memutus kasus f′(y*) = 0</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memakai arah medan di sisi kiri dan kanan untuk mengklasifikasikan titik seimbang ketika uji turunan pertama tidak menentukan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kestabilan melalui uji turunan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kestabilan melalui uji turunan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kestabilan melalui uji turunan</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kestabilan melalui uji turunan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kestabilan melalui uji turunan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan arah gerak solusi dari tanda f(y) dan menggunakannya untuk membedakan kestabilan dua sisi, ketakstabilan, serta kestabilan satu sisi pada titik seimbang degenerat.</p>
+  <h4>Poin bahasan</h4><p>Pada y′ = f(y), jika f(y) &gt; 0, nilai y bertambah; jika f(y) &lt; 0, nilai y berkurang. Untuk kestabilan asimtotik dua sisi, medan harus mengarah menuju y* dari kedua sisi: f positif di kiri dan negatif di kanan. Jika f negatif di kiri dan positif di kanan, medan menjauhi y* pada kedua sisi, sehingga titik tak stabil. Jika medan mengarah masuk dari satu sisi dan keluar dari sisi lain, titik stabil dari satu sisi tetapi tak stabil sebagai titik stabil dua sisi. Arah ini berlaku pada interval kecil yang tidak memuat titik seimbang lain.</p>
+  <h4>Definisi &amp; notasi</h4><p>“Kiri” berarti y &lt; y*, sedangkan “kanan” berarti y &gt; y*. Tanda + pada sisi tertentu menunjukkan y′ positif dan gerak menuju nilai y yang lebih besar; tanda − menunjukkan gerak menuju nilai yang lebih kecil. Stabilitas satu sisi hanya membatasi gangguan dari satu arah, sedangkan istilah stabil asimtotik tanpa keterangan berarti perilaku dua sisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Temukan akar f(y*) = 0, lalu pilih satu titik uji di setiap sisi cukup dekat dengan y*. Evaluasi tanda f di sana dan susun pola arah. Pola (+,−), dengan urutan kiri lalu kanan, berarti gerak menuju y* dari kedua sisi dan menghasilkan stabilitas asimtotik lokal. Pola (−,+) berarti gerak menjauhi titik dari kedua sisi dan menghasilkan ketakstabilan. Pola (+,+) berarti gerak menjauhi dari kiri tetapi menuju dari kanan; pola (−,−) berarti menuju dari kiri tetapi menjauhi dari kanan. Dua pola terakhir menunjukkan kestabilan satu sisi dan bukan kestabilan dua sisi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk y′ = y² dengan y* = 0, f(y) positif baik untuk y &lt; 0 maupun y &gt; 0. Di kiri, y bertambah menuju nol; di kanan, y bertambah menjauhi nol. Polanya (+,+), sehingga nol stabil dari sisi kiri tetapi tak stabil dari sisi kanan, dan tidak stabil dua sisi. Solusi dengan y₀ ≠ 0 ialah y(t) = y₀/(1 − y₀t), selama penyebut tidak nol; untuk y₀ &gt; 0 solusi bahkan bertambah tanpa batas dalam waktu t = 1/y₀. Latihan terarah: Untuk y′ = −y⁴, dengan y* = 0, tentukan tanda f di kedua sisi dan nyatakan arah gerak serta jenis kestabilannya.</p>
+  <h4>Batas Cakupan</h4><p>Uji tanda menjelaskan arah lokal, bukan laju tepat gerak atau batas waktu keberadaan solusi. Jika f berganti tanda atau memiliki akar tambahan sedekat apa pun dengan y*, interval uji harus dipilih dengan cermat; klasifikasi titik terisolasi mengandaikan tidak ada akar lain pada lingkungan yang sedang dianalisis.</p>
+  <h4>Keterkaitan</h4><p>Analisis tanda melengkapi uji turunan pada kasus f′(y*) = 0. Cara berpikir ini sama dengan membaca panah garis fase: arah panah di kiri dan kanan menentukan apakah lintasan lokal masuk, keluar, atau hanya masuk dari satu sisi.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyatakan bahwa f positif selalu berarti solusi mendekati titik seimbang; maknanya bergantung pada apakah keadaan berada di kiri atau kanan. Kesalahan umum lain ialah menyebut kestabilan satu sisi sebagai stabilitas dua sisi, atau mengabaikan fakta bahwa titik uji harus berada cukup dekat dengan y*. (Ross, 1984)</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik seimbang</h3></summary>
-
+  <summary><h3>E. Perbandingan kecepatan peluruhan gangguan dari magnitudo |f′(y*)|</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan laju peluruhan eksponensial lokal untuk titik seimbang dengan turunan negatif yang berbeda magnitudo.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian kestabilan melalui uji turunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik seimbang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam kestabilan melalui uji turunan</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik seimbang sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa titik seimbang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kestabilan melalui uji turunan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik seimbang diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa titik seimbang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik seimbang dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada memeriksa titik seimbang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik seimbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik seimbang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kestabilan melalui uji turunan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kestabilan melalui uji turunan untuk dipakai pada bab berikutnya, "Perilaku solusi jangka panjang". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik seimbang sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menafsirkan besar |f′(y*)| sebagai ukuran laju peluruhan pada model linear ketika f′(y*) &lt; 0, serta membedakan perbandingan laju awal dari klaim tentang jarak atau waktu global.</p>
+  <h4>Poin bahasan</h4><p>Jika λ = f′(y*) &lt; 0, gangguan linear memenuhi |u(t)| = |u₀|e<sup>−|λ|t</sup>. Semakin besar |λ|, semakin cepat gangguan linear berkurang dengan waktu; bila magnitudo λ dilipatgandakan, konstanta peluruhan eksponensial juga dilipatgandakan. Waktu karakteristik τ = 1/|λ| adalah skala waktu ketika amplitudo gangguan linear turun menjadi faktor e<sup>−1</sup> dari amplitudo awal. Perbandingan ini hanya bermakna dengan satuan waktu yang sama dan di sekitar titik seimbang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk λ negatif, |λ| adalah laju peluruhan per satuan waktu dan τ = 1/|λ| adalah waktu karakteristik. Waktu paruh model linear, yaitu waktu agar |u| menjadi setengah nilai awal, ialah t<sub>1/2</sub> = ln 2/|λ|. Kedua rumus tersebut merujuk pada persamaan gangguan linear, bukan jaminan waktu tepat bagi persamaan nonlinear untuk semua besar gangguan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membandingkan dua titik seimbang stabil, hitung λ₁ dan λ₂. Jika keduanya negatif dan |λ₁| &gt; |λ₂|, maka model linear di titik pertama memiliki peluruhan eksponensial yang lebih cepat, dengan τ₁ &lt; τ₂. Untuk mencapai fraksi q dari amplitudo awal, dengan 0 &lt; q &lt; 1, model linear memerlukan t = ln(1/q)/|λ|. Rumus ini hanya boleh diterapkan bila λ ≠ 0 dan pendekatan linear layak di lingkungan yang dikaji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Bandingkan y′ = −2y dan y′ = −5y di sekitar y* = 0. Pada persamaan pertama, λ₁ = −2 dan τ₁ = 1/2; pada persamaan kedua, λ₂ = −5 dan τ₂ = 1/5. Untuk gangguan awal bermagnitudo 0,1, waktu paruh masing-masing adalah ln 2/2 ≈ 0,347 dan ln 2/5 ≈ 0,139 satuan waktu. Jadi model kedua meluruh lebih cepat. Latihan terarah: Dua linearisasi stabil memiliki λ₁ = −3 dan λ₂ = −6. Hitung waktu karakteristik dan waktu paruh masing-masing, lalu tentukan model mana yang memiliki peluruhan lebih cepat.</p>
+  <h4>Batas Cakupan</h4><p>Besar |f′(y*)| tidak membandingkan jarak awal yang berbeda, ukuran lingkungan linear, ataupun perilaku jauh dari titik seimbang. Pada sistem nonlinear dengan λ &lt; 0, suku nonlinear dapat memengaruhi transien sebelum gangguan cukup kecil; pada kasus λ = 0, rumus eksponensial dan waktu karakteristik ini tidak berlaku.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menggunakan nilai turunan yang sama dengan kriteria kestabilan Subbab B, tetapi menjawab pertanyaan berbeda: bukan hanya apakah gangguan mereda, melainkan seberapa cepat prediksi linear menunjukkan peredaan. Untuk kasus degenerat, analisis tanda tetap diperlukan, dan laju peluruhan dapat bersifat non-eksponensial.</p>
+  <h4>Kesalahan umum</h4><p>Jangan membandingkan tanda λ tanpa memperhatikan magnitudonya: λ = −6 dan λ = −3 sama-sama stabil, tetapi model linear dengan λ = −6 meluruh lebih cepat. Jangan pula menganggap waktu karakteristik sebagai waktu yang diperlukan solusi mencapai titik seimbang tepat; peluruhan eksponensial mendekati nol secara asimtotik. (Boyce et al., 2017)</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Perilaku solusi jangka panjang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui menuju atau menjauh; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perilaku solusi jangka panjang sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menggunakan titik seimbang dan garis fase untuk menalar arah gerak, kemonotonan, kelengkungan, serta batas solusi persamaan autonom orde satu. Kesimpulan tentang batas hanya berlaku pada rentang waktu ketika solusi memang terdefinisi; keberadaan dan keunikan solusi tidak dibahas di sini.</p>
   <details>
-  <summary><h3>A. Menuju atau menjauh</h3></summary>
-
+  <summary><h3>A. Menentukan batas lim<sub>t→∞</sub> y(t) dari posisi y<sub>0</sub> relatif terhadap titik seimbang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menentukan batas solusi dengan menempatkan nilai awal di antara titik-titik seimbang dan membaca arah panah garis fase.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuju atau menjauh secara tepat dalam rangkaian perilaku solusi jangka panjang. Pada akhir subbab, pembaca sanggup membedakan menuju atau menjauh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perilaku solusi jangka panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuju atau menjauh dalam perilaku solusi jangka panjang</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menuju atau menjauh, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — menuju atau menjauh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perilaku solusi jangka panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menuju atau menjauh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menuju atau menjauh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perilaku solusi jangka panjang yang memuat menuju atau menjauh: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada menuju atau menjauh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menuju atau menjauh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menuju atau menjauh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perilaku solusi jangka panjang. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menuju atau menjauh meletakkan bekal bagi seluruh rangkaian perilaku solusi jangka panjang. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kandidat dan, dalam keadaan yang dijelaskan, nilai lim<sub>t→∞</sub> y(t) tanpa harus menyelesaikan persamaan secara eksplisit.</p>
+  <h4>Poin bahasan</h4><p>Untuk y′ = f(y), titik seimbang adalah akar f(α) = 0. Pada setiap interval terbuka di antara dua akar berurutan, tanda f tetap jika f kontinu dan tidak memiliki akar di interval itu. Karena y′ = f(y), tanda tersebut menentukan arah gerak: f &gt; 0 berarti y meningkat, sedangkan f &lt; 0 berarti y menurun. Solusi yang berawal di antara dua titik seimbang tidak dapat melintasi titik seimbang melalui solusi yang sama ketika keunikan berlaku. Jika batas waktu maju tak hingga ada dan lintasan terkurung dalam interval dengan titik seimbang sebagai batas, monotonisitas membuat solusi memiliki batas; batas itu harus merupakan titik seimbang. Kesimpulan ini tidak menyatakan bahwa solusi selalu terdefinisi untuk semua t ≥ 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai awal ditulis y(0) = y<sub>0</sub>. Titik seimbang α memenuhi f(α) = 0. Notasi α &lt; y<sub>0</sub> &lt; β menyatakan bahwa y<sub>0</sub> berada di antara dua titik seimbang berurutan α dan β. Batas maju adalah lim<sub>t→∞</sub> y(t), jika batas itu ada dan solusi terdefinisi untuk semua waktu yang cukup besar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun akar-akar f(y) pada garis bilangan, lalu tentukan tanda f pada setiap interval. Tandai panah ke kanan bila f &gt; 0 dan ke kiri bila f &lt; 0. Tempatkan y<sub>0</sub>, ikuti panah, dan periksa apakah lintasan terkurung menuju akar. Jika α &lt; y<sub>0</sub> &lt; β dan f &gt; 0 pada (α, β), solusi meningkat dan dibatasi atas oleh β, sehingga memiliki batas L ≤ β; apabila solusi tetap berada di interval dan f kontinu, L harus memenuhi f(L) = 0. Karena tidak ada akar di dalam (α, β), batasnya adalah β. Argumen serupa berlaku untuk f &lt; 0, dengan batas menuju α. Jika intervalnya tak berbatas atau solusi dapat meninggalkan setiap himpunan terbatas, diperlukan pemeriksaan tambahan; garis fase saja tidak memastikan waktu eksistensi tak hingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil y′ = y(2 − y), dengan y(0) = y<sub>0</sub> dan 0 &lt; y<sub>0</sub> &lt; 2. Titik seimbangnya 0 dan 2. Pada (0, 2), kedua faktor positif, sehingga y′ &gt; 0. Solusi meningkat; batas 2 tidak dapat dilintasi oleh solusi, sehingga solusi terkurung di bawah 2. Batasnya harus titik seimbang dan satu-satunya titik seimbang yang dapat menjadi batas dari atas lintasan ini ialah 2. Jadi lim<sub>t→∞</sub> y(t) = 2. Latihan terarah: untuk persamaan yang sama, tentukan batas maju jika y(0) &lt; 0 dengan menggunakan tanda f pada (−∞, 0); nyatakan pula apakah kesimpulan batas memerlukan pemeriksaan perilaku saat y tak berbatas.</p>
+  <h4>Batas Cakupan</h4><p>Penalaran ini tidak membuktikan keberadaan atau keunikan solusi. Jika suatu lintasan tidak terkurung, atau solusi hanya terdefinisi sampai waktu hingga, jangan menyimpulkan adanya batas t → ∞ tanpa analisis tambahan.</p>
+  <h4>Keterkaitan</h4><p>Subbab B merinci monotonisitas di antara akar berurutan, sedangkan Subbab D membedakan pendekatan ke titik seimbang dari pertumbuhan tak berbatas.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap titik seimbang yang paling dekat pasti menjadi batas, tanpa memeriksa tanda f; atau menganggap fungsi yang monoton selalu memiliki batas hingga. Monotonisitas hanya menjamin batas jika lintasan juga terkurung.</p>
+  <p>(Boyce et al., 2017)</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Sifat kemonotonan ketat solusi di antara dua titik seimbang berurutan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa tanda f yang tetap pada suatu interval menghasilkan gerak solusi yang ketat dan tidak berbalik arah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian perilaku solusi jangka panjang. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perilaku solusi jangka panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam perilaku solusi jangka panjang</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perilaku solusi jangka panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perilaku solusi jangka panjang diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perilaku solusi jangka panjang. Ruang subbab sebelumnya ("Menuju atau menjauh") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuju atau menjauh" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan perilaku solusi jangka panjang dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan tanda turunan y′ dengan kemonotonan ketat solusi selama solusi berada di interval tanpa titik seimbang.</p>
+  <h4>Poin bahasan</h4><p>Misalkan α dan β adalah titik seimbang berurutan, sehingga f(y) ≠ 0 untuk α &lt; y &lt; β. Jika f kontinu, tandanya tetap pada interval itu. Untuk solusi yang berada di dalam interval, y′ = f(y) tidak nol; akibatnya solusi meningkat ketat jika f &gt; 0 dan menurun ketat jika f &lt; 0. “Ketat” berarti nilai solusi benar-benar berubah searah waktu, bukan hanya tidak berkurang atau tidak bertambah. Titik seimbang merupakan solusi konstan. Panah garis fase tidak berubah di dalam interval, tetapi arah waktu yang dibalik akan membalik arah gerak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Solusi meningkat ketat pada selang waktu jika t<sub>1</sub> &lt; t<sub>2</sub> selalu mengakibatkan y(t<sub>1</sub>) &lt; y(t<sub>2</sub>). Solusi menurun ketat didefinisikan dengan ketaksamaan berlawanan. Akar berurutan berarti tidak ada akar f lain di antara α dan β.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Faktorkan f bila memungkinkan, tentukan akar, lalu uji tanda f dengan satu nilai uji pada setiap interval. Pada setiap waktu ketika y(t) berada di interval dengan f &gt; 0, y′(t) &gt; 0, sehingga y meningkat ketat; jika f &lt; 0, y′(t) &lt; 0, sehingga y menurun ketat. Kesimpulan berlangsung selama lintasan berada pada interval tersebut. Jika solusi tetap terkurung oleh titik seimbang di ujung interval dan terdefinisi untuk semua t ≥ 0, monotonisitas juga membantu menentukan batas sebagaimana pada Subbab A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = (y + 1)(y − 2) dan nilai awal −1 &lt; y<sub>0</sub> &lt; 2, titik seimbang berurutan ialah −1 dan 2. Ambil nilai uji y = 0: f(0) = (1)(−2) = −2 &lt; 0. Karena f tidak memiliki akar di (−1, 2), tanda itu tetap di seluruh interval. Maka setiap solusi yang bermula di sana menurun ketat selama berada di interval. Solusi tidak menyeberangi titik seimbang −1; dengan demikian lintasan terkurung di antara −1 dan y<sub>0</sub>, dan batas maju adalah −1. Latihan terarah: untuk y′ = y(1 − y) dengan 0 &lt; y<sub>0</sub> &lt; 1, tentukan tanda y′, monotonisitas, dan titik seimbang yang menjadi batas maju.</p>
+  <h4>Batas Cakupan</h4><p>Kesimpulan tanda dan monotonisitas ini tidak menentukan laju perubahan atau bentuk eksplisit y(t). Pada titik seimbang, y′ = 0; karena itu argumen monotonisitas ketat berlaku pada interval terbuka tanpa akar, bukan pada solusi konstan di titik seimbang.</p>
+  <h4>Keterkaitan</h4><p>Monotonisitas menjadi dasar untuk menentukan batas pada Subbab A dan membedakan pendekatan ke sink dari gerak menjauhi titik seimbang pada Subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Menguji tanda f hanya pada nilai awal lalu menganggapnya tetap tanpa memastikan tidak ada akar lain di antara titik-titik yang dipertimbangkan. Kesalahan lain ialah menyebut solusi meningkat ketat ketika y′ = 0 pada seluruh lintasan seimbang.</p>
+  <p>(Simmons, 2017)</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Sketsa titik belok (inflection point) dari akar f′(y) = 0</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan turunan kedua solusi dengan f′ dan menunjukkan mengapa akar f′ saja belum cukup untuk memastikan titik belok.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian perilaku solusi jangka panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam perilaku solusi jangka panjang</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perilaku solusi jangka panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perilaku solusi jangka panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan perubahan kecekungan lintasan solusi dengan memeriksa tanda f′(y)f(y), bukan hanya mencari akar f′(y).</p>
+  <h4>Poin bahasan</h4><p>Untuk y′ = f(y) yang cukup terdiferensialkan, aturan rantai memberi y″ = f′(y)y′ = f′(y)f(y). Pada lintasan yang tidak seimbang, tanda y″ menentukan kecekungan terhadap waktu: y″ &gt; 0 berarti cekung ke atas, sedangkan y″ &lt; 0 berarti cekung ke bawah. Akar f′(y) adalah kandidat perubahan kecekungan, tetapi titik belok hanya terjadi jika y″ benar-benar berubah tanda saat solusi melintasi nilai itu. Selain itu, jika f(y) = 0, solusi seimbang memiliki y″ = 0, tetapi tidak menjadi titik belok hanya karena turunan keduanya nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik belok adalah titik pada kurva tempat kecekungan berubah. Notasi f′ menyatakan turunan f terhadap y, sedangkan y″ menyatakan turunan kedua solusi terhadap t. Nilai y<sub>*</sub> disebut kandidat dari akar f′ jika f′(y<sub>*</sub>) = 0; kandidat itu harus diuji pada tanda hasil kali f′f di kedua sisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung y″ = f′(y)f(y). Tentukan semua akar f dan f′, urutkan pada garis y, lalu uji tanda hasil kali f′f pada tiap interval. Ikuti lintasan y(t) untuk mengetahui sisi mana yang dilalui. Perubahan tanda y″ saat melintasi nilai y<sub>*</sub> menandakan perubahan kecekungan. Jika y<sub>*</sub> adalah titik seimbang, solusi yang tepat berada di sana konstan; jangan menyebutnya titik belok dari persamaan y″ = 0 saja. Jika f′ tidak berubah tanda atau f(y<sub>*</sub>) = 0, pemeriksaan tanda hasil kali tetap diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil y′ = y(2 − y). Maka f′(y) = 2 − 2y dan y″ = 2y(2 − y)(1 − y). Untuk solusi dengan 0 &lt; y<sub>0</sub> &lt; 2, Subbab B menunjukkan y meningkat. Pada 0 &lt; y &lt; 1, y″ &gt; 0; pada 1 &lt; y &lt; 2, y″ &lt; 0. Solusi yang bermula di bawah 1 dan meningkat menuju 2 melintasi y = 1, sehingga kurvanya berubah dari cekung ke atas menjadi cekung ke bawah. Titik belok terjadi saat y = 1; waktu terjadinya bergantung pada y<sub>0</sub>. Latihan terarah: untuk y′ = y(1 − y), hitung y″ dan tentukan perubahan kecekungan pada lintasan 0 &lt; y(t) &lt; 1, termasuk nilai y saat kandidat titik belok terjadi.</p>
+  <h4>Batas Cakupan</h4><p>Metode ini mengidentifikasi kecekungan dan kandidat titik belok, bukan menyelesaikan persamaan secara eksplisit atau menentukan waktu persis ketika suatu nilai y dicapai.</p>
+  <h4>Keterkaitan</h4><p>Kesimpulan tentang arah gerak dari Subbab B menentukan apakah solusi melintasi kandidat akar f′; Subbab D membahas arah jangka panjang lintasan yang sama.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan setiap akar f′ dengan titik belok, atau menggunakan y″ = f′ saja tanpa faktor f. Kesalahan lain ialah menyatakan solusi seimbang memiliki titik belok hanya karena y″ = 0.</p>
+  <p>(Trench, 2013)</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Membedakan konvergensi asimtotik menuju sink vs divergensi ke ±∞</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan solusi yang mendekati titik seimbang dari solusi yang bergerak tanpa batas, dengan perhatian khusus pada rentang waktu eksistensi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian perilaku solusi jangka panjang. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perilaku solusi jangka panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam perilaku solusi jangka panjang</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perilaku solusi jangka panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perilaku solusi jangka panjang yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perilaku solusi jangka panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan garis fase dan monotonisitas untuk mengklasifikasikan perilaku maju solusi sebagai pendekatan asimtotik ke titik seimbang atau pertumbuhan menuju tak hingga, jika batas tersebut memang berlaku.</p>
+  <h4>Poin bahasan</h4><p>Sink sederhana adalah titik seimbang yang panah di kedua sisinya mengarah ke titik tersebut. Lintasan yang mulai cukup dekat dan berada pada interval yang mengarah ke sink bergerak mendekatinya; jika solusi tidak mencapai titik seimbang pada waktu hingga dan terdefinisi untuk semua t ≥ 0, pendekatan itu bersifat asimtotik. Sebaliknya, jika panah pada suatu ekor domain mengarah menjauh dan solusi meningkat tanpa batas atas atau menurun tanpa batas bawah, batasnya dapat berupa +∞ atau −∞. Namun tanda f saja tidak menjamin bahwa solusi terdefinisi sampai t = ∞: solusi dapat mengalami ledakan dalam waktu hingga. Jadi “menuju tak hingga saat t → ∞” dan “menjadi tak terbatas saat waktu hingga” adalah pernyataan yang berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konvergensi asimtotik ke α berarti lim<sub>t→∞</sub> y(t) = α, dengan α titik seimbang. Divergensi ke +∞ berarti untuk setiap M terdapat waktu setelahnya dengan y(t) &gt; M dan batasnya +∞; definisi analog berlaku untuk −∞. Sink lokal pada garis fase memiliki panah masuk dari kiri maupun kanan. Klasifikasi garis fase ini sederhana dan tidak mencakup analisis kestabilan lanjutan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Temukan akar f dan tandai arah panah di kedua sisinya. Untuk nilai awal pada interval yang panahnya menuju akar, periksa apakah lintasan terkurung di antara akar dan bergerak monoton menuju akar; bila solusi global pada waktu maju, batasnya adalah akar tersebut. Untuk interval tak berbatas, periksa apakah tanda f membuat solusi menjauhi akar dan tak terbatas. Sebelum menulis lim<sub>t→∞</sub> y(t) = ±∞, pastikan solusi terdefinisi untuk seluruh waktu maju; jika tidak, simpulkan hanya bahwa lintasan menuju tak berbatas sebelum akhir interval eksistensinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = y(1 − y), titik seimbangnya 0 dan 1. Pada (0, 1), f &gt; 0, sehingga solusi meningkat dan terkurung di bawah 1; untuk solusi global, lim<sub>t→∞</sub> y(t) = 1. Pada y &gt; 1, f &lt; 0, sehingga solusi menurun dan tetap di atas 1; batasnya juga 1. Maka 1 adalah sink pada garis fase, sedangkan 0 memiliki panah keluar ke kedua sisi. Sebagai pembanding, y′ = y² dengan y<sub>0</sub> &gt; 0 memiliki solusi y(t) = y<sub>0</sub>/(1 − y<sub>0</sub>t), yang tak terbatas saat t = 1/y<sub>0</sub>; ini bukan lim<sub>t→∞</sub> y(t) = +∞ karena solusi tidak terdefinisi sampai t → ∞. Latihan terarah: untuk y′ = y(y − 2), klasifikasikan arah panah pada tiga interval yang dipisahkan oleh 0 dan 2, lalu tentukan perilaku maju untuk 0 &lt; y<sub>0</sub> &lt; 2 tanpa menganggapnya sebagai solusi yang menuju tak hingga.</p>
+  <h4>Batas Cakupan</h4><p>Sink dan arah panah di sini merupakan klasifikasi sederhana persamaan skalar autonom. Tidak dibahas kestabilan nonlinier lanjutan, bifurkasi, atau kriteria umum untuk waktu ledakan.</p>
+  <h4>Keterkaitan</h4><p>Subbab A dan B memberi dasar untuk menyimpulkan konvergensi dari lintasan yang terkurung. Subbab E membalik arah waktu dan karena itu membalik panah pada garis fase.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut setiap solusi yang membesar sebagai limit +∞ saat t → ∞, meskipun waktu eksistensinya berakhir lebih awal; atau menyimpulkan sink hanya dari tanda f di satu sisi titik seimbang.</p>
+  <p>(Ross, 1984)</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Analisis perilaku mundur waktu lim<sub>t→−∞</sub> y(t)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerapkan garis fase pada arah waktu mundur dengan membalik tanda laju perubahan, serta membatasi kesimpulan pada solusi yang terdefinisi hingga t → −∞.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian perilaku solusi jangka panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam perilaku solusi jangka panjang</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perilaku solusi jangka panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perilaku solusi jangka panjang yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perilaku solusi jangka panjang. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perilaku solusi jangka panjang untuk dipakai pada bab berikutnya, "Ambang dan titik kritis model". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan perilaku solusi pada masa lalu dengan menggunakan persamaan yang sama tetapi arah panah waktu yang dibalik.</p>
+  <h4>Poin bahasan</h4><p>Untuk y′ = f(y), perubahan nilai terhadap waktu maju mengikuti tanda f. Saat menelusuri lintasan ke waktu mundur, arah geraknya berlawanan: nilai yang meningkat ke depan menurun ke belakang, dan sebaliknya. Titik seimbang tetap titik seimbang, tetapi sink maju menjadi sumber dalam arah mundur, sedangkan sumber maju menjadi sink dalam arah mundur. Jika lintasan mundur terkurung dan monoton, batas saat t → −∞ harus merupakan titik seimbang, selama solusi terdefinisi untuk semua waktu negatif yang diperlukan. Jika lintasan tak terbatas, harus diperiksa apakah ia menuju tak hingga ketika t → −∞ atau justru mencapai batas interval eksistensi pada waktu negatif yang hingga.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perilaku mundur waktu adalah perilaku y(t) ketika t berkurang. Substitusi τ = −t dan z(τ) = y(−τ) memberi z′(τ) = −f(z(τ)), sehingga tanda medan untuk τ yang bertambah merupakan kebalikan tanda f. Batas mundur ditulis lim<sub>t→−∞</sub> y(t), jika solusi terdefinisi pada seluruh rentang waktu menuju −∞ dan batasnya ada.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambarkan garis fase maju dari tanda f, lalu balik semua panah untuk membaca lintasan mundur. Mulai dari y<sub>0</sub>, ikuti panah terbalik; tentukan apakah lintasan terkurung menuju akar, menuju ±∞, atau mencapai ujung interval eksistensi pada waktu hingga. Jika lintasan terkurung dan monoton saat waktu mundur, batasnya adalah titik seimbang yang berada di ujung lintasan. Jangan menyamakan nilai batas mundur dengan titik seimbang yang didekati pada waktu maju: kedua arah dapat memiliki batas berbeda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = y(1 − y) dengan 0 &lt; y<sub>0</sub> &lt; 1, garis fase maju menunjukkan y′ &gt; 0; solusi meningkat ke arah waktu maju dan bergerak menurun jika ditelusuri mundur. Pada waktu mundur, solusi tetap di antara 0 dan y<sub>0</sub> serta terkurung oleh titik seimbang 0. Maka lim<sub>t→−∞</sub> y(t) = 0. Titik 1 yang menjadi batas maju bagi lintasan ini bukan batas mundurnya. Latihan terarah: untuk persamaan yang sama dengan y<sub>0</sub> &gt; 1, gunakan panah terbalik untuk menentukan apakah solusi bergerak menuju 1 atau menjauhinya saat waktu mundur, lalu tentukan batas mundurnya dengan memperhatikan interval antara y<sub>0</sub> dan titik seimbang terdekat.</p>
+  <h4>Batas Cakupan</h4><p>Analisis ini membalik orientasi waktu pada persamaan autonom skalar. Kesimpulan tentang t → −∞ tetap memerlukan solusi yang terdefinisi hingga waktu negatif tak berbatas; teori keberadaan dan keunikan tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Subbab A–D menganalisis batas dan arah gerak untuk waktu maju. Perbandingan dengan Subbab E menunjukkan bahwa klasifikasi bergantung pada arah waktu, meskipun titik-titik seimbangnya tetap.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan panah maju tanpa membaliknya ketika menalar waktu mundur, atau menganggap semua solusi memiliki batas saat t → −∞ meskipun interval eksistensinya mungkin berakhir pada waktu hingga.</p>
+  <p>(Boyce et al., 2017)</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Ambang dan titik kritis model</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui contoh pemanenan; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ambang dan titik kritis model sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas bagaimana parameter dan keadaan awal menentukan arah perubahan pada model autonom orde satu, terutama ketika terdapat ambang kepunahan atau titik seimbang tak stabil. Pembahasan dibatasi pada analisis garis fase dan tafsir pengelolaan; teori keberadaan dan keunikan serta analisis bifurkasi lanjutan tidak dibahas.</p>
   <details>
-  <summary><h3>A. Contoh pemanenan</h3></summary>
-
+  <summary><h3>A. Model logistik dengan pemanenan tetap dP/dt = rP(1 − P/K) − h</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menurunkan titik seimbang dan perilaku populasi pada model logistik dengan laju pemanenan tetap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pemanenan secara tepat dalam rangkaian ambang dan titik kritis model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pemanenan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pemanenan dalam ambang dan titik kritis model</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pemanenan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (contoh pemanenan) diurai lebih dulu, sebab kekeliruan pada ambang dan titik kritis model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pemanenan diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pemanenan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pemanenan dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada contoh pemanenan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pemanenan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pemanenan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ambang dan titik kritis model. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pemanenan meletakkan bekal bagi seluruh rangkaian ambang dan titik kritis model. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pemanenan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami pengaruh pemanenan tetap terhadap pertumbuhan populasi, menentukan syarat keberadaan titik seimbang, dan menafsirkan perubahan dinamika saat laju pemanenan mendekati nilai kritis.</p>
+  <h4>Poin bahasan</h4><p>Modelnya adalah P′ = rP(1 − P/K) − h, dengan P(t) sebagai ukuran populasi, r &gt; 0 sebagai laju pertumbuhan intrinsik, K &gt; 0 sebagai kapasitas dukung tanpa pemanenan, dan h ≥ 0 sebagai jumlah yang dipanen per satuan waktu. Suku pemanenan bersifat tetap, bukan sebanding dengan P. Karena P adalah populasi, tafsir fisik utama berlaku pada P ≥ 0; solusi yang secara matematis melewati nol tidak ditafsirkan sebagai populasi negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi laju perubahan ditulis f(P) = rP(1 − P/K) − h. Titik seimbang P<sub>e</sub> memenuhi f(P<sub>e</sub>) = 0. Nilai pemanenan kritis adalah h<sub>c</sub> = rK/4, yaitu nilai maksimum fungsi pertumbuhan logistik rP(1 − P/K) pada P ≥ 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Persamaan titik seimbang menjadi (r/K)P<sup>2</sup> − rP + h = 0, sehingga P<sub>±</sub> = (K/2)(1 ± √(1 − 4h/(rK))). Untuk 0 ≤ h &lt; h<sub>c</sub>, terdapat dua akar tak negatif: P<sub>−</sub> adalah akar rendah dan P<sub>+</sub> akar tinggi. Karena f(P) berupa parabola terbuka ke bawah, f(P) &lt; 0 untuk P &lt; P<sub>−</sub>, f(P) &gt; 0 untuk P<sub>−</sub> &lt; P &lt; P<sub>+</sub>, dan f(P) &lt; 0 untuk P &gt; P<sub>+</sub>. Maka P<sub>−</sub> tak stabil dan P<sub>+</sub> stabil. Pada h = h<sub>c</sub>, kedua akar berimpit di K/2 dan f(P) = −(r/K)(P − K/2)<sup>2</sup>; gerak selalu menuju nilai P yang lebih kecil, sehingga titik itu menarik dari kanan tetapi menolak dari kiri. Untuk h &gt; h<sub>c</sub>, f(P) &lt; 0 bagi semua P ≥ 0 dan tidak ada titik seimbang populasi positif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil r = 0,8 per tahun, K = 1000 individu, dan h = 160 individu per tahun. Nilai kritisnya h<sub>c</sub> = 0,8(1000)/4 = 200 individu per tahun. Karena h &lt; h<sub>c</sub>, P<sub>±</sub> = 500(1 ± √(1 − 0,8)) = 500(1 ± √0,2), sehingga P<sub>−</sub> ≈ 276,4 dan P<sub>+</sub> ≈ 723,6 individu. Populasi awal di antara kedua nilai bertambah menuju 723,6; populasi positif di bawah 276,4 menurun menuju kepunahan, sedangkan populasi di atas 723,6 menurun menuju 723,6. Latihan terarah: untuk parameter yang sama, hitung h<sub>c</sub> dan tentukan apakah ada titik seimbang positif jika h = 220 individu per tahun.</p>
+  <h4>Batas Cakupan</h4><p>Analisis ini menganggap r, K, dan h konstan serta tidak memasukkan struktur umur, variasi lingkungan, keterlambatan, atau aturan pemanenan yang bergantung pada kepadatan. Pernyataan tentang kepunahan adalah tafsir dinamika model deterministik, bukan jaminan hasil pada populasi diskret yang sangat kecil.</p>
+  <h4>Keterkaitan</h4><p>Akar rendah pada model ini menjadi ambang keadaan awal: populasi di bawahnya tidak mencapai keseimbangan tinggi. Cara membaca ambang melalui tanda f(P) mengikuti analisis garis fase autonom (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan h dengan laju pemanenan per individu; h memiliki satuan populasi per waktu. Jangan pula menyimpulkan bahwa setiap pemanenan menghapus titik seimbang: untuk 0 &lt; h &lt; h<sub>c</sub>, masih ada dua titik seimbang positif. Pada h = h<sub>c</sub>, arah panah di kedua sisi sama-sama menuju nilai P yang lebih kecil, bukan menuju titik dari kedua sisi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Pengertian nilai ambang kepunahan (threshold) dan kapasitas dukung efektif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan ambang keadaan awal, ambang parameter, dan keseimbangan tinggi yang tersisa setelah pemanenan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ambang dan titik kritis model. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ambang dan titik kritis model.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ambang dan titik kritis model</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ambang dan titik kritis model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ambang dan titik kritis model diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ambang dan titik kritis model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pemanenan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pemanenan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan ambang dan titik kritis model dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menafsirkan threshold secara tepat agar nilai kritis laju pemanenan tidak tertukar dengan ambang populasi awal.</p>
+  <h4>Poin bahasan</h4><p>Pada model dengan 0 &lt; h &lt; h<sub>c</sub>, P<sub>−</sub> merupakan ambang keadaan awal dan P<sub>+</sub> merupakan keseimbangan tinggi stabil. Jika 0 ≤ P(0) &lt; P<sub>−</sub>, laju perubahan negatif dan populasi bergerak menuju batas nol. Jika P(0) = P<sub>−</sub>, populasi tetap tepat pada titik tak stabil. Jika P(0) &gt; P<sub>−</sub>, lintasan bergerak menuju P<sub>+</sub>. Sebaliknya, h<sub>c</sub> adalah ambang parameter: melewatinya menghilangkan kedua keseimbangan positif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Threshold kepunahan adalah nilai batas yang memisahkan keadaan awal dengan nasib jangka panjang berbeda. Untuk model ini, threshold tersebut adalah P<sub>−</sub> selama dua akar berbeda dan positif. Kapasitas dukung efektif dapat dipakai untuk menyebut keseimbangan tinggi P<sub>+</sub> yang dicapai dalam kondisi pemanenan tetap; nilainya tidak sama dengan K dan bergantung pada h. Istilah ini merupakan tafsir operasional atas keseimbangan model, bukan kapasitas dukung baru yang bebas dari asumsi model.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung h<sub>c</sub> = rK/4 terlebih dahulu. Jika 0 &lt; h &lt; h<sub>c</sub>, gunakan P<sub>−</sub> = (K/2)(1 − √(1 − h/h<sub>c</sub>)) dan P<sub>+</sub> = (K/2)(1 + √(1 − h/h<sub>c</sub>)). Bandingkan P(0) dengan P<sub>−</sub> untuk menentukan rezim. Saat h mendekati nol, P<sub>−</sub> mendekati nol dan P<sub>+</sub> mendekati K. Saat h mendekati h<sub>c</sub> dari bawah, kedua akar mendekati K/2; jarak antara ambang dan keseimbangan tinggi menyusut. Jika h ≥ h<sub>c</sub>, tidak ada keseimbangan tinggi positif yang dapat disebut kapasitas dukung efektif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gunakan r = 0,8 per tahun, K = 1000 individu, dan h = 160 individu per tahun. Dari perhitungan subbab A, P<sub>−</sub> ≈ 276,4 dan P<sub>+</sub> ≈ 723,6. Untuk P(0) = 200, populasi berada di bawah threshold dan menurun; untuk P(0) = 400, populasi menuju 723,6; untuk P(0) = 800, populasi juga menuju 723,6. Dengan demikian 723,6 adalah keseimbangan tinggi efektif, sedangkan 276,4 adalah ambang keadaan awal. Latihan terarah: dengan r = 1 per tahun, K = 800, dan h = 100 per tahun, hitung kedua akar dan klasifikasikan nasib populasi awal P(0) = 100.</p>
+  <h4>Batas Cakupan</h4><p>Kesimpulan asimtotik mengandaikan parameter konstan dan waktu cukup panjang. Model tidak menghitung peluang kepunahan akibat kebetulan demografis, sehingga ambang deterministik tidak boleh diperlakukan sebagai batas aman universal di lapangan.</p>
+  <h4>Keterkaitan</h4><p>Perbedaan antara ambang keadaan awal dan ambang parameter membantu membaca titik seimbang pada model efek Allee di subbab C. Interpretasi kestabilan lokal melalui tanda laju perubahan merupakan bagian dari metode garis fase (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut h<sub>c</sub> sebagai ambang jumlah populasi: satuannya adalah populasi per waktu, sedangkan P<sub>−</sub> bersatuan populasi. Jangan menganggap kapasitas dukung efektif selalu sama dengan P<sub>+</sub> pada sembarang model; di sini istilah tersebut merujuk khusus pada keseimbangan tinggi stabil model berpemanenan tetap.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Model efek Allee kuat dP/dt = rP(P/A − 1)(1 − P/K)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan model efek Allee kuat dan menunjukkan mengapa populasi kecil dapat menurun meskipun tidak ada pemanenan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ambang dan titik kritis model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam ambang dan titik kritis model</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada ambang dan titik kritis model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ambang dan titik kritis model. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan titik seimbang, arah perubahan populasi, dan ambang keadaan awal pada model dengan pertumbuhan buruk pada kepadatan rendah.</p>
+  <h4>Poin bahasan</h4><p>Modelnya P′ = rP(P/A − 1)(1 − P/K), dengan r &gt; 0, 0 &lt; A &lt; K, dan P ≥ 0. Parameter A adalah kepadatan ambang Allee, sedangkan K adalah titik seimbang tinggi. Faktor P membuat nol menjadi titik seimbang. Faktor P/A − 1 membuat pertumbuhan per kapita negatif ketika 0 &lt; P &lt; A, sedangkan faktor 1 − P/K membatasi pertumbuhan di atas K.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efek Allee kuat berarti laju pertumbuhan bersih populasi negatif pada kepadatan positif yang berada di bawah suatu ambang. Titik seimbangnya adalah P = 0, P = A, dan P = K. Dalam domain biologis P ≥ 0, A adalah titik seimbang tak stabil yang memisahkan lintasan menuju kepunahan dari lintasan menuju K.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Faktorisasi fungsi laju f(P) = rP(P/A − 1)(1 − P/K) langsung memberikan tanda. Pada 0 &lt; P &lt; A, f(P) &lt; 0; pada A &lt; P &lt; K, f(P) &gt; 0; dan pada P &gt; K, f(P) &lt; 0. Karena itu, dari keadaan awal positif di bawah A, populasi menurun menuju nol; pada P(0) = A, populasi tetap di A; dari A &lt; P(0) &lt; K, populasi bertambah menuju K; dan dari P(0) &gt; K, populasi menurun menuju K. Dalam domain penuh pada garis bilangan, tanda di kiri nol juga negatif, tetapi keadaan negatif tidak memiliki tafsir populasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan r = 0,6 per tahun, A = 20 individu, dan K = 100 individu. Pada P = 10, f(10) = 0,6(10)(10/20 − 1)(1 − 10/100) = −2,7 individu per tahun, sehingga populasi menurun. Pada P = 60, f(60) = 0,6(60)(60/20 − 1)(1 − 60/100) = 28,8 individu per tahun, sehingga populasi bertambah. Maka P(0) = 10 menuju nol, sedangkan P(0) = 60 menuju 100. Latihan terarah: untuk parameter yang sama, tentukan arah gerak jika P(0) = 120 dan tujuan jangka panjangnya.</p>
+  <h4>Batas Cakupan</h4><p>Model ini mengasumsikan efek kepadatan rendah dapat diringkas oleh satu ambang A dan semua parameter tetap. Model tidak menjelaskan mekanisme biologis yang menghasilkan efek Allee atau perubahan parameter akibat lingkungan.</p>
+  <h4>Keterkaitan</h4><p>Ambang A berperan serupa dengan akar rendah P<sub>−</sub> pada model pemanenan, tetapi di sini pemisahan rezim muncul dari bentuk pertumbuhan per kapita pada kepadatan rendah, bukan dari pemanenan tetap (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa P = 0 adalah titik yang selalu menolak lintasan: untuk populasi positif yang cukup kecil, f(P) &lt; 0 dan lintasan mendekati nol. Jangan pula menyamakan A dengan K; A adalah ambang tak stabil, sedangkan K adalah keseimbangan tinggi stabil.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Identifikasi dua rezim berbeda di kiri dan kanan titik seimbang tak stabil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memusatkan perhatian pada cara membaca dua rezim yang dipisahkan oleh titik seimbang tak stabil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian ambang dan titik kritis model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam ambang dan titik kritis model</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ambang dan titik kritis model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ambang dan titik kritis model. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar garis fase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ambang dan titik kritis model. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan garis fase untuk menghubungkan keadaan awal dengan arah gerak dan tujuan jangka panjang, tanpa mencampuradukkan titik seimbang dengan lintasan yang melintasinya.</p>
+  <h4>Poin bahasan</h4><p>Untuk model autonom P′ = f(P), titik seimbang adalah nilai P yang membuat f(P) = 0. Pada titik seimbang tak stabil, panah di kedua sisinya mengarah menjauh dari titik itu. Akibatnya, ambang tersebut membagi garis bilangan menjadi dua wilayah dengan perilaku jangka panjang berbeda. Pada model pemanenan, pemisahnya P<sub>−</sub>; pada model Allee kuat, pemisahnya A. Keadaan awal tepat pada pemisah tetap di sana, sementara keadaan awal di kiri atau kanan bergerak mengikuti tanda f(P).</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis fase adalah garis nilai P yang diberi tanda atau panah sesuai tanda f(P). Panah → berarti P bertambah terhadap waktu dan panah ← berarti P berkurang. Titik seimbang stabil menarik lintasan di sekitarnya; titik tak stabil menolak lintasan pada kedua sisi dalam kasus sederhana yang dibahas. Untuk populasi, interpretasi dibatasi pada P ≥ 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menguji titik P<sub>e</sub>, tentukan akar f(P) = 0, urutkan akar pada domain yang relevan, lalu pilih satu nilai uji di setiap selang antarakarnya. Evaluasi tanda f(P) pada nilai uji dan gambar panah yang sesuai. Contohnya, pada model Allee dengan 0 &lt; A &lt; K, tanda di tiga selang populasi positif adalah f(P) &lt; 0 pada (0,A), f(P) &gt; 0 pada (A,K), dan f(P) &lt; 0 pada (K,∞). Dengan demikian panah di kedua sisi A menjauhi A, sedangkan panah di kedua sisi K menuju K. Pada model pemanenan dengan dua akar positif, tanda di bawah P<sub>−</sub>, di antara akar, dan di atas P<sub>+</sub> berturut-turut adalah negatif, positif, dan negatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk model Allee dengan r = 0,6, A = 20, K = 100, dan P(0) = 20, f(20) = 0 sehingga P(t) = 20 untuk semua t. Jika P(0) = 19, tanda f(P) di (0,20) negatif dan lintasan menjauhi 20 ke arah nol. Jika P(0) = 21, tanda f(P) di (20,100) positif dan lintasan menjauhi 20 ke arah 100. Ini menunjukkan bahwa keadaan awal tepat pada ambang berbeda dari keadaan awal yang hanya sangat dekat dengannya. Latihan terarah: gambarkan panah pada interval (0,A), (A,K), dan (K,∞), lalu tentukan arah gerak untuk P(0) = 120.</p>
+  <h4>Batas Cakupan</h4><p>Metode ini mengklasifikasikan arah gerak satu dimensi untuk persamaan autonom. Ia tidak dengan sendirinya memberi waktu tepat untuk mencapai suatu nilai, dan tidak menggantikan analisis kestabilan yang lebih lanjut ketika model diperluas ke sistem berdimensi lebih tinggi.</p>
+  <h4>Keterkaitan</h4><p>Garis fase menyatukan perhitungan akar pada subbab A dan C dengan penafsiran ambang pada subbab B. Untuk menghitung durasi lintasan di suatu selang, tanda f(P) dapat dilengkapi dengan pemisahan variabel dan integral waktu tempuh (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menentukan kestabilan hanya dari nilai f(P<sub>e</sub>) karena nilainya selalu nol; periksa tanda di kedua sisi. Jangan menggambar panah melintasi titik seimbang dalam model autonom yang solusinya unik, sebab lintasan yang berawal pada titik itu tetap berada di sana dan lintasan lain tidak melintasinya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggambar garis fase</h3></summary>
-
+  <summary><h3>E. Makna kebijakan konservasi dan pengelolaan sumber daya dari garis fase</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerjemahkan ambang model menjadi pertimbangan pengelolaan, termasuk contoh konseptual dosis obat dengan laju pembunuhan tetap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar garis fase secara tepat dalam rangkaian ambang dan titik kritis model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menggambar garis fase — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar garis fase dalam ambang dan titik kritis model</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menggambar garis fase sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (latihan menggambar garis fase) diurai lebih dulu, sebab kekeliruan pada ambang dan titik kritis model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menggambar garis fase diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menggambar garis fase pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menggambar garis fase dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada latihan menggambar garis fase, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menggambar garis fase yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menggambar garis fase dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ambang dan titik kritis model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar garis fase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menggambar garis fase sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menggambar garis fase rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ambang dan titik kritis model. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan garis fase untuk mengidentifikasi risiko pengelolaan dan memahami mengapa intervensi yang sama dapat menghasilkan akibat berbeda bergantung pada keadaan awal.</p>
+  <h4>Poin bahasan</h4><p>Dalam konservasi, ambang keadaan awal menyatakan bahwa populasi yang sudah berada di bawah nilai tertentu dapat terus menurun meskipun keseimbangan tinggi masih ada. Pada sumber daya yang dipanen, ambang parameter h<sub>c</sub> menunjukkan batas model bagi keberadaan keseimbangan positif. Dalam ilustrasi farmakologis sederhana, populasi organisme sasaran dapat dipandang mengalami pertumbuhan logistik dan pembunuhan dengan laju tetap h selama paparan obat konstan. Ambang model membantu membedakan penekanan menuju keseimbangan positif dari penurunan berkelanjutan, tetapi tidak menggantikan pertimbangan klinis atau data empiris.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk ilustrasi dosis, P menyatakan beban organisme sasaran, r dan K parameter pertumbuhan model, dan h laju pembunuhan efektif yang diasumsikan tetap. Dosis atau konsentrasi obat tidak identik dengan h: hubungan antara keduanya memerlukan model farmakologis terpisah. Keseimbangan positif yang masih ada ketika h &lt; rK/4 menandakan bahwa pengendalian tidak otomatis berarti eliminasi untuk semua keadaan awal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada model P′ = rP(1 − P/K) − h, bandingkan h dengan h<sub>c</sub> = rK/4 dan, jika h &lt; h<sub>c</sub>, bandingkan P(0) dengan P<sub>−</sub>. Jika tujuan model adalah mengurangi populasi hingga menuju nol, P(0) &lt; P<sub>−</sub> memberi arah penurunan, sedangkan P(0) &gt; P<sub>−</sub> memberi arah menuju P<sub>+</sub>. Untuk contoh dosis, misalkan r = 0,8 per hari, K = 1000 unit beban, dan suatu paparan konstan diasumsikan menghasilkan h = 160 unit per hari. Maka h<sub>c</sub> = 200 unit per hari dan P<sub>−</sub> ≈ 276,4 unit. Jika P(0) = 200, model memprediksi penurunan menuju nol; jika P(0) = 400, model memprediksi pendekatan menuju P<sub>+</sub> ≈ 723,6 unit. Angka ini hanya ilustrasi model dan bukan panduan penentuan dosis. Untuk waktu tempuh antarnilai, selama f(P) tidak nol pada lintasan, pemisahan variabel memberi Δt = ∫<sub>P₁</sub><sup>P₂</sup> dP/f(P). Integral harus diambil dengan batas dan orientasi yang sesuai arah gerak; waktu untuk mencapai titik seimbang asimtotik umumnya tak hingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ilustrasi tersebut, P(0) = 200 berada di bawah P<sub>−</sub> ≈ 276,4, sehingga f(P) &lt; 0 sepanjang lintasan positif menuju nol; P(0) = 400 berada di antara kedua akar, sehingga f(P) &gt; 0 dan lintasan menuju P<sub>+</sub> ≈ 723,6. Kesimpulan ini berlaku hanya jika h benar-benar konstan dan bentuk model sesuai. Latihan terarah: dengan r = 0,8 per hari, K = 1000 unit, dan h = 220 unit per hari, tentukan apakah model memiliki keseimbangan positif dan apa arah perubahan untuk P(0) = 500.</p>
+  <h4>Batas Cakupan</h4><p>Model tidak memasukkan penyerapan, distribusi, eliminasi, dosis berulang, resistansi, efek samping, atau respons pasien; karena itu contoh obat hanya menunjukkan logika matematis ambang. Untuk konservasi, model juga tidak mencakup ketidakpastian, keterlambatan pemantauan, atau variasi lingkungan. Keputusan nyata memerlukan data dan analisis yang sesuai bidangnya.</p>
+  <h4>Keterkaitan</h4><p>Penggunaan garis fase mengubah persamaan menjadi informasi arah: keadaan awal, ambang, dan parameter pengelolaan harus dibaca bersama. Rumus waktu tempuh melengkapi klasifikasi kualitatif, tetapi nilai integralnya memerlukan evaluasi yang sesuai model (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa h &lt; h<sub>c</sub> menjamin pemulihan ke populasi tinggi tanpa memeriksa keadaan awal. Jangan menyamakan dosis dengan laju pembunuhan efektif, dan jangan mengubah prediksi model ilustratif menjadi rekomendasi klinis. Untuk waktu tempuh, jangan memakai integral tanpa memeriksa apakah f(P) berubah tanda atau nol di antara batas integrasi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik seimbang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian ambang dan titik kritis model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa titik seimbang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam ambang dan titik kritis model</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik seimbang, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — memeriksa titik seimbang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ambang dan titik kritis model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik seimbang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik seimbang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ambang dan titik kritis model yang memuat memeriksa titik seimbang: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada memeriksa titik seimbang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik seimbang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik seimbang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ambang dan titik kritis model. Ruang subbab sebelumnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar garis fase" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ambang dan titik kritis model untuk dipakai pada bab berikutnya, "Waktu untuk mencapai nilai tertentu". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa titik seimbang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Waktu untuk mencapai nilai tertentu</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan waktu untuk mencapai nilai tertentu sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas cara menghitung waktu tempuh pada persamaan autonom orde satu, termasuk waktu paruh, waktu menuju target, dan perilaku lintasan dekat titik seimbang. Pembahasan dibatasi pada lintasan monoton dan contoh yang dapat dianalisis melalui pemisahan variabel; teori keberadaan dan keunikan serta analisis stabilitas lanjutan tidak dibahas.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Integrasi waktu tempuh Δt = ∫_{y₀}^{y₁} dy/f(y) pada selang monoton</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menurunkan rumus waktu tempuh dari persamaan autonom pada selang yang tidak memuat titik seimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian waktu untuk mencapai nilai tertentu. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam waktu untuk mencapai nilai tertentu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam waktu untuk mencapai nilai tertentu</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu untuk mencapai nilai tertentu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam waktu untuk mencapai nilai tertentu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian waktu untuk mencapai nilai tertentu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan lama waktu yang diperlukan solusi untuk bergerak dari nilai awal y₀ ke nilai sasaran y₁ ketika perubahan variabel keadaan berlangsung monoton.</p>
+  <h4>Poin bahasan</h4><p>Untuk persamaan y′ = f(y), laju perubahan hanya bergantung pada nilai y. Jika f kontinu dan tidak nol pada selang antara y₀ dan y₁, tanda f tetap di selang tersebut dan solusi bergerak monoton. Dari dy/dt = f(y), diperoleh dt = dy/f(y), sehingga waktu tempuh berarah adalah Δt = ∫_{y₀}^{y₁} dy/f(y). Batas integral harus mengikuti arah gerak: nilai Δt yang diperoleh positif apabila y₁ benar-benar berada pada arah yang ditentukan oleh tanda f. Jika lintasan menurun, maka y₁ &lt; y₀ dan f(y) &lt; 0, sehingga integral tetap menghasilkan waktu positif.</p>
+  <h4>Definisi &amp; notasi</h4><p>y(t) menyatakan keadaan sistem, f(y) adalah laju perubahan, y₀ = y(t₀) adalah keadaan awal, dan y₁ adalah keadaan sasaran. Δt = t₁ − t₀ adalah waktu tempuh. Titik yang memenuhi f(y*) = 0 disebut titik seimbang; rumus integral diterapkan pada lintasan yang tidak menyentuh titik tersebut selama waktu tempuh hingga.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan f tidak nol pada selang tertutup yang dilalui dan tanda f sesuai arah dari y₀ ke y₁. Hitung Δt = ∫_{y₀}^{y₁} 1/f(y) dy. Jika integral tidak dapat dinyatakan dengan fungsi elementer, bentuk integral tentu tetap merupakan jawaban eksak dan dapat dihitung secara numerik. Apabila integral tak wajar di salah satu batas, periksa konvergensinya sebelum menyatakan bahwa sasaran dicapai dalam waktu berhingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = 2y + 1, dengan y(0) = 0, tentukan waktu untuk mencapai y = 3. Pada 0 ≤ y ≤ 3 berlaku f(y) = 2y + 1 &gt; 0, maka Δt = ∫₀³ dy/(2y + 1) = (1/2)[ln(2y + 1)]₀³ = (1/2)ln 7. Jadi waktu tempuhnya (ln 7)/2 satuan waktu. Pemeriksaan arah gerak: y′ selalu positif pada selang itu. Latihan terarah: untuk y′ = 4 − y, hitung waktu dari y₀ = 1 ke y₁ = 3 dengan menyusun integral waktu dan mengevaluasinya; gunakan 4 − y sebagai penyebut.</p>
+  <h4>Batas Cakupan</h4><p>Rumus ini menghitung waktu pada satu cabang monoton dan tidak dengan sendirinya menentukan solusi untuk semua waktu. Penyeberangan titik seimbang, perilaku saat f berubah tanda, dan syarat teorema keberadaan atau keunikan tidak diturunkan di sini.</p>
+  <h4>Keterkaitan</h4><p>Rumus integral waktu menghubungkan garis fase dengan lama perjalanan: garis fase memberi arah gerak, sedangkan integral memberi ukurannya dalam waktu. Cara ini merupakan penerapan pemisahan variabel pada selang yang sesuai (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah memakai batas integral terbalik tanpa memperhatikan tanda f, mengabaikan titik tempat f = 0, atau menganggap integral tak wajar selalu berhingga. Waktu tempuh harus positif dan integral yang digunakan harus sesuai dengan lintasan yang benar-benar dilalui.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Mengapa solusi tidak mencapai titik seimbang sink dalam waktu berhingga</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa lintasan yang mendekati sink dengan laju yang sebanding dengan jaraknya memerlukan waktu tak berhingga untuk sampai tepat ke titik tersebut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian waktu untuk mencapai nilai tertentu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam waktu untuk mencapai nilai tertentu</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam waktu untuk mencapai nilai tertentu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam waktu untuk mencapai nilai tertentu. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam waktu untuk mencapai nilai tertentu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memahami kaitan antara keunikan solusi, perilaku laju dekat titik seimbang, dan waktu yang diperlukan untuk mencapai titik seimbang.</p>
+  <h4>Poin bahasan</h4><p>Misalkan y* adalah titik seimbang sink dan f bersifat Lipschitz pada suatu lingkungan y*. Karena f(y*) = 0, terdapat konstanta L &gt; 0 sehingga |f(y)| ≤ L|y − y*| dekat y*. Kecepatan lintasan menuju y* dengan demikian tidak dapat melebihi laju yang sebanding dengan jarak tersisa. Dalam integral waktu, faktor 1/|f(y)| sekurang-kurangnya sebesar 1/(L|y − y*|), yang integralnya menuju tak berhingga saat y mendekati y*. Akibatnya, lintasan dapat mendekat sedekat apa pun, tetapi tidak mencapai y* dalam waktu berhingga.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang y* memenuhi f(y*) = 0. Sink adalah titik seimbang yang menarik lintasan di lingkungan yang sedang ditinjau. Syarat Lipschitz lokal berarti ada L sehingga |f(u) − f(v)| ≤ L|u − v| untuk u dan v yang cukup dekat dengan y*. Syarat ini menjamin batas |f(y)| ≤ L|y − y*| ketika salah satu argumen diambil y*.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk lintasan yang mendekati y*, waktu pada segmen dari y₀ ke y mendekati integral yang memuat 1/|f(y)|. Dengan |f(y)| ≤ L|y − y*|, diperoleh ∫ dy/|f(y)| ≥ (1/L)∫ dy/|y − y*|. Integral di ruas kanan divergen secara logaritmik ketika batasnya menuju y*. Karena itu waktu tempuh menuju titik seimbang tidak berhingga. Argumen ini berlaku pada sisi lintasan yang mendekati titik tersebut dan tidak mengharuskan sink stabil pada seluruh garis bilangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil y′ = −3y dengan y(0) = 6. Titik y* = 0 adalah sink, sebab f(y) bernilai negatif untuk y &gt; 0 dan positif untuk y &lt; 0. Waktu untuk turun dari 6 ke ε, dengan 0 &lt; ε &lt; 6, ialah Δt = ∫₆^ε dy/(−3y) = (1/3)ln(6/ε). Saat ε → 0⁺, waktu tersebut menuju ∞; jadi y = 0 tidak dicapai pada waktu berhingga. Latihan terarah: untuk y′ = −5y dan y₀ = 10, tuliskan waktu untuk mencapai ε &gt; 0, lalu tentukan perilakunya saat ε → 0⁺.</p>
+  <h4>Batas Cakupan</h4><p>Kesimpulan waktu tak berhingga di sini menggunakan batas Lipschitz lokal di dekat titik seimbang. Kesimpulan itu tidak berlaku otomatis apabila f tidak Lipschitz atau jika laju mendekati nol dengan orde yang berbeda. Syarat keberadaan dan keunikan secara umum dibahas di tempat lain.</p>
+  <h4>Keterkaitan</h4><p>Garis fase mengidentifikasi arah menuju sink, sedangkan integral waktu menunjukkan bahwa mendekati sink tidak sama dengan mencapainya. Keterkaitan ini berguna saat menafsirkan grafik solusi dan nilai yang diperoleh melalui pengukuran berhingga (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa solusi mencapai sink hanya karena grafiknya tampak menyentuhnya pada skala gambar. Jangan pula menukar “menuju y* ketika t → ∞” dengan “sama dengan y* pada waktu berhingga”; keduanya adalah pernyataan yang berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Kasus khusus waktu berhingga menuju y* saat f tak Lipschitz (mis. −k√y)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperlihatkan bagaimana ketak-Lipschitzan dapat memungkinkan lintasan mencapai titik seimbang dalam waktu berhingga.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian waktu untuk mencapai nilai tertentu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam waktu untuk mencapai nilai tertentu</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada waktu untuk mencapai nilai tertentu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini waktu untuk mencapai nilai tertentu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung waktu mencapai titik seimbang pada contoh dengan laju yang menuju nol lebih lambat daripada jarak terhadap titik tersebut.</p>
+  <h4>Poin bahasan</h4><p>Untuk y′ = −k√y dengan k &gt; 0 dan y ≥ 0, titik y* = 0 menarik lintasan positif. Fungsi √y tidak Lipschitz di sekitar nol karena perubahan nilainya tidak dibatasi oleh konstanta kali perubahan y. Pemisahan variabel memberi waktu tempuh dari y₀ &gt; 0 ke ε ≥ 0. Integral yang dihasilkan tetap konvergen ketika ε = 0, sehingga waktu mencapai titik seimbang berhingga. Setelah tiba, y(t) = 0 merupakan solusi yang dapat dipertahankan.</p>
+  <h4>Definisi &amp; notasi</h4><p>k adalah konstanta positif dan y₀ adalah keadaan awal. Untuk membahas akar kuadrat secara riil, keadaan dibatasi pada y ≥ 0. Waktu tiba adalah waktu pertama ketika lintasan mencapai y = 0. Ketak-Lipschitzan di titik tersebut berarti teorema keunikan berbasis syarat Lipschitz tidak dapat langsung diterapkan di sana.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada y &gt; 0, pisahkan variabel: dt = −dy/(k√y). Waktu dari y₀ ke ε, dengan 0 ≤ ε &lt; y₀, adalah Δt = ∫_{y₀}^{ε} dy/(−k√y) = (2/k)(√y₀ − √ε). Dengan mengambil ε = 0, waktu tiba diperoleh T = 2√y₀/k. Solusi sebelum tiba dapat ditulis y(t) = (√y₀ − kt/2)² untuk 0 ≤ t ≤ T; setelah T, solusi dapat tetap nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = −4√y dan y(0) = 9, waktu mencapai nol adalah T = 2√9/4 = 3/2. Sebelum waktu itu, y(t) = (3 − 2t)² untuk 0 ≤ t ≤ 3/2, dan sesudahnya lintasan dapat diambil y(t) = 0. Pemeriksaan: y′ = −4(3 − 2t) = −4√y selama t &lt; 3/2. Latihan terarah: pada y′ = −2√y dengan y(0) = 16, hitung waktu tiba dan tuliskan rumus y(t) sebelum waktu tiba.</p>
+  <h4>Batas Cakupan</h4><p>Contoh ini hanya membahas keadaan nonnegatif dan lintasan yang berangkat dari y₀ &gt; 0. Ketidakunikan kelanjutan setelah tiba di nol tidak dianalisis secara umum; pilihan untuk tetap pada nol hanya menunjukkan satu kelanjutan yang memenuhi persamaan.</p>
+  <h4>Keterkaitan</h4><p>Contoh ini membedakan perilaku sink Lipschitz pada subbab sebelumnya dari kasus ketika laju dekat titik seimbang berorde akar kuadrat. Nilai integral, bukan sekadar arah garis fase, menentukan apakah waktu tiba berhingga (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap setiap titik seimbang harus dicapai hanya dalam waktu tak berhingga, atau menggunakan rumus solusi sebelum T untuk t &gt; T sehingga ekspresi kuadrat mulai meningkat kembali. Solusi dan rumus waktu tiba harus dibatasi pada rentang tempat asumsi y ≥ 0 dan arah gerak berlaku.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Perhitungan waktu paruh dan waktu tunggu mencapai persentase target</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerapkan integral waktu pada peluruhan eksponensial, termasuk besaran dengan nilai dasar yang tidak nol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian waktu untuk mencapai nilai tertentu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam waktu untuk mencapai nilai tertentu</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam waktu untuk mencapai nilai tertentu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi waktu untuk mencapai nilai tertentu diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu untuk mencapai nilai tertentu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan waktu untuk mencapai nilai tertentu dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung waktu yang dibutuhkan agar besaran meluruh menjadi fraksi tertentu dari nilai awal atau nilai awal relatif terhadap keseimbangan.</p>
+  <h4>Poin bahasan</h4><p>Model y′ = −λ(y − y*) dengan λ &gt; 0 menggambarkan pendekatan eksponensial ke nilai keseimbangan y*. Besaran yang meluruh adalah kelebihan terhadap keseimbangan, x = y − y*, bukan selalu y itu sendiri. Rasio x(t)/x(0) sama dengan e^(−λt). Waktu paruh adalah waktu ketika rasio tersebut 1/2; waktu untuk mencapai persentase target p adalah waktu ketika rasio itu p/100, dengan 0 &lt; p &lt; 100.</p>
+  <h4>Definisi &amp; notasi</h4><p>λ adalah konstanta laju dengan satuan kebalikan waktu, y* adalah nilai dasar atau titik seimbang, dan x = y − y* adalah kelebihan di atas nilai dasar. Persentase target p merujuk pada persentase kelebihan awal yang masih tersisa. Bila yang dimaksud adalah penurunan sebesar p persen, fraksi yang tersisa adalah 1 − p/100.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pemisahan variabel menghasilkan t = (1/λ)ln(|y₀ − y*|/|y₁ − y*|), untuk nilai awal dan sasaran pada sisi yang sama dari y*. Waktu paruh ialah t₁/₂ = ln 2/λ. Waktu mencapai fraksi r, dengan 0 &lt; r &lt; 1, ialah t = −ln(r)/λ. Untuk mencapai penurunan sebesar p persen, gunakan r = 1 − p/100. Sasaran tepat y* memerlukan waktu tak berhingga dalam model ini.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan konsentrasi obat C memenuhi C′ = −0,2(C − 2) per jam, dengan C(0) = 12. Nilai dasar C* = 2 dan kelebihan awal C(0) − C* = 10. Waktu paruh kelebihan tersebut adalah ln 2/0,2 = 5 ln 2 ≈ 3,47 jam. Untuk mencapai 10% kelebihan awal, sasaran konsentrasi ialah C = 2 + 0,1(10) = 3. Waktu tunggunya t = (1/0,2)ln(10/1) = 5 ln 10 ≈ 11,51 jam. Latihan terarah: jika C′ = −0,1(C − 1) per jam dan C(0) = 9, tentukan waktu hingga tersisa 25% dari kelebihan awal terhadap C* = 1.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan mengasumsikan laju peluruhan konstan dan nilai dasar tetap. Model ini tidak memasukkan penyerapan obat, pemberian dosis berulang, perubahan laju akibat keadaan fisiologis, atau penaksiran parameter dari data.</p>
+  <h4>Keterkaitan</h4><p>Waktu paruh merupakan cara praktis menyatakan skala waktu peluruhan autonom. Untuk model linear ini, λ dapat dinyatakan sebagai λ = ln 2/t₁/₂, sehingga waktu menuju target lain dapat dihitung tanpa menyelesaikan persamaan dari awal (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menghitung persentase terhadap C(0) jika model memiliki nilai dasar y* yang tidak nol, kecuali target memang didefinisikan demikian. Bedakan pula “tersisa 10%” dari “berkurang 10%”, serta pastikan satuan λ dan waktu konsisten.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik seimbang</h3></summary>
-
+  <summary><h3>E. Evaluasi batas kecepatan perubahan saat lintasan mendekati titik kritis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan bentuk laju dekat titik seimbang untuk menilai apakah waktu tempuh menuju titik kritis berhingga atau tak berhingga.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian waktu untuk mencapai nilai tertentu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik seimbang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam waktu untuk mencapai nilai tertentu</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik seimbang, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (memeriksa titik seimbang) diurai lebih dulu, sebab kekeliruan pada waktu untuk mencapai nilai tertentu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik seimbang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik seimbang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu untuk mencapai nilai tertentu yang memuat memeriksa titik seimbang: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada memeriksa titik seimbang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik seimbang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik seimbang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam waktu untuk mencapai nilai tertentu. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal waktu untuk mencapai nilai tertentu untuk dipakai pada bab berikutnya, "Persamaan autonom dengan parameter". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menilai perilaku waktu tempuh dengan membandingkan laju perubahan f(y) terhadap jarak lintasan dari titik seimbang y*.</p>
+  <h4>Poin bahasan</h4><p>Ketika lintasan mendekati y*, laju |f(y)| biasanya mengecil. Kecilnya laju tidak sendirian cukup untuk memastikan waktu tempuh tak berhingga; yang menentukan adalah laju pengecilan relatif terhadap jarak |y − y*|. Jika |f(y)| sebanding dengan |y − y*|^q, integran waktu berperilaku seperti |y − y*|^(−q). Integral dekat y* berhingga untuk 0 ≤ q &lt; 1 dan divergen untuk q ≥ 1. Ini merupakan uji orde lokal, bukan klasifikasi stabilitas lengkap.</p>
+  <h4>Definisi &amp; notasi</h4><p>y* adalah titik kritis atau titik seimbang, q adalah orde laju lokal, dan c &gt; 0 adalah konstanta pembanding. Pernyataan |f(y)| sebanding dengan c|y − y*|^q berarti, cukup dekat y*, besar |f(y)| dibatasi dari atas dan bawah oleh konstanta positif kali |y − y*|^q.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil r = |y − y*| sebagai jarak ke titik kritis. Waktu tempuh lokal memiliki perilaku yang sama dengan ∫₀^δ dr/r^q, dengan δ &gt; 0 kecil. Untuk q ≠ 1, integral dari ε ke δ adalah (δ^(1−q) − ε^(1−q))/(1 − q); untuk q = 1, hasilnya ln(δ/ε). Saat ε → 0⁺, nilai pertama berhingga hanya jika q &lt; 1, sedangkan kasus q = 1 divergen secara logaritmik dan q &gt; 1 divergen lebih kuat. Sebelum menerapkan uji ini, pastikan lintasan benar-benar menuju y* dan f tidak berubah tanda di segmen yang dikaji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = −2y^(1/3) pada y ≥ 0, titik y* = 0 menarik lintasan positif. Di dekat nol, |f(y)| = 2y^(1/3), sehingga q = 1/3 &lt; 1. Waktu dari y₀ = 8 ke nol adalah ∫₈⁰ dy/(−2y^(1/3)) = (3/2)8^(2/3) = 6 satuan waktu, berhingga. Sebaliknya, untuk y′ = −y, q = 1 dan waktu dari y₀ &gt; 0 ke ε ialah ln(y₀/ε), yang divergen saat ε → 0⁺. Latihan terarah: untuk y′ = −5y^(2/3), y₀ = 1, tentukan orde q dan hitung waktu untuk mencapai y = 0 menggunakan integral waktu.</p>
+  <h4>Batas Cakupan</h4><p>Uji ini berlaku untuk pendekatan lokal dengan perilaku orde pangkat yang dapat dibandingkan dengan c|y − y*|^q. Jika laju berosilasi, tidak memiliki bentuk orde tersebut, atau lintasan tidak monoton, diperlukan analisis lebih lanjut. Uji ini tidak menggantikan pemeriksaan tanda f pada garis fase.</p>
+  <h4>Keterkaitan</h4><p>Uji orde merangkum perbedaan antara sink dengan laju yang cukup cepat mengecil relatif terhadap jarak dan kasus ketak-Lipschitz yang dapat memberi waktu tiba berhingga. Hasilnya melengkapi integral waktu dan contoh dosis atau peluruhan pada subbab sebelumnya (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan waktu tiba hanya dari fakta bahwa f(y*) = 0; periksa integral lokal. Kesalahan lain ialah mengabaikan kasus batas q = 1, padahal integralnya divergen, atau menerapkan kriteria ini tanpa memastikan bahwa lintasan memang bergerak menuju titik kritis.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 9: Persamaan autonom dengan parameter</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui menggeser parameter; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persamaan autonom dengan parameter sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas cara parameter menggeser titik seimbang, mengubah jumlah akar, dan memengaruhi klasifikasi kestabilan sederhana pada persamaan autonom orde satu. Pembahasan perubahan kualitatif dibatasi sebagai pengantar; teori keberadaan dan keunikan serta analisis bifurkasi lanjutan berada di luar cakupan bab ini.</p>
   <details>
-  <summary><h3>A. Menggeser parameter</h3></summary>
-
+  <summary><h3>A. Keluarga persamaan autonom y′ = f(y; μ) dan pergeseran titik seimbang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan keluarga persamaan autonom dan menunjukkan bagaimana nilai parameter dapat menggeser lokasi titik seimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggeser parameter secara tepat dalam rangkaian persamaan autonom dengan parameter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menggeser parameter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggeser parameter dalam persamaan autonom dengan parameter</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menggeser parameter, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — menggeser parameter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan autonom dengan parameter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menggeser parameter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menggeser parameter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan autonom dengan parameter yang memuat menggeser parameter: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada menggeser parameter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menggeser parameter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menggeser parameter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan autonom dengan parameter dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menggeser parameter meletakkan bekal bagi seluruh rangkaian persamaan autonom dengan parameter. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali persamaan autonom orde satu yang bergantung pada parameter, menentukan titik seimbangnya, dan membedakan perubahan lokasi titik seimbang dari perubahan jumlahnya. Parameter diperlakukan sebagai nilai tetap selama satu solusi dihitung, tetapi dapat divariasikan untuk membandingkan beberapa garis fase.</p>
+  <h4>Poin bahasan</h4><p>Bentuk umum yang dipakai ialah y′ = f(y; μ), dengan y sebagai variabel keadaan dan μ sebagai parameter nyata. Karena ruas kanan tidak bergantung langsung pada waktu t, tanda f(y; μ) menentukan arah gerak pada setiap interval keadaan. Titik seimbang y* memenuhi f(y*; μ) = 0. Untuk setiap nilai μ, persamaan tersebut dapat memiliki nol, satu, atau beberapa akar yang relevan dalam domain model. Perubahan μ dapat memindahkan akar tanpa mengubah jumlahnya, atau mengubah jumlah akar ketika akar bertemu atau tidak lagi memenuhi persamaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keluarga persamaan autonom adalah kumpulan persamaan y′ = f(y; μ) yang dibentuk dengan memilih nilai μ. Untuk μ tetap, persamaan menjadi satu persamaan diferensial autonom. Titik seimbang y* ialah keadaan konstan y(t) = y* yang memenuhi f(y*; μ) = 0. Garis fase menggambarkan arah gerak y′ &gt; 0 atau y′ &lt; 0 pada interval di antara titik seimbang. Notasi y*(μ) dipakai untuk menekankan bahwa lokasi suatu titik seimbang dapat bergantung pada parameter.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menganalisis satu nilai μ, substitusikan nilai tersebut ke f(y; μ), selesaikan f(y; μ) = 0, lalu susun akar dalam urutan menaik. Uji tanda f pada setiap interval antarakarnya untuk memperoleh arah panah garis fase: tanda positif berarti y bertambah terhadap waktu, sedangkan tanda negatif berarti y berkurang. Untuk melacak pergeseran akar, nyatakan akar sebagai fungsi μ jika dapat dilakukan secara aljabar. Jika persamaan akar dapat ditulis sebagai G(y, μ) = 0 dan ∂G/∂y tidak nol di suatu akar, perubahan kecil μ biasanya menggeser akar secara lokal; bab ini menggunakan pengamatan tersebut secara deskriptif, bukan sebagai pembuktian teorema.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil y′ = 2 + μ − y, dengan y riil dan μ parameter. Persamaan seimbangnya 2 + μ − y = 0, sehingga satu-satunya titik seimbang ialah y*(μ) = 2 + μ. Karena f′(y; μ) = −1, nilai f positif untuk y &lt; 2 + μ dan negatif untuk y &gt; 2 + μ. Panah pada garis fase mengarah ke kanan di kiri titik seimbang dan ke kiri di kanannya, sehingga titik seimbang menarik solusi dari kedua sisi. Untuk μ = 1, titiknya y* = 3; untuk μ = −4, titiknya y* = −2. Lokasi berubah, tetapi jumlah titik seimbang tetap satu. Latihan terarah: untuk y′ = μ − 3y, tentukan y*(μ), arah panah di kedua sisinya, dan lokasi titik seimbang saat μ = 6.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak membuktikan teorema keberadaan atau keunikan solusi, dan tidak membahas metode umum untuk menyelesaikan persamaan diferensial. Fokusnya adalah akar f(y; μ), arah pada garis fase, serta pergeseran titik seimbang untuk persamaan autonom orde satu.</p>
+  <h4>Keterkaitan</h4><p>Penentuan titik seimbang dan tanda f menjadi dasar untuk melacak perubahan jumlah akar pada Subbab B. Interpretasi arah panah yang sama akan digunakan saat membandingkan garis fase pada nilai parameter yang berbeda (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan titik seimbang dengan solusi umum: titik seimbang hanya solusi konstan tertentu. Jangan menganggap nilai parameter sebagai variabel waktu, dan jangan menyimpulkan kestabilan hanya dari posisi akar tanpa memeriksa tanda f pada kedua sisinya. Arah panah mengikuti tanda y′, bukan tanda y.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Melacak perubahan jumlah akar f(y; μ) = 0 saat parameter μ divariasikan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan persamaan akar untuk mengidentifikasi rentang parameter yang menghasilkan jumlah titik seimbang berbeda.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian persamaan autonom dengan parameter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam persamaan autonom dengan parameter</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan autonom dengan parameter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan autonom dengan parameter. Ruang subbab sebelumnya ("Menggeser parameter") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggeser parameter" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan autonom dengan parameter. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan nilai parameter yang memisahkan rentang dengan jumlah titik seimbang berbeda, serta menjelaskan perubahan itu melalui akar nyata persamaan f(y; μ) = 0. Perhatian diarahkan pada perhitungan jumlah akar, bukan pada klasifikasi bifurkasi formal.</p>
+  <h4>Poin bahasan</h4><p>Jumlah titik seimbang ditentukan oleh jumlah akar nyata yang berada dalam domain keadaan. Untuk polinom, akar berulang menandai keadaan khusus yang perlu diperiksa terpisah. Untuk persamaan kuadrat, diskriminan memberi cara langsung untuk membedakan dua akar nyata, satu akar kembar, atau tidak ada akar nyata. Nilai μ yang membuat diskriminan nol dapat menjadi nilai kritis bagi perubahan jumlah akar. Namun, nilai kritis aljabar tidak otomatis relevan jika akarnya berada di luar domain fisik model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Akar sederhana ialah akar y* dengan ∂f/∂y(y*; μ) ≠ 0; akar berulang memenuhi f(y*; μ) = 0 sekaligus memiliki pengulangan aljabar lebih dari satu. Nilai parameter kritis, dalam pengertian operasional bab ini, ialah nilai yang pada atau di sekitarnya jumlah akar relevan berubah. Untuk persamaan kuadrat ay² + by + c = 0 dengan a ≠ 0, diskriminannya Δ = b² − 4ac: Δ &gt; 0 memberikan dua akar nyata berbeda, Δ = 0 satu akar kembar, dan Δ &lt; 0 tidak memberikan akar nyata.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tuliskan f(y; μ) = 0 sebagai persamaan dalam y. Selesaikan untuk y dengan μ tetap sebagai parameter, lalu tentukan syarat agar akar yang diperoleh nyata dan berada dalam domain. Jika persamaan kuadrat, hitung Δ sebagai fungsi μ dan pecahkan Δ = 0 untuk menemukan calon nilai pemisah. Uji satu nilai μ di setiap rentang yang terbentuk dan periksa kasus batas secara langsung pada persamaan semula. Terakhir, susun akar yang sah secara berurutan sebelum membuat garis fase.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = μ − y² dengan y riil, titik seimbang memenuhi y² = μ. Jika μ &lt; 0, tidak ada akar nyata dan tidak ada titik seimbang. Jika μ = 0, terdapat satu titik seimbang y* = 0, akar kembar. Jika μ &gt; 0, terdapat dua titik seimbang y* = −√μ dan y* = √μ. Dengan demikian, jumlah akar nyata berubah pada μ = 0. Sebagai pemeriksaan garis fase, f(y; μ) bernilai negatif di luar kedua akar dan positif di antara keduanya saat μ &gt; 0. Pada μ = 0, f = −y² bernilai negatif di kedua sisi akar. Latihan terarah: untuk y′ = y² + μ, tentukan jumlah titik seimbang pada rentang μ &lt; 0, μ = 0, dan μ &gt; 0, serta tuliskan akar yang ada.</p>
+  <h4>Batas Cakupan</h4><p>Metode diskriminan di sini berlaku langsung untuk persamaan kuadrat, bukan sebagai prosedur universal bagi semua fungsi f. Untuk persamaan nonpolinomial, pembaca perlu menggunakan analisis akar yang sesuai. Pembahasan tidak mencakup klasifikasi menyeluruh semua mekanisme perubahan jumlah akar.</p>
+  <h4>Keterkaitan</h4><p>Rentang parameter yang diperoleh menyediakan kasus-kasus yang harus dibandingkan pada garis fase. Kasus akar kembar pada nilai kritis menjadi jembatan menuju pengamatan kualitatif di Subbab C (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menghitung akar kompleks sebagai titik seimbang nyata. Jangan mengabaikan akar kembar saat Δ = 0, dan jangan menyimpulkan bahwa satu akar kembar selalu berperilaku sama pada semua model. Pastikan pula domain keadaan diperiksa: akar matematis dapat tidak bermakna bagi besaran yang dibatasi, seperti konsentrasi atau jumlah zat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Pengenalan awal perubahan kualitatif garis fase (pengantar bifurkasi rumpun 06)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperkenalkan perubahan pola garis fase sebagai perbandingan sederhana antarnilai parameter, tanpa mengembangkan teori bifurkasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian persamaan autonom dengan parameter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam persamaan autonom dengan parameter</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada persamaan autonom dengan parameter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan autonom dengan parameter yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persamaan autonom dengan parameter. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan garis fase sebelum, pada, dan sesudah nilai parameter kritis, lalu menjelaskan perubahan jumlah atau susunan titik seimbang secara kualitatif. Istilah perubahan kualitatif digunakan secara pengantar, bukan sebagai pengganti analisis bifurkasi formal.</p>
+  <h4>Poin bahasan</h4><p>Garis fase ditentukan oleh lokasi akar dan tanda f di antara akar. Ketika parameter berubah, akar dapat bergeser, muncul, bertemu, atau hilang dari himpunan akar nyata. Perubahan jumlah akar sering mengubah jumlah titik seimbang dan pola panah. Pada nilai kritis, garis fase perlu diperiksa langsung karena akar dapat berulang dan tanda di kedua sisinya bisa sama. Perbandingan yang baik menyatakan keadaan pada rentang rendah, nilai kritis, dan rentang tinggi, serta membedakan fakta aljabar dari interpretasi dinamis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Di sini, perubahan kualitatif garis fase berarti perubahan pola titik seimbang dan arah panah yang tidak cukup dijelaskan hanya dengan pergeseran lokasi. Sebagai contoh pengantar, pola dengan dua titik seimbang dapat berubah menjadi pola tanpa titik seimbang setelah parameter melintasi nilai tertentu. Nilai kritis adalah nilai parameter tempat perubahan tersebut terjadi dalam model yang dianalisis. Kata “bifurkasi” hanya disebut untuk menunjukkan keterkaitan dengan kajian lanjutan, bukan untuk menyatakan bahwa semua kasus telah diklasifikasikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih nilai μ di bawah, tepat pada, dan di atas nilai kritis yang ditemukan dari persamaan akar. Untuk setiap kasus, selesaikan f(y; μ) = 0, tulis akar dalam urutan menaik, lalu uji tanda f pada setiap interval. Pada nilai kritis, jangan menyalin pola panah dari kasus tetangga: evaluasi f pada interval di kiri dan kanan akar secara terpisah. Bandingkan hasil dalam tiga unsur, yaitu jumlah akar, arah panah, dan jenis kestabilan sederhana yang didukung oleh arah tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gunakan y′ = μ − y². Saat μ &lt; 0, f = μ − y² selalu negatif, sehingga tidak ada titik seimbang dan semua panah mengarah ke kiri. Saat μ = 0, f = −y²; terdapat satu titik seimbang y = 0, dengan panah ke kiri pada kedua sisi. Saat μ &gt; 0, terdapat akar −√μ dan √μ; tanda f negatif di luar keduanya dan positif di antara keduanya. Maka panah bergerak ke kiri di bawah −√μ, ke kanan di antara akar, dan ke kiri di atas √μ. Titik −√μ tidak stabil karena panah menjauh di kedua sisi; titik √μ stabil karena panah menuju titik dari kedua sisi. Pada nilai kritis, akar tunggal tidak menarik solusi dari kedua sisi: dari sisi kiri panah menjauh, sedangkan dari sisi kanan panah menuju akar. Latihan terarah: untuk y′ = y² − μ, susun garis fase pada μ &lt; 0, μ = 0, dan μ &gt; 0, lalu nyatakan apakah setiap titik seimbang yang ada menarik atau menolak solusi dari masing-masing sisi.</p>
+  <h4>Batas Cakupan</h4><p>Contoh ini hanya memperlihatkan satu pola perubahan garis fase pada persamaan skalar. Tidak dibahas diagram bifurkasi umum, kestabilan struktural, bentuk normal, atau pembuktian teorema bifurkasi. Materi tersebut termasuk pembahasan lanjutan rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Perbandingan tiga kasus menggabungkan penentuan akar dari Subbab B dan uji tanda dari Subbab A. Subbab D menambahkan turunan terhadap keadaan untuk memeriksa kestabilan pada titik seimbang yang sederhana (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut setiap pergeseran akar sebagai perubahan kualitatif; jumlah akar dan arah panah mungkin tetap sama. Jangan mengklasifikasikan akar kembar hanya dari multiplicity aljabar. Pada akar tersebut, uji tanda di kedua sisi tetap diperlukan untuk menentukan perilaku lokal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Perubahan nilai f′(y*(μ)) dan batas hilangnya kestabilan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan turunan terhadap keadaan dengan kestabilan lokal sederhana dan menjelaskan keterbatasan uji turunan saat nilainya nol.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian persamaan autonom dengan parameter. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan autonom dengan parameter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam persamaan autonom dengan parameter</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persamaan autonom dengan parameter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persamaan autonom dengan parameter yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan autonom dengan parameter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan f′(y*) untuk mengklasifikasikan titik seimbang hiperbolik pada persamaan autonom skalar, serta mengenali kasus ketika uji tersebut tidak memberikan kesimpulan. Pembaca juga mampu menafsirkan perubahan tanda turunan saat parameter mendekati nilai kritis.</p>
+  <h4>Poin bahasan</h4><p>Untuk persamaan y′ = f(y; μ), turunan yang dipakai ialah turunan f terhadap y dengan μ tetap. Jika f′(y*; μ) &lt; 0, titik seimbang menarik solusi di lingkungan cukup kecil dari kedua sisi; jika f′(y*; μ) &gt; 0, titik seimbang menolak solusi dari kedua sisi. Jika f′(y*; μ) = 0, uji linear sederhana tidak menentukan kestabilan. Dalam keadaan terakhir, uji tanda f di kiri dan kanan tetap dapat memberi klasifikasi pada garis fase, tetapi memerlukan pemeriksaan khusus dan tidak boleh diganti dengan aturan tanda turunan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang hiperbolik untuk persamaan skalar adalah titik dengan f′(y*; μ) ≠ 0. Kestabilan lokal berarti perilaku solusi yang berawal cukup dekat dengan titik seimbang; untuk persamaan skalar autonom, tanda f pada kedua sisi memberikan gambaran langsung tentang arah gerak lokal. Turunan f′ di sini tidak sama dengan turunan terhadap parameter μ. Batas uji turunan terjadi ketika f′(y*; μ) = 0; nilai itu menandai kegagalan klasifikasi melalui uji linear sederhana, bukan dengan sendirinya membuktikan jenis perubahan kestabilan tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan titik seimbang dengan f(y*; μ) = 0, lalu hitung f′(y; μ) = ∂f/∂y. Substitusikan setiap akar ke turunan tersebut. Nilai negatif memberi kestabilan lokal sederhana, nilai positif memberi ketidakstabilan lokal sederhana. Jika hasilnya nol, buat garis fase dengan menguji f(y; μ) pada kedua sisi akar; tanda menuju akar dari kedua sisi berarti menarik, tanda menjauh dari kedua sisi berarti menolak, sedangkan tanda yang berbeda di kedua sisi menunjukkan perilaku setengah stabil. Untuk membandingkan parameter, ulangi langkah ini pada masing-masing rentang dan nilai batas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada y′ = μ − y² dengan μ &gt; 0, akar-akarnya y* = ±√μ dan f′(y; μ) = −2y. Di y* = −√μ diperoleh f′ = 2√μ &gt; 0, sehingga titik ini tidak stabil. Di y* = √μ diperoleh f′ = −2√μ &lt; 0, sehingga titik ini stabil. Saat μ mendekati nol dari atas, kedua nilai turunan mendekati nol; pada μ = 0, uji turunan tidak menentukan klasifikasi. Pemeriksaan langsung memberi f = −y², dengan panah ke kiri di kedua sisi: titik y = 0 menarik dari kanan dan menolak dari kiri. Jadi titik itu setengah stabil, bukan stabil dua sisi. Latihan terarah: untuk y′ = y² − μ saat μ &gt; 0, hitung f′ pada kedua akar dan gunakan tanda turunan untuk mengklasifikasikan kestabilan lokalnya.</p>
+  <h4>Batas Cakupan</h4><p>Uji turunan dibatasi pada kestabilan lokal sederhana untuk persamaan skalar dan tidak menggantikan pemeriksaan tanda saat f′ = 0. Tidak dibahas kestabilan Lyapunov secara umum, kestabilan sistem berdimensi lebih tinggi, maupun teknik stabilitas nonlinier lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Perhitungan f′ melengkapi garis fase dengan uji lokal yang ringkas, selama titiknya hiperbolik. Kasus turunan nol mengarahkan pembaca kembali ke pemeriksaan tanda dan membantu menyusun ringkasan rentang parameter pada Subbab E (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menggunakan turunan terhadap μ untuk mengklasifikasikan kestabilan terhadap keadaan. Jangan menyimpulkan kestabilan dari f′ = 0, dan jangan menganggap semua titik dengan akar berulang pasti setengah stabil. Arah panah di kedua sisi akar menentukan perilaku yang benar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Menyusun ringkasan skenario untuk rentang parameter rendah, kritis, dan tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum prosedur perbandingan tiga rentang parameter dan mengaitkannya dengan interpretasi ambang serta waktu tempuh dalam model sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian persamaan autonom dengan parameter. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam persamaan autonom dengan parameter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam persamaan autonom dengan parameter</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persamaan autonom dengan parameter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini persamaan autonom dengan parameter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persamaan autonom dengan parameter untuk dipakai pada bab berikutnya, "Tabel tanda dan arah". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam persamaan autonom dengan parameter. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyajikan ringkasan yang konsisten tentang jumlah titik seimbang, arah panah, dan kestabilan pada parameter rendah, kritis, dan tinggi. Pembaca juga mengenali bahwa waktu tempuh dapat dihitung melalui integral pada interval yang tidak memuat titik seimbang, sedangkan model dosis obat memerlukan penafsiran domain dan ambang yang cermat.</p>
+  <h4>Poin bahasan</h4><p>Ringkasan skenario sebaiknya menyebut rentang μ, akar yang relevan, tanda f pada setiap interval, kestabilan titik seimbang, dan makna nilai kritis. Ambang dapat berarti nilai parameter yang memisahkan perilaku berbeda atau batas keadaan yang ditetapkan dalam aplikasi; kedua pengertian itu harus dibedakan. Untuk gerak monoton pada interval dengan f ≠ 0, pemisahan variabel memberi waktu tempuh sebagai integral. Dalam model dosis, keadaan dapat berupa jumlah obat dalam tubuh, sedangkan masukan dosis mengubah suku yang mengatur perubahan keadaan. Analisis ini menjelaskan perilaku model ideal, bukan rekomendasi dosis klinis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter rendah dan tinggi berarti nilai yang berada di bawah atau di atas nilai kritis yang relevan, bukan nilai absolut universal. Waktu tempuh T dari keadaan y₀ ke y₁ adalah waktu yang diperlukan solusi untuk bergerak di antara kedua keadaan tersebut tanpa melintasi titik seimbang. Jika y′ = f(y; μ) dan f tidak nol di sepanjang lintasan, waktu tempuh diperoleh dari integrasi dy/f(y; μ), dengan batas integral mengikuti arah lintasan. Dalam contoh dosis, D menyatakan jumlah obat dan u laju masukan konstan; keduanya harus memakai satuan yang konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel atau uraian untuk μ di bawah, sama dengan, dan di atas nilai kritis. Pada setiap kasus, selesaikan f = 0, periksa tanda f, lalu klasifikasikan akar yang dapat diuji. Untuk waktu tempuh, dari y′ = f(y; μ) diperoleh dt = dy/f(y; μ), sehingga T = ∫ dari y₀ ke y₁ dy/f(y; μ), selama lintasan monoton dan integralnya terdefinisi. Jika lintasan mendekati titik seimbang, integral dapat tak hingga; keadaan tersebut bukan perjalanan dengan waktu hingga. Dalam aplikasi, tetapkan domain fisik dan satuan sebelum menafsirkan akar atau ambang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pertimbangkan model dosis ideal D′ = u − kD, dengan k &gt; 0 dan laju masukan u ≥ 0 konstan. Titik seimbangnya D* = u/k, dan turunan ruas kanan terhadap D ialah −k &lt; 0, sehingga titik tersebut stabil. Jika ambang keadaan yang ditetapkan ialah D<sub>c</sub> &gt; 0, kesetimbangan berada di bawah ambang saat u &lt; kD<sub>c</sub>, tepat pada ambang saat u = kD<sub>c</sub>, dan di atas ambang saat u &gt; kD<sub>c</sub>. Ambang ini adalah batas interpretasi keadaan, bukan nilai kritis yang mengubah jumlah akar. Untuk u = 2, k = 1, D(0) = 0, dan ambang D<sub>c</sub> = 1, persamaan solusinya D(t) = 2(1 − e<sup>−t</sup>). Waktu mencapai ambang memenuhi 1 = 2(1 − e<sup>−t</sup>), sehingga e<sup>−t</sup> = 1/2 dan t = ln 2. Secara integral, T = ∫<sub>0</sub><sup>1</sup> dD/(2 − D) = ln 2. Latihan terarah: untuk model D′ = 3 − 2D dengan D(0) = 0 dan ambang D<sub>c</sub> = 1, tentukan kesetimbangan, bandingkan dengan ambang, dan hitung waktu pertama saat D mencapai ambang.</p>
+  <h4>Batas Cakupan</h4><p>Model dosis di atas deterministik, autonom, dan memakai laju masukan serta eliminasi linear yang konstan. Model ini tidak mencakup penyerapan bertahap, perubahan laju eliminasi, kompartemen tubuh, ketidakpastian parameter, atau penilaian klinis. Waktu tempuh dibahas hanya ketika pemisahan variabel berlaku dan lintasan tidak melewati titik seimbang.</p>
+  <h4>Keterkaitan</h4><p>Ringkasan tiga skenario menyatukan pergeseran akar, perubahan jumlah titik seimbang, pola garis fase, dan uji kestabilan. Integral waktu tempuh menambahkan pembacaan kuantitatif pada gerak yang telah ditentukan secara kualitatif oleh tanda f (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan ambang keadaan aplikasi dengan nilai parameter kritis yang mengubah jumlah akar. Jangan mengintegralkan melintasi titik seimbang tanpa memeriksa apakah waktu tempuh menjadi tak hingga. Dalam model dosis, jangan menafsirkan contoh matematis sebagai anjuran penggunaan obat; hasil bergantung pada asumsi dan satuan model.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 10: Tabel tanda dan arah</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui kolom selang; Kolom tanda laju; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel tanda dan arah sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menyajikan cara menyusun dan memeriksa tabel tanda untuk persamaan autonom orde satu, lalu menggunakannya untuk merangkum arah gerak dan klasifikasi titik seimbang. Pembahasan dibatasi pada diagnosis garis fase, termasuk akar genap dan polinom berderajat tinggi; teori keberadaan dan keunikan serta analisis kestabilan lanjutan tidak dibahas.</p>
   <details>
-  <summary><h3>A. Kolom selang</h3></summary>
-
+  <summary><h3>A. Format baku tabel selang, tanda f(y), arah gerak, dan status kecekungan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menetapkan format yang konsisten untuk menghubungkan tanda laju, arah gerak solusi, dan kecekungan lintasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom selang secara tepat dalam rangkaian tabel tanda dan arah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom selang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom selang dalam tabel tanda dan arah</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom selang, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — kolom selang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel tanda dan arah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom selang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom selang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel tanda dan arah yang memuat kolom selang: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada kolom selang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom selang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom selang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel tanda dan arah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom tanda laju") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom selang meletakkan bekal bagi seluruh rangkaian tabel tanda dan arah. Ke depan, hasilnya diteruskan ke "Kolom tanda laju", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membaca dinamika persamaan autonom y′ = f(y) melalui selang-selang yang dipisahkan oleh titik seimbang, tanpa perlu menyelesaikan persamaan secara eksplisit. Tabel yang baik membedakan tanda f(y), arah gerak y(t), dan kecekungan grafik solusi y terhadap t.</p>
+  <h4>Poin bahasan</h4><p>Titik seimbang adalah nilai y* yang memenuhi f(y*) = 0. Urutkan semua titik seimbang pada garis bilangan; nilai-nilai tersebut membagi garis menjadi selang terbuka. Pada setiap selang, tanda f(y) menentukan arah gerak: f(y) &gt; 0 berarti y bertambah, sedangkan f(y) &lt; 0 berarti y berkurang. Kecekungan ditentukan oleh y″ = f′(y)y′ = f′(y)f(y): nilai positif berarti cekung ke atas dan nilai negatif berarti cekung ke bawah. Status kecekungan dapat berubah di dalam satu selang apabila f′ berubah tanda, sehingga pemisahan tambahan mungkin diperlukan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan y untuk variabel keadaan dan t untuk waktu. Simbol ↑ menyatakan arah gerak menuju nilai y yang lebih besar; ↓ menyatakan arah menuju nilai yang lebih kecil. Dalam kolom kecekungan, ∪ berarti y″ &gt; 0 dan ∩ berarti y″ &lt; 0. Tanda tersebut menjelaskan bentuk grafik solusi terhadap waktu, bukan bentuk grafik f sebagai fungsi y.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur baku: (1) faktorkan f(y), bila memungkinkan; (2) tandai dan urutkan akar riilnya; (3) tentukan tanda f pada setiap selang dengan uji satu nilai atau aturan perubahan tanda; (4) ubah tanda itu menjadi arah ↑ atau ↓; (5) tentukan tanda f′f untuk kecekungan dan pecah selang jika tandanya berubah; (6) tuliskan nilai f = 0 tepat pada titik seimbang. Jangan mengisi tanda pada titik akar dengan tanda selang di sekitarnya: di akar, y′ = 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = y(2 − y), titik seimbangnya y = 0 dan y = 2. Tanda f adalah negatif pada (−∞, 0), positif pada (0, 2), dan negatif pada (2, ∞), sehingga arah berturut-turut ↓, ↑, ↓. Karena f′ = 2 − 2y, maka f′f bertanda negatif pada (−∞, 0), positif pada (0, 1), negatif pada (1, 2), dan positif pada (2, ∞). Jadi kecekungan berturut-turut ∩, ∪, ∩, ∪; pada y = 1, f′f = 0 dan kecekungan berubah. Latihan terarah: untuk y′ = y(4 − y), tentukan titik seimbang, tanda dan arah pada setiap selang, lalu cari nilai y tempat kecekungan berubah.</p>
+  <h4>Batas Cakupan</h4><p>Tabel ini merupakan alat diagnosis kualitatif dan tidak memberikan rumus eksplisit y(t), waktu tempuh, atau hasil teori keberadaan dan keunikan. Kecekungan hanya dinilai pada selang tempat tanda f′f terdefinisi dan tidak nol.</p>
+  <h4>Keterkaitan</h4><p>Format ini menjadi dasar untuk tabel klasifikasi pada Subbab B dan pemeriksaan grafik pada Subbab C. Pembacaan tanda yang sama juga dipakai untuk mengenali akar genap dan menangani polinom berderajat tinggi.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi adalah menganggap y′ positif berarti grafik f(y) naik; tanda tersebut justru menyatakan arah perubahan keadaan terhadap waktu. Kesalahan lain ialah menyimpulkan kecekungan hanya dari f′, padahal rumus yang benar ialah y″ = f′f.</p>
+  <p>(Boyce et al., 2017)</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom tanda laju</h3></summary>
-
+  <summary><h3>B. Menyusun tabel ringkasan titik seimbang, f′(y*), dan klasifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum bagaimana tanda di kedua sisi titik seimbang mendukung klasifikasi kestabilan sederhana.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom tanda laju secara tepat dalam rangkaian tabel tanda dan arah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom tanda laju dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom tanda laju dalam tabel tanda dan arah</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom tanda laju dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — kolom tanda laju — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel tanda dan arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom tanda laju bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom tanda laju dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel tanda dan arah diambil kasus yang memuat kolom tanda laju, lalu kolom tanda laju dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom tanda laju dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom tanda laju harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel tanda dan arah. Ruang subbab sebelumnya ("Kolom selang") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom selang" sebagai bekal masuk; tanpa bekal itu, kolom tanda laju kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel tanda dan arah dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghasilkan ringkasan yang mencatat setiap titik seimbang, nilai turunan f′ di sana, serta perilaku solusi di dekatnya. Tabel membantu membedakan titik seimbang yang menarik, menolak, atau tidak dapat diklasifikasikan hanya dengan uji turunan.</p>
+  <h4>Poin bahasan</h4><p>Untuk titik seimbang sederhana dengan f′(y*) ≠ 0, tanda f′(y*) memberi klasifikasi langsung: f′(y*) &lt; 0 menunjukkan stabil asimtotik lokal, sedangkan f′(y*) &gt; 0 menunjukkan tidak stabil. Secara visual, stabil berarti panah di kedua sisi mengarah menuju titik; tidak stabil berarti panah menjauh. Jika f′(y*) = 0, uji turunan ini tidak menentukan klasifikasi dan tanda f pada kedua sisi harus diperiksa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang y* stabil secara lokal jika solusi yang berawal cukup dekat tetap dekat; stabil asimtotik lokal berarti solusi tersebut juga mendekati y* saat t meningkat. Tidak stabil berarti ada gangguan sekecil apa pun yang dapat bergerak menjauh. Klasifikasi dalam bab ini bersifat lokal, kecuali jika tabel menunjukkan pola yang berlaku pada seluruh garis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk y′ = f(y), hitung f′(y*) pada setiap akar. Jika f′(y*) &lt; 0, panah lokal menuju y* dari kedua sisi; jika f′(y*) &gt; 0, panah menjauh dari kedua sisi. Jika f′(y*) = 0, tuliskan “uji turunan tidak konklusif” dan gunakan tanda f tepat di kiri dan kanan akar. Periksa pula apakah akar tersebut merupakan akar tunggal atau berulang, tetapi jangan menyimpulkan kestabilan dari nilai f′ saja ketika nilainya nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil y′ = (y + 1)y(y − 2). Titik seimbangnya −1, 0, dan 2. Tanda f pada (−∞, −1), (−1, 0), (0, 2), dan (2, ∞) berturut-turut ialah −, +, −, +. Karena itu −1 tidak stabil, 0 stabil asimtotik lokal, dan 2 tidak stabil. Turunannya adalah f′(y) = 3y² − 2y − 2. Nilai pada titik-titik tersebut: f′(−1) = 3, f′(0) = −2, dan f′(2) = 6; semuanya konsisten dengan klasifikasi dari panah. Latihan terarah: untuk y′ = (y + 2)y(y − 1), hitung semua titik seimbang, nilai f′ di masing-masing titik, dan klasifikasikan kestabilan lokalnya.</p>
+  <h4>Batas Cakupan</h4><p>Uji f′ hanya cukup untuk klasifikasi sederhana saat f′(y*) ≠ 0. Titik dengan f′(y*) = 0 memerlukan pemeriksaan tanda lokal dan dapat bersifat semistabil; pembuktian stabilitas nonlinier lanjutan tidak termasuk di sini.</p>
+  <h4>Keterkaitan</h4><p>Tabel ringkasan sebaiknya dibuat setelah tabel selang pada Subbab A, sebab klasifikasi ditentukan oleh arah gerak di kedua sisi akar. Grafik f(y) pada Subbab C menyediakan pemeriksaan visual tambahan atas tanda-tanda tersebut.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut setiap titik dengan f′(y*) = 0 stabil atau tidak stabil tanpa memeriksa kedua sisi. Selain itu, tanda f′ yang dihitung dengan salah dapat membalik klasifikasi; cocokkan hasil turunan dengan arah panah pada tabel selang.</p>
+  <p>(Simmons, 2017)</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Verifikasi silang tabel tanda dengan grafik fungsi f(y) vs y</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan grafik fungsi laju f terhadap keadaan y untuk memeriksa tabel tanda dan arah gerak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel tanda dan arah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel tanda dan arah</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel tanda dan arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel tanda dan arah diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel tanda dan arah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom tanda laju") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom tanda laju" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel tanda dan arah dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh pengisian, kekeliruan khas pembaca adalah tertukar antara contoh pengisian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan potongan grafik f(y) dengan garis fase, sehingga tanda dan akar dapat diverifikasi melalui dua representasi yang berbeda. Grafik f(y) bukan grafik solusi y(t), tetapi dapat digunakan untuk membaca tanda laju pada setiap keadaan.</p>
+  <h4>Poin bahasan</h4><p>Grafik f(y) berada di atas sumbu horizontal ketika f(y) &gt; 0, dan di bawahnya ketika f(y) &lt; 0. Titik potong grafik dengan sumbu horizontal adalah titik seimbang. Pada grafik solusi, tanda positif membuat y bergerak ke kanan pada garis fase; tanda negatif membuat y bergerak ke kiri. Kemiringan grafik f di titik potong adalah f′(y*), sehingga kemiringan negatif atau positif juga dapat diperiksa terhadap klasifikasi titik seimbang sederhana.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan sumbu mendatar y dan sumbu tegak f(y) untuk grafik fungsi laju. “Di atas sumbu” berarti laju positif dan “di bawah sumbu” berarti laju negatif. Kemiringan grafik pada akar sama dengan f′ di akar; kemiringan ini bukan arah gerak solusi, yang ditentukan oleh tinggi grafik terhadap sumbu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk verifikasi silang, tandai akar pada sumbu y, baca apakah grafik berada di atas atau di bawah sumbu pada tiap selang, lalu bandingkan tanda itu dengan tabel f(y). Turunkan f untuk memeriksa kemiringan pada akar sederhana. Jika grafik hanya menyentuh sumbu lalu kembali ke sisi yang sama, tandanya tidak berubah dan akar itu berulang dengan multiplisitas genap, selama faktor lain tidak nol di akar tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = y² − 1 = (y − 1)(y + 1), grafik f(y) memotong sumbu pada −1 dan 1. Karena parabola membuka ke atas, f positif pada (−∞, −1), negatif pada (−1, 1), dan positif pada (1, ∞). Tabel arah yang sesuai ialah ↑, ↓, ↑. Turunan f′ = 2y memberi f′(−1) = −2, sehingga −1 stabil asimtotik lokal, dan f′(1) = 2, sehingga 1 tidak stabil. Latihan terarah: untuk f(y) = 4 − y², tentukan akar, tanda f pada setiap selang, arah garis fase, dan klasifikasi kedua titik seimbang dengan bantuan bentuk grafiknya.</p>
+  <h4>Batas Cakupan</h4><p>Verifikasi grafik bersifat kualitatif dan tidak menggantikan perhitungan akar atau tanda yang diperlukan. Grafik f(y) tidak menunjukkan waktu yang diperlukan solusi untuk mencapai suatu keadaan.</p>
+  <h4>Keterkaitan</h4><p>Representasi grafik memeriksa hasil tabel pada Subbab A dan klasifikasi pada Subbab B. Perilaku grafik yang menyinggung sumbu tanpa memotongnya menjadi petunjuk visual untuk kasus akar genap pada Subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menafsirkan grafik f(y) sebagai lintasan y(t), dan jangan memakai kemiringan grafik untuk menentukan arah gerak pada selang. Arah ditentukan oleh tanda f, sedangkan kemiringan di akar terkait dengan f′.</p>
+  <p>(Trench, 2013)</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Mendeteksi akar genap (berbalik tanpa ganti tanda → semistabil)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana akar genap dapat menghasilkan titik seimbang semistabil ketika arah gerak sama pada kedua sisi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel tanda dan arah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel tanda dan arah</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel tanda dan arah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel tanda dan arah diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel tanda dan arah. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar garis fase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel tanda dan arah dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali titik seimbang yang tidak mengubah tanda f, sehingga solusi mendekat dari satu sisi tetapi menjauh dari sisi lainnya. Kasus ini menunjukkan mengapa uji f′ saja tidak cukup ketika f′ di titik seimbang bernilai nol.</p>
+  <h4>Poin bahasan</h4><p>Jika f(y) memiliki faktor (y − a)<sup>m</sup> dan faktor sisanya tidak nol di a, tanda f berubah saat melewati a untuk m ganjil, tetapi tetap untuk m genap. Pada akar genap, panah di kedua sisi searah. Jika panah mengarah ke kanan, solusi di sebelah kiri bergerak mendekati a, sedangkan solusi di sebelah kanan bergerak menjauh; keadaan ini disebut semistabil. Jika panah mengarah ke kiri, sisi yang mendekat dan menjauh bertukar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Multiplisitas akar adalah pangkat m dari faktor (y − a) dalam faktorisasi f. Akar genap memiliki m = 2, 4, 6, dan seterusnya. Istilah “berbalik tanpa ganti tanda” merujuk pada grafik f(y) yang menyentuh sumbu pada a lalu kembali ke sisi semula, bukan pada solusi yang membalik arah tepat di a.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tuliskan f(y) = (y − a)<sup>m</sup>g(y), dengan g(a) ≠ 0. Tentukan tanda g di sekitar a. Untuk m genap, tanda f di kiri dan kanan a sama dengan tanda g di sekitar a. Jika tanda itu positif, kedua panah mengarah ke kanan; jika negatif, kedua panah mengarah ke kiri. Nilai f′(a) = 0, sehingga klasifikasi harus didasarkan pada arah di kedua sisi, bukan uji turunan sederhana.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pertimbangkan y′ = (y − 1)²(y + 2). Titik seimbangnya −2 dan 1. Pada y = 1, faktor kuadrat tidak mengubah tanda dan y + 2 positif di kedua sisi, sehingga f positif di kiri maupun kanan 1. Panah mengarah ke kanan: solusi dari kiri mendekati 1, sedangkan solusi dari kanan menjauhinya. Jadi y = 1 semistabil. Pada y = −2, faktor y + 2 berubah tanda dan faktor kuadrat positif, sehingga f berubah dari negatif menjadi positif; kedua panah menjauhi −2 dan titik itu tidak stabil. Latihan terarah: untuk y′ = (y − 2)²(1 − y), tentukan tanda pada kedua sisi y = 2 dan nyatakan sisi mana yang mendekati titik tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Aturan multiplisitas berlaku untuk faktor yang tersisa tidak nol di akar yang sedang diperiksa. Jika ada faktor tambahan yang juga nol di titik itu, gabungkan pangkatnya sebelum menentukan paritas. Pembahasan tidak mencakup kestabilan nonlinier tingkat lanjut atau perubahan parameter yang mengubah jumlah akar.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini melengkapi klasifikasi pada Subbab B ketika f′(y*) = 0. Grafik pada Subbab C membantu melihat apakah f menyentuh atau memotong sumbu, sedangkan pola paritas menjadi alat ringkas pada soal polinom di Subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan akar genap dengan titik stabil. Akar genap hanya menyatakan tanda tidak berubah; kestabilan tetap bergantung pada apakah panah mengarah mendekat dari kedua sisi, menjauh dari kedua sisi, atau mendekat dari satu sisi saja.</p>
+  <p>(Ross, 1984)</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggambar garis fase</h3></summary>
-
+  <summary><h3>E. Template cepat diagnosis garis fase untuk soal berderajat tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum prosedur efisien untuk menyusun garis fase polinom berderajat tinggi dengan memanfaatkan akar, multiplisitas, dan tanda pada ujung selang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar garis fase secara tepat dalam rangkaian tabel tanda dan arah. Pada akhir subbab, pembaca sanggup membedakan latihan menggambar garis fase dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel tanda dan arah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar garis fase dalam tabel tanda dan arah</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggambar garis fase dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — latihan menggambar garis fase — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel tanda dan arah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggambar garis fase bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggambar garis fase dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel tanda dan arah diambil kasus yang memuat latihan menggambar garis fase, lalu latihan menggambar garis fase dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggambar garis fase dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggambar garis fase harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel tanda dan arah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar garis fase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel tanda dan arah dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menggambar garis fase, kekeliruan khas pembaca adalah tertukar antara latihan menggambar garis fase dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyediakan template diagnosis yang mengurangi pengujian berulang pada setiap selang. Metode ini tetap menuntut pemeriksaan akar riil dan multiplisitas secara tepat; akar kompleks tidak menjadi titik seimbang riil.</p>
+  <h4>Poin bahasan</h4><p>Setelah polinom difaktorkan, urutkan akar riil dan catat multiplisitasnya. Tentukan tanda awal pada selang paling kanan dari koefisien utama dan derajat polinom. Bergerak dari kanan ke kiri, tanda berubah pada akar bermultiplisitas ganjil dan tetap pada akar bermultiplisitas genap. Dari tanda setiap selang, tulis arah panah dan simpulkan klasifikasi tiap akar. Tanda awal dapat juga diperiksa dengan memilih satu nilai besar positif, selama nilainya tidak berada pada akar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien utama adalah koefisien pada pangkat tertinggi. Untuk polinom berderajat d dengan koefisien utama c, tanda f(y) saat y sangat besar positif sama dengan tanda c. Pada ujung kiri, tandanya sama dengan c jika d genap dan berlawanan jika d ganjil. Akar bermultiplisitas ganjil mengubah tanda; akar bermultiplisitas genap mempertahankan tanda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Template: (1) tulis f(y) dalam bentuk faktor; (2) daftar akar riil y* dan pangkat faktornya; (3) catat tanda f pada selang paling kanan; (4) geser melintasi akar satu per satu dengan aturan paritas; (5) ubah tanda menjadi arah ↑ atau ↓; (6) klasifikasikan akar: panah menuju dari dua sisi berarti stabil, menjauh dari dua sisi berarti tidak stabil, dan arah yang sama pada kedua sisi berarti semistabil; (7) cocokkan hasil dengan satu atau dua nilai uji. Jika penguraian faktor tidak lengkap, jangan menebak akar atau multiplisitasnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan y′ = −(y + 2)(y − 1)²(y − 3)³. Akar riilnya −2 dengan multiplisitas 1, 1 dengan multiplisitas 2, dan 3 dengan multiplisitas 3. Derajat totalnya 6 dan koefisien utama negatif, jadi f negatif pada (3, ∞). Melintasi akar 3 yang ganjil, tanda pada (1, 3) positif; melintasi akar 1 yang genap, tanda pada (−2, 1) tetap positif; melintasi akar −2 yang ganjil, tanda pada (−∞, −2) negatif. Arah pada empat selang dari kiri ke kanan adalah ↓, ↑, ↑, ↓. Maka −2 tidak stabil, 1 semistabil dengan solusi dari kiri mendekat, dan 3 stabil asimtotik lokal. Pemeriksaan nilai y = 0 memberi f(0) = 6 &gt; 0, sesuai tanda pada (−2, 1). Latihan terarah: untuk y′ = (y + 1)³(y − 2)², susun tanda pada semua selang dan klasifikasikan akar −1 serta 2.</p>
+  <h4>Batas Cakupan</h4><p>Template ini berfokus pada polinom yang faktor riil dan multiplisitasnya dapat diketahui. Untuk fungsi yang bukan polinom, aturan tanda dari koefisien utama dan paritas derajat tidak langsung berlaku. Analisis perubahan struktur titik seimbang akibat parameter termasuk pembahasan lain.</p>
+  <h4>Keterkaitan</h4><p>Prosedur ini menggabungkan format tabel selang pada Subbab A, klasifikasi pada Subbab B, pemeriksaan grafik pada Subbab C, dan aturan akar genap pada Subbab D. Tabel akhir dapat dipakai sebagai ringkasan cepat garis fase.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengubah tanda pada setiap akar tanpa memeriksa multiplisitas: akar genap mempertahankan tanda. Jangan pula menentukan tanda di ujung kanan hanya dari derajat tanpa memperhitungkan tanda koefisien utama. Terakhir, pastikan titik seimbang ditulis sebagai batas selang dan bukan dimasukkan ke salah satu selang terbuka.</p>
+  <p>(Boyce et al., 2017)</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik seimbang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian tabel tanda dan arah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa titik seimbang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam tabel tanda dan arah</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik seimbang, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (memeriksa titik seimbang) diurai lebih dulu, sebab kekeliruan pada tabel tanda dan arah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik seimbang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik seimbang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel tanda dan arah yang memuat memeriksa titik seimbang: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada memeriksa titik seimbang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik seimbang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik seimbang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel tanda dan arah. Ruang subbab sebelumnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar garis fase" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel tanda dan arah untuk dipakai pada bab berikutnya, "Kesalahan umum garis fase". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa titik seimbang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan umum garis fase</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui salah tanda panah; Melewatkan titik seimbang; Tertukar tarik dan tolak; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum garis fase sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Kesalahan Umum Garis Fase</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas kekeliruan saat membaca tanda, menggambar garis fase, menafsirkan kestabilan, dan menghitung waktu tempuh pada persamaan autonom orde satu. Pembahasan dibatasi pada diagnosis kesalahan dan contoh dasar; teori keberadaan dan keunikan yang lebih lengkap serta analisis kestabilan lanjutan dibahas di bagian lain.</p>
   <details>
-  <summary><h3>A. Salah tanda panah</h3></summary>
-
+  <summary><h3>A. Menggambar panah arah terbalik karena salah uji tanda di satu selang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menekankan bahwa arah panah harus ditentukan dari tanda medan laju pada setiap selang, bukan dari dugaan atau satu tanda yang diterapkan ke seluruh garis.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tanda panah secara tepat dalam rangkaian kesalahan umum garis fase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah tanda panah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tanda panah dalam kesalahan umum garis fase</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah tanda panah, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — salah tanda panah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum garis fase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah tanda panah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah tanda panah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum garis fase yang memuat salah tanda panah: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada salah tanda panah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah tanda panah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah tanda panah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum garis fase. Ruang subbab berikutnya ("Melewatkan titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah tanda panah meletakkan bekal bagi seluruh rangkaian kesalahan umum garis fase. Ke depan, hasilnya diteruskan ke "Melewatkan titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menentukan tanda f(y) pada setiap selang yang dipisahkan oleh titik seimbang, lalu menggambar arah gerak solusi tanpa membalik panah. Pembaca juga dapat memeriksa klasifikasi kestabilan sederhana dari arah panah di kedua sisi titik seimbang.</p>
+  <h4>Poin bahasan</h4><p>Untuk persamaan autonom y′ = f(y), nilai f(y) menyatakan arah perubahan y terhadap waktu: jika f(y) &gt; 0, solusi bergerak ke nilai y yang lebih besar; jika f(y) &lt; 0, solusi bergerak ke nilai yang lebih kecil. Titik dengan f(y) = 0 membagi garis menjadi selang-selang tempat tanda f tetap selama f kontinu dan tidak memiliki akar di dalam selang tersebut. Uji tanda harus dilakukan pada setiap selang, bukan hanya pada satu titik lalu diasumsikan berlaku di seluruh garis. Panah ke arah titik seimbang dari kedua sisi menunjukkan kestabilan asimtotik lokal; panah menjauhi titik dari kedua sisi menunjukkan ketidakstabilan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan autonom orde satu ditulis y′ = f(y), dengan y′ = dy/dt. Titik seimbang y* memenuhi f(y*) = 0. Garis fase adalah garis nilai y yang diberi titik seimbang dan panah berdasarkan tanda f pada masing-masing selang. Dalam notasi ini, panah ke kanan berarti y′ &gt; 0, sedangkan panah ke kiri berarti y′ &lt; 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur yang aman adalah menentukan semua akar f(y), mengurutkannya, lalu membentuk selang di antara akar-akar tersebut. Pilih satu nilai uji di tiap selang dan hitung tanda f pada nilai itu; untuk fungsi kontinu tanpa akar di selang, tanda tersebut berlaku di seluruh selang. Jika f dapat difaktorkan, tanda tiap faktor dapat membantu, tetapi tanda hasil kali tetap harus diperiksa. Setelah panah digambar, periksa konsistensi: pada setiap bagian garis, panah harus searah dengan tanda f, bukan dengan bentuk sketsa grafik yang tidak berlabel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk y′ = y(2 − y), titik seimbangnya y = 0 dan y = 2. Pada selang y &lt; 0, ambil y = −1: f(−1) = −3, sehingga panah ke kiri. Pada 0 &lt; y &lt; 2, ambil y = 1: f(1) = 1, sehingga panah ke kanan. Pada y &gt; 2, ambil y = 3: f(3) = −3, sehingga panah ke kiri. Garis fase memiliki pola ← pada y &lt; 0, → pada 0 &lt; y &lt; 2, dan ← pada y &gt; 2. Maka y = 0 tidak stabil karena panah menjauhinya, sedangkan y = 2 stabil asimtotik lokal karena panah mengarah kepadanya dari kedua sisi. Kekeliruan umum adalah memberi panah ke kanan pada y &gt; 2 karena melihat faktor y yang positif, tetapi faktor 2 − y bernilai negatif sehingga hasil kalinya negatif. Latihan terarah: untuk y′ = (y + 1)(1 − y), tentukan kedua titik seimbang, uji tanda pada tiga selang yang terbentuk, dan klasifikasikan kestabilan lokal setiap titik berdasarkan panah.</p>
+  <h4>Batas Cakupan</h4><p>Contoh ini mengasumsikan f kontinu pada selang yang ditinjau sehingga tanda tidak berubah tanpa melewati akar atau titik tempat f tidak terdefinisi. Analisis ini tidak membahas persoalan domain terputus, medan laju tak kontinu, atau pembuktian teorema keberadaan dan keunikan.</p>
+  <h4>Keterkaitan</h4><p>Garis fase merangkum tanda f(y) dan membantu menghubungkan persamaan diferensial dengan perilaku kualitatif solusi tanpa harus menyelesaikan persamaan secara eksplisit. Uji tanda yang benar menjadi dasar bagi klasifikasi titik seimbang dan analisis ambang pada bab ini (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa semua panah mengarah ke kanan hanya karena f positif pada satu selang. Jangan pula menguji f di titik seimbang, sebab hasilnya selalu nol dan tidak menunjukkan arah di sekelilingnya. Gunakan nilai uji yang berada ketat di dalam setiap selang dan evaluasi seluruh ekspresi, termasuk tanda setiap faktor.</p>
   </details>
-
   <details>
-  <summary><h3>B. Melewatkan titik seimbang</h3></summary>
-
+  <summary><h3>B. Mengira f′(y*) = 0 selalu berarti titik seimbang semistabil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan informasi yang diberikan oleh turunan pertama dari klasifikasi kestabilan yang harus ditentukan melalui tanda medan laju.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melewatkan titik seimbang secara tepat dalam rangkaian kesalahan umum garis fase. Pada akhir subbab, pembaca sanggup membedakan melewatkan titik seimbang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum garis fase.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok melewatkan titik seimbang dalam kesalahan umum garis fase</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: melewatkan titik seimbang dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — melewatkan titik seimbang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum garis fase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada melewatkan titik seimbang bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal melewatkan titik seimbang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum garis fase diambil kasus yang memuat melewatkan titik seimbang, lalu melewatkan titik seimbang dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data melewatkan titik seimbang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga melewatkan titik seimbang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum garis fase dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tanda panah") dan subbab berikutnya ("Tertukar tarik dan tolak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tanda panah" sebagai bekal masuk; tanpa bekal itu, melewatkan titik seimbang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Tertukar tarik dan tolak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum garis fase dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada melewatkan titik seimbang, kekeliruan khas pembaca adalah tertukar antara melewatkan titik seimbang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengenali bahwa kriteria linear sederhana tidak memberikan keputusan ketika f′(y*) = 0. Pembaca akan menentukan kestabilan dengan memeriksa tanda f di kedua sisi, serta membedakan titik stabil, tidak stabil, dan semistabil.</p>
+  <h4>Poin bahasan</h4><p>Jika f′(y*) ≠ 0 dan f cukup mulus di sekitar y*, tanda turunan sering memberi klasifikasi lokal: f′(y*) &lt; 0 menunjukkan kestabilan asimtotik lokal, sedangkan f′(y*) &gt; 0 menunjukkan ketidakstabilan. Jika f′(y*) = 0, uji linear tersebut tidak menentukan klasifikasi. Kondisi ini tidak otomatis menandakan semistabilitas: tanda f di kedua sisi dapat mengarah masuk, mengarah keluar, atau mengarah masuk dari satu sisi dan keluar dari sisi lain. Semistabilitas adalah perilaku berdasarkan arah panah, bukan label yang diturunkan semata-mata dari nilai turunan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang y* adalah stabil asimtotik lokal jika solusi yang berawal cukup dekat tetap dekat dan mendekati y* ketika t bertambah. Titik tersebut tidak stabil jika ada solusi yang berawal sedekat apa pun tetapi menjauhinya. Titik semistabil memiliki arah yang menuju titik dari satu sisi dan menjauhi titik dari sisi lainnya. Notasi f′(y*) menyatakan turunan f terhadap variabel keadaan y yang dievaluasi di titik seimbang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika f′(y*) = 0, jangan berhenti pada uji turunan. Cari tanda f(y) untuk y &lt; y* yang cukup dekat dan untuk y &gt; y* yang cukup dekat. Panah kiri di sisi kiri berarti solusi bergerak menjauhi y* ke kiri; panah kanan di sisi kiri berarti bergerak menuju y*. Pada sisi kanan, panah kanan menjauhi y*, sedangkan panah kiri menuju y*. Kedua panah masuk berarti stabil asimtotik lokal, kedua panah keluar berarti tidak stabil, dan satu masuk serta satu keluar berarti semistabil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pertimbangkan tiga persamaan dengan titik seimbang y* = 0. Untuk y′ = y³, berlaku f′(0) = 0; jika y &lt; 0 maka y′ &lt; 0 dan jika y &gt; 0 maka y′ &gt; 0. Panah menjauhi nol dari kedua sisi, jadi titik ini tidak stabil. Untuk y′ = −y³, juga f′(0) = 0, tetapi y′ &gt; 0 di kiri nol dan y′ &lt; 0 di kanan nol; kedua panah menuju nol sehingga titik ini stabil asimtotik lokal. Untuk y′ = y², kembali f′(0) = 0; y′ &gt; 0 di kedua sisi. Di kiri nol panah bergerak menuju nol, sedangkan di kanan nol panah menjauhinya, sehingga titik ini semistabil. Dengan demikian, nilai f′(0) = 0 sama pada ketiga contoh tetapi klasifikasinya berbeda. Latihan terarah: untuk y′ = −y², tentukan arah panah di kiri dan kanan nol, lalu nyatakan apakah titik seimbang tersebut stabil, tidak stabil, atau semistabil.</p>
+  <h4>Batas Cakupan</h4><p>Uji tanda lokal yang digunakan di sini memberi klasifikasi kualitatif dasar. Analisis kestabilan nonlinier lanjutan, termasuk metode yang diperlukan saat perilaku tidak dapat diputuskan dengan pemeriksaan tanda sederhana, berada di luar cakupan bab ini.</p>
+  <h4>Keterkaitan</h4><p>Turunan di titik seimbang berguna sebagai pemeriksaan awal, tetapi garis fase tetap menjadi alat penentu ketika turunan pertama nol. Kebiasaan memeriksa kedua sisi juga mencegah kekeliruan saat membaca ambang dan perilaku solusi pada model dosis (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan “uji turunan tidak menentukan” dengan “titik semistabil”. Nilai nol pada turunan hanya berarti bahwa kriteria linear sederhana tidak memberi kesimpulan; tanda f pada kedua sisi harus diperiksa secara terpisah sebelum klasifikasi dibuat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Tertukar tarik dan tolak</h3></summary>
-
+  <summary><h3>C. Mencampurkan grafik f(y) terhadap y dengan kurva solusi y(t) terhadap t</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memisahkan grafik medan laju dari grafik solusi agar kemiringan, titik potong, dan arah perubahan tidak ditafsirkan pada sumbu yang keliru.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tertukar tarik dan tolak secara tepat dalam rangkaian kesalahan umum garis fase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai tertukar tarik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tertukar tarik dalam kesalahan umum garis fase</li>
-    <li>Pokok tolak pada subbab ini</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tertukar tarik dan tolak, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (tertukar tarik; tolak) diurai lebih dulu, sebab kekeliruan pada kesalahan umum garis fase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tertukar tarik dan tolak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tertukar tarik dan tolak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum garis fase yang memuat tertukar tarik: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada tertukar tarik dan tolak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tertukar tarik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tertukar tarik dan tolak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum garis fase. Ruang subbab sebelumnya ("Melewatkan titik seimbang") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melewatkan titik seimbang" sebagai bekal masuk; tanpa bekal itu, tertukar tarik dan tolak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada tertukar tarik dan tolak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan grafik f sebagai fungsi keadaan dari grafik y sebagai fungsi waktu. Pembaca dapat menggunakan f(y) untuk membaca kemiringan solusi tanpa menganggap kedua grafik memiliki sumbu atau makna yang sama.</p>
+  <h4>Poin bahasan</h4><p>Pada grafik f(y) terhadap y, sumbu mendatar adalah nilai keadaan y dan sumbu tegak adalah laju y′ = f(y). Akar f(y) menentukan titik seimbang. Pada grafik solusi y(t) terhadap t, sumbu mendatar adalah waktu t dan sumbu tegak adalah keadaan y(t); kemiringan kurva di waktu t adalah f(y(t)). Grafik f(y) tidak dengan sendirinya menunjukkan riwayat waktu, sedangkan grafik y(t) menunjukkan bagaimana keadaan berubah seiring waktu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi f memetakan keadaan y ke laju perubahan y. Kurva solusi y(t) memenuhi y′(t) = f(y(t)). Titik dengan f(y) = 0 adalah akar fungsi laju sekaligus nilai keadaan yang dapat menjadi titik seimbang; titik potong grafik f dengan sumbu mendatar bukan waktu ketika solusi berhenti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membaca kemiringan solusi, ambil nilai keadaan y₀ pada grafik f, lalu baca f(y₀). Nilai tersebut adalah kemiringan kurva solusi saat y(t) = y₀. Jika f(y₀) positif, kurva solusi sedang naik; jika negatif, kurva sedang turun; jika nol, kurva memiliki kemiringan nol pada nilai tersebut. Namun, agar y tetap pada nilai itu sepanjang waktu, diperlukan keadaan awal tepat di titik seimbang. Grafik f(y) dan y(t) tidak boleh dibandingkan dengan menganggap variabel mendatar keduanya sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk y′ = 1 − y, grafik fungsi laju adalah garis f(y) = 1 − y pada bidang dengan sumbu mendatar y dan sumbu tegak f. Garis memotong sumbu f = 0 pada y = 1; keadaan ini seimbang. Jika keadaan saat ini y = 0, grafik f memberi f(0) = 1, sehingga kemiringan solusi pada saat itu adalah satu dan keadaan mulai naik. Jika keadaan y = 2, maka f(2) = −1, sehingga solusi menurun saat berada pada keadaan tersebut. Solusi eksplisit yang memenuhi y(0) = 0 adalah y(t) = 1 − e<sup>−t</sup>: ini kurva pada bidang waktu-keadaan, bukan grafik fungsi laju. Kurva tersebut berawal di y = 0, naik, dan mendekati y = 1; laju pada setiap waktu tetap diperoleh dengan memasukkan y(t) ke f, yaitu y′(t) = e<sup>−t</sup>. Latihan terarah: untuk y′ = 2 − y, jelaskan sumbu kedua grafik yang relevan, tentukan keadaan seimbang, dan tentukan tanda kemiringan kurva solusi ketika y = 0 dan ketika y = 3.</p>
+  <h4>Batas Cakupan</h4><p>Contoh memberikan solusi eksplisit hanya untuk memperjelas perbedaan kedua grafik. Tujuan utama bukan mengembangkan teknik penyelesaian persamaan, melainkan menafsirkan fungsi laju, keadaan seimbang, dan kemiringan solusi secara benar.</p>
+  <h4>Keterkaitan</h4><p>Grafik fungsi laju membantu membangun garis fase karena tanda f(y) menentukan arah perubahan keadaan. Setelah garis fase dipahami, kurva y(t) dapat ditafsirkan sebagai perjalanan waktu yang mengikuti arah tersebut (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut titik pada sumbu mendatar grafik f sebagai waktu. Jangan pula menyimpulkan bahwa grafik solusi harus menyerupai grafik f: grafik f menunjukkan laju terhadap keadaan, sementara grafik solusi menunjukkan keadaan terhadap waktu. Saat membaca kemiringan solusi, gunakan nilai f(y(t)), bukan tinggi kurva f sebagai nilai y.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Melupakan bahwa kurva solusi tak boleh memotong ekuilibrium (kasus Lipschitz)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan konsekuensi keunikan lokal: untuk medan laju lokal Lipschitz terhadap keadaan, dua solusi tidak dapat berpotongan, termasuk saat salah satunya merupakan solusi seimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum garis fase. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum garis fase.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum garis fase</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum garis fase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum garis fase. Ruang subbab sebelumnya ("Tertukar tarik dan tolak") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tertukar tarik dan tolak" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menggunakan keunikan untuk memahami mengapa solusi nonseimbang tidak mencapai lalu melintasi titik seimbang pada waktu hingga dalam kasus yang memenuhi syarat Lipschitz lokal. Pembaca juga dapat mengenali bahwa syarat tersebut penting ketika menilai contoh di luar kasus Lipschitz.</p>
+  <h4>Poin bahasan</h4><p>Jika f lokal Lipschitz terhadap y di sekitar keadaan yang ditinjau, masalah nilai awal mempunyai solusi lokal yang unik. Untuk setiap titik seimbang y*, fungsi konstan y(t) = y* adalah solusi. Apabila solusi lain mencapai y* pada suatu waktu, masalah nilai awal yang dimulai dari keadaan y* pada waktu itu akan memiliki dua solusi, yakni solusi konstan dan solusi yang sebelumnya tidak konstan. Keunikan melarang keadaan tersebut. Oleh sebab itu, solusi nonseimbang tidak dapat memotong ekuilibrium; dalam model yang memenuhi syarat itu, solusi juga tidak dapat mencapainya dalam waktu hingga tanpa bertentangan dengan keunikan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi f lokal Lipschitz terhadap y di sekitar y* jika terdapat konstanta L sehingga |f(y₁) − f(y₂)| ≤ L|y₁ − y₂| untuk semua y₁ dan y₂ yang cukup dekat dengan y*. Syarat ini menjamin keunikan lokal bagi masalah y′ = f(y) dengan keadaan awal yang ditetapkan. Ekuilibrium adalah solusi konstan y(t) = y* dengan f(y*) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa apakah klaim “solusi melintasi ekuilibrium” masuk akal, pertama periksa apakah f memenuhi syarat keunikan di sekitar ekuilibrium. Jika ya, andaikan solusi mencapai y* pada waktu t₁. Pada data awal y(t₁) = y*, solusi konstan juga memenuhi persamaan dan kondisi awal yang sama. Keunikan memaksa kedua solusi identik di sekitar t₁, sehingga solusi tidak dapat menjadi kurva nonseimbang yang memotong nilai y*. Secara praktis, garis fase dan kondisi awal menentukan sisi ekuilibrium tempat solusi berada; jangan menggambar satu kurva yang melintasi garis horizontal y = y* apabila hal itu melanggar keunikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk y′ = 1 − y, fungsi f(y) = 1 − y Lipschitz global karena |f(y₁) − f(y₂)| = |y₁ − y₂|. Ekuilibriumnya y* = 1. Dengan keadaan awal y(0) = 0, solusi adalah y(t) = 1 − e<sup>−t</sup>. Untuk setiap t berhingga, e<sup>−t</sup> &gt; 0, sehingga y(t) &lt; 1; solusi mendekati ekuilibrium dari bawah tetapi tidak mencapai atau memotongnya pada waktu hingga. Solusi dengan y(0) = 2 adalah y(t) = 1 + e<sup>−t</sup>, yang tetap di atas satu. Sebaliknya, pada y′ = √|y|, fungsi laju tidak lokal Lipschitz di y = 0. Dari keadaan awal y(0) = 0 terdapat solusi konstan y(t) = 0 dan, untuk t ≥ 0, solusi yang mulai bergerak setelah waktu tunggu a ≥ 0: y(t) = 0 untuk 0 ≤ t ≤ a dan y(t) = (t − a)²/4 untuk t &gt; a. Ini menunjukkan mengapa klaim larangan berpotongan memerlukan syarat keunikan; contoh ini bukan kasus Lipschitz. Latihan terarah: untuk y′ = 3 − 2y, tentukan ekuilibrium, verifikasi bahwa f Lipschitz, lalu jelaskan mengapa solusi dari keadaan awal y(0) = 0 tidak dapat memotong ekuilibrium.</p>
+  <h4>Batas Cakupan</h4><p>Kesimpulan larangan berpotongan dinyatakan untuk kasus dengan keunikan lokal, misalnya ketika f lokal Lipschitz terhadap y. Subbab ini tidak membuktikan teorema keberadaan dan keunikan secara umum; contoh non-Lipschitz hanya memperlihatkan bahwa syarat keunikan tidak boleh diabaikan.</p>
+  <h4>Keterkaitan</h4><p>Keunikan memberi dasar matematis bagi pembacaan garis fase: solusi bergerak mengikuti arah panah dan tidak dapat bertukar sisi ekuilibrium dengan memotongnya ketika syarat keunikan berlaku. Syarat dan teorema keberadaan serta keunikan dibahas secara khusus di Buku 02 (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap setiap persamaan autonom otomatis mempunyai keunikan; periksa syarat yang relevan. Jangan pula menyimpulkan bahwa solusi tidak pernah mendekati ekuilibrium: solusi dapat mendekatinya tanpa batas ketika t → ∞, walaupun tidak mencapainya dalam waktu hingga pada contoh yang memenuhi keunikan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik seimbang</h3></summary>
-
+  <summary><h3>E. Menghitung waktu sampai ke sink dan keliru memperoleh nilai berhingga</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa titik sink sering didekati secara asimtotik, sehingga integral waktu tempuh menuju titik tersebut dapat divergen meskipun jarak yang tersisa makin kecil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian kesalahan umum garis fase. Pada akhir subbab, pembaca sanggup membedakan memeriksa titik seimbang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum garis fase.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam kesalahan umum garis fase</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik seimbang sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (memeriksa titik seimbang) diurai lebih dulu, sebab kekeliruan pada kesalahan umum garis fase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik seimbang diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa titik seimbang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik seimbang dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada memeriksa titik seimbang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik seimbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik seimbang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum garis fase dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum garis fase untuk dipakai pada bab berikutnya, "Latihan titik seimbang". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik seimbang sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyusun integral waktu tempuh dengan batas dan tanda yang benar, membedakan waktu untuk mencapai ambang dari waktu untuk mencapai ekuilibrium, serta mengenali perilaku asimtotik sink sederhana.</p>
+  <h4>Poin bahasan</h4><p>Jika y′ = f(y) tidak nol sepanjang lintasan, pemisahan variabel memberikan dt = dy/f(y). Waktu antara dua keadaan dihitung dengan mengintegralkan rasio tersebut pada lintasan yang ditempuh. Jika keadaan bergerak menuju sink dan f(y) mendekati nol di sink, integran dapat membesar tanpa batas. Karena itu, waktu mencapai nilai yang dekat dengan sink dapat berhingga, sementara waktu mencapai sink itu sendiri dapat tak berhingga. Menetapkan tanda dan urutan batas integral dengan cermat menghindari hasil waktu negatif atau klaim pencapaian yang keliru.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sink adalah titik seimbang yang panah garis fasenya mengarah masuk dari kedua sisi, sehingga solusi yang cukup dekat bergerak menuju titik tersebut. Untuk lintasan dari y₀ ke y₁ tanpa melewati ekuilibrium, waktu tempuh formal ditulis T = ∫<sub>y₀</sub><sup>y₁</sup> dy/f(y), dengan orientasi lintasan mengikuti gerak solusi. Jika batas akhirnya adalah titik tempat f = 0, integral harus ditafsirkan sebagai integral tak wajar dan konvergensinya perlu diperiksa.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari dy/dt = f(y), lalu pisahkan variabel dan integralkan pada nilai keadaan awal serta akhir. Periksa bahwa integran memiliki tanda yang menghasilkan T ≥ 0 untuk arah gerak yang dipilih. Jika batas y* merupakan sink, evaluasi limit integral ketika y₁ mendekati y*, bukan dengan langsung mengganti y₁ = y*. Untuk perilaku mendekati sink, bila f(y) ≈ f′(y*)(y − y*) dan f′(y*) &lt; 0, maka dy/f(y) berperilaku seperti dy/[f′(y*)(y − y*)], yang integralnya memiliki divergensi logaritmik saat y → y*. Integral dari keadaan awal sampai ambang yang berbeda dari y* tetap dapat berhingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ambil y′ = −y dengan y(0) = 1. Titik seimbang y* = 0 adalah sink, sebab y′ &lt; 0 untuk y &gt; 0 dan y′ &gt; 0 untuk y &lt; 0. Solusinya y(t) = e<sup>−t</sup>. Waktu untuk mencapai ambang ε dengan 0 &lt; ε &lt; 1 diperoleh dari T(ε) = ∫<sub>1</sub><sup>ε</sup> dy/(−y) = −ln ε, yang berhingga untuk setiap ε positif. Namun, ketika ε → 0<sup>+</sup>, T(ε) → ∞; jadi solusi tidak mencapai sink dalam waktu hingga. Kekeliruan yang menghasilkan waktu berhingga biasanya muncul karena mengabaikan limit integral tak wajar atau memperlakukan penyebut −y sebagai nilai tetap. Latihan terarah: untuk y′ = −2y dengan y(0) = 3, tentukan waktu mencapai ambang y = 0,3 dan simpulkan apakah waktu mencapai sink y = 0 berhingga atau tak berhingga.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan berfokus pada pemisahan variabel pada lintasan tempat f tidak nol dan pemeriksaan integral di dekat sink. Perilaku ambang model tertentu dapat berbeda jika laju tidak mendekati nol dengan bentuk yang sama; kesimpulan waktu harus didasarkan pada integral yang benar-benar berlaku untuk model tersebut.</p>
+  <h4>Keterkaitan</h4><p>Waktu tempuh melengkapi garis fase: panah menunjukkan arah gerak, sedangkan integral menentukan berapa lama solusi berada di antara keadaan yang dipilih. Pembedaan antara ambang terukur dan ekuilibrium juga berguna dalam model dosis obat, ketika waktu mencapai kadar sasaran tidak sama dengan waktu mencapai keadaan seimbang (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan “dapat dibuat sedekat yang diinginkan” dengan “mencapai dalam waktu berhingga”. Jangan pula mengganti batas integral dengan ekuilibrium tanpa memeriksa sifat integral tak wajarnya. Jika integral menuju ekuilibrium divergen, nilai berhingga yang diperoleh biasanya menandakan bahwa limit, tanda, atau faktor 1/f(y) telah ditangani secara keliru.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan titik seimbang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui soal dua titik; Soal tiga titik; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan titik seimbang sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 12: Latihan Titik Seimbang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih penentuan titik seimbang dan penyusunan garis fase untuk persamaan autonom orde satu dengan ruas kanan polinomial, trigonometri, eksponensial, atau rasional. Pembahasan dibatasi pada klasifikasi kestabilan sederhana, ambang, waktu tempuh, dan model dosis obat; keberadaan serta keunikan solusi dan analisis kestabilan lanjutan tidak dibahas.</p>
 
   <details>
-  <summary><h3>A. Soal dua titik</h3></summary>
-
+  <summary><h3>A. Latihan mencari titik seimbang persamaan polinomial derajat 2 dan 3</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memandu pencarian akar ruas kanan dan pemakaian tanda turunannya untuk membangun garis fase polinomial.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua titik secara tepat dalam rangkaian latihan titik seimbang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal dua titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua titik dalam latihan titik seimbang</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal dua titik sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Pembaca dikenalkan pada kosakata pokoknya — soal dua titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan titik seimbang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal dua titik diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal dua titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal dua titik dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada soal dua titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal dua titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal dua titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan titik seimbang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal tiga titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal dua titik meletakkan bekal bagi seluruh rangkaian latihan titik seimbang. Ke depan, hasilnya diteruskan ke "Soal tiga titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal dua titik sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal dua titik rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan titik seimbang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengubah persamaan autonom x′ = f(x) menjadi masalah mencari akar f(x) = 0, menentukan tanda f pada setiap selang, lalu mengklasifikasikan titik seimbang sebagai stabil, tidak stabil, atau semistabil berdasarkan arah panah pada garis fase. Latihan mencakup polinom kuadrat dan kubik, termasuk akar sederhana dan akar berulang.</p>
+  <h4>Poin bahasan</h4><p>Titik seimbang x<sub>e</sub> memenuhi f(x<sub>e</sub>) = 0. Untuk polinom, faktorisasi membantu menemukan akar sekaligus menentukan tanda pada selang. Jika f kontinu dan tidak nol di suatu selang, tandanya tetap di seluruh selang itu. Pada garis fase, f(x) &gt; 0 berarti solusi bergerak ke kanan, sedangkan f(x) &lt; 0 berarti bergerak ke kiri. Panah menuju titik dari kedua sisi menunjukkan kestabilan sederhana; panah menjauh dari kedua sisi menunjukkan ketidakstabilan. Jika panah masuk dari satu sisi dan keluar pada sisi lain, titik itu semistabil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan autonom memiliki bentuk x′ = f(x), tanpa ketergantungan eksplisit pada waktu. Titik seimbang adalah nilai konstan x(t) = x<sub>e</sub> yang memenuhi f(x<sub>e</sub>) = 0. Untuk akar sederhana, tanda lokal dapat diperiksa dengan f′(x<sub>e</sub>): jika f′(x<sub>e</sub>) &lt; 0, titik stabil secara lokal; jika f′(x<sub>e</sub>) &gt; 0, titik tidak stabil secara lokal. Pemeriksaan tanda langsung tetap menjadi dasar, terutama bila f′(x<sub>e</sub>) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) faktorkan f(x), (2) catat semua akar riil berbeda, (3) urutkan akar pada garis bilangan, (4) uji tanda f pada satu titik di setiap selang, (5) gambar panah sesuai tanda, dan (6) klasifikasikan arah di kedua sisi setiap akar. Untuk f(x) = a(x − r)<sup>m</sup>g(x), dengan g(r) ≠ 0, akar berorde ganjil mengubah tanda f, sedangkan akar berorde genap tidak mengubah tanda. Faktor lain tetap harus diperiksa untuk menentukan arah yang tepat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 1: x′ = x<sup>2</sup> − 4 = (x − 2)(x + 2). Titik seimbangnya −2 dan 2. Pada x &lt; −2, f &gt; 0; pada −2 &lt; x &lt; 2, f &lt; 0; pada x &gt; 2, f &gt; 0. Garis fase bertanda →, ←, →. Di −2, panah dari kiri dan kanan menuju titik, sehingga −2 stabil. Di 2, kedua panah menjauh, sehingga 2 tidak stabil. Contoh 2: x′ = x(x − 1)(x + 2). Akar berurutannya −2, 0, dan 1. Uji tanda menghasilkan f &lt; 0 pada (−∞,−2), f &gt; 0 pada (−2,0), f &lt; 0 pada (0,1), dan f &gt; 0 pada (1,∞). Maka −2 dan 1 tidak stabil, sedangkan 0 stabil. Latihan terarah: untuk x′ = (x + 1)(x − 3), tentukan titik seimbang, tanda f pada tiga selang, dan klasifikasi kestabilan masing-masing titik. Jawaban cek: akar −1 dan 3; tanda berturut-turut positif, negatif, positif; −1 stabil dan 3 tidak stabil.</p>
+  <h4>Batas Cakupan</h4><p>Latihan menggunakan akar riil dan klasifikasi berdasarkan arah lokal. Tidak dibahas metode umum untuk menyelesaikan persamaan polinomial berderajat tinggi, perilaku sistem multidimensi, ataupun bukti teorema kestabilan. Klasifikasi tidak menyatakan kecepatan mendekati titik seimbang.</p>
+  <h4>Keterkaitan</h4><p>Faktorisasi dan analisis tanda di sini menjadi dasar untuk persamaan nonpolinomial pada subbab berikutnya. Garis fase yang diperoleh juga membantu mengenali ambang dan menentukan apakah suatu kondisi awal bergerak menuju atau menjauhi titik tertentu (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi adalah menganggap setiap akar stabil, hanya menguji tanda di satu selang, atau menukar arti tanda f dengan arah gerak. Ingat bahwa tanda positif berarti x bertambah dan panah ke kanan, bukan otomatis stabil. Akar berulang juga tidak boleh diklasifikasikan hanya dari nilai f′ yang nol; periksa tanda pada kedua sisi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal tiga titik</h3></summary>
-
+  <summary><h3>B. Latihan persamaan autonom trigonometri dan eksponensial</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih pencarian akar fungsi periodik dan fungsi eksponensial, dengan perhatian pada domain serta pola tanda antartitik seimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tiga titik secara tepat dalam rangkaian latihan titik seimbang. Pada akhir subbab, pembaca sanggup membedakan soal tiga titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan titik seimbang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tiga titik dalam latihan titik seimbang</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal tiga titik dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — soal tiga titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan titik seimbang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal tiga titik bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal tiga titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan titik seimbang diambil kasus yang memuat soal tiga titik, lalu soal tiga titik dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal tiga titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal tiga titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan titik seimbang. Ruang subbab sebelumnya ("Soal dua titik") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua titik" sebagai bekal masuk; tanpa bekal itu, soal tiga titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan titik seimbang dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal tiga titik, kekeliruan khas pembaca adalah tertukar antara soal tiga titik dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menentukan semua titik seimbang yang relevan pada domain yang diberikan, membagi garis bilangan menjadi selang yang sesuai, dan menggunakan tanda fungsi untuk menentukan gerak solusi. Latihan trigonometri menekankan periodisitas, sedangkan latihan eksponensial menekankan sifat selalu positif dari e<sup>x</sup>.</p>
+  <h4>Poin bahasan</h4><p>Persamaan x′ = sin x memiliki akar di setiap kelipatan π, sehingga garis fase berulang. Pada persamaan trigonometri, interval yang dikaji perlu disebutkan bila terdapat tak hingga banyak titik seimbang. Untuk ekspresi dengan eksponensial, faktor e<sup>x</sup> tidak pernah nol dan selalu positif; karena itu faktor tersebut tidak menambah titik seimbang dan tidak mengubah tanda faktor yang dikalikannya. Persamaan seperti e<sup>x</sup> = c memiliki akar riil hanya jika c &gt; 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi periodik mengulang nilai setelah suatu periode; sin x dan cos x berperiode 2π. Akar trigonometri harus ditulis dengan indeks bilangan bulat k bila mencakup seluruh garis riil. Eksponensial e<sup>x</sup> memenuhi e<sup>x</sup> &gt; 0 untuk setiap x riil. Untuk persamaan autonom, waktu t tidak memengaruhi lokasi titik seimbang, meskipun waktu dapat menentukan seberapa cepat solusi bergerak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk x′ = sin x, akar adalah x = kπ, k bilangan bulat. Uji tanda sin x pada setiap selang (kπ,(k + 1)π): tandanya berganti, positif jika k genap dan negatif jika k ganjil. Untuk x′ = e<sup>x</sup>(x − a), karena e<sup>x</sup> positif, satu-satunya akar adalah x = a dan tanda ditentukan oleh x − a. Secara umum, faktorkan bagian yang dapat dikenali, cari akar setiap faktor, lalu pastikan bahwa faktor yang dianggap tidak pernah nol memang tidak pernah nol pada domain.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 1: x′ = sin x pada interval [−π,2π]. Titik seimbangnya −π, 0, π, dan 2π. Tanda sin x berturut-turut negatif pada (−π,0), positif pada (0,π), dan negatif pada (π,2π). Di −π, panah dari kanan menuju titik, tetapi sisi kiri di luar interval kajian; klasifikasi dua sisi hanya dapat diberikan jika persamaan dipertimbangkan pada garis riil, dan pada garis riil −π tidak stabil karena tanda berubah dari positif di kiri menjadi negatif di kanan? Pemeriksaan langsung memberi sin x positif pada (−2π,−π) dan negatif pada (−π,0), sehingga panah menuju −π dari kedua sisi: stabil. Dengan pola yang sama, 0 tidak stabil dan π stabil; 2π tidak stabil. Contoh 2: x′ = e<sup>x</sup>(x − 2). Akar tunggalnya x = 2. Karena e<sup>x</sup> &gt; 0, f &lt; 0 untuk x &lt; 2 dan f &gt; 0 untuk x &gt; 2; kedua panah menjauh, jadi titik tersebut tidak stabil. Latihan terarah: analisis x′ = e<sup>−x</sup>(1 − x) pada seluruh garis riil. Jawaban cek: titik seimbang x = 1; f positif di kiri dan negatif di kanan, sehingga titik stabil.</p>
+  <h4>Batas Cakupan</h4><p>Fungsi trigonometri dibahas melalui akar dan tanda, bukan melalui solusi eksplisit x(t). Tidak dibahas persamaan dengan pemaksaan waktu, fungsi khusus, ataupun deret Fourier. Contoh pada interval terbatas tetap memerlukan perhatian terhadap apakah klasifikasi satu sisi atau dua sisi yang sedang digunakan.</p>
+  <h4>Keterkaitan</h4><p>Metode tanda tetap sama seperti pada polinom, tetapi penentuan akar dan pembagian selang harus mengikuti struktur fungsi. Sifat positif eksponensial juga berguna dalam model laju pertumbuhan dan dosis obat pada subbab selanjutnya (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan membatasi akar sin x hanya pada satu periode bila domainnya seluruh garis riil. Jangan menganggap e<sup>x</sup> dapat bernilai nol, dan jangan mengabaikan pembatasan domain dalam soal. Pada interval tertutup, titik ujung bukan otomatis titik seimbang; nilai f di titik itu tetap harus sama dengan nol.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan persamaan autonom rasional dengan titik tak terdefinisi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membedakan akar pembilang dari titik yang dikeluarkan oleh penyebut, lalu menyusun garis fase pada domain yang terpisah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan titik seimbang. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan titik seimbang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan titik seimbang</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan titik seimbang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan titik seimbang. Ruang subbab sebelumnya ("Soal tiga titik") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tiga titik" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menentukan titik seimbang persamaan rasional tanpa memasukkan titik tak terdefinisi sebagai titik seimbang, serta menjelaskan mengapa titik domain terlarang memecah garis fase. Pembaca juga berlatih membaca arah gerak pada setiap komponen domain secara terpisah.</p>
+  <h4>Poin bahasan</h4><p>Untuk f(x) = p(x)/q(x), domain persamaan mensyaratkan q(x) ≠ 0. Titik seimbang harus berada di domain dan memenuhi p(x) = 0. Jika faktor yang sama muncul pada pembilang dan penyebut, pembatalan aljabar tidak menghapus pengecualian domain dari persamaan semula. Titik yang dikeluarkan dapat menjadi batas yang tidak dapat dilintasi oleh solusi dalam analisis garis fase, tetapi bukan titik seimbang kecuali persamaan memang didefinisikan di sana dengan nilai f = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain adalah himpunan nilai x yang membuat ruas kanan terdefinisi. Titik tak terdefinisi adalah nilai yang tidak termasuk domain, umumnya karena penyebut nol. Garis fase rasional harus menandai baik titik seimbang maupun titik domain terlarang dengan simbol berbeda. Selang domain yang dipisahkan oleh titik terlarang dianalisis satu per satu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) tentukan semua akar penyebut dan tandai sebagai titik terlarang, (2) cari akar pembilang yang tidak dikeluarkan oleh penyebut, (3) urutkan kedua jenis titik, (4) uji tanda fungsi pada setiap komponen domain, dan (5) klasifikasikan hanya akar yang sah sebagai titik seimbang. Jika terdapat pembatalan faktor, gunakan bentuk sederhana untuk tanda pada domain yang sah, tetapi pertahankan lubang domain dari bentuk awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 1: x′ = (x − 1)(x + 2)/(x − 1), dengan domain x ≠ 1. Untuk x ≠ 1, ruas kanan sama dengan x + 2. Titik seimbang yang sah hanya x = −2; x = 1 tetap tak terdefinisi dan bukan titik seimbang. Tanda f negatif pada (−∞,−2), positif pada (−2,1), dan positif pada (1,∞). Jadi −2 tidak stabil, sementara x = 1 memisahkan domain dan tidak diberi klasifikasi kestabilan sebagai titik seimbang. Contoh 2: x′ = (x − 2)/(x + 1). Domain mengecualikan −1 dan titik seimbangnya 2. Uji tanda memberi f positif pada (−∞,−1), negatif pada (−1,2), dan positif pada (2,∞). Di sekitar 2, panah mengarah menjauh pada kedua sisi, sehingga 2 tidak stabil. Latihan terarah: untuk x′ = (x + 3)/(x − 4), tentukan domain, titik seimbang, tanda pada tiap selang, dan klasifikasi titik seimbang. Jawaban cek: domain x ≠ 4; titik seimbang −3; tanda positif pada (−∞,−3), negatif pada (−3,4), dan positif pada (4,∞); −3 stabil.</p>
+  <h4>Batas Cakupan</h4><p>Analisis dibatasi pada domain riil dan penyebut yang tidak nol. Tidak dibahas perpanjangan kontinu, solusi lemah, atau perilaku solusi ketika mendekati singularitas dalam waktu hingga. Kesimpulan pada garis fase hanya berlaku selama ruas kanan terdefinisi.</p>
+  <h4>Keterkaitan</h4><p>Pemisahan antara titik seimbang dan titik terlarang penting saat membangun model yang memiliki ambang atau batas fisik. Cara ini memperluas prosedur faktorisasi sebelumnya tanpa mengubah aturan dasar tanda dan arah panah (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan utama adalah menganggap penyebut nol sebagai akar, atau membatalkan faktor lalu melupakan nilai yang dikeluarkan dari domain semula. Kesalahan lain ialah menggambar satu panah melintasi titik singular seolah-olah persamaan berlaku di sana. Selalu tulis domain sebelum mengklasifikasikan titik.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan memeriksa akar ganda dan dampaknya pada garis fase</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menekankan bahwa akar berulang dapat mempertahankan tanda fungsi pada kedua sisi dan menghasilkan kestabilan semistabil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan titik seimbang. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan titik seimbang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan titik seimbang</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan titik seimbang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan titik seimbang diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan titik seimbang. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan titik seimbang dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengenali multiplisitas akar, menguji tanda pada kedua sisi akar, dan membedakan akar berorde genap dari akar berorde ganjil. Latihan juga memperlihatkan mengapa uji turunan pertama saja tidak cukup ketika f′ di titik seimbang bernilai nol.</p>
+  <h4>Poin bahasan</h4><p>Akar ganda adalah akar dengan faktor (x − r)<sup>2</sup>; akar dengan pangkat lebih besar disebut akar berulang. Faktor berpangkat genap tidak mengubah tanda ketika x melewati akar, sedangkan faktor berpangkat ganjil mengubah tanda. Namun, tanda faktor lain dan koefisien tetap menentukan arah panah. Kestabilan semistabil berarti solusi mendekati titik dari satu sisi dan menjauhinya dari sisi lain.</p>
+  <h4>Definisi &amp; notasi</h4><p>Multiplisitas akar r adalah pangkat faktor (x − r) dalam faktorisasi f. Untuk akar berorde m, f(x) = (x − r)<sup>m</sup>g(x), dengan g(r) ≠ 0. Bila m genap, tanda lokal f sama di kedua sisi r; bila m ganjil, tanda lokal berlawanan. Istilah semistabil digunakan untuk arah yang masuk dari satu sisi dan keluar dari sisi lainnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap akar berulang, tentukan tanda g(r), lalu periksa tanda faktor berorde m pada sisi kiri dan kanan. Jangan menyimpulkan arah hanya dari multiplisitas: f positif berarti panah ke kanan dan f negatif berarti panah ke kiri. Jika f′(r) = 0, uji nilai f pada dua titik uji yang cukup dekat dan berada di sisi berbeda, atau gunakan faktorisasi untuk memperoleh tanda lokal secara pasti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 1: x′ = (x − 1)<sup>2</sup>. Titik seimbangnya x = 1. Untuk x &lt; 1 maupun x &gt; 1, f &gt; 0, sehingga panah ke kanan pada kedua sisi. Dari kiri solusi bergerak menuju 1; dari kanan solusi bergerak menjauhi 1. Maka 1 semistabil, menarik dari kiri dan menolak dari kanan. Contoh 2: x′ = −(x + 2)<sup>2</sup>(x − 1). Titik seimbangnya −2, dengan multiplisitas dua, dan 1, dengan multiplisitas satu. Untuk x &lt; −2, f positif; untuk −2 &lt; x &lt; 1, f positif; untuk x &gt; 1, f negatif. Di −2, panah ke kanan pada kedua sisi: titik semistabil, menarik dari kiri dan menolak dari kanan. Di 1, panah mengarah menuju titik dari kedua sisi, sehingga stabil. Latihan terarah: analisis x′ = (x + 1)<sup>2</sup>(x − 2) untuk titik seimbang dan arah panah. Jawaban cek: akar −1 berorde dua dan 2 sederhana; tanda f negatif pada (−∞,−1), negatif pada (−1,2), dan positif pada (2,∞); −1 semistabil, menarik dari kanan dan menolak dari kiri, sedangkan 2 tidak stabil.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini hanya menggunakan uji tanda dan klasifikasi lokal pada persamaan skalar autonom. Tidak dibahas kestabilan nonlinier dengan fungsi Lyapunov, analisis kestabilan sistem banyak variabel, ataupun perubahan struktur titik seimbang akibat variasi parameter.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan akar berulang melengkapi latihan polinomial dan menjadi bekal untuk membedakan ambang yang menarik dari satu sisi saja. Arah lokal ini juga membantu menafsirkan kondisi awal yang berada di sekitar ambang (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut setiap akar genap stabil; akar tersebut dapat semistabil, bergantung pada tanda fungsi. Jangan pula menyamakan f′(r) = 0 dengan tidak adanya informasi: faktorisasi atau uji tanda tetap memberikan klasifikasi. Pastikan panah ditentukan dari tanda f, bukan dari tanda x − r saja.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Rubrik kelengkapan faktorisasi dan partisi selang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyediakan daftar periksa untuk menilai apakah penentuan titik seimbang dan garis fase telah lengkap serta konsisten.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan titik seimbang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan titik seimbang</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan titik seimbang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan titik seimbang. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan titik seimbang untuk dipakai pada bab berikutnya, "Latihan klasifikasi kestabilan". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat memeriksa pekerjaan sendiri atau pekerjaan orang lain dengan rubrik yang menilai domain, faktorisasi, akar, partisi selang, tanda, arah panah, dan klasifikasi kestabilan. Rubrik diterapkan pada persamaan autonom yang telah dipelajari dan tidak menggantikan penalaran matematis.</p>
+  <h4>Poin bahasan</h4><p>Solusi lengkap harus membedakan titik seimbang dari titik terlarang, mencatat akar berulang, dan memuat semua selang yang dibentuk oleh titik-titik pemisah. Setiap selang domain harus memiliki tanda f yang jelas. Kesimpulan kestabilan harus mengikuti panah di kedua sisi, bukan sekadar menyebut nama titik. Untuk soal pada interval terbatas, batas interval dan cakupan klasifikasi satu sisi perlu dinyatakan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Partisi selang adalah pembagian domain menjadi selang-selang terbuka dengan titik seimbang dan titik terlarang sebagai pemisah. Tabel tanda mencatat tanda f pada tiap selang. Notasi “stabil”, “tidak stabil”, dan “semistabil” di sini merujuk pada klasifikasi sederhana berdasarkan arah gerak lokal pada garis fase.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rubrik delapan pemeriksaan: (1) persamaan ditulis dalam bentuk x′ = f(x); (2) domain ditetapkan; (3) f difaktorkan atau akar dicari dengan cara yang dapat diperiksa; (4) multiplisitas akar dicatat; (5) semua titik pemisah diurutkan; (6) satu tanda f ditentukan untuk setiap selang domain; (7) arah panah diturunkan secara konsisten dari tanda; dan (8) kestabilan dijelaskan melalui arah dari kedua sisi. Sebuah jawaban belum lengkap bila satu titik pemisah atau satu selang terlewat, sekalipun klasifikasi akhirnya kebetulan benar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh penilaian: x′ = (x − 1)<sup>2</sup>(x + 2)/(x − 3). Domain mengecualikan 3; titik seimbang yang sah ialah −2 dan 1, dengan 1 berorde dua. Urutan pemisahnya −2, 1, 3. Uji tanda menghasilkan f negatif pada (−∞,−2), positif pada (−2,1), positif pada (1,3), dan negatif pada (3,∞). Maka −2 tidak stabil, 1 semistabil—menarik dari kiri dan menolak dari kanan—sedangkan 3 adalah titik terlarang, bukan titik seimbang. Pemeriksaan rubrik: domain benar; faktor dan akar benar; multiplisitas dicatat; keempat selang tercakup; tanda sesuai; klasifikasi mengikuti panah. Latihan terarah: untuk x′ = (x − 2)(x + 1)/(x − 4), buat tabel domain, titik pemisah, tanda pada semua selang, dan klasifikasi. Jawaban cek: domain x ≠ 4; akar −1 dan 2; tanda positif pada (−∞,−1), negatif pada (−1,2), positif pada (2,4), dan positif pada (4,∞); −1 stabil, 2 tidak stabil, dan 4 terlarang.</p>
+  <h4>Batas Cakupan</h4><p>Rubrik ini menilai kelengkapan garis fase satu dimensi untuk persamaan yang ruas kanannya dapat dianalisis melalui akar dan tanda. Rubrik tidak menilai pembuktian keberadaan dan keunikan solusi, ketelitian numerik, atau perilaku global yang memerlukan penyelesaian eksplisit.</p>
+  <h4>Keterkaitan</h4><p>Daftar periksa ini merangkum teknik dari subbab A–D dan dapat digunakan sebelum beralih ke penerapan ambang serta waktu tempuh. Dalam studi dosis obat, domain fisik seperti konsentrasi nonnegatif juga perlu dinyatakan agar garis fase tidak ditafsirkan di luar konteks model (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Rubrik tidak boleh diterapkan sebagai hafalan tanpa pemeriksaan tanda. Kesalahan yang sering lolos ialah melewatkan titik terlarang, tidak membedakan akar ganda dari akar sederhana, mencampur arah panah dengan kestabilan, dan menyimpulkan perilaku pada titik batas domain yang tidak termasuk persamaan. Cocokkan setiap kesimpulan dengan satu selang di kiri dan satu selang di kanan bila keduanya tersedia.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan klasifikasi kestabilan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui soal tarik; Soal tolak; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan klasifikasi kestabilan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini melatih klasifikasi titik seimbang persamaan autonom orde satu melalui arah medan, tanda turunan, dan perilaku solusi di sekitar titik tersebut. Pembahasan dibatasi pada kestabilan lokal, daerah tarikan, ambang, dan waktu tempuh; pembuktian teorema keberadaan serta analisis bifurkasi tidak dibahas.</p>
   <details>
-  <summary><h3>A. Soal tarik</h3></summary>
-
+  <summary><h3>A. Latihan klasifikasi stabilitas dengan garis fase tanpa turunan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menggunakan tanda f(y) dan arah panah untuk mengklasifikasikan titik seimbang tanpa menghitung f′.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tarik secara tepat dalam rangkaian latihan klasifikasi kestabilan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal tarik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tarik dalam latihan klasifikasi kestabilan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal tarik, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — soal tarik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan klasifikasi kestabilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal tarik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal tarik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan klasifikasi kestabilan yang memuat soal tarik: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada soal tarik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal tarik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal tarik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan klasifikasi kestabilan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal tolak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal tarik meletakkan bekal bagi seluruh rangkaian latihan klasifikasi kestabilan. Ke depan, hasilnya diteruskan ke "Soal tolak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal tarik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi titik seimbang dan menentukan apakah solusi di dekatnya bergerak mendekat, menjauh, atau mendekat dari satu sisi dan menjauh dari sisi lainnya, hanya dari persamaan ẏ = f(y). Klasifikasi ini menekankan perilaku lintasan, bukan bentuk atau besar nilai f(y).</p>
+  <h4>Poin bahasan</h4><p>Titik seimbang y* memenuhi f(y*) = 0. Pada setiap selang yang tidak memuat titik seimbang, tanda f menentukan arah gerak: f(y) &gt; 0 berarti y bertambah, sedangkan f(y) &lt; 0 berarti y berkurang. Panah menuju titik dari kedua sisi menandakan penarik lokal; panah menjauh pada kedua sisi menandakan penolak lokal. Jika panah menuju dari satu sisi dan menjauh pada sisi lain, titik itu semistabil. Klasifikasi harus dilakukan per selang, sebab tanda dapat berubah pada setiap akar f.</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis fase adalah garis bilangan yang memuat titik-titik seimbang serta panah arah solusi di antara titik-titik itu. Titik seimbang y* stabil secara asimtotik lokal jika solusi yang mulai cukup dekat tetap dekat dan menuju y* saat t → ∞. Titik itu tak stabil jika ada solusi sedekat apa pun yang akhirnya menjauh. Istilah semistabil digunakan ketika ketahanan dan ketertarikan hanya berlaku dari satu sisi. Penarik berarti titik yang menarik solusi dari lingkungan yang ditentukan; penolak berarti titik yang mendorong solusi menjauh. Istilah sink dan source kadang dipakai masing-masing untuk penarik dan penolak dalam klasifikasi satu dimensi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun akar persamaan f(y) = 0 secara berurutan. Pilih satu nilai uji pada setiap selang antarakarnya, tentukan tanda f di sana, lalu gambar panah: tanda positif memberi panah ke kanan dan tanda negatif memberi panah ke kiri. Untuk setiap akar, periksa dua panah yang bersebelahan. Jangan menyimpulkan kestabilan dari tanda f(y*) saja karena nilainya selalu nol; yang diperlukan ialah tanda di kiri dan kanan. Klasifikasi lokal hanya menggunakan perilaku cukup dekat dengan akar, sedangkan daerah tarikan memerlukan pemeriksaan seluruh selang relevan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh. Untuk ẏ = y(2 − y), titik seimbangnya y = 0 dan y = 2. Pada y &lt; 0, f(y) &lt; 0 sehingga panah ke kiri; pada 0 &lt; y &lt; 2, f(y) &gt; 0 sehingga panah ke kanan; pada y &gt; 2, f(y) &lt; 0 sehingga panah ke kiri. Di y = 0 panah menjauh di kedua sisi, jadi titik itu penolak lokal. Di y = 2 panah menuju dari kedua sisi, jadi titik itu penarik lokal. Latihan terarah: klasifikasikan titik seimbang ẏ = y(y − 1) dengan menguji tanda pada tiga selang yang dipisahkan oleh akar. Jawaban: akar 0 dan 1; f positif untuk y &lt; 0, negatif untuk 0 &lt; y &lt; 1, dan positif untuk y &gt; 1. Maka 0 penarik lokal dan 1 penolak lokal.</p>
+  <h4>Batas Cakupan</h4><p>Latihan ini tidak menggunakan turunan dan tidak membuktikan syarat umum keberadaan atau keunikan solusi. Kesimpulan tentang kestabilan bersifat kualitatif dan tidak dengan sendirinya memberikan laju konvergensi atau waktu tempuh.</p>
+  <h4>Keterkaitan</h4><p>Garis fase menyediakan gambaran global satu dimensi yang melengkapi uji turunan pada subbab B. Pola tanda yang sama juga dipakai untuk menentukan daerah tarikan pada subbab D dan menilai kasus degenerasi pada subbab C. (Trench, 2013)</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah membalik arah panah, hanya menguji satu sisi titik seimbang, atau menyebut setiap titik seimbang sebagai stabil. Perhatikan bahwa f &gt; 0 menggerakkan solusi ke kanan, bukan selalu menuju akar; arah terhadap akar bergantung pada sisi tempat solusi bermula.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal tolak</h3></summary>
-
+  <summary><h3>B. Latihan klasifikasi stabilitas dengan uji turunan f′(y*)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerapkan uji tanda turunan pada titik seimbang hiperbolik dan membatasi kesimpulan ketika uji tersebut tidak menentukan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tolak secara tepat dalam rangkaian latihan klasifikasi kestabilan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal tolak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tolak dalam latihan klasifikasi kestabilan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal tolak, dibaca persis dalam pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Pembaca dikenalkan pada kosakata pokoknya — soal tolak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan klasifikasi kestabilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal tolak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal tolak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan klasifikasi kestabilan yang memuat soal tolak: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada soal tolak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal tolak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal tolak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan klasifikasi kestabilan. Ruang subbab sebelumnya ("Soal tarik") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tarik" sebagai bekal masuk; tanpa bekal itu, soal tolak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan nilai f′(y*) untuk mengklasifikasikan kestabilan lokal secara cepat, serta membedakan kesimpulan tegas dari kasus yang perlu dianalisis dengan cara lain.</p>
+  <h4>Poin bahasan</h4><p>Jika f(y*) = 0 dan f′(y*) &lt; 0, titik seimbang tersebut penarik lokal; jika f′(y*) &gt; 0, titik itu penolak lokal. Titik dengan f′(y*) ≠ 0 disebut hiperbolik dalam konteks uji ini. Jika f′(y*) = 0, uji turunan pertama tidak memberikan klasifikasi: titik dapat menjadi penarik, penolak, atau semistabil, bergantung pada suku-suku lain dan tanda f di sekitarnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Turunan f′(y*) mengukur perubahan lokal fungsi laju di sekitar titik seimbang. Untuk persamaan autonom skalar, linearisasi di y* berbentuk ż = f′(y*)z, dengan z = y − y*. Bila f′(y*) &lt; 0, solusi linearisasi meluruh; bila f′(y*) &gt; 0, solusi linearisasi tumbuh. Linearisasi memberikan klasifikasi lokal untuk kasus hiperbolik, tetapi nilai nol tidak boleh ditafsirkan sebagai bukti kestabilan ataupun ketidakstabilan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan akar f(y*) = 0, hitung f′(y), lalu substitusikan y*. Jika hasilnya negatif, catat penarik lokal; jika positif, catat penolak lokal. Jika hasilnya nol, berhenti menggunakan aturan tanda turunan pertama dan periksa tanda f pada kedua sisi atau faktorkan f(y) untuk menemukan orde nol dan tanda faktor yang tersisa. Pada fungsi yang dapat diturunkan, nilai f′(y*) &lt; 0 juga konsisten dengan panah menuju dari kiri dan kanan, sedangkan f′(y*) &gt; 0 konsisten dengan panah menjauh.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh. Untuk ẏ = 3 − y², titik seimbangnya y* = √3 dan y* = −√3. Turunannya f′(y) = −2y. Di √3, f′(√3) = −2√3 &lt; 0, sehingga √3 penarik lokal. Di −√3, f′(−√3) = 2√3 &gt; 0, sehingga −√3 penolak lokal. Latihan terarah: klasifikasikan titik seimbang ẏ = 2y − y². Jawaban: akar 0 dan 2; f′(y) = 2 − 2y. Karena f′(0) = 2 &gt; 0, titik 0 penolak lokal; karena f′(2) = −2 &lt; 0, titik 2 penarik lokal.</p>
+  <h4>Batas Cakupan</h4><p>Uji ini hanya menyimpulkan kestabilan lokal untuk titik seimbang hiperbolik. Pembahasan tidak mencakup teori kestabilan umum, analisis spektrum sistem berdimensi lebih tinggi, maupun metode lanjutan untuk titik dengan turunan nol.</p>
+  <h4>Keterkaitan</h4><p>Uji turunan merupakan ringkasan lokal dari pola panah garis fase pada subbab A. Ketika f′(y*) = 0, klasifikasi kembali pada tanda f di kedua sisi sebagaimana dilakukan dalam studi kasus degenerasi subbab C. (Boyce et al., 2017)</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan utama ialah menyatakan f′(y*) = 0 sebagai stabil, atau menganggap tanda f′ yang berlawanan dengan aturan. Uji turunan pertama tidak menentukan kasus nol; tanda negatif menunjukkan penarik dan tanda positif menunjukkan penolak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan kasus degenerasi f′(y*) = 0 yang menghasilkan sink, source, atau node</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih analisis titik seimbang degenerasi dengan memeriksa tanda medan pada kedua sisi, termasuk bentuk penarik, penolak, dan semistabil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan klasifikasi kestabilan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan klasifikasi kestabilan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan klasifikasi kestabilan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan klasifikasi kestabilan diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan klasifikasi kestabilan. Ruang subbab sebelumnya ("Soal tolak") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tolak" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan klasifikasi kestabilan dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bahwa f′(y*) = 0 tidak menentukan kestabilan dan mengklasifikasikan titik degenerasi secara langsung. Dalam persamaan skalar, istilah sink atau penarik dan source atau penolak merujuk pada arah panah; istilah node dapat digunakan untuk menekankan sifat titik setimbang yang menarik atau menolak secara nonlinier, tetapi tidak menggantikan pemeriksaan sisi.</p>
+  <h4>Poin bahasan</h4><p>Jika tanda f di kiri positif dan di kanan negatif, panah menuju titik dari kedua sisi sehingga titik merupakan penarik, termasuk penarik degenerasi bila f′(y*) = 0. Jika tanda di kiri negatif dan di kanan positif, panah menjauh dari kedua sisi sehingga titik merupakan penolak. Jika tanda sama di kedua sisi, panah searah melewati titik: satu sisi tertarik dan sisi lainnya terdorong menjauh, sehingga titik semistabil. Klasifikasi ini berlaku tanpa mensyaratkan turunan pertama tak nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik degenerasi di sini berarti titik seimbang dengan f′(y*) = 0. Untuk menentukan perilaku, tulis z = y − y* dan periksa tanda f(y* + z) saat z bernilai kecil negatif maupun positif. Istilah sink dan source menjelaskan penarikan dan penolakan dari lingkungan; jika digunakan istilah node, tentukan secara eksplisit apakah yang dimaksud penarik atau penolak. Titik semistabil bukan penarik dua sisi ataupun penolak dua sisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Faktorkan f(y) di sekitar y* atau substitusikan z = y − y*. Tentukan tanda f(y* + z) untuk z &lt; 0 dan z &gt; 0 yang cukup kecil. Gabungkan tanda dengan arah gerak: positif ke kanan, negatif ke kiri. Untuk faktor utama berbentuk czⁿ, tanda berubah melintasi z = 0 jika n ganjil dan tetap jika n genap; tanda c menentukan apakah panah menunjuk ke atau menjauhi titik pada masing-masing sisi. Jika ada faktor lain yang tidak nol di y*, tandanya tetap lokal dan harus ikut diperhitungkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh. Untuk ẏ = −y³, titik seimbang y* = 0 dan f′(0) = 0. Jika y &lt; 0, f(y) &gt; 0 sehingga solusi bergerak ke kanan; jika y &gt; 0, f(y) &lt; 0 sehingga solusi bergerak ke kiri. Kedua panah menuju 0, jadi 0 adalah penarik degenerasi atau sink nonlinier. Untuk membandingkan, ẏ = y³ memiliki f′(0) = 0 tetapi panah menjauh di kedua sisi, sehingga 0 penolak degenerasi atau source. Latihan terarah: klasifikasikan y* = 0 untuk ẏ = y². Jawaban: f′(0) = 0; untuk y ≠ 0, f(y) &gt; 0. Panah ke kanan pada kedua sisi: solusi dari kiri mendekati 0 saat t bertambah, sedangkan solusi dari kanan menjauh. Jadi 0 semistabil, bukan sink dua sisi atau source dua sisi.</p>
+  <h4>Batas Cakupan</h4><p>Analisis dibatasi pada perilaku lokal satu dimensi dan tidak membahas bentuk normal, bifurkasi, ataupun stabilitas nonlinier lanjutan. Label node dipakai secara deskriptif untuk penarik atau penolak lokal dan bukan sebagai klasifikasi matriks untuk sistem multidimensi.</p>
+  <h4>Keterkaitan</h4><p>Kasus degenerasi menunjukkan mengapa uji f′ pada subbab B harus berhenti saat hasilnya nol. Pola tanda yang diperoleh tetap dapat dibaca dengan perangkat garis fase dari subbab A dan menjadi dasar menentukan sisi tarikan pada subbab D. (Simmons, 2017)</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa turunan nol berarti titik stabil, netral, atau semistabil tanpa pemeriksaan. Jangan pula menyebut titik semistabil sebagai penarik penuh; nyatakan dengan jelas sisi yang menarik dan sisi yang menolak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan menentukan daerah tarikan setiap penarik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menentukan himpunan kondisi awal yang menuju setiap penarik dengan menggabungkan titik seimbang, garis fase, dan batas antarwilayah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan klasifikasi kestabilan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan klasifikasi kestabilan</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan klasifikasi kestabilan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan klasifikasi kestabilan. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar garis fase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan klasifikasi kestabilan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menentukan daerah tarikan penarik dalam garis bilangan serta membedakan kestabilan lokal dari perilaku solusi untuk kondisi awal yang jauh. Siswa juga berlatih menggunakan titik penolak sebagai ambang yang memisahkan nasib solusi.</p>
+  <h4>Poin bahasan</h4><p>Daerah tarikan suatu penarik adalah himpunan kondisi awal yang menghasilkan solusi menuju penarik tersebut saat t → ∞. Dalam garis fase, titik seimbang mencegah lintasan solusi melintasinya, sehingga titik-titik penolak atau semistabil dapat menjadi batas daerah tarikan. Setiap selang tanpa titik seimbang memiliki arah gerak tetap. Daerah tarikan harus dinyatakan sebagai himpunan nilai awal, bukan hanya sebagai pernyataan bahwa suatu titik stabil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk penarik yₐ, daerah tarikannya ditulis secara deskriptif sebagai semua y₀ yang solusinya memenuhi y(t; y₀) → yₐ saat t → ∞. Kondisi awal y₀ = yₐ menghasilkan solusi konstan dan termasuk daerah tarikan. Ambang adalah titik atau batas yang memisahkan kondisi awal dengan tujuan jangka panjang berbeda. Penolak dapat menjadi ambang meskipun tidak termasuk daerah tarikan penarik yang dipisahkannya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan semua titik seimbang pada garis bilangan dan tentukan tanda f di setiap selang. Ikuti panah untuk mengetahui tujuan lintasan ke depan; jangan melintasi titik seimbang. Gabungkan selang dan titik awal yang menuju penarik yang sama. Periksa ujung setiap daerah: apakah berupa titik seimbang, batas domain, atau tak hingga. Jika pembahasan hanya memberi klasifikasi lokal, jangan mengklaim daerah tarikan global tanpa menelusuri seluruh garis fase dan memastikan solusi tetap terdefinisi ke depan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh. Untuk ẏ = y(1 − y)(y − 2), akar 0, 1, dan 2. Tanda f berturut-turut pada selang (−∞, 0), (0, 1), (1, 2), dan (2, ∞) ialah negatif, positif, negatif, dan positif. Maka 0 penolak, 1 penarik, dan 2 penolak. Kondisi awal 0 &lt; y₀ &lt; 2 dengan y₀ ≠ 0, 2 menuju 1; y₀ = 1 tetap di 1. Jadi daerah tarikan 1 adalah (0, 2). Latihan terarah: untuk ẏ = y(4 − y), tentukan daerah tarikan titik seimbang positif. Jawaban: titik seimbang 0 dan 4; f &gt; 0 pada (0, 4) dan f &lt; 0 pada (4, ∞), sehingga 4 penarik dan daerah tarikannya adalah (0, ∞), termasuk y₀ = 4.</p>
+  <h4>Batas Cakupan</h4><p>Daerah tarikan dibahas melalui garis fase persamaan autonom skalar. Tidak dibahas estimasi numerik, perilaku sistem berdimensi lebih tinggi, atau pembuktian umum bahwa solusi ada untuk semua waktu positif.</p>
+  <h4>Keterkaitan</h4><p>Penentuan daerah tarikan memperluas klasifikasi lokal pada subbab A–C menjadi kesimpulan tentang rentang kondisi awal. Dalam model dosis obat, ambang dapat membedakan kondisi yang menuju kadar sasaran dari kondisi yang bergerak menjauhinya. (Ross, 1984)</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan lingkungan lokal penarik dengan seluruh garis bilangan, memasukkan titik penolak sebagai bagian daerah tarikan penarik, atau mengabaikan titik seimbang lain yang memisahkan lintasan. Sertakan kondisi awal yang tepat pada ujung interval.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggambar garis fase</h3></summary>
-
+  <summary><h3>E. Rubrik ketepatan alasan matematis stabil/tak stabil/semistabil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menetapkan standar alasan matematis yang cukup untuk mendukung klasifikasi stabil, tak stabil, atau semistabil, termasuk penerapannya pada ambang dan model dosis obat.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar garis fase secara tepat dalam rangkaian latihan klasifikasi kestabilan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menggambar garis fase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar garis fase dalam latihan klasifikasi kestabilan</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggambar garis fase dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — latihan menggambar garis fase — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan klasifikasi kestabilan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggambar garis fase bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggambar garis fase dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan klasifikasi kestabilan diambil kasus yang memuat latihan menggambar garis fase, lalu latihan menggambar garis fase dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggambar garis fase dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggambar garis fase harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan klasifikasi kestabilan. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menggambar garis fase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan klasifikasi kestabilan dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menggambar garis fase, kekeliruan khas pembaca adalah tertukar antara latihan menggambar garis fase dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun jawaban yang dapat diperiksa: menyatakan titik seimbang, menyebut metode, menunjukkan tanda atau turunan, lalu menghubungkan bukti tersebut dengan perilaku solusi. Rubrik juga mencegah klaim yang lebih kuat daripada yang dibenarkan oleh perhitungan.</p>
+  <h4>Poin bahasan</h4><p>Alasan lengkap menyebut persamaan ẏ = f(y), titik y* yang memenuhi f(y*) = 0, dan hasil pemeriksaan lokal. Untuk metode garis fase, tampilkan tanda f di kiri dan kanan serta arah panahnya. Untuk uji turunan, tampilkan f′(y*) dan gunakan kesimpulan hanya jika nilainya tidak nol. Untuk kasus f′(y*) = 0, tampilkan tanda f pada kedua sisi. Jika membahas daerah tarikan, nyatakan kondisi awal dan batasnya; jika membahas ambang, jelaskan lintasan di kedua sisi ambang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Alasan matematis bukan sekadar label. Stabil secara asimtotik lokal berarti solusi yang berawal cukup dekat tetap dekat dan menuju titik saat t → ∞; tak stabil berarti kestabilan dalam pengertian tersebut gagal. Semistabil berarti perilaku menuju dari satu sisi dan menjauh dari sisi lain. Ambang adalah nilai pemisah kondisi awal, bukan otomatis titik stabil. Pada model dosis, y dapat menyatakan kadar obat dan y* kadar seimbang; tanda f menunjukkan apakah kadar naik atau turun.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan pemeriksaan berikut dalam jawaban: tetapkan f(y) dan domain yang relevan; selesaikan f(y*) = 0; pilih uji turunan jika f′(y*) ≠ 0, atau uji tanda dua sisi jika turunan nol; nyatakan arah solusi; berikan klasifikasi lokal; lalu, bila diminta, telusuri daerah tarikan dan ambangnya. Untuk waktu tempuh di suatu selang tanpa titik seimbang, pemisahan variabel memberi Δt = ∫<sub>y₀</sub><sup>y₁</sup> 1/f(y) dy, dengan batas dan orientasi dipilih searah gerak. Integral yang tak hingga dapat menunjukkan bahwa titik seimbang didekati secara asimtotik, bukan dicapai dalam waktu hingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh. Model sederhana kadar obat ẏ = a − ky, dengan a &gt; 0 dan k &gt; 0, memiliki titik seimbang y* = a/k. Karena f′(y) = −k &lt; 0, kadar seimbang itu penarik lokal. Untuk y₀ &lt; y*, f(y) &gt; 0 dan kadar naik; untuk y₀ &gt; y*, f(y) &lt; 0 dan kadar turun. Solusi dapat diperoleh dari pemisahan variabel: y(t) = a/k + (y₀ − a/k)e<sup>−kt</sup>, sehingga setiap y₀ riil menuju a/k saat t → ∞. Latihan terarah: untuk ẏ = 6 − 2y, tuliskan titik seimbang, klasifikasi, dan arah perubahan jika y₀ = 1 serta y₀ = 5. Jawaban: y* = 3 dan f′ = −2, jadi penarik. Pada y₀ = 1, f(1) = 4 sehingga kadar naik; pada y₀ = 5, f(5) = −4 sehingga kadar turun.</p>
+  <h4>Batas Cakupan</h4><p>Rubrik ini tidak menilai validitas biologis atau farmakologis suatu model dosis dan tidak memasukkan parameter klinis. Model dosis hanya contoh persamaan autonom; penentuan dosis aman, efek samping, serta rekomendasi pengobatan berada di luar cakupan. Teori keberadaan dan keunikan serta analisis stabilitas lanjutan juga tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Rubrik merangkum garis fase, uji turunan, degenerasi, dan daerah tarikan dari subbab sebelumnya. Rumus waktu tempuh menghubungkan arah medan dengan lama perpindahan antarkadar, sedangkan perilaku dekat titik seimbang menjelaskan mengapa pendekatan dapat memerlukan waktu tak hingga. (Boyce et al., 2017)</p>
+  <h4>Kesalahan umum</h4><p>Hindari memberikan label tanpa bukti tanda, memakai uji turunan saat f′(y*) = 0, atau menyamakan penarik lokal dengan daerah tarikan global. Dalam contoh dosis, jangan menyebut perubahan kadar sebagai bukti keamanan klinis; kesimpulan hanya berlaku bagi model matematika yang dinyatakan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik seimbang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian latihan klasifikasi kestabilan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik seimbang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam latihan klasifikasi kestabilan</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik seimbang, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — memeriksa titik seimbang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan klasifikasi kestabilan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik seimbang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik seimbang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan klasifikasi kestabilan yang memuat memeriksa titik seimbang: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada memeriksa titik seimbang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik seimbang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik seimbang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan klasifikasi kestabilan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar garis fase" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan klasifikasi kestabilan untuk dipakai pada bab berikutnya, "Soal cerita populasi dengan ambang". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal cerita populasi dengan ambang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui membaca model; Menggambar garis fase; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita populasi dengan ambang sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Soal Cerita Populasi dengan Ambang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan masalah pemanenan populasi ke persamaan autonom orde satu dan menggunakan titik seimbang serta garis fase untuk menilai ambang kelestarian. Pembahasan dibatasi pada model logistik dengan pemanenan konstan, ukuran populasi awal, waktu tempuh, dan keputusan operasional; teori keberadaan dan keunikan serta analisis bifurkasi lanjutan tidak dibahas.</p>
   <details>
-  <summary><h3>A. Membaca model</h3></summary>
-
+  <summary><h3>A. Perumusan model populasi dengan pemanenan konstan dan batas kapasitas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyusun model laju perubahan populasi ketika pertumbuhan dibatasi kapasitas lingkungan dan panen berlangsung dengan laju tetap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca model secara tepat dalam rangkaian soal cerita populasi dengan ambang. Pada akhir subbab, pembaca sanggup membedakan membaca model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita populasi dengan ambang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca model dalam soal cerita populasi dengan ambang</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca model sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — membaca model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita populasi dengan ambang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca model diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca model dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada membaca model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita populasi dengan ambang. Ruang subbab berikutnya ("Menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca model meletakkan bekal bagi seluruh rangkaian soal cerita populasi dengan ambang. Ke depan, hasilnya diteruskan ke "Menggambar garis fase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca model sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merumuskan persamaan autonom yang mewakili populasi dengan pertumbuhan logistik dan pemanenan konstan, serta menjelaskan arti parameter dan asumsi model.</p>
+  <h4>Poin bahasan</h4><p>Misalkan P(t) adalah ukuran populasi pada waktu t, r&gt;0 laju pertumbuhan intrinsik, K&gt;0 kapasitas dukung, dan h≥0 jumlah individu yang diambil per satuan waktu. Modelnya ialah P′=rP(1−P/K)−h. Suku pertama menyatakan pertumbuhan alami: ketika P kecil, pertumbuhan mendekati rP; ketika P mendekati K, pertumbuhan alami melambat. Suku −h menyatakan panen yang tidak bergantung pada ukuran populasi. Persamaan ini autonom karena ruas kanannya hanya bergantung pada P dan parameter, bukan secara eksplisit pada t. Satuan r adalah kebalikan satuan waktu, K dan P adalah ukuran populasi, sedangkan h adalah populasi per satuan waktu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang P<sub>*</sub> memenuhi rP<sub>*</sub>(1−P<sub>*</sub>/K)−h=0. Garis fase menggambarkan tanda P′ pada selang-selang yang dipisahkan titik seimbang. Untuk tafsir populasi, keadaan yang relevan adalah P≥0; solusi negatif tidak memiliki arti biologis. Model menganggap lingkungan dan parameter tetap, pencatatan populasi kontinu, serta laju panen h tetap selama periode yang dikaji.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membentuk model, tentukan dahulu satuan waktu dan ukuran populasi, tetapkan r serta K, lalu nyatakan pengambilan sebagai h dengan satuan yang konsisten. Hitung fungsi laju f(P)=rP(1−P/K)−h dan cari akar f(P)=0. Turunan f′(P)=r(1−2P/K) dapat membantu mengklasifikasikan kestabilan akar, tetapi tanda f(P) pada kedua sisi akar memberi tafsir langsung: P′&gt;0 berarti populasi bertambah dan P′&lt;0 berarti berkurang. Pada batas P=0, panen positif membuat model matematis memberi P′=−h; dalam penerapan, populasi tidak boleh ditafsirkan menjadi negatif, sehingga keadaan punah diperlakukan sebagai batas menyerap atau model dihentikan saat P mencapai nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah populasi memiliki r=0,4 per tahun, K=1.000 individu, dan h=60 individu per tahun. Modelnya P′=0,4P(1−P/1.000)−60. Laju pertumbuhan alami maksimum adalah rK/4=100 individu per tahun, sehingga persamaan seimbang dapat memiliki dua akar positif. Untuk menentukan arah perubahan pada P=200, hitung f(200)=0,4(200)(0,8)−60=64−60=4 individu per tahun; populasi saat itu bertambah. Latihan terarah: untuk r=0,2 per tahun, K=500 individu, dan h=20 individu per tahun, tulis persamaan model dan hitung P′ ketika P=100 individu.</p>
+  <h4>Batas Cakupan</h4><p>Model ini tidak memasukkan struktur umur, variasi lingkungan, interaksi spesies, panen yang berubah-ubah, atau ketidakpastian pengukuran. Asumsi parameter konstan harus diperiksa sebelum hasil digunakan untuk keputusan nyata.</p>
+  <h4>Keterkaitan</h4><p>Model menjadi dasar pencarian titik seimbang pada subbab B, penentuan arah gerak pada garis fase pada subbab C, dan perhitungan ukuran awal yang diperlukan pada subbab D. Prosedur ini menggunakan persamaan autonom dan klasifikasi kestabilan elementer (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah mencampur satuan h dengan satuan jumlah individu, memasukkan panen sebagai persentase populasi padahal model mengasumsikan jumlah tetap, dan memakai P′=0 sebagai bukti kestabilan. Persamaan seimbang hanya menyatakan laju sesaat nol; arah perubahan di sekitarnya tetap harus diperiksa.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menggambar garis fase</h3></summary>
-
+  <summary><h3>B. Penentuan ambang pemanenan maksimum lestari (h_maks = rK/4)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menentukan batas laju panen yang masih memungkinkan adanya titik seimbang positif dalam model logistik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar garis fase secara tepat dalam rangkaian soal cerita populasi dengan ambang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menggambar garis fase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar garis fase dalam soal cerita populasi dengan ambang</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggambar garis fase dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — menggambar garis fase — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita populasi dengan ambang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar garis fase bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menggambar garis fase dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita populasi dengan ambang diambil kasus yang memuat menggambar garis fase, lalu menggambar garis fase dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggambar garis fase dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggambar garis fase harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita populasi dengan ambang. Ruang subbab sebelumnya ("Membaca model") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca model" sebagai bekal masuk; tanpa bekal itu, menggambar garis fase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan soal cerita populasi dengan ambang dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menggambar garis fase, kekeliruan khas pembaca adalah tertukar antara menggambar garis fase dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan pemanenan maksimum lestari dari puncak pertumbuhan alami dan menafsirkan arti ambang tersebut bagi titik seimbang populasi.</p>
+  <h4>Poin bahasan</h4><p>Pertumbuhan alami G(P)=rP(1−P/K) merupakan parabola yang bernilai nol pada P=0 dan P=K, serta mencapai maksimum pada P=K/2. Pemanenan konstan h dapat diseimbangkan hanya jika garis horizontal G(P)=h memotong kurva pertumbuhan. Nilai maksimum G adalah h<sub>maks</sub>=rK/4. Jika 0&lt;h&lt;h<sub>maks</sub>, ada dua titik seimbang positif; jika h=h<sub>maks</sub>, keduanya berimpit di K/2; jika h&gt;h<sub>maks</sub>, tidak ada titik seimbang positif. Istilah maksimum lestari di sini merujuk pada maksimum pertumbuhan alami yang dapat menyamai panen dalam model tetap, bukan jaminan aman terhadap ketidakpastian atau perubahan lingkungan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang panen h<sub>maks</sub> adalah nilai puncak fungsi G(P), bukan nilai populasi. Untuk h≤h<sub>maks</sub>, akar persamaan keseimbangan diperoleh dari persamaan kuadrat. Pada 0&lt;h&lt;h<sub>maks</sub>, P<sub>−</sub>=(K/2)(1−√(1−4h/(rK))) dan P<sub>+</sub>=(K/2)(1+√(1−4h/(rK))). Akar P<sub>−</sub> adalah ambang populasi awal, sedangkan P<sub>+</sub> adalah titik seimbang atas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Turunkan G terhadap P: G′(P)=r(1−2P/K). Syarat titik puncak G′(P)=0 memberi P=K/2, dan G(K/2)=rK/4. Bandingkan h dengan nilai ini sebelum menghitung akar. Untuk h=h<sub>maks</sub>, bentuk persamaan laju menjadi P′=−(r/K)(P−K/2)², sehingga akar ganda K/2 tidak boleh disalahartikan sebagai dua titik seimbang berbeda. Untuk h=0, akar keseimbangan adalah 0 dan K; rumus ambang P<sub>−</sub> dan P<sub>+</sub> tetap menghasilkan kedua nilai tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika r=0,6 per tahun dan K=800 individu, h<sub>maks</sub>=0,6×800/4=120 individu per tahun. Untuk h=75, rasio 4h/(rK)=300/480=0,625, sehingga P<sub>−</sub>=400(1−√0,375)≈155,1 individu dan P<sub>+</sub>=400(1+√0,375)≈644,9 individu. Dengan demikian, titik seimbang positif ada karena 75&lt;120. Latihan terarah: untuk r=0,5 per tahun, K=600 individu, dan h=45 individu per tahun, hitung h<sub>maks</sub>, lalu tentukan apakah terdapat dua titik seimbang positif, satu akar ganda, atau tidak ada titik seimbang positif.</p>
+  <h4>Batas Cakupan</h4><p>Ambang ini berlaku pada model logistik dengan r dan K konstan serta panen tetap. Tidak mencakup penentuan ambang optimal yang mempertimbangkan biaya, fluktuasi tahunan, atau risiko kepunahan akibat kejadian acak.</p>
+  <h4>Keterkaitan</h4><p>Nilai h<sub>maks</sub> menentukan kemungkinan titik seimbang, sedangkan kestabilan dan konsekuensi pilihan h dijelaskan melalui garis fase pada subbab C. Penurunan ini memakai nilai maksimum fungsi kuadratik pertumbuhan alami (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan h<sub>maks</sub> dengan h yang selalu aman untuk diterapkan. Panen tepat pada ambang menghasilkan akar ganda yang rapuh, sementara panen di bawah ambang pun dapat menyebabkan penurunan menuju kepunahan jika populasi awal berada di bawah P<sub>−</sub>.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Analisis dua skenario: pemanenan di bawah ambang vs melampaui ambang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan arah perubahan dan kestabilan populasi pada panen di bawah ambang dan di atas ambang menggunakan garis fase.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita populasi dengan ambang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita populasi dengan ambang</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita populasi dengan ambang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita populasi dengan ambang diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita populasi dengan ambang. Ruang subbab sebelumnya ("Menggambar garis fase") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar garis fase" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan soal cerita populasi dengan ambang dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan tanda P′ untuk menafsirkan nasib populasi, membedakan titik seimbang stabil dan tidak stabil, serta menjelaskan dampak melewati ambang panen.</p>
+  <h4>Poin bahasan</h4><p>Jika 0&lt;h&lt;h<sub>maks</sub>, fungsi f(P)=rP(1−P/K)−h positif di antara P<sub>−</sub> dan P<sub>+</sub>, serta negatif di bawah P<sub>−</sub> dan di atas P<sub>+</sub>. Maka P<sub>−</sub> tidak stabil: gangguan kecil ke bawah mendorong populasi makin turun, sedangkan gangguan kecil ke atas mendorongnya naik. P<sub>+</sub> stabil: keadaan sedikit di bawahnya bertambah dan keadaan sedikit di atasnya berkurang. Jika h&gt;h<sub>maks</sub>, f(P)&lt;0 untuk semua P, sehingga setiap populasi positif menurun; tidak ada titik seimbang positif yang dapat menahan panen tersebut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang stabil berarti solusi yang berawal cukup dekat bergerak mendekatinya; titik tidak stabil berarti gangguan kecil dapat menjauhkan solusi. Istilah ini merujuk pada kestabilan lokal dalam model deterministik. Garis fase ditandai panah → pada selang saat P′&gt;0 dan ← saat P′&lt;0. Untuk h=h<sub>maks</sub>, f(P)=−(r/K)(P−K/2)²: panah mengarah ke kiri pada kedua sisi. Dari atas, solusi mendekati K/2; dari bawah, solusi menjauh ke arah populasi lebih kecil. Jadi akar ganda ini tidak stabil secara dua sisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung akar f(P)=0, urutkan pada garis P≥0, lalu uji satu nilai pada setiap selang untuk menentukan tanda f. Untuk 0&lt;h&lt;h<sub>maks</sub>, tanda berturut-turut ialah negatif pada (0,P<sub>−</sub>), positif pada (P<sub>−</sub>,P<sub>+</sub>), dan negatif pada (P<sub>+</sub>,∞). Untuk h&gt;h<sub>maks</sub>, diskriminan r²−4rh/K bernilai negatif dan parabola f membuka ke bawah, sehingga f(P)&lt;0 di seluruh garis populasi. Pada model matematis, penurunan dapat membawa P ke bawah nol; tafsir biologisnya adalah mencapai kepunahan, bukan populasi negatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Ambil r=0,4 per tahun, K=1.000, dan h=60 individu per tahun. Ambangnya 100, dan akar seimbangnya P<sub>−</sub>=500(1−√0,4)≈183,8 serta P<sub>+</sub>=500(1+√0,4)≈816,2 individu. Uji P=100 memberi f(100)=36−60=−24, sedangkan uji P=500 memberi f(500)=100−60=40. Karena tanda berubah dari negatif ke positif di P<sub>−</sub>, akar bawah tidak stabil; karena berubah dari positif ke negatif di P<sub>+</sub>, akar atas stabil. Populasi awal 150 menurun, sedangkan populasi awal 300 bertambah menuju P<sub>+</sub>. Jika h dinaikkan menjadi 120, tepat pada ambang, f(P)=−0,0004(P−500)²; jika h dinaikkan menjadi 121, f(P)&lt;0 untuk semua P. Latihan terarah: pada r=0,3 per tahun, K=400, dan h=20, hitung kedua akar dan tentukan arah perubahan untuk P<sub>0</sub>=50, 200, dan 350.</p>
+  <h4>Batas Cakupan</h4><p>Garis fase memberi arah jangka panjang dalam model deterministik, bukan waktu pasti menuju kepunahan atau peluang bertahan dalam lingkungan acak. Kestabilan lokal juga tidak sama dengan ketahanan terhadap gangguan besar.</p>
+  <h4>Keterkaitan</h4><p>Analisis ini menghubungkan ambang panen subbab B dengan ukuran populasi awal pada subbab D. Prinsip tanda fungsi laju berlaku umum bagi persamaan autonom orde satu (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut P<sub>−</sub> stabil karena merupakan titik seimbang, mengira semua populasi menuju P<sub>+</sub>, atau menganggap h sedikit di bawah h<sub>maks</sub> otomatis aman. Arah panah harus diperiksa pada setiap selang dan dibandingkan dengan kondisi awal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Penentuan ukuran populasi minimum agar spesies tidak punah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menentukan syarat populasi awal yang berada di sisi aman ambang bawah dan menggunakan integral untuk menghitung waktu tempuh di antara ukuran populasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita populasi dengan ambang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita populasi dengan ambang</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada soal cerita populasi dengan ambang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita populasi dengan ambang yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita populasi dengan ambang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menafsirkan P<sub>−</sub> sebagai batas awal kritis, membedakan kondisi di bawah, tepat pada, dan di atas batas tersebut, serta menunjukkan cara menghitung waktu perubahan populasi.</p>
+  <h4>Poin bahasan</h4><p>Untuk 0&lt;h&lt;h<sub>maks</sub>, populasi awal P<sub>0</sub>&gt;P<sub>−</sub> bergerak menuju P<sub>+</sub> dan tidak turun melewati ambang bawah dalam model. Jika 0&lt;P<sub>0</sub>&lt;P<sub>−</sub>, populasi menurun menuju keadaan punah. Jika P<sub>0</sub>=P<sub>−</sub>, solusi tetap pada titik seimbang tidak stabil selama model dan kondisi tepat dipertahankan. Karena kondisi tepat itu rapuh, rekomendasi praktis harus mensyaratkan P<sub>0</sub> lebih besar daripada P<sub>−</sub> dengan cadangan. Tidak ada satu “minimum aman” universal tanpa menyatakan tingkat ketidakpastian dan margin yang diinginkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang populasi awal P<sub>−</sub> berbeda dari ambang laju panen h<sub>maks</sub>. Yang pertama bersatuan individu dan menentukan sisi garis fase tempat populasi mulai; yang kedua bersatuan individu per waktu dan membatasi laju panen. Waktu tempuh dari populasi P<sub>a</sub> ke P<sub>b</sub> pada selang tempat f tidak nol diperoleh dengan memisahkan variabel: Δt=∫<sub>P<sub>a</sub></sub><sup>P<sub>b</sub></sup>dP/f(P). Hasil yang positif berlaku ketika arah batas sesuai arah gerak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pertama, pastikan h&lt;rK/4 dan hitung P<sub>−</sub>. Kedua, bandingkan sensus awal P<sub>0</sub> dengan P<sub>−</sub>: bila di bawah, model memprediksi penurunan; bila di atas, model memprediksi pendekatan ke P<sub>+</sub>. Ketiga, untuk waktu tempuh, tulis ulang f(P)=−(r/K)(P−P<sub>−</sub>)(P−P<sub>+</sub>) dan evaluasi integral pada selang yang tidak melintasi akar. Untuk lintasan dari P<sub>a</sub> ke P<sub>b</sub> di antara akar, bentuk integral logaritmiknya ialah Δt=[1/(r(P<sub>+</sub>−P<sub>−</sub>))] ln|((P<sub>b</sub>−P<sub>−</sub>)/(P<sub>+</sub>−P<sub>b</sub>))((P<sub>+</sub>−P<sub>a</sub>)/(P<sub>a</sub>−P<sub>−</sub>))|. Waktu menuju titik seimbang tepat tidak berhingga, walaupun selisih populasi dapat mengecil seiring waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk r=0,4, K=1.000, dan h=60, P<sub>−</sub>≈183,8 serta P<sub>+</sub>≈816,2 individu. Sensus awal 200 berada di atas P<sub>−</sub>, sehingga populasi bertambah menuju P<sub>+</sub>; sensus awal 150 berada di bawahnya, sehingga populasi menurun. Untuk menghitung waktu dari 300 ke 500, gunakan rumus integral dengan P<sub>a</sub>=300 dan P<sub>b</sub>=500. Selisih akar adalah 632,46; rasio di dalam ln adalah (316,23/316,23)(516,23/116,23)≈4,441, sehingga Δt≈ln(4,441)/(0,4×632,46)≈0,00590 tahun, atau sekitar 2,15 hari. Latihan terarah: untuk r=0,5, K=800, dan h=60, hitung P<sub>−</sub> serta nyatakan apakah populasi awal 120 individu menuju kepunahan atau menuju titik seimbang atas.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan menganggap P diketahui tepat dan parameter tetap. Ambang matematis tidak memperhitungkan keterlambatan sensus, variasi rekrutmen, usia reproduksi, atau ketidakpastian estimasi. Jika h≥h<sub>maks</sub>, tidak ada ambang awal positif yang dapat menjamin keberlanjutan pada panen tetap tersebut.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini memakai dua akar dan tanda garis fase dari subbab B–C untuk menerjemahkan kestabilan menjadi syarat pada sensus awal. Integral waktu tempuh mengikuti pemisahan variabel pada persamaan autonom (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap populasi tepat P<sub>−</sub> aman terhadap gangguan, atau mengartikan P<sub>−</sub> sebagai ukuran minimum yang berlaku untuk semua parameter. Jangan pula menghitung waktu dengan integral yang melintasi titik seimbang, karena penyebutnya nol di titik tersebut.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik seimbang</h3></summary>
-
+  <summary><h3>E. Rekomendasi batas aman operasional untuk pengelola perikanan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menerjemahkan hasil model menjadi rekomendasi pengelolaan yang berhati-hati tanpa menyamakan ambang teoretis dengan kuota aman.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian soal cerita populasi dengan ambang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik seimbang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam soal cerita populasi dengan ambang</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik seimbang sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik seimbang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita populasi dengan ambang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik seimbang diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa titik seimbang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik seimbang dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada memeriksa titik seimbang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik seimbang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik seimbang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita populasi dengan ambang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita populasi dengan ambang untuk dipakai pada bab berikutnya, "Menaksir perilaku akhir". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik seimbang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa titik seimbang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita populasi dengan ambang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun prosedur keputusan yang menggabungkan estimasi parameter, perbandingan laju panen terhadap ambang, kondisi populasi awal, dan pemantauan berkala.</p>
+  <h4>Poin bahasan</h4><p>Dalam model ideal, panen h&lt;rK/4 memungkinkan titik seimbang atas, tetapi populasi tetap rentan bila dimulai di bawah P<sub>−</sub>. Karena r dan K di lapangan hanya dapat diestimasi, penggunaan h tepat pada h<sub>maks</sub> tidak menyediakan ruang bagi kesalahan. Pengelola perlu memilih batas operasional yang lebih rendah daripada ambang perkiraan, mempertahankan populasi di atas batas pemicu yang ditetapkan berdasarkan P<sub>−</sub> beserta margin, dan meninjau ulang keputusan saat data baru tersedia. Penurunan sensus, perubahan habitat, atau ketidakpastian parameter menjadi alasan untuk mengurangi atau menghentikan panen sementara.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan r<sub>rendah</sub> dan K<sub>rendah</sub> adalah estimasi konservatif yang dipilih pengelola untuk mengakomodasi ketidakpastian. Ambang konservatifnya h<sub>konservatif</sub>=r<sub>rendah</sub>K<sub>rendah</sub>/4. Nilai ini masih merupakan ambang teoretis, bukan kuota yang otomatis aman. Faktor kehati-hatian 0&lt;α&lt;1 dapat digunakan sebagai aturan internal untuk menetapkan h<sub>operasional</sub>≤αh<sub>konservatif</sub>, tetapi α harus ditentukan melalui proses pengelolaan yang sesuai, bukan dianggap sebagai konstanta biologis universal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur operasional: nyatakan satuan dan periode panen; estimasi r dan K beserta rentang ketidakpastiannya; hitung ambang konservatif dari nilai rendah yang relevan; tetapkan h<sub>operasional</sub> di bawah ambang dengan margin; hitung P<sub>−</sub> berdasarkan parameter dan h yang dipakai; tetapkan pemicu tindakan di atas P<sub>−</sub> agar tersedia waktu untuk merespons; lalu pantau populasi dan tangkapan secara berkala. Jika estimasi populasi mendekati pemicu, kurangi h; jika populasi berada di bawah P<sub>−</sub>, hentikan atau turunkan panen dan lakukan penilaian ulang. Kebijakan perlu menyatakan kapan data diperbarui, siapa yang memutuskan, serta kondisi yang memicu penutupan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Estimasi konservatif suatu stok adalah r<sub>rendah</sub>=0,3 per tahun dan K<sub>rendah</sub>=1.000 individu. Ambang konservatif ialah 0,3×1.000/4=75 individu per tahun. Jika aturan internal memakai α=0,6, batas operasional maksimum menurut aturan itu adalah 45 individu per tahun. Pada h=45, ambang populasi bawah berdasarkan parameter konservatif ialah P<sub>−</sub>=500(1−√(1−4×45/300))=500(1−√0,4)≈183,8 individu. Karena populasi awal 170 berada di bawah nilai tersebut, model memprediksi penurunan; kuota 45 tidak dapat disebut aman untuk kondisi awal itu. Pengelola perlu menurunkan atau menghentikan panen dan memeriksa data, bukan sekadar mengandalkan batas laju. Latihan terarah: dengan r<sub>rendah</sub>=0,25 per tahun, K<sub>rendah</sub>=800, dan α=0,5, hitung h<sub>konservatif</sub> serta batas h<sub>operasional</sub> menurut aturan tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Contoh ini hanya menunjukkan cara menerapkan aturan kehati-hatian pada model, bukan nasihat kuota untuk perikanan tertentu. Penetapan nyata memerlukan data lokal, sasaran konservasi, pertimbangan sosial, dan pengawasan yang berwenang. Tidak dibahas analisis kebijakan, dinamika umur, maupun model stok yang lebih kompleks.</p>
+  <h4>Keterkaitan</h4><p>Rekomendasi menggabungkan h<sub>maks</sub> pada subbab B, kestabilan pada subbab C, dan ambang populasi awal pada subbab D. Penggunaan margin menanggapi keterbatasan asumsi model, bukan mengubah rumus matematisnya (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menetapkan kuota sama dengan h<sub>maks</sub> tanpa margin, mengabaikan kondisi populasi awal, atau menyebut faktor α sebagai jaminan kelestarian. Hindari pula mempertahankan aturan lama ketika estimasi r, K, atau sensus berubah; hasil model perlu diperbarui dan ditafsirkan bersama pemantauan lapangan.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 15: Menaksir perilaku akhir</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir perilaku akhir sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menggunakan grafik laju dan garis fase untuk menaksir arah gerak, tujuan jangka panjang, serta batas interpretasi model autonom satu dimensi. Pembahasan dibatasi pada persamaan y′ = f(y), titik seimbang, ambang, waktu tempuh, dan contoh dosis obat; teori keberadaan dan keunikan serta analisis bifurkasi lanjutan tidak dibahas.</p>
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Membaca hasil jangka panjang langsung dari grafik laju f(y) tanpa rumus eksplisit</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menunjukkan cara membaca arah gerak dan tujuan jangka panjang dari tanda serta perpotongan grafik f(y).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir perilaku akhir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pembanding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir perilaku akhir</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir perilaku akhir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir perilaku akhir diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir perilaku akhir. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir perilaku akhir. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir perilaku akhir dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh pembanding, kekeliruan khas pembaca adalah tertukar antara contoh pembanding dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat menafsirkan perilaku solusi persamaan autonom orde satu dari grafik f(y), meskipun rumus f tidak diketahui atau tidak mudah diselesaikan. Fokusnya ialah menentukan arah perubahan, mengenali titik seimbang, dan menaksir tujuan solusi dari nilai awal tertentu.</p>
+  <h4>Poin bahasan</h4><p>Untuk y′ = f(y), koordinat horizontal grafik adalah nilai y dan koordinat vertikalnya adalah laju y′. Bagian grafik di atas sumbu horizontal menandakan y′ &gt; 0 sehingga y(t) meningkat; bagian di bawah sumbu menandakan y′ &lt; 0 sehingga y(t) menurun. Perpotongan dengan sumbu horizontal adalah titik seimbang, sebab f(y<sub>e</sub>) = 0 menghasilkan solusi konstan y(t) = y<sub>e</sub>. Untuk memprediksi tujuan, pindahkan nilai awal pada garis bilangan mengikuti tanda f di setiap selang antartitik seimbang. Solusi yang bergerak menuju titik seimbang dan tidak melewatinya secara umum mendekati titik tersebut ketika t bertambah, jika solusi tetap terdefinisi untuk semua waktu yang diperlukan. Grafik f hanya menyediakan arah dan laju lokal terhadap y, bukan langsung bentuk lengkap y(t).</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan autonom orde satu berbentuk y′ = f(y), dengan f tidak bergantung secara eksplisit pada t. Titik seimbang y<sub>e</sub> memenuhi f(y<sub>e</sub>) = 0. Garis fase adalah garis nilai y yang diberi panah sesuai tanda f(y): panah ke kanan untuk f(y) &gt; 0 dan ke kiri untuk f(y) &lt; 0. Istilah tujuan jangka panjang di sini berarti limit y(t) ketika t → ∞, jika limit itu ada; istilah ini tidak menjamin semua solusi memiliki limit hingga.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedurnya: (1) tandai semua akar f(y) yang terlihat pada grafik; (2) bagi garis bilangan menjadi selang-selang di antara akar; (3) baca tanda f pada satu titik uji di tiap selang; (4) gambar panah sesuai tanda; (5) mulai dari y(0) dan ikuti panah untuk menaksir perilaku ke depan. Di sekitar titik seimbang, panah dari kedua sisi menuju titik tersebut menunjukkan kestabilan sederhana, sedangkan panah dari kedua sisi menjauhinya menunjukkan ketidakstabilan. Jika arah hanya menuju dari satu sisi, titik itu bersifat semistabil. Bila grafik atau informasi yang tersedia tidak menentukan tanda pada suatu selang, kesimpulan pada selang itu harus dinyatakan belum pasti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan grafik f memotong sumbu pada y = 0 dan y = 3, berada di atas sumbu untuk y &lt; 0, di bawah sumbu untuk 0 &lt; y &lt; 3, dan di atas sumbu untuk y &gt; 3. Maka tanda f berturut-turut adalah positif, negatif, dan positif. Pada garis fase, panah di kiri 0 mengarah ke kanan, antara 0 dan 3 ke kiri, dan di kanan 3 ke kanan. Titik 0 menarik solusi dari kedua sisi sehingga stabil sederhana; titik 3 mendorong solusi dari kedua sisi sehingga tidak stabil. Untuk y(0) = 2, solusi menurun dan menuju 0 jika tetap terdefinisi; untuk y(0) = 4, solusi meningkat dan menjauhi 3. Latihan terarah: untuk grafik dengan akar 1 dan 4, tanda f negatif pada y &lt; 1, positif pada 1 &lt; y &lt; 4, serta negatif pada y &gt; 4, gambarkan panah garis fase dan tentukan tujuan arah gerak dari y(0) = 2. Jawaban: panah berturut-turut ke kiri, kanan, kiri; dari 2 solusi bergerak menuju 4, yang menarik dari kedua sisi.</p>
+  <h4>Batas Cakupan</h4><p>Penafsiran grafik merupakan analisis kualitatif, bukan metode untuk menghitung y(t) secara eksplisit. Kesimpulan mengenai limit mengandaikan solusi dapat terus diikuti; grafik tanda saja tidak menyingkirkan semua kemungkinan seperti solusi yang keluar dari domain atau tidak terdefinisi untuk waktu tak terbatas. Penanganan formal keberadaan dan keunikan solusi berada di luar bab ini.</p>
+  <h4>Keterkaitan</h4><p>Garis fase merangkum informasi yang dibutuhkan untuk membaca arah solusi, sementara klasifikasi kestabilan memperinci apa yang terjadi di sekitar titik seimbang. Cara baca ini juga menjadi dasar untuk mengenali ambang nilai awal, membandingkan sketsa y(t) dengan medan arah, dan menafsirkan model dosis obat pada subbab berikutnya (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyamakan nilai f(y) dengan nilai y, membaca grafik f(y) seolah-olah grafik solusi terhadap waktu, atau menyimpulkan titik seimbang hanya dari perpotongan kurva dengan sumbu vertikal. Akar f adalah titik seimbang; tanda f pada selanglah yang menentukan arah. Panah juga menunjukkan arah perubahan, bukan kecepatan waktu untuk mencapai titik seimbang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Memeriksa sensitivitas tujuan akhir bila nilai awal digeser sedikit melintasi ambang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana nilai awal yang berdekatan dapat menghasilkan tujuan berbeda ketika dipisahkan oleh titik ambang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir perilaku akhir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir perilaku akhir</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir perilaku akhir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir perilaku akhir diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir perilaku akhir. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir perilaku akhir dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kewajaran, kekeliruan khas pembaca adalah tertukar antara memeriksa kewajaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat menemukan nilai awal kritis yang memisahkan dua arah perilaku jangka panjang, lalu menjelaskan apa yang terjadi saat nilai awal bergeser sedikit melintasi nilai kritis itu. Penekanan diberikan pada sensitivitas tujuan, bukan pada klaim bahwa solusi berubah secara tak teratur terhadap waktu.</p>
+  <h4>Poin bahasan</h4><p>Ambang adalah nilai awal khusus, biasanya titik seimbang tidak stabil, yang memisahkan daerah nilai awal dengan tujuan berbeda. Pada garis fase, panah di kedua sisi titik ambang menjauhinya; nilai awal tepat di ambang tetap berada di titik seimbang, sedangkan nilai awal sedikit di kiri atau kanan bergerak ke arah tujuan masing-masing. Karena itu, perubahan kecil pada nilai awal dapat mengubah tujuan jangka panjang secara besar jika perubahan tersebut melintasi ambang. Sebaliknya, perubahan kecil yang tetap berada pada sisi yang sama umumnya tidak mengubah tujuan yang ditaksir dari garis fase. Ambang bukan batas yang membuat solusi melompat pada waktu tertentu: yang berubah ialah kelas perilaku jangka panjangnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai awal ditulis y(0) = y<sub>0</sub>. Ambang y<sub>c</sub> adalah nilai kritis yang memisahkan dua himpunan nilai awal dengan tujuan jangka panjang berbeda. Untuk titik seimbang tidak stabil, y<sub>0</sub> = y<sub>c</sub> menghasilkan solusi konstan, sedangkan nilai awal di kedua sisinya dapat menjauh. Jarak pergeseran awal dapat ditulis Δy<sub>0</sub>; pergeseran melintasi ambang berarti tanda y<sub>0</sub> − y<sub>c</sub> berubah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menguji sensitivitas: (1) identifikasi titik seimbang dan kestabilannya; (2) tandai titik yang panahnya menjauh sebagai calon ambang; (3) pilih nilai awal y<sub>c</sub> − ε, y<sub>c</sub>, dan y<sub>c</sub> + ε dengan ε &gt; 0 kecil; (4) ikuti panah masing-masing; (5) bandingkan tujuan akhirnya. Perbedaan tujuan antara dua nilai awal yang hanya sedikit berbeda menunjukkan sensitivitas terhadap ambang. Jangan menyimpulkan bahwa kedua solusi harus berjauhan pada semua waktu: pada saat awal, jarak keduanya tetap kecil, dan analisis ini hanya membandingkan perilaku jangka panjang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pertimbangkan y′ = y(1 − y²), dengan nilai awal positif. Titik seimbangnya adalah −1, 0, dan 1. Untuk 0 &lt; y &lt; 1, kedua faktor y dan 1 − y² positif sehingga y′ &gt; 0; untuk y &gt; 1, y′ &lt; 0. Jadi 1 menarik dari kedua sisi positif, sedangkan 0 menolak solusi dari sisi positif. Ambang bagi nilai awal positif adalah y<sub>c</sub> = 0: jika y(0) = 0, solusi tetap nol; jika y(0) = 0,01, solusi meningkat menuju 1; jika y(0) = −0,01, maka y′ &lt; 0 untuk −1 &lt; y &lt; 0, sehingga solusi menurun menuju −1. Pergeseran dari −0,01 ke 0,01 melintasi ambang dan mengubah tujuan akhir dari −1 menjadi 1. Latihan terarah: untuk y′ = y(4 − y²), tentukan ambang antara tujuan −2 dan 2, lalu prediksi tujuan bagi y(0) = −0,02, 0, dan 0,02. Jawaban: titik seimbangnya −2, 0, 2; 0 adalah ambang tidak stabil, dan tujuan berturut-turut adalah −2, 0, dan 2.</p>
+  <h4>Batas Cakupan</h4><p>Contoh menunjukkan sensitivitas tujuan akhir melalui tanda laju, bukan laju pertumbuhan jarak antarsolusi atau ukuran kuantitatif kestabilan. Analisis dekat ambang dapat memerlukan metode lebih lanjut untuk menghitung waktu tinggal atau perubahan kecil secara tepat. Ambang yang dibahas di sini adalah fitur garis fase satu dimensi, bukan analisis bifurkasi parameter.</p>
+  <h4>Keterkaitan</h4><p>Ambang memperluas pembacaan garis fase: titik seimbang tidak stabil dapat membagi nilai awal ke dalam tujuan yang berlainan. Prinsip ini berguna dalam model yang memiliki batas keputusan atau batas respons, termasuk menafsirkan apakah tingkat dosis awal berada pada sisi yang menuju keadaan rendah atau tinggi. Klasifikasi tetap bergantung pada fungsi f dan asumsi bahwa model yang sama berlaku di sekitar ambang (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut ambang sebagai titik stabil, padahal untuk ambang yang membagi dua tujuan, panah biasanya menjauhi titik itu. Nilai awal tepat di ambang juga tidak boleh disamakan dengan nilai awal yang hanya mendekatinya: pada ambang, solusi seimbang tetap konstan. Hindari pula menyatakan bahwa perubahan kecil selalu mengubah tujuan; perubahan harus benar-benar melintasi batas pemisah.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Menaksir lokasi puncak laju perubahan dari titik maksimum f(y)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan maksimum grafik f(y) dengan laju perubahan terbesar yang dialami solusi pada arah geraknya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir perilaku akhir. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir perilaku akhir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir perilaku akhir</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir perilaku akhir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir perilaku akhir yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir perilaku akhir. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat membedakan nilai variabel y saat laju perubahan mencapai puncak dari waktu t saat solusi mencapai nilai tersebut. Peserta juga dapat menggunakan grafik f untuk menaksir laju positif maksimum sepanjang lintasan solusi, dengan memperhatikan rentang nilai y yang benar-benar dilalui.</p>
+  <h4>Poin bahasan</h4><p>Karena y′ = f(y), pada saat solusi memiliki nilai y tertentu, kemiringan kurva y(t) adalah tinggi grafik f pada nilai tersebut. Jika f memiliki maksimum pada y = y<sub>m</sub> dan lintasan solusi benar-benar mencapai y<sub>m</sub>, laju perubahan positifnya mencapai f(y<sub>m</sub>) di sana. Maksimum global grafik yang berada di luar rentang lintasan tidak menentukan puncak laju solusi tersebut. Selain itu, puncak f(y) memberi lokasi dalam ruang keadaan, bukan waktu pencapaian; penentuan waktu memerlukan persamaan atau informasi tambahan. Jika f negatif sepanjang lintasan, maksimum f adalah nilai yang paling besar secara aljabar, tetapi besarnya laju penurunan tercepat ditentukan oleh nilai minimum f atau maksimum |f|, pertanyaan yang berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju perubahan sesaat adalah y′(t) = f(y(t)). Titik maksimum f pada y = y<sub>m</sub> adalah nilai keadaan yang menghasilkan laju terbesar pada rentang yang ditinjau. Laju puncak adalah f(y<sub>m</sub>) bila maksimum tersebut positif dan tercapai oleh solusi. Waktu pencapaian, jika ada, ditulis t<sub>m</sub> dan memenuhi y(t<sub>m</sub>) = y<sub>m</sub>; notasi ini tidak menyiratkan bahwa t<sub>m</sub> diketahui dari grafik f saja.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penaksiran: (1) tentukan rentang nilai y yang dapat dicapai dari nilai awal dengan garis fase; (2) batasi pembacaan grafik f pada rentang itu; (3) temukan puncak f yang berada di dalam rentang atau pada batasnya; (4) baca tinggi puncak sebagai laju y′; (5) nyatakan terpisah apakah nilai puncak benar-benar tercapai atau hanya didekati. Bila f terdiferensialkan, kandidat maksimum interior memenuhi f′(y<sub>m</sub>) = 0 dan harus dibandingkan dengan nilai pada batas rentang; prosedur ini hanya alat identifikasi puncak, bukan syarat bahwa f selalu dapat didiferensialkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil y′ = y(4 − y), dengan y(0) = 1. Laju sebagai fungsi keadaan ialah f(y) = 4y − y² = 4 − (y − 2)², sehingga maksimum terjadi di y = 2 dan bernilai f(2) = 4. Untuk 1 ≤ y &lt; 4, f(y) positif; solusi meningkat menuju titik seimbang 4 dan melewati y = 2. Maka laju perubahan positif maksimum sepanjang lintasan adalah 4 satuan y per satuan waktu, saat y = 2. Grafik f saja tidak menentukan waktu tepat ketika y = 2. Latihan terarah: pada y′ = 6y − y² dengan y(0) = 1, tentukan nilai y dan laju saat puncak laju perubahan positif dicapai. Jawaban: f(y) = 9 − (y − 3)², sehingga puncaknya pada y = 3 dengan laju 9; karena solusi dari 1 meningkat menuju 6, nilai 3 dilalui.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak menghitung waktu t<sub>m</sub> dan tidak menyelesaikan persamaan untuk memperoleh bentuk y(t). Pada grafik yang dibaca secara visual, posisi puncak dan tinggi laju hanyalah taksiran dengan ketelitian gambar. Puncak f juga tidak otomatis menjadi puncak laju yang dialami jika solusi tidak mencapai wilayah tersebut.</p>
+  <h4>Keterkaitan</h4><p>Garis fase menentukan bagian ruang keadaan yang dilalui solusi, sedangkan grafik f menentukan besar dan tanda kemiringan pada setiap nilai y. Menggabungkan keduanya mencegah kekeliruan antara puncak laju terhadap y dan puncak nilai y terhadap waktu. Dalam model terapan, laju puncak dapat membantu menafsirkan periode perubahan paling cepat tanpa menggantikan analisis waktu tempuh (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut y<sub>m</sub> sebagai waktu puncak, membaca tinggi f sebagai nilai y, atau memakai puncak grafik yang tidak dilewati solusi. Untuk laju negatif, maksimum aljabar f tidak sama dengan laju penurunan yang paling cepat dalam nilai mutlak. Setiap pernyataan tentang puncak harus menyebut apakah yang dimaksud keadaan, laju, atau waktu.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Validasi konsistensi asimtotik kurva sketsa y(t) dengan garis fase</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyediakan pemeriksaan silang antara arah dan perilaku mendekati pada sketsa y(t) dengan informasi garis fase.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir perilaku akhir. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir perilaku akhir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir perilaku akhir</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir perilaku akhir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir perilaku akhir diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir perilaku akhir. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar garis fase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir perilaku akhir dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat memeriksa apakah sketsa kurva solusi konsisten dengan tanda f, titik seimbang, dan arah panah. Peserta juga dapat mengenali pola mendekati titik seimbang secara asimtotik tanpa menyimpulkan waktu pencapaian hingga dari gambar semata.</p>
+  <h4>Poin bahasan</h4><p>Jika f(y) &gt; 0 pada rentang yang dilalui, kurva y(t) harus meningkat; jika f(y) &lt; 0, kurva harus menurun. Solusi yang menuju titik seimbang stabil dapat memiliki kemiringan yang makin kecil ketika mendekati nilai tersebut, sehingga kurvanya mendatar. Solusi yang mulai tepat pada titik seimbang harus berupa garis horizontal. Untuk solusi yang mendekati titik seimbang tanpa mencapainya pada waktu hingga, kurva y(t) memiliki garis horizontal asimtotik pada nilai keseimbangan. Pemeriksaan ini bersifat kualitatif: bentuk lengkung atau cepat-lambatnya pendekatan perlu konsisten dengan nilai f di sepanjang lintasan, tetapi tidak dapat ditentukan secara presisi tanpa informasi laju yang memadai.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kurva solusi y(t) memetakan waktu ke keadaan. Asimtot horizontal y = y<sub>e</sub> berarti y(t) → y<sub>e</sub> ketika t → ∞. Konsistensi asimtotik berarti arah kurva, nilai batas yang diusulkan, dan perilaku kemiringan tidak bertentangan dengan y′ = f(y). Titik seimbang memenuhi f(y<sub>e</sub>) = 0; pada titik itu kemiringan solusi konstan adalah nol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk memvalidasi sketsa: (1) cocokkan nilai awal pada kurva dengan y(0); (2) tentukan tanda f pada sisi nilai awal; (3) pastikan kurva bergerak ke arah yang sama dengan panah garis fase; (4) periksa apakah setiap batas yang diusulkan merupakan titik seimbang atau batas lain yang memang ditentukan model; (5) periksa bahwa kurva solusi seimbang tetap horizontal dan kurva yang mendekati keseimbangan menunjukkan y′ → 0 bila f kontinu di titik tersebut. Jika kurva melintasi titik seimbang, berbalik arah tanpa perubahan tanda yang sesuai, atau mendekati nilai yang bukan tujuan menurut garis fase, sketsa perlu diperbaiki.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk y′ = y(1 − y) dan y(0) = 1/2, titik seimbangnya 0 dan 1. Pada 0 &lt; y &lt; 1, f(y) positif, sehingga solusi meningkat; di y = 1, f(1) = 0. Sketsa yang konsisten bermula di 1/2, naik, tetap di bawah 1, lalu mendatar menuju y = 1 saat t → ∞. Sketsa yang menurun atau melintasi y = 1 tidak konsisten dengan garis fase. Jika y(0) = 1, sketsanya justru garis horizontal y(t) = 1. Latihan terarah: untuk y′ = 2 − y dengan y(0) = 3, apakah sketsa yang menurun menuju y = 2 secara asimtotik konsisten? Jawaban: ya; f(y) &lt; 0 untuk y &gt; 2 dan f(2) = 0, sehingga arah menuju 2 dari atas sesuai garis fase dan kemiringan mendekati nol.</p>
+  <h4>Batas Cakupan</h4><p>Garis fase menentukan arah monoton pada selang, tetapi tidak selalu menentukan kelengkungan rinci atau laju pendekatan. Pernyataan bahwa solusi mendekati titik secara asimtotik mengandaikan perilaku solusi sesuai model untuk waktu yang bersangkutan. Pembuktian umum tentang waktu pencapaian dan sifat limit tidak dikembangkan di sini.</p>
+  <h4>Keterkaitan</h4><p>Validasi sketsa menggabungkan hasil pembacaan grafik laju, klasifikasi titik seimbang, dan prediksi tujuan jangka panjang. Pemeriksaan yang sama dapat digunakan pada sketsa keluaran model dosis obat: tanda laju harus sesuai dengan apakah konsentrasi sedang meningkat atau menurun, dan garis mendatar jangka panjang harus sesuai dengan keadaan seimbang yang diprediksi model (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa kurva harus mencapai titik seimbang dalam waktu hingga hanya karena kurva tampak menyentuh garisnya pada sketsa. Jangan pula menggambar kemiringan tetap di dekat titik seimbang jika f mendekati nol dan model menunjukkan perlambatan. Kurva yang datar di satu titik tidak otomatis berarti solusi seimbang sepanjang waktu; untuk itu nilai awal harus tepat pada titik seimbang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggambar garis fase</h3></summary>
-
+  <summary><h3>E. Evaluasi keterbatasan model autonom satu dimensi (tidak ada osilasi periodik)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan keterbatasan struktural persamaan autonom skalar dan kapan model perlu diperluas agar sesuai dengan fenomena.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar garis fase secara tepat dalam rangkaian menaksir perilaku akhir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggambar garis fase dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar garis fase dalam menaksir perilaku akhir</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggambar garis fase dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — latihan menggambar garis fase — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir perilaku akhir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggambar garis fase bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggambar garis fase dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir perilaku akhir diambil kasus yang memuat latihan menggambar garis fase, lalu latihan menggambar garis fase dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggambar garis fase dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggambar garis fase harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir perilaku akhir. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar garis fase kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir perilaku akhir untuk dipakai pada bab berikutnya, "Garis fase dan keputusan ambang". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir perilaku akhir dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menggambar garis fase, kekeliruan khas pembaca adalah tertukar antara latihan menggambar garis fase dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Peserta dapat mengenali bahwa solusi persamaan autonom skalar tidak dapat berosilasi periodik nonkonstan dalam kerangka standar solusi tunggal. Peserta juga dapat menilai gejala pada data yang menandakan bahwa satu variabel keadaan dan laju yang hanya bergantung pada keadaan mungkin tidak cukup.</p>
+  <h4>Poin bahasan</h4><p>Pada garis fase satu dimensi, setiap selang di antara titik seimbang memiliki satu arah gerak tetap: solusi meningkat atau menurun selama berada di sana. Solusi yang bergerak menuju titik seimbang tidak dapat berbalik arah di tengah selang tanpa mencapai keadaan tempat laju nol. Solusi periodik nonkonstan akan harus mencapai nilai maksimum dan minimum; di sana turunannya nol, sehingga nilainya merupakan titik seimbang. Dengan keunikan lintasan yang menjadi kerangka standar persamaan diferensial ini, solusi yang mencapai titik seimbang pada waktu tersebut harus tetap di sana, bertentangan dengan periodisitas nonkonstan. Karena itu, pola berulang seperti siklus konsentrasi dosis, osilasi biologis, atau naik-turun berkala tidak dapat diterangkan oleh y′ = f(y) saja. Model dapat memerlukan variabel tambahan, masukan bergantung waktu, keterlambatan, atau mekanisme lain.</p>
+  <h4>Definisi &amp; notasi</h4><p>Solusi periodik adalah solusi yang memenuhi y(t + T) = y(t) untuk suatu periode T &gt; 0 pada seluruh waktu yang relevan. Solusi konstan y(t) = y<sub>e</sub> adalah periodik untuk setiap T, tetapi bukan osilasi periodik nonkonstan. Model autonom skalar menggunakan satu variabel keadaan y dan laju f(y) yang tidak bergantung eksplisit pada t. Keunikan lintasan berarti dua solusi dengan keadaan sama pada waktu yang sama tidak bercabang menjadi lintasan berbeda; teori formalnya tidak dibuktikan di subbab ini.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk mengevaluasi kecocokan model: (1) identifikasi apakah data menunjukkan pengulangan naik-turun yang berkelanjutan; (2) periksa apakah nilai keadaan yang sama pada fase berbeda disertai arah perubahan berbeda; (3) bandingkan temuan itu dengan asumsi bahwa y′ hanya ditentukan oleh y; (4) jika arah yang berbeda pada y yang sama benar-benar ada, cari faktor yang tidak tercatat, misalnya waktu, dosis masukan, atau variabel keadaan lain; (5) nyatakan keterbatasan sebelum menafsirkan kecocokan model. Dalam model skalar autonom, pada nilai y yang sama f(y) selalu memberi laju yang sama, sehingga pola berulang dengan arah berlawanan tidak dapat diwakili.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan data konsentrasi suatu zat menunjukkan y = 5 pada dua waktu berbeda: pada satu waktu konsentrasi meningkat, sedangkan pada waktu lain menurun. Model autonom skalar y′ = f(y) memprediksi satu nilai laju f(5) untuk keadaan y = 5, sehingga tidak dapat sekaligus memberikan laju positif dan negatif pada keadaan yang sama. Jika pengukuran itu dapat dipercaya, setidaknya satu asumsi model tidak memadai, misalnya masukan obat berubah menurut waktu atau ada variabel lain yang memengaruhi eliminasi. Jika data memperlihatkan osilasi periodik nonkonstan, model satu dimensi ini juga tidak dapat menjelaskan siklus tersebut. Latihan terarah: suatu pengamatan berulang menunjukkan keadaan y = 2 dengan y′ &gt; 0 pada satu fase dan y′ &lt; 0 pada fase lain; apakah y′ = f(y) dapat menjelaskan kedua fase tanpa mengubah model? Jawaban: tidak, sebab pada y = 2 model menetapkan satu nilai f(2), bukan dua tanda yang berbeda; diperlukan faktor keadaan atau waktu tambahan.</p>
+  <h4>Batas Cakupan</h4><p>Kesimpulan tidak adanya osilasi periodik nonkonstan berlaku bagi persamaan autonom skalar dalam kerangka standar solusi tunggal, bukan bagi semua persamaan diferensial. Sistem dengan dua atau lebih variabel keadaan dapat memiliki perilaku periodik; model dengan masukan eksplisit waktu juga bukan autonom dalam bentuk ini. Subbab ini hanya menunjukkan alasan kecocokan model perlu diuji, tanpa membangun teori sistem yang lebih tinggi dimensinya.</p>
+  <h4>Keterkaitan</h4><p>Garis fase sangat efektif ketika satu variabel keadaan cukup: arah gerak dan titik seimbang langsung memberi gambaran perilaku jangka panjang. Namun, bila data menunjukkan siklus atau arah perubahan bergantung pada riwayat dan bukan hanya nilai y saat ini, keterbatasan bentuk autonom skalar harus dinyatakan. Keputusan memperluas model berada di luar analisis garis fase sederhana; pembaca tetap dapat memakai hasil bab ini sebagai tolok ukur awal bagi konsistensi model (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menggeneralisasi bahwa tidak ada persamaan diferensial yang dapat berosilasi, padahal larangan ini khusus untuk model autonom satu dimensi dengan lintasan tunggal. Kesalahan lain ialah memaksakan satu kurva f(y) pada data yang memberi laju berbeda untuk keadaan sama tanpa memeriksa masukan atau variabel tersembunyi. Fluktuasi terbatas atau data bising juga tidak otomatis membuktikan adanya osilasi periodik; pola perlu dibedakan dari variasi pengukuran.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 16: Garis fase dan keputusan ambang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis fase dan keputusan ambang sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menggunakan persamaan autonom orde satu dan garis fase untuk menerjemahkan titik seimbang, kestabilan, ambang, serta waktu tempuh menjadi keputusan praktis. Pembahasan dibatasi pada klasifikasi sederhana dan studi kasus konseptual dosis obat, tanpa membahas pembuktian teorema keberadaan atau keunikan, bifurkasi, maupun stabilitas nonlinier lanjutan.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Mengubah titik seimbang tak stabil menjadi batas peringatan dini</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menjelaskan cara membaca titik seimbang tak stabil sebagai ambang yang memisahkan arah perubahan keadaan sistem.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian garis fase dan keputusan ambang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam garis fase dan keputusan ambang</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis fase dan keputusan ambang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis fase dan keputusan ambang yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam garis fase dan keputusan ambang. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian garis fase dan keputusan ambang. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat mengidentifikasi titik seimbang tak stabil pada persamaan autonom, menentukan arah gerak di kedua sisinya, dan mengubah hasil itu menjadi batas peringatan dini yang dapat dipantau. Ambang bukan ramalan bahwa sistem pasti mengalami kerusakan, melainkan penanda bahwa perubahan kecil pada keadaan dapat mengarahkan lintasan ke wilayah perilaku yang berbeda.</p>
+  <h4>Poin bahasan</h4><p>Persamaan autonom orde satu ditulis y′ = f(y), dengan f tidak bergantung secara eksplisit pada waktu. Titik seimbang y<sub>e</sub> memenuhi f(y<sub>e</sub>) = 0. Garis fase diperoleh dengan menandai semua titik seimbang pada garis bilangan, lalu menentukan tanda f(y) pada setiap selang: panah ke kanan jika f(y) &gt; 0 dan ke kiri jika f(y) &lt; 0. Titik yang panahnya menjauh dari titik tersebut pada kedua sisi disebut tak stabil. Jika titik itu memisahkan keadaan yang bergerak ke arah hasil berbeda, titik tersebut dapat dipakai sebagai ambang operasional. (Boyce et al., 2017)</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk y′ = f(y), himpunan keadaan seimbang adalah {y: f(y) = 0}. Keadaan awal ditulis y(0) = y<sub>0</sub>. Ambang y<sub>c</sub> adalah titik seimbang tak stabil yang menjadi batas antara dua wilayah keadaan dengan arah evolusi berbeda. Istilah “peringatan dini” di sini berarti aturan pemantauan yang memicu perhatian ketika y mendekati y<sub>c</sub>; istilah ini tidak menyatakan adanya probabilitas kegagalan atau waktu pasti menuju kegagalan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membangun aturan ambang, tentukan akar f(y) = 0, urutkan akar pada garis bilangan, lalu uji tanda f pada satu titik dari setiap selang. Lengkapi diagram dengan panah sesuai tanda tersebut. Untuk akar sederhana, tanda yang berlawanan di kedua sisi menunjukkan panah menjauh atau mendekat; untuk akar berganda, tanda dapat sama sehingga uji tanda tetap diperlukan. Tetapkan batas peringatan y<sub>w</sub> pada sisi aman dari y<sub>c</sub>, misalnya y<sub>w</sub> = y<sub>c</sub> − δ untuk δ &gt; 0 ketika keadaan meningkat menuju ambang. Nilai δ harus ditetapkan sesuai ketelitian pengukuran dan kebutuhan operasional; tidak ditentukan hanya oleh persamaan diferensial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil y′ = y(y − 2), dengan y ≥ 0. Titik seimbangnya 0 dan 2. Pada 0 &lt; y &lt; 2, f(y) &lt; 0 sehingga y menurun; pada y &gt; 2, f(y) &gt; 0 sehingga y meningkat. Di sekitar 2, panah menjauh pada kedua sisi, jadi y<sub>c</sub> = 2 adalah ambang tak stabil. Keadaan awal y<sub>0</sub> = 1,8 bergerak turun, sedangkan y<sub>0</sub> = 2,2 bergerak naik. Jika aturan pemantauan menetapkan δ = 0,3, batas peringatannya y<sub>w</sub> = 1,7 untuk lintasan yang meningkat dari bawah; nilai ini memberi waktu untuk menilai keadaan sebelum mencapai 2, bukan jaminan bahwa sistem tetap aman. Latihan terarah: untuk persamaan yang sama, tentukan arah panah pada (−∞, 0), (0, 2), dan (2, ∞), lalu jelaskan mengapa tanda di kedua sisi 2 membuatnya menjadi ambang.</p>
+  <h4>Batas Cakupan</h4><p>Klasifikasi di sini bersifat lokal dan satu dimensi, berdasarkan tanda medan f(y). Ambang operasional yang diberi jarak δ merupakan keputusan pemantauan, bukan titik seimbang baru. Tidak dibahas bagaimana parameter berubah hingga jumlah atau jenis titik seimbang berubah, maupun jaminan perilaku bagi persamaan yang tidak memenuhi asumsi teori keberadaan dan keunikan.</p>
+  <h4>Keterkaitan</h4><p>Diagram fase dari subbab ini menjadi dasar untuk menilai jarak keadaan saat ini ke ambang, sebagaimana dibahas pada subbab B. Ambang dan arah panah juga membantu membaca akibat perubahan keadaan awal secara mendadak pada subbab C. (Boyce et al., 2017)</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut semua titik seimbang sebagai ambang, padahal titik stabil menarik lintasan dari kedua sisi dan tidak memisahkan arah menjauh. Kesalahan lain ialah menyimpulkan kestabilan hanya dari nilai f(y<sub>e</sub>) = 0, atau menganggap nilai y<sub>w</sub> sebagai ambang matematis. Untuk menentukan jenis titik, periksa tanda f pada kedua sisi; untuk menetapkan peringatan, nyatakan δ dan alasan operasionalnya secara terpisah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Menilai margin keamanan antara kondisi sistem saat ini dan titik kritis</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merumuskan margin keadaan sebagai jarak terhadap ambang dan membedakannya dari waktu yang diperlukan untuk mencapainya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian garis fase dan keputusan ambang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam garis fase dan keputusan ambang</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis fase dan keputusan ambang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis fase dan keputusan ambang. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menghitung selisih antara keadaan saat ini dan titik kritis, menafsirkan tanda selisih sesuai orientasi ambang, serta menjelaskan batas makna ukuran tersebut. Margin membantu membandingkan keadaan pada skala yang sama, tetapi tidak dengan sendirinya mengukur tingkat risiko atau laju mendekati ambang.</p>
+  <h4>Poin bahasan</h4><p>Untuk ambang atas y<sub>c</sub> dan keadaan saat ini y<sub>0</sub> &lt; y<sub>c</sub>, margin keadaan d = y<sub>c</sub> − y<sub>0</sub> bernilai positif. d = 0 berarti keadaan tepat pada ambang, sedangkan d &lt; 0 berarti keadaan telah melewatinya. Jika ambang bawah yang relevan, orientasi selisih harus dibalik agar nilai positif tetap menunjukkan jarak ke sisi aman. Satuan d sama dengan satuan y. Margin ternormalisasi dapat digunakan untuk perbandingan ketika rentang acuan yang bermakna tersedia, tetapi penyebutnya harus dinyatakan secara eksplisit. (Simmons, 2017)</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan y<sub>c</sub> adalah ambang atas dan y<sub>0</sub> nilai keadaan pada waktu pengamatan. Margin keadaan d = y<sub>c</sub> − y<sub>0</sub>. Jika tersedia skala acuan L &gt; 0, margin ternormalisasi dapat ditulis d/L; angka ini tak berdimensi. Margin geometris pada garis bilangan tidak sama dengan margin keselamatan yang mempertimbangkan ketidakpastian, keterlambatan pengukuran, atau konsekuensi. Unsur-unsur tersebut memerlukan informasi tambahan di luar persamaan deterministik sederhana.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan dahulu ambang dan sisi aman dari diagram fase. Hitung d dengan orientasi yang membuat d &gt; 0 berarti belum mencapai ambang. Laporkan y<sub>0</sub>, y<sub>c</sub>, d, satuannya, dan waktu pengamatan agar angka dapat ditafsirkan. Jika y′ &gt; 0 pada selang dari y<sub>0</sub> menuju y<sub>c</sub>, waktu tempuh pada model autonom dapat dihitung dengan T = ∫<sub>y₀</sub><sup>y<sub>c</sub></sup> 1/f(y) dy, selama f(y) positif dan integralnya bermakna. Jarak d saja tidak menentukan T: perubahan laju f dapat membuat waktu tempuh berbeda untuk margin yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gunakan y′ = (y − 1)(y − 4), dengan ambang atas y<sub>c</sub> = 4. Untuk keadaan saat ini y<sub>0</sub> = 3,2, margin keadaan adalah d = 4 − 3,2 = 0,8 satuan y. Pada selang 1 &lt; y &lt; 4, kedua faktor bertanda berlawanan sehingga f(y) &lt; 0; keadaan bergerak menjauhi 4 ke arah 1, bukan mendekatinya. Jadi margin positif menyatakan jarak, tetapi tidak berarti lintasan sedang menuju ambang. Sebagai pembanding, y<sub>0</sub> = 4,2 menghasilkan d = −0,2 dan f(4,2) = 0,2 × (−0,8) = −0,16, sehingga keadaan menurun menuju 4 dari atas. Latihan terarah: untuk keadaan y<sub>0</sub> = 4,5 pada model yang sama, hitung d dan tanda y′, lalu nyatakan arah geraknya relatif terhadap ambang.</p>
+  <h4>Batas Cakupan</h4><p>Margin yang dihitung adalah jarak pada variabel keadaan, bukan probabilitas aman, batas paparan klinis, atau ukuran risiko yang telah divalidasi. Rumus waktu tempuh hanya berlaku jika lintasan bergerak monoton pada selang integrasi dan f tidak nol di bagian dalamnya. Ketika lintasan mendekati titik seimbang, integral dapat membesar tanpa batas; karena itu waktu mencapai titik seimbang tidak boleh diasumsikan selalu berhingga.</p>
+  <h4>Keterkaitan</h4><p>Subbab A menyediakan cara mengidentifikasi titik kritis yang dipakai dalam perhitungan margin. Subbab C membahas bagaimana margin berubah ketika keadaan awal mengalami lonjakan, sementara subbab E menyarankan cara menampilkan margin pada diagram garis fase. (Simmons, 2017)</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan jarak yang besar dengan waktu tempuh yang panjang tanpa memeriksa f(y). Jangan pula menyatakan keadaan “aman” hanya karena d positif: arah panah, skala pengukuran, dan kriteria operasional tetap perlu diperiksa. Pada ambang bawah, penggunaan y<sub>c</sub> − y<sub>0</sub> tanpa mengubah orientasi dapat membuat tanda margin ditafsirkan terbalik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Analisis dampak gangguan mendadak (shock) yang menggeser y₀</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menelaah perubahan seketika pada keadaan awal dengan medan autonom tetap, serta membedakannya dari perubahan parameter atau titik seimbang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian garis fase dan keputusan ambang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam garis fase dan keputusan ambang</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis fase dan keputusan ambang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis fase dan keputusan ambang diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini garis fase dan keputusan ambang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan garis fase dan keputusan ambang dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menggambarkan shock sebagai lompatan pada y<sub>0</sub>, menentukan posisi keadaan sesudah shock pada garis fase yang sama, dan menyimpulkan arah evolusi berikutnya dari tanda f. Analisis ini menjaga perbedaan antara gangguan pada keadaan dan gangguan yang mengubah hukum dinamika.</p>
+  <h4>Poin bahasan</h4><p>Shock ideal dimodelkan sebagai perubahan sesaat dari y<sub>0</sub><sup>−</sup> menjadi y<sub>0</sub><sup>+</sup> = y<sub>0</sub><sup>−</sup> + Δ, dengan Δ menyatakan besar dan arah lompatan. Jika parameter dan fungsi f tidak berubah, titik seimbang serta panah garis fase tetap sama; yang berubah hanya posisi awal setelah lompatan. Lintasan sesudah shock bergerak menurut tanda f pada posisi baru. Lompatan dapat membawa keadaan melintasi titik seimbang tak stabil sehingga arah evolusi jangka lanjut berbeda, meskipun model dinamiknya tidak berubah. (Trench, 2013)</p>
+  <h4>Definisi &amp; notasi</h4><p>Keadaan sebelum shock ditulis y<sub>0</sub><sup>−</sup>, keadaan sesudahnya y<sub>0</sub><sup>+</sup>, dan besar lompatan Δ = y<sub>0</sub><sup>+</sup> − y<sub>0</sub><sup>−</sup>. Model sebelum dan sesudah shock adalah y′ = f(y), dengan fungsi yang sama pada kedua sisi waktu kejadian. Jika gangguan mengubah parameter λ sehingga persamaan menjadi y′ = f(y; λ), peristiwa itu bukan sekadar pergeseran y<sub>0</sub>; garis fase mungkin ikut berubah dan perlu dianalisis ulang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai y<sub>0</sub><sup>−</sup> pada garis fase, lakukan lompatan Δ untuk memperoleh y<sub>0</sub><sup>+</sup>, lalu identifikasi selang yang memuat posisi baru. Gunakan tanda f pada selang itu untuk menentukan arah gerak sesudah shock dan titik seimbang yang mungkin didekati. Hitung margin sesudah gangguan dengan rumus yang orientasinya sesuai ambang. Dalam kasus ambang atas y<sub>c</sub>, d<sup>+</sup> = y<sub>c</sub> − y<sub>0</sub><sup>+</sup>. Model tidak menyatakan durasi shock; lompatan sesaat merupakan idealisasi yang perlu dibedakan dari perubahan bertahap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil y′ = y(2 − y), yang mempunyai titik seimbang 0 dan 2. Untuk 0 &lt; y &lt; 2, f(y) &gt; 0; untuk y &gt; 2, f(y) &lt; 0. Dengan demikian, lintasan positif di kedua sisi 2 bergerak menuju 2. Jika y<sub>0</sub><sup>−</sup> = 1,5 dan shock Δ = 0,8, maka y<sub>0</sub><sup>+</sup> = 2,3. Karena f(2,3) = 2,3(−0,3) = −0,69, keadaan sesudah shock menurun menuju 2. Jika shock sebaliknya Δ = −1,7 dari keadaan sebelum yang sama, keadaan baru menjadi −0,2; f(−0,2) = (−0,2)(2,2) = −0,44 sehingga keadaan menurun lebih jauh pada model matematis tersebut. Perilaku untuk keadaan negatif hanya bermakna jika domain dan interpretasi variabel memang mengizinkannya. Latihan terarah: mulai dari y<sub>0</sub><sup>−</sup> = 1,2 dengan shock Δ = 1, tentukan y<sub>0</sub><sup>+</sup>, tanda turunannya, dan titik seimbang yang didekati.</p>
+  <h4>Batas Cakupan</h4><p>Shock diperlakukan sebagai lompatan ideal pada satu variabel keadaan; tidak dimodelkan mekanisme fisik gangguan, durasi, atau respons impuls. Tidak ada perubahan parameter dalam contoh ini. Jika shock membawa keadaan keluar dari domain bermakna, kesimpulan matematis harus dibatasi pada domain persamaan dan tidak boleh langsung ditafsirkan secara fisik.</p>
+  <h4>Keterkaitan</h4><p>Margin sebelum dan sesudah shock dapat dibandingkan menggunakan konsep subbab B. Jika gangguan justru mengubah parameter atau ambang, analisis intervensinya berbeda dari pergeseran keadaan awal dan perlu mengikuti pembedaan pada subbab D. (Trench, 2013)</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan penting ialah menggambar ulang titik seimbang setelah shock keadaan, padahal f dan parameternya tetap. Kesalahan lain ialah menganggap lompatan itu sendiri sebagai lintasan solusi yang berlangsung kontinu atau menyimpulkan arah pascagangguan dari arah sebelum shock. Gunakan y<sub>0</sub><sup>+</sup> untuk memulai analisis sesudah kejadian dan periksa tanda f di posisi tersebut.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Membandingkan intervensi pengurangan parameter vs pemulihan keadaan awal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan perubahan parameter yang menggeser ambang dengan tindakan yang hanya mengubah keadaan saat ini.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian garis fase dan keputusan ambang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam garis fase dan keputusan ambang</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis fase dan keputusan ambang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis fase dan keputusan ambang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar garis fase", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis fase dan keputusan ambang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan intervensi pada struktur persamaan dari pemulihan keadaan awal, serta menilai dampak keduanya pada garis fase. Perbandingan ini mencegah anggapan bahwa setiap pengurangan parameter pasti memperbesar keamanan; arah manfaatnya bergantung pada posisi parameter dalam f.</p>
+  <h4>Poin bahasan</h4><p>Perubahan keadaan mengubah y<sub>0</sub> tetapi mempertahankan f dan titik seimbang. Perubahan parameter mengubah f(y; λ), sehingga titik seimbang, arah panah, atau laju dapat berubah. Karena itu, istilah “mengurangi parameter” belum cukup untuk menentukan dampak: parameter harus dikaitkan dengan model dan tanda pengaruhnya terhadap ambang. Dalam contoh di bawah, menaikkan parameter a menjauhkan ambang tak stabil dari keadaan nol dan memperluas selang keadaan positif yang mengarah kembali ke nol; memulihkan keadaan dari atas ambang ke bawahnya juga mengubah hasil lintasan pada model baru tersebut. (Ross, 1984)</p>
+  <h4>Definisi &amp; notasi</h4><p>Pertimbangkan model y′ = y(y − a)(b − y), dengan 0 &lt; a &lt; b dan keadaan y ≥ 0. Parameter a menentukan ambang tak stabil, sedangkan b adalah titik seimbang lain. Intervensi parameter mengganti a dengan nilai baru tanpa harus mengubah y saat itu. Pemulihan keadaan berarti mengubah y menjadi nilai lain dengan a dan b tetap. Keduanya dapat diterapkan bersama, tetapi efek masing-masing sebaiknya dianalisis terpisah terlebih dahulu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk 0 &lt; a &lt; b, akar model adalah 0, a, dan b. Pada 0 &lt; y &lt; a, hasil kali bertanda negatif sehingga panah ke kiri; pada a &lt; y &lt; b, hasil kali positif sehingga panah ke kanan; pada y &gt; b, hasil kali negatif sehingga panah ke kiri. Maka 0 dan b menarik pada domain positif, sedangkan a menolak. Jika keadaan saat ini y<sub>0</sub> &gt; a, menaikkan a hingga a′ &gt; y<sub>0</sub> menempatkan keadaan di bawah ambang baru dan mengubah arah turun; mengembalikan y ke nilai di bawah a menghasilkan arah turun pada parameter lama. Untuk memilih tindakan, hitung ulang akar dan tanda f sesudah setiap perubahan, lalu bandingkan perubahan margin serta konsekuensi operasionalnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan b = 5, a = 2, dan y<sub>0</sub> = 2,5. Karena a &lt; y<sub>0</sub> &lt; b, y′ = 2,5(0,5)(2,5) = 3,125 &gt; 0, sehingga keadaan meningkat menuju 5. Intervensi parameter dengan menaikkan a menjadi 3, sementara y tetap 2,5, menempatkan keadaan pada 0 &lt; y &lt; a; sekarang y′ = 2,5(−0,5)(2,5) = −3,125 dan keadaan menurun menuju 0. Sebagai alternatif, mempertahankan a = 2 tetapi memulihkan keadaan ke y = 1 memberi y′ = 1(−1)(4) = −4, juga mengarahkan keadaan menuju 0. Kedua hitungan menunjukkan arah awal yang sama, tetapi tidak menyatakan bahwa biaya, kelayakan, atau seluruh lintasan intervensinya setara. Latihan terarah: untuk b = 6, a = 2, dan y<sub>0</sub> = 3, tentukan tanda y′; bandingkan dengan perubahan a menjadi 4 tanpa mengubah y<sub>0</sub>, lalu nyatakan arah gerak pada kedua keadaan.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan hanya menggunakan tanda medan dan titik seimbang untuk satu model polinomial sederhana pada 0 &lt; a &lt; b. Tidak dibahas cara mengestimasi parameter, kendala penerapan, biaya, atau respons terhadap perubahan parameter yang berlangsung terhadap waktu. Perubahan a yang melintasi batas parameter yang dinyatakan dapat mengubah struktur titik seimbang dan berada di luar analisis contoh ini.</p>
+  <h4>Keterkaitan</h4><p>Subbab A menjelaskan arti ambang tak stabil a, sedangkan subbab B menyediakan ukuran jarak keadaan terhadap ambang tersebut. Untuk gangguan yang mengubah y tanpa mengubah a, gunakan pembedaan shock pada subbab C. Diagram rekomendasi pada subbab E merangkum dua jenis tindakan ini tanpa menyamakan keduanya. (Ross, 1984)</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa mengurangi parameter selalu menurunkan keadaan atau memperbesar margin; periksa bentuk f dan posisi parameter pada akar. Jangan pula menyebut perubahan keadaan sebagai pergeseran ambang. Setiap intervensi perlu dinilai dengan persamaan pascaintervensi, keadaan awal pascaintervensi, serta arah panah yang sesuai.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menggambar garis fase</h3></summary>
-
+  <summary><h3>E. Menyusun ringkasan rekomendasi berbasis diagram garis fase</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menyatukan titik seimbang, margin, arah gerak, shock, dan pilihan tindakan menjadi ringkasan keputusan yang dapat dibaca dari diagram garis fase.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar garis fase secara tepat dalam rangkaian garis fase dan keputusan ambang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menggambar garis fase tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar garis fase dalam garis fase dan keputusan ambang</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar garis fase, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — latihan menggambar garis fase — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis fase dan keputusan ambang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar garis fase.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar garis fase, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis fase dan keputusan ambang yang memuat latihan menggambar garis fase: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada latihan menggambar garis fase baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar garis fase diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar garis fase, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini garis fase dan keputusan ambang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar garis fase kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar garis fase ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca dapat menyajikan rekomendasi ringkas yang dapat ditelusuri kembali ke persamaan dan tanda f. Rekomendasi yang baik menyebut keadaan, ambang, arah evolusi, asumsi model, dan tindakan yang dipertimbangkan tanpa menyamarkan ketidakpastian atau mengklaim lebih dari yang ditunjukkan diagram.</p>
+  <h4>Poin bahasan</h4><p>Diagram garis fase menjadi ringkasan kualitatif: titik seimbang menunjukkan keadaan tetap, panah menunjukkan arah evolusi, dan penanda khusus dapat menunjukkan keadaan saat ini, ambang peringatan, serta keadaan sesudah shock. Rekomendasi perlu memisahkan hasil matematis dari keputusan operasional. Hasil matematis mencakup tanda f, kestabilan sederhana, dan margin; keputusan operasional menentukan batas pemantauan atau tindakan berdasarkan informasi tambahan. Dalam studi kasus dosis obat, y dapat mewakili kadar obat dalam model sederhana, tetapi garis fase tidak menetapkan dosis aman, jadwal pemberian, atau keputusan klinis individual. (Boyce et al., 2017)</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram fase adalah garis bilangan yang memuat titik seimbang dan arah panah untuk persamaan autonom tertentu. y<sub>0</sub> menandai keadaan saat ini, y<sub>c</sub> ambang tak stabil jika ada, y<sub>w</sub> batas peringatan operasional, dan d margin yang didefinisikan dengan orientasi jelas. Untuk contoh kadar obat, y adalah kadar dalam satuan konsentrasi yang dipilih; model tetap merupakan penyederhanaan, bukan panduan terapi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun ringkasan dalam urutan berikut: tulis persamaan serta domain keadaan; cari akar f(y) = 0; beri tanda f pada setiap selang dan gambar panah; klasifikasikan titik dengan panah di kedua sisinya; tandai y<sub>0</sub> dan hitung margin terhadap ambang relevan; jika terjadi shock, tandai y<sub>0</sub><sup>+</sup> dan analisis arah baru; jika parameter diubah, buat diagram pascaintervensi tersendiri. Akhiri dengan rekomendasi bersyarat yang menyatakan tindakan, alasan berbasis arah panah, serta batas informasi yang belum dimodelkan. Waktu tempuh hanya dicantumkan bila integral ∫ dy/f(y) pada lintasan yang dimaksud dapat ditafsirkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk ilustrasi konseptual dosis obat, misalkan x ≥ 0 adalah kadar ternormalisasi dan x′ = x(1 − x/4). Akar pada domain tersebut adalah 0 dan 4. Untuk 0 &lt; x &lt; 4, x′ &gt; 0; untuk x &gt; 4, x′ &lt; 0, sehingga panah mengarah menuju 4 dari kedua sisi positif. Jika kadar saat ini x<sub>0</sub> = 3, margin geometris ke titik seimbang 4 adalah 1 satuan ternormalisasi, tetapi 4 bukan ambang tak stabil: titik itu stabil. Ringkasan yang tepat menyatakan bahwa, menurut model ini, kadar positif bergerak menuju 4; model tidak menetapkan apakah 4 aman secara klinis. Latihan terarah: untuk x<sub>0</sub> = 5 pada persamaan yang sama, hitung x′, tentukan arah gerak, dan tulis satu kalimat rekomendasi yang tidak menyebut 4 sebagai ambang tak stabil.</p>
+  <h4>Batas Cakupan</h4><p>Diagram satu dimensi menghilangkan variasi antarindividu, penyerapan dan eliminasi yang berubah terhadap waktu, dosis berulang, interaksi obat, serta ketidakpastian pengukuran. Contoh hanya melatih pembacaan persamaan autonom, bukan memberikan saran dosis atau pengganti penilaian tenaga kesehatan. Jika model nyata bergantung eksplisit pada waktu atau melibatkan beberapa variabel, garis fase satu dimensi tidak cukup untuk menggambarkan seluruh dinamika.</p>
+  <h4>Keterkaitan</h4><p>Format ringkasan ini menggabungkan ambang peringatan dari subbab A, margin dari subbab B, perubahan keadaan karena shock dari subbab C, dan pembedaan intervensi parameter serta keadaan dari subbab D. Dengan menyatakan asumsi dan batas cakupan, diagram berfungsi sebagai alat penalaran, bukan sebagai keputusan otomatis. (Boyce et al., 2017)</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut titik seimbang stabil sebagai ambang tak stabil hanya karena nilainya dianggap penting. Jangan pula mengubah hasil kualitatif menjadi rekomendasi klinis, menyembunyikan satuan margin, atau menyatukan diagram sebelum dan sesudah perubahan parameter. Pastikan rekomendasi sesuai dengan arah panah, menyatakan apakah keadaan sedang mendekati atau menjauhi titik kritis, dan memisahkan kesimpulan model dari keputusan yang memerlukan bukti tambahan.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik seimbang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian garis fase dan keputusan ambang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik seimbang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam garis fase dan keputusan ambang</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik seimbang, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — memeriksa titik seimbang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis fase dan keputusan ambang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik seimbang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik seimbang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis fase dan keputusan ambang yang memuat memeriksa titik seimbang: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada memeriksa titik seimbang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik seimbang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik seimbang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis fase dan keputusan ambang. Ruang subbab sebelumnya ("Latihan menggambar garis fase") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar garis fase" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal garis fase dan keputusan ambang untuk dipakai pada bab berikutnya, "Gabungan parameter dan kestabilan". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 17: Gabungan parameter dan kestabilan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui membaca soal; Menggambar; Menganalisis; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan parameter dan kestabilan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menyatukan analisis titik seimbang, garis fase, dan kestabilan melalui model populasi, reaksi, serta pendinginan. Pembahasan dibatasi pada persamaan autonom orde satu dan persiapan konseptual; teori keberadaan dan keunikan serta analisis bifurkasi lanjutan tidak dikembangkan di sini.</p>
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
-
+  <summary><h3>A. Latihan terpadu model logistik dengan pemanenan proporsional vs konstan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membandingkan pengaruh dua bentuk pemanenan pada titik seimbang dan kestabilan populasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan parameter dan kestabilan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca soal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca soal dalam gabungan parameter dan kestabilan</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca soal dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (membaca soal) diurai lebih dulu, sebab kekeliruan pada gabungan parameter dan kestabilan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca soal bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca soal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan parameter dan kestabilan diambil kasus yang memuat membaca soal, lalu membaca soal dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca soal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca soal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan parameter dan kestabilan. Ruang subbab berikutnya ("Menggambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan parameter dan kestabilan. Ke depan, hasilnya diteruskan ke "Menggambar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gabungan parameter dan kestabilan dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung dan mengklasifikasikan titik seimbang untuk model logistik dengan pemanenan proporsional maupun konstan, serta menafsirkan ambang panen konstan dari garis fase. Model dipahami pada domain populasi P ≥ 0; hasil aljabar di luar domain tersebut tidak otomatis memiliki makna biologis.</p>
+  <h4>Poin bahasan</h4><p>Tanpa panen, pertumbuhan logistik memiliki laju intrinsik r &gt; 0 dan kapasitas dukung K &gt; 0. Panen proporsional mengurangi laju per kapita sebesar h, sehingga laju panen totalnya hP. Panen konstan mengurangi populasi dengan laju tetap H, selama model masih berlaku secara fisik. Keduanya berbeda secara struktural: hP lenyap saat P = 0, sedangkan H tidak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk pemanenan proporsional, P′ = f(P) = rP(1 − P/K) − hP = P[(r − h) − (r/K)P]. Titik seimbang memenuhi f(P) = 0. Untuk 0 ≤ h &lt; r, titik seimbangnya P = 0 dan P* = K(1 − h/r); turunan f′(P) = (r − h) − 2rP/K. Untuk panen konstan, P′ = g(P) = rP(1 − P/K) − H, dengan H ≥ 0. Ambang H<sub>c</sub> = rK/4 adalah nilai maksimum pertumbuhan logistik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada model proporsional, evaluasi f′ pada setiap titik seimbang: f′(0) = r − h dan f′(P*) = −(r − h). Maka, untuk 0 ≤ h &lt; r, P = 0 tidak stabil dan P* stabil; saat h = r keduanya menyatu di 0 dan turunan pertama bernilai nol, sehingga uji linear sederhana tidak memutuskan kestabilan. Pada model konstan, selesaikan persamaan kuadrat (r/K)P² − rP + H = 0. Jika 0 &lt; H &lt; H<sub>c</sub>, akar-akarnya P<sub>−</sub> = (K/2)[1 − √(1 − 4H/(rK))] dan P<sub>+</sub> = (K/2)[1 + √(1 − 4H/(rK))]. Karena g′(P) = r − 2rP/K, P<sub>−</sub> tidak stabil dan P<sub>+</sub> stabil. Untuk H &gt; H<sub>c</sub>, tidak ada titik seimbang riil; laju g(P) negatif pada seluruh P ≥ 0. Untuk H = H<sub>c</sub>, terdapat akar ganda P = K/2 dan uji turunan pertama memberikan nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil r = 0,8 per tahun dan K = 100 satuan populasi. Dengan panen proporsional h = 0,2 per tahun, P′ = P(0,6 − 0,008P). Titik seimbangnya 0 dan 75. Nilai f′(0) = 0,6 &gt; 0 menunjukkan titik 0 tidak stabil, sedangkan f′(75) = −0,6 &lt; 0 menunjukkan 75 stabil. Dengan panen konstan H = 12,5 satuan per tahun, H<sub>c</sub> = 20, sehingga ada dua titik seimbang: P<sub>−</sub> = 50(1 − √0,375) ≈ 19,38 dan P<sub>+</sub> = 50(1 + √0,375) ≈ 80,62. Turunannya masing-masing sekitar 0,49 dan −0,49, sehingga akar rendah tidak stabil dan akar tinggi stabil. Di antara kedua akar, g(P) &gt; 0; di bawah akar rendah dan di atas akar tinggi, g(P) &lt; 0. Latihan terarah: untuk parameter yang sama, hitung titik seimbang dan klasifikasikan model panen proporsional h = 0,8 per tahun; periksa secara khusus mengapa kasus ini berbeda dari h &lt; r.</p>
+  <h4>Batas Cakupan</h4><p>Hasil klasifikasi memakai tanda laju dan turunan lokal pada persamaan autonom. Model panen konstan dapat memprediksi P′ &lt; 0 ketika populasi sangat kecil; penghentian panen atau batas P = 0 memerlukan aturan model tambahan dan tidak diasumsikan di sini. Kasus akar ganda dibahas sebagai ambang, bukan sebagai kajian bifurkasi.</p>
+  <h4>Keterkaitan</h4><p>Perbandingan ini menunjukkan bahwa parameter panen mengubah jumlah dan sifat titik seimbang. Cara membaca tanda f(P) di setiap interval akan dipakai kembali pada model konsentrasi dan suhu, sedangkan konsep ambang menjadi bekal untuk mengenali pertanyaan yang kelak dibahas lebih mendalam dalam rumpun 06 (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan hP dengan H: yang pertama bergantung pada populasi, yang kedua konstan. Jangan mengklasifikasikan akar hanya dari nilai P; gunakan tanda turunan atau tanda laju pada kedua sisinya. Pastikan pula bahwa akar yang ditafsirkan secara fisik memenuhi P ≥ 0, dan jangan menerapkan uji turunan pertama secara meyakinkan ketika turunannya nol.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menggambar</h3></summary>
-
+  <summary><h3>B. Latihan terpadu reaksi kimia orde dua dan titik kesetimbangan konsentrasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memakai laju reaksi orde dua untuk menganalisis konsentrasi seimbang dalam sistem dengan pasokan konstan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar secara tepat dalam rangkaian gabungan parameter dan kestabilan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menggambar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar dalam gabungan parameter dan kestabilan</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menggambar, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — menggambar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan parameter dan kestabilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menggambar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menggambar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan parameter dan kestabilan yang memuat menggambar: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada menggambar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menggambar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menggambar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan parameter dan kestabilan. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, menggambar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menggambar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan suku reaksi orde dua dengan arah perubahan konsentrasi, menemukan titik seimbang yang layak secara fisik, dan menguji kestabilannya tanpa menganggap bahwa setiap keadaan setimbang merupakan keadaan awal yang sama.</p>
+  <h4>Poin bahasan</h4><p>Misalkan zat A dipasok ke suatu sistem pada laju tetap s dan dikonsumsi melalui reaksi yang lajunya sebanding dengan kuadrat konsentrasinya. Model tercampur sempurna yang paling sederhana adalah C′ = s − kC², dengan C konsentrasi, s ≥ 0 laju pasokan, dan k &gt; 0 konstanta laju efektif. Suku kC² menyatakan konsumsi orde dua; suku s mewakili pasokan, bukan bagian dari hukum laju reaksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsentrasi memenuhi C ≥ 0. Jika s &gt; 0, titik seimbang positif C* = √(s/k) memenuhi s − k(C*)² = 0. Turunan laju adalah f′(C) = −2kC; pada C* nilainya −2k√(s/k) &lt; 0, sehingga titik seimbang itu stabil secara lokal. Jika s = 0, titik seimbang fisik adalah C = 0, dengan laju C′ = −kC²; karena turunannya di nol sama dengan nol, klasifikasi perlu didasarkan langsung pada tanda laju.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk s &gt; 0, f(C) &gt; 0 ketika 0 ≤ C &lt; C* dan f(C) &lt; 0 ketika C &gt; C*. Garis fase dengan demikian mengarahkan keadaan positif menuju C*. Pemisahan variabel memberikan bentuk implisit k(C*)tanh(kC*t + A) = kC(t), atau, dengan penulisan yang lebih langsung, C(t) = C* tanh(√(sk)t + artanh(C<sub>0</sub>/C*)) untuk 0 ≤ C<sub>0</sub> &lt; C*. Untuk C<sub>0</sub> &gt; C*, solusinya dapat ditulis C(t) = C* coth(√(sk)t + arccoth(C<sub>0</sub>/C*)). Kedua rumus memenuhi C(0) = C<sub>0</sub> dan memperlihatkan pendekatan menuju C*. Tidak diperlukan rumus eksplisit untuk mengklasifikasikan kestabilan; tanda f pada setiap sisi sudah cukup. Jika s = 0, untuk C<sub>0</sub> &gt; 0 diperoleh C(t) = C<sub>0</sub>/(1 + kC<sub>0</sub>t), yang turun menuju nol, sehingga nol stabil pada domain C ≥ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil s = 0,18 mol L<sup>−1</sup> jam<sup>−1</sup> dan k = 0,02 L mol<sup>−1</sup> jam<sup>−1</sup>. Maka C* = √(0,18/0,02) = 3 mol L<sup>−1</sup>, dan f′(3) = −2(0,02)(3) = −0,12 jam<sup>−1</sup>, sehingga titik seimbang stabil. Pada C = 1, C′ = 0,18 − 0,02 = 0,16 mol L<sup>−1</sup> jam<sup>−1</sup>; pada C = 5, C′ = 0,18 − 0,50 = −0,32 mol L<sup>−1</sup> jam<sup>−1</sup>. Tanda tersebut mengonfirmasi arah menuju 3 dari kedua sisi. Latihan terarah: dengan s yang sama dan k = 0,045 L mol<sup>−1</sup> jam<sup>−1</sup>, tentukan C* dan nilai f′(C*), lalu nyatakan arah gerak untuk konsentrasi awal 1 mol L<sup>−1</sup> dan 4 mol L<sup>−1</sup>.</p>
+  <h4>Batas Cakupan</h4><p>Model menganggap volume, laju pasokan, dan konstanta laju tetap, serta mengabaikan tahap reaksi antara, difusi, dan perubahan suhu. Model tidak membuktikan hukum laju untuk suatu reaksi nyata; hukum tersebut harus ditetapkan dari konteks eksperimen atau asumsi kimia yang sesuai.</p>
+  <h4>Keterkaitan</h4><p>Persamaan ini memperlihatkan bahwa istilah nonlinier C² tidak menghalangi analisis garis fase yang sederhana. Bentuknya sebanding dengan model lain dalam bab ini: titik seimbang dicari dari f(C) = 0, lalu kestabilan ditentukan dari tanda laju atau turunannya (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut C* = √(s/k) sebagai laju reaksi; besaran itu adalah konsentrasi. Periksa satuan agar s/k berdimensi konsentrasi kuadrat. Jangan pula menyimpulkan ketidakstabilan di C = 0 saat s = 0 hanya karena f′(0) = 0; uji tanda menunjukkan C′ &lt; 0 untuk setiap C &gt; 0.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menganalisis</h3></summary>
-
+  <summary><h3>C. Latihan terpadu rangkaian pendinginan nonlinier radiasi–konveksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menganalisis suhu benda yang berubah akibat gabungan kehilangan panas konveksi dan radiasi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian gabungan parameter dan kestabilan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menganalisis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam gabungan parameter dan kestabilan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganalisis, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (menganalisis) diurai lebih dulu, sebab kekeliruan pada gabungan parameter dan kestabilan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganalisis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganalisis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan parameter dan kestabilan yang memuat menganalisis: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada menganalisis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganalisis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganalisis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan parameter dan kestabilan. Ruang subbab sebelumnya ("Menggambar") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun model suhu autonom yang memuat suku radiasi pangkat empat, mengidentifikasi suhu seimbang, dan menggunakan garis fase serta turunan untuk menyatakan kestabilannya.</p>
+  <h4>Poin bahasan</h4><p>Untuk benda dengan suhu seragam T dan lingkungan bersuhu tetap T<sub>a</sub>, pendinginan konveksi mengikuti beda suhu, sedangkan pertukaran radiasi bergantung pada pangkat empat suhu mutlak. Model kapasitas termal terkumpul adalah T′ = −a(T − T<sub>a</sub>) − b[(T + 273,15)<sup>4</sup> − (T<sub>a</sub> + 273,15)<sup>4</sup>], dengan waktu dalam menit, suhu T dan T<sub>a</sub> dalam °C, a &gt; 0 dalam menit<sup>−1</sup>, dan b &gt; 0 dalam menit<sup>−1</sup> K<sup>−3</sup>. Konversi ke suhu mutlak diperlukan pada suku radiasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang memenuhi f(T*) = 0. Dengan T<sub>K</sub> = T + 273,15 dan T<sub>aK</sub> = T<sub>a</sub> + 273,15, fungsi laju dapat difaktorkan menjadi f(T) = −(T − T<sub>a</sub>)[a + b(T<sub>K</sub> + T<sub>aK</sub>)(T<sub>K</sub>² + T<sub>aK</sub>²)]. Untuk suhu mutlak positif, faktor dalam kurung positif. Jadi satu-satunya titik seimbang adalah T* = T<sub>a</sub>, dan laju bertanda positif di bawahnya serta negatif di atasnya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Turunan laju adalah f′(T) = −a − 4b(T + 273,15)<sup>3</sup>. Pada T = T<sub>a</sub>, f′(T<sub>a</sub>) = −a − 4bT<sub>aK</sub><sup>3</sup> &lt; 0, sehingga suhu lingkungan merupakan titik seimbang stabil. Langkah analisisnya ialah menetapkan tanda pada domain suhu mutlak yang masuk akal, memfaktorkan selisih pangkat empat untuk melihat tanda, kemudian memeriksa turunan di titik seimbang. Model ini hanya memuat pendinginan atau pemanasan menuju lingkungan; tidak ada sumber panas eksternal yang bergantung pada T.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil T<sub>a</sub> = 20 °C, a = 0,04 menit<sup>−1</sup>, dan b = 10<sup>−10</sup> menit<sup>−1</sup> K<sup>−3</sup>. Suhu seimbang ialah 20 °C. Karena T<sub>aK</sub> = 293,15 K, f′(20) = −0,04 − 4(10<sup>−10</sup>)(293,15)<sup>3</sup> ≈ −0,05049 menit<sup>−1</sup>; tandanya negatif, sesuai kestabilan. Pada T = 30 °C, selisih suhu bernilai positif dan kedua suku kehilangan panas bernilai negatif, sehingga T′ &lt; 0. Pada T = 10 °C, keduanya bernilai positif, sehingga T′ &gt; 0. Latihan terarah: untuk T<sub>a</sub> = 25 °C, a = 0,03 menit<sup>−1</sup>, dan b = 2 × 10<sup>−10</sup> menit<sup>−1</sup> K<sup>−3</sup>, tentukan suhu seimbang dan hitung f′ di sana hingga tiga angka penting.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi suhu seragam mengabaikan gradien suhu dalam benda, dan parameter efektif diperlakukan konstan. Persamaan memakai lingkungan tetap serta koefisien konveksi dan radiasi positif; pemanasan internal, perubahan fase, dan dinamika lingkungan berada di luar model ini.</p>
+  <h4>Keterkaitan</h4><p>Berbeda dari model logistik, kestabilan di sini muncul karena mekanisme kehilangan panas yang selalu mengembalikan suhu ke lingkungan. Namun alat analisisnya sama: persamaan autonom T′ = f(T), titik nol f, turunan lokal, serta tanda laju di kedua sisi (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan memasukkan suhu Celsius langsung ke pangkat empat radiasi. Jangan menghilangkan tanda negatif pada suku kehilangan panas atau menganggap kestabilan hanya dari nilai f′ tanpa memastikan titik yang diuji benar-benar memenuhi f(T*) = 0. Perhatikan pula bahwa b memiliki satuan yang berbeda dari a karena mengalikan pangkat tiga suhu.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Audit silang hasil linearisasi dengan pengamatan tanda garis fase</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memberikan pemeriksaan konsistensi antara turunan lokal di titik seimbang dan arah gerak pada garis fase.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan parameter dan kestabilan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam gabungan parameter dan kestabilan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan parameter dan kestabilan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan parameter dan kestabilan yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan parameter dan kestabilan. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Memeriksa titik seimbang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik seimbang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengaudit klasifikasi kestabilan dengan dua cara yang saling melengkapi: tanda f′(x*) untuk titik hiperbolik dan tanda f(x) pada interval di sekitar titik seimbang.</p>
+  <h4>Poin bahasan</h4><p>Untuk persamaan autonom x′ = f(x), titik seimbang x* memenuhi f(x*) = 0. Linearisasi lokal menggunakan y = x − x* dan pendekatan y′ ≈ f′(x*)y. Jika f′(x*) &lt; 0, gangguan kecil di kedua sisi diarahkan kembali; jika f′(x*) &gt; 0, gangguan kecil menjauh. Garis fase memeriksa arah itu secara langsung melalui tanda f(x). Kesimpulan dari kedua pemeriksaan harus cocok pada titik hiperbolik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang hiperbolik dalam konteks satu dimensi berarti f′(x*) ≠ 0. Tanda panah pada garis fase mengikuti x′: tanda positif berarti gerak ke kanan dan tanda negatif berarti gerak ke kiri. Kestabilan lokal menyangkut keadaan awal yang cukup dekat, bukan klaim bahwa setiap keadaan awal pada seluruh domain akan menuju titik tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk audit, cari semua akar f(x) = 0; urutkan akar pada garis bilangan; tentukan tanda f pada satu titik uji di setiap interval; gambar arah gerak; lalu bandingkan arah di kiri dan kanan setiap akar dengan tanda f′(x*). Panah menuju titik dari kedua sisi menunjukkan stabilitas asimtotik lokal, panah menjauhi titik dari kedua sisi menunjukkan ketidakstabilan, dan panah yang menuju hanya dari satu sisi menunjukkan kestabilan satu sisi pada domain yang ditinjau. Bila f′(x*) = 0, linearisasi tidak menetapkan klasifikasi; tanda nonlinier tetap harus diperiksa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil x′ = x(1 − x) pada domain riil. Akar-akarnya 0 dan 1. Turunannya f′(x) = 1 − 2x, sehingga f′(0) = 1 &gt; 0 dan f′(1) = −1 &lt; 0. Untuk x &lt; 0, f(x) &lt; 0; untuk 0 &lt; x &lt; 1, f(x) &gt; 0; dan untuk x &gt; 1, f(x) &lt; 0. Maka panah menjauhi 0 dari kedua sisi dan menuju 1 dari kedua sisi. Hasil garis fase tepat cocok dengan linearisasi: 0 tidak stabil dan 1 stabil. Sebagai pemeriksaan kasus batas, x′ = x² memiliki f′(0) = 0, tetapi f(x) &gt; 0 untuk x ≠ 0. Panah bergerak ke kanan pada kedua sisi; pada domain riil, 0 stabil dari kiri tetapi tidak stabil dari kanan, sehingga bukan stabil asimtotik dua sisi. Latihan terarah: audit x′ = (x − 2)(x + 1) dengan menentukan titik seimbang, tanda laju pada tiga interval, nilai turunan di tiap akar, dan klasifikasinya.</p>
+  <h4>Batas Cakupan</h4><p>Linearisasi dibahas sebagai uji kestabilan lokal sederhana, bukan sebagai pembuktian umum bagi semua sistem. Kasus turunan nol memerlukan pemeriksaan langsung atau alat tambahan; contoh yang diberikan hanya menunjukkan pentingnya tanda garis fase dan tidak memperluas pembahasan ke teori kestabilan nonlinier lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Audit silang ini menjadi pemeriksaan mutu bagi perhitungan pada tiga model sebelumnya. Ia juga memisahkan dua pertanyaan yang kerap tercampur: apakah titik seimbang ada, dan apakah solusi di dekatnya mendekat atau menjauh (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan f′(x*) = 0 dengan stabil atau tidak stabil; hasil itu hanya berarti uji linear tidak menentukan. Jangan pula menggunakan tanda f(x*) untuk menggambar arah, sebab pada titik seimbang nilainya selalu nol. Tanda harus diuji pada interval di kedua sisi, dengan domain dan batas fisik dinyatakan jelas.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa titik seimbang</h3></summary>
-
+  <summary><h3>E. Sintesis kesiapan menuju teori bifurkasi lanjutan (rumpun 06)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum cara membaca perubahan titik seimbang saat parameter berubah dan membatasi materi sebagai persiapan menuju rumpun 06.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik seimbang secara tepat dalam rangkaian gabungan parameter dan kestabilan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa titik seimbang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik seimbang dalam gabungan parameter dan kestabilan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa titik seimbang dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik seimbang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan parameter dan kestabilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa titik seimbang bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa titik seimbang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan parameter dan kestabilan diambil kasus yang memuat memeriksa titik seimbang, lalu memeriksa titik seimbang dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa titik seimbang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa titik seimbang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan parameter dan kestabilan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa titik seimbang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan parameter dan kestabilan untuk dipakai pada bab berikutnya, "Kajian kasus dosis obat berulang". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gabungan parameter dan kestabilan dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun alur analisis gabungan yang dapat diterapkan pada persamaan autonom orde satu, mengenali parameter ambang dari persamaan keseimbangan, serta membedakan pengamatan awal tersebut dari teori bifurkasi dan stabilitas nonlinier lanjutan.</p>
+  <h4>Poin bahasan</h4><p>Bentuk umum yang digunakan ialah x′ = f(x; μ), dengan μ parameter tetap selama satu lintasan solusi. Analisis dimulai dari akar f(x; μ) = 0, lalu klasifikasi kestabilan dilakukan untuk setiap nilai parameter yang dipilih. Ketika parameter berubah, akar dapat bergeser, muncul, atau menyatu; contoh panen konstan memperlihatkan ambang aljabar H<sub>c</sub> = rK/4. Pengamatan jumlah akar dan perubahan tanda memberi pertanyaan yang tepat untuk studi lanjutan, tetapi belum merupakan pembahasan lengkap tentang bifurkasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter μ adalah besaran yang tidak berubah terhadap waktu dalam satu model, sedangkan x adalah variabel keadaan yang berevolusi. Diagram keseimbangan secara konseptual memuat pasangan (μ, x*) yang memenuhi f(x*; μ) = 0. Nilai μ yang menandai perubahan jumlah akar, atau kondisi f = 0 bersama kondisi degenerasi seperti ∂f/∂x = 0, dapat menjadi petunjuk adanya ambang. Petunjuk tersebut tidak cukup, dengan sendirinya, untuk menyimpulkan jenis atau struktur bifurkasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan kerja berikut dalam narasi atau penyelesaian: tulis asumsi dan domain; tentukan parameter yang tetap; selesaikan f(x; μ) = 0; saring akar yang tidak memenuhi batas fisik; hitung ∂f/∂x pada tiap akar; cocokkan klasifikasi dengan tanda f di setiap interval; lalu nyatakan secara eksplisit bagaimana hasil bergantung pada parameter. Jika turunan di titik seimbang nol atau akar berulang, tandai bahwa uji sederhana belum memutuskan. Bedakan ambang parameter yang diperoleh secara aljabar dari kesimpulan dinamika yang memerlukan analisis lebih lanjut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada panen konstan, f(P; H) = rP(1 − P/K) − H. Syarat akar ganda diperoleh dari f = 0 dan ∂f/∂P = r(1 − 2P/K) = 0. Persamaan turunan memberi P = K/2; substitusi ke f = 0 menghasilkan H = rK/4. Untuk H di bawah ambang dan positif, terdapat dua akar positif dengan klasifikasi berbeda; pada ambang keduanya berimpit dan turunan terhadap P bernilai nol; di atas ambang tidak ada akar riil. Ini adalah penentuan ambang dan pembacaan perubahan akar, bukan penurunan teori bifurkasi lengkap. Latihan terarah: gunakan r = 1,2 per tahun dan K = 60 satuan untuk menghitung H<sub>c</sub>, lalu tentukan apakah model memiliki dua, satu akar ganda, atau tidak memiliki akar riil positif ketika H berturut-turut 12, 18, dan 24 satuan per tahun; jelaskan batas kesimpulan kestabilan pada kasus ambang.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengembangkan diagram bifurkasi, syarat nondegenerasi, bentuk normal, atau metode stabilitas nonlinier lanjutan. Materi tersebut merupakan cakupan rumpun 06. Teori keberadaan dan keunikan solusi juga tidak diulang; bila legitimasi solusi diperlukan, gunakan cakupan Buku 02 sesuai susunan seri.</p>
+  <h4>Keterkaitan</h4><p>Gabungan model populasi, konsentrasi, dan suhu memberi pola kerja yang konsisten: persamaan autonom, titik seimbang, arah pada garis fase, serta kestabilan lokal. Audit linearisasi memastikan klasifikasi tidak bertentangan dengan tanda laju; pemeriksaan ambang menunjukkan kapan parameter mengubah susunan akar. Bekal itu menyiapkan pertanyaan yang lebih luas tanpa mendahului pembahasan rumpun 06 (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut setiap perubahan nilai parameter sebagai bifurkasi tanpa memeriksa akar dan asumsi model. Jangan menyimpulkan kestabilan akar ganda dari sekadar jumlah akar yang berubah, dan jangan menyamakan diagram keseimbangan dengan lintasan waktu. Pada semua model, bedakan hasil matematis dari interpretasi fisik, nyatakan domain, serta tandai secara jujur saat uji sederhana tidak memberikan keputusan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus dosis obat berulang</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Persamaan Autonom dan Analisis Garis Fase Satu Dimensi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu). Isi bab bergerak melalui membaca model; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus dosis obat berulang sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Kajian Kasus Dosis Obat Berulang</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menggunakan model kompartemen tunggal untuk mengkaji konsentrasi obat di bawah infus konstan, keadaan tunak, waktu tempuh, dan jendela terapeutik. Pembahasan dibatasi pada persamaan autonom orde satu; pola dosis berupa bolus berulang, teori keberadaan dan keunikan, serta analisis kestabilan lanjutan tidak dibahas.</p>
   <details>
-  <summary><h3>A. Membaca model</h3></summary>
-
+  <summary><h3>A. Model farmakokinetika kompartemen tunggal dengan laju infus konstan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menetapkan variabel, asumsi, dan persamaan autonom yang mewakili perubahan konsentrasi obat selama infus dengan laju tetap.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca model secara tepat dalam rangkaian kajian kasus dosis obat berulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca model dalam kajian kasus dosis obat berulang</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca model, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — membaca model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dosis obat berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dosis obat berulang yang memuat membaca model: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada membaca model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus dosis obat berulang. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca model meletakkan bekal bagi seluruh rangkaian kajian kasus dosis obat berulang. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami bagaimana laju masuk obat dan eliminasi orde satu membentuk model kompartemen tunggal. Model ini merupakan pendekatan ringkas untuk infus kontinu atau pemberian berulang yang, pada skala waktu yang dipilih, dapat didekati sebagai masukan rata-rata konstan.</p>
+  <h4>Poin bahasan</h4><p>Misalkan C(t) adalah konsentrasi obat dalam kompartemen pada waktu t. Obat masuk dengan laju infus tetap I, sedangkan eliminasi sebanding dengan konsentrasi, dengan konstanta eliminasi k. Persamaan neraca memberi dC/dt = I − kC. Model bersifat autonom karena ruas kanan hanya bergantung pada C, bukan secara eksplisit pada t. Asumsi utamanya ialah kompartemen tercampur merata, volume distribusi tetap, parameter I dan k konstan, serta eliminasi linear. Jika laju dosis aktual berubah menurut waktu, masukan tidak lagi konstan dan model bukan persamaan autonom dalam bentuk ini.</p>
+  <h4>Definisi &amp; notasi</h4><p>C(t) ≥ 0 menyatakan konsentrasi, misalnya mg/L; t menyatakan waktu, misalnya jam; I ≥ 0 menyatakan laju kenaikan konsentrasi akibat infus, misalnya mg/(L·jam); dan k &gt; 0 menyatakan konstanta eliminasi dengan satuan jam<sup>−1</sup>. Dengan volume distribusi V tetap, laju pemberian massa R dapat ditulis I = R/V. Besaran 1/k adalah skala waktu eliminasi, sedangkan kC adalah laju penurunan konsentrasi. Kondisi awal C(0) = C<sub>0</sub> melengkapi model untuk menentukan lintasan konsentrasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari neraca laju, yaitu laju perubahan konsentrasi = laju masuk − laju eliminasi, sehingga C′ = I − kC. Untuk I dan k konstan, pisahkan solusi terhadap nilai setimbang C* = I/k: persamaan menjadi (C − C*)′ = −k(C − C*). Dengan kondisi awal C(0) = C<sub>0</sub>, solusi ialah C(t) = C* + (C<sub>0</sub> − C*)e<sup>−kt</sup>. Bentuk ini memperlihatkan bahwa selisih terhadap C* berkurang secara eksponensial. Jika C<sub>0</sub> = 0 dan I &gt; 0, konsentrasi meningkat; jika C<sub>0</sub> &gt; C*, konsentrasi menurun. Kedua arah gerak tersebut akan dikaji melalui garis fase pada subbab berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil I = 2 mg/(L·jam), k = 0,5 jam<sup>−1</sup>, dan C<sub>0</sub> = 0. Maka C* = I/k = 4 mg/L dan C(t) = 4(1 − e<sup>−0,5t</sup>) mg/L. Pada t = 2 jam, C(2) = 4(1 − e<sup>−1</sup>) ≈ 2,53 mg/L. Latihan terarah: untuk I = 1,5 mg/(L·jam), k = 0,25 jam<sup>−1</sup>, dan C<sub>0</sub> = 2 mg/L, tuliskan solusi C(t) dan hitung C(4). Petunjuk: tentukan dahulu C*; hasilnya C(t) = 6 − 4e<sup>−0,25t</sup> mg/L dan C(4) = 6 − 4e<sup>−1</sup> ≈ 4,53 mg/L.</p>
+  <h4>Batas Cakupan</h4><p>Model tidak menjelaskan distribusi obat ke beberapa jaringan, perubahan volume distribusi, metabolit aktif, maupun proses eliminasi jenuh. Pendekatan masukan rata-rata konstan juga tidak merepresentasikan puncak dan lembah konsentrasi akibat setiap dosis bolus; pembahasan tersebut memerlukan model dan asumsi tambahan.</p>
+  <h4>Keterkaitan</h4><p>Persamaan C′ = I − kC menjadi dasar untuk menentukan titik seimbang dan arah gerak solusi pada garis fase. Besaran I/k yang diperkenalkan di sini akan ditafsirkan sebagai konsentrasi keadaan tunak pada subbab B (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan I dengan jumlah dosis tanpa memperhatikan satuan waktu dan volume distribusi. Menghilangkan tanda negatif pada −kC akan mengubah eliminasi menjadi pertumbuhan. Selain itu, C* = I/k hanya berlaku ketika I dan k tetap serta k &gt; 0; perubahan parameter mengubah nilai setimbang model.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menganalisis</h3></summary>
-
+  <summary><h3>B. Penentuan konsentrasi keadaan tunak C* = I/k dan bukti kestabilan asimtotik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menentukan titik seimbang melalui syarat C′ = 0 dan membuktikan bahwa solusi di sekitarnya mendekati titik tersebut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus dosis obat berulang. Pada akhir subbab, pembaca sanggup membedakan menganalisis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus dosis obat berulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam kajian kasus dosis obat berulang</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menganalisis sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — menganalisis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dosis obat berulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menganalisis diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menganalisis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menganalisis dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada menganalisis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menganalisis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menganalisis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dosis obat berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca model") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca model" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menganalisis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menafsirkan keadaan tunak sebagai konsentrasi yang tidak berubah dalam model dan membedakan kestabilan dari kestabilan asimtotik. Bukti menggunakan solusi eksak serta arah medan pada garis fase.</p>
+  <h4>Poin bahasan</h4><p>Titik seimbang C* memenuhi I − kC* = 0. Untuk I ≥ 0 dan k &gt; 0, diperoleh C* = I/k. Jika C &lt; C*, maka C′ &gt; 0; jika C &gt; C*, maka C′ &lt; 0. Karena itu, panah pada garis fase mengarah menuju C* dari kedua sisi. Untuk keadaan awal nonnegatif, solusi tetap nonnegatif dan bergerak menuju C*. Titik tersebut stabil karena keadaan awal yang cukup dekat tetap dekat, dan asimtotik karena jarak solusi dari C* menuju nol ketika t menuju ∞.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik seimbang adalah keadaan C yang memenuhi ruas kanan persamaan sama dengan nol. Stabil berarti solusi yang berawal cukup dekat tidak menjauh secara berarti dari titik seimbang; stabil asimtotik berarti stabil dan solusi cukup dekat juga konvergen ke titik tersebut saat t → ∞. Untuk model ini, selisih e(t) = C(t) − C* mengukur penyimpangan dari keadaan tunak. Istilah keadaan tunak merujuk pada keadaan konstan model, bukan klaim bahwa konsentrasi biologis nyata selalu konstan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menguji titik seimbang, selesaikan I − kC* = 0. Kemudian periksa tanda f(C) = I − kC pada masing-masing sisi C*: f(C) = −k(C − C*), sehingga tanda f berlawanan dengan tanda C − C*. Bukti konvergensi langsung diperoleh dari solusi: e(t) = e(0)e<sup>−kt</sup>. Maka |e(t)| = |e(0)|e<sup>−kt</sup> ≤ |e(0)| untuk t ≥ 0, dan |e(t)| → 0 karena k &gt; 0. Bukti alternatif memakai fungsi V(e) = e<sup>2</sup>/2. Turunannya sepanjang solusi adalah V′ = e e′ = −ke<sup>2</sup> ≤ 0, dengan penurunan ketat jika e ≠ 0. Bukti ini menunjukkan arah kestabilan tanpa mengubah arti fisik variabel konsentrasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika I = 3 mg/(L·jam) dan k = 0,6 jam<sup>−1</sup>, maka C* = 5 mg/L. Pada C = 2 mg/L, C′ = 3 − 0,6(2) = 1,8 mg/(L·jam), sehingga konsentrasi meningkat. Pada C = 8 mg/L, C′ = 3 − 0,6(8) = −1,8 mg/(L·jam), sehingga konsentrasi menurun. Latihan terarah: untuk I = 4 mg/(L·jam) dan k = 0,8 jam<sup>−1</sup>, tentukan C*, tanda C′ pada C = 3 dan C = 7 mg/L, lalu nyatakan kestabilannya. Jawaban: C* = 5 mg/L; C′(3) = 1,6, C′(7) = −1,6 mg/(L·jam), sehingga C* stabil asimtotik.</p>
+  <h4>Batas Cakupan</h4><p>Kesimpulan kestabilan berlaku untuk parameter tetap dengan k &gt; 0. Jika k = 0, tidak ada eliminasi dan persamaan menjadi C′ = I; jika I = 0 sekaligus, setiap C merupakan titik seimbang. Kasus batas ini berbeda dari keadaan tunak tunggal C* = I/k dan tidak menjadi pokok analisis bab.</p>
+  <h4>Keterkaitan</h4><p>Garis fase merangkum tanda C′ dan kestabilan yang dibuktikan melalui solusi. Tingkat kedekatan terhadap keadaan tunak juga memungkinkan perhitungan waktu mencapai persentase tertentu, yang dilakukan pada subbab C (Trench, 2013).</p>
+  <h4>Kesalahan umum</h4><p>Menemukan C* saja belum membuktikan kestabilannya; arah medan atau perilaku solusi tetap perlu diperiksa. Kestabilan tidak berarti konsentrasi langsung sama dengan C*, melainkan penyimpangan mengecil terhadap waktu. Jangan pula menyatakan bahwa semua lintasan mencapai C* pada waktu berhingga: untuk kondisi awal berbeda dari C*, pendekatan eksponensial berlangsung secara asimtotik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Perhitungan waktu mencapai 90% keadaan tunak dari garis fase dan integral</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menurunkan waktu untuk mencapai 90% keadaan tunak dengan memanfaatkan arah gerak pada garis fase dan pemisahan variabel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus dosis obat berulang. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus dosis obat berulang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus dosis obat berulang</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus dosis obat berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dosis obat berulang yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus dosis obat berulang. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghubungkan laju eliminasi k dengan waktu pendekatan menuju keadaan tunak. Perhitungan membedakan fraksi keadaan tunak dari fraksi perubahan yang telah ditempuh, terutama ketika konsentrasi awal tidak nol.</p>
+  <h4>Poin bahasan</h4><p>Untuk C<sub>0</sub> = 0 dan I &gt; 0, garis fase menunjukkan C′ &gt; 0 selama 0 ≤ C &lt; C*. Waktu mencapai C = 0,9C* dapat dihitung dengan memisahkan variabel dan mengintegralkan 1/(I − kC). Hasilnya t<sub>90</sub> = ln(10)/k. Besaran ini tidak bergantung pada I: perubahan I mengubah tinggi keadaan tunak, tetapi bukan fraksi waktu pendekatan dalam model linear. Untuk C<sub>0</sub> ≠ 0, target 90% keadaan tunak menghasilkan rumus berbeda dari waktu untuk menyelesaikan 90% selisih awal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Target 90% keadaan tunak berarti C(t<sub>90</sub>) = 0,9C*, dengan C* &gt; 0. Fraksi sisa galat adalah |C(t) − C*|/|C<sub>0</sub> − C*| = e<sup>−kt</sup>. Waktu t<sub>90</sub> pada kondisi awal nol adalah waktu yang diperlukan untuk mencapai 90% nilai akhir, sehingga masih tersisa 10% dari selisih C* − C(0). Waktu paruh eliminasi t<sub>1/2</sub> = ln(2)/k adalah waktu untuk menyisakan separuh galat terhadap keadaan tunak, bukan waktu untuk mencapai separuh dosis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk C<sub>0</sub> = 0, tulis C′ = I − kC dan pisahkan variabel: dt = dC/(I − kC). Integrasikan dari C = 0 hingga C = 0,9C*: t<sub>90</sub> = ∫<sub>0</sub><sup>0,9C*</sup> dC/(I − kC). Karena I = kC*, hasil integral ialah (1/k)ln[I/(I − 0,9kC*)] = (1/k)ln(10). Secara umum, dari solusi eksak, C(t) = C* + (C<sub>0</sub> − C*)e<sup>−kt</sup>. Untuk target 0,9C*, jika penyebut dan rasio memenuhi syarat waktu t ≥ 0, diperoleh e<sup>−kt</sup> = 0,1C*/(C* − C<sub>0</sub>) dan t = (1/k)ln[(C* − C<sub>0</sub>)/(0,1C*)]. Rumus umum ini hanya berlaku jika target dapat dicapai pada arah lintasan dari C<sub>0</sub>.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalkan k = 0,2 jam<sup>−1</sup>, I = 1 mg/(L·jam), dan C<sub>0</sub> = 0. Keadaan tunak C* = 5 mg/L; target 90% adalah 4,5 mg/L. Maka t<sub>90</sub> = ln(10)/0,2 ≈ 11,51 jam. Pemeriksaan dengan solusi memberi C(11,51) ≈ 5(1 − 0,1) = 4,5 mg/L. Latihan terarah: jika k = 0,1 jam<sup>−1</sup> dan C<sub>0</sub> = 0, tentukan waktu mencapai 90% keadaan tunak. Jawaban: t<sub>90</sub> = ln(10)/0,1 ≈ 23,03 jam, untuk setiap I &gt; 0.</p>
+  <h4>Batas Cakupan</h4><p>Rumus mengasumsikan I dan k tetap sejak t = 0 serta konsentrasi awal diketahui. Jika infus dimulai, dihentikan, atau diubah di tengah lintasan, waktu harus dihitung per selang dengan kondisi awal baru. Waktu untuk mencapai tepat C* tidak berhingga pada kondisi awal berbeda dari C* dalam model ini.</p>
+  <h4>Keterkaitan</h4><p>Perhitungan integral menggunakan medan f(C) = I − kC yang tanda dan titik nolnya telah ditentukan melalui garis fase. Waktu pendekatan menyediakan ukuran kuantitatif bagi kestabilan asimtotik, bukan sekadar klasifikasi kualitatif (Simmons, 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menggunakan ln(10)/k sebagai waktu mencapai 90% dari perubahan awal untuk sembarang C<sub>0</sub> tanpa memeriksa target. Jika C<sub>0</sub> sudah lebih besar daripada 0,9C*, target itu mungkin telah dilewati atau lintasan justru bergerak menurun melewatinya. Pastikan juga bahwa logaritma memiliki argumen positif dan hasil t sesuai arah waktu yang dimaksud.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Analisis dampak perubahan dosis infus I terhadap jendela terapeutik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menghubungkan laju infus dengan konsentrasi keadaan tunak dan merumuskan syarat sederhana agar keadaan tunak berada dalam jendela terapeutik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus dosis obat berulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus dosis obat berulang</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dosis obat berulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dosis obat berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus dosis obat berulang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menilai bagaimana perubahan I memindahkan keadaan tunak dan mengidentifikasi rentang laju infus yang secara matematis sesuai dengan batas konsentrasi terapeutik yang ditentukan. Analisis ini bersifat ilustratif dan bukan rekomendasi dosis klinis.</p>
+  <h4>Poin bahasan</h4><p>Misalkan jendela terapeutik dinyatakan oleh C<sub>min</sub> ≤ C ≤ C<sub>max</sub>, dengan 0 ≤ C<sub>min</sub> &lt; C<sub>max</sub>. Untuk k tetap, C* = I/k meningkat secara linear terhadap I. Karena itu, syarat keadaan tunak dalam jendela adalah C<sub>min</sub> ≤ I/k ≤ C<sub>max</sub>, atau kC<sub>min</sub> ≤ I ≤ kC<sub>max</sub>. Menggandakan I menggandakan C* dan tidak mengubah k maupun waktu t<sub>90</sub> pada model ideal ini. Namun, keadaan tunak yang sesuai tidak menjamin seluruh lintasan berada dalam jendela: konsentrasi awal dapat berada di bawah atau di atas batas.</p>
+  <h4>Definisi &amp; notasi</h4><p>C<sub>min</sub> dan C<sub>max</sub> adalah batas bawah dan atas konsentrasi yang dipakai dalam ilustrasi model; keduanya harus ditentukan dari konteks yang sahih dan tidak diberikan sebagai angka universal. I adalah laju masukan konsentrasi, bukan jumlah dosis tunggal. Jika laju pemberian massa R dan volume distribusi V konstan, I = R/V. Perubahan I dapat berasal dari perubahan R atau V, tetapi model dasar menganggap V tetap sehingga perubahan laju infus diwakili langsung oleh I.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pertama, hitung C* = I/k. Langkah kedua, bandingkan C* dengan batas C<sub>min</sub> dan C<sub>max</sub>. Langkah ketiga, jika yang dicari adalah laju infus yang memenuhi jendela pada keadaan tunak, kalikan pertidaksamaan C<sub>min</sub> ≤ I/k ≤ C<sub>max</sub> dengan k, yang positif, sehingga kC<sub>min</sub> ≤ I ≤ kC<sub>max</sub>. Jika k turut berubah, batas laju infus ikut berubah dan perbandingan harus dihitung ulang. Untuk kondisi awal C<sub>0</sub>, lintasan C(t) = C* + (C<sub>0</sub> − C*)e<sup>−kt</sup> bergerak monoton menuju C*. Maka lintasan selalu berada di antara C<sub>0</sub> dan C*, tetapi dapat berada di luar jendela selama pendekatan berlangsung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Anggap batas ilustratif C<sub>min</sub> = 4 mg/L dan C<sub>max</sub> = 10 mg/L, dengan k = 0,5 jam<sup>−1</sup>. Rentang laju infus yang menempatkan keadaan tunak dalam jendela adalah 2 ≤ I ≤ 5 mg/(L·jam). Jika I = 3 mg/(L·jam), C* = 6 mg/L. Dengan C<sub>0</sub> = 0, lintasan meningkat dari bawah; keadaan tunak berada dalam jendela, tetapi konsentrasi awal belum berada di dalamnya. Latihan terarah: untuk k = 0,4 jam<sup>−1</sup> dan batas 3 ≤ C ≤ 8 mg/L, hitung rentang I yang memenuhi syarat keadaan tunak. Jawaban: 1,2 ≤ I ≤ 3,2 mg/(L·jam).</p>
+  <h4>Batas Cakupan</h4><p>Jendela terapeutik pada contoh adalah masukan hipotetis untuk latihan matematika, bukan batas klinis untuk obat tertentu. Model tidak mempertimbangkan respons pasien, efek samping, interaksi obat, pemantauan laboratorium, variasi antarindividu, atau keputusan klinis. Ia juga tidak memastikan jendela tetap dipenuhi ketika laju infus berubah terhadap waktu.</p>
+  <h4>Keterkaitan</h4><p>Analisis jendela menggunakan nilai keadaan tunak dari subbab B dan arah lintasan dari garis fase. Rumus waktu pada subbab C melengkapi analisis dengan memperkirakan berapa lama konsentrasi mendekati sasaran setelah infus konstan dimulai (Ross, 1984).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa dosis yang menempatkan C* di dalam jendela otomatis membuat C(t) selalu berada di sana. Jangan pula membalik pertidaksamaan saat mengalikan dengan k &gt; 0; arah tetap sama. Periksa konsistensi satuan, sebab hasil kC<sub>min</sub> dan kC<sub>max</sub> harus memiliki satuan I.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Sintesis keterbatasan model autonom 1D dan jembatan ke orde tinggi (Buku 04)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini merangkum kegunaan dan keterbatasan model satu variabel serta menunjukkan kapan diperlukan deskripsi dengan beberapa variabel atau persamaan diferensial orde lebih tinggi.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus dosis obat berulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus dosis obat berulang</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus dosis obat berulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dosis obat berulang yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dosis obat berulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Teori Keberadaan dan Metode Lanjutan Orde Satu. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan hasil analisis garis fase secara tepat tanpa memperluas kesimpulan di luar asumsi model. Pembaca juga diarahkan untuk mengenali situasi ketika dinamika tidak cukup direpresentasikan oleh satu persamaan autonom orde satu.</p>
+  <h4>Poin bahasan</h4><p>Model C′ = I − kC ringkas karena perubahan konsentrasi ditentukan oleh satu variabel keadaan dan dua parameter konstan. Model memberi satu titik seimbang untuk k &gt; 0, garis fase dengan arah menuju titik tersebut, solusi eksponensial, serta hubungan langsung antara I dan keadaan tunak. Keterbatasannya mencakup homogenitas kompartemen, eliminasi linear, volume tetap, dan masukan konstan. Dosis bolus berulang menghasilkan masukan yang berubah atau impulsif, bukan infus konstan; pendekatan rata-rata hanya layak bila tujuan dan skala waktunya memang mendukung penyederhanaan tersebut. Jika konsentrasi kompartemen lain, penundaan, atau variabel tambahan diperlukan, satu garis fase tidak cukup menggambarkan seluruh keadaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persamaan autonom orde satu memiliki bentuk x′ = f(x), dengan satu variabel keadaan x. Sistem dengan beberapa variabel keadaan dapat ditulis sebagai x′ = f(x,y), y′ = g(x,y), sedangkan persamaan orde dua melibatkan turunan kedua, misalnya u″ = F(t,u,u′). Orde persamaan ditentukan oleh turunan tertinggi, bukan banyaknya suku atau parameter. Untuk mengubah persamaan orde dua menjadi sistem orde satu, tetapkan v = u′; kemudian u′ = v dan v′ = F(t,u,v). Transformasi ini menambah variabel keadaan dan biasanya memerlukan lebih dari satu koordinat untuk analisis fase.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum memakai kesimpulan bab, periksa apakah I dan k konstan, apakah satu konsentrasi cukup sebagai variabel keadaan, serta apakah eliminasi sebanding dengan C. Jika asumsi terpenuhi, gunakan C* = I/k, tanda C′ = −k(C − C*), dan solusi eksak untuk menganalisis lintasan. Jika I = I(t), persamaan menjadi C′ = I(t) − kC dan bukan autonom dalam C saja. Jika ada dua kompartemen, gunakan dua persamaan yang saling terkait dan analisis keadaan pada bidang fase, bukan satu garis fase. Jika mekanisme memerlukan perubahan turunan yang lebih tinggi, tuliskan variabel tambahan untuk mengubahnya menjadi sistem orde satu sebelum menerapkan metode yang sesuai. Perubahan model harus didasarkan pada mekanisme dan data, bukan sekadar demi memperoleh persamaan yang lebih rumit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk infus yang berubah secara berkala, I(t) tidak konstan, sehingga persamaan C′ = I(t) − kC tidak autonom dalam C. Dalam selang ketika I(t) = I<sub>1</sub> konstan, solusi dari waktu t<sub>0</sub> ialah C(t) = I<sub>1</sub>/k + [C(t<sub>0</sub>) − I<sub>1</sub>/k]e<sup>−k(t−t<sub>0</sub>)</sup>; pada selang berikutnya, rumus yang sama digunakan dengan masukan baru dan kondisi awal dari ujung selang sebelumnya. Latihan terarah: untuk k = 0,5 jam<sup>−1</sup>, C(0) = 0, I = 2 mg/(L·jam) selama 2 jam, lalu I = 1 mg/(L·jam), hitung C(2) dan nyatakan bentuk solusi untuk t ≥ 2. Jawaban: C(2) = 4(1 − e<sup>−1</sup>) ≈ 2,53 mg/L; untuk t ≥ 2, C(t) = 2 + [4(1 − e<sup>−1</sup>) − 2]e<sup>−0,5(t−2)</sup> mg/L.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini hanya memberi orientasi pemilihan model dan tidak mengembangkan teori persamaan nonautonom, sistem kompartemen, bifurkasi, maupun stabilitas nonlinier lanjutan. Teori keberadaan dan keunikan solusi juga tidak dibuktikan di sini. Pembahasan formal tentang model orde lebih tinggi ditempatkan pada Buku 04, sedangkan topik lanjutan yang berada di rumpun 06 tetap di luar cakupan bab.</p>
+  <h4>Keterkaitan</h4><p>Bab ini menyatukan model kompartemen tunggal, titik seimbang, garis fase, kestabilan asimtotik, waktu tempuh, dan syarat keadaan tunak dalam jendela konsentrasi. Ketika model membutuhkan variabel keadaan atau turunan tambahan, pembaca dapat melanjutkan ke pembahasan persamaan diferensial orde lebih tinggi pada Buku 04 tanpa menganggap hasil garis fase satu dimensi berlaku otomatis untuk sistem yang lebih besar (Boyce et al., 2017).</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap sistem dosis berulang selalu autonom hanya karena dosisnya berulang; masukan yang bergantung pada waktu atau berbentuk pulsa membuat ruas kanan bergantung pada waktu. Jangan pula menyamakan pendekatan laju rata-rata dengan dinamika setiap dosis tanpa memeriksa skala waktu dan tujuan model. Terakhir, jangan menerapkan tanda panah pada satu garis fase untuk menyimpulkan perilaku sistem multivariabel, karena lintasan sistem tersebut bergerak pada ruang keadaan berdimensi lebih tinggi.</p>
   </details>
-
 </details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+<li>Boyce, W. E., DiPrima, R. C., &amp; Meade, D. B. (2017). <em>Elementary Differential Equations and Boundary Value Problems</em> (Edisi ke-11). Hoboken, NJ: John Wiley &amp; Sons.</li>
+<li>Ross, S. L. (1984). <em>Differential Equations</em> (Edisi ke-3). New York: John Wiley &amp; Sons.</li>
+<li>Simmons, G. F. (2017). <em>Differential Equations with Applications and Historical Notes</em> (Edisi ke-3). Boca Raton, FL: CRC Press / Taylor &amp; Francis.</li>
+<li>Trench, W. F. (2013). <em>Elementary Differential Equations with Boundary Value Problems</em>. San Antonio, TX: Trinity University.</li>
+</ul>
