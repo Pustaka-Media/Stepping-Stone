@@ -507,7 +507,7 @@
   <h4>Tujuan</h4><p>Membandingkan kinerja metrik rata-rata ketika beban lambda dibagi merata ke c jalur independen vs. digabung menjadi satu antrean. [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Pada c jalur terpisah, setiap jalur bertindak sebagai M/M/1 dengan laju kedatangan lambda/c dan layanan mu. Utilisasi tiap pelayan sama persis: rho = lambda/(c*mu) pada kedua konfigurasi. Pada jalur terpisah, dapat terjadi seorang pelayan menganggur sementara antrean di jalur lain menumpuk. Jalur bersama M/M/c menghilangkan kondisi menganggur sia-sia tersebut sehingga W_q dan L_q selalu lebih kecil.</p>
   <h4>Definisi &amp; notasi</h4><p>Jalur terpisah ($c \times M/M/1$): $W_{q,\text{pisah}} = \frac{\rho}{\mu(1-\rho)}$ dan $L_{q,\text{total}} = c \frac{\rho^2}{1-\rho}$. Jalur bersama ($M/M/c$): $W_{q,\text{gabung}} = \frac{C(c,a)}{c\mu(1-\rho)}$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan: (1) hitung metrik untuk c jalur M/M/1 terpisah; (2) hitung metrik untuk M/M/c dengan lambda total sama; (3) bandingkan rasio penghematan W_q = W_{q,gabung}/W_{q,pisah} = C(c, a)/c.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan: (1) hitung metrik untuk c jalur M/M/1 terpisah; (2) hitung metrik untuk M/M/c dengan lambda total sama; (3) bandingkan rasio penghematan W_q = W_{q,gabung}/W_{q,pisah} = C(c, a)/(c*rho) = C(c, a)/a.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada lambda = 16/jam, mu = 10/jam, c = 2 (rho = 0,80): dua jalur terpisah (lambda_i = 8) memberi W_q = 24,00 menit dan L_q total = 6,4000; jalur bersama M/M/2 memberi W_q = 10,67 menit (turun 55,6%) dan L_q = 2,8444. Latihan: bandingkan untuk c = 3 dengan lambda = 24/jam, mu = 10/jam.</p>
   <h4>Batas Cakupan</h4><p>Perbandingan mengasumsikan perpindahan ke satu jalur bersama tidak menimbulkan biaya jarak jalan atau kebingungan tata letak.</p>
   <h4>Keterkaitan</h4><p>Menjadi argumen matematis utama bagi desain antrean ular (snake queue) di bank dan bandara.</p>
@@ -1035,8 +1035,8 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji pemahaman kuantitatif tentang penghematan waktu tunggu dari penggabungan antrean (pooling). [S1] [S2]</p>
   <h4>Poin bahasan</h4><p>Konfigurasi gabung M/M/3: lambda = 15/jam, mu = 6/jam (a = 2,5, rho = 0,8333). Hasil M/M/3: P_0 = 0,04494; C = 0,70225; L_q = 3,5112; W_q = 14,04 menit; W = 24,04 menit. Konfigurasi pisah 3 x M/M/1 (lambda_i = 5/jam, mu = 6/jam, rho = 0,8333): W_q = 50,00 menit dan L_q total = 12,50 pelanggan. Pooling menurunkan waktu tunggu dari 50,00 menit menjadi 14,04 menit (hemat 71,9%).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio penghematan: $\frac{W_{q,\text{gabung}}}{W_{q,\text{pisah}}} = \frac{C(3, 2,5)}{3} = \frac{0,70225}{3} = 0,2341$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi: (1) hitung W_q jalur terpisah dengan rumus M/M/1; (2) hitung W_q M/M/3; (3) verifikasi bahwa rasionya tepat sama dengan C(3, a)/3.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio penghematan: $\frac{W_{q,\text{gabung}}}{W_{q,\text{pisah}}} = \frac{C(3, 2,5)}{a} = \frac{0,70225}{2,5} = 0,2809$ (hemat $1 - 0,2809 = 71,9\%$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah verifikasi: (1) hitung W_q jalur terpisah dengan rumus M/M/1; (2) hitung W_q M/M/3; (3) verifikasi bahwa rasionya tepat sama dengan C(3, a)/a.</p>
   <h4>Contoh &amp; latihan</h4><p>Penggabungan 3 antrean memangkas panjang antrean total dari 12,50 menjadi 3,51 pelanggan tanpa menambah satu pun biaya staf. Latihan: hitung rasio penghematan untuk lambda = 24/jam, mu = 10/jam, c = 3.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan ketiga pelayan sama-sama terampil menangani semua jenis kedatangan.</p>
   <h4>Keterkaitan</h4><p>Penerapan langsung teorema Bab 8A.</p>
