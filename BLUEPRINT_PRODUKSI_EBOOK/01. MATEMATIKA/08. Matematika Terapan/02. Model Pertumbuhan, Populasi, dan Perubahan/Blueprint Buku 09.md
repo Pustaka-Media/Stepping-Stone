@@ -108,7 +108,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan siklus empat langkah Giordano dkk. dalam menginterpretasikan model pertumbuhan dan peluruhan secara bertanggung jawab.</p>
   <h4>Poin bahasan</h4><ul><li>Identifikasi fenomena dan asumsi penyederhanaan.</li><li>Pemilihan struktur model yang cocok.</li><li>Estimasi parameter dan pembacaan keluaran.</li><li>Validasi terhadap data di luar sampel dan batas validitas.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Siklus: `Observasi -> Asumsi -> Model -> Kalibrasi -> Uji Residu -> Batas Validitas`. [S1]</p>
+  <h4>Definisi &amp; notasi</h4><p>Siklus: <code>Observasi -> Asumsi -> Model -> Kalibrasi -> Uji Residu -> Batas Validitas</code>. [S1]</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu catat minimal satu asumsi utama yang mungkin dilanggar di lapangan ketika menyajikan angka ramalan model. [S1]</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Prediksi populasi bakteri dengan model eksponensial sah untuk fase log (beberapa jam awal), tetapi pasti gagal ketika nutrisi habis atau racun menumpuk. Latihan: Sebutkan 2 asumsi tersembunyi di balik model peluruhan zat dalam ruangan.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada pemodelan satu peubah waktu; sistem multivariabel dibahas di Buku 10.</p>
@@ -128,7 +128,7 @@
   <h4>Poin bahasan</h4><ul><li>Faktor pertumbuhan per satuan waktu $a = 1 + g$.</li><li>Konstanta laju kontinu $k = \ln a$.</li><li>Kesetaraan $y_0 a^t = y_0 e^{(\ln a)t}$.</li><li>Perbedaan laju nominal $g$ dan kontinu $k$.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$k = \ln(1 + g) \iff g = e^k - 1$. [S1] [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Ubah faktor pertumbuhan persentase tahunan ke laju kontinu dengan mengambil logaritma natural dari $(1 + g)$. [S1] [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pertumbuhan 20% per jam ($a=1,20$) setara dengan $k = \ln(1,20) = 0.18232\,\text{jam}^{-1}$, bukan $0,20$. Latihan: Konversi $k = 0,08\,\text{tahun}^{-1}$ menjadi persentase pertumbuhan tahunan $g$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pertumbuhan 20% per jam ($a=1,20$) setara dengan $k = \ln(1,20) = 0,18232\,\text{jam}^{-1}$, bukan $0,20$. Latihan: Konversi $k = 0,08\,\text{tahun}^{-1}$ menjadi persentase pertumbuhan tahunan $g$.</p>
   <h4>Batas Cakupan</h4><p>Kaidah bunga majemuk perbankan dibahas terpisah pada cabang Matematika Keuangan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan bahasa laju persentase populer dengan model kontinu.</p>
   <h4>Kesalahan umum</h4><p>Menganggap pertumbuhan 20%/jam sama persis dengan $y_0 e^{0,20 t}$.</p>
@@ -154,7 +154,7 @@
   <h4>Poin bahasan</h4><ul><li>Waktu penggandaan $T_d = \frac{\ln 2}{k}$.</li><li>Sifat bebas dari nilai awal $y_0$.</li><li>Aproksimasi $T_d \approx \frac{69,3}{100 k}$ atau $\frac{70}{100 g}$.</li><li>Galat aproksimasi saat $g$ besar.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$T_d = \frac{\ln 2}{k} \approx \frac{0,69315}{k}$. [S1] [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus eksak $\ln 2 / k$ untuk perhitungan formal; gunakan aturan 70 hanya untuk taksiran cepat mental saat $g \le 10\%$. [S1] [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $k = 0,05\,\text{tahun}^{-1}$, maka $T_d = 13.86$ tahun. Bila pertumbuhan diskret $g=5\%$, $T_d = \ln 2 / \ln 1,05 = 14.21$ tahun (bandingkan aturan 70: 14,0 th). Latihan: Hitung galat aturan 70 saat $g = 30\%$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $k = 0,05\,\text{tahun}^{-1}$, maka $T_d = 13,86$ tahun. Bila pertumbuhan diskret $g=5\%$, $T_d = \ln 2 / \ln 1,05 = 14,21$ tahun (bandingkan aturan 70: 14,0 th). Latihan: Hitung galat aturan 70 saat $g = 30\%$.</p>
   <h4>Batas Cakupan</h4><p>Konsep waktu penggandaan hanya valid selama laju relatif $k$ tetap konstan.</p>
   <h4>Keterkaitan</h4><p>Menjadi ukuran komunikasi utama laju pertumbuhan di biologi, demografi, dan ekonomi.</p>
   <h4>Kesalahan umum</h4><p>Menghitung aturan 70 dengan nilai desimal ($0,05$) alih-alih persen ($5$).</p>
@@ -180,7 +180,7 @@
   <h4>Poin bahasan</h4><ul><li>Ledakan skala numerik.</li><li>Batas massa, energi, dan ruang fisik.</li><li>Beda interpolasi vs. ekstrapolasi.</li><li>Penentuan horizon ramalan aman.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Untuk setiap batas kapasitas $M > y_0$, waktu tumbukan $t^* = \frac{1}{k}\ln(M/y_0)$ selalu berhingga. [S1] [S2]</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung waktu tumbukan $t^*$ terhadap batas fisik paling longgar (misal kapasitas wadah atau luas lahan) untuk memeriksa keabsahan jangka panjang model. [S1] [S2]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pertumbuhan tahunan 7% ($T_d \approx 10$ th) dalam 100 tahun melipatgandakan besaran lebih dari $2^{10} = 1.024$ kali lipat. Latihan: Hitung kapan populasi dengan laju 2%/tahun meningkat 100 kali lipat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pertumbuhan kontinu $k = 7\%$/tahun ($T_d \approx 9,90$ th) dalam 100 tahun menghasilkan kelipatan $e^{7} \approx 1.096,6$ kali lipat (lebih dari $2^{10} = 1.024$); sebagai pembanding, pertumbuhan diskret tahunan $g = 7\%$/tahun ($T_d \approx 10,24$ th) menghasilkan $1,07^{100} \approx 867,7$ kali lipat. Latihan: Hitung kapan populasi dengan laju 2%/tahun meningkat 100 kali lipat.</p>
   <h4>Batas Cakupan</h4><p>Tidak berlaku bagi batas matematis murni tanpa hambatan fisik.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan transisi konseptual menuju model pertumbuhan terbatas Bab 5 dan 6.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan angka proyeksi eksponensial 50 tahun ke depan sebagai rencana kapasitas pasti.</p>
@@ -198,7 +198,7 @@
   <h4>Poin bahasan</h4><ul><li>Konstanta peluruhan $\lambda > 0$.</li><li>Waktu paruh $t_{1/2} = \frac{\ln 2}{\lambda}$.</li><li>Konstanta waktu $\tau = \frac{1}{\lambda}$ (sisa $e^{-1} \approx 36,79\%$).</li><li>Hubungan $t_{1/2} = \tau \ln 2$.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$y(t) = y_0 e^{-\lambda t} = y_0 \left(\frac{1}{2}\right)^{t / t_{1/2}}$. [S1] [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih parameterisasi paling komunikatif bagi bidang pembaca: $t_{1/2}$ untuk kimia/kedokteran, $\tau$ untuk fisika/rekayasa. [S1] [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Zat dengan waktu paruh 6 jam memiliki $\lambda = 0.11552\,\text{jam}^{-1}$ dan $\tau = 8.656$ jam. Setelah 18 jam (3 waktu paruh), tersisa tepat $12,5\%$ dari dosis awal. Latihan: Berapa persen yang tersisa setelah $5\tau$?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Zat dengan waktu paruh 6 jam memiliki $\lambda = 0,11552\,\text{jam}^{-1}$ dan $\tau = 8,656$ jam. Setelah 18 jam (3 waktu paruh), tersisa tepat $12,5\%$ dari dosis awal. Latihan: Berapa persen yang tersisa setelah $5\tau$?</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk peluruhan orde pertama (laju proporsional langsung terhadap sisa zat).</p>
   <h4>Keterkaitan</h4><p>Melengkapi versi pertumbuhan Bab 2 dengan perilaku menuju asimtot nol.</p>
   <h4>Kesalahan umum</h4><p>Mengira setelah 2 kali waktu paruh ($2 t_{1/2}$) seluruh zat habis (0%) padahal masih tersisa 25%.</p>
@@ -281,7 +281,7 @@
   <h4>Poin bahasan</h4><ul><li>Suhu lingkungan konstan $T_{\text{env}}$.</li><li>Selisih suhu $u(t) = T(t) - T_{\text{env}}$.</li><li>Solusi keluaran $T(t) = T_{\text{env}} + (T_0 - T_{\text{env}})e^{-kt}$.</li><li>Sifat simetri pemanasan ($T_0 \lt T_{\text{env}}$) dan pendinginan ($T_0 > T_{\text{env}}$).</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$T(t) = T_{\text{env}} + (T_0 - T_{\text{env}}) e^{-kt}$, dengan $k > 0$. [S1] [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Kurangkan $T_{\text{env}}$ dari seluruh data pengamatan suhu terlebih dahulu sehingga masalah kembali tepat menjadi peluruhan eksponensial Bab 3. [S1] [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Kopi $90^\circ\text{C}$ di ruangan $25^\circ\text{C}$ dengan $k=0,08\,\text{menit}^{-1}$ bersuhu $T(10) = 25 + 65 e^{-0,8} = 54.21^\circ\text{C}$. Latihan: Hitung waktu saat suhu kopi mencapai $50^\circ\text{C}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Kopi $90^\circ\text{C}$ di ruangan $25^\circ\text{C}$ dengan $k=0,08\,\text{menit}^{-1}$ bersuhu $T(10) = 25 + 65 e^{-0,8} = 54,21^\circ\text{C}$. Latihan: Hitung waktu saat suhu kopi mencapai $50^\circ\text{C}$.</p>
   <h4>Batas Cakupan</h4><p>Asumsi suhu lingkungan $T_{\text{env}}$ tetap konstan dan tidak ada perubahan fasa (misal membeku).</p>
   <h4>Keterkaitan</h4><p>Menggeneralisasi peluruhan eksponensial menuju asimtot nol menjadi asimtot sembarang.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan suhu awal $90^\circ\text{C}$ langsung ke rumus $90 e^{-kt}$ tanpa mengurangkan suhu ruangan.</p>
@@ -421,7 +421,7 @@
   <h4>Poin bahasan</h4><ul><li>Laju intrinsik $r > 0$.</li><li>Daya dukung (carrying capacity) $K > 0$.</li><li>Bentuk keluaran $y(t) = \frac{K}{1 + A e^{-rt}}$ dengan $A = \frac{K - y_0}{y_0}$.</li><li>Perilaku batas $t \to \infty \implies y(t) \to K$.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$y(t) = \frac{K}{1 + \left(\frac{K - y_0}{y_0}\right) e^{-rt}}$. [S1] [S2] [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung dulu konstanta rasio $A = (K - y_0)/y_0$, lalu evaluasi $y(t)$ untuk serangkaian waktu guna memplot kurva sigmoid simetris. [S1] [S2] [S3]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $K=1.000$, $y_0=50$ ($A=19$), dan $r=0,5$, maka pada $t=6$: $y(6) = 1000/(1 + 19 e^{-3}) = 513.89$. Latihan: Hitung $y(0)$, $y(4)$, dan $y(12)$ untuk memverifikasi bentuk kurva S.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Jika $K=1.000$, $y_0=50$ ($A=19$), dan $r=0,5$, maka pada $t=6$: $y(6) = 1000/(1 + 19 e^{-3}) = 513,89$. Latihan: Hitung $y(0)$, $y(4)$, dan $y(12)$ untuk memverifikasi bentuk kurva S.</p>
   <h4>Batas Cakupan</h4><p>Kapasitas $K$ diasumsikan konstan sepanjang waktu; kasus $K(t)$ berubah disinggung pada Bab 7.</p>
   <h4>Keterkaitan</h4><p>Menjadi model paling ikonik dalam pertumbuhan populasi dan difusi terbatas.</p>
   <h4>Kesalahan umum</h4><p>Menganggap laju pertumbuhan aktual sama dengan $r$ di sepanjang kurva padahal menurun linear menuju 0 saat $y \to K$.</p>
@@ -434,7 +434,7 @@
   <h4>Poin bahasan</h4><ul><li>Laju sesaat $y' = r y(1 - y/K)$.</li><li>Maksimum parabola di $y^* = K/2$.</li><li>Nilai laju maksimum $\max y' = \frac{r K}{4}$.</li><li>Waktu titik belok $t^* = \frac{\ln A}{r}$.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$y(t^*) = \frac{K}{2}$, $t^* = \frac{1}{r}\ln\left(\frac{K - y_0}{y_0}\right)$, dan $y'(t^*) = \frac{rK}{4}$. [S2] [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan lokasi puncak laju pertumbuhan tahunan pada data historis untuk menaksir nilai separuh daya dukung $K/2$ secara cepat. [S2] [S3]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada contoh $K=1.000, y_0=50, r=0,5$, puncak pertumbuhan terjadi pada $t^* = \ln(19)/0,5 = 5.89$ dengan laju maksimum $0,5 \times 1000 / 4 = 125$ unit/waktu. Latihan: Tentukan nilai $t^*$ bila $y_0=100$ (sisanya tetap).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada contoh $K=1.000, y_0=50, r=0,5$, puncak pertumbuhan terjadi pada $t^* = \ln(19)/0,5 = 5,89$ dengan laju maksimum $0,5 \times 1000 / 4 = 125$ unit/waktu. Latihan: Tentukan nilai $t^*$ bila $y_0=100$ (sisanya tetap).</p>
   <h4>Batas Cakupan</h4><p>Untuk kurva S tidak simetris seperti Gompertz (Bab 7), titik belok tidak terletak di $K/2$.</p>
   <h4>Keterkaitan</h4><p>Menjadi fondasi konsep pemanenan berkelanjutan maksimum pada Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Mengira perlambatan pertumbuhan pasca-$K/2$ menandakan bencana, padahal merupakan sifat alami logistik.</p>
@@ -491,7 +491,7 @@
   <h4>Poin bahasan</h4><ul><li>Bentuk keluaran $y(t) = K \exp(-b e^{-rt})$.</li><li>Titik belok di $y^* = K/e \approx 0,3679 K$.</li><li>Aplikasi klasik pada pertumbuhan tumor dan mortalitas.</li><li>Perbandingan asimetri vs. logistik ($0,5 K$).</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$y(t) = K e^{-b e^{-rt}}$, dengan $b = \ln(K / y_0) > 0$. [S2] [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan posisi puncak laju pertumbuhan terhadap estimasi plafon $K$: jika puncak terjadi sekitar 35%-40% dari $K$, uji model Gompertz. [S2] [S3]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $K=1.000, y_0=50$, maka $b = \ln(20) = 2.9957$ dan puncak laju pertumbuhan terjadi saat $y^* = 1000/e = 367.9$, lebih awal daripada logistik ($500$). Latihan: Hitung waktu $t^*$ saat $y(t^*) = K/e$ untuk $r=0,5$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dengan $K=1.000, y_0=50$, maka $b = \ln(20) = 2,9957$ dan puncak laju pertumbuhan terjadi saat $y^* = 1000/e = 367,9$, lebih awal daripada logistik ($500$). Latihan: Hitung waktu $t^*$ saat $y(t^*) = K/e$ untuk $r=0,5$.</p>
   <h4>Batas Cakupan</h4><p>Memiliki perlambatan ekor panjang menuju $K$ yang kadang kurang akurat bila ada batas tegas.</p>
   <h4>Keterkaitan</h4><p>Menjadi alternatif utama pertama ketika simetri logistik gagal menjelaskan data.</p>
   <h4>Kesalahan umum</h4><p>Menganggap seluruh kurva S otomatis memiliki titik belok tepat di separuh kapasitas.</p>
@@ -600,7 +600,7 @@
   <h4>Poin bahasan</h4><ul><li>Titik tetap $f(y^*) = 0$.</li><li>Stabil (panah menuju $y^*$) vs. tak stabil (panah menjauh).</li><li>Kemustahilan osilasi murni pada model otonom 1D.</li><li>Efisiensi analisis cepat.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Jika $f'(y^*) \lt 0$ maka $y^*$ stabil lokal; jika $f'(y^*) > 0$ maka $y^*$ tak stabil lokal. [S2]</p>
   <h4>Rumus &amp; prosedur</h4><p>Gambar kurva $f(y)$ terhadap $y$, tandai perpotongannya dengan sumbu datar, lalu beri panah kanan di area $f(y)>0$ dan panah kiri di area $f(y)\lt 0$. [S2]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Tanpa mencari rumus solusi eksplisit, diagram garis fasa langsung menunjukkan apakah populasi dengan model rumit akan pulih, stabil di tengah, atau punah. Latihan: Tentukan kestabilan seluruh titik tetap dari $f(y) = y(4-y)(y-1)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada model $f(y) = y(2 - y)$, titik tetap berada di $y^* = 0$ ($f'(0) = 2 > 0$, tak stabil) dan $y^* = 2$ ($f'(2) = -2 \lt 0$, stabil), sehingga tanpa mencari rumus solusi eksplisit seluruh kondisi awal $y_0 > 0$ diketahui bergerak menuju $y^* = 2$. Latihan: Tentukan kestabilan seluruh titik tetap dari $f(y) = y(4-y)(y-1)$.</p>
   <h4>Batas Cakupan</h4><p>Model otonom 1D kontinu tidak dapat menghasilkan osilasi periodik; osilasi membutuhkan dua variabel (Buku 10-11) atau waktu tunda (Bab 9).</p>
   <h4>Keterkaitan</h4><p>Memperkuat intuisi geometris khas Strogatz [S2].</p>
   <h4>Kesalahan umum</h4><p>Mencoba menyelesaikan integral rumit padahal pertanyaan hanya menanyakan batas akhir $t \to \infty$.</p>
@@ -628,7 +628,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pemanenan konstan: $\frac{dy}{dt} = r y(1 - y/K) - H$, stabil bila $H \lt rK/4$ dan $y(0) > y_-$ (ambang bawah). Pemanenan usaha konstan: $\frac{dy}{dt} = r y(1 - y/K) - E y = (r - E)y - \frac{r}{K}y^2$, memiliki ekuilibrium stabil tunggal $y^* = K(1 - E/r)$ selama $E \lt r$ dengan hasil panen $Y(E) = E K(1 - E/r)$. [S2] [S3]</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Populasi ikan memiliki $r = 0,6\,\text{tahun}^{-1}$ dan $K = 1000$ ton sehingga $H_{\text{MSY}} = 150$ ton/tahun. Jika kuota ditetapkan $H = 140$ ton/tahun dan kekeringan menurunkan $K$ sementara sebesar $10\%$ menjadi $900$ ton, maka $H_{\text{MSY}}$ baru menjadi $135$ ton/tahun ($\lt 140$): populasi jatuh menuju nol. Sebaliknya, dengan usaha konstan $E = 0,28\,\text{tahun}^{-1}$, saat $K$ turun ke $900$ ton, stok bergeser mulus ke $y^* = 900(1 - 0,28/0,6) = 480$ ton tanpa runtuh. Latihan: Hitung persentase penurunan $K$ maksimum yang masih aman untuk kuota $H = 120$ ton/tahun.</p>
   <h4>Batas Cakupan</h4><p>Fokus terbatas pada model skalar logistik satu spesies; dinamika predator-mangsa dan interaksi multi-spesies menjadi ruang lingkup Blueprint Buku 10.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan subbab pemanenan konstan (B) dan usaha konstan (C) dengan analisis sensitivitas parameter pada Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Merujuk langsung formulasi pemanenan konstan pada Bab 8B dan usaha konstan pada Bab 8C, serta menyiapkan analisis sensitivitas parameter pada Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan hasil panen rata-rata MSY dengan target kuota operasional harian tanpa memperhitungkan ketidakpastian estimasi $r$ dan $K$.</p>
   </details>
 </details>
@@ -784,9 +784,9 @@
   <h4>Poin bahasan</h4><ul><li>Pertumbuhan periodik $g$.</li><li>Laju kontinu ekuivalen $k = \ln(1+g)$.</li><li>Galat memakai $k \approx g$ saat $g$ besar.</li><li>Kapan model diskret lebih alami.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>$y_0(1+g)^n = y_0 e^{kn} \iff k = \ln(1 + g) = g - \frac{g^2}{2} + \frac{g^3}{3} - \dots$ [S1] [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu gunakan konversi logaritma natural saat memindahkan parameter antara buku teks ekologi diskret dan buku teks ODE kontinu. [S1] [S4]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pertumbuhan $g=50\%$ per tahun, laju kontinu ekuivalen adalah $k = \ln(1,5) = 0.4055$, bukan $0,50$ (memakai $e^{0,5}=1,6487$ meleset hampir 10% hanya dalam 1 tahun). Latihan: Hitung selisih relatif pada $g=2\%$ vs. $g=40\%$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pertumbuhan $g=50\%$ per tahun, laju kontinu ekuivalen adalah $k = \ln(1,5) = 0,4055$, bukan $0,50$ (memakai $e^{0,5}=1,6487$ meleset hampir 10% hanya dalam 1 tahun). Latihan: Hitung selisih relatif pada $g=2\%$ vs. $g=40\%$.</p>
   <h4>Batas Cakupan</h4><p>Untuk bunga tabungan dan kredit perbankan, gunakan konvensi Matematika Keuangan Buku 03.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani Buku 09 dengan Blueprint Buku 12 (Persamaan Beda).</p>
+  <h4>Keterkaitan</h4><p>Merujuk kembali konversi basis pada Bab 2A dan menjembatani Buku 09 dengan Blueprint Buku 12 (Persamaan Beda).</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan $g$ dan $k$ dapat saling dipertukarkan bebas pada laju pertumbuhan tinggi.</p>
   </details>
   <details>
@@ -976,7 +976,7 @@
   <h4>Poin bahasan</h4><ul><li>Kesesuaian mekanisme kausal.</li><li>Makna fisik parameter $K$ dan $r$.</li><li>Ketiadaan variabel tersembunyi.</li><li>Uji ekstrapolasi.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Aturan audit: sebuah analogi matematika sah hanya jika asumsi laju dasarnya paralel pada kedua disiplin. [S1] [S3]</p>
   <h4>Rumus &amp; prosedur</h4><p>Sebelum menggunakan model pendinginan atau logistik di bidang baru, tulis satu kalimat yang membuktikan makna nyata parameter $r$ dan $K$ pada sistem baru tersebut. [S1] [S3]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Menggunakan kurva logistik untuk memprediksi penyebaran rumor hanya sah bila jumlah populasi sasaran $K$ terbatas dan interaksi bersifat homogen. Latihan: Sebutkan 1 asumsi yang sering gagal saat menyalin model fisik ke perilaku sosial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Model logistik pada grup pesan tertutup dengan $K = 200$ anggota, $y_0 = 4$, dan $r = 0,8\,\text{jam}^{-1}$ memprediksi separuh anggota tahu dalam $t_{1/2} = \frac{1}{0,8}\ln(196/4) \approx 4,87$ jam; namun di media sosial terbuka dengan penambahan akun baru sehingga $K$ berubah dari $200$ ke $1.000$, asumsi daya dukung tetap langsung gugur. Latihan: Sebutkan 1 asumsi yang sering gagal saat menyalin model fisik ke perilaku sosial.</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada etika pemodelan ilmiah.</p>
   <h4>Keterkaitan</h4><p>Menutup blok aplikasi lintas ilmu alam.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan rumus tanpa memahami batasan asumsi aslinya.</p>
@@ -1046,7 +1046,7 @@
   <h4>Poin bahasan</h4><ul><li>Efek refleksivitas (manusia mengubah perilaku saat melihat ramalan).</li><li>Ketidakpastian jangka panjang.</li><li>Risiko salah komunikasi angka titik.</li><li>Transparansi asumsi.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Aturan pelaporan: wajib menyertakan minimal 2 skenario alternatif dan rentang waktu validitas. [S1]</p>
   <h4>Rumus &amp; prosedur</h4><p>Hindari menyamakan keluaran model matematis sederhana dengan takdir pasti saat memublikasikan proyeksi sosial. [S1]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Proyeksi lonjakan suatu tren dapat langsung meleset begitu masyarakat atau regulator mengubah aturan sebagai respons terhadap proyeksi tersebut. Latihan: Tulis catatan batas validitas 2 kalimat untuk proyeksi adopsi kendaraan listrik 10 tahun ke depan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Dari basis awal $10.000$ kendaraan listrik, proyeksi eksponensial 5 tahun tanpa insentif ($r = 0,35\,\text{tahun}^{-1}$) menghasilkan $10.000 e^{1,75} \approx 57.546$ unit, sedangkan dengan insentif baru ($r = 0,50\,\text{tahun}^{-1}$) melonjak ke $10.000 e^{2,50} \approx 121.825$ unit (selisih lebih dari 2 kali lipat akibat respons kebijakan). Latihan: Tulis catatan batas validitas 2 kalimat untuk proyeksi adopsi kendaraan listrik 10 tahun ke depan.</p>
   <h4>Batas Cakupan</h4><p>Menjaga objektivitas ilmiah pada pemodelan terapan.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 14 menuju analisis sensitivitas formal di Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mempublikasikan satu grafik ekstrapolasi tanpa peringatan asumsi yang mudah diubah kebijakan.</p>
@@ -1201,7 +1201,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Selalu gunakan rumus eksak $\ln 2 / \ln(1+g)$ untuk laporan tertulis atau keputusan berisiko. [S1]</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Pada pertumbuhan $g=100\%$ per tahun (menggandakan diri tepat dalam 1 tahun), aturan 70 justru menaksir $70/100 = 0,70$ tahun (meleset 30%!). Latihan: Hitung galat aturan 70 pada $g=25\%$.</p>
   <h4>Batas Cakupan</h4><p>Aturan 72 yang populer di keuangan tetap memiliki batas akurasi serupa.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 16 sebelum masuk ke dua studi kasus integratif penuh.</p>
+  <h4>Keterkaitan</h4><p>Merujuk kembali rumus waktu penggandaan pada Bab 2C serta menutup Bab 16 sebelum masuk ke dua studi kasus integratif penuh.</p>
   <h4>Kesalahan umum</h4><p>Memakai aturan 70 pada data lonjakan ekstrem 50%-100% per periode.</p>
   </details>
 </details>
@@ -1267,7 +1267,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun laporan ringkas memuat model terpilih, parameter beserta satuan, grafik residu, waktu aman konservatif, dan batas validitas.</p>
   <h4>Poin bahasan</h4><ul><li>Ringkasan parameter + satuan.</li><li>Waktu paruh dan batas waktu aman.</li><li>Catatan asumsi utama.</li><li>Rekomendasi tindak lanjut.</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Format baku: `Model -> Parameter -> Diagnostik -> Proyeksi Rentang -> Batas Validitas`. [S1]</p>
+  <h4>Definisi &amp; notasi</h4><p>Format baku: <code>Model -> Parameter -> Diagnostik -> Proyeksi Rentang -> Batas Validitas</code>. [S1]</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan setiap angka penting ditulis bersama satuan dan rentang keyakinannya agar mudah diaudit. [S1]</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Memo melaporkan peluruhan orde pertama ($t_{1/2}=5,9$ jam), waktu menuju 5 mg/L sekitar 25-27 jam, dengan catatan valid hanya bila tidak ada tambahan zat baru. Latihan: Periksa apakah seluruh 5 komponen format baku sudah terpenuhi.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup standar regulasi limbah spesifik daerah tertentu.</p>
@@ -1355,7 +1355,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatukan enam keluarga model utama Buku 09 berdasarkan bentuk kurva, tanda turunan pertama/kedua, asimtot, dan uji linearisasi.</p>
   <h4>Poin bahasan</h4><ul><li>Eksponensial naik ($y' > 0, y'' > 0$, tak terbatas).</li><li>Eksponensial turun ($y' \lt 0, y'' > 0$, asimtot 0).</li><li>Pendinginan/relaksasi (asimtot $T_{\text{env}}$).</li><li>Pertumbuhan terbatas (cekung bawah, asimtot $L$).</li><li>Logistik/Gompertz (kurva S, asimtot $K$).</li><li>Hukum pangkat/alometri ($y = a x^b$).</li></ul>
-  <h4>Definisi &amp; notasi</h4><p>Pohon keputusan: `Cek asimtot -> Cek tanda y' -> Cek titik belok (y'') -> Pilih linearisasi/NLLS -> Uji residu`. [S1] [S2] [S3] [S4]</p>
+  <h4>Definisi &amp; notasi</h4><p>Pohon keputusan: <code>Cek asimtot -> Cek tanda y' -> Cek titik belok (y'') -> Pilih linearisasi/NLLS -> Uji residu</code>. [S1] [S2] [S3] [S4]</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel peta keputusan ini setiap kali menghadapi dataset perubahan baru untuk mempersempit kandidat model dalam hitungan menit. [S1] [S2] [S3] [S4]</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Data yang naik monoton, memiliki satu titik belok di sekitar 40%-50% kapasitas, dan melandai mendekati plafon langsung mengarah pada pasangan kandidat Logistik dan Gompertz. Latihan: Tentukan keluarga model terbaik untuk 4 sketsa grafik sederhana.</p>
   <h4>Batas Cakupan</h4><p>Berlaku khusus untuk perilaku satu variabel terhadap waktu atau pasangan alometri.</p>
@@ -1370,7 +1370,7 @@
   <h4>Poin bahasan</h4><ul><li>Cek satuan dan homogenitas dimensi.</li><li>Cek konsistensi nilai awal $y_0$ dan batas asimtot.</li><li>Cek plot residu terhadap waktu.</li><li>Cek validitas ekstrapolasi dan batas fisik.</li><li>Cek sensitivitas parameter utama.</li><li>Cek rentang ketidakpastian.</li><li>Catat seluruh asumsi penyederhanaan.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Seluruh 7 pemeriksaan wajib lolos sebelum angka model digunakan untuk pengambilan keputusan. [S1]</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan checklist ini secara konsisten sebagai bagian dari disiplin kerja pemodel matematika terapan. [S1]</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pengecekan satuan tunggal sering kali langsung menangkap kesalahan pencampuran laju per bulan dengan waktu dalam tahun sebelum memicu salah keputusan. Latihan: Tandai 2 butir checklist yang paling sering diabaikan dalam tugas kuliah atau laporan kerja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk $k = 0,05\,\text{bulan}^{-1}$ selama $t = 2$ tahun ($24$ bulan), kesalahan memasukkan $t = 2$ menghasilkan $e^{0,05 \times 2} = 1,105$, sedangkan konversi satuan yang benar memberi $e^{0,05 \times 24} = 3,320$ (meleset lebih dari 3 kali lipat). Latihan: Tandai 2 butir checklist yang paling sering diabaikan dalam tugas kuliah atau laporan kerja.</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan tinjauan sejawat pakar domain untuk kasus berdampak tinggi.</p>
   <h4>Keterkaitan</h4><p>Menanamkan budaya verifikasi yang ketat.</p>
   <h4>Kesalahan umum</h4><p>Berhenti pada keberhasilan menjalankan perangkat lunak tanpa memeriksa kewajaran fisik keluaran.</p>
@@ -1418,10 +1418,10 @@
 
 <h2>Daftar Pustaka</h2>
 <ol>
-<li><strong>[S1]</strong> Giordano, F. R., Fox, W. P., & Horton, S. B. (2014). *A First Course in Mathematical Modeling* (5th ed.). Brooks/Cole / Cengage. ISBN 978-1-285-05090-4.</li>
-<li><strong>[S2]</strong> Strogatz, S. H. (2024). *Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering* (3rd ed.). Chapman & Hall/CRC. ISBN 978-0-367-02650-9.</li>
-<li><strong>[S3]</strong> Murray, J. D. (2002). *Mathematical Biology I: An Introduction* (3rd ed.). Springer-Verlag. ISBN 0-387-95223-3.</li>
-<li><strong>[S4]</strong> Braun, M. (1993). *Differential Equations and Their Applications: An Introduction to Applied Mathematics* (4th ed.). Springer-Verlag. ISBN 978-0-387-94330-5.</li>
+<li><strong>[S1]</strong> Giordano, F. R., Fox, W. P., & Horton, S. B. (2014). <em>A First Course in Mathematical Modeling</em> (5th ed.). Brooks/Cole / Cengage. ISBN 978-1-285-05090-4.</li>
+<li><strong>[S2]</strong> Strogatz, S. H. (2024). <em>Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering</em> (3rd ed.). Chapman & Hall/CRC. ISBN 978-0-367-02650-9.</li>
+<li><strong>[S3]</strong> Murray, J. D. (2002). <em>Mathematical Biology I: An Introduction</em> (3rd ed.). Springer-Verlag. ISBN 0-387-95223-3.</li>
+<li><strong>[S4]</strong> Braun, M. (1993). <em>Differential Equations and Their Applications: An Introduction to Applied Mathematics</em> (4th ed.). Springer-Verlag. ISBN 978-0-387-94330-5.</li>
 </ol>
 
 <p><em>Catatan Verifikasi Sumber:</em> Seluruh referensi utama [S1]-[S4] merupakan buku teks akademik otoritatif dari penerbit bereputasi (Cengage/Brooks-Cole, Chapman &amp; Hall/CRC, dan Springer-Verlag) yang diverifikasi langsung melalui pencarian web pada ronde 2026-12-19.</p>
