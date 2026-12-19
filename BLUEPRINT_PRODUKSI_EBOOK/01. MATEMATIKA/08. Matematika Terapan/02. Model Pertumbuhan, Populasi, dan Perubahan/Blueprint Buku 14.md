@@ -1,4397 +1,2168 @@
 <h1>Model Keandalan Sistem dan Ketahanan</h1>
 
+<p><strong>Identitas Buku:</strong> Bidang 01. Matematika | Cabang 08. Matematika Terapan | Rumpun 02. Model Pertumbuhan, Populasi, dan Perubahan | Buku 14</p>
+
 <h2>Daftar Bab Buku 14</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku 14 keandalan susunan deret-paralel-kombinasi dan ketahanan sistem; probabilitas seri-paralelnya menjadi milik cabang Probabilitas, komponen tunggalnya menjadi milik Buku 13.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini membahas pemodelan keandalan sistem multi-komponen dan ketahanan jaringan: diagram blok keandalan (RBD), susunan seri, susunan paralel aktif, susunan campuran seri-paralel dan dekomposisi jembatan, cadangan dingin (<em>cold standby</em>) beserta sakelar pemindah, sistem <em>k</em>-dari-<em>n</em>, ukuran kepentingan Birnbaum dan kritis relatif, kegagalan penyebab bersama (CCF faktor-$\beta$), evaluasi biaya cadangan <code>TC(n)</code>, jaringan listrik rumah, serta kajian kasus sistem pendingin <em>data center</em>. Model laju gagal komponen tunggal menjadi milik Buku 13; dasar probabilitas murni menjadi milik cabang Probabilitas; optimasi linear dimulai pada Buku 15.</p>
+
+<p><strong>Rujukan Utama:</strong></p>
+<ul>
+  <li><strong>[S1]</strong> Ebeling, C. E. (2019). <em>An Introduction to Reliability and Maintainability Engineering</em> (3rd ed., Ch. 5, Ch. 6, &amp; Ch. 8). Waveland Press.</li>
+  <li><strong>[S2]</strong> Rausand, M., Barros, A., &amp; Høyland, A. (2021). <em>System Reliability Theory: Models, Statistical Methods, and Applications</em> (3rd ed.). Wiley. ISBN 978-1-119-37352-0.</li>
+  <li><strong>[S3]</strong> Birnbaum, Z. W. (1969). <em>On the Importance of Different Components in a Multicomponent System</em>. Academic Press.</li>
+</ul>
 
 <details>
 <summary><h2>Bab 1: Gagasan sistem tersusun</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui komponen saling terhubung; Diagram blok; Contoh rangkaian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan sistem tersusun sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan keandalan komponen tunggal dari keandalan sistem multi-komponen, memperkenalkan diagram blok keandalan (<em>Reliability Block Diagram</em>, RBD), dan asumsi kebebasan kegagalan.</p>
 
   <details>
-  <summary><h3>A. Komponen saling terhubung</h3></summary>
-
+  <summary><h3>A. Dari komponen tunggal ke sistem multi-komponen</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa sistem yang terdiri atas banyak komponen andal bisa tetap rapuh bila tersusun tanpa cadangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komponen saling terhubung secara tepat dalam rangkaian gagasan sistem tersusun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil komponen saling terhubung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mendefinisikan fungsi struktur sistem $X_S = \phi(X_1, \dots, X_n)$ untuk kondisi biner berfungsi ($1$) atau gagal ($0$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok komponen saling terhubung dalam gagasan sistem tersusun</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Variabel indikator biner $X_i \in \{0, 1\}$; keandalan komponen $R_i = P(X_i = 1)$ dan peluang gagal $F_i = 1 - R_i$. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komponen saling terhubung dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — komponen saling terhubung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan sistem tersusun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_S = P(\phi(X_1, \dots, X_n) = 1)$, dengan $0 \le R_i \le 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komponen saling terhubung bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komponen saling terhubung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Petakan tiap komponen fisik ke satu blok logis, tetapkan aturan kapan sistem dianggap berhasil, lalu identifikasi hubungan antar-blok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan sistem tersusun diambil kasus yang memuat komponen saling terhubung, lalu komponen saling terhubung dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komponen saling terhubung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komponen saling terhubung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Tiga komponen berkeandalan 0,95; 0,90; dan 0,92 yang semuanya wajib bekerja hanya menghasilkan $R_S = 0,7866$ (turun di bawah 80%!). Latihan: Hitung peluang gagal $F_S = 1 - R_S$ sistem tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan sistem tersusun. Ruang subbab berikutnya ("Diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model laju gagal komponen tunggal ($R(t)=e^{-\lambda t}$) adalah milik Buku 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, komponen saling terhubung meletakkan bekal bagi seluruh rangkaian gagasan sistem tersusun. Ke depan, hasilnya diteruskan ke "Diagram blok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan sistem tersusun dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melanjutkan komponen tunggal Buku 13; menjadi fondasi langsung bagi Bab 2 (seri) dan Bab 3 (paralel).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada komponen saling terhubung, kekeliruan khas pembaca adalah tertukar antara komponen saling terhubung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira keandalan sistem selalu sama dengan rata-rata keandalan komponen penyusunnya.</p>
   </details>
 
   <details>
-  <summary><h3>B. Diagram blok</h3></summary>
-
+  <summary><h3>B. Diagram blok keandalan (RBD)</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan hubungan fungsional komponen sebagai jalur arus logis dari titik masuk ke titik keluar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram blok secara tepat dalam rangkaian gagasan sistem tersusun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil diagram blok dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menggambar RBD untuk susunan seri, paralel, dan campuran sederhana.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok diagram blok dalam gagasan sistem tersusun</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Konvensi RBD: jalur utuh dari kiri ke kanan berarti sistem sukses; blok gagal memutus jalur. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti diagram blok sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (diagram blok) diurai lebih dulu, sebab kekeliruan pada gagasan sistem tersusun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sistem berfungsi jika dan hanya jika minimal terdapat satu jalur utuh dari sumber (<code>IN</code>) ke tujuan (<code>OUT</code>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur diagram blok diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi diagram blok pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bedakan susunan logis fungsional dari tata letak kabel fisik di lapangan sebelum menggambar RBD.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus diagram blok dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada diagram blok, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data diagram blok yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang diagram blok dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dua pompa air paralel digambar berdampingan atas–bawah karena cukup satu pompa hidup untuk mengalirkan air. Latihan: Gambar RBD untuk senter (baterai, sakelar, lampu).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan sistem tersusun. Ruang subbab sebelumnya ("Komponen saling terhubung") dan subbab berikutnya ("Contoh rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas <em>Fault Tree Analysis</em> (FTA) lanjutan penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Komponen saling terhubung" sebagai bekal masuk; tanpa bekal itu, diagram blok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil diagram blok sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian secara tepat dalam rangkaian gagasan sistem tersusun. Pada akhir subbab, pembaca sanggup membedakan contoh rangkaian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan sistem tersusun.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian dalam gagasan sistem tersusun</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh rangkaian sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — contoh rangkaian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan sistem tersusun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh rangkaian diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh rangkaian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh rangkaian dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada contoh rangkaian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh rangkaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh rangkaian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan sistem tersusun. Ruang subbab sebelumnya ("Diagram blok") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram blok" sebagai bekal masuk; tanpa bekal itu, contoh rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh rangkaian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan sistem tersusun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan sistem tersusun</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan sistem tersusun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan sistem tersusun yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan sistem tersusun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh rangkaian") dan subbab berikutnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun diagram blok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun diagram blok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun diagram blok secara tepat dalam rangkaian gagasan sistem tersusun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun diagram blok — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun diagram blok dalam gagasan sistem tersusun</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun diagram blok sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (latihan menyusun diagram blok) diurai lebih dulu, sebab kekeliruan pada gagasan sistem tersusun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun diagram blok diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun diagram blok pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun diagram blok dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada latihan menyusun diagram blok, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun diagram blok yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun diagram blok dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan sistem tersusun. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun diagram blok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun diagram blok sebagai bahan mentahnya.</p>
-
+  <p>Memvisualisasikan definisi Subbab 1.A; dipakai di seluruh Bab 2–18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun diagram blok rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan sistem tersusun. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggambar RBD mengikuti posisi fisik kabel alih-alih ketergantungan fungsional gagal/hidup.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa susunan</h3></summary>
-
+  <summary><h3>C. Asumsi kegagalan saling bebas (<em>independent</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan syarat kapan perkalian langsung peluang $R_1 R_2$ sah digunakan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian gagasan sistem tersusun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa susunan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengenali situasi di mana asumsi saling bebas berlaku dan kapan dilanggar oleh gangguan bersama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam gagasan sistem tersusun</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Syarat $P(X_1=1, X_2=1) = R_1 R_2$; pengantar awal bahaya kegagalan penyebab bersama. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa susunan, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — memeriksa susunan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan sistem tersusun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$R_1 R_2$ hanya sah bila kegagalan komponen 1 tidak mengubah peluang gagal komponen 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa susunan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa susunan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tanyakan apakah kedua komponen berbagi sumber listrik, suhu ekstrem, atau pemeliharaan yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan sistem tersusun yang memuat memeriksa susunan: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada memeriksa susunan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa susunan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa susunan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dua server dari pemasok berbeda di dua kota memiliki asumsi independensi lebih kuat dibanding dua server di satu rak listrik. Latihan: Sebutkan satu sumber ketergantungan dua rem sepeda motor.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan sistem tersusun. Ruang subbab sebelumnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model kuantitatif kegagalan bersama dibahas penuh pada Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun diagram blok" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan sistem tersusun untuk dipakai pada bab berikutnya, "Susunan seri". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengawal seluruh rumus Bab 2–6; diingatkan ulang di Bab 8 dan Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan peluang gagal dua komponen seolah bebas padahal memakai satu sekring yang sama.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Keandalan ($R$) vs ketidakandalan ($F$)</h3></summary>
+  <p><strong>Catatan:</strong> Membakukan pasangan komplementer $R + F = 1$ untuk mempermudah perhitungan paralel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu beralih cepat antara $R_i$ dan $F_i = 1 - R_i$ tanpa kesalahan desimal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Identitas komplementer; penyederhanaan hitung saat $R_i$ sangat dekat dengan $1$ (misal $0{,}999$). Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$F_i = 1 - R_i \iff R_i = 1 - F_i$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan $R_i$ untuk blok seri dan $F_i$ untuk blok paralel agar perhitungan lebih ringkas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Komponen berkeandalan $0{,}99$ memiliki $F = 0{,}01$; dua komponen paralel gagal bersama dengan peluang $0{,}01^2 = 0{,}0001$ ($R_p = 0{,}9999$). Latihan: Konversi $R=0{,}975$ ke $F$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas distribusi statistik waktu gagal Weibull/Gamma.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempermudah seluruh aljabar Bab 2–4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar angka $0{,}99$ langsung ke tempat $F_i$ pada rumus paralel.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Peta arsitektur keandalan dalam buku ini</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan alur dari susunan dasar (Bab 2–4) menuju cadangan, kepentingan komponen, biaya, dan kasus nyata.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih bab yang tepat sesuai arsitektur sistem yang sedang dianalisis.</p>
+  <h4>Poin bahasan</h4>
+  <p>Alur: Dasar (Bab 1–3) → Campuran & Cadangan (Bab 4–6) → Birnbaum & CCF (Bab 7–8) → Kasus (Bab 14 & 18). Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan RBD Subbab 1.B sebagai langkah pertama sebelum membuka rumus bab lanjutan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk sistem 2-dari-3 pompa air pilih Bab 6; untuk cadangan genset <em>standby</em> pilih Bab 5. Latihan: Tentukan bab rujukan untuk mengevaluasi mana komponen paling kritis.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perbaikan sistem (<em>maintainability/availability</em> MTTR).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1; membuka susunan seri Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memakai rumus paralel padahal sistemnya berjenis <em>standby</em> dingin.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 2: Susunan seri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui semua harus bekerja; Rumus hasil kali; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan susunan seri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan dan menerapkan model seri (<em>chain model</em>) di mana seluruh komponen wajib berfungsi agar sistem berhasil.</p>
 
   <details>
-  <summary><h3>A. Semua harus bekerja</h3></summary>
-
+  <summary><h3>A. Rumus keandalan susunan seri</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $R_S$ sebagai hasil kali seluruh keandalan komponen penyusunnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan semua harus bekerja secara tepat dalam rangkaian susunan seri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil semua harus bekerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $R_S = \prod R_i$ dan membuktikan bahwa $R_S \le \min_i R_i$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok semua harus bekerja dalam susunan seri</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Prinsip rantai terlemah (<em>weakest link</em>); efek multiplikasi pada komponen banyak. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1 Serial Configuration).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: semua harus bekerja dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — semua harus bekerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam susunan seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_S = \prod_{i=1}^{n} R_i = R_1 R_2 \cdots R_n$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada semua harus bekerja bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal semua harus bekerja dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Kalikan semua $R_i$ dalam bentuk desimal dan pastikan hasil akhir selalu lebih kecil dari komponen terlemah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi susunan seri diambil kasus yang memuat semua harus bekerja, lalu semua harus bekerja dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data semua harus bekerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga semua harus bekerja harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Tiga komponen seri (0,95; 0,90; 0,92) memberi $R_S = 0,7866$ (jauh di bawah komponen terlemah 0,90!). Latihan: Hitung $R_S$ untuk 4 komponen seri masing-masing 0,95.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam susunan seri. Ruang subbab berikutnya ("Rumus hasil kali") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya berlaku untuk komponen independen.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, semua harus bekerja meletakkan bekal bagi seluruh rangkaian susunan seri. Ke depan, hasilnya diteruskan ke "Rumus hasil kali", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan susunan seri dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melanjutkan Bab 1; berpasangan dengan susunan paralel di Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada semua harus bekerja, kekeliruan khas pembaca adalah tertukar antara semua harus bekerja dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira sistem dengan 10 komponen berkeandalan 0,95 tetap berkeandalan ~0,95 (padahal turun ke $0{,}95^{10} = 0{,}5987$!).</p>
   </details>
 
   <details>
-  <summary><h3>B. Rumus hasil kali</h3></summary>
-
+  <summary><h3>B. Susunan seri dengan laju gagal konstan ($\lambda$)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa dalam sistem seri eksponensial, laju gagal total adalah jumlah seluruh $\lambda_i$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus hasil kali secara tepat dalam rangkaian susunan seri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok rumus hasil kali tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $\lambda_S = \sum \lambda_i$ dan $MTTF_S = 1 / \lambda_S$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rumus hasil kali dalam susunan seri</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Sifat aditif laju gagal seri; hubungan $R_S(t) = e^{-(\sum \lambda_i) t}$. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1 Serial Configuration).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rumus hasil kali sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — rumus hasil kali — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam susunan seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\lambda_S = \sum_{i=1}^{n} \lambda_i$; $MTTF_S = \dfrac{1}{\sum_{i=1}^{n} \lambda_i}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rumus hasil kali diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rumus hasil kali pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jumlahkan semua $\lambda_i$ pada satuan waktu yang sama, lalu ambil kebalikannya untuk MTTF.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rumus hasil kali dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada rumus hasil kali, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rumus hasil kali yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rumus hasil kali dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dua komponen seri dengan $\lambda_1 = 0{,}002$/jam dan $\lambda_2 = 0{,}003$/jam memberi $\lambda_S = 0{,}005$/jam dan $MTTF_S = 200$ jam (lebih pendek dari 500 jam dan 333 jam). Latihan: Hitung $R_S(100)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam susunan seri. Ruang subbab sebelumnya ("Semua harus bekerja") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku bila komponen memiliki laju gagal meningkat (Weibull $\beta \gt 1$).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Semua harus bekerja" sebagai bekal masuk; tanpa bekal itu, rumus hasil kali kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rumus hasil kali sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Buku 13 ke model seri sistem.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada rumus hasil kali rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam susunan seri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Merata-ratakan MTTF komponen ($416{,}5$ jam) alih-alih menjumlahkan laju gagalnya.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>C. Dampak penambahan komponen seri (efek kerumitan)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur penalti keandalan saat desain menambahkan satu blok seri baru.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian susunan seri. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam susunan seri.</p>
-
+  <p>Pembaca mampu menghitung penurunan $\Delta R_S = R_S(1 - R_{\text{baru}})$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam susunan seri</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Bahaya <em>over-engineering</em> komponen non-esensial. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1 Serial Configuration).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam susunan seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_S^{\text{baru}} = R_S^{\text{lama}} \cdot R_{\text{tambah}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan keandalan sebelum dan sesudah penambahan satu blok seri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Menambah satu konektor seri $R=0{,}98$ ke sistem Subbab 2.A menurunkan $R_S$ dari 0,7866 menjadi 0,7709. Latihan: Berapa $R_S$ bila 20 komponen identik $R=0{,}99$ dirangkai seri?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam susunan seri. Ruang subbab sebelumnya ("Rumus hasil kali") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas keandalan perangkat lunak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus hasil kali" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Memberi alasan teknis penyederhanaan desain.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan komponen kecil murah (sekring/konektor) yang justru sering menjadi titik gagal seri.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Alokasi keandalan seri sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan target keandalan seragam per komponen agar sistem seri mencapai target $R^*$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian susunan seri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $R_i = (R^*)^{1/n}$ untuk $n$ komponen identik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam susunan seri</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Akar ke-$n$ dari target sistem seri. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1 Serial Configuration).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam susunan seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_{\text{komponen}} = (R^*)^{1/n}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ambil akar ke-$n$ target keandalan sistem $R^*$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang susunan seri yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Agar 4 komponen seri mencapai $R^* = 0{,}90$, tiap komponen harus mencapai $0{,}90^{1/4} = 0{,}9740$ (97,40%). Latihan: Hitung target per komponen untuk 10 komponen seri agar $R^* = 0{,}95$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini susunan seri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Alokasi optimal berbasis biaya tidak seragam berada di luar lingkup bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membalik rumus Subbab 2.A untuk kebutuhan desain.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi 0,90 oleh 4 atau mengira tiap komponen cukup 0,90.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa susunan</h3></summary>
-
+  <summary><h3>E. Latihan singkat dan cek batas susunan seri</h3></summary>
+  <p><strong>Catatan:</strong> Mengunci aturan cek cepat $R_S \le \min_i R_i$ dan $F_S \le \sum F_i$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian susunan seri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa susunan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memverifikasi hasil hitung seri menggunakan batas Bonferroni $F_S \approx \sum F_i$ saat $F_i$ kecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam susunan seri</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Aproksimasi cepat $R_S \approx 1 - \sum F_i$ untuk $F_i \ll 1$. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1 Serial Configuration).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa susunan, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (memeriksa susunan) diurai lebih dulu, sebab kekeliruan pada susunan seri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$1 - \sum F_i \le R_S \le \min_i R_i$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa susunan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa susunan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung jumlah $F_i$ sebagai taksiran cepat ketidakandalan sistem seri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang susunan seri yang memuat memeriksa susunan: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa susunan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa susunan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa susunan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Tiga komponen seri (0,99; 0,99; 0,98) memberi taksiran $1 - (0{,}01+0{,}01+0{,}02) = 0{,}96$ (eksak 0,9605). Latihan: Bandingkan taksiran vs eksak untuk lima komponen 0,99.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam susunan seri. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aproksimasi meleset bila $F_i$ besar ($\gt 0{,}10$).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal susunan seri untuk dipakai pada bab berikutnya, "Susunan paralel". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 2; membuka susunan paralel Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil seri yang lebih tinggi dari salah satu komponennya.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 3: Susunan paralel</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui cukup satu bekerja; Rumus pelengkap; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan susunan paralel sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Cukup satu bekerja</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cukup satu bekerja secara tepat dalam rangkaian susunan paralel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cukup satu bekerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cukup satu bekerja dalam susunan paralel</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cukup satu bekerja sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (cukup satu bekerja) diurai lebih dulu, sebab kekeliruan pada susunan paralel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cukup satu bekerja diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cukup satu bekerja pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cukup satu bekerja dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada cukup satu bekerja, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cukup satu bekerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cukup satu bekerja dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam susunan paralel. Ruang subbab berikutnya ("Rumus pelengkap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, cukup satu bekerja meletakkan bekal bagi seluruh rangkaian susunan paralel. Ke depan, hasilnya diteruskan ke "Rumus pelengkap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cukup satu bekerja sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memodelkan redundansi paralel aktif di mana sistem tetap berfungsi selama minimal satu komponen bekerja.</p>
 
   <details>
-  <summary><h3>B. Rumus pelengkap</h3></summary>
-
+  <summary><h3>A. Rumus keandalan susunan paralel aktif</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $R_P$ melalui peluang komplemen bahwa seluruh komponen gagal serentak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus pelengkap secara tepat dalam rangkaian susunan paralel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai rumus pelengkap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $R_P = 1 - \prod (1 - R_i)$ dan membuktikan $R_P \ge \max_i R_i$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rumus pelengkap dalam susunan paralel</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Definisi gagal total = semua jalur gagal serentak ($F_P = \prod F_i$). Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2 Parallel Configuration).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rumus pelengkap sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — rumus pelengkap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam susunan paralel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_P = 1 - \prod_{i=1}^{n} (1 - R_i)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rumus pelengkap diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rumus pelengkap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ubah tiap $R_i$ ke $F_i = 1 - R_i$, kalikan seluruh $F_i$, lalu kurangkan dari $1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rumus pelengkap dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada rumus pelengkap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rumus pelengkap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rumus pelengkap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dua komponen paralel (0,90 dan 0,85) memiliki $F_P = 0{,}10 \times 0{,}15 = 0{,}015$, sehingga $R_P = 0,9850$ (jauh melampaui keduanya!). Latihan: Hitung $R_P$ bila ditambah satu cadangan 0,80.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam susunan paralel. Ruang subbab sebelumnya ("Cukup satu bekerja") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku bila kegagalan bersifat bergantung (Bab 8).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cukup satu bekerja" sebagai bekal masuk; tanpa bekal itu, rumus pelengkap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rumus pelengkap sebagai bahan mentahnya.</p>
-
+  <p>Berpasangan langsung dengan Bab 2; digabung menjadi campuran di Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada rumus pelengkap rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam susunan paralel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengalikan $R_1 R_2$ langsung pada sistem paralel.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Paralel komponen identik dan hasil yang kian menurun</h3></summary>
+  <p><strong>Catatan:</strong> Mengamati <em>diminishing returns</em> saat menambah cadangan ke-2, ke-3, dan ke-4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian susunan paralel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $R_P = 1 - (1 - R)^n$ untuk $n = 1..4$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam susunan paralel</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Lonjakan terbesar terjadi saat beralih dari $n=1$ ke $n=2$. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2 Parallel Configuration).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di susunan paralel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$R_P(n) = 1 - (1 - R)^n$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan kenaikan $\Delta R_P = R_P(n) - R_P(n-1)$ tiap kali menambah satu cadangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang susunan paralel yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk $R=0{,}90$: $n=1 \to 0{,}90$; $n=2 \to 0{,}99$ (+0,09); $n=3 \to 0{,}999$ (+0,009); $n=4 \to 0{,}9999$ (+0,0009). Latihan: Berapa $n$ minimum agar $R_P \ge 0{,}9995$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam susunan paralel. Ruang subbab sebelumnya ("Rumus pelengkap") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Biaya cadangan dibahas lengkap pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus pelengkap" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan analisis biaya-keandalan Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menambah cadangan ke-4 dan ke-5 tanpa melihat betapa kecil tambahan keandalannya.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. MTTF sistem paralel aktif 2 komponen identik</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa MTTF paralel aktif 2 komponen bukan $2 \times MTTF$, melainkan $1{,}5 \times MTTF$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian susunan paralel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $MTTF_P = \frac{3}{2\lambda}$ untuk dua komponen eksponensial identik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam susunan paralel</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Integrasi $R_P(t) = 2e^{-\lambda t} - e^{-2\lambda t}$. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2 Parallel Configuration).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada susunan paralel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$MTTF_P = \int_0^\infty (2e^{-\lambda t} - e^{-2\lambda t})\,dt = \dfrac{2}{\lambda} - \dfrac{1}{2\lambda} = \dfrac{3}{2\lambda}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan faktor $\frac{3}{2} = 1{,}5$ kali MTTF tunggal untuk paralel aktif identik 2 unit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi susunan paralel diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dua server identik ber-MTTF 1.000 jam secara paralel aktif menghasilkan $MTTF_P = 1.500$ jam (bukan 2.000 jam!). Latihan: Hitung untuk 3 unit identik ($\frac{11}{6} \times MTTF$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam susunan paralel. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Nilai $2 \times MTTF$ hanya tercapai pada <em>standby</em> dingin ideal (Bab 5).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan susunan paralel dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Membedakan paralel aktif dari <em>standby</em> dingin di Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua komponen paralel aktif menggandakan MTTF tepat 2 kali lipat.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Menentukan jumlah cadangan $n$ dari target $R^*$</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan ketaksamaan $1 - (1 - R)^n \ge R^*$ menggunakan logaritma.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian susunan paralel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $n = \lceil \ln(1 - R^*) / \ln(1 - R) \rceil$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam susunan paralel</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pembulatan ke atas wajib (<em>ceiling function</em> $\lceil \cdot \rceil$). Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2 Parallel Configuration).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di susunan paralel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$n \ge \dfrac{\ln(1 - R^*)}{\ln(1 - R)}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ambil logaritma natural $(1-R^*)$ dan $(1-R)$, bagi (keduanya negatif sehingga hasil positif), lalu bulatkan ke atas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Agar komponen $R=0{,}80$ mencapai $R^* = 0{,}995$: $n \ge \ln(0{,}005)/\ln(0{,}20) = 3{,}29 \implies n = 4$ unit. Latihan: Cari $n$ bila $R=0{,}75$ dan $R^* = 0{,}99$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam susunan paralel. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi unit cadangan identik dan bebas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal susunan paralel untuk dipakai pada bab berikutnya, "Susunan campuran". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Kebalikan rumus Subbab 3.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan $3{,}29$ ke bawah menjadi $3$ sehingga keandalan hanya $0{,}992 \lt 0{,}995$.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Latihan dan cek batas susunan paralel</h3></summary>
+  <p><strong>Catatan:</strong> Mengunci cek cepat $R_P \ge \max_i R_i$ dan $F_P \le \min_i F_i$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu langsung menolak angka paralel yang lebih rendah dari komponen terbaiknya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Uji batas logis dua komponen berbeda. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2 Parallel Configuration).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\max_i R_i \le R_P \le 1$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan tiap hasil paralel berada di antara komponen terkuat dan angka $1{,}00$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Paralel 0,90 dan 0,70 wajib menghasilkan nilai di atas 0,90 (tepatnya 0,97). Latihan: Cek ulang jika hasil tertulis 0,63.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku tanpa <em>common-cause failure</em>.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 3; membuka susunan campuran Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis hasil $0{,}90 \times 0{,}70 = 0{,}63$ untuk blok paralel.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Paralel tidak identik dengan laju gagal berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $R_P(t)$ ketika dua komponen paralel memiliki $\lambda_1 \ne \lambda_2$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan $R_P(t) = e^{-\lambda_1 t} + e^{-\lambda_2 t} - e^{-(\lambda_1+\lambda_2)t}$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Generalisasi rumus paralel aktif eksponensial. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2 Parallel Configuration).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$MTTF_P = \dfrac{1}{\lambda_1} + \dfrac{1}{\lambda_2} - \dfrac{1}{\lambda_1 + \lambda_2}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusikan kedua $\lambda_i$ ke rumus lalu cek bahwa hasilnya selalu lebih besar dari $\max(1/\lambda_1, 1/\lambda_2)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\lambda_1 = 0{,}001$ dan $\lambda_2 = 0{,}002$ memberi $MTTF_P = 1.000 + 500 - 333{,}3 = 1.166{,}7$ jam. Latihan: Hitung $R_P(100)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi independen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Subbab 3.C ke komponen tidak identik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan faktor $1{,}5$ saat kedua komponen berbeda laju gagal.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 4: Susunan campuran</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui seri dalam paralel; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan susunan campuran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menggabungkan blok seri dan paralel secara bertahap (reduksi RBD) untuk menghitung keandalan sistem kompleks sehari-hari.</p>
 
   <details>
-  <summary><h3>A. Seri dalam paralel</h3></summary>
-
+  <summary><h3>A. Metode reduksi blok seri-paralel</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan RBD bertingkat dari dalam ke luar menjadi satu blok ekuivalen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan seri dalam paralel secara tepat dalam rangkaian susunan campuran. Pada akhir subbab, pembaca sanggup membedakan seri dalam paralel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam susunan campuran.</p>
-
+  <p>Pembaca mampu melakukan reduksi bertahap tanpa mengubah hubungan logis jaringan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok seri dalam paralel dalam susunan campuran</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Identifikasi sub-blok paralel murni dan sub-blok seri murni. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.3 Combined Series-Parallel Systems).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah seri dalam paralel, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — seri dalam paralel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam susunan campuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ganti sub-blok paralel oleh $R_p$, lalu seri oleh $R_s$, ulangi hingga tersisa 1 blok.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks seri dalam paralel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada seri dalam paralel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Beri label nama (<code>P1</code>, <code>S1</code>, dll.) pada setiap sub-blok yang digabung agar mudah diaudit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang susunan campuran yang memuat seri dalam paralel: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada seri dalam paralel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada seri dalam paralel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada seri dalam paralel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Seri dari komponen 0,95 dengan paralel (0,90; 0,85): gabung paralel menjadi $R_p = 0,9850$, lalu seri $0{,}95 \times 0,9850 = 0,9357$. Latihan: Hitung bila komponen 0,95 juga digandakan paralel.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini susunan campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak langsung berlaku untuk jaringan jembatan (<em>bridge</em>) non-seri-paralel.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, seri dalam paralel meletakkan bekal bagi seluruh rangkaian susunan campuran. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyatukan Bab 2 dan Bab 3; diperluas ke perbandingan arsitektur di Subbab 4.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan dua blok lintas cabang yang sebenarnya tidak murni paralel maupun seri.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Membandingkan paralel-level-sistem vs paralel-level-komponen</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan prinsip klasik rekayasa: <strong>cadangan di level komponen selalu lebih andal daripada cadangan di level sistem</strong>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian susunan campuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membandingkan dua arsitektur 4 komponen identik ($2\times$A, $2\times$B).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam susunan campuran</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbandingan $R_{\text{level-komponen}} = (1 - F_A^2)(1 - F_B^2)$ vs $R_{\text{level-sistem}} = 1 - (1 - R_A R_B)^2$. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.3 Combined Series-Parallel Systems).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam susunan campuran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_{\text{komp}} \ge R_{\text{sistem}}$ untuk semua $0 \lt R_A, R_B \lt 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung kedua arsitektur memakai pasangan $(R_A, R_B)$ sama dan catat selisihnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang susunan campuran yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk $R_A = R_B = 0{,}90$: level-sistem $= 1 - (1 - 0{,}81)^2 = 0{,}9639$; level-komponen $= 0{,}99 \times 0{,}99 = 0{,}9801$ (jauh lebih unggul!). Latihan: Hitung selisihnya bila $R_A = 0{,}90$ dan $R_B = 0{,}80$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam susunan campuran. Ruang subbab sebelumnya ("Seri dalam paralel") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dalam praktik, arsitektur level-komponen bisa memerlukan sambungan silang tambahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Seri dalam paralel" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memberi pelajaran desain paling berharga dalam keandalan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira menduplikasi dua mesin utuh selalu sama amannya dengan menduplikasi tiap sub-komponen.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Pengantar jalur minimal (<em>minimal path</em>) dan potongan minimal (<em>minimal cut</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami cara kerja sistem jembatan sederhana lewat <em>path set</em> dan <em>cut set</em>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian susunan campuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mendaftar jalur sukses minimal dan himpunan gagal minimal dari diagram kecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam susunan campuran</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Definisi <em>minimal path set</em> dan <em>minimal cut set</em> (Rausand dkk., 2021). Sumber: [S1] Ebeling (2019) Ch. 5 (§5.3 Combined Series-Parallel Systems).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di susunan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sistem sukses jika minimal 1 <em>path set</em> utuh; gagal jika minimal 1 <em>cut set</em> gagal seluruhnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Telusuri semua jalur dari kiri ke kanan tanpa mengulang simpul.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada seri(1, paralel(2,3)), <em>minimal path sets</em> adalah $\{1,2\}$ dan $\{1,3\}$; <em>minimal cut sets</em> adalah $\{1\}$ dan $\{2,3\}$. Latihan: Tentukan <em>cut sets</em> untuk 2-dari-3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam susunan campuran. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aljabar inklusi-eksklusi penuh jaringan besar berada di luar buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan analisis kepentingan komponen Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam susunan campuran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencantumkan himpunan yang masih memuat komponen berlebih (bukan <em>minimal</em>).</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Pengkondisian pada komponen kunci (<em>key-component decomposition</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung keandalan jaringan jembatan non-seri-paralel dengan hukum peluang total.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian susunan campuran. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam susunan campuran.</p>
-
+  <p>Pembaca mampu memecah jaringan jembatan 5 komponen menjadi dua kasus mudah ($X_K=1$ dan $X_K=0$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam susunan campuran</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Rumus $R_S = R_K \cdot R_{S|X_K=1} + (1 - R_K) \cdot R_{S|X_K=0}$. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.3 Combined Series-Parallel Systems).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di susunan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$R_S = R_K P(S=1 \mid K\text{ hidup}) + (1-R_K) P(S=1 \mid K\text{ gagal})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pilih satu komponen penghubung tengah $K$, gambar dua RBD tersederhana, lalu gabungkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi susunan campuran diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jembatan 5 komponen identik $R=0{,}90$: jika $K$ hidup (0,90) jadi 2 paralel-seri $= 0{,}99^2 = 0{,}9801$; jika $K$ gagal (0,10) jadi 2 seri-paralel $= 1 - 0{,}19^2 = 0{,}9639$; total $R_S = 0{,}9785$. Latihan: Ulangi untuk $R=0{,}80$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam susunan campuran. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya dicontohkan untuk 1 komponen kunci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun diagram blok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan susunan campuran dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyelesaikan batas Subbab 4.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mengalikan kedua kasus bersyarat dengan $R_K$ dan $(1-R_K)$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun diagram blok</h3></summary>
-
+  <summary><h3>E. Latihan reduksi RBD 5 komponen</h3></summary>
+  <p><strong>Catatan:</strong> Memantapkan ketepatan pengelompokan dan pengecekan batas pada diagram campuran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun diagram blok secara tepat dalam rangkaian susunan campuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun diagram blok — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mereduksi RBD 5 komponen dan memverifikasi hasilnya.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun diagram blok dalam susunan campuran</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Diagram campuran bertingkat 3 lapis. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.3 Combined Series-Parallel Systems).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun diagram blok sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun diagram blok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di susunan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Lakukan cek batas terhadap komponen seri pengapit (selalu $\le R_{\text{seri}}$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun diagram blok diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun diagram blok pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis nilai tiap blok sementara sebelum mengalikan hasil akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun diagram blok dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada latihan menyusun diagram blok, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun diagram blok yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun diagram blok dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Seri(0,98; paralel(seri(0,90, 0,90), 0,85); 0,98): sub-seri 0,81, paralel 0,9715, total $0{,}98^2 \times 0{,}9715 = 0{,}9330$. Latihan: Identifikasi blok mana paling lemah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam susunan campuran. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi independen berlaku penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun diagram blok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun diagram blok sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 4; membuka cadangan aktif vs pasif di Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun diagram blok rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam susunan campuran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa susunan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian susunan campuran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa susunan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam susunan campuran</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa susunan, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa susunan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di susunan campuran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa susunan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa susunan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang susunan campuran yang memuat memeriksa susunan: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada memeriksa susunan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa susunan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa susunan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini susunan campuran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun diagram blok" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal susunan campuran untuk dipakai pada bab berikutnya, "Cadangan aktif dan pasif". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa susunan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggabungkan blok luar sebelum menyelesaikan blok dalam.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 5: Cadangan aktif dan pasif</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui komponen siaga; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan cadangan aktif dan pasif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan cadangan aktif (<em>hot standby</em>) yang ikut bekerja sejak awal dari cadangan pasif (<em>cold standby</em>) yang baru dinyalakan ketika unit utama gagal.</p>
 
   <details>
-  <summary><h3>A. Komponen siaga</h3></summary>
-
+  <summary><h3>A. Perbedaan fisik aktif vs pasif (<em>cold standby</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami mengapa unit cadangan dingin tidak menua selama menunggu giliran bekerja.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komponen siaga secara tepat dalam rangkaian cadangan aktif dan pasif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai komponen siaga — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan model paralel aktif (Bab 3) dari <em>cold standby</em> (proses Poisson).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok komponen siaga dalam cadangan aktif dan pasif</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Konsep <em>sensing switch</em> dan asumsi laju gagal nol selama <em>standby</em>. Sumber: [S1] Ebeling (2019) Ch. 6 (§6.3 Standby Systems).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komponen siaga dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — komponen siaga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cadangan aktif dan pasif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Unit cadangan aktif: $\lambda_{\text{siaga}} = \lambda$. Unit dingin: $\lambda_{\text{siaga}} = 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komponen siaga bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komponen siaga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa apakah unit cadangan menyala terus (misal 2 server <em>load-sharing</em>) atau mati menunggu sakelar (misal genset cadangan).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi cadangan aktif dan pasif diambil kasus yang memuat komponen siaga, lalu komponen siaga dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komponen siaga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komponen siaga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Genset rumah sakit adalah contoh klasik <em>cold standby</em>, sedangkan dua <em>power supply</em> server yang berbagi beban adalah paralel aktif. Latihan: Tentukan jenis cadangan ban serep mobil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam cadangan aktif dan pasif. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cadangan hangat (<em>warm standby</em>) dibahas singkat sebagai catatan.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, komponen siaga meletakkan bekal bagi seluruh rangkaian cadangan aktif dan pasif. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan cadangan aktif dan pasif dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi Bab 3; menurunkan rumus di Subbab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada komponen siaga, kekeliruan khas pembaca adalah tertukar antara komponen siaga dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan rumus paralel aktif untuk genset cadangan dingin sehingga meremehkan keandalannya.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Rumus keandalan cold standby 2 unit identik</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $R_{\text{stby}}(t)$ menggunakan distribusi Poisson (maksimal 1 gagal dalam selang $t$).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian cadangan aktif dan pasif. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam cadangan aktif dan pasif.</p>
-
+  <p>Pembaca mampu menggunakan rumus $R_{\text{stby}}(t) = e^{-\lambda t}(1 + \lambda t)$ dan membuktikan lebih tinggi dari paralel aktif.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam cadangan aktif dan pasif</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Kaitan langsung dengan proses Poisson laju $\lambda$ (Ebeling, 2019, §6.3). Sumber: [S1] Ebeling (2019) Ch. 6 (§6.3 Standby Systems).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cadangan aktif dan pasif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$R_{\text{stby}}(t) = e^{-\lambda t}(1 + \lambda t)$; $MTTF_{\text{stby}} = \dfrac{2}{\lambda}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung nilai tak berdimensi $\lambda t$, lalu evaluasi $e^{-\lambda t}(1 + \lambda t)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cadangan aktif dan pasif yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada $\lambda=0{,}001$/jam dan $t=100$ jam ($\lambda t = 0{,}1$): tunggal $= 0,9048$, aktif $= 0,9909$, dingin $= 0,9953$ (paling tinggi!). Latihan: Hitung untuk $t=500$ jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam cadangan aktif dan pasif. Ruang subbab sebelumnya ("Komponen siaga") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi sakelar pemindah sempurna ($R_{\text{sw}} = 1$).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Komponen siaga" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian cadangan aktif dan pasif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam cadangan aktif dan pasif</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada cadangan aktif dan pasif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cadangan aktif dan pasif yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini cadangan aktif dan pasif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian cadangan aktif dan pasif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam cadangan aktif dan pasif</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di cadangan aktif dan pasif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cadangan aktif dan pasif yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam cadangan aktif dan pasif. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa susunan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian cadangan aktif dan pasif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa susunan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam cadangan aktif dan pasif</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa susunan, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — memeriksa susunan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam cadangan aktif dan pasif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa susunan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa susunan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang cadangan aktif dan pasif yang memuat memeriksa susunan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada memeriksa susunan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa susunan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa susunan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam cadangan aktif dan pasif. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal cadangan aktif dan pasif untuk dipakai pada bab berikutnya, "Keandalan sistem dan jumlah komponen". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjawab perbandingan MTTF Bab 3.C ($2/\lambda$ vs $1{,}5/\lambda$).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa susunan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa menambahkan suku $+\lambda t$ pada rumus <em>cold standby</em>.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Dampak sakelar pemindah tak sempurna ($R_{\text{sw}} \lt 1$)</h3></summary>
+  <p><strong>Catatan:</strong> Memasukkan risiko sakelar gagal menyalakan unit cadangan saat unit utama mati.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $R_{\text{stby}}(t) = e^{-\lambda t}(1 + R_{\text{sw}} \cdot \lambda t)$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Keandalan <em>transfer switch</em> sebagai titik lemah tunggal. Sumber: [S1] Ebeling (2019) Ch. 6 (§6.3 Standby Systems).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$R_{\text{stby, sw}}(t) = e^{-\lambda t}(1 + R_{\text{sw}} \lambda t)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan suku kedua (sukses pindah ke cadangan) oleh $R_{\text{sw}}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada data Subbab 5.B bila $R_{\text{sw}} = 0{,}90$: $R_{\text{stby}} = e^{-0{,}1}(1 + 0{,}09) = 0{,}9863$ (turun dari 0,9953!). Latihan: Berapa $R_{\text{sw}}$ minimum agar <em>cold standby</em> masih mengalahkan paralel aktif?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas mode gagal <em>spurious activation</em> sakelar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberi realisme rekayasa pada model Bab 5.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan keandalan sakelar otomatis (ATS) pada genset darurat.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Perbandingan MTTF tunggal, aktif, dan standby dingin</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel perbandingan kuantitatif ketiga mode operasi dua unit identik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih arsitektur yang paling memaksimalkan MTTF bila sakelar andal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Rasio MTTF: $1/\lambda$ (tunggal), $1{,}5/\lambda$ (aktif), $2/\lambda$ (dingin ideal). Sumber: [S1] Ebeling (2019) Ch. 6 (§6.3 Standby Systems).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$MTTF_{\text{stby, sw}} = \dfrac{1 + R_{\text{sw}}}{\lambda}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan ketiga nilai pada nilai $\lambda$ yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk $MTTF = 1.000$ jam: tunggal 1.000 jam, aktif 1.500 jam, dingin ideal 2.000 jam, dingin dengan $R_{\text{sw}}=0{,}8$ = 1.800 jam. Latihan: Tentukan nilai $R_{\text{sw}}$ di mana dingin sama dengan aktif ($0{,}50$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperhitungkan waktu jeda pemanasan unit dingin.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup perbandingan arsitektur 2 unit.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih <em>cold standby</em> untuk sistem yang tidak boleh putus walau 1 detik (seperti jantung buatan).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan singkat cold standby 3 unit identik</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas rumus Poisson ke 1 unit utama + 2 unit cadangan dingin.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan $e^{-\lambda t}(1 + \lambda t + (\lambda t)^2/2)$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tiga suku pertama deret Poisson ($0, 1,$ atau $2$ gagal). Sumber: [S1] Ebeling (2019) Ch. 6 (§6.3 Standby Systems).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$R_{1+2}(t) = e^{-\lambda t}\left(1 + \lambda t + \dfrac{(\lambda t)^2}{2}\right)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jumlahkan tiga suku Poisson lalu kalikan $e^{-\lambda t}$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada $\lambda t = 0{,}2$: $R = e^{-0{,}2}(1 + 0{,}2 + 0{,}02) = 0{,}9989$. Latihan: Hitung MTTF sistem tersebut ($3/\lambda$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sakelar diasumsikan sempurna.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5; membuka sistem $k$-dari-$n$ Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi suku ketiga oleh $2! = 2$.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Keandalan sistem dan jumlah komponen</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui menambah komponen seri; Menambah komponen paralel; Contoh pembanding; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keandalan sistem dan jumlah komponen sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Menambah komponen seri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah komponen seri secara tepat dalam rangkaian keandalan sistem dan jumlah komponen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menambah komponen seri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menambah komponen seri dalam keandalan sistem dan jumlah komponen</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menambah komponen seri sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (menambah komponen seri) diurai lebih dulu, sebab kekeliruan pada keandalan sistem dan jumlah komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menambah komponen seri diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menambah komponen seri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menambah komponen seri dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada menambah komponen seri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menambah komponen seri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menambah komponen seri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keandalan sistem dan jumlah komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menambah komponen paralel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menambah komponen seri meletakkan bekal bagi seluruh rangkaian keandalan sistem dan jumlah komponen. Ke depan, hasilnya diteruskan ke "Menambah komponen paralel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menambah komponen seri sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memperluas seri ($n$-dari-$n$) dan paralel ($1$-dari-$n$) ke sistem umum **$k$-dari-$n$** (voting system).</p>
 
   <details>
-  <summary><h3>B. Menambah komponen paralel</h3></summary>
-
+  <summary><h3>A. Pengertian sistem $k$-dari-$n$ ($k$-out-of-$n$:G)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan sistem yang bekerja selama minimal $k$ dari $n$ komponen berfungsi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah komponen paralel secara tepat dalam rangkaian keandalan sistem dan jumlah komponen. Pada akhir subbab, pembaca sanggup membedakan menambah komponen paralel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan sistem dan jumlah komponen.</p>
-
+  <p>Pembaca mampu mengenali bahwa seri adalah $n$-dari-$n$ dan paralel adalah $1$-dari-$n$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menambah komponen paralel dalam keandalan sistem dan jumlah komponen</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Contoh: mesin pesawat 2-dari-4, pemungutan suara sensor 2-dari-3 (<em>triple modular redundancy</em>). Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menambah komponen paralel sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — menambah komponen paralel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan sistem dan jumlah komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_{k/n} = \sum_{j=k}^{n} \binom{n}{j} R^j (1 - R)^{n-j}$ (untuk komponen identik).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menambah komponen paralel diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menambah komponen paralel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tentukan $k$ (jumlah minimum hidup) dan $n$ (total unit), lalu jumlahkan peluang binomial dari $j=k$ sampai $n$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menambah komponen paralel dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada menambah komponen paralel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menambah komponen paralel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menambah komponen paralel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sistem 2-dari-3 dengan $R=0{,}90$: $R_{2/3} = 3(0{,}90)^2(0{,}10) + 0{,}90^3 = 0,9720$. Latihan: Hitung untuk $R=0{,}80$ dan bandingkan terhadap unit tunggal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan sistem dan jumlah komponen. Ruang subbab sebelumnya ("Menambah komponen seri") dan subbab berikutnya ("Contoh pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Komponen diasumsikan identik dan independen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah komponen seri" sebagai bekal masuk; tanpa bekal itu, menambah komponen paralel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menambah komponen paralel sebagai bahan mentahnya.</p>
-
+  <p>Menyatukan Bab 2 dan Bab 3 ke dalam satu kerangka umum.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menambah komponen paralel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keandalan sistem dan jumlah komponen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya menghitung suku tepat $j=k$ dan lupa menambahkan suku $j \gt k$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh pembanding</h3></summary>
-
+  <summary><h3>B. Efek ambang batas $R = 0{,}50$ pada sistem 2-dari-3</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa redundansi voting 2-dari-3 justru <strong>memperburuk</strong> keandalan bila komponen tunggal di bawah 0,50.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian keandalan sistem dan jumlah komponen. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan sistem dan jumlah komponen.</p>
-
+  <p>Pembaca mampu menemukan titik impas $R = 0{,}50$ antara 2-dari-3 dan 1 unit tunggal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam keandalan sistem dan jumlah komponen</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Solusi $3R^2 - 2R^3 = R \implies R = 0; 0{,}5; 1$. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keandalan sistem dan jumlah komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika $R \gt 0{,}5$, $R_{2/3} \gt R$; jika $R \lt 0{,}5$, $R_{2/3} \lt R$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji nilai $R=0{,}4$ dan $R=0{,}6$ pada rumus Subbab 6.A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keandalan sistem dan jumlah komponen diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada $R=0{,}40$, $R_{2/3} = 0{,}352 \lt 0{,}40$ (lebih buruk!); pada $R=0{,}60$, $R_{2/3} = 0{,}648 \gt 0{,}60$. Latihan: Tentukan berapa $R_{2/3}$ pada $R=0{,}50$ ($0{,}50$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan sistem dan jumlah komponen. Ruang subbab sebelumnya ("Menambah komponen paralel") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku simetris untuk $n$ ganjil $k=(n+1)/2$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah komponen paralel" sebagai bekal masuk; tanpa bekal itu, contoh pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan keandalan sistem dan jumlah komponen dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memberi kehati-hatian kuantitatif pada desain <em>voting</em>.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pembanding, kekeliruan khas pembaca adalah tertukar antara contoh pembanding dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira menambah voting 2-dari-3 selalu menaikkan keandalan berapa pun kualitas sensornya.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Mengamati perubahan $n$ pada kapasitas tetap $k$</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan manfaat menambah cadangan menjadi $k$-dari-$(k+1)$ atau $k$-dari-$(k+2)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian keandalan sistem dan jumlah komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung peningkatan keandalan saat $n$ dinaikkan dari 3 ke 4 pada $k=2$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam keandalan sistem dan jumlah komponen</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Konsep redundansi $(n - k)$ unit cadangan ($N+1$, $N+2$). Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keandalan sistem dan jumlah komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$R_{2/4} = 6R^2(1-R)^2 + 4R^3(1-R) + R^4$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan komplemen $1 - P(X \lt k)$ bila lebih sedikit suku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keandalan sistem dan jumlah komponen yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk $R=0{,}90$, beralih dari 2-dari-2 (0,8100) ke 2-dari-3 (0,9720) lalu 2-dari-4 (0,9963). Latihan: Bandingkan lonjakan pertama (+0,1620) vs kedua (+0,0243).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan sistem dan jumlah komponen. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas biaya tambahan unit ke-4 (dibahas Bab 16).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendasari standar <code>N+1</code> dan <code>N+2</code> di <em>data center</em> Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan koefisien binomial $\binom{4}{2} = 6$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Perbandingan $k$-dari-$n$ untuk kebutuhan daya</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan spesifikasi teknis ('minimal 2 chiller aktif dari 3 terpasang') ke model matematis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian keandalan sistem dan jumlah komponen. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan sistem dan jumlah komponen.</p>
-
+  <p>Pembaca mampu membaca skema <code>N+1</code> industri sebagai <code>N</code>-dari-<code>(N+1)</code>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam keandalan sistem dan jumlah komponen</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Arsitektur <code>N+1</code> standar fasilitas kritis. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan sistem dan jumlah komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><code>N+1</code> $\equiv$ sistem $N$-dari-$(N+1)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Identifikasi beban kerja minimum $N$ sebagai $k$, dan total unit terpasang sebagai $n$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Tiga generator masing-masing 50 kW untuk beban 100 kW adalah sistem 2-dari-3. Latihan: Tentukan nilai $(k, n)$ jika beban 150 kW dan tersedia 5 generator 50 kW.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keandalan sistem dan jumlah komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penurunan daya akibat suhu lingkungan (<em>derating</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keandalan sistem dan jumlah komponen untuk dipakai pada bab berikutnya, "Pentingnya tiap komponen". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menyiapkan kajian kasus pendingin <em>data center</em> Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sistem <code>2+1</code> cukup dihitung sebagai 1-dari-3.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Latihan cepat memilih $n$ pada $k=2$</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan jumlah unit minimum agar sistem berkapasitas 2 mencapai target $R^* = 0{,}99$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji $n=2, 3, 4$ secara berurutan hingga melampaui $R^*$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Target desain praktis. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Berhenti di nilai $n$ terkecil yang memenuhi $R_{k/n} \ge R^*$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Mulai dari $n=k$, naikkan satu per satu sambil menghitung komplemen gagal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk $k=2, R=0{,}90$, $n=3$ memberi 0,9720 (belum cukup); $n=4$ memberi 0,9963 (lolos!). Latihan: Ulangi jika $R=0{,}95$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi independen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6; membuka kepentingan komponen Birnbaum Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus paralel murni $1 - (1-R)^n$ saat beban butuh $k=2$.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 7: Pentingnya tiap komponen</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui komponen paling menentukan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pentingnya tiap komponen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menggunakan ukuran kepentingan Birnbaum ($I_B$) untuk menentukan komponen mana yang paling efektif ditingkatkan demi menaikkan keandalan sistem.</p>
 
   <details>
-  <summary><h3>A. Komponen paling menentukan</h3></summary>
-
+  <summary><h3>A. Ukuran kepentingan Birnbaum ($I_B$)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur kepekaan keandalan sistem terhadap perubahan satu unit keandalan komponen $i$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan komponen paling menentukan secara tepat dalam rangkaian pentingnya tiap komponen. Pada akhir subbab, pembaca sanggup membedakan komponen paling menentukan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pentingnya tiap komponen.</p>
-
+  <p>Pembaca mampu menghitung $I_B(i) = \partial R_S / \partial R_i = R_S(1_i) - R_S(0_i)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok komponen paling menentukan dalam pentingnya tiap komponen</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Definisi klasik Birnbaum (1969) dan Rausand dkk. (2021). Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S3] Birnbaum (1969).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: komponen paling menentukan dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — komponen paling menentukan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pentingnya tiap komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$I_B(i) = \dfrac{\partial R_S}{\partial R_i} = R_S(R_i=1) - R_S(R_i=0)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada komponen paling menentukan bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal komponen paling menentukan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung keandalan sistem saat komponen $i$ dianggap sempurna ($1$) lalu kurangkan saat komponen $i$ dianggap mati ($0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pentingnya tiap komponen diambil kasus yang memuat komponen paling menentukan, lalu komponen paling menentukan dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data komponen paling menentukan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga komponen paling menentukan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada seri dua komponen ($R_1=0{,}95, R_2=0{,}80$), $I_B(1) = 0{,}80$ dan $I_B(2) = 0{,}95$ — tingkatkan komponen 2 (yang <strong>terlemah</strong>!). Latihan: Hitung $I_B$ untuk paralel dua komponen yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pentingnya tiap komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sah untuk komponen independen.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, komponen paling menentukan meletakkan bekal bagi seluruh rangkaian pentingnya tiap komponen. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pentingnya tiap komponen dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memanfaatkan turunan parsial pada fungsi Bab 2–4; diterapkan ke keputusan Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada komponen paling menentukan, kekeliruan khas pembaca adalah tertukar antara komponen paling menentukan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira komponen terkuat selalu menjadi yang paling penting di semua struktur.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Aturan emas seri vs paralel</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan kontras menakjubkan: perbaiki yang <strong>terlemah</strong> di seri, perbaiki yang <strong>terkuat</strong> di paralel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pentingnya tiap komponen. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pentingnya tiap komponen.</p>
-
+  <p>Pembaca mampu membuktikan secara aljabar kedua aturan tersebut.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam pentingnya tiap komponen</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Seri: $I_B(i) = \prod_{j\ne i} R_j$; Paralel: $I_B(i) = \prod_{j\ne i} (1 - R_j)$. Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S3] Birnbaum (1969).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pentingnya tiap komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Di seri, $R$ kecil $\implies I_B$ besar; di paralel, $R$ besar $\implies I_B$ besar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan nilai $I_B$ seluruh komponen dalam satu daftar terurut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pentingnya tiap komponen diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada paralel ($R_1=0{,}95, R_2=0{,}80$), $I_B(1) = 0{,}20$ vs $I_B(2) = 0{,}05$ — menaikkan $R_1$ dari 0,95 ke 0,99 memberi efek 4 kali lebih besar daripada menaikkan $R_2$! Latihan: Hitung kenaikan $\Delta R_S$ keduanya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pentingnya tiap komponen. Ruang subbab sebelumnya ("Komponen paling menentukan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dalam praktik, biaya peningkatan $R_1$ dari 0,95 ke 0,99 mungkin lebih mahal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Komponen paling menentukan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pentingnya tiap komponen dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pentingnya tiap komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pentingnya tiap komponen</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pentingnya tiap komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pentingnya tiap komponen yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pentingnya tiap komponen. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pentingnya tiap komponen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pentingnya tiap komponen</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pentingnya tiap komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pentingnya tiap komponen diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pentingnya tiap komponen. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun diagram blok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan pentingnya tiap komponen dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun diagram blok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun diagram blok secara tepat dalam rangkaian pentingnya tiap komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun diagram blok tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun diagram blok dalam pentingnya tiap komponen</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun diagram blok sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — latihan menyusun diagram blok — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pentingnya tiap komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun diagram blok diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun diagram blok pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun diagram blok dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada latihan menyusun diagram blok, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun diagram blok yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun diagram blok dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pentingnya tiap komponen. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun diagram blok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun diagram blok sebagai bahan mentahnya.</p>
-
+  <p>Memberi wawasan strategis desain sistem.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun diagram blok rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pentingnya tiap komponen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Selalu memprioritaskan komponen terlemah tanpa melihat apakah bloknya paralel atau seri.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa susunan</h3></summary>
-
+  <summary><h3>C. Kepentingan komponen pada sistem campuran</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $I_B$ untuk blok seri-paralel 3 komponen (1 pengapit + 2 cadangan).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian pentingnya tiap komponen. Pada akhir subbab, pembaca sanggup membedakan memeriksa susunan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pentingnya tiap komponen.</p>
-
+  <p>Pembaca mampu membuktikan bahwa komponen tunggal seri jauh lebih kritis daripada salah satu komponen paralel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam pentingnya tiap komponen</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Identifikasi <em>single point of failure</em> (SPOF) lewat nilai $I_B$ tertinggi. Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S3] Birnbaum (1969).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa susunan sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa susunan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pentingnya tiap komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada <code>Seri(1, Paralel(2,3))</code>: $I_B(1) = R_2+R_3-R_2R_3$, sedangkan $I_B(2) = R_1(1-R_3)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa susunan diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa susunan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi $R_S(1_i) - R_S(0_i)$ untuk setiap blok lalu urutkan menurun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa susunan dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada memeriksa susunan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa susunan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa susunan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika $R_1=0{,}95, R_2=0{,}90, R_3=0{,}85$: $I_B(1)=0{,}985$, $I_B(2)=0{,}1425$, $I_B(3)=0{,}095$. Komponen 1 hampir 7× lebih penting! Latihan: Hitung $I_B$ bila komponen 1 digandakan paralel.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pentingnya tiap komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ukuran Fussell-Vesely penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun diagram blok" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pentingnya tiap komponen untuk dipakai pada bab berikutnya, "Ketahanan terhadap gangguan beruntun". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa susunan sebagai bahan mentahnya.</p>
-
+  <p>Menggabungkan Bab 4.A dan Bab 7.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa susunan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pentingnya tiap komponen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghabiskan anggaran untuk menambah cadangan ke-3 padahal SPOF di blok 1 dibiarkan.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Menaksir dampak peningkatan $\Delta R_S$</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan $I_B(i)$ sebagai pengali cepat untuk $\Delta R_S = I_B(i) \cdot \Delta R_i$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung efek peningkatan satu komponen tanpa menghitung ulang seluruh sistem.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kelinearan eksak $R_S$ terhadap masing-masing $R_i$ secara terpisah (bila independen). Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S3] Birnbaum (1969).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\Delta R_S = I_B(i) \cdot \Delta R_i$ (tepat, bukan aproksimasi, untuk perubahan 1 komponen!).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan $I_B(i)$ dengan kenaikan $\Delta R_i$ yang diusulkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada Subbab 7.C, menaikkan $R_1$ sebesar $+0{,}04$ langsung menaikkan $R_S$ sebesar $0{,}985 \times 0{,}04 = +0{,}0394$. Latihan: Hitung dampak menaikkan $R_2$ sebesar $+0{,}04$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bila dua komponen diubah bersamaan, ada suku silang interaksi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kepentingan ke analisis biaya Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap rumus $\Delta R_S$ masih akurat tanpa suku silang bila 2 komponen diubah serentak.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan memeringkat 4 komponen</h3></summary>
+  <p><strong>Catatan:</strong> Membuat tabel peringkat kepentingan Birnbaum untuk sistem campuran 4 komponen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengidentifikasi komponen mana yang menjadi prioritas pertama pemeliharaan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tabel 4 baris: <code>Komponen</code>, <code>R_i</code>, <code>I_B(i)</code>, <code>Peringkat</code>. Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S3] Birnbaum (1969).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periksa apakah seluruh $I_B(i) \in [0, 1]$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $R_S(1_i) - R_S(0_i)$ satu per satu lalu urutkan dari terbesar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada sistem <code>Seri(1, Paralel(2,3), 4)</code>, kedua komponen seri (1 dan 4) selalu mendominasi peringkat 1–2. Latihan: Tentukan peringkat tepat untuk $R_1=0{,}98, R_2=0{,}90, R_3=0{,}90, R_4=0{,}92$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi independen wajib dicatat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7; membuka gangguan beruntun/CCF Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan $I_B$ di luar rentang $[0, 1]$.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Kepentingan kritis relatif (<em>criticality importance</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan penyempurnaan Birnbaum yang ikut mempertimbangkan peluang gagal komponen $F_i$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $I_C(i) = I_B(i) \cdot F_i / F_S$ untuk memprioritaskan komponen yang sekaligus kritis dan sering rusak.</p>
+  <h4>Poin bahasan</h4>
+  <p>Rasio sumbangan komponen terhadap total ketidakandalan sistem. Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S3] Birnbaum (1969).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$I_C(i) = I_B(i) \cdot \dfrac{F_i}{F_S}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan nilai Birnbaum $I_B(i)$ dengan rasio $F_i / F_S$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada seri(0,99; 0,90) dengan $F_S = 0{,}1090$: komponen 1 ($I_B=0{,}90, F=0{,}01$) punya $I_C = 0{,}0826$; komponen 2 ($I_B=0{,}99, F=0{,}10$) punya $I_C = 0{,}9083$ (mendominasi!). Latihan: Bandingkan kedua nilai $I_C$ pada paralel.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ukuran <em>Fussell-Vesely</em> penuh dibahas pada buku rekayasa lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam Bab 7.A untuk keputusan lapangan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan waktu memperbaiki komponen ber-$I_B$ besar meski peluang gagalnya sudah hampir nol.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 8: Ketahanan terhadap gangguan beruntun</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui dua kegagalan sekaligus; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ketahanan terhadap gangguan beruntun sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan kegagalan penyebab bersama (<em>Common-Cause Failure</em>, CCF) dan model faktor-$\beta$ untuk menunjukkan mengapa redundansi tidak kebal terhadap bencana tunggal.</p>
 
   <details>
-  <summary><h3>A. Dua kegagalan sekaligus</h3></summary>
-
+  <summary><h3>A. Pengertian kegagalan penyebab bersama (CCF)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan peristiwa tunggal (gempa, pemadaman PLN, <em>bug</em> perangkat lunak) yang menjatuhkan banyak unit sekaligus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua kegagalan sekaligus secara tepat dalam rangkaian ketahanan terhadap gangguan beruntun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua kegagalan sekaligus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membedakan kegagalan independen dari CCF pada fasilitas nyata.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua kegagalan sekaligus dalam ketahanan terhadap gangguan beruntun</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>RBD konseptual: satu blok seri bersama $C$ ditambahkan ke blok paralel. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.5 Common-Mode Failures); [S2] Rausand dkk. (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dua kegagalan sekaligus sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — dua kegagalan sekaligus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketahanan terhadap gangguan beruntun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_{\text{sistem, CCF}} = R_{\text{paralel indep}} \cdot R_C$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dua kegagalan sekaligus diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dua kegagalan sekaligus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Identifikasi potensi sumber gagal bersama sebelum mempercayai angka $0{,}9999$ dari model paralel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dua kegagalan sekaligus dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada dua kegagalan sekaligus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dua kegagalan sekaligus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dua kegagalan sekaligus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dua server paralel di satu ruang berpendingin akan gagal bersamaan saat AC ruang tersebut mati. Latihan: Sebutkan 2 mitigasi fisik untuk menekan CCF.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketahanan terhadap gangguan beruntun. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Standar penuh IEC 61508 berada di luar cakupan pengantar ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua kegagalan sekaligus meletakkan bekal bagi seluruh rangkaian ketahanan terhadap gangguan beruntun. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dua kegagalan sekaligus sebagai bahan mentahnya.</p>
-
+  <p>Menjawab keterbatasan asumsi Bab 1.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada dua kegagalan sekaligus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ketahanan terhadap gangguan beruntun. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira dua komponen identik selalu memiliki keandalan gagal bersama $F^2$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Model faktor-$\beta$ sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Memecah laju gagal total $\lambda$ menjadi porsi independen $(1-\beta)\lambda$ dan porsi CCF $\beta\lambda$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ketahanan terhadap gangguan beruntun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung keandalan paralel 2 unit dengan faktor-$\beta$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam ketahanan terhadap gangguan beruntun</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Parameter $\beta \in [0, 1]$ (lazim 0,05–0,20 pada industri). Sumber: [S1] Ebeling (2019) Ch. 5 (§5.5 Common-Mode Failures); [S2] Rausand dkk. (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketahanan terhadap gangguan beruntun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\lambda_{\text{indep}} = (1 - \beta)\lambda$; $\lambda_C = \beta\lambda$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung keandalan paralel untuk laju $(1-\beta)\lambda$, lalu kalikan oleh $e^{-\beta\lambda t}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dua unit paralel identik ($R=0{,}90$, $\lambda t = 0{,}1054$) tanpa CCF memberi $R=0{,}9900$. Dengan $\beta=0{,}10$, $R_{\text{CCF}}$ jatuh menjadi 0,9814! Latihan: Hitung ulang untuk $\beta = 0{,}20$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ketahanan terhadap gangguan beruntun. Ruang subbab sebelumnya ("Dua kegagalan sekaligus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas model Multiple Greek Letter (MGL) lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua kegagalan sekaligus" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ketahanan terhadap gangguan beruntun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ketahanan terhadap gangguan beruntun</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ketahanan terhadap gangguan beruntun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ketahanan terhadap gangguan beruntun yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ketahanan terhadap gangguan beruntun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ketahanan terhadap gangguan beruntun. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketahanan terhadap gangguan beruntun.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam ketahanan terhadap gangguan beruntun</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada ketahanan terhadap gangguan beruntun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketahanan terhadap gangguan beruntun diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ketahanan terhadap gangguan beruntun. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan ketahanan terhadap gangguan beruntun dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengkuantifikasi peringatan Bab 8.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira $\beta = 0{,}10$ hanya mengurangi keandalan sebesar 0,001 padahal melompatkan peluang gagal $F$ berlipat-lipat!</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa susunan</h3></summary>
-
+  <summary><h3>C. Batas plafon keandalan akibat CCF</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa berapa pun unit cadangan paralel ditambahkan ($n=2, 5, 10$), CCF menciptakan langit-langit keandalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian ketahanan terhadap gangguan beruntun. Pada akhir subbab, pembaca sanggup membedakan memeriksa susunan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ketahanan terhadap gangguan beruntun.</p>
-
+  <p>Pembaca mampu menghitung batas atas $R_{\max} = e^{-\beta\lambda t}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam ketahanan terhadap gangguan beruntun</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Saat $n \to \infty$, komponen independen menjadi sempurna tetapi blok $C$ tetap membatasi. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.5 Common-Mode Failures); [S2] Rausand dkk. (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa susunan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa susunan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ketahanan terhadap gangguan beruntun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$\lim_{n\to\infty} R_{\text{CCF}}(n) = R_C = e^{-\beta\lambda t}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa susunan bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa susunan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan nilai $R_C$ terhadap target $R^*$ perusahaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ketahanan terhadap gangguan beruntun diambil kasus yang memuat memeriksa susunan, lalu memeriksa susunan dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa susunan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa susunan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada Subbab 8.B ($\beta=0{,}10, \lambda t=0{,}1054$), $R_C = 0{,}9895$ — bahkan 100 cadangan pun tak bisa menembus 0,99! Latihan: Berapa $\beta$ maksimum agar target 0,995 mungkin dicapai?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini ketahanan terhadap gangguan beruntun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengecualian berlaku bila unit cadangan dibuat beragam (<em>diverse redundancy</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ketahanan terhadap gangguan beruntun untuk dipakai pada bab berikutnya, "Tabel susunan sistem". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan ketahanan terhadap gangguan beruntun dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memberi batasan keras terhadap strategi paralel Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terus membeli unit cadangan sejenis tanpa mengurangi faktor $\beta$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Strategi ketahanan: keragaman dan pemisahan</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan dua cara utama menurunkan $\beta$: pemisahan fisik (<em>separation</em>) dan keragaman teknologi (<em>diversity</em>).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merancang solusi untuk menekan CCF pada sistem kritis.</p>
+  <h4>Poin bahasan</h4>
+  <p>Contoh: dua jalur listrik dari gardu berbeda; dua merek perangkat berbeda. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.5 Common-Mode Failures); [S2] Rausand dkk. (2021).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada rumus baru; prinsip desain ketahanan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek apakah tiap cadangan berbagi ruang, daya, pemasok, atau kode program yang sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Sistem pengereman pesawat dan kendali penerbangan memakai pemasok/komputer berbeda untuk menurunkan $\beta$. Latihan: Terapkan prinsip pemisahan pada <em>router</em> cadangan kantor.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas standar konstruksi tahan gempa teknik sipil.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup teori CCF Bab 8; diikuti latihan di Subbab 8.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira cadangan 'bermerek sama dalam satu lemari' sudah tahan bencana.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan cepat mengukur lonjakan peluang gagal akibat CCF</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan rasio $F_{\text{CCF}} / F_{\text{indep}}$ untuk melihat betapa besar dampak $\beta$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung faktor perburukan risiko akibat CCF.</p>
+  <h4>Poin bahasan</h4>
+  <p>Rasio perbandingan peluang gagal. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.5 Common-Mode Failures); [S2] Rausand dkk. (2021).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\text{Rasio} = F_{\text{CCF}} / F_{\text{indep}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung kedua $F = 1 - R$ lalu bagi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada Subbab 8.B, $F_{\text{indep}} = 0{,}0100$ sedangkan $F_{\text{CCF}} = 0,0186$ (naik lebih dari 1.9×!). Latihan: Tunjukkan bahwa dampak relatif CCF makin parah saat $R$ komponen mendekati 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi $\beta$ konstan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 8; masuk ke tabel susunan sistem Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membandingkan 0,990 vs 0,980 tanpa melihat bahwa peluang gagal berlipat ganda.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 9: Tabel susunan sistem</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui kolom susunan; Kolom rumus; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel susunan sistem sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membakukan format tabel evaluasi komponen dan sub-blok agar perhitungan RBD mudah diaudit.</p>
 
   <details>
-  <summary><h3>A. Kolom susunan</h3></summary>
-
+  <summary><h3>A. Kolom wajib tabel inventaris komponen</h3></summary>
+  <p><strong>Catatan:</strong> Merancang tabel induk berisi ID, fungsi, susunan, $R_i$, $F_i$, dan biaya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom susunan secara tepat dalam rangkaian tabel susunan sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom susunan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyusun tabel komponen lengkap bebas duplikasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom susunan dalam tabel susunan sistem</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Kolom: <code>ID</code>, <code>Komponen</code>, <code>Blok</code>, <code>R_i</code>, <code>F_i</code>, <code>Biaya</code>. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom susunan dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (kolom susunan) diurai lebih dulu, sebab kekeliruan pada tabel susunan sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Cek baris: <code>R_i + F_i = 1,0000</code>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom susunan bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom susunan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan desimal 4 digit untuk $R_i$ dan $F_i$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel susunan sistem diambil kasus yang memuat kolom susunan, lalu kolom susunan dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom susunan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom susunan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Baris <code>K1</code> menampilkan <code>Pompa A</code>, <code>Blok P1</code>, <code>R=0,9000</code>, <code>F=0,1000</code>, <code>Rp5jt</code>. Latihan: Lengkapi tabel 4 komponen seri-paralel.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel susunan sistem. Ruang subbab berikutnya ("Kolom rumus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup nomor seri aset gudang.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom susunan meletakkan bekal bagi seluruh rangkaian tabel susunan sistem. Ke depan, hasilnya diteruskan ke "Kolom rumus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel susunan sistem dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan input rapi untuk Bab 10 & Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kolom susunan, kekeliruan khas pembaca adalah tertukar antara kolom susunan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghapus kolom <code>F_i</code> sehingga rawan salah tanda saat menghitung paralel.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom rumus</h3></summary>
-
+  <summary><h3>B. Tabel reduksi bertahap blok RBD</h3></summary>
+  <p><strong>Catatan:</strong> Mencatat setiap langkah penggabungan sub-blok beserta rumus yang dipakai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom rumus secara tepat dalam rangkaian tabel susunan sistem. Pada akhir subbab, pembaca sanggup membedakan kolom rumus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel susunan sistem.</p>
-
+  <p>Pembaca mampu mendokumentasikan langkah reduksi dari lapis terdalam hingga total $R_S$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom rumus dalam tabel susunan sistem</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Kolom: <code>Langkah</code>, <code>Blok Gabung</code>, <code>Tipe</code>, <code>Rumus</code>, <code>Hasil R</code>, <code>Hasil F</code>. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom rumus, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — kolom rumus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel susunan sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Baris terakhir adalah <code>R_S</code> sistem total.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom rumus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom rumus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Beri nama unik (<code>P1</code>, <code>S1</code>, <code>TOTAL</code>) di setiap baris reduksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel susunan sistem yang memuat kolom rumus: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada kolom rumus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom rumus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom rumus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Baris 1 <code>P1 = Paralel(K2, K3) = 0,9850</code>; Baris 2 <code>TOTAL = Seri(K1, P1) = 0,9358</code>. Latihan: Susun tabel 3 langkah untuk RBD Bab 4.E.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel susunan sistem. Ruang subbab sebelumnya ("Kolom susunan") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas diagram grafis CAD.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom susunan" sebagai bekal masuk; tanpa bekal itu, kolom rumus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempermudah audit pihak kedua.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom rumus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (program linier titik pojok, infeasible-unbounded, simpleks slack-surplus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Langsung menulis satu angka akhir tanpa rincian blok antara.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Kontrol integritas tabel keandalan</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa seluruh syarat matematis tabel dalam 30 detik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel susunan sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menangkap galat input seperti $R_i \gt 1$ atau seri $\gt \min R_i$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel susunan sistem</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Tiga cek: (1) $0 \le R_i \le 1$; (2) <code>R_i + F_i = 1</code>; (3) hasil seri $\le \min$ dan paralel $\ge \max$. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (contoh pengisian) diurai lebih dulu, sebab kekeliruan pada tabel susunan sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Seluruh 3 cek wajib lolos tanpa pengecualian.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Lakukan pengecekan tiap kali satu baris tabel diubah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel susunan sistem diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Jika baris <code>Seri(0,95; 0,90)</code> menampilkan hasil <code>0,98</code>, langsung tertangkap sebagai galat. Latihan: Audit satu tabel tiruan dengan 1 angka keliru.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel susunan sistem. Ruang subbab sebelumnya ("Kolom rumus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan pengganti inspeksi fisik lapangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom rumus" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel susunan sistem dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel susunan sistem. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel susunan sistem.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel susunan sistem</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel susunan sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel susunan sistem yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel susunan sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjamin keandalan seluruh hasil.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan uji batas setelah menyalin rumus antar-baris.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Menyandingkan 3 opsi rancangan dalam satu tabel</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan rancangan Dasar, Redundan <code>N+1</code>, dan Redundan <code>N+2</code> secara sejajar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tabel susunan sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu melihat <em>trade-off</em> keandalan, peluang gagal, dan biaya total.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tabel susunan sistem</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Kolom: <code>Opsi</code>, <code>R_S</code>, <code>F_S</code>, <code>Downtime/thn</code>, <code>Biaya</code>. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel susunan sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Estimasi waktu henti kasar $= F_S \times 8.760$ jam/tahun.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tampilkan selisih <code>F_S</code> dan biaya tambahan tiap peningkatan opsi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel susunan sistem diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Opsi <code>R=0,99</code> menyisakan 87,6 jam henti/thn; <code>R=0,999</code> hanya 8,76 jam/thn. Latihan: Hitung jam henti untuk <code>R=0,9999</code> (0,88 jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel susunan sistem. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Downtime adalah taksiran proporsional sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel susunan sistem untuk dipakai pada bab berikutnya, "Memilih rancangan sistem". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel susunan sistem dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan pemilihan rancangan Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menampilkan kolom <code>R_S</code> tanpa menerjemahkannya ke jam henti atau biaya.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Latihan menyusun lembar kerja lengkap 5 komponen</h3></summary>
+  <p><strong>Catatan:</strong> Merakit tabel inventaris, tabel reduksi, dan kontrol integritas untuk satu sistem.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan seluruh blok tabel tanpa galat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dataset 5 komponen campuran. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cek seluruh 3 aturan Subbab 9.C.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sertakan nilai <code>I_B</code> komponen paling kritis di baris catatan bawah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Lembar kerja lengkap sistem suplai air gedung 5 komponen berakhir di <code>R_S = 0,9620</code>. Latihan: Tambahkan satu opsi cadangan baru dan ukur perubahannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas makro spreadsheet.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9; membuka pemilihan rancangan Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memperbarui total biaya saat menambah cadangan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 10: Memilih rancangan sistem</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh pembanding; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memilih rancangan sistem sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian memilih rancangan sistem. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih rancangan sistem.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam memilih rancangan sistem</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada memilih rancangan sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih rancangan sistem diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memilih rancangan sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian memilih rancangan sistem. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memilih rancangan sistem dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini memadukan keandalan, kepentingan Birnbaum, dan ketahanan CCF untuk memilih rancangan paling tepat guna.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Menyusun kriteria keputusan desain</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan target minimum $R^*$, plafon anggaran, dan batas CCF sebelum memilih desain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian memilih rancangan sistem. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih rancangan sistem.</p>
-
+  <p>Pembaca mampu menyaring kandidat desain berdasarkan syarat wajib (<em>must-have</em>).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam memilih rancangan sistem</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Kriteria: target $R^*$, anggaran $B$, ruang fisik, dan kemudahan pemeliharaan. Sumber: [S1] Ebeling (2019) Ch. 5 &amp; Ch. 6.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada memilih rancangan sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kandidat layak jika $R_S \ge R^*$ dan $\text{Biaya} \le B$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Buang opsi yang gagal memenuhi target $R^*$ sebelum membandingkan harga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih rancangan sistem yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Untuk target $R^* = 0{,}99$, opsi seri tunggal $0{,}95$ langsung gugur walau paling murah. Latihan: Tetapkan tiga kriteria untuk pompa air rumah sakit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memilih rancangan sistem. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas regulasi perizinan keselamatan nuklir.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian memilih rancangan sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam memilih rancangan sistem</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih rancangan sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih rancangan sistem diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memilih rancangan sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memilih rancangan sistem dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian memilih rancangan sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam memilih rancangan sistem</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memilih rancangan sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih rancangan sistem yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini memilih rancangan sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun diagram blok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun diagram blok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun diagram blok secara tepat dalam rangkaian memilih rancangan sistem. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun diagram blok dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih rancangan sistem.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun diagram blok dalam memilih rancangan sistem</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun diagram blok, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (latihan menyusun diagram blok) diurai lebih dulu, sebab kekeliruan pada memilih rancangan sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun diagram blok.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun diagram blok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih rancangan sistem yang memuat latihan menyusun diagram blok: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada latihan menyusun diagram blok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun diagram blok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun diagram blok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih rancangan sistem. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun diagram blok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan seluruh alat Bab 2–9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun diagram blok ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memilih opsi termurah tanpa memverifikasi apakah melampaui target minimum $R^*$.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa susunan</h3></summary>
-
+  <summary><h3>B. Memilih antara meningkatkan kualitas vs menambah cadangan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua jalan: membeli komponen lebih mahal ($R$ tinggi) atau menduplikasi komponen standar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian memilih rancangan sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa susunan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung opsi mana memberi $R_S$ lebih tinggi per rupiah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam memilih rancangan sistem</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Perbandingan satu unit $R=0{,}99$ vs dua unit paralel $R=0{,}90$. Sumber: [S1] Ebeling (2019) Ch. 5 &amp; Ch. 6.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa susunan dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — memeriksa susunan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih rancangan sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keduanya memiliki $R_S = 0{,}99$ (independen), tetapi ketahanan fisik dan CCF-nya berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa susunan bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa susunan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan biaya total, dampak CCF, dan kemudahan perawatan kedua opsi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih rancangan sistem diambil kasus yang memuat memeriksa susunan, lalu memeriksa susunan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa susunan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa susunan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Dua pompa $R=0{,}90$ seharga Rp4jt/unit (total Rp8jt) memberi $R_P=0{,}99$ dan tetap bisa dirawat tanpa mematikan sistem, mengalahkan satu pompa Rp10jt ber-$R=0{,}99$. Latihan: Kapan satu unit lebih mahal tetap lebih baik?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih rancangan sistem. Ruang subbab sebelumnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memasukkan biaya listrik operasional.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun diagram blok" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memilih rancangan sistem untuk dipakai pada bab berikutnya, "Kesalahan umum keandalan sistem". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan memilih rancangan sistem dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaitkan Bab 3 dan Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan dua opsi ber-$R_S$ sama tanpa mengecek kemudahan perawatan dan CCF.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Mengatasi Single Point of Failure (SPOF)</h3></summary>
+  <p><strong>Catatan:</strong> Memprioritaskan anggaran untuk menghilangkan blok seri yang tidak memiliki cadangan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi SPOF dari diagram RBD dan menghitung dampak penggandaannya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Definisi <em>Single Point of Failure</em> ($R_S(0_i) = 0$). Sumber: [S1] Ebeling (2019) Ch. 5 &amp; Ch. 6.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Komponen $i$ adalah SPOF jika dan hanya jika $R_S(X_i=0) = 0$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tandai semua blok seri tunggal yang melintasi seluruh jalur diagram.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada <code>Seri(UPS, Paralel(Server1, Server2))</code>, satu unit UPS adalah SPOF. Menggandakan UPS menaikkan $R_S$ jauh lebih tinggi dibanding menambah Server3. Latihan: Temukan SPOF pada RBD rumah Anda.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup redundansi jaringan BGP internet.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan langsung Birnbaum Bab 7.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan SPOF tetap tunggal karena merasa 'servernya sudah punya cadangan'.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menyeimbangkan ketahanan dan kesederhanaan</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari desain terlalu rumit yang justru sulit dirawat dan rawan salah operasi manusia.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menilai titik berhenti rasional sebelum menambah lapisan cadangan baru.</p>
+  <h4>Poin bahasan</h4>
+  <p>Efek kompleksitas dan <em>human error</em>. Sumber: [S1] Ebeling (2019) Ch. 5 &amp; Ch. 6.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika tambahan cadangan hanya menaikkan $R_S$ di bawah $0{,}001$ namun melipatgandakan kerumitan, hentikan penambahan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan perbandingan biaya-keandalan Bab 16 sebagai pemutus.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menambah cadangan ke-3 pada pompa yang sudah $R=0{,}999$ jarang sebanding dengan biaya katup dan pipa tambahan. Latihan: Tulis 2 kalimat alasan menghentikan penambahan di $n=2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengecualian berlaku untuk sistem keselamatan jiwa (penerbangan/medis).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup keputusan desain Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semakin banyak sakelar dan cadangan otomatis semakin aman.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan memilih 1 dari 3 rancangan</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan pemenang di antara tiga alternatif desain lengkap dengan alasannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menulis memo rekomendasi 3 kalimat berbasis angka $R_S$, SPOF, dan biaya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tiga opsi dengan biaya dan keandalan berjenjang. Sumber: [S1] Ebeling (2019) Ch. 5 &amp; Ch. 6.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pilih opsi termurah yang memenuhi $R_S \ge R^*$ dan bebas SPOF kritis.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tabel perbandingan ringkas sebelum menulis rekomendasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Opsi A ($0{,}95$, Rp10jt — gugur), Opsi B ($0{,}992$, Rp18jt — lulus!), Opsi C ($0{,}994$, Rp32jt — terlalu mahal) $\implies$ pilih B. Latihan: Evaluasi ulang bila target naik menjadi $R^* = 0{,}993$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas proses tender vendor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10; masuk ke katalog kesalahan umum Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih Opsi C semata-mata karena angka $R_S$ paling tinggi.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 11: Kesalahan umum keandalan sistem</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui menjumlah peluang seri; Lupa pelengkap paralel; Salah membaca diagram; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum keandalan sistem sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkatalogkan lima kesalahan paling sering saat memodelkan keandalan sistem beserta cara mendeteksinya.</p>
 
   <details>
-  <summary><h3>A. Menjumlah peluang seri</h3></summary>
-
+  <summary><h3>A. Tertukar rumus seri dan paralel</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah pemakaian $R_1 R_2$ untuk cadangan atau $1-(1-R_1)(1-R_2)$ untuk rantai seri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjumlah peluang seri secara tepat dalam rangkaian kesalahan umum keandalan sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menjumlah peluang seri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu langsung menangkap salah rumus lewat uji batas $\min R_i$ dan $\max R_i$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menjumlah peluang seri dalam kesalahan umum keandalan sistem</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Uji batas wajib pada setiap perhitungan. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menjumlah peluang seri, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — menjumlah peluang seri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum keandalan sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Seri $\le \min R_i$; Paralel $\ge \max R_i$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menjumlah peluang seri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menjumlah peluang seri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan hasil langsung terhadap input komponen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum keandalan sistem yang memuat menjumlah peluang seri: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada menjumlah peluang seri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menjumlah peluang seri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menjumlah peluang seri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika hasil paralel (0,90; 0,80) keluar <code>0,72</code>, pasti salah memakai rumus seri. Latihan: Perbaiki menjadi <code>0,98</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum keandalan sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lupa pelengkap paralel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak ada pengecualian.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menjumlah peluang seri meletakkan bekal bagi seluruh rangkaian kesalahan umum keandalan sistem. Ke depan, hasilnya diteruskan ke "Lupa pelengkap paralel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengunci Bab 2–3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menjumlah peluang seri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Nash tanggapan terbaik dan strategi campuran titik pelana); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Meneruskan hasil ke tahap laporan tanpa mengecek batas atas/bawah.</p>
   </details>
 
   <details>
-  <summary><h3>B. Lupa pelengkap paralel</h3></summary>
-
+  <summary><h3>B. Mengabaikan kegagalan bersama (CCF)</h3></summary>
+  <p><strong>Catatan:</strong> Menyadari ilusi 'enam sembilan' (0,999999) dari rumus paralel independen murni.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa pelengkap paralel secara tepat dalam rangkaian kesalahan umum keandalan sistem. Pada akhir subbab, pembaca sanggup membedakan lupa pelengkap paralel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum keandalan sistem.</p>
-
+  <p>Pembaca mampu memeriksa ada tidaknya ketergantungan daya, ruang, atau perangkat lunak.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa pelengkap paralel dalam kesalahan umum keandalan sistem</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Uji realisme $\beta \gt 0$. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa pelengkap paralel, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (lupa pelengkap paralel) diurai lebih dulu, sebab kekeliruan pada kesalahan umum keandalan sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada CCF $\beta=0{,}10$, keandalan paralel tak pernah menembus $e^{-\beta\lambda t}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa pelengkap paralel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa pelengkap paralel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tanyakan: 'Peristiwa apa yang bisa menjatuhkan kedua unit sekaligus?'</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum keandalan sistem yang memuat lupa pelengkap paralel: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada lupa pelengkap paralel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa pelengkap paralel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa pelengkap paralel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dua <em>router</em> yang dicolok ke satu stopkontak sama gagal bersama saat sekring putus. Latihan: Perbaiki desain itu agar tidak memiliki CCF listrik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum keandalan sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menjumlah peluang seri") dan subbab berikutnya ("Salah membaca diagram") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas model kopula kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menjumlah peluang seri" sebagai bekal masuk; tanpa bekal itu, lupa pelengkap paralel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah membaca diagram", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah membaca diagram</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah membaca diagram secara tepat dalam rangkaian kesalahan umum keandalan sistem. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah membaca diagram dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah membaca diagram dalam kesalahan umum keandalan sistem</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah membaca diagram, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — salah membaca diagram — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum keandalan sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah membaca diagram.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah membaca diagram, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum keandalan sistem yang memuat salah membaca diagram: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada salah membaca diagram baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah membaca diagram diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah membaca diagram, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum keandalan sistem. Ruang subbab sebelumnya ("Lupa pelengkap paralel") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa pelengkap paralel" sebagai bekal masuk; tanpa bekal itu, salah membaca diagram kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguatkan Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah membaca diagram ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjual janji <code>uptime 99,999%</code> di atas satu sumber listrik PLN.</p>
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>C. Melupakan keandalan sakelar/penghubung</h3></summary>
+  <p><strong>Catatan:</strong> Menangkap titik gagal tunggal tersembunyi pada sistem <em>cold standby</em>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum keandalan sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memasukkan blok seri $R_{\text{sw}}$ ke dalam RBD cadangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum keandalan sistem</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Sakelar ATS, relai, dan detektor sebagai SPOF. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum keandalan sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$R_{\text{stby, sw}} = e^{-\lambda t}(1 + R_{\text{sw}} \lambda t)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gambar blok sakelar eksplisit pada setiap diagram cadangan dingin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Genset 0,99 dengan sakelar ATS 0,90 hanya menghasilkan keandalan di sekitar 0,90! Latihan: Hitung dampak menaikkan $R_{\text{sw}}$ ke 0,99.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum keandalan sistem dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah membaca diagram") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas protokol jaringan <em>failover</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah membaca diagram" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
+  <p>Menguatkan Bab 5.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cara memperbaiki rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum keandalan sistem. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggambar blok cadangan tanpa memasukkan mekanisme pemindahnya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa susunan</h3></summary>
-
+  <summary><h3>D. Mencampur satuan waktu laju gagal $\lambda$ dan $t$</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah hasil <code>exp(-0.001 * 5)</code> saat $\lambda$ per jam dan $t$ dalam hari.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian kesalahan umum keandalan sistem. Pada akhir subbab, pembaca sanggup membedakan memeriksa susunan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum keandalan sistem.</p>
-
+  <p>Pembaca mampu menyamakan satuan $\lambda$ dan $t$ sebelum menghitung $\lambda t$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam kesalahan umum keandalan sistem</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Cek besaran tak berdimensi $\lambda \cdot t$. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa susunan dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memeriksa susunan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum keandalan sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika $\lambda$ dalam <code>/jam</code> dan $t$ dalam <code>hari</code>, konversi $t_{\text{jam}} = 24 \cdot t_{\text{hari}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa susunan bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa susunan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis satuan eksplisit di sebelah setiap angka $\lambda$ dan $t$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum keandalan sistem diambil kasus yang memuat memeriksa susunan, lalu memeriksa susunan dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa susunan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa susunan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: $\lambda = 0{,}001$/jam selama 5 hari (120 jam) memberi $\lambda t = 0{,}12$ (bukan $0{,}005$!). Latihan: Hitung untuk 1 tahun (8.760 jam).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum keandalan sistem. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas tahun kabisat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum keandalan sistem untuk dipakai pada bab berikutnya, "Latihan susunan seri". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum keandalan sistem dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjamin keakuratan Bab 2.B dan Bab 5.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengalikan laju gagal tahunan dengan jumlah hari.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Daftar periksa audit RBD 5 poin</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan pencegahan Bab 11.A–D ke dalam 5 langkah audit cepat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengaudit satu diagram dan hasil hitung keandalan dalam dua menit.</p>
+  <h4>Poin bahasan</h4>
+  <p>Lima poin: (1) uji batas seri/paralel, (2) cek CCF, (3) cek sakelar/SPOF, (4) cek satuan $\lambda t$, (5) cek <code>R+F=1</code>. Sumber: [S1] Ebeling (2019) Ch. 5; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Skor audit = jumlah poin lolos dari 5.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Centang tiap poin sebelum menyetujui rancangan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Desain yang lolos 5/5 siap dipakai di laporan kasus <em>data center</em> Bab 18. Latihan: Audit satu rancangan fiktif dan catat 2 perbaikan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pengganti sertifikasi keamanan industri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 11; membuka bank latihan Bab 12–13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menerima angka simulasi tanpa audit logis.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 12: Latihan susunan seri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui soal dua komponen; Soal tiga komponen; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan susunan seri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memantapkan kecepatan dan ketepatan perhitungan $R_S$, $\lambda_S$, $MTTF_S$, serta alokasi target seri.</p>
 
   <details>
-  <summary><h3>A. Soal dua komponen</h3></summary>
-
+  <summary><h3>A. Soal seri 3 hingga 5 komponen</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perkalian presisi $R_S = \prod R_i$ dengan verifikasi batas bawah Bonferroni.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua komponen secara tepat dalam rangkaian latihan susunan seri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal dua komponen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $R_S$ dan $F_S$ secara akurat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua komponen dalam latihan susunan seri</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Dua soal variasi 3 dan 5 komponen. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal dua komponen dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — soal dua komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan susunan seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_S = \prod R_i$; $F_S = 1 - R_S$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal dua komponen bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal dua komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Verifikasi $R_S \le \min_i R_i$ di setiap soal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan susunan seri diambil kasus yang memuat soal dua komponen, lalu soal dua komponen dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal dua komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal dua komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 5 komponen seri identik $R=0{,}98$ memberi $R_S = 0{,}98^5 = 0{,}9039$ ($F_S = 0{,}0961$). Latihan: Hitung untuk 8 komponen identik $R=0{,}99$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan susunan seri. Ruang subbab berikutnya ("Soal tiga komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum melibatkan cadangan paralel.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal dua komponen meletakkan bekal bagi seluruh rangkaian latihan susunan seri. Ke depan, hasilnya diteruskan ke "Soal tiga komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan susunan seri dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguji Bab 2.A; dilanjutkan $\lambda$ di Subbab 12.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal dua komponen, kekeliruan khas pembaca adalah tertukar antara soal dua komponen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membulatkan hasil antara terlalu dini.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal tiga komponen</h3></summary>
-
+  <summary><h3>B. Soal laju gagal $\lambda_S$ dan MTTF seri</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penjumlahan laju gagal dan konversi satuan jam vs tahun.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tiga komponen secara tepat dalam rangkaian latihan susunan seri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal tiga komponen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $\lambda_S$, $MTTF_S$, dan $R_S(t)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tiga komponen dalam latihan susunan seri</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Tiga komponen berbeda satuan (per jam dan per 1.000 jam). Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal tiga komponen, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — soal tiga komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan susunan seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\lambda_S = \sum \lambda_i$; $MTTF_S = 1/\lambda_S$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal tiga komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal tiga komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Seragamkan seluruh $\lambda_i$ ke <code>/jam</code> terlebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan susunan seri yang memuat soal tiga komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada soal tiga komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal tiga komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal tiga komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $\lambda = 0{,}001; 0{,}002; 0{,}002$/jam memberi $\lambda_S = 0{,}005$/jam, $MTTF_S = 200$ jam, $R_S(100) = e^{-0{,}5} = 0{,}6065$. Latihan: Hitung $R_S(50)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan susunan seri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal dua komponen") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model laju gagal konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua komponen" sebagai bekal masuk; tanpa bekal itu, soal tiga komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan susunan seri. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan susunan seri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan susunan seri</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan susunan seri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan susunan seri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal tiga komponen") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tiga komponen" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan susunan seri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan susunan seri</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan susunan seri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan susunan seri. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
+  <p>Menguji Bab 2.B; dilanjutkan alokasi di Subbab 12.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan susunan seri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjumlahkan angka MTTF alih-alih angka $\lambda_i$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Soal alokasi target komponen seri</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan nilai $R_i$ minimum yang seragam agar sistem seri mencapai target.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan susunan seri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $(R^*)^{1/n}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan susunan seri</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Variasi $n=4, 6, 10$ untuk target $R^* = 0{,}95$. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan susunan seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_i = (R^*)^{1/n}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cek balik dengan memangkatkan $R_i^n$ agar tepat kembali ke $R^*$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk $n=6$ dan $R^*=0{,}95$, diperoleh $R_i = 0{,}95^{1/6} = 0{,}9915$. Latihan: Hitung untuk $n=12$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan susunan seri. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Alokasi berbiaya tidak merata di luar lingkup bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan susunan seri untuk dipakai pada bab berikutnya, "Latihan susunan paralel". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menguji Bab 2.D; kunci penuh di Subbab 12.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membagi $0{,}95$ oleh $6$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Pembahasan dan verifikasi kunci seri</h3></summary>
+  <p><strong>Catatan:</strong> Menampilkan verifikasi langkah demi langkah seluruh soal Bab 12.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengecek setiap hasil dengan batas Bonferroni $1 - \sum F_i$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kunci lengkap toleransi $\pm 0{,}0005$. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$1 - \sum F_i \le R_S \le \min_i R_i$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan hasil hitung terhadap batas bawah cepat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Latihan Subbab 12.A ($0{,}99^8 = 0{,}9227$) berada sedikit di atas taksiran $1 - 0{,}08 = 0{,}9200$ (valid!). Latihan: Verifikasi Subbab 12.C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pengganti latihan mandiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup validasi Bab 12; dirangkum di Subbab 12.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengecek konsistensi satuan jam/hari.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan penguasaan susunan seri</h3></summary>
+  <p><strong>Catatan:</strong> Merekam kesiapan sebelum masuk bank latihan paralel Bab 13.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali mengapa sistem seri banyak komponen menuntut kualitas sangat tinggi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Target ketuntasan $\ge 80\%$ benar. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ulangi Subbab 2.B bila masih keliru antara $\lambda$ dan MTTF.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memahami bahwa 100 komponen seri $R=0{,}99$ hanya memiliki $R_S = 0{,}99^{100} = 0{,}3660$. Latihan: Hitung $R_i$ agar 100 komponen seri mencapai 0,90 ($0{,}9989$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penilaian daring.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12; membuka latihan paralel Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meremehkan efek penurunan eksponensial seri.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan susunan paralel</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui soal dua komponen; Soal tiga komponen; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan susunan paralel sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memantapkan perhitungan $R_P$, $F_P$, jumlah cadangan $n$, dan perbandingan $MTTF$ paralel aktif.</p>
 
   <details>
-  <summary><h3>A. Soal dua komponen</h3></summary>
-
+  <summary><h3>A. Soal paralel 2 dan 3 komponen berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perhitungan lewat $1 - \prod F_i$ tanpa tertukar $R_i$ dan $F_i$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua komponen secara tepat dalam rangkaian latihan susunan paralel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal dua komponen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyelesaikan soal paralel berbeda keandalan secara cepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua komponen dalam latihan susunan paralel</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Dua soal variasi 2 dan 3 unit paralel. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal dua komponen dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — soal dua komponen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan susunan paralel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$R_P = 1 - \prod (1 - R_i)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal dua komponen bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal dua komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ubah semua $R_i$ ke $F_i$ terlebih dahulu di baris terpisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan susunan paralel diambil kasus yang memuat soal dua komponen, lalu soal dua komponen dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal dua komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal dua komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Paralel (0,80; 0,85; 0,90) memberi $F_P = 0{,}20 \times 0{,}15 \times 0{,}10 = 0{,}0030 \implies R_P = 0{,}9970$. Latihan: Hitung bila unit 0,90 dilepas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan susunan paralel. Ruang subbab berikutnya ("Soal tiga komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi independen tanpa CCF.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal dua komponen meletakkan bekal bagi seluruh rangkaian latihan susunan paralel. Ke depan, hasilnya diteruskan ke "Soal tiga komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan susunan paralel dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguji Bab 3.A; dilanjutkan jumlah cadangan di Subbab 13.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal dua komponen, kekeliruan khas pembaca adalah tertukar antara soal dua komponen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengalikan $0{,}80 \times 0{,}85 \times 0{,}90 = 0{,}612$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal tiga komponen</h3></summary>
-
+  <summary><h3>B. Soal menentukan jumlah cadangan $n$</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan logaritma dan pembulatan ke atas (<em>ceiling</em>).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tiga komponen secara tepat dalam rangkaian latihan susunan paralel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal tiga komponen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menemukan $n$ minimum agar melampaui target $R^*$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tiga komponen dalam latihan susunan paralel</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Variasi komponen $R=0{,}70$ dan $R=0{,}85$ menuju $R^* = 0{,}999$. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal tiga komponen dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — soal tiga komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan susunan paralel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$n = \lceil \ln(1 - R^*) / \ln(1 - R) \rceil$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal tiga komponen bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal tiga komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Selalu uji $n$ dan $n-1$ untuk memastikan $n$ adalah nilai minimum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan susunan paralel diambil kasus yang memuat soal tiga komponen, lalu soal tiga komponen dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal tiga komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal tiga komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Untuk $R=0{,}70, R^*=0{,}999$: $\ln(0{,}001)/\ln(0{,}30) = 5{,}74 \implies n = 6$ ($R_6 = 0{,}9993$). Latihan: Ulangi untuk $R=0{,}85$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan susunan paralel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal dua komponen") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memasukkan batas anggaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua komponen" sebagai bekal masuk; tanpa bekal itu, soal tiga komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan susunan paralel dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan susunan paralel. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan susunan paralel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan susunan paralel</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan susunan paralel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan susunan paralel yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan susunan paralel. Ruang subbab sebelumnya ("Soal tiga komponen") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tiga komponen" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan susunan paralel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan susunan paralel</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan susunan paralel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan susunan paralel. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun diagram blok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun diagram blok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun diagram blok secara tepat dalam rangkaian latihan susunan paralel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun diagram blok — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun diagram blok dalam latihan susunan paralel</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun diagram blok dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (latihan menyusun diagram blok) diurai lebih dulu, sebab kekeliruan pada latihan susunan paralel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun diagram blok bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun diagram blok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan susunan paralel diambil kasus yang memuat latihan menyusun diagram blok, lalu latihan menyusun diagram blok dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun diagram blok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun diagram blok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan susunan paralel. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun diagram blok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan susunan paralel dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguji Bab 3.D; dilanjutkan MTTF di Subbab 13.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun diagram blok, kekeliruan khas pembaca adalah tertukar antara latihan menyusun diagram blok dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membulatkan $5{,}74$ ke bawah bila salah paham.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa susunan</h3></summary>
-
+  <summary><h3>C. Soal MTTF paralel aktif vs standby dingin</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan dua mode operasi untuk laju gagal $\lambda$ yang sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian latihan susunan paralel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa susunan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membedakan faktor $1{,}5/\lambda$ vs $2/\lambda$ untuk 2 unit identik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam latihan susunan paralel</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Variasi $\lambda = 0{,}0005$/jam. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa susunan sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — memeriksa susunan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan susunan paralel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Aktif: $1{,}5/\lambda$; Dingin ideal: $2/\lambda$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa susunan diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa susunan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung kedua nilai MTTF lalu cari persentase keunggulannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa susunan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada memeriksa susunan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa susunan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa susunan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk $\lambda=0{,}0005$/jam ($MTTF_1 = 2.000$ jam): aktif = 3.000 jam, dingin ideal = 4.000 jam (+33,3%). Latihan: Hitung untuk 2 unit aktif dengan $R_{\text{sw}}=0{,}8$ dingin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan susunan paralel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi laju gagal konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun diagram blok" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan susunan paralel untuk dipakai pada bab berikutnya, "Soal cerita jaringan listrik rumah". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa susunan sebagai bahan mentahnya.</p>
+  <p>Menguji Bab 3.C & Bab 5.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap keduanya menghasilkan MTTF sama.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Pembahasan dan verifikasi kunci paralel</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa langkah hitung seluruh soal Bab 13 lewat uji batas $R_P \ge \max R_i$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan galat perkalian $F_i$ secara cepat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kunci toleransi $\pm 0{,}0005$. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji batas wajib pada setiap kunci.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa ulang konversi $F = 1 - R$ sebelum perkalian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Latihan Subbab 13.B ($R=0{,}85, R^*=0{,}999$): $n = \lceil \ln(0{,}001)/\ln(0{,}15) \rceil = \lceil 3{,}64 \rceil = 4$ ($R_4 = 0{,}9995$). Latihan: Cek nilai $R_3$ ($0{,}9966$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pengganti latihan mandiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup validasi Bab 13; dirangkum di Subbab 13.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti di angka desimal $n=3{,}64$ tanpa pembulatan ke atas.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan penguasaan paralel</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan kelancaran penuh sebelum masuk soal cerita nyata Bab 14.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkum perbedaan paralel aktif, <em>cold standby</em>, dan <em>k-dari-n</em>.</p>
+  <h4>Poin bahasan</h4>
+  <p>Target ketuntasan $\ge 80\%$ benar. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.2).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada rumus baru.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tinjau ulang Bab 3.B jika ragu soal <em>diminishing returns</em>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Menambah cadangan ke-2 jauh lebih bernilai daripada cadangan ke-5 pada komponen $R=0{,}90$. Latihan: Tulis 1 kalimat kapan memilih <em>standby</em> dingin.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penilaian daring.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13; membuka soal cerita Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan sakelar pada <em>standby</em>.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 14: Soal cerita jaringan listrik rumah</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui membaca diagram; Menghitung; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jaringan listrik rumah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca diagram</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca diagram secara tepat dalam rangkaian soal cerita jaringan listrik rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca diagram tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca diagram dalam soal cerita jaringan listrik rumah</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca diagram dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — membaca diagram — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jaringan listrik rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca diagram bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca diagram dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jaringan listrik rumah diambil kasus yang memuat membaca diagram, lalu membaca diagram dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca diagram dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca diagram harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jaringan listrik rumah. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca diagram meletakkan bekal bagi seluruh rangkaian soal cerita jaringan listrik rumah. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita jaringan listrik rumah dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan skema listrik rumah sederhana (PLN, genset cadangan, panel/MCB utama, dan sakelar ATS) menjadi RBD dan angka keandalan nyata.</p>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
-
+  <summary><h3>A. Memetakan instalasi listrik rumah ke RBD</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali mana komponen paralel (PLN + genset) dan mana yang seri (panel utama, MCB).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita jaringan listrik rumah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menggambar RBD listrik rumah tanpa keliru meletakkan panel utama di cabang paralel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam soal cerita jaringan listrik rumah</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Model: <code>Paralel(PLN, Genset) → Seri(ATS, Panel MCB)</code>. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1–§5.3).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jaringan listrik rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keandalan sumber $= 1 - (1 - R_{\text{PLN}})(1 - R_{\text{Genset}})$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tandai mana komponen yang jika rusak mematikan seluruh rumah (SPOF).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Dengan $R_{\text{PLN}}=0{,}96$, $R_{\text{Genset}}=0{,}92$, $R_{\text{ATS}}=0{,}97$, $R_{\text{MCB}}=0{,}99$, sumber paralel bernilai $1 - 0{,}04(0{,}08) = 0{,}9968$. Latihan: Gambar ulang RBD jika genset dihidupkan manual tanpa ATS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jaringan listrik rumah. Ruang subbab sebelumnya ("Membaca diagram") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan panduan pemasangan listrik fisik (ikuti standar PUIL).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca diagram" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
+  <p>Menerapkan Bab 4.A dan Bab 5.C ke objek akrab.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita jaringan listrik rumah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira punya genset membuat listrik rumah tidak pernah padam meski MCB rusak.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Menghitung keandalan total jaringan rumah</h3></summary>
+  <p><strong>Catatan:</strong> Mengalikan sumber paralel dengan blok seri ATS dan MCB.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita jaringan listrik rumah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memperoleh angka keandalan total dan taksiran jam padam per tahun.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita jaringan listrik rumah</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Hitung <code>R_total = R_sumber × R_ATS × R_MCB</code>. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1–§5.3).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jaringan listrik rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$R_{\text{total}} = 0{,}9968 \times 0{,}97 \times 0{,}99 = 0{,}9572$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Konversi ketidakandalan $F$ ke perkiraan jam padam setahun ($F \times 8.760$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada data Subbab 14.A, $R_{\text{total}} = 0{,}9572$ (turun di bawah PLN tunggal 0,96 karena ATS hanya 0,97!). Latihan: Hitung $R_{\text{total}}$ jika ATS dinaikkan ke 0,998.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jaringan listrik rumah. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memodelkan waktu perbaikan (<em>MTTR</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Membuktikan dampak SPOF sakelar Bab 11.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita jaringan listrik rumah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menambah genset tanpa mengecek kualitas sakelar pemindah ATS.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>C. Menganalisis mana komponen paling kritis (Birnbaum)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung $I_B$ untuk PLN, genset, ATS, dan MCB.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita jaringan listrik rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memprioritaskan perbaikan pada ATS dibanding membeli genset kedua.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita jaringan listrik rumah</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penerapan langsung Bab 7.C. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1–§5.3).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jaringan listrik rumah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$I_B(\text{ATS}) = R_{\text{sumber}} \times R_{\text{MCB}} = 0{,}9868$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Urutkan nilai $I_B$ keempat komponen dari terbesar ke terkecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: $I_B(\text{ATS}) = 0{,}9868$, $I_B(\text{MCB}) = 0{,}9669$, $I_B(\text{PLN}) = 0{,}0768$, $I_B(\text{Genset}) = 0{,}0384$. Jelas ATS paling kritis! Latihan: Buktikan menaikkan ATS $+0{,}02$ jauh melampaui efek menambah genset baru.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jaringan listrik rumah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi independen antar komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa susunan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian soal cerita jaringan listrik rumah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa susunan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam soal cerita jaringan listrik rumah</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa susunan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa susunan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita jaringan listrik rumah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa susunan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa susunan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa susunan dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa susunan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa susunan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa susunan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jaringan listrik rumah. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jaringan listrik rumah untuk dipakai pada bab berikutnya, "Menaksir keandalan sistem". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa susunan sebagai bahan mentahnya.</p>
-
+  <p>Menyatukan teori Birnbaum dengan kasus rumah tangga.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa susunan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita jaringan listrik rumah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membeli genset cadangan kedua saat masalah sebenarnya berada di ATS murah.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Menghitung dampak perbaikan bertahap</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan opsi peningkatan kualitas ATS vs penambahan UPS lokal untuk komputer.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengukur kenaikan $R_S$ untuk tiap opsi perbaikan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Evaluasi sebelum vs sesudah perbaikan. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1–§5.3).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\Delta R_S = I_B(i) \cdot \Delta R_i$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung ulang $R_{\text{total}}$ setelah mengganti ATS ke 0,998.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Meningkatkan ATS dari 0,970 ke 0,998 ($\Delta = +0{,}028$) menaikkan $R_{\text{total}}$ dari 0,9572 menjadi <strong>0,9849</strong> (lompatan +2,77%!). Latihan: Hitung keandalan bila MCB juga ditingkatkan ke 0,998.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas harga tukang listrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup keputusan perbaikan Subbab 14.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira biaya terbesar selalu memberi dampak keandalan terbesar.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Cek bahaya CCF pada instalasi rumah</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali bencana tunggal yang melumpuhkan PLN sekaligus genset.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencatat risiko banjir atau korsleting panel utama sebagai CCF.</p>
+  <h4>Poin bahasan</h4>
+  <p>Evaluasi pemisahan fisik ruang genset dan panel. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.1–§5.3).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada rumus baru; checklist ketahanan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan genset diletakkan lebih tinggi dan memiliki proteksi arus lebih terpisah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Banjir setinggi 1 meter yang merendam panel utama adalah CCF yang memutus seluruh jalur. Latihan: Tulis 2 tindakan pencegahan CCF rumah tangga.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan pengganti inspeksi keselamatan resmi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 14; membuka taksiran cepat Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menghitung angka independen tanpa melihat lokasi fisik.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 15: Menaksir keandalan sistem</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir keandalan sistem sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir keandalan sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir keandalan sistem</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir keandalan sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir keandalan sistem yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir keandalan sistem. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir keandalan sistem. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini mengajarkan cara menaksir cepat batas bawah dan batas atas keandalan sistem kompleks menggunakan pendekatan <em>rare event</em> dan batas potongan minimal.</p>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>A. Aproksimasi kejadian jarang (<em>rare-event</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Menaksir $R_S \approx 1 - \sum F_{\text{cut}}$ saat seluruh peluang gagal komponen sangat kecil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir keandalan sistem. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir keandalan sistem.</p>
-
+  <p>Pembaca mampu menghitung cepat ketidakandalan sistem dari daftar <em>minimal cut sets</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir keandalan sistem</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Prinsip batas atas ketidakandalan $\sum P(C_j)$ (Rausand dkk., 2021). Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S1] Ebeling (2019) Ch. 5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir keandalan sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$F_S \le \sum_{j=1}^{m} P(C_j) \implies R_S \ge 1 - \sum_{j=1}^{m} P(C_j)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung peluang gagal tiap <em>minimal cut set</em>, lalu jumlahkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir keandalan sistem diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada <code>Seri(1, Paralel(2,3))</code> dengan $F_1=0{,}01, F_2=0{,}02, F_3=0{,}02$: cut set $\{1\} = 0{,}0100$, $\{2,3\} = 0{,}0004 \implies F_S \le 0{,}0104$ (eksak 0,010396!). Latihan: Terapkan pada sistem dengan dua SPOF.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir keandalan sistem. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Meleset bila peluang gagal komponen besar ($\gt 0{,}1$).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir keandalan sistem dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir keandalan sistem. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir keandalan sistem</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir keandalan sistem, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir keandalan sistem. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir keandalan sistem. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir keandalan sistem.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir keandalan sistem</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menaksir keandalan sistem umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir keandalan sistem diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir keandalan sistem. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun diagram blok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir keandalan sistem dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun diagram blok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun diagram blok secara tepat dalam rangkaian menaksir keandalan sistem. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun diagram blok dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir keandalan sistem.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun diagram blok dalam menaksir keandalan sistem</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun diagram blok, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — latihan menyusun diagram blok — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir keandalan sistem. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun diagram blok.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun diagram blok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir keandalan sistem yang memuat latihan menyusun diagram blok: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada latihan menyusun diagram blok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun diagram blok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun diagram blok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir keandalan sistem. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun diagram blok kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir keandalan sistem untuk dipakai pada bab berikutnya, "Keandalan dan biaya cadangan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempermudah analisis RBD besar tanpa ekspansi panjang.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun diagram blok ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira aproksimasi selalu lebih tinggi dari nilai eksak $F_S$ (padahal selalu batas atas!).</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Menaksir batas atas dari <em>minimal path sets</em></h3></summary>
+  <p><strong>Catatan:</strong> Menghitung batas atas $R_S$ memakai peluang seluruh jalur gagal bersama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjepit nilai eksak $R_S$ di antara batas bawah (<em>cut</em>) dan batas atas (<em>path</em>).</p>
+  <h4>Poin bahasan</h4>
+  <p>Batas Esary-Proschan: $\prod (1 - P(C_j)) \le R_S \le 1 - \prod (1 - P(P_k))$. Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S1] Ebeling (2019) Ch. 5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$R_{\text{bawah}} \le R_S \le R_{\text{atas}}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung kedua batas untuk menjepit keandalan jaringan jembatan tanpa dekomposisi penuh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bila batas bawah 0,975 dan batas atas 0,982, nilai eksak pasti jatuh dalam selang <code>[0,975; 0,982]</code>. Latihan: Hitung batas bawah <em>cut set</em> untuk <code>Seri(0,99; 0,99)</code>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukti teorema Esary-Proschan berada di luar lingkup buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab 15.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar mana batas bawah (<em>cut sets</em>) dan mana batas atas (<em>path sets</em>).</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Mengenali suku dominan (<em>order-1 vs order-2</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bahwa satu <em>cut set</em> orde-1 (SPOF) langsung mendominasi ratusan <em>cut set</em> orde-2.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memangkas waktu hitung dengan menyaring <em>cut set</em> orde-1 terlebih dahulu.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan skala $F = 10^{-2}$ vs $F^2 = 10^{-4}$. Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S1] Ebeling (2019) Ch. 5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>SPOF orde-1 menyumbang $100\times$ lebih besar daripada pasangan paralel orde-2 pada $F=0{,}01$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Urutkan <em>cut sets</em> menurut jumlah komponennya (orde 1, orde 2, orde 3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Satu konektor $F=0{,}01$ ($10^{-2}$) setara risikonya dengan <strong>100</strong> pasang cadangan paralel $F^2 = 10^{-4}$. Latihan: Tunjukkan berapa kali lebih kecil <em>cut set</em> orde-3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku bila komponen orde-2 sangat rapuh ($F=0{,}5$).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan <em>cut sets</em> ke prioritas SPOF Bab 10.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghabiskan waktu menghitung <em>cut set</em> orde-3 sementara SPOF diabaikan.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menyimpulkan status keandalan dalam notasi 'sembilan' (<em>nines</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan $R_S$ desimal ke istilah industri <code>two nines</code> hingga <code>five nines</code>.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengonversi $R_S = 0{,}999$ menjadi <code>three nines</code> (8,76 jam/tahun).</p>
+  <h4>Poin bahasan</h4>
+  <p>Tabel standar <code>99%</code>, <code>99,9%</code>, <code>99,99%</code>, <code>99,999%</code>. Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S1] Ebeling (2019) Ch. 5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah 'sembilan' $= -\log_{10}(1 - R_S)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek jumlah digit <code>9</code> berurutan sesudah koma.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: <code>99,99%</code> (<em>four nines</em>) berarti peluang gagal $10^{-4}$ ($pprox 52{,}6$ menit/tahun). Latihan: Hitung menit henti/tahun untuk <code>five nines</code> (5,26 menit).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Angka jam adalah rata-rata jangka panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Bahasa komunikasi umum di <em>data center</em> Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira perbedaan 99,9% dan 99,99% itu sepele (padahal 10 kali lipat!).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan cepat uji kewajaran angka keandalan</h3></summary>
+  <p><strong>Catatan:</strong> Menyaring tiga klaim desain menggunakan batas <em>rare-event</em> dan <em>nines</em>.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menolak klaim tidak realistis secara cepat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Tiga skenario cek cepat. Sumber: [S2] Rausand, Barros, &amp; Høyland (2021); [S1] Ebeling (2019) Ch. 5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periksa apakah masih ada SPOF orde-1 yang menghalangi target <em>nines</em>.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan jumlah sembilan klaim terhadap SPOF terlemah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Klaim <code>99,999%</code> pada sistem yang memiliki satu sakelar <code>99,9%</code> langsung ditolak karena batas atas maksimalnya hanya <code>99,9%</code>. Latihan: Audit dua klaim serupa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan perhitungan eksak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15; membuka biaya cadangan Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Percaya klaim <code>five nines</code> tanpa memeriksa SPOF seri.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 16: Keandalan dan biaya cadangan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keandalan dan biaya cadangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memodelkan <em>trade-off</em> ekonomi antara biaya pembelian cadangan dan penghematan biaya kerugian akibat kegagalan sistem (<em>expected failure cost</em>).</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Total biaya harapan = biaya cadangan + biaya gagal</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan fungsi biaya total agar keputusan jumlah cadangan $n$ objektif secara ekonomi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian keandalan dan biaya cadangan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan dan biaya cadangan.</p>
-
+  <p>Pembaca mampu menghitung $TC(n) = n \cdot c_u + (1 - R_P(n)) \cdot C_{\text{gagal}}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam keandalan dan biaya cadangan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Biaya per unit $c_u$; penalti sekali gagal/downtime $C_{\text{gagal}}$. Sumber: [S1] Ebeling (2019) Ch. 8 (§8.1.2 Economic Analysis &amp; Redundancy).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada keandalan dan biaya cadangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>$TC(n) = n \cdot c_u + F_S(n) \cdot C_{\text{gagal}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Evaluasi $TC(n)$ untuk $n = 1, 2, 3, 4$ dan pilih nilai $n$ dengan total biaya terendah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keandalan dan biaya cadangan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Jika $c_u =$ Rp10jt, $C_{\text{gagal}} =$ Rp500jt, dan $R=0{,}90$: $n=1 \to 10 + 50 = 60$jt; $n=2 \to 20 + 5 = 25$jt (OPTIMAL!); $n=3 \to 30 + 0{,}5 = 30{,}5$jt. Latihan: Cari $n$ optimal jika $C_{\text{gagal}} =$ Rp2 miliar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan dan biaya cadangan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup nilai waktu uang multi-tahun (lihat Buku 19).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian keandalan dan biaya cadangan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memberi jawaban ekonomi atas <em>diminishing returns</em> Bab 3.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menambah cadangan terus sampai $R_S$ setinggi mungkin tanpa membandingkan biaya vs kerugian.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Menghitung biaya per tambahan keandalan ($\Delta C / \Delta R$)</h3></summary>
+  <p><strong>Catatan:</strong> Mengukur rasio efisiensi tiap rupiah yang dibelanjakan untuk menaikkan keandalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian keandalan dan biaya cadangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memilih urutan peningkatan paling hemat menggunakan rasio biaya marginal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam keandalan dan biaya cadangan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Rasio <em>marginal cost of reliability</em>. Sumber: [S1] Ebeling (2019) Ch. 8 (§8.1.2 Economic Analysis &amp; Redundancy).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keandalan dan biaya cadangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$MCR = \dfrac{\Delta \text{Biaya}}{\Delta R_S}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung rasio untuk setiap opsi peningkatan dan ambil opsi dengan $MCR$ terkecil terlebih dahulu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keandalan dan biaya cadangan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: Pada Subbab 16.A, beralih $n=1\to 2$ berbiaya Rp10jt/$0{,}09 = $ Rp111jt per 1,0 keandalan; beralih $n=2\to 3$ melonjak ke Rp10jt/$0{,}009 = $ Rp1,11 miliar! Latihan: Hitung MCR untuk $n=3\to 4$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan dan biaya cadangan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhatikan satuan rupiah per unit $R$ atau per jam <em>downtime</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan keandalan dan biaya cadangan dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian keandalan dan biaya cadangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam keandalan dan biaya cadangan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada keandalan dan biaya cadangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keandalan dan biaya cadangan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan Bab 7.D dan keputusan anggaran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keandalan dan biaya cadangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira biaya cadangan ke-3 sama murahnya dalam efisiensi dengan cadangan ke-2.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Menggunakan $I_B$ untuk alokasi anggaran perbaikan</h3></summary>
+  <p><strong>Catatan:</strong> Memilih komponen terbaik untuk ditingkatkan bila anggaran perbaikan terbatas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian keandalan dan biaya cadangan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan dan biaya cadangan.</p>
-
+  <p>Pembaca mampu memaksimalkan $\Delta R_S / \text{Biaya}_i = I_B(i) \Delta R_i / \text{Biaya}_i$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam keandalan dan biaya cadangan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Indeks efisiensi perbaikan berbasis Birnbaum. Sumber: [S1] Ebeling (2019) Ch. 8 (§8.1.2 Economic Analysis &amp; Redundancy).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keandalan dan biaya cadangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$E_i = \dfrac{I_B(i) \cdot \Delta R_i}{\text{Biaya}_i}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung $E_i$ untuk setiap kandidat peningkatan dan prioritaskan yang tertinggi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keandalan dan biaya cadangan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Komponen A ($I_B=0{,}95, \Delta R=0{,}02$, biaya Rp5jt $\to E=0{,}0038$/jt) mengalahkan Komponen B ($I_B=0{,}10, \Delta R=0{,}05$, biaya Rp2jt $\to E=0{,}0025$/jt). Latihan: Ulangi jika biaya A naik menjadi Rp10jt.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keandalan dan biaya cadangan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pendekatan <em>greedy</em> untuk perubahan kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun diagram blok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun diagram blok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun diagram blok secara tepat dalam rangkaian keandalan dan biaya cadangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun diagram blok dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun diagram blok dalam keandalan dan biaya cadangan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun diagram blok dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun diagram blok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keandalan dan biaya cadangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun diagram blok bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun diagram blok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keandalan dan biaya cadangan diambil kasus yang memuat latihan menyusun diagram blok, lalu latihan menyusun diagram blok dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun diagram blok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun diagram blok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keandalan dan biaya cadangan. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun diagram blok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan keandalan dan biaya cadangan dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menggabungkan Birnbaum Bab 7 dengan ekonomi biaya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun diagram blok, kekeliruan khas pembaca adalah tertukar antara latihan menyusun diagram blok dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memilih perbaikan termurah tanpa memperhitungkan nilai $I_B$-nya.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa susunan</h3></summary>
-
+  <summary><h3>D. Menentukan nilai tambah cadangan dengan nilai impas kerugian</h3></summary>
+  <p><strong>Catatan:</strong> Mencari seberapa besar $C_{\text{gagal}}$ agar penambahan 1 unit cadangan layak secara biaya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian keandalan dan biaya cadangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa susunan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyelesaikan $c_u \le \Delta R_S \cdot C_{\text{gagal}}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam keandalan dan biaya cadangan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Titik impas kerugian <em>downtime</em>. Sumber: [S1] Ebeling (2019) Ch. 8 (§8.1.2 Economic Analysis &amp; Redundancy).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa susunan sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — memeriksa susunan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan dan biaya cadangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$C_{\text{gagal}}^{\min} = \dfrac{c_u}{\Delta R_S}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa susunan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa susunan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bagi harga unit cadangan oleh kenaikan keandalan yang diberikannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa susunan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada memeriksa susunan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa susunan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa susunan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Untuk $n=2\to 3$ pada $R=0{,}90, c_u=10$jt: cadangan ke-3 baru layak bila kerugian sekali gagal $\ge 10/0{,}009 = $ Rp1,11 miliar. Latihan: Hitung untuk $n=1\to 2$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini keandalan dan biaya cadangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun diagram blok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memperhitungkan risiko reputasi jangka panjang yang sulit dirupiahkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun diagram blok" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keandalan dan biaya cadangan untuk dipakai pada bab berikutnya, "Gabungan seri dan paralel". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa susunan sebagai bahan mentahnya.</p>
-
+  <p>Menyederhanakan komunikasi ke manajemen keuangan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa susunan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keandalan dan biaya cadangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membeli cadangan mahal untuk sistem yang kerugian gagalnya jauh di bawah harga cadangan.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Latihan optimasi biaya $n$ optimal</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan tabel <code>TC(n)</code> untuk memilih jumlah cadangan ideal 1 sampai 4 unit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyajikan tabel lengkap dan menandai biaya minimum.</p>
+  <h4>Poin bahasan</h4>
+  <p>Dataset $R=0{,}85, c_u=$ Rp15jt, $C_{\text{gagal}} =$ Rp800jt. Sumber: [S1] Ebeling (2019) Ch. 8 (§8.1.2 Economic Analysis &amp; Redundancy).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>$TC(n) = 15n + 800(0{,}15)^n$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung keempat baris $n=1..4$ lalu pilih nilai terkecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $n=1$: 135jt; $n=2$: 48jt (optimal!); $n=3$: 47,7jt (tipis sekali di bawah $n=2$!); $n=4$: 60,4jt. Latihan: Tentukan $n$ optimal jika $c_u =$ Rp20jt.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi independen tanpa CCF.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16; mengarah ke gabungan seri-paralel Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti di $n=2$ tanpa mengecek apakah $n=3$ sedikit lebih rendah.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 17: Gabungan seri dan paralel</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui membaca soal; Menghitung; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan seri dan paralel sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyintesiskan seluruh metode — reduksi RBD, <em>k</em>-dari-<em>n</em>, Birnbaum, CCF, dan biaya — ke dalam satu alur kerja evaluasi sistem terpadu.</p>
 
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
-
+  <summary><h3>A. Alur kerja 5 langkah analisis keandalan lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Membakukan urutan dari spesifikasi fungsional hingga rekomendasi anggaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan seri dan paralel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca soal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menjalankan seluruh 5 langkah pada sembarang RBD menengah.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca soal dalam gabungan seri dan paralel</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Langkah: (1) gambar RBD & tandai SPOF, (2) hitung $R_S$ & $F_S$, (3) hitung $I_B$, (4) cek CCF faktor-$\beta$, (5) evaluasi biaya <code>TC(n)</code>. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.3–§5.4); [S2] Rausand dkk. (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca soal sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — membaca soal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan seri dan paralel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tidak ada rumus baru; prosedur integratif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca soal diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca soal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Dokumentasikan hasil tiap langkah dalam satu halaman kerja terstruktur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca soal dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada membaca soal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca soal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca soal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Menerapkan 5 langkah pada sistem pompa gedung sebelum membeli cadangan baru. Latihan: Sebutkan risiko bila langkah (4) dilewati.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan seri dan paralel. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemeliharaan prediktif berbasis sensor IoT.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan seri dan paralel. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca soal sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan prosedur untuk kajian kasus <em>data center</em> Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca soal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan seri dan paralel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melompat langsung ke rumus sebelum menggambar RBD lengkap.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
-
+  <summary><h3>B. Matriks pemilihan model (seri, paralel, k/n, standby, jembatan)</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan lima arsitektur utama berdasarkan cara kerja fisiknya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian gabungan seri dan paralel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memilih model matematis yang tepat dalam 10 detik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam gabungan seri dan paralel</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Perbandingan syarat sukses, rumus utama, dan contoh fisik. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.3–§5.4); [S2] Rausand dkk. (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada gabungan seri dan paralel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tabel ringkas 5 baris.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tanyakan apakah semua unit wajib hidup, cukup 1, cukup $k$, menunggu mati (<em>cold</em>), atau bercabang silang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Sistem 2 AC aktif dari 3 terpasang → model 2-dari-3; genset darurat mati → <em>cold standby</em>. Latihan: Tentukan model untuk 3 server beban penuh dengan 1 cadangan dingin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan seri dan paralel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model hibrida kompleks dipecah menjadi beberapa sub-blok.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
+  <p>Menyintesiskan Bab 2–6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan seri dan paralel. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memaksa seluruh sistem ke rumus seri atau paralel sederhana saja.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa</h3></summary>
-
+  <summary><h3>C. Menggabungkan <em>k</em>-dari-<em>n</em> di dalam rantai seri</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung sistem multi-lapis yang memiliki blok <code>N+1</code> di tengah rantai seri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan seri dan paralel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu mereduksi blok $k$-dari-$n$ terlebih dahulu baru mengalikannya ke blok seri.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam gabungan seri dan paralel</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Bentuk khas infrastruktur industri: <code>Seri(Blok A, Blok 2/3, Blok C)</code>. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.3–§5.4); [S2] Rausand dkk. (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan seri dan paralel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>$R_S = R_A \cdot R_{2/3} \cdot R_C$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selesaikan $R_{2/3}$ secara terpisah lalu masukkan ke perkalian seri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan seri dan paralel yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: $R_A=0{,}99$, blok 2-dari-3 ($R=0{,}90 \to 0{,}9720$), $R_C=0{,}99$ memberi $R_S = 0{,}9527$. Latihan: Hitung kenaikan $R_S$ bila blok tengah diubah ke 2-dari-4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan seri dan paralel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi independen antar lapis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan langsung arsitektur <em>data center</em> Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengalikan $R_{2/3}$ dengan 3 atau lupa menyertakan blok pengapit.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Cek konsistensi hasil antar-metode</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan hasil reduksi RBD terhadap batas <em>cut set</em> dan dekomposisi komponen kunci.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gabungan seri dan paralel. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memverifikasi hasil tidak meleset akibat salah kelompok blok.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gabungan seri dan paralel</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Uji silang: <code>R_bawah <= R_eksak <= R_atas</code>. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.3–§5.4); [S2] Rausand dkk. (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan seri dan paralel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pastikan selisih terhadap taksiran <em>rare-event</em> kecil saat $F_i$ kecil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Lakukan cek silang minimal pada sistem bernilai investasi besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Pada Subbab 17.C ($R_S=0{,}9527$), batas <em>rare-event</em> $1 - (0{,}01 + 0{,}028 + 0{,}01) = 0{,}9520$ (sangat dekat!). Latihan: Cek bila $R_A=R_C=0{,}995$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan seri dan paralel. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Memeriksa susunan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sebagai uji kewajaran.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa susunan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menjamin mutu hitungan sebelum Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan angka akhir tanpa uji batas <em>cut set</em>.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa susunan</h3></summary>
-
+  <summary><h3>E. Latihan integrasi 6 komponen multi-lapis</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan RBD 3 lapis lengkap dengan identifikasi SPOF dan efek CCF.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa susunan secara tepat dalam rangkaian gabungan seri dan paralel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa susunan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menuntaskan satu analisis menyeluruh sebelum memasuki kajian kasus penuh Bab 18.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa susunan dalam gabungan seri dan paralel</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Dataset 6 komponen. Sumber: [S1] Ebeling (2019) Ch. 5 (§5.3–§5.4); [S2] Rausand dkk. (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa susunan sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (memeriksa susunan) diurai lebih dulu, sebab kekeliruan pada gabungan seri dan paralel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Cek <code>R_S</code>, <code>I_B</code>, dan 1 uji skenario CCF.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa susunan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa susunan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tutup latihan dengan 1 rekomendasi perbaikan paling hemat biaya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa susunan dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada memeriksa susunan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa susunan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa susunan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Mengidentifikasi blok seri pengapit $R=0{,}98$ sebagai penghambat utama meski blok paralelnya sudah $0{,}999$. Latihan: Hitung target baru bila blok pengapit digandakan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan seri dan paralel. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi independen kecuali saat cek CCF.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa susunan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan seri dan paralel untuk dipakai pada bab berikutnya, "Kajian kasus sistem pendingin data center". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa susunan sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 17; membuka kajian kasus <em>data center</em> Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan uji SPOF pada blok pengapit.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus sistem pendingin data center</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Keandalan Sistem dan Ketahanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus sistem pendingin data center sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup menerapkan seluruh 5 langkah evaluasi keandalan pada rancangan sistem pendingin <em>data center</em> (konfigurasi <code>N+1</code> dan <code>N+2</code> chiller dengan header pipa tunggal, daya, dan CCF).</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Arsitektur dan data komponen pendingin data center</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan kebutuhan beban 2 chiller aktif dari 3 atau 4 terpasang beserta jalur daya dan pipa.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus sistem pendingin data center. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus sistem pendingin data center.</p>
-
+  <p>Pembaca mampu menggambar RBD 3 blok: <code>Suplai Daya → Blok Chiller (2/3) → Header Pipa</code>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus sistem pendingin data center</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Data: Chiller $R=0{,}92$ (Rp200jt/unit), Daya $R=0{,}995$, Header Pipa $R=0{,}998$ (SPOF), kerugian <em>downtime</em> Rp5 miliar. Sumber: [S1] Ebeling (2019) Ch. 5–6; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus sistem pendingin data center. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Opsi <code>N+1</code> = 2-dari-3; Opsi <code>N+2</code> = 2-dari-4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tandai header pipa tunggal dan daya tunggal sebagai komponen seri kritis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus sistem pendingin data center yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Dengan $R_{\text{chiller}}=0{,}92$, blok <code>N+1</code> (2-dari-3) memiliki $R_{2/3} = 3(0{,}92)^2(0{,}08) + 0{,}92^3 = 0{,}9818$. Latihan: Hitung $R_{2/4}$ untuk opsi <code>N+2</code> (0,9985).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus sistem pendingin data center. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model tidak mencakup waktu perbaikan fisik (<em>availability</em> MTTR).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus sistem pendingin data center. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menggabungkan seluruh konsep Bab 1–17; dihitung penuh di Subbab 18.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca data ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan blok daya dan pipa seri sehingga mengklaim keandalan <em>data center</em> sama dengan $R_{2/3}$ saja.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
-
+  <summary><h3>B. Menghitung keandalan sistem N+1 vs N+2</h3></summary>
+  <p><strong>Catatan:</strong> Mengalikan blok chiller dengan blok daya dan pipa seri untuk kedua opsi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus sistem pendingin data center. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membandingkan $R_S$ akhir dan perkiraan jam henti tahunan kedua rancangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam kajian kasus sistem pendingin data center</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Perhitungan lengkap <code>R_S = R_daya × R_chiller_blok × R_pipa</code>. Sumber: [S1] Ebeling (2019) Ch. 5–6; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus sistem pendingin data center. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p><code>N+1</code>: $0{,}995 \times 0{,}9818 \times 0{,}998 = 0{,}9749$; <code>N+2</code>: $0{,}995 \times 0{,}9985 \times 0{,}998 = 0{,}9915$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Sajikan berdampingan dengan <code>F_S</code> dan perkiraan jam henti per tahun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus sistem pendingin data center yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: <code>N+1</code> menyisakan $F=0{,}0251$ (220 jam/thn), sedangkan <code>N+2</code> menurunkan ke $F=0{,}0085$ (74 jam/thn — batasnya kini didominasi daya & pipa!). Latihan: Cek ulang perkalian kedua opsi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus sistem pendingin data center. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi independen antar ketiga blok.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyelesaikan metrik dasar kasus; dilanjutkan Birnbaum & CCF di Subbab 18.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpulkan <code>N+2</code> otomatis mencapai <em>four nines</em> padahal blok daya masih 0,995.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Analisis Birnbaum dan risiko CCF ruang chiller</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa setelah memakai <code>N+2</code>, prioritas terbesar berpindah ke blok daya dan pipa (SPOF).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus sistem pendingin data center. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $I_B$ daya/pipa vs chiller dan menguji CCF faktor-$\beta = 0{,}10$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus sistem pendingin data center</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penerapan Bab 7 dan Bab 8 pada <em>data center</em> nyata. Sumber: [S1] Ebeling (2019) Ch. 5–6; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus sistem pendingin data center, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada <code>N+2</code>: $I_B(\text{Daya}) = 0{,}9965$, $I_B(\text{Pipa}) = 0{,}9935$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tunjukkan bahwa menggandakan jalur daya/pipa memberi lompatan jauh lebih besar daripada membeli chiller ke-5.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Jika suplai daya digandakan paralel ($R_{\text{daya}} = 1 - 0{,}005^2 = 0{,}999975$) dan header pipa dibuat ganda (<em>looped</em>, $R = 0{,}999996$), <code>N+2</code> langsung melompat dari 0,9915 ke <strong>0,9985</strong>! Latihan: Uji dampak bila $\beta = 0{,}10$ pada chiller.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus sistem pendingin data center dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Standar Uptime Institute Tier III/IV dirujuk secara konseptual saja.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan analisis teknis ke efisiensi anggaran di Subbab 18.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus sistem pendingin data center. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membeli chiller ke-5 seharga Rp200jt padahal <em>bottleneck</em> berada di daya & pipa.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Evaluasi biaya total TC(n) dan perbandingan opsi</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan tambahan biaya Rp200jt chiller ke-4 terhadap penghematan kerugian <em>downtime</em>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus sistem pendingin data center. Pada akhir subbab, pembaca sanggup membedakan menyusun laporan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus sistem pendingin data center.</p>
-
+  <p>Pembaca mampu memilih opsi paling ekonomis dengan rumus Bab 16.A.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus sistem pendingin data center</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Selisih biaya chiller Rp200jt vs penghematan risiko gagal $\Delta R_S \times$ Rp5 miliar. Sumber: [S1] Ebeling (2019) Ch. 5–6; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus sistem pendingin data center. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>$\Delta R_S = 0{,}9915 - 0{,}9749 = 0{,}0166$; manfaat risiko $= 0{,}0166 \times 5$M = Rp83jt (vs biaya Rp200jt — <em>tunggu</em>, periksa!).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Bandingkan manfaat risiko terhadap biaya modal dan nilai aset kritis jangka panjang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus sistem pendingin data center yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: Pada satu kejadian gagal Rp5M, biaya Rp200jt perlu dievaluasi pada horizon multi-tahun atau bila <em>downtime</em> merugikan lebih dari Rp12,05 miliar! Latihan: Hitung nilai impas kerugian agar chiller ke-4 impas dalam 1 tahun.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus sistem pendingin data center. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Keputusan akhir juga mempertimbangkan SLA kontrak pelanggan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup evaluasi kuantitatif kasus; dirangkum di Subbab 18.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyetujui biaya Rp200jt secara otomatis tanpa menghitung manfaat risikonya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Memo rekomendasi desain pendingin data center</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun ringkasan eksekutif 1 halaman lengkap dengan urutan prioritas belanja modal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus sistem pendingin data center. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus sistem pendingin data center.</p>
-
+  <p>Pembaca mampu menyampaikan urutan prioritas: (1) hilangkan SPOF daya/pipa, (2) tekan CCF dengan pemisahan fisik, (3) pilih <code>N+1</code> atau <code>N+2</code> sesuai nilai SLA.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus sistem pendingin data center</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Format memo profesional 1 tabel + 1 paragraf. Sumber: [S1] Ebeling (2019) Ch. 5–6; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus sistem pendingin data center, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Seluruh angka merujuk Subbab 18.A–D secara konsisten.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tulis kesimpulan utama di kalimat pertama beserta angka pembandingnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus sistem pendingin data center yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 'Prioritaskan redundansi daya dan header pipa (<em>looped</em>) sebelum menambah chiller ke-4; langkah ini menghilangkan SPOF bernilai $I_B \gt 0{,}99$ dan menekan risiko gagal jauh lebih efisien.' Latihan: Tulis memo tandingan jika SLA menuntut <em>four nines</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus sistem pendingin data center dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menutup cakupan Buku 14; optimasi program linear dimulai pada rumpun 03 (Buku 15).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengakhiri Buku 14 secara utuh dan menutup rumpun 02 menuju Buku 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menulis rekomendasi akhir tanpa menyebut urutan prioritas anggaran.</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Transisi ke rumpun 03: dari pemodelan keandalan ke optimasi linear</h3></summary>
+  <p><strong>Catatan:</strong> Menjembatani pembaca menuju <em>Program Linear dan Optimasi Alokasi</em> (Buku 15).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali perbedaan model stokastik/probabilistik (Buku 14) dari optimasi deterministik kendala linear (Buku 15).</p>
+  <h4>Poin bahasan</h4>
+  <p>Jembatan konseptual antar-rumpun Matematika Terapan. Sumber: [S1] Ebeling (2019) Ch. 5–6; [S2] Rausand, Barros, &amp; Høyland (2021).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keandalan memodelkan peluang fungsi sistem; Program Linear mengoptimalkan fungsi tujuan di bawah kendala linear.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat satu pertanyaan optimasi alokasi yang muncul dari Bab 16 sebagai pengantar Buku 15.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Memilih kombinasi jumlah cadangan dan peningkatan kualitas di bawah plafon anggaran adalah cikal bakal pemrograman bilangan bulat di rumpun 03. Latihan: Sebutkan 2 contoh variabel keputusan dalam alokasi sumber daya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan penuh Program Linear dimulai pada Buku 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup tuntas Buku 14 dan rumpun 02 Matematika Terapan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh model Matematika Terapan harus berbentuk probabilistik.</p>
   </details>
 
 </details>
