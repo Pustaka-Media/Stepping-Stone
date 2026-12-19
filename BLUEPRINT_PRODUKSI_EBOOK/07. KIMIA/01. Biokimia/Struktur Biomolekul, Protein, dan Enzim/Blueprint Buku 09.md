@@ -43,7 +43,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Massa molar perkiraan polisakarida linear: M = DP * M_residu + 18,015 g/mol; contoh residu anhidroglukosa memiliki massa 162,14 g/mol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung perkiraan massa molar molekul amilosa linear dengan DP = 1.000 residu D-glukosa.</p>
+  <p>Hitung perkiraan massa molar molekul amilosa linear dengan DP = 1.000 residu D-glukosa. (Jawaban: M ≈ 1.000 × 162,14 + 18,015 = 162.158,015 g/mol, dengan 162,14 g/mol sebagai massa residu anhidroglukosa dan 18,015 g/mol dari satu molekul H2O ujung.)</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teknik fraksionasi kromatografi ukuran secara mendalam (lihat Bab 20).</p>
   <h4>Keterkaitan</h4>
@@ -236,7 +236,7 @@
   <h4>Tujuan</h4>
   <p>Menggambar serta memutar proyeksi Fischer tanpa membalik konfigurasi pusat kiral.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan orientasi 3D ikatan pada persilangan Fischer, penempatan karbon paling teroksidasi (C-1 aldehida atau C-2 keton) di bagian atas, serta operasi rotasi 180 derajat dalam bidang. Sumber: Organic Chemistry Tutor, Nomenclature of Carbohydrates (2025).</p>
+  <p>Menjelaskan orientasi 3D ikatan pada persilangan Fischer, penempatan karbon paling teroksidasi (C-1 aldehida atau C-2 keton) di bagian atas, serta operasi rotasi 180 derajat dalam bidang. Sumber: Wade &amp; Simek, Organic Chemistry ed. 9 (2017), Bab 23.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Proyeksi Fischer: representasi dua dimensi karbon kiral; rotasi 90 derajat membalik konfigurasi, sedangkan rotasi 180 derajat mempertahankan konfigurasi.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -326,7 +326,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlah stereoisomer: D/L-triosa (2), tetrosa (4), pentosa (8), heksosa (16); setengahnya berkonfigurasi D.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung jumlah stereoisomer rantai terbuka untuk D-ketoheptosa (memiliki 4 pusat kiral) dan sebutkan pasangan enantiomernya.</p>
+  <p>Hitung jumlah stereoisomer rantai terbuka untuk D-ketoheptosa (memiliki 4 pusat kiral) dan sebutkan pasangan enantiomernya. (Jawaban: karena prefiks D- mengunci konfigurasi C-6, terdapat 2^(4-1) = 8 stereoisomer seri D; sesama gula D bersifat diastereomer dan enantiomer masing-masing adalah pasangan L-ketoheptosanya. Tanpa prefiks D-/L-, seluruh ketoheptosa berjumlah 2^4 = 16 stereoisomer atau 8 pasang enantiomer D/L.)</p>
   <h4>Batas Cakupan</h4>
   <p>Pengecualian senyawa meso dibahas singkat hanya pada alditol simetris di Bab 8.</p>
   <h4>Keterkaitan</h4>
@@ -350,7 +350,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Enantiomer: bayangan cermin tidak dapat dihimpitkan; diastereomer: stereoisomer yang bukan bayangan cermin.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk N pasangan enantiomer, interaksi antar diastereomer menghasilkan jumlah sifat fisika unik sebanyak N.</p>
+  <p>Untuk 2N stereoisomer (N pasangan enantiomer), dalam lingkungan akiral terdapat tepat N set sifat fisika (titik leleh, kelarutan, indeks bias) yang unik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Klasifikasikan pasangan (D-glukosa, L-glukosa) dan (D-glukosa, D-galaktosa) ke dalam kategori enantiomer atau diastereomer.</p>
   <h4>Batas Cakupan</h4>
@@ -415,7 +415,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus: [a]_D^T = alpha_teramati / (l * c), dengan l dalam desimeter (dm) dan c dalam g/mL.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Larutan 2,5 g D-glukosa dalam 50 mL air diamati dalam kuvet 20 cm dan menghasilkan alpha = +5,27 derajat. Hitung [a]_D.</p>
+  <p>Larutan 2,5 g D-glukosa dalam 50 mL air diamati dalam kuvet 20 cm dan menghasilkan alpha = +5,27 derajat. Hitung [a]_D. (Jawaban: c = 2,5/50 = 0,05 g/mL, l = 20 cm = 2 dm, sehingga [a]_D = +5,27 / (0,05 × 2) = +52,7 derajat.)</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas konstruksi optik prisma Nicol polarimeter.</p>
   <h4>Keterkaitan</h4>
@@ -483,7 +483,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Komposisi kesetimbangan D-glukosa (25 C, air): >99% piranosa (~36% alfa, ~64% beta), <1% furanosa, dan ~0,002% rantai terbuka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan komposisi cincin D-glukosa dan D-fruktosa dalam air (fruktosa mengandung ~70% piranosa dan ~30% furanosa pada 25 C).</p>
+  <p>Hitung jumlah mol bentuk rantai terbuka dalam 1 L larutan D-glukosa 0,1 M (fraksi ≈ 0,002%), lalu bandingkan komposisi cincin D-glukosa dengan D-fruktosa (~70% piranosa, ~30% furanosa pada 25 C). (Jawaban: n_terbuka = 0,1 mol × 0,00002 = 2,0 × 10^-6 mol.)</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas dinamika simulasi molekuler (MD) lipatan cincin.</p>
   <h4>Keterkaitan</h4>
@@ -519,7 +519,7 @@
   <h4>Tujuan</h4>
   <p>Mengidentifikasi karbon anomerik pada struktur piranosa maupun furanosa.</p>
   <h4>Poin bahasan</h4>
-  <p>Melatih identifikasi atom karbon tunggal yang terikat langsung ke dua atom oksigen (satu oksigen cincin dan satu oksigen OH atau OR). Sumber: Organic Chemistry Tutor (2025).</p>
+  <p>Melatih identifikasi atom karbon tunggal yang terikat langsung ke dua atom oksigen (satu oksigen cincin dan satu oksigen OH atau OR). Sumber: Wade &amp; Simek, Organic Chemistry ed. 9 (2017), Bab 23.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Karbon anomerik: karbon karbonil asal yang berubah menjadi pusat kiral baru setelah siklisasi (satu-satunya C yang berikatan dengan dua atom O).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -587,7 +587,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan anomer alfa dan beta secara konsisten untuk gula D maupun L.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan definisi stereokimia IUPAC: pada D-gula, anomer alfa memiliki OH anomerik trans (berlawanan sisi/bawah) terhadap -CH2OH terminal, sedangkan beta memiliki posisi cis (sesisi/atas). Sumber: IUPAC (1996); Organic Chemistry Tutor (2025).</p>
+  <p>Menjelaskan definisi stereokimia IUPAC: pada D-gula, anomer alfa memiliki OH anomerik trans (berlawanan sisi/bawah) terhadap -CH2OH terminal, sedangkan beta memiliki posisi cis (sesisi/atas). Sumber: IUPAC (1996); Wade &amp; Simek, Organic Chemistry ed. 9 (2017), Bab 23.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Anomer: diastereomer siklik yang berbeda hanya pada konfigurasi atom karbon anomerik (C-1 aldosa atau C-2 ketosa).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -614,7 +614,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Persamaan campuran biner: [a]_eq = f_alfa * [a]_alfa + (1 - f_alfa) * [a]_beta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung persentase alfa-D-glukopiranosa dan beta-D-glukopiranosa pada kesetimbangan menggunakan data +112,2, +18,7, dan +52,7.</p>
+  <p>Hitung persentase alfa-D-glukopiranosa dan beta-D-glukopiranosa pada kesetimbangan menggunakan data +112,2, +18,7, dan +52,7. (Jawaban hitungan kesetimbangan mutarotasi D-glukosa pada [a]_eq = +52,7: f_alfa = (52,7 − 18,7)/(112,2 − 18,7) = 34,0/93,5 ≈ 36,4%; f_beta ≈ 63,6%.)</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan entalpi aktivasi terperinci untuk mutarotasi berkatalis enzim mutarotase.</p>
   <h4>Keterkaitan</h4>
@@ -654,9 +654,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Perbandingan anomer: tidak semua heksosa memiliki rasio alfa/beta 36:64 seperti glukosa; galaktosa dan manosa memiliki rasio berbeda.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika [a]_alfa = +150,7, [a]_beta = +52,8, dan [a]_eq = +80,2 untuk D-galaktosa, hitung fraksi alfa dan beta-nya.</p>
+  <p>Dari data polarimetri kesetimbangan mutarotasi, hitung fraksi anomer dengan persamaan linear [a]_eq = f_alfa*[a]_alfa + (1 - f_alfa)*[a]_beta, sehingga f_alfa = ([a]_eq - [a]_beta) / ([a]_alfa - [a]_beta) dan f_beta = 1 - f_alfa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan hasil hitungan fraksi beta untuk D-glukosa dan D-galaktosa, lalu diskusikan penyebabnya secara sterik.</p>
+  <p>Untuk D-galaktosa ([a]_alfa = +150,7, [a]_beta = +52,8, [a]_eq = +80,2), hitung fraksi anomer dan bandingkan dengan D-glukosa. (Jawaban: f_alfa = (80,2 - 52,8)/(150,7 - 52,8) = 27,4/97,9 ≈ 28,0%; f_beta ≈ 72,0% — lebih tinggi daripada fraksi beta D-glukosa yang ≈ 63,6%.) Diskusikan penyebabnya secara sterik.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis efek anomerik elektronik dibahas mendalam di Bab 7.</p>
   <h4>Keterkaitan</h4>
@@ -828,7 +828,7 @@
   <h4>Tujuan</h4>
   <p>Menjelaskan mengapa D-fruktosa tetap memberikan hasil positif pada uji Benedict.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas mekanisme enolisasi Lobry de Bruyn-Alberda van Ekenstein yang mengubah ketosa (fruktosa) menjadi aldosa (glukosa dan manosa) dalam media basa hangat sehingga mampu mereduksi Cu2+ menjadi endapan merah bata Cu2O. Sumber: Varsity Tutors, Biochemistry (2025).</p>
+  <p>Membahas mekanisme enolisasi Lobry de Bruyn-Alberda van Ekenstein yang mengubah ketosa (fruktosa) menjadi aldosa (glukosa dan manosa) dalam media basa hangat sehingga mampu mereduksi Cu2+ menjadi endapan merah bata Cu2O. Sumber: Nelson &amp; Cox, Lehninger Principles of Biochemistry ed. 8 (2021), Bab 7.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Gula pereduksi: karbohidrat dengan hemiasetal atau hemiketal bebas yang dapat membuka cincin dan mereduksi oksidator lemah seperti Cu2+ atau Ag+.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -902,7 +902,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Nilai pKa2 gugus fosfomonoester gula umumnya ~6,0-6,5 sehingga sebagian besar terdeprotonasi menjadi -OPO3^{2-} pada pH 7,4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung rasio bentuk [ROPO3^{2-}]/[ROPO3H-] untuk glukosa-6-fosfat pada pH 7,4 jika diketahui pKa2 = 6,1.</p>
+  <p>Hitung rasio bentuk [ROPO3^{2-}]/[ROPO3H-] untuk glukosa-6-fosfat pada pH 7,4 jika diketahui pKa2 = 6,1. (Jawaban: rasio = 10^(pH − pKa2) = 10^(7,4 − 6,1) = 10^1,3 ≈ 20:1, sehingga ~95,2% berada dalam bentuk dianionik.)</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas jalur glikolisis secara enzimatik.</p>
   <h4>Keterkaitan</h4>
@@ -938,7 +938,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan struktur asam D-glukuronat, asam L-iduronat, asam N-asetilmuramat, dan Neu5Ac.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas epimerisasi C-5 D-glukuronat (GlcA) menjadi L-iduronat (IdoA) yang sangat fleksibel secara konformasi, struktur asam N-asetilmuramat (Mur2Ac) pada bakteri, serta asam N-asetilneuraminat (Neu5Ac). Sumber: NCBI Glycobiology NBK579925 (2022).</p>
+  <p>Membahas epimerisasi C-5 D-glukuronat (GlcA) menjadi L-iduronat (IdoA) yang sangat fleksibel secara konformasi, struktur asam N-asetilmuramat (Mur2Ac) pada bakteri, serta asam N-asetilneuraminat (Neu5Ac). Sumber: Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 17 (Proteoglikan dan GAG; NCBI NBK579925).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Asam uronat: monosakarida dengan gugus karboksil (-COOH) di C-6; pKa ~3,0-4,0 sehingga bermuatan negatif (-COO-) di pH 7,4.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -986,7 +986,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Disakarida trisulfat pada heparin (IdoA2S-GlcNS6S) membawa hingga 3-4 muatan negatif per satuan disakarida.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung total muatan negatif teoretis pada segmen dekassakarida (5 disakarida) heparin yang sepenuhnya tersulfasi.</p>
+  <p>Hitung total muatan negatif teoretis pada segmen dekasakarida (5 disakarida) heparin yang sepenuhnya tersulfasi. (Jawaban: setiap disakarida [IdoA2S-GlcNS6S] membawa 1 gugus karboksilat dan 3 gugus sulfat bermuatan −1, total −4 per disakarida; untuk 5 disakarida muatan bersih = −4 × 5 = −20.)</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas biosintesis donor sulfat PAPS.</p>
   <h4>Keterkaitan</h4>
@@ -1006,7 +1006,7 @@
   <h4>Tujuan</h4>
   <p>Menjelaskan mengapa glikosida tidak mengalami mutarotasi maupun uji Benedict.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas mekanisme katalisis asam pada pembentukan metil alfa- dan beta-D-glukopiranosida dari glukosa + metanol, serta stabilitas glikosida dalam basa tetapi terhidrolisis dalam asam encer. Sumber: Varsity Tutors, Biochemistry (2025).</p>
+  <p>Membahas mekanisme katalisis asam pada pembentukan metil alfa- dan beta-D-glukopiranosida dari glukosa + metanol, serta stabilitas glikosida dalam basa tetapi terhidrolisis dalam asam encer. Sumber: Nelson &amp; Cox, Lehninger Principles of Biochemistry ed. 8 (2021), Bab 7.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Glikosida: asetal atau ketal yang terbentuk saat OH anomerik bereaksi dengan alkohol, amina, atau tiol dengan melepaskan molekul H2O.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1048,7 +1048,7 @@
   <h4>Tujuan</h4>
   <p>Menuliskan dan menafsirkan notasi lengkap ikatan glikosidik tanpa ambiguitas.</p>
   <h4>Poin bahasan</h4>
-  <p>Melatih penentuan residu donor glikosil (karbon anomerik terlibat) dibandingkan akseptor, termasuk kasus ikatan kepala-ke-kepala (1<->1 atau 1<->2) yang melibatkan dua karbon anomerik sekaligus. Sumber: IUPAC (1996); Varsity Tutors (2025).</p>
+  <p>Melatih penentuan residu donor glikosil (karbon anomerik terlibat) dibandingkan akseptor, termasuk kasus ikatan kepala-ke-kepala (1<->1 atau 1<->2) yang melibatkan dua karbon anomerik sekaligus. Sumber: IUPAC (1996); Berg et al., Biochemistry ed. 9 (2019), Bab 11.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Konfigurasi ikatan (alfa/beta) ditentukan oleh stereokimia karbon anomerik yang terlibat pada ikatan tersebut.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1069,13 +1069,13 @@
   <h4>Tujuan</h4>
   <p>Menjelaskan dorongan termodinamika transfer glikosil oleh enzim glikosiltransferase.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa kondensasi langsung bersifat endergonik (+15 kJ/mol), sehingga sel mengaktifkan gula menjadi nukleotida gula berenergi tinggi (UDP-Glc, UDP-Gal, GDP-Man, GDP-Fuc, CMP-Neu5Ac) yang dihidrolisis pirofosfatasenya. Sumber: PMC3721281 (2013); Varsity Tutors (2025).</p>
+  <p>Menunjukkan bahwa kondensasi langsung bersifat endergonik (+15 kJ/mol), sehingga sel mengaktifkan gula menjadi nukleotida gula berenergi tinggi (UDP-Glc, UDP-Gal, GDP-Man, GDP-Fuc, CMP-Neu5Ac) yang dihidrolisis pirofosfatasenya. Sumber: Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 9 (Glikan N-terikat; rujuk juga PMC3721281); Berg et al., Biochemistry ed. 9 (2019), Bab 11.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Glikosiltransferase: enzim yang memindahkan residu gula dari donor teraktivasi (NDP-gula) ke gugus OH akseptor.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Gula-1-P + UTP -> UDP-Gula + PPi; hidrolisis PPi -> 2 Pi mendorong reaksi keseluruhan jauh ke arah sintesis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung perkiraan perubahan energi bebas gabungan bila reaksi transfer glikosil digandengkan dengan hidrolisis PPi (~-19 kJ/mol).</p>
+  <p>Hitung perkiraan perubahan energi bebas gabungan bila reaksi transfer glikosil dari NDP-gula (ΔG'° ≈ −15 hingga −20 kJ/mol) digandengkan dengan hidrolisis PPi oleh pirofosfatase anorganik (ΔG'° standar hidrolisis PPi ≈ −19 kJ/mol), sehingga proses total sangat eksergonik.</p>
   <h4>Batas Cakupan</h4>
   <p>Mekanisme katalitik terperinci retensi vs inversi glikosiltransferase diulas ringkas (kinetika di Buku 08).</p>
   <h4>Keterkaitan</h4>
@@ -1158,7 +1158,7 @@
   <h4>Tujuan</h4>
   <p>Membuktikan secara molekuler mengapa sukrosa tidak mereduksi pereaksi Benedict.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas struktur Glc(a1<->2b)Fru, tidak adanya mutarotasi, hidrolisis menjadi gula invert (campuran ekuimolar glukosa + fruktosa), serta pembalikan arah rotasi optik dari +66,5 menjadi -19,9 derajat. Sumber: Varsity Tutors (2025).</p>
+  <p>Membahas struktur Glc(a1<->2b)Fru, tidak adanya mutarotasi, hidrolisis menjadi gula invert (campuran ekuimolar glukosa + fruktosa), serta pembalikan arah rotasi optik dari +66,5 menjadi -19,9 derajat. Sumber: Berg et al., Biochemistry ed. 9 (2019), Bab 11.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sukrosa: disakarida non-pereduksi yang menghubungkan dua karbon anomerik secara langsung (asetal-ketal ganda).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1363,7 +1363,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Satu molekul amilopektin dengan n cabang memiliki tepat (n + 1) ujung non-pereduksi tetapi tetap hanya 1 ujung pereduksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung jumlah ujung non-pereduksi dan ujung pereduksi pada sebuah molekul amilopektin yang memiliki 49 titik cabang.</p>
+  <p>Hitung jumlah ujung non-pereduksi dan ujung pereduksi pada sebuah molekul amilopektin yang memiliki 49 titik cabang. (Jawaban: setiap titik cabang menambah 1 ujung non-pereduksi baru sehingga terdapat 49 + 1 = 50 ujung non-pereduksi dan tepat 1 ujung pereduksi.)</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas morfologi granula pati semi-kristalin secara mikroskopis.</p>
   <h4>Keterkaitan</h4>
@@ -1426,7 +1426,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Fraksi cabang = (mol 2,3-di-O-metil-Glc) / (total mol Glc); panjang rantai rata-rata ~ 1 / fraksi cabang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika hidrolisis glikogen permetilasi menghasilkan 8,5% mol 2,3-di-O-metil-D-glukosa, hitung rata-rata jarak antar titik cabang.</p>
+  <p>Jika hidrolisis glikogen permetilasi menghasilkan 8,5% mol 2,3-di-O-metil-D-glukosa, hitung rata-rata jarak antar titik cabang. (Jawaban: 1 / 0,085 ≈ 11,8 residu glukosa per cabang.)</p>
   <h4>Batas Cakupan</h4>
   <p>Teknik instrumen GC-MS lanjutan dibahas di Bab 20.</p>
   <h4>Keterkaitan</h4>
@@ -1471,7 +1471,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Selulase: kompleks enzim (endoglukanase, ekzoglukanase, beta-glukosidase) yang menghidrolisis ikatan beta(1->4) selulosa.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Manusia memiliki gen alfa-amilase dan laktase (beta-1,4-galaktosidase), tetapi tidak memiliki beta-1,4-glukosidase selulolitik.</p>
+  <p>Manusia memiliki gen alfa-amilase dan laktase (beta-1,4-galaktosidase), tetapi tidak memiliki enzim ekstraseluler/lumen saluran cerna beta-1,4-glukosidase selulolitik pemutus ikatan beta(1->4)-glukan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Mengapa manusia mampu mencerna laktosa yang juga berikatan beta(1->4) tetapi tidak mampu mencerna selobiosa atau selulosa?</p>
   <h4>Batas Cakupan</h4>
@@ -1666,7 +1666,7 @@
   <h4>Tujuan</h4>
   <p>Menjelaskan mengapa GAG membentuk larutan berviskositas tinggi dan tahan kompresi.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas struktur dasar GAG (kecuali keratan sulfat selalu mengandung asam uronat + heksosamin), densitas muatan negatif sangat tinggi dari -COO- dan -SO3-, penarikan kation Na+ serta air yang menciptakan tekanan turgor matriks ekstraseluler. Sumber: Creative Biolabs GAG Review (2025); NCBI NBK579925.</p>
+  <p>Membahas struktur dasar GAG seluruh GAG tersusun atas unit disakarida berulang asam uronat + heksosamin, kecuali keratan sulfat yang mengandung galaktosa + GlcNAc (tanpa asam uronat), densitas muatan negatif sangat tinggi dari -COO- dan -SO3-, penarikan kation Na+ serta air yang menciptakan tekanan turgor matriks ekstraseluler. Sumber: Creative Biolabs GAG Review (2025); Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 17 (NCBI NBK579925).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Glikosaminoglikan (GAG): polisakarida linear tak bercabang dari disakarida berulang bermuatan negatif tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1729,7 +1729,7 @@
   <h4>Tujuan</h4>
   <p>Menjelaskan komposisi unik KS serta perannya dalam menjaga transparansi kornea.</p>
   <h4>Poin bahasan</h4>
-  <p>Menguraikan struktur KS (poly-N-acetyllactosamine tersulfasi: Gal(b1->4)GlcNAc), peniadaan asam uronat, serta distribusi utama di kornea, tulang rawan, dan cakram intervertebralis. Sumber: NCBI NBK579925 (2022).</p>
+  <p>Menguraikan struktur KS (poly-N-acetyllactosamine tersulfasi: Gal(b1->4)GlcNAc), peniadaan asam uronat, serta distribusi utama di kornea, tulang rawan, dan cakram intervertebralis. Sumber: Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 17 (NCBI NBK579925).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Keratan sulfat (KS): GAG heterogen tanpa residu asam uronat; ikatan ke protein inti dapat berupa N-linked maupun O-linked.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1750,7 +1750,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan struktur, lokasi seluler, dan fungsi biologis heparan sulfat vs heparin.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas struktur HS (tersebar luas di permukaan sel sebagai domain sulfasi tinggi dan rendah, ko-reseptor FGF/VEGF) dibandingkan heparin (densitas sulfasi tertinggi di granula sel mast, mengaktivasi antitrombin III untuk menghambat trombin dan Faktor Xa). Sumber: Creative Biolabs (2025); NCBI NBK579925.</p>
+  <p>Membahas struktur HS (tersebar luas di permukaan sel sebagai domain sulfasi tinggi dan rendah, ko-reseptor FGF/VEGF) dibandingkan heparin (densitas sulfasi tertinggi di granula sel mast, mengaktivasi antitrombin III untuk menghambat trombin dan Faktor Xa). Sumber: Creative Biolabs (2025); Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 17 (NCBI NBK579925).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Heparin: polisakarida biologis dengan densitas muatan negatif tertinggi yang diketahui (~-3 sampai -4 per disakarida).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1776,7 +1776,7 @@
   <h4>Tujuan</h4>
   <p>Menjelaskan urutan perakitan linker tetrasakarida yang menginisiasi CS/DS maupun HS.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas penambahan berturut-turut xylosa (oleh xylosiltransferase ke OH residu Ser), dua galaktosa, dan satu asam glukuronat sebelum percabangan komitmen menuju rantai CS/DS (penambahan GalNAc) atau HS (penambahan GlcNAc). Sumber: NCBI NBK579925 (2022).</p>
+  <p>Membahas penambahan berturut-turut xylosa (oleh xylosiltransferase ke OH residu Ser), dua galaktosa, dan satu asam glukuronat sebelum percabangan komitmen menuju rantai CS/DS (penambahan GalNAc) atau HS (penambahan GlcNAc). Sumber: Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 17 (NCBI NBK579925).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Linker tetrasakarida: GlcA(b1->3)Gal(b1->3)Gal(b1->4)Xyl(b1->O)-Ser pada motif konsensus Ser-Gly.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1818,7 +1818,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan cara penjangkaran membran dan peran ko-reseptor pensinyalan sindekan vs glipikan.</p>
   <h4>Poin bahasan</h4>
-  <p>Menguraikan keluarga sindekan (protein transmembran tipe I pembawa HS dan kadang CS) dan glipikan (terjangkar glikosilfosfatidilinositol/GPI pembawa HS), yang menyajikan faktor pertumbuhan (FGF) ke reseptor tirosin kinase. Sumber: NCBI NBK579925 (2022); Berg et al. (2019).</p>
+  <p>Menguraikan keluarga sindekan (protein transmembran tipe I pembawa HS dan kadang CS) dan glipikan (terjangkar glikosilfosfatidilinositol/GPI pembawa HS), yang menyajikan faktor pertumbuhan (FGF) ke reseptor tirosin kinase. Sumber: Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 17 (NCBI NBK579925); Berg et al. (2019).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sindekan: proteoglikan transmembran; glipikan: proteoglikan berjangkar lipid GPI.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1839,7 +1839,7 @@
   <h4>Tujuan</h4>
   <p>Menjelaskan bagaimana kode pola sulfasi menciptakan situs pengikatan protein berafinitas tinggi.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas peran enzim dwi-fungsi NDST (N-deasetilase/N-sulfotransferase) yang membentuk kluster tersulfasi tinggi (NS domain) berselingan dengan zona tak tersulfasi (NA domain) pada heparan sulfat. Sumber: Creative Biolabs (2025); NCBI NBK579925.</p>
+  <p>Membahas peran enzim dwi-fungsi NDST (N-deasetilase/N-sulfotransferase) yang membentuk kluster tersulfasi tinggi (NS domain) berselingan dengan zona tak tersulfasi (NA domain) pada heparan sulfat. Sumber: Creative Biolabs (2025); Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 17 (NCBI NBK579925).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Domain NS: segmen pendek HS kaya N-sulfat dan O-sulfat yang berfungsi sebagai tempat duduk spesifik protein pengikat heparin.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1860,7 +1860,7 @@
   <h4>Tujuan</h4>
   <p>Memahami pentingnya katabolisme proteoglikan teratur di dalam lisosom.</p>
   <h4>Poin bahasan</h4>
-  <p>Menguraikan rute endositosis proteoglikan, pemutusan endolitik oleh hialuronidase dan eksolitik oleh glikosidase serta sulfatase lisosomal, dan menyebutkan bahwa defisiensi satu enzim memicu penumpukan GAG (mukopolisakaridosis/MPS). Sumber: NCBI NBK579925 (2022); MDPI 15(8):1158 (2025).</p>
+  <p>Menguraikan rute endositosis proteoglikan, pemutusan endolitik oleh hialuronidase dan eksolitik oleh glikosidase serta sulfatase lisosomal, dan menyebutkan bahwa defisiensi satu enzim memicu penumpukan GAG (mukopolisakaridosis/MPS). Sumber: Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 17 (NCBI NBK579925); MDPI 15(8):1158 (2025).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Mukopolisakaridosis (MPS): kelainan penyimpanan lisosomal akibat kekurangan enzim pemecah GAG.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1907,7 +1907,7 @@
   <h4>Tujuan</h4>
   <p>Mengidentifikasi situs potensial N-glikosilasi pada urutan peptida dan menjelaskan syarat steriknya.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas motif konsensus (sequon) Asn-X-Ser atau Asn-X-Thr (dengan X adalah asam amino apa pun kecuali prolin), orientasi menghadap lumen RE, dan struktur inti pentasakarida konservatif (Man3GlcNAc2). Sumber: Wikipedia N-linked glycosylation; PMC3721281 (2013).</p>
+  <p>Membahas motif konsensus (sequon) Asn-X-Ser atau Asn-X-Thr (dengan X adalah asam amino apa pun kecuali prolin), orientasi menghadap lumen RE, dan struktur inti pentasakarida konservatif (Man3GlcNAc2). Sumber: Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 9; Nelson &amp; Cox, Lehninger Principles of Biochemistry ed. 8 (2021), Bab 7.3.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Sequon N-glikan: tripeptida Asn-X-Ser/Thr (X != Pro); keberadaan sequon bersifat perlu tetapi tidak selalu cukup untuk menjamin glikosilasi.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1928,7 +1928,7 @@
   <h4>Tujuan</h4>
   <p>Mengurutkan tahap biosintesis prekursor lipid-linked oligosaccharide (LLO) dan aksi OST.</p>
   <h4>Poin bahasan</h4>
-  <p>Menguraikan perakitan 2 GlcNAc dan 5 Man di sisi sitosol RE, pembalikan (flip) ke lumen RE, penambahan 4 Man dan 3 Glc dari Dol-P-Man/Dol-P-Glc hingga terbentuk Glc3Man9GlcNAc2, lalu transfer en bloc oleh oligosaccharyltransferase (OST). Sumber: PMC3721281 (2013).</p>
+  <p>Menguraikan perakitan 2 GlcNAc dan 5 Man di sisi sitosol RE, pembalikan (flip) ke lumen RE, penambahan 4 Man dan 3 Glc dari Dol-P-Man/Dol-P-Glc hingga terbentuk Glc3Man9GlcNAc2, lalu transfer en bloc oleh oligosaccharyltransferase (OST). Sumber: Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 9 (Glikan N-terikat; rujuk juga PMC3721281).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Dolikol fosfat (Dol-P): lipid poliisoprenoid panjang tertanam di membran RE; energi pemutusan ikatan pirofosfat mendorong transfer oligosakarida.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2127,7 +2127,7 @@
   <h4>Tujuan</h4>
   <p>Menafsirkan pola metilasi dan asetilasi untuk merekonstruksi titik ikatan glikan.</p>
   <h4>Poin bahasan</h4>
-  <p>Menguraikan prosedur empat langkah: permetilasi (NaOH/DMSO/CH3I), hidrolisis asam total, reduksi karbonil (NaBD4), dan perasetilasi menjadi PMAA, lalu analisis fragmentasi GC-MS untuk mengidentifikasi OH mana yang sebelumnya terlibat ikatan. Sumber: Varsity Tutors (2025); Varki et al. (2022).</p>
+  <p>Menguraikan prosedur empat langkah: permetilasi (NaOH/DMSO/CH3I), hidrolisis asam total, reduksi karbonil (NaBD4), dan perasetilasi menjadi PMAA, lalu analisis fragmentasi GC-MS untuk mengidentifikasi OH mana yang sebelumnya terlibat ikatan. Sumber: Berg et al., Biochemistry ed. 9 (2019), Bab 11; Varki et al. (2022).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>PMAA: turunan alditol terasetilasi sebagian yang gugus asetilnya menandai posisi karbon yang sebelumnya terikat secara glikosidik atau membentuk cincin.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -2285,7 +2285,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Massa residu anhidroheksosa dalam polisakarida = 180,16 - 18,015 = 162,14 g/mol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan lembar rumus untuk menjawab tiga soal kilat: jumlah stereoisomer ketoheksosa, DP pati 162 kDa, dan status gula pereduksi trehalosa.</p>
+  <p>Gunakan lembar rumus untuk menjawab tiga soal kilat: jumlah stereoisomer ketoheksosa, DP pati 162 kDa, dan status gula pereduksi trehalosa. (Jawaban: ketoheksosa memiliki 3 pusat kiral sehingga 2^3 = 8 stereoisomer total; DP pati 162 kDa ≈ 162.000/162,14 ≈ 1.000 residu; trehalosa adalah gula non-pereduksi karena ikatan alfa(1->1)alfa mengunci kedua karbon anomerik.)</p>
   <h4>Batas Cakupan</h4>
   <p>Berfungsi sebagai indeks referensi lintas bab, bukan penjelasan ulang teori.</p>
   <h4>Keterkaitan</h4>
