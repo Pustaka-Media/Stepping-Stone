@@ -51,23 +51,23 @@
 </details>
 
 <details><summary><h3>B. Contoh jumlah bus</h3></summary>
-<p><strong>Brief:</strong> Membahas contoh jumlah bus pada studi traktor dan ekskavator (kode 1B, plafon 13 dan 13).</p>
+<p><strong>Brief:</strong> Model jumlah bus sebagai peubah bilangan bulat untuk memenuhi kebutuhan tempat duduk dengan biaya minimum; bandingkan hasil relaksasi program linear (LP) dan program integer (IP).</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan contoh jumlah bus untuk traktor dan ekskavator hingga optimum bulat (2, 3) bernilai 37.</p>
+<p>Pembaca dapat merumuskan jumlah bus kecil dan bus besar sebagai peubah, menerapkan kendala kapasitas penumpang, serta menjelaskan mengapa solusi LP dapat berbeda dari solusi IP.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (5; 9) bagi traktor dan ekskavator.</li><li>Dua kendala sumber daya ditulis $3x+2y\le 13$ serta $2x+3y\le 13$.</li><li>Evaluasi celah integritas menghasilkan selisih $2$ ($5{,}41\%$).</li></ul>
+<ul><li>Jumlah bus harus berupa bilangan bulat tak negatif.</li><li>Kapasitas setiap jenis bus membentuk kendala pemenuhan kebutuhan tempat duduk.</li><li>Relaksasi LP mengizinkan nilai pecahan, sedangkan IP membatasi jumlah bus ke bilangan bulat.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{1B}, y_{1B} \in \mathbb{Z}_{\ge 0}$ mencatat unit traktor dan ekskavator; vektor batas kanan $b_{1B}=(13,13)$.</p>
+<p>Misalkan <em>x</em> menyatakan jumlah bus kecil berkapasitas 20 tempat duduk dan berbiaya 300 satuan per bus, sedangkan <em>y</em> menyatakan jumlah bus besar berkapasitas 50 tempat duduk dan berbiaya 700 satuan per bus. Untuk mengangkut sedikitnya 90 penumpang, kendalanya ialah 20<em>x</em> + 50<em>y</em> ≥ 90. Jumlah bus memenuhi <em>x</em>, <em>y</em> ∈ ℤ<sub>≥0</sub>.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=5x+9y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{1B}=37$; (4) Cek sisa (1; 0).</p>
+<p>Minimalkan biaya <em>C</em> = 300<em>x</em> + 700<em>y</em>, dengan kendala 20<em>x</em> + 50<em>y</em> ≥ 90 dan <em>x</em>, <em>y</em> ∈ ℤ<sub>≥0</sub>. Untuk relaksasi LP, lepaskan syarat bilangan bulat: solusi termurah ialah <em>x</em> = 0, <em>y</em> = 1,8, dengan kapasitas 50 × 1,8 = 90 dan biaya 700 × 1,8 = 1.260. Solusi itu tidak dapat dijalankan sebagai jumlah bus. Pada IP, <em>x</em> = 2 dan <em>y</em> = 1 memenuhi 20 × 2 + 50 × 1 = 90 dengan biaya 300 × 2 + 700 × 1 = 1.300; kombinasi ini berbiaya minimum di antara pasangan bilangan bulat yang memenuhi kendala.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (1B): Model traktor dan ekskavator memberi titik LP $(0;\,4{,}3333)\Rightarrow 39$ dan optimum bulat $(2,\,3)\Rightarrow 37$ (celah $2$ / $5{,}41\%$).</li><li>Latihan (1B): Bandingkan titik optimum $(2,\,3)$ dengan kandidat layak $(1,\,3)$. Kunci: nilai kandidat 32 (lebih rendah 5); sisa optimum (1; 0).</li></ul>
+<ul><li>Contoh: Untuk kebutuhan 90 tempat duduk, LP menghasilkan 1,8 bus besar dengan biaya 1.260 satuan, sedangkan IP memilih 2 bus kecil dan 1 bus besar dengan biaya 1.300 satuan.</li><li>Latihan: Jika kebutuhan naik menjadi 120 tempat duduk dengan kapasitas dan biaya yang sama, tentukan solusi IP berbiaya minimum. Kunci: 1 bus kecil dan 2 bus besar; kapasitas 20 + 100 = 120 tempat duduk, biaya 300 + 1.400 = 1.700 satuan.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 1B berada pada contoh jumlah bus (gagasan peubah bilangan bulat); model nonlinier dibahas pada Buku 22.</p>
+<p>Model ini hanya mencakup kapasitas tempat duduk, biaya per bus, dan keharusan jumlah bus berupa bilangan bulat. Rute, jadwal, ketersediaan armada, serta kapasitas bagasi tidak dimodelkan.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 1.A dan mengantar ke Subbab 1.C; Sumber: Hillier & Lieberman (2021), Bab 12 (pengantar pemrograman integer).</p>
+<p>Melanjutkan Subbab 1.A dan mengantar ke Subbab 1.C; Sumber: Hillier &amp; Lieberman (2021), Bab 12 (pengantar pemrograman integer).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(0;\,4{,}3333)$ pada 1B sebagai solusi akhir tanpa uji kelayakan traktor dan ekskavator.</p>
+<p>Menganggap nilai pecahan dari LP sebagai jumlah bus yang dapat dioperasikan; menulis kapasitas total sebagai batas atas padahal kebutuhan dirumuskan sebagai batas bawah; atau menghilangkan syarat bilangan bulat pada model IP.</p>
 </details>
 
 <details><summary><h3>C. Memeriksa hasil</h3></summary>
@@ -110,7 +110,7 @@
 <p>Menerima titik pecahan \((0;\,6{,}3333)\) sebagai solusi akhir model 1D. Titik itu hanya memenuhi relaksasi kontinu, bukan syarat bahwa jumlah traktor dan ekskavator harus berupa bilangan bulat.</p>
 </details>
 
-<details><summary><h3>E. Latihan menulis kendala biner</h3></summary>
+<details><summary><h3>E. Kendala biner pembelian mesin dan pelatihan</h3></summary>
 <p><strong>Brief:</strong> Menyusun kendala biner dari keputusan pembelian mesin jahit industri dan paket pelatihan operator, dengan perhatian pada batas anggaran dan keterkaitan antar-keputusan.</p>
 <h4>Tujuan</h4>
 <p>Mahasiswa mampu menyatakan keputusan ya/tidak dengan peubah biner, menerjemahkan batas sumber daya dan syarat keterkaitan ke dalam pertidaksamaan, serta memeriksa kelayakan kombinasi keputusan.</p>
@@ -130,7 +130,7 @@
 <p>Kesalahan yang sering muncul meliputi penggunaan pertidaksamaan terbalik pada syarat kecukupan paket, penghilangan batas domain {0, 1}, pencampuran satuan rupiah dengan jutaan rupiah, dan penggunaan kendala jumlah paket yang tidak sesuai dengan jumlah mesin. Periksa kembali arti setiap peubah, arah pertidaksamaan, serta total biaya sebelum menyatakan suatu kombinasi layak.</p>
 </details>
 
-<details><summary><h3>F. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>F. Uji batas percabangan jumlah kontainer</h3></summary>
 <p><strong>Brief:</strong> Subbab ini memperlihatkan cara memeriksa percabangan pada peubah jumlah kontainer agar batas cabang, kelayakan, dan solusi bilangan bulat dapat diverifikasi.</p>
 <h4>Tujuan</h4>
 <p>Mahasiswa mampu membentuk dua cabang dari nilai pecahan pada relaksasi kontinu, lalu menentukan kelayakan dan nilai terbaik yang dapat dicapai pada masing-masing cabang.</p>
@@ -235,7 +235,7 @@
 <p>Memilih titik pecahan $(0;\,5{,}6667)$ pada 2D sebagai solusi akhir tanpa uji kelayakan paket kayu dan baja.</p>
 </details>
 
-<details><summary><h3>E. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>E. Pemangkasan simpul relaksasi produksi furnitur</h3></summary>
 <p><strong>Brief:</strong> Memeriksa batas simpul hasil pencabangan untuk menentukan apakah relaksasi linear masih dapat mengungguli solusi integer terbaik.</p>
 <h4>Tujuan</h4>
 <p>Menetapkan dasar pemangkasan simpul pada pencarian branch-and-bound dengan membandingkan batas relaksasi simpul terhadap nilai incumbent.</p>
@@ -340,7 +340,7 @@
 <p>Memilih titik pecahan $(10{,}8;\,0)$ pada 3D sebagai solusi akhir tanpa uji kelayakan mesin bubut dan bor.</p>
 </details>
 
-<details><summary><h3>E. Latihan menulis kendala biner</h3></summary>
+<details><summary><h3>E. Kendala biner pilihan jalur distribusi</h3></summary>
 <p><strong>Brief:</strong> Menulis kendala biner untuk menyatakan pilihan jalur distribusi darat atau laut, lalu membedakan solusi biner dari nilai pecahan yang dapat muncul pada relaksasi LP.</p>
 <h4>Tujuan</h4>
 <p>Merumuskan satu syarat pemilihan jalur sebagai persamaan biner dan menjelaskan mengapa pembulatan nilai relaksasi tidak selalu menghasilkan keputusan yang sah.</p>
@@ -445,7 +445,7 @@
 <p>Mengira titik LP yang kebetulan bulat $(5,\,5)$ pada 4D menjamin pembulatan selalu sah saat batas $b$ berubah.</p>
 </details>
 
-<details><summary><h3>E. Latihan menulis kendala biner</h3></summary>
+<details><summary><h3>E. Kendala aktivasi lini perakitan dan gudang</h3></summary>
 <p><strong>Brief:</strong> Subbab ini melatih perumusan kendala biner untuk menghubungkan aktivasi lini perakitan dan gudang penyangga dengan kapasitas, produksi, serta hubungan operasional.</p>
 <h4>Tujuan</h4>
 <p>Mahasiswa mampu menerjemahkan keputusan aktivasi fasilitas menjadi kendala biner yang konsisten, mengaitkannya dengan peubah produksi dan persediaan, serta memeriksa kelayakan aritmetis suatu rancangan.</p>
@@ -465,7 +465,7 @@
 <p>Kesalahan yang sering muncul meliputi penggunaan batas kapasitas tanpa mengalikannya dengan peubah aktivasi, penghilangan batas lot minimum saat fasilitas aktif, serta penulisan arah kendala logika yang terbalik. Pemeriksaan juga harus mencakup kasus fasilitas tidak aktif: jika <em>a</em>=0, kendala lini A memaksa <em>q</em><sub>A</sub>=0; jika <em>g</em>=0, kendala gudang memaksa <em>s</em>=0.</p>
 </details>
 
-<details><summary><h3>F. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>F. Batas atas branch-and-bound penjadwalan batch</h3></summary>
 <p><strong>Brief:</strong> Menilai batas atas pada simpul pohon cabang-dan-batas melalui relaksasi linear, lalu membandingkannya dengan solusi terbaik yang telah ditemukan.</p>
 <h4>Tujuan</h4>
 <p>Menentukan apakah suatu simpul masih mungkin menghasilkan solusi yang mengungguli incumbent. Penilaian ini menjadi dasar untuk melanjutkan percabangan atau memangkas simpul.</p>
@@ -570,7 +570,7 @@
 <p>Memilih titik pecahan $(0;\,5{,}75)$ pada 5D sebagai solusi akhir tanpa uji kelayakan kontainer pendingin.</p>
 </details>
 
-<details><summary><h3>E. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>E. Penelusuran simpul pohon biner tim inspeksi</h3></summary>
 <p><strong>Brief:</strong> Subbab ini membahas pemeriksaan batas atas dan batas bawah pada simpul pohon pencabangan melalui contoh alokasi tim inspeksi.</p>
 <h4>Tujuan</h4>
 <p>Menentukan apakah simpul perlu dicabangkan lebih lanjut atau dapat dihentikan berdasarkan batas relaksasi dan nilai solusi terbaik yang telah ditemukan.</p>
@@ -596,103 +596,103 @@
 <p><strong>Catatan:</strong> Bab ini menggunakan peubah indikator nol-satu untuk mewakili keputusan ya atau tidak.</p>
 
 <details><summary><h3>A. Satu berarti dipilih</h3></summary>
-<p><strong>Brief:</strong> Membahas satu berarti dipilih pada studi kabel serat dan tembaga (kode 6A, plafon 7 dan 10).</p>
+<p><strong>Brief:</strong> Subbab ini merumuskan keputusan memilih atau tidak memilih proyek maupun fasilitas dengan satu peubah biner: nilai 1 menyatakan dipilih, sedangkan nilai 0 menyatakan tidak dipilih.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan satu berarti dipilih untuk kabel serat dan tembaga hingga optimum bulat (3, 1) bernilai 23.</p>
+<p>Mahasiswa mampu menetapkan makna nilai peubah biner dalam konteks keputusan nyata, lalu menggunakannya untuk menyatakan fungsi tujuan dan kendala pemilihan.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (6; 5) bagi kabel serat dan tembaga.</li><li>Dua kendala sumber daya ditulis $1x+2y\le 7$ serta $3x+1y\le 10$.</li><li>Evaluasi celah integritas menghasilkan selisih $3{,}6$ ($15{,}65\%$).</li></ul>
+<ul><li>Makna operasional nilai 0 dan 1 pada keputusan proyek atau fasilitas.</li><li>Representasi pilihan tunggal melalui peubah biner y ∈ {0,1}.</li><li>Penggunaan peubah biner dalam fungsi tujuan dan kendala sumber daya.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{6A}, y_{6A} \in \mathbb{Z}_{\ge 0}$ mencatat unit kabel serat dan tembaga; vektor batas kanan $b_{6A}=(7,10)$.</p>
+<p>Peubah biner y hanya dapat bernilai 0 atau 1. Untuk proyek tertentu, y = 1 berarti proyek dipilih atau dilaksanakan; y = 0 berarti proyek tidak dipilih. Untuk fasilitas, nilai yang sama menyatakan apakah fasilitas dibuka atau tidak. Nilai tersebut adalah penanda keputusan, bukan jumlah proyek atau ukuran kapasitas.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=6x+5y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{6A}=23$; (4) Cek sisa (2; 0).</p>
+<p>Tetapkan satu peubah biner y<sub>j</sub> untuk setiap proyek atau fasilitas j. Jika v<sub>j</sub> adalah manfaat dan c<sub>j</sub> adalah biaya, pemilihan dapat dirumuskan sebagai memaksimumkan ∑<sub>j</sub> v<sub>j</sub>y<sub>j</sub>, dengan kendala ∑<sub>j</sub> c<sub>j</sub>y<sub>j</sub> ≤ B dan y<sub>j</sub> ∈ {0,1}. Tentukan dahulu arti tiap peubah, susun tujuan dan kendala sesuai konteks, lalu periksa apakah setiap solusi memberi nilai 0 atau 1 pada setiap keputusan.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (6A): Model kabel serat dan tembaga memberi titik LP $(2{,}6;\,2{,}2)\Rightarrow 26{,}6$ dan optimum bulat $(3,\,1)\Rightarrow 23$ (celah $3{,}6$ / $15{,}65\%$).</li><li>Latihan (6A): Bandingkan titik optimum $(3,\,1)$ dengan kandidat layak $(2,\,1)$. Kunci: nilai kandidat 17 (lebih rendah 6); sisa optimum (2; 0).</li></ul>
+<ul><li>Contoh: Dua proyek memiliki biaya 4 dan 6 satuan serta manfaat 7 dan 10 satuan. Anggaran tersedia 6 satuan. Definisikan y<sub>A</sub> dan y<sub>B</sub> sebagai penanda pemilihan masing-masing proyek. Modelnya memaksimumkan 7y<sub>A</sub> + 10y<sub>B</sub>, dengan 4y<sub>A</sub> + 6y<sub>B</sub> ≤ 6 dan y<sub>A</sub>, y<sub>B</sub> ∈ {0,1}. Pilihan proyek B memberi manfaat 10; proyek A memberi manfaat 7; keduanya tidak dapat dipilih bersama karena biayanya 10, melebihi anggaran.</li><li>Latihan: Sebuah fasilitas berbiaya 5 satuan untuk dibuka dan menyediakan manfaat 8 satuan. Anggaran untuk fasilitas itu paling banyak 5 satuan. Definisikan y sebagai peubah keputusan dan tulis model yang memaksimumkan manfaat. Kunci: Maksimumkan 8y dengan kendala 5y ≤ 5 dan y ∈ {0,1}; pilihan optimal y = 1, sehingga fasilitas dibuka.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 6A berada pada satu berarti dipilih (peubah biner untuk memilih); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membahas keputusan biner individual dan pemilihan sederhana dengan kendala sumber daya. Hubungan logis antarpilihan, syarat memilih tepat satu opsi, dan struktur keputusan biner yang lebih kompleks dibahas pada subbab berikutnya.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Bab 5 dan mengantar ke Subbab 6.B; Sumber: Wolsey (2020), Bab 1 (pemodelan peubah biner).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(2{,}6;\,2{,}2)$ pada 6A sebagai solusi akhir tanpa uji kelayakan kabel serat dan tembaga.</p>
+<p>Mengizinkan nilai selain 0 dan 1, menafsirkan 0 sebagai data yang hilang, atau membaca y sebagai jumlah unit yang dipilih. Kesalahan lain ialah tidak mengaitkan nilai 1 dengan tindakan nyata, seperti proyek dilaksanakan atau fasilitas dibuka.</p>
 </details>
 
 <details><summary><h3>B. Contoh dua pilihan</h3></summary>
-<p><strong>Brief:</strong> Membahas contoh dua pilihan pada studi kabel serat dan tembaga (kode 6B, plafon 9 dan 13).</p>
+<p><strong>Brief:</strong> Subbab ini memodelkan keputusan memilih dua mesin dengan peubah biner, batas anggaran, dan pemeriksaan seluruh kombinasi keputusan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan contoh dua pilihan untuk kabel serat dan tembaga hingga optimum bulat (3, 3) bernilai 48.</p>
+<p>Merumuskan model pemilihan mesin A dan B menggunakan peubah biner, lalu menentukan kombinasi yang memenuhi anggaran dan menghasilkan kapasitas terbesar.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (7; 9) bagi kabel serat dan tembaga.</li><li>Dua kendala sumber daya ditulis $1x+2y\le 9$ serta $3x+1y\le 13$.</li><li>Evaluasi celah integritas menghasilkan selisih $1$ ($2{,}08\%$).</li></ul>
+<ul><li>Makna peubah biner untuk keputusan memilih atau tidak memilih mesin.</li><li>Perumusan fungsi tujuan dan kendala anggaran dalam model dua pilihan.</li><li>Evaluasi kelayakan dan kapasitas untuk empat kombinasi nilai biner.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{6B}, y_{6B} \in \mathbb{Z}_{\ge 0}$ mencatat unit kabel serat dan tembaga; vektor batas kanan $b_{6B}=(9,13)$.</p>
+<p>Misalkan y₁ menyatakan keputusan memilih mesin A dan y₂ menyatakan keputusan memilih mesin B; masing-masing bernilai 1 jika dipilih dan 0 jika tidak. Biaya mesin A adalah 4 satuan dan kapasitasnya 6 satuan; biaya mesin B adalah 7 satuan dan kapasitasnya 9 satuan. Anggaran tersedia sebesar 10 satuan. Kapasitas total merupakan jumlah kapasitas mesin yang dipilih.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=7x+9y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{6B}=48$; (4) Cek sisa (0; 1).</p>
+<p>Modelnya adalah memaksimalkan K = 6y₁ + 9y₂, dengan kendala anggaran 4y₁ + 7y₂ ≤ 10 dan y₁, y₂ ∈ {0,1}. Periksa pasangan (y₁,y₂): (0,0) memberi biaya 0 dan kapasitas 0, sehingga layak; (1,0) memberi biaya 4 dan kapasitas 6, sehingga layak; (0,1) memberi biaya 7 dan kapasitas 9, sehingga layak; (1,1) memberi biaya 11 dan kapasitas 15, sehingga tidak layak karena melampaui anggaran. Di antara kombinasi layak, pilihan (0,1) menghasilkan kapasitas terbesar, yaitu 9 satuan.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (6B): Model kabel serat dan tembaga memberi titik LP $(3{,}4;\,2{,}8)\Rightarrow 49$ dan optimum bulat $(3,\,3)\Rightarrow 48$ (celah $1$ / $2{,}08\%$).</li><li>Latihan (6B): Bandingkan titik optimum $(3,\,3)$ dengan kandidat layak $(2,\,3)$. Kunci: nilai kandidat 41 (lebih rendah 7); sisa optimum (0; 1).</li></ul>
+<ul><li>Contoh: Untuk data mesin A dan B di atas, kombinasi (1,1) tidak dapat dipilih karena biaya totalnya 4 + 7 = 11, sedangkan anggaran hanya 10. Kombinasi terbaik yang layak adalah (0,1), dengan kapasitas 9.</li><li>Latihan: Jika anggaran dinaikkan menjadi 11 satuan, tentukan kombinasi berkapasitas terbesar yang layak. Kunci: (1,1), dengan biaya 11 dan kapasitas 15.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 6B berada pada contoh dua pilihan (peubah biner untuk memilih); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan terbatas pada dua keputusan biner, satu kendala anggaran, dan kapasitas yang dijumlahkan secara linear. Model ini belum mencakup biaya tetap, kapasitas yang saling bergantung, atau pilihan lebih dari dua mesin.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 6.A dan mengantar ke Subbab 6.C; Sumber: Wolsey (2020), Bab 1 (pemodelan peubah biner).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(3{,}4;\,2{,}8)$ pada 6B sebagai solusi akhir tanpa uji kelayakan kabel serat dan tembaga.</p>
+<p>Kesalahan yang perlu dihindari ialah menganggap nilai biner dapat berupa pecahan, mengabaikan kendala anggaran saat membandingkan kapasitas, atau menyatakan kombinasi (1,1) layak tanpa memeriksa bahwa 4 + 7 = 11 melebihi batas 10.</p>
 </details>
 
 <details><summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Brief:</strong> Membahas memeriksa hasil pada studi kabel serat dan tembaga (kode 6C, plafon 11 dan 16).</p>
+<p><strong>Brief:</strong> Memeriksa apakah kandidat peubah biner memenuhi batas kapasitas, menghitung nilai objektifnya, lalu membandingkan dua kandidat.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan memeriksa hasil untuk kabel serat dan tembaga hingga optimum bulat (4, 3) bernilai 53.</p>
+<p>Mahasiswa mampu memverifikasi kelayakan solusi dengan memastikan setiap peubah bernilai 0 atau 1 dan total pemakaian kapasitas tidak melebihi batas, kemudian membandingkan nilai objektif kandidat.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (8; 7) bagi kabel serat dan tembaga.</li><li>Dua kendala sumber daya ditulis $1x+2y\le 11$ serta $3x+1y\le 16$.</li><li>Evaluasi celah integritas menghasilkan selisih $4{,}4$ ($8{,}3\%$).</li></ul>
+<ul><li>Pemeriksaan domain peubah: yᵢ ∈ {0,1}.</li><li>Penghitungan total kapasitas dan pengujian terhadap batas.</li><li>Penghitungan serta perbandingan nilai objektif untuk dua kandidat.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{6C}, y_{6C} \in \mathbb{Z}_{\ge 0}$ mencatat unit kabel serat dan tembaga; vektor batas kanan $b_{6C}=(11,16)$.</p>
+<p>Untuk setiap objek i, yᵢ = 1 menyatakan objek dipilih dan yᵢ = 0 menyatakan objek tidak dipilih. Jika cᵢ adalah kebutuhan kapasitas, vᵢ nilai objektif, dan B kapasitas tersedia, kandidat y layak bila seluruh yᵢ ∈ {0,1} dan ∑cᵢyᵢ ≤ B. Nilai objektifnya ialah ∑vᵢyᵢ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=8x+7y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{6C}=53$; (4) Cek sisa (1; 1).</p>
+<p>Untuk tiap kandidat, periksa domain semua yᵢ, hitung C = ∑cᵢyᵢ, lalu uji C ≤ B. Jika syarat terpenuhi, hitung V = ∑vᵢyᵢ. Untuk masalah maksimisasi, kandidat layak dengan V lebih besar lebih baik; kandidat yang melanggar kendala tidak dapat dipilih sebagai solusi layak. Contoh: kapasitas B = 8, kebutuhan c = (3, 5, 2), dan nilai v = (4, 7, 3). Kandidat A = (1, 0, 1) memakai kapasitas 3(1) + 5(0) + 2(1) = 5 ≤ 8 dan bernilai 4(1) + 7(0) + 3(1) = 7. Kandidat B = (0, 1, 1) memakai kapasitas 3(0) + 5(1) + 2(1) = 7 ≤ 8 dan bernilai 4(0) + 7(1) + 3(1) = 10. Keduanya layak; B memiliki nilai objektif lebih tinggi.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (6C): Model kabel serat dan tembaga memberi titik LP $(4{,}2;\,3{,}4)\Rightarrow 57{,}4$ dan optimum bulat $(4,\,3)\Rightarrow 53$ (celah $4{,}4$ / $8{,}3\%$).</li><li>Latihan (6C): Bandingkan titik optimum $(4,\,3)$ dengan kandidat layak $(3,\,3)$. Kunci: nilai kandidat 45 (lebih rendah 8); sisa optimum (1; 1).</li></ul>
+<ul><li>Contoh: Pada data di atas, kedua kandidat memenuhi batas kapasitas, tetapi kandidat B unggul karena nilai objektifnya 10, dibandingkan 7 untuk kandidat A.</li><li>Latihan: Dengan B = 6, c = (2, 3, 4), dan v = (3, 5, 6), periksa kandidat P = (1, 1, 0) dan Q = (0, 0, 1). Tentukan kelayakan serta nilai objektif masing-masing. Kunci: P layak, kapasitas 5, nilai 8; Q layak, kapasitas 4, nilai 6; P lebih baik untuk maksimisasi.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 6C berada pada memeriksa hasil (peubah biner untuk memilih); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan terbatas pada pemeriksaan domain biner, satu kendala kapasitas, dan perbandingan nilai objektif dua kandidat. Prosedur pencarian kandidat optimal tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 6.B dan mengantar ke Subbab 6.D; Sumber: Wolsey (2020), Bab 1 (pemodelan peubah biner).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(4{,}2;\,3{,}4)$ pada 6C sebagai solusi akhir tanpa uji kelayakan kabel serat dan tembaga.</p>
+<p>Menganggap nilai objektif tinggi cukup untuk menyatakan kandidat layak; melewatkan pemeriksaan yᵢ ∈ {0,1}; atau membandingkan nilai objektif sebelum menyingkirkan kandidat yang melanggar kapasitas.</p>
 </details>
 
 <details><summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Brief:</strong> Membahas menyimpulkan pada studi kabel serat dan tembaga (kode 6D, plafon 13 dan 19).</p>
+<p><strong>Brief:</strong> Subbab ini merangkum pemilihan proyek sebagai keputusan biner dan menetapkan solusi terbaik dengan memeriksa nilai tujuan, sisa anggaran, serta seluruh kendala.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan menyimpulkan untuk kabel serat dan tembaga hingga optimum bulat (5, 4) bernilai 89.</p>
+<p>Menentukan vektor keputusan optimal \(y^*\in\{0,1\}^n\), lalu membuktikan kelayakannya terhadap anggaran dan syarat pemilihan.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (9; 11) bagi kabel serat dan tembaga.</li><li>Dua kendala sumber daya ditulis $1x+2y\le 13$ serta $3x+1y\le 19$.</li><li>Evaluasi celah integritas menghasilkan selisih $0$ ($0\%$).</li></ul>
+<ul><li>Membaca nilai setiap komponen vektor biner sebagai keputusan menerima atau menolak proyek.</li><li>Membandingkan nilai tujuan dari kombinasi proyek yang layak untuk menetapkan pilihan terbaik.</li><li>Menghitung sisa anggaran dan memverifikasi setiap kendala pada solusi terpilih.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{6D}, y_{6D} \in \mathbb{Z}_{\ge 0}$ mencatat unit kabel serat dan tembaga; vektor batas kanan $b_{6D}=(13,19)$.</p>
+<p>Untuk proyek \(i\), \(y_i=1\) berarti proyek dipilih dan \(y_i=0\) berarti tidak dipilih. Vektor \(y^*=(y_1^*,\ldots,y_n^*)\) adalah solusi optimal; \(c_i\) menyatakan biaya proyek, \(v_i\) nilainya, dan \(B\) batas anggaran. Sisa anggaran ialah \(B-\sum_i c_i y_i^*\).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=9x+11y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{6D}=89$; (4) Cek sisa (0; 0).</p>
+<p>Maksimalkan \(V(y)=\sum_i v_i y_i\), dengan \(\sum_i c_i y_i\le B\), semua kendala tambahan yang ditetapkan, dan \(y_i\in\{0,1\}\). Bandingkan nilai \(V(y)\) untuk kombinasi yang layak, pilih nilai terbesar sebagai \(y^*\), kemudian hitung sisa anggaran dan substitusikan \(y^*\) ke setiap kendala. Contoh: tiga proyek memiliki biaya \((4,3,2)\), nilai \((7,5,3)\), anggaran \(B=6\), serta syarat \(y_1+y_2\le1\). Jika \(y_1=1\), syarat memaksa \(y_2=0\); pilihan terbaik yang tersisa ialah \(y_3=1\), dengan biaya \(4+2=6\) dan nilai \(7+3=10\). Jika \(y_1=0,y_2=1\), pilihan terbaik ialah \(y_3=1\), dengan biaya \(3+2=5\) dan nilai \(5+3=8\). Jika \(y_1=y_2=0\), nilai tertinggi hanya 3. Jadi, \(y^*=(1,0,1)\), nilai tujuan 10, dan sisa anggaran \(6-6=0\). Verifikasi: \(4(1)+3(0)+2(1)=6\le6\), \(1+0\le1\), dan setiap komponen \(y^*\) berada dalam \(\{0,1\}\).</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (6D): Model kabel serat dan tembaga memberi titik LP $(5;\,4)\Rightarrow 89$ dan optimum bulat $(5,\,4)\Rightarrow 89$ (celah $0$ / $0\%$).</li><li>Latihan (6D): Bandingkan titik optimum $(5,\,4)$ dengan kandidat layak $(4,\,4)$. Kunci: nilai kandidat 80 (lebih rendah 9); sisa optimum (0; 0).</li></ul>
+<ul><li>Contoh: Pada data di atas, \(y^*=(1,0,1)\) memilih proyek 1 dan 3. Nilainya 10, biaya totalnya 6, sisa anggarannya 0, dan kedua kendala serta syarat biner terpenuhi.</li><li>Latihan: Biaya tiga proyek adalah \((3,2,2)\), nilainya \((6,5,4)\), anggaran 5, dengan syarat \(y_1+y_2\le1\). Tentukan pilihan optimal, sisa anggaran, dan verifikasi kendalanya. Kunci: \(y^*=(1,0,1)\), nilai 10, biaya \(3+2=5\), sisa anggaran 0; \(3(1)+2(0)+2(1)=5\le5\), \(1+0\le1\), dan semua komponen biner.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 6D berada pada menyimpulkan (peubah biner untuk memilih); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan dibatasi pada penarikan kesimpulan dari model pemilihan proyek berhingga dengan keputusan biner, kendala anggaran, dan syarat tambahan yang dinyatakan eksplisit; metode algoritmik untuk model berskala besar tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 6.C dan mengantar ke Subbab 6.E; Sumber: Wolsey (2020), Bab 1 (pemodelan peubah biner).</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira titik LP yang kebetulan bulat $(5,\,4)$ pada 6D menjamin pembulatan selalu sah saat batas $b$ berubah.</p>
+<p>Menyebut kombinasi dengan nilai tujuan terbesar sebagai solusi tanpa menguji kelayakannya; mengabaikan kendala tambahan; menghitung sisa anggaran dari biaya yang tidak sesuai dengan \(y^*\); atau menafsirkan \(y_i\) sebagai besaran proyek, bukan indikator pilihan.</p>
 </details>
 
 <details><summary><h3>E. Mencatat hasil</h3></summary>
-<p><strong>Brief:</strong> Membahas mencatat hasil pada studi kabel serat dan tembaga (kode 6E, plafon 15 dan 22).</p>
+<p><strong>Brief:</strong> Subbab ini merangkum cara mencatat keputusan biner terpilih, \(y^* \in \{0,1\}\), dalam tabel keputusan dan menerjemahkan nilainya menjadi tindakan manajerial.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan mencatat hasil untuk kabel serat dan tembaga hingga optimum bulat (6, 4) bernilai 96.</p>
+<p>Mahasiswa mampu menyajikan nilai optimal peubah biner secara ringkas, menghubungkannya dengan keputusan yang diwakili, dan menyampaikan implikasi hasil kepada pengelola.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (10; 9) bagi kabel serat dan tembaga.</li><li>Dua kendala sumber daya ditulis $1x+2y\le 15$ serta $3x+1y\le 22$.</li><li>Evaluasi celah integritas menghasilkan selisih $3{,}4$ ($3{,}54\%$).</li></ul>
+<ul><li>Pencatatan nilai \(y^*=0\) atau \(y^*=1\) beserta arti operasionalnya.</li><li>Susunan tabel keputusan yang memuat peubah, alternatif, nilai terpilih, dan konsekuensi.</li><li>Penafsiran hasil sebagai dasar tindakan, dengan tetap merujuk pada model dan asumsi yang digunakan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{6E}, y_{6E} \in \mathbb{Z}_{\ge 0}$ mencatat unit kabel serat dan tembaga; vektor batas kanan $b_{6E}=(15,22)$.</p>
+<p>\(y^*\) adalah nilai optimal peubah keputusan biner \(y\). Jika \(y=1\) menyatakan suatu tindakan dipilih, maka \(y^*=1\) berarti tindakan itu dijalankan; \(y^*=0\) berarti tindakan tidak dipilih. Arti angka bergantung pada definisi peubah dalam model, bukan pada angka itu sendiri.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=10x+9y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{6E}=96$; (4) Cek sisa (1; 0).</p>
+<p>Catat hasil dengan kolom: peubah keputusan, makna nilai 1, nilai optimal \(y^*\), dan implikasi manajerial. Prosedur: tetapkan arti 1 dan 0 dari model; salin nilai optimal; tuliskan keputusan yang bersesuaian; lalu nyatakan konsekuensinya tanpa mengubah batasan atau asumsi model. Contoh format: \(y\) | perluasan kapasitas | \(y^*=1\) | perluasan dijalankan. Untuk beberapa peubah, gunakan satu baris bagi setiap keputusan.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (6E): Model kabel serat dan tembaga memberi titik LP $(5{,}8;\,4{,}6)\Rightarrow 99{,}4$ dan optimum bulat $(6,\,4)\Rightarrow 96$ (celah $3{,}4$ / $3{,}54\%$).</li><li>Latihan (6E): Bandingkan titik optimum $(6,\,4)$ dengan kandidat layak $(5,\,4)$. Kunci: nilai kandidat 86 (lebih rendah 10); sisa optimum (1; 0).</li></ul>
+<ul><li>Contoh: \(y=1\) berarti menyetujui proyek, sedangkan \(y=0\) berarti menolaknya. Jika hasil model \(y^*=1\), tabel keputusan mencatat: proyek | disetujui bila \(y=1\) | \(y^*=1\) | manajemen melanjutkan proyek sesuai asumsi dan batasan model.</li><li>Latihan: \(z=1\) berarti membuka giliran kerja tambahan. Jika solusi optimal menghasilkan \(z^*=0\), tuliskan keputusan dan interpretasi manajerialnya. Kunci: Tabel mencatat \(z^*=0\); giliran tambahan tidak dibuka.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 6E berada pada mencatat hasil (peubah biner untuk memilih); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membahas pelaporan nilai keputusan biner dan interpretasinya. Pembentukan fungsi tujuan, penurunan kendala, serta analisis sensitivitas tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 6.D dan mengantar ke Bab 7; Sumber: Wolsey (2020), Bab 1 (pemodelan peubah biner).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(5{,}8;\,4{,}6)$ pada 6E sebagai solusi akhir tanpa uji kelayakan kabel serat dan tembaga.</p>
+<p>Mengartikan 1 sebagai “dipilih” tanpa memeriksa definisi peubah; menghilangkan nilai \(y^*\) dari tabel; menyamakan keputusan model dengan hasil yang pasti terjadi; atau menambahkan rekomendasi yang tidak didukung oleh asumsi dan keluaran model.</p>
 </details>
 
 </details>
@@ -701,86 +701,86 @@
 <p><strong>Catatan:</strong> Bab ini memodelkan pilihan eksklusif paling banyak satu maupun tepat satu opsi aktif.</p>
 
 <details><summary><h3>A. Contoh kasus</h3></summary>
-<p><strong>Brief:</strong> Membahas contoh kasus pada studi modul surya dan aki (kode 7A, plafon 16 dan 13).</p>
+<p><strong>Brief:</strong> Memodelkan pilihan yang saling meniadakan dengan peubah biner, untuk kasus paling banyak satu pilihan atau tepat satu pilihan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan contoh kasus untuk modul surya dan aki hingga optimum bulat (2, 2) bernilai 34.</p>
+<p>Pembaca dapat membedakan kendala eksklusif paling banyak satu dari kendala tepat satu, lalu menuliskannya sebagai persamaan atau pertaksamaan linear.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (8; 9) bagi modul surya dan aki.</li><li>Dua kendala sumber daya ditulis $2x+5y\le 16$ serta $4x+1y\le 13$.</li><li>Evaluasi celah integritas menghasilkan selisih $6{,}7778$ ($19{,}93\%$).</li></ul>
+<ul><li>Makna pilihan yang saling meniadakan.</li><li>Perumusan paling banyak satu pilihan.</li><li>Perumusan tepat satu pilihan dan perbedaannya.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{7A}, y_{7A} \in \mathbb{Z}_{\ge 0}$ mencatat unit modul surya dan aki; vektor batas kanan $b_{7A}=(16,13)$.</p>
+<p>Misalkan terdapat n pilihan yang saling meniadakan dan y<sub>i</sub> ∈ {0,1} untuk i = 1, …, n. Nilai y<sub>i</sub> = 1 menyatakan pilihan ke-i diambil; y<sub>i</sub> = 0 menyatakan pilihan itu tidak diambil. Kendala eksklusif membatasi jumlah pilihan yang dapat diambil.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=8x+9y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{7A}=34$; (4) Cek sisa (2; 3).</p>
+<p>Untuk paling banyak satu pilihan, gunakan ∑<sub>i=1</sub><sup>n</sup> y<sub>i</sub> ≤ 1; semua pilihan boleh tidak diambil. Untuk tepat satu pilihan, gunakan ∑<sub>i=1</sub><sup>n</sup> y<sub>i</sub> = 1. Tetapkan satu peubah biner untuk setiap pilihan, lalu pilih pertaksamaan atau persamaan sesuai ketentuan kasus.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (7A): Model modul surya dan aki memberi titik LP $(2{,}7222;\,2{,}1111)\Rightarrow 40{,}7778$ dan optimum bulat $(2,\,2)\Rightarrow 34$ (celah $6{,}7778$ / $19{,}93\%$).</li><li>Latihan (7A): Bandingkan titik optimum $(2,\,2)$ dengan kandidat layak $(1,\,2)$. Kunci: nilai kandidat 26 (lebih rendah 8); sisa optimum (2; 3).</li></ul>
+<ul><li>Contoh: Tiga rancangan produk saling meniadakan. Jika perusahaan boleh tidak meluncurkan rancangan apa pun, rumusnya y<sub>1</sub> + y<sub>2</sub> + y<sub>3</sub> ≤ 1. Jika tepat satu rancangan wajib diluncurkan, rumusnya y<sub>1</sub> + y<sub>2</sub> + y<sub>3</sub> = 1.</li><li>Latihan: Dua lokasi saling meniadakan dan satu lokasi wajib dipilih. Tuliskan kendalanya. Kunci: y<sub>1</sub> + y<sub>2</sub> = 1, dengan y<sub>1</sub>, y<sub>2</sub> ∈ {0,1}.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 7A berada pada contoh kasus (kendala saling meniadakan); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membahas kendala pilihan biner yang saling meniadakan, tanpa menguraikan biaya, kapasitas, atau hubungan logis lain yang mungkin menyertai pilihan.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 6 dan mengantar ke Subbab 7.B; Sumber: Hillier & Lieberman (2021), Bab 12 (kendala eksklusif).</p>
+<p>Melanjutkan Bab 6 dan mengantar ke Subbab 7.B; Sumber: Hillier &amp; Lieberman (2021), Bab 12 (kendala eksklusif).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(2{,}7222;\,2{,}1111)$ pada 7A sebagai solusi akhir tanpa uji kelayakan modul surya dan aki.</p>
+<p>Menggunakan persamaan jumlah sama dengan satu ketika pilihan boleh tidak diambil, atau memakai pertaksamaan jumlah kurang dari atau sama dengan satu ketika satu pilihan wajib diambil. Kedua rumusan hanya tepat jika sesuai dengan aturan kasus.</p>
 </details>
 
 <details><summary><h3>B. Memeriksa hasil</h3></summary>
-<p><strong>Brief:</strong> Membahas memeriksa hasil pada studi modul surya dan aki (kode 7B, plafon 18 dan 16).</p>
+<p><strong>Brief:</strong> Subbab ini memeriksa kelayakan hasil model untuk tiga alternatif yang saling meniadakan dengan menguji seluruh kombinasi variabel biner pada kendala \(\sum_i y_i \leq 1\) dan \(\sum_i y_i = 1\).</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan memeriksa hasil untuk modul surya dan aki hingga optimum bulat (3, 2) bernilai 53.</p>
+<p>Peserta mampu mengevaluasi hasil pemilihan tiga alternatif, membedakan kendala yang mengizinkan tidak ada alternatif terpilih dari kendala yang mewajibkan tepat satu alternatif terpilih, serta menolak kombinasi yang melanggar kendala.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (9; 13) bagi modul surya dan aki.</li><li>Dua kendala sumber daya ditulis $2x+5y\le 18$ serta $4x+1y\le 16$.</li><li>Evaluasi celah integritas menghasilkan selisih $6{,}8889$ ($13\%$).</li></ul>
+<ul><li>Pemeriksaan nilai biner \(y_i \in \{0,1\}\) dan makna nilai 1 sebagai alternatif terpilih.</li><li>Pengujian kendala \(\sum_i y_i \leq 1\) dan \(\sum_i y_i = 1\) terhadap seluruh kombinasi.</li><li>Penelusuran sumber kesalahan saat hasil model dianggap layak tanpa memeriksa kendala.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{7B}, y_{7B} \in \mathbb{Z}_{\ge 0}$ mencatat unit modul surya dan aki; vektor batas kanan $b_{7B}=(18,16)$.</p>
+<p>Untuk tiga alternatif, \(y_1,y_2,y_3\) adalah variabel biner: \(y_i=1\) jika alternatif ke-\(i\) dipilih dan \(y_i=0\) jika tidak. Kendala \(y_1+y_2+y_3\leq1\) membatasi pilihan paling banyak satu, sedangkan \(y_1+y_2+y_3=1\) menetapkan tepat satu pilihan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=9x+13y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{7B}=53$; (4) Cek sisa (2; 2).</p>
+<p>Untuk memeriksa hasil, hitung \(s=y_1+y_2+y_3\), lalu bandingkan \(s\) dengan ruas kanan kendala. Enumerasi seluruh kombinasi: 000 menghasilkan \(s=0\); 001, 010, dan 100 masing-masing menghasilkan \(s=1\); 011, 101, dan 110 masing-masing menghasilkan \(s=2\); 111 menghasilkan \(s=3\). Kendala \(\sum_i y_i\leq1\) menerima 000, 001, 010, dan 100, serta menolak 011, 101, 110, dan 111. Kendala \(\sum_i y_i=1\) menerima 001, 010, dan 100, serta menolak 000, 011, 101, 110, dan 111.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (7B): Model modul surya dan aki memberi titik LP $(3{,}4444;\,2{,}2222)\Rightarrow 59{,}8889$ dan optimum bulat $(3,\,2)\Rightarrow 53$ (celah $6{,}8889$ / $13\%$).</li><li>Latihan (7B): Bandingkan titik optimum $(3,\,2)$ dengan kandidat layak $(2,\,2)$. Kunci: nilai kandidat 44 (lebih rendah 9); sisa optimum (2; 2).</li></ul>
+<ul><li>Contoh: Tiga rute pengiriman dinyatakan dengan \(y_1,y_2,y_3\). Untuk hasil \((1,0,0)\), jumlahnya \(1+0+0=1\), sehingga hasil ini memenuhi kedua kendala. Untuk \((0,0,0)\), jumlahnya 0: memenuhi \(\sum_i y_i\leq1\), tetapi tidak memenuhi \(\sum_i y_i=1\). Untuk \((1,1,0)\), jumlahnya 2, sehingga melanggar kedua kendala.</li><li>Latihan: Uji hasil \((0,1,1)\) pada kedua kendala, lalu tentukan apakah hasil tersebut layak. Kunci: Jumlahnya \(0+1+1=2\); hasil tidak layak untuk \(\sum_i y_i\leq1\) maupun \(\sum_i y_i=1\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 7B berada pada memeriksa hasil (kendala saling meniadakan); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan dibatasi pada pemeriksaan kelayakan kombinasi tiga variabel biner untuk kendala pilihan paling banyak satu dan tepat satu. Penentuan nilai variabel melalui optimasi, kendala tambahan, serta kasus alternatif yang dapat dipilih bersama tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 7.A dan mengantar ke Subbab 7.C; Sumber: Hillier & Lieberman (2021), Bab 12 (kendala eksklusif).</p>
+<p>Melanjutkan Subbab 7.A dan mengantar ke Subbab 7.C; Sumber: Hillier &amp; Lieberman (2021), Bab 12 (kendala eksklusif).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(3{,}4444;\,2{,}2222)$ pada 7B sebagai solusi akhir tanpa uji kelayakan modul surya dan aki.</p>
+<p>Menganggap kedua kendala setara sehingga kombinasi 000 dinilai layak untuk kendala sama dengan satu; menjumlahkan variabel secara keliru; atau menerima kombinasi dengan dua atau lebih nilai 1 meskipun jumlahnya melampaui batas.</p>
 </details>
 
 <details><summary><h3>C. Menyimpulkan</h3></summary>
-<p><strong>Brief:</strong> Membahas menyimpulkan pada studi modul surya dan aki (kode 7C, plafon 20 dan 19).</p>
+<p><strong>Brief:</strong> Simpulan kendala eksklusif ditentukan dengan menguji jumlah variabel biner, lalu membedakan pilihan paling banyak satu dari pilihan tepat satu.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan menyimpulkan untuk modul surya dan aki hingga optimum bulat (4, 2) bernilai 62.</p>
+<p>Memeriksa kelayakan solusi terhadap kendala eksklusif dan menjelaskan perbedaan antara batas paling banyak satu pilihan dan kewajiban memilih tepat satu.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (10; 11) bagi modul surya dan aki.</li><li>Dua kendala sumber daya ditulis $2x+5y\le 20$ serta $4x+1y\le 19$.</li><li>Evaluasi celah integritas menghasilkan selisih $5{,}3333$ ($8{,}6\%$).</li></ul>
+<ul><li>Untuk kendala ∑ᵢ yᵢ ≤ 1, paling banyak satu variabel biner boleh bernilai 1; semua bernilai 0 tetap memenuhi kendala.</li><li>Untuk kendala ∑ᵢ yᵢ = 1, tepat satu variabel biner harus bernilai 1; solusi semua nol tidak memenuhi kendala.</li><li>Solusi (1,1,0) gagal pada kedua kendala karena jumlah komponennya 1 + 1 + 0 = 2.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{7C}, y_{7C} \in \mathbb{Z}_{\ge 0}$ mencatat unit modul surya dan aki; vektor batas kanan $b_{7C}=(20,19)$.</p>
+<p>Misalkan yᵢ ∈ {0,1} menyatakan apakah pilihan ke-i diambil. Untuk n pilihan, ∑ᵢ₌₁ⁿ yᵢ ≤ 1 membatasi jumlah pilihan yang diambil menjadi nol atau satu, sedangkan ∑ᵢ₌₁ⁿ yᵢ = 1 mewajibkan satu pilihan diambil.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=10x+11y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{7C}=62$; (4) Cek sisa (2; 1).</p>
+<p>Hitung S = ∑ᵢ₌₁ⁿ yᵢ. Terima solusi untuk kendala ≤ 1 jika S ≤ 1; terima solusi untuk kendala = 1 jika S = 1. Contohnya, (1,0,0) memberi S = 1 dan memenuhi keduanya; (0,0,0) memberi S = 0 dan hanya memenuhi kendala ≤ 1; (1,1,0) memberi S = 2 dan melanggar keduanya.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (7C): Model modul surya dan aki memberi titik LP $(4{,}1667;\,2{,}3333)\Rightarrow 67{,}3333$ dan optimum bulat $(4,\,2)\Rightarrow 62$ (celah $5{,}3333$ / $8{,}6\%$).</li><li>Latihan (7C): Bandingkan titik optimum $(4,\,2)$ dengan kandidat layak $(3,\,2)$. Kunci: nilai kandidat 52 (lebih rendah 10); sisa optimum (2; 1).</li></ul>
+<ul><li>Contoh: Untuk (0,1,0), jumlahnya 0 + 1 + 0 = 1. Solusi ini memenuhi ∑ᵢ yᵢ ≤ 1 dan ∑ᵢ yᵢ = 1.</li><li>Latihan: Uji (0,0,0) terhadap kedua kendala tersebut. Kunci: Jumlahnya 0; memenuhi ≤ 1, tetapi tidak memenuhi = 1.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 7C berada pada menyimpulkan (kendala saling meniadakan); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan dibatasi pada verifikasi kendala eksklusif untuk variabel biner; pemodelan fungsi tujuan dan kendala lain tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 7.B dan mengantar ke Subbab 7.D; Sumber: Hillier & Lieberman (2021), Bab 12 (kendala eksklusif).</p>
+<p>Melanjutkan Subbab 7.B dan mengantar ke Subbab 7.D; Sumber: Hillier &amp; Lieberman (2021), Bab 12 (kendala eksklusif).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(4{,}1667;\,2{,}3333)$ pada 7C sebagai solusi akhir tanpa uji kelayakan modul surya dan aki.</p>
+<p>Menyamakan kendala ≤ 1 dengan = 1 menyebabkan solusi semua nol keliru ditolak. Sebaliknya, mengabaikan jumlah pilihan dapat membuat (1,1,0) keliru diterima, padahal jumlahnya 2.</p>
 </details>
 
 <details><summary><h3>D. Mencatat hasil</h3></summary>
-<p><strong>Brief:</strong> Membahas mencatat hasil pada studi modul surya dan aki (kode 7D, plafon 22 dan 22).</p>
+<p><strong>Brief:</strong> Subbab ini merangkum pilihan bernilai tertinggi di antara opsi yang saling meniadakan dan mengukur perubahan nilai jika opsi terpilih tidak tersedia.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan mencatat hasil untuk modul surya dan aki hingga optimum bulat (5, 2) bernilai 85.</p>
+<p>Menetapkan opsi terbaik yang memenuhi aturan eksklusivitas, mencatat nilai pilihannya, dan menghitung selisih terhadap alternatif terbaik ketika opsi pemenang gugur.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (11; 15) bagi modul surya dan aki.</li><li>Dua kendala sumber daya ditulis $2x+5y\le 22$ serta $4x+1y\le 22$.</li><li>Evaluasi celah integritas menghasilkan selisih $5{,}4444$ ($6{,}41\%$).</li></ul>
+<ul><li>Membandingkan nilai keuntungan hanya di antara pilihan yang layak secara bersamaan.</li><li>Mencatat opsi terpilih, nilai optimum, dan alternatif terbaik yang tersisa.</li><li>Mengukur sensitivitas hasil melalui selisih nilai optimum awal dan nilai pengganti.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{7D}, y_{7D} \in \mathbb{Z}_{\ge 0}$ mencatat unit modul surya dan aki; vektor batas kanan $b_{7D}=(22,22)$.</p>
+<p>Misalkan opsi ke-i memiliki keuntungan v_i dan variabel keputusan biner x_i, dengan x_i = 1 jika opsi dipilih dan x_i = 0 jika tidak. Untuk setiap pasangan opsi yang saling meniadakan, berlaku x_i + x_j ≤ 1. Nilai pilihan adalah jumlah keuntungan opsi terpilih; sensitivitas terhadap gugurnya pemenang adalah selisih antara nilai optimum awal dan nilai optimum setelah opsi tersebut dikeluarkan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=11x+15y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{7D}=85$; (4) Cek sisa (2; 0).</p>
+<p>Maksimalkan Z = Σv_i x_i dengan kendala eksklusivitas yang berlaku. Catat nilai optimum Z* dan opsi pemenang. Setelah pemenang dikeluarkan, hitung kembali optimum Z′ dari opsi yang tersisa. Sensitivitas kehilangan pemenang adalah Δ = Z* − Z′. Jika hanya satu opsi boleh dipilih, prosedurnya ialah mengurutkan keuntungan, memilih nilai terbesar, lalu membandingkannya dengan nilai terbesar kedua.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (7D): Model modul surya dan aki memberi titik LP $(4{,}8889;\,2{,}4444)\Rightarrow 90{,}4444$ dan optimum bulat $(5,\,2)\Rightarrow 85$ (celah $5{,}4444$ / $6{,}41\%$).</li><li>Latihan (7D): Bandingkan titik optimum $(5,\,2)$ dengan kandidat layak $(4,\,2)$. Kunci: nilai kandidat 74 (lebih rendah 11); sisa optimum (2; 0).</li></ul>
+<ul><li>Contoh: Opsi A, B, dan C saling meniadakan, dengan keuntungan masing-masing 12, 9, dan 7. Pilihan terbaik adalah A dengan nilai 12. Jika A gugur, B menjadi pilihan terbaik dengan nilai 9; sensitivitasnya Δ = 12 − 9 = 3.</li><li>Latihan: Opsi P, Q, dan R saling meniadakan, dengan keuntungan 14, 11, dan 8. Tentukan pilihan terbaik dan sensitivitas jika pemenang gugur. Kunci: P dipilih dengan nilai 14; jika P gugur, Q menjadi pengganti dengan nilai 11, sehingga Δ = 14 − 11 = 3.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 7D berada pada mencatat hasil (kendala saling meniadakan); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan terbatas pada pencatatan pilihan dan perubahan nilai ketika opsi pemenang gugur. Model ini tidak membahas ketidakpastian keuntungan, perubahan nilai akibat banyak kendala lain, atau biaya pelaksanaan opsi.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 7.C dan mengantar ke Subbab 7.E; Sumber: Hillier & Lieberman (2021), Bab 12 (kendala eksklusif).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(4{,}8889;\,2{,}4444)$ pada 7D sebagai solusi akhir tanpa uji kelayakan modul surya dan aki.</p>
+<p>Membandingkan opsi yang tidak layak secara bersamaan, menganggap nilai pemenang sebagai sensitivitas, atau menghitung selisih terhadap opsi yang bukan alternatif terbaik setelah pemenang gugur. Pastikan nilai pengganti berasal dari himpunan opsi tersisa yang memenuhi kendala.</p>
 </details>
 
-<details><summary><h3>E. Latihan menulis kendala biner</h3></summary>
+<details><summary><h3>E. Kendala eksklusif pilihan energi desa</h3></summary>
 <p><strong>Brief:</strong> Subbab ini melatih perumusan kendala biner untuk pilihan teknologi energi surya, biomassa, atau diesel yang saling meniadakan di sebuah desa.</p>
 <h4>Tujuan</h4>
 <p>Menuliskan batasan pemilihan eksklusif dan syarat bersyarat sebagai kendala linear dengan peubah biner, lalu memeriksa kelayakan model terhadap data numerik.</p>
@@ -800,7 +800,7 @@
 <p>Menggunakan tanda ≤ ketika tepat satu teknologi wajib dipilih; memakai tanda = ketika opsi tidak memilih apa pun masih diperbolehkan; atau menulis biaya tanpa menyamakan satuan. Kendala <em>d</em> ≤ <em>f</em> juga harus dibaca dengan benar: jika <em>f</em> = 0, maka <em>d</em> wajib 0.</p>
 </details>
 
-<details><summary><h3>F. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>F. Pemangkasan cabang mesin saling meniadakan</h3></summary>
 <p><strong>Brief:</strong> Pemangkasan cabang batas untuk dua alternatif mesin yang saling eksklusif, dengan pembandingan nilai objektif dan batas atas secara eksak.</p>
 <h4>Tujuan</h4>
 <p>Memeriksa kelayakan cabang dan menentukan apakah batas atasnya dapat mengungguli solusi integer terbaik yang telah ditemukan.</p>
@@ -826,86 +826,86 @@
 <p><strong>Catatan:</strong> Bab ini menerapkan saklar biner Big-M untuk mengaitkan biaya tetap dengan batas produksi.</p>
 
 <details><summary><h3>A. Peubah biner sebagai saklar</h3></summary>
-<p><strong>Brief:</strong> Membahas peubah biner sebagai saklar pada studi rak arsip dan lemari (kode 8A, plafon 15 dan 10).</p>
+<p><strong>Brief:</strong> Modelkan syarat pengaktifan dengan peubah biner: keputusan beroperasi membuka atau menutup batas bagi peubah aktivitas, sementara biaya tetap dikenakan saat operasi aktif.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan peubah biner sebagai saklar untuk rak arsip dan lemari hingga optimum bulat (3, 1) bernilai 25.</p>
+<p>Merumuskan kendala Big-M yang menghubungkan tingkat aktivitas dengan status pengaktifan, serta memasukkan biaya tetap ke fungsi tujuan secara konsisten.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (7; 4) bagi rak arsip dan lemari.</li><li>Dua kendala sumber daya ditulis $4x+2y\le 15$ serta $1x+3y\le 10$.</li><li>Evaluasi celah integritas menghasilkan selisih $2{,}5$ ($10\%$).</li></ul>
+<ul><li>Makna peubah biner sebagai saklar status operasi.</li><li>Kendala batas atas Big-M dan batas bawah minimum aktivitas.</li><li>Penerapan biaya tetap yang bergantung pada status pengaktifan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{8A}, y_{8A} \in \mathbb{Z}_{\ge 0}$ mencatat unit rak arsip dan lemari; vektor batas kanan $b_{8A}=(15,10)$.</p>
+<p>Misalkan <em>x</em> adalah tingkat aktivitas nonnegatif dan <em>y</em> adalah peubah status dengan <em>y</em> ∈ {0, 1}. Nilai <em>y</em> = 0 menonaktifkan aktivitas, sedangkan <em>y</em> = 1 mengizinkannya. Parameter <em>M</em> merupakan batas atas sah bagi <em>x</em>; <em>x</em><sub>min</sub> adalah tingkat minimum saat aktif, dan <em>F</em> adalah biaya tetap.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=7x+4y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{8A}=25$; (4) Cek sisa (1; 4).</p>
+<p>Gunakan kendala pengaktifan Big-M <em>x</em> ≤ <em>M</em><em>y</em>. Saat <em>y</em> = 0, kendala memaksa <em>x</em> = 0; saat <em>y</em> = 1, kendala membatasi <em>x</em> hingga <em>M</em>. Jika operasi aktif harus mencapai tingkat minimum, tambahkan <em>x</em> ≥ <em>x</em><sub>min</sub><em>y</em>. Masukkan biaya tetap ke fungsi tujuan, misalnya minimalkan <em>c</em><em>x</em> + <em>F</em><em>y</em>. Pilih <em>M</em> sebagai batas atas valid sekecil mungkin agar formulasi tetap ketat.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (8A): Model rak arsip dan lemari memberi titik LP $(2{,}5;\,2{,}5)\Rightarrow 27{,}5$ dan optimum bulat $(3,\,1)\Rightarrow 25$ (celah $2{,}5$ / $10\%$).</li><li>Latihan (8A): Bandingkan titik optimum $(3,\,1)$ dengan kandidat layak $(2,\,1)$. Kunci: nilai kandidat 18 (lebih rendah 7); sisa optimum (1; 4).</li></ul>
+<ul><li>Contoh: Sebuah unit memenuhi kebutuhan <em>x</em> ≥ 30, memiliki kapasitas <em>M</em> = 100, dan biaya tetap 100. Dengan fungsi tujuan minimisasi <em>x</em> + 100<em>y</em> serta kendala <em>x</em> ≤ 100<em>y</em>, solusi adalah <em>x</em> = 30 dan <em>y</em> = 1, dengan biaya 30 + 100 = 130.</li><li>Latihan: Rumuskan batas pengaktifan untuk kapasitas 60 dan aktivitas minimum 10; biaya tetapnya 25. Jika <em>x</em> = 18, tentukan nilai <em>y</em> dan biaya tetap yang timbul. Kunci: <em>x</em> ≤ 60<em>y</em>, <em>x</em> ≥ 10<em>y</em>, biaya tetap 25<em>y</em>; untuk <em>x</em> = 18, <em>y</em> = 1 dan biaya tetap = 25.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 8A berada pada peubah biner sebagai saklar (kendala syarat pengaktifan); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan terbatas pada satu peubah aktivitas dan satu status biner. Penentuan nilai <em>M</em> dibahas sebagai pemilihan batas atas valid, bukan sebagai teknik khusus untuk memperoleh batas tersebut.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Bab 7 dan mengantar ke Subbab 8.B; Sumber: Wolsey (2020), Bab 1 (aktivasi biaya tetap Big-M).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(2{,}5;\,2{,}5)$ pada 8A sebagai solusi akhir tanpa uji kelayakan rak arsip dan lemari.</p>
+<p>Memilih <em>M</em> tanpa batas atas yang sah dapat mengubah himpunan solusi atau melemahkan model. Biaya tetap harus dikalikan dengan <em>y</em>, bukan dibebankan saat status nonaktif. Kendala minimum <em>x</em> ≥ <em>x</em><sub>min</sub><em>y</em> hanya sesuai jika aktivitas aktif memang wajib mencapai ambang tersebut.</p>
 </details>
 
 <details><summary><h3>B. Contoh kasus</h3></summary>
-<p><strong>Brief:</strong> Membahas contoh kasus pada studi rak arsip dan lemari (kode 8B, plafon 17 dan 13).</p>
+<p><strong>Brief:</strong> Contoh aktivasi biaya tetap dengan saklar biner dan kendala Big-M, diperiksa pada keadaan mati dan aktif.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan contoh kasus untuk rak arsip dan lemari hingga optimum bulat (1, 4) bernilai 40.</p>
+<p>Memeriksa hubungan antara variabel keputusan kontinu, saklar biner, dan biaya tetap melalui contoh numerik yang menunjukkan batas kuantitas pada tiap keadaan saklar.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (8; 8) bagi rak arsip dan lemari.</li><li>Dua kendala sumber daya ditulis $4x+2y\le 17$ serta $1x+3y\le 13$.</li><li>Evaluasi celah integritas menghasilkan selisih $8$ ($20\%$).</li></ul>
+<ul><li>Arti nilai biner 0 dan 1 dalam mengaktifkan keputusan.</li><li>Peran batas Big-M dalam mencegah kuantitas positif saat saklar mati.</li><li>Penghitungan biaya tetap ketika saklar aktif atau mati.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{8B}, y_{8B} \in \mathbb{Z}_{\ge 0}$ mencatat unit rak arsip dan lemari; vektor batas kanan $b_{8B}=(17,13)$.</p>
+<p>Misalkan <em>x</em> adalah kuantitas produksi, dengan <em>x</em> ≥ 0; <em>y</em> adalah saklar biner, dengan <em>y</em> ∈ {0, 1}; <em>M</em> = 10 adalah batas atas kuantitas; dan <em>F</em> = 30 adalah biaya tetap. Biaya variabel per unit sebesar 2, sehingga biaya total ditulis 30<em>y</em> + 2<em>x</em>.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=8x+8y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{8B}=40$; (4) Cek sisa (5; 0).</p>
+<p>Gunakan kendala <em>x</em> ≤ 10<em>y</em>. Jika <em>y</em> = 0, maka <em>x</em> ≤ 0; bersama <em>x</em> ≥ 0, hasilnya <em>x</em> = 0 dan biaya tetap 30<em>y</em> = 0. Jika <em>y</em> = 1, kendala menjadi <em>x</em> ≤ 10; kuantitas positif, misalnya <em>x</em> = 4, memenuhi 0 &lt; <em>x</em> ≤ 10 dan biaya tetapnya 30. Dengan demikian, Big-M melarang produksi positif saat saklar mati dan mengizinkan kuantitas hingga 10 saat saklar aktif. Kendala tersebut juga mengizinkan <em>x</em> = 0 ketika <em>y</em> = 1.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (8B): Model rak arsip dan lemari memberi titik LP $(2{,}5;\,3{,}5)\Rightarrow 48$ dan optimum bulat $(1,\,4)\Rightarrow 40$ (celah $8$ / $20\%$).</li><li>Latihan (8B): Bandingkan titik optimum $(1,\,4)$ dengan kandidat layak $(0,\,4)$. Kunci: nilai kandidat 32 (lebih rendah 8); sisa optimum (5; 0).</li></ul>
+<ul><li>Contoh: Untuk <em>y</em> = 0, kendala memberi <em>x</em> ≤ 0; karena <em>x</em> ≥ 0, diperoleh <em>x</em> = 0 dan biaya total 0. Untuk <em>y</em> = 1 dan <em>x</em> = 4, kendala 4 ≤ 10 terpenuhi; biaya total = 30(1) + 2(4) = 38.</li><li>Latihan: Jika <em>y</em> = 1 dan <em>x</em> = 8, apakah kendala terpenuhi dan berapa biaya total? Kunci: Terpenuhi karena 8 ≤ 10; biaya total = 30 + 16 = 46.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 8B berada pada contoh kasus (kendala syarat pengaktifan); model nonlinier dibahas pada Buku 22.</p>
+<p>Contoh ini membahas satu keputusan produksi, satu biaya tetap, dan satu batas Big-M yang diketahui. Pemilihan nilai Big-M dan pemodelan beberapa periode atau fasilitas tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 8.A dan mengantar ke Subbab 8.C; Sumber: Wolsey (2020), Bab 1 (aktivasi biaya tetap Big-M).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(2{,}5;\,3{,}5)$ pada 8B sebagai solusi akhir tanpa uji kelayakan rak arsip dan lemari.</p>
+<p>Menganggap <em>x</em> ≤ <em>My</em> memaksa produksi positif saat <em>y</em> = 1; kendala itu hanya membatasi kuantitas dari atas. Kesalahan lain ialah mengabaikan syarat <em>x</em> ≥ 0 atau tetap membebankan biaya tetap saat <em>y</em> = 0.</p>
 </details>
 
 <details><summary><h3>C. Memeriksa hasil</h3></summary>
-<p><strong>Brief:</strong> Subbab ini menguji hasil model rak arsip dan lemari pada 8C dengan memastikan kelayakan terhadap kedua batas sumber daya dan syarat jumlah unit bulat.</p>
+<p><strong>Brief:</strong> Memeriksa validitas pasangan \((x,y)\) pada kendala \(x \le My\) dan menilai apakah konstanta \(M\) cukup ketat untuk menjaga relaksasi LP.</p>
 <h4>Tujuan</h4>
-<p>Pembaca dapat memeriksa solusi rak arsip dan lemari, membedakan optimum relaksasi linear dari optimum bulat, serta memverifikasi bahwa solusi bulat terbaik adalah (3, 3) dengan nilai objektif 45.</p>
+<p>Menentukan apakah suatu nilai \(M\) sah berdasarkan batas variabel, menguji pasangan \((x,y)\) terhadap kendala pengaktifan, dan mengenali dampak \(M\) yang terlalu besar pada relaksasi LP.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Nilai kontribusi tiap unit rak arsip dan lemari berturut-turut adalah 9 dan 6, sehingga fungsi objektifnya memaksimumkan $9x+6y$.</li><li>Batas sumber daya dinyatakan oleh $4x+2y\le 19$ dan $x+3y\le 16$.</li><li>Nilai relaksasi linear melampaui optimum bulat sebesar 4,5; jika dihitung relatif terhadap nilai optimum bulat 45, celah tersebut adalah 10%.</li></ul>
+<ul><li>Menurunkan batas atas valid bagi \(x\) dari kendala model, lalu memilih \(M\) sekecil mungkin yang tetap mencakup seluruh nilai \(x\) layak saat \(y=1\).</li><li>Memeriksa pasangan \((x,y)\) dengan menghitung \(My\) dan membandingkannya dengan \(x\); untuk \(y=0\), kendala memaksa \(x \le 0\).</li><li>Membandingkan kekuatan relaksasi LP: \(M\) yang berlebihan dapat mengizinkan nilai \(x\) lebih besar pada \(0<y<1\), sehingga batas relaksasi melemah.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{8C},y_{8C}\in\mathbb{Z}_{\ge 0}$ menyatakan jumlah rak arsip dan lemari. Vektor batas kanan kedua kendala adalah $b_{8C}=(19,16)$.</p>
+<p>Dalam \(x \le My\), \(x\) adalah variabel yang diaktifkan, \(y\in\{0,1\}\) adalah variabel biner, dan \(M\ge0\) adalah konstanta pengikat. Nilai \(M\) valid jika tidak menyingkirkan solusi layak model ketika \(y=1\); nilai terkecil yang memenuhi syarat itu disebut ketat terhadap batas model yang digunakan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Formulasikan $\max Z=9x+6y$ dengan kendala $4x+2y\le19$, $x+3y\le16$, dan $x,y\in\mathbb{Z}_{\ge0}$. Relaksasi tanpa syarat bulat memiliki titik optimum $(2{,}5;\,4{,}5)$ dengan $Z=49{,}5$. Setelah syarat bulat diterapkan, optimum adalah $(3,3)$ dengan $Z^*_{8C}=45$. Pada titik ini, sisa kapasitas kedua sumber daya berturut-turut $19-(4\cdot3+2\cdot3)=1$ dan $16-(3+3\cdot3)=4$.</p>
+<p>Tentukan \(U=\max\{x:\text{kendala model selain }x\le My,\ y=1\}\), jika maksimum tersebut terbatas. Ambil \(M=U\), atau batas atas valid yang tidak lebih kecil dari \(U\). Untuk menguji pasangan, substitusikan nilainya dan periksa \(x\le My\). Dalam relaksasi LP, \(y\) dapat berada di antara 0 dan 1; makin besar \(M\), makin longgar batas \(x\le My\) pada nilai pecahan tersebut.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh 8C: Titik relaksasi $(2{,}5;\,4{,}5)$ menghasilkan nilai 49,5, tetapi tidak memenuhi syarat jumlah unit bulat. Solusi bulat $(3,3)$ bernilai 45; selisih nilainya 4,5 atau 10% dari optimum bulat.</li><li>Latihan 8C: Bandingkan $(3,3)$ dengan kandidat layak $(2,3)$. Nilai kandidat adalah $9\cdot2+6\cdot3=36$, yakni 9 lebih rendah; sisa kapasitas pada optimum $(3,3)$ adalah $(1,4)$.</li></ul>
+<ul><li>Contoh: Jika kendala lain memberi \(0\le x\le8\), maka \(M=8\) valid dan ketat. Pasangan \((x,y)=(6,0{,}5)\) memenuhi \(6\le8(0{,}5)=4\) adalah salah; pasangan itu tidak layak. Sebaliknya, \((x,y)=(4,0{,}5)\) memenuhi \(4\le4\). Dengan \(M=40\), relaksasi mengizinkan \((8,0{,}2)\), sebab \(8\le40(0{,}2)=8\), sedangkan \(M=8\) tidak mengizinkan pasangan tersebut.</li><li>Latihan: Diketahui \(0\le x\le12\), \(y\in\{0,1\}\), dan kendala \(x\le My\). Tentukan \(M\) ketat berdasarkan batas itu, lalu uji pasangan \((9,0{,}75)\). Kunci: \(M=12\); pasangan memenuhi karena \(9\le12(0{,}75)=9\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 8C terbatas pada pemeriksaan solusi dalam model kendala syarat pengaktifan. Formulasi nonlinier berada di luar cakupan dan dibahas dalam Buku 22.</p>
+<p>Pembahasan mencakup pengujian kendala \(x\le My\), pemilihan \(M\) dari batas atas variabel, dan pengaruhnya pada relaksasi LP. Pembahasan tidak mencakup penurunan formulasi Big-M untuk kendala logika lain atau teknik penyelesaian model.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 8.B dan mengantar ke Subbab 8.D; Sumber: Wolsey (2020), Bab 1 (aktivasi biaya tetap Big-M).</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap titik relaksasi $(2{,}5;\,4{,}5)$ sebagai solusi akhir tanpa memeriksa syarat integritas. Titik itu memenuhi batas sumber daya, tetapi bukan solusi yang layak ketika jumlah rak arsip dan lemari harus berupa bilangan bulat.</p>
+<p>Kesalahan yang sering terjadi ialah menetapkan \(M\) tanpa menurunkannya dari batas model, menganggap nilai \(M\) yang lebih besar selalu aman tanpa konsekuensi, atau memeriksa pasangan hanya saat \(y\) bernilai biner dan mengabaikan nilai pecahan dalam relaksasi LP. Pastikan pula bahwa \(x\le My\) benar-benar terpenuhi, bukan sekadar bahwa \(x\) dan \(y\) berada dalam rentang masing-masing.</p>
 </details>
 
 <details><summary><h3>D. Menyimpulkan</h3></summary>
-<p><strong>Brief:</strong> Subbab ini merangkum analisis produksi rak arsip dan lemari dengan batas sumber daya 21 dan 19, lalu membandingkan hasil kontinu dengan solusi yang memenuhi syarat bilangan bulat.</p>
+<p><strong>Brief:</strong> Menetapkan keputusan buka atau tutup melalui perbandingan laba bersih, lalu melaporkan volume optimal yang konsisten dengan keputusan tersebut.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menilai solusi model rak arsip dan lemari setelah syarat keutuhan unit diterapkan, termasuk mengenali solusi optimal bernilai 70, yang salah satunya dicapai pada pasangan (1, 6).</p>
+<p>Mahasiswa mampu menentukan nilai optimal variabel pengaktifan \(y^*\) dan volume \(x^*\) dengan membandingkan laba bersih saat fasilitas dibuka dan saat ditutup.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Setiap unit rak arsip maupun lemari menyumbang 10 pada fungsi objektif.</li><li>Batas penggunaan sumber daya dinyatakan oleh $4x+2y\le 21$ dan $x+3y\le 19$.</li><li>Selisih nilai optimum kontinu dan bulat adalah 10, atau 14,29% jika dihitung terhadap nilai optimum bulat.</li></ul>
+<ul><li>Laba bersih operasi terbuka setelah dikurangi biaya tetap.</li><li>Perbandingan laba bersih operasi terbuka dengan laba saat tutup.</li><li>Penafsiran pasangan keputusan optimal \((y^*,x^*)\).</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Variabel $x_{8D},y_{8D}\in\mathbb{Z}_{\ge 0}$ menyatakan jumlah rak arsip dan lemari. Batas kanan kendala dirangkum dalam $b_{8D}=(21,19)$.</p>
+<p>Misalkan \(y\in\{0,1\}\) menyatakan status operasi, dengan \(y=1\) berarti buka dan \(y=0\) berarti tutup; \(x\) adalah volume produksi; \(p\) harga jual per unit; \(c\) biaya variabel per unit; \(F\) biaya tetap; dan \(U\) kapasitas maksimum. Kendala aktivasi \(0\le x\le Uy\) memaksa \(x=0\) saat tutup. Laba bersihnya \(\pi(x,y)=(p-c)x-Fy\).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Maksimalkan $Z=10x+10y$ dengan kedua kendala sumber daya tersebut. Relaksasi kontinu mencapai $(2{,}5;\,5{,}5)$ dengan $Z=80$. Setelah nilai variabel dibatasi pada bilangan bulat tak negatif, solusi optimal bernilai $Z^*_{8D}=70$; pasangan $(1,6)$ merupakan salah satu pencapainya. Pada pasangan ini, sisa kapasitas masing-masing sumber daya adalah $(5,0)$.</p>
+<p>Hitung laba terbaik saat buka, \(\pi_{\text{buka}}^*=\max_{0\le x\le U}\{(p-c)x-F\}\), lalu bandingkan dengan laba saat tutup, \(\pi_{\text{tutup}}=0\). Jika \(\pi_{\text{buka}}^*>0\), pilih \(y^*=1\) dan \(x^*\in\arg\max_{0\le x\le U}(p-c)x\). Jika \(\pi_{\text{buka}}^*<0\), pilih \(y^*=0,\ x^*=0\). Jika kedua laba sama, kedua keputusan sama-sama optimal; kebijakan pemecah seri dapat menetapkan tutup. Untuk \(p>c\), volume terbaik saat buka adalah \(U\); untuk \(p\le c\), volume terbaik saat buka adalah \(0\).</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (8D): Titik relaksasi $(2{,}5;\,5{,}5)$ menghasilkan nilai 80, tetapi jumlah unit pecahan tidak memenuhi syarat integritas. Pasangan bulat $(1,6)$ layak dan bernilai 70; selisih kedua nilai itu 10 atau 14,29% dari 70.</li><li>Latihan (8D): Bandingkan $(1,6)$ dengan kandidat layak $(0,6)$. Kunci: kandidat bernilai 60, lebih rendah 10; pada $(1,6)$, sisa kapasitas adalah $(5,0)$.</li></ul>
+<ul><li>Contoh: \(p=12,\ c=7,\ F=20,\ U=10\). Jika buka, volume terbaik \(x=10\) dan laba bersih \(=(12-7)(10)-20=30\). Jika tutup, laba \(0\). Maka \(y^*=1,\ x^*=10\).</li><li>Latihan: \(p=9,\ c=6,\ F=18,\ U=8\). Tentukan keputusan dan volume optimal dengan membandingkan laba bersih. Kunci: Laba buka \(=(9-6)(8)-18=6\), sedangkan laba tutup \(=0\); jadi \(y^*=1,\ x^*=8\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 8D dibatasi pada penarikan kesimpulan untuk kendala syarat pengaktifan. Formulasi nonlinier dibahas dalam Buku 22.</p>
+<p>Pembahasan mengasumsikan satu produk, parameter tetap, kapasitas \(U\), dan tidak ada kendala lain yang mengubah laba. Biaya tetap hanya timbul jika operasi dibuka.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 8.C dan mengantar ke Subbab 8.E; Sumber: Wolsey (2020), Bab 1 (aktivasi biaya tetap Big-M).</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap $(2{,}5;\,5{,}5)$ sebagai jawaban akhir tanpa memeriksa bahwa jumlah rak arsip dan lemari harus berupa bilangan bulat tak negatif.</p>
+<p>Membandingkan pendapatan dengan biaya tetap tanpa mengurangkan biaya variabel, mengabaikan laba tutup sebesar nol, atau menetapkan \(x>0\) saat \(y=0\). Volume optimal harus berasal dari optimasi laba operasi terbuka, bukan ditentukan terpisah dari keputusan aktivasi.</p>
 </details>
 
-<details><summary><h3>E. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>E. Batas bawah model biaya tetap sewa gedung</h3></summary>
 <p><strong>Brief:</strong> Menilai batas dan kelayakan cabang pada model biaya tetap untuk kontrak sewa gedung cabang.</p>
 <h4>Tujuan</h4>
 <p>Menentukan bagaimana batas peubah aktivasi memengaruhi kelayakan cabang dan nilai solusi, serta membedakan batas relaksasi dari solusi yang memenuhi syarat biner.</p>
@@ -931,86 +931,86 @@
 <p><strong>Catatan:</strong> Bab ini merumuskan syarat prasyarat logis antarproyek dalam bentuk pertaksamaan biner.</p>
 
 <details><summary><h3>A. Contoh kasus</h3></summary>
-<p><strong>Brief:</strong> Membahas contoh kasus pada studi tenda posko dan meja (kode 9A, plafon 19 dan 10).</p>
+<p><strong>Brief:</strong> Contoh pemodelan prasyarat pemilihan: keputusan memilih B mensyaratkan keputusan memilih A.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan contoh kasus untuk tenda posko dan meja hingga optimum bulat (3, 2) bernilai 32.</p>
+<p>Merumuskan hubungan urutan atau prasyarat logis antara dua pilihan biner sebagai kendala program linear biner.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (6; 7) bagi tenda posko dan meja.</li><li>Dua kendala sumber daya ditulis $3x+5y\le 19$ serta $2x+2y\le 10$.</li><li>Evaluasi celah integritas menghasilkan selisih $0$ ($0\%$).</li></ul>
+<ul><li>Arti implikasi: jika B dipilih, A harus dipilih.</li><li>Representasi keputusan dengan variabel biner.</li><li>Terjemahan implikasi menjadi pertaksamaan linear.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{9A}, y_{9A} \in \mathbb{Z}_{\ge 0}$ mencatat unit tenda posko dan meja; vektor batas kanan $b_{9A}=(19,10)$.</p>
+<p>Misalkan y_A = 1 jika A dipilih dan y_A = 0 jika tidak; y_B didefinisikan serupa. Prasyarat “B hanya boleh dipilih jika A dipilih” berarti y_B = 1 mengharuskan y_A = 1, dengan y_A, y_B ∈ {0,1}.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=6x+7y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{9A}=32$; (4) Cek sisa (0; 0).</p>
+<p>Formulasikan kendala y_B ≤ y_A. Jika y_B = 1, kendala memaksa y_A = 1. Jika y_B = 0, kedua nilai y_A memenuhi kendala. Dengan demikian, pasangan (y_A, y_B) yang diizinkan adalah (0,0), (1,0), dan (1,1); pasangan (0,1) dilarang. Tetapkan variabel biner, identifikasi pilihan yang menjadi prasyarat, lalu tambahkan pertaksamaan tersebut ke model.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (9A): Model tenda posko dan meja memberi titik LP $(3;\,2)\Rightarrow 32$ dan optimum bulat $(3,\,2)\Rightarrow 32$ (celah $0$ / $0\%$).</li><li>Latihan (9A): Bandingkan titik optimum $(3,\,2)$ dengan kandidat layak $(2,\,2)$. Kunci: nilai kandidat 26 (lebih rendah 6); sisa optimum (0; 0).</li></ul>
+<ul><li>Contoh: A adalah studi kelayakan dan B adalah pembangunan fasilitas. Jika B dibangun, studi A harus dipilih. Modelkan dengan y_B ≤ y_A. Keputusan (y_A, y_B) = (0,1) tidak layak karena 1 ≤ 0 salah; keputusan (1,1) layak karena 1 ≤ 1 benar.</li><li>Latihan: C hanya boleh dipilih jika D dipilih. Gunakan y_C dan y_D sebagai variabel biner. Kunci: y_C ≤ y_D, dengan y_C, y_D ∈ {0,1}.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 9A berada pada contoh kasus (kendala urutan pemilihan); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membahas satu prasyarat searah antara dua pilihan biner. Kendala biaya, kapasitas, dan hubungan logis yang lebih kompleks tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Bab 8 dan mengantar ke Subbab 9.B; Sumber: Winston (2004), Bab 9 (kendala prasyarat logis).</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira titik LP yang kebetulan bulat $(3,\,2)$ pada 9A menjamin pembulatan selalu sah saat batas $b$ berubah.</p>
+<p>Membalik pertaksamaan menjadi y_A ≤ y_B, yang justru menyatakan bahwa pemilihan A mensyaratkan B. Kendala y_B ≤ y_A tidak mewajibkan A dipilih setiap kali A tersedia; kendala itu hanya melarang B dipilih tanpa A.</p>
 </details>
 
 <details><summary><h3>B. Memeriksa hasil</h3></summary>
-<p><strong>Brief:</strong> Membahas memeriksa hasil pada studi tenda posko dan meja (kode 9B, plafon 21 dan 13).</p>
+<p><strong>Brief:</strong> Subbab ini menetapkan cara memeriksa hasil pemilihan fase proyek terhadap prasyarat urutan A → B → C menggunakan variabel biner dan uji kelayakan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan memeriksa hasil untuk tenda posko dan meja hingga optimum bulat (2, 3) bernilai 47.</p>
+<p>Peserta dapat menguji apakah kombinasi fase terpilih memenuhi prasyarat, membedakan hasil layak dari hasil yang melanggar, dan menelusuri kendala yang menyebabkan pelanggaran.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (7; 11) bagi tenda posko dan meja.</li><li>Dua kendala sumber daya ditulis $3x+5y\le 21$ serta $2x+2y\le 13$.</li><li>Evaluasi celah integritas menghasilkan selisih $1{,}5$ ($3{,}19\%$).</li></ul>
+<ul><li>Penerjemahan urutan fase menjadi kendala logis.</li><li>Pemeriksaan kombinasi nilai biner dan identifikasi pelanggaran prasyarat.</li><li>Validasi hasil terhadap seluruh hubungan berurutan dalam proyek.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{9B}, y_{9B} \in \mathbb{Z}_{\ge 0}$ mencatat unit tenda posko dan meja; vektor batas kanan $b_{9B}=(21,13)$.</p>
+<p>Misalkan \(y_A,y_B,y_C\in\{0,1\}\), dengan nilai 1 menandakan fase dipilih dan 0 menandakan fase tidak dipilih. Urutan A → B → C berarti fase B hanya boleh dipilih jika A dipilih, sedangkan C hanya boleh dipilih jika B dipilih. Prasyarat tersebut ditulis \(y_B\leq y_A\) dan \(y_C\leq y_B\).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=7x+11y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{9B}=47$; (4) Cek sisa (0; 3).</p>
+<p>Untuk memeriksa hasil, substitusikan nilai biner ke setiap kendala prasyarat. Hasil layak jika seluruh pertaksamaan terpenuhi; jika satu saja gagal, kombinasi itu melanggar urutan. Pada pasangan A dan B, uji \(y_B\leq y_A\) menghasilkan empat kemungkinan berikut: <table><thead><tr><th>\(y_A\)</th><th>\(y_B\)</th><th>Uji</th><th>Status</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0 ≤ 0</td><td>Sah</td></tr><tr><td>0</td><td>1</td><td>1 ≤ 0</td><td>Melanggar prasyarat</td></tr><tr><td>1</td><td>0</td><td>0 ≤ 1</td><td>Sah</td></tr><tr><td>1</td><td>1</td><td>1 ≤ 1</td><td>Sah</td></tr></tbody></table> Pemeriksaan fase C dilakukan terpisah dengan \(y_C\leq y_B\).</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (9B): Model tenda posko dan meja memberi titik LP $(5{,}75;\,0{,}75)\Rightarrow 48{,}5$ dan optimum bulat $(2,\,3)\Rightarrow 47$ (celah $1{,}5$ / $3{,}19\%$).</li><li>Latihan (9B): Bandingkan titik optimum $(2,\,3)$ dengan kandidat layak $(1,\,3)$. Kunci: nilai kandidat 40 (lebih rendah 7); sisa optimum (0; 3).</li></ul>
+<ul><li>Contoh: Proyek memiliki fase A (perancangan), B (pembangunan), dan C (pengujian), dengan urutan A → B → C. Untuk hasil \((y_A,y_B,y_C)=(1,1,0)\), diperoleh \(1\leq1\) dan \(0\leq1\); kedua prasyarat terpenuhi, sehingga hasil sah. Jika hasilnya \((0,1,0)\), kendala \(y_B\leq y_A\) menjadi \(1\leq0\), sehingga hasil melanggar prasyarat.</li><li>Latihan: Periksa hasil \((y_A,y_B,y_C)=(1,0,1)\) terhadap urutan A → B → C. Kunci: Melanggar; \(y_C\leq y_B\) menjadi \(1\leq0\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 9B berada pada memeriksa hasil (kendala urutan pemilihan); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan terbatas pada validasi kendala prasyarat deterministik dengan variabel biner. Biaya, durasi, kapasitas, ketidakpastian, dan optimasi jadwal tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 9.A dan mengantar ke Subbab 9.C; Sumber: Winston (2004), Bab 9 (kendala prasyarat logis).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(5{,}75;\,0{,}75)$ pada 9B sebagai solusi akhir tanpa uji kelayakan tenda posko dan meja.</p>
+<p>Menganggap \(y_A\leq y_B\) sebagai kendala yang benar untuk urutan A sebelum B; pertaksamaan itu justru dapat mewajibkan B ketika A dipilih. Kekeliruan lain ialah memeriksa \(y_B\leq y_A\) tetapi melewatkan kendala \(y_C\leq y_B\).</p>
 </details>
 
 <details><summary><h3>C. Menyimpulkan</h3></summary>
-<p><strong>Brief:</strong> Membahas menyimpulkan pada studi tenda posko dan meja (kode 9C, plafon 23 dan 16).</p>
+<p><strong>Brief:</strong> Menutup analisis kendala urutan pemilihan dengan menguji solusi kandidat terhadap prasyarat dan ketergantungan ganda.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan menyimpulkan untuk tenda posko dan meja hingga optimum bulat (6, 1) bernilai 57.</p>
+<p>Menentukan apakah solusi kandidat memenuhi kedua kendala logis sebelum solusi dinyatakan layak.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (8; 9) bagi tenda posko dan meja.</li><li>Dua kendala sumber daya ditulis $3x+5y\le 23$ serta $2x+2y\le 16$.</li><li>Evaluasi celah integritas menghasilkan selisih $4{,}3333$ ($7{,}6\%$).</li></ul>
+<ul><li>Uji prasyarat B terhadap A melalui \(y_B \leq y_A\).</li><li>Uji ketergantungan C pada A dan B melalui \(y_C \leq y_A+y_B\).</li><li>Nyatakan kandidat layak hanya jika seluruh kendala terpenuhi.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{9C}, y_{9C} \in \mathbb{Z}_{\ge 0}$ mencatat unit tenda posko dan meja; vektor batas kanan $b_{9C}=(23,16)$.</p>
+<p>Variabel biner \(y_A,y_B,y_C\in\{0,1\}\) bernilai 1 jika pilihan terkait diambil dan 0 jika tidak. Kendala \(y_B \leq y_A\) mensyaratkan A dipilih apabila B dipilih. Kendala \(y_C \leq y_A+y_B\) mensyaratkan sedikitnya satu dari A atau B dipilih apabila C dipilih.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=8x+9y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{9C}=57$; (4) Cek sisa (0; 2).</p>
+<p>Untuk setiap kandidat, substitusikan nilai variabel ke kedua pertaksamaan. Contoh, kandidat \((y_A,y_B,y_C)=(1,1,1)\) menghasilkan \(1\leq1\) dan \(1\leq1+1=2\); keduanya benar, sehingga kandidat layak terhadap kendala ini. Jika satu pertaksamaan saja tidak terpenuhi, kandidat tidak layak.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (9C): Model tenda posko dan meja memberi titik LP $(7{,}6667;\,0)\Rightarrow 61{,}3333$ dan optimum bulat $(6,\,1)\Rightarrow 57$ (celah $4{,}3333$ / $7{,}6\%$).</li><li>Latihan (9C): Bandingkan titik optimum $(6,\,1)$ dengan kandidat layak $(5,\,1)$. Kunci: nilai kandidat 49 (lebih rendah 8); sisa optimum (0; 2).</li></ul>
+<ul><li>Contoh: Untuk \((y_A,y_B,y_C)=(1,1,1)\), kedua kendala terpenuhi: \(1\leq1\) dan \(1\leq2\).</li><li>Latihan: Uji kandidat \((y_A,y_B,y_C)=(0,1,1)\). Kunci: Tidak layak; \(y_B\leq y_A\) menjadi \(1\leq0\), yang salah, meskipun \(y_C\leq y_A+y_B\) menjadi \(1\leq1\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 9C berada pada menyimpulkan (kendala urutan pemilihan); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membatasi pemeriksaan pada dua kendala yang tercantum; kelayakan terhadap kendala lain dan optimalitas tujuan tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 9.B dan mengantar ke Subbab 9.D; Sumber: Winston (2004), Bab 9 (kendala prasyarat logis).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(7{,}6667;\,0)$ pada 9C sebagai solusi akhir tanpa uji kelayakan tenda posko dan meja.</p>
+<p>Menganggap \(y_C\leq y_A+y_B\) mensyaratkan A dan B sekaligus. Untuk variabel biner, kendala tersebut hanya mensyaratkan sekurang-kurangnya satu dari keduanya dipilih saat C dipilih. Kesalahan lain ialah memeriksa satu pertaksamaan saja lalu menyatakan kandidat layak.</p>
 </details>
 
 <details><summary><h3>D. Mencatat hasil</h3></summary>
-<p><strong>Brief:</strong> Membahas mencatat hasil pada studi tenda posko dan meja (kode 9D, plafon 25 dan 19).</p>
+<p><strong>Brief:</strong> Mencatat dan memeriksa urutan proyek terpilih setelah kendala prasyarat dan anggaran diterapkan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan mencatat hasil untuk tenda posko dan meja hingga optimum bulat (8, 0) bernilai 72.</p>
+<p>Menyimpulkan urutan pemilihan proyek optimal dengan memastikan setiap prasyarat dipenuhi dan jumlah biaya tidak melampaui anggaran.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (9; 13) bagi tenda posko dan meja.</li><li>Dua kendala sumber daya ditulis $3x+5y\le 25$ serta $2x+2y\le 19$.</li><li>Evaluasi celah integritas menghasilkan selisih $3$ ($4{,}17\%$).</li></ul>
+<ul><li>Pencatatan proyek terpilih beserta urutannya, biaya, dan nilai manfaat.</li><li>Pemeriksaan prasyarat melalui posisi proyek pendahulu sebelum proyek yang bergantung padanya.</li><li>Verifikasi anggaran dan perbandingan nilai manfaat untuk menetapkan solusi optimal.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{9D}, y_{9D} \in \mathbb{Z}_{\ge 0}$ mencatat unit tenda posko dan meja; vektor batas kanan $b_{9D}=(25,19)$.</p>
+<p>Untuk proyek \(i\), \(c_i\) menyatakan biaya dan \(v_i\) menyatakan manfaat. Urutan terpilih ditulis \(\pi=(i_1,\ldots,i_k)\). Jika \(i\prec j\), proyek \(i\) wajib mendahului proyek \(j\). Anggaran maksimum dinyatakan dengan \(B\).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=9x+13y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{9D}=72$; (4) Cek sisa (1; 3).</p>
+<p>Catat urutan \(\pi\), lalu hitung biaya total \(C(\pi)=\sum_{i\in\pi}c_i\) dan manfaat total \(V(\pi)=\sum_{i\in\pi}v_i\). Terima urutan hanya jika \(C(\pi)\le B\) dan setiap relasi prasyarat \(i\prec j\) dipenuhi. Di antara urutan yang layak, pilih yang memaksimalkan \(V(\pi)\); laporkan urutan, biaya total, manfaat total, serta pemeriksaan kendalanya.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (9D): Model tenda posko dan meja memberi titik LP $(8{,}3333;\,0)\Rightarrow 75$ dan optimum bulat $(8,\,0)\Rightarrow 72$ (celah $3$ / $4{,}17\%$).</li><li>Latihan (9D): Bandingkan titik optimum $(8,\,0)$ dengan kandidat layak $(7,\,0)$. Kunci: nilai kandidat 63 (lebih rendah 9); sisa optimum (1; 3).</li></ul>
+<ul><li>Contoh: Anggaran \(B=8\). Proyek A berbiaya 3 dan bernilai 5; B berbiaya 2 dan bernilai 3; C berbiaya 4 dan bernilai 8 serta mensyaratkan A; D berbiaya 3 dan bernilai 6 serta mensyaratkan B. Urutan A, B, D memenuhi prasyarat, memakai biaya \(3+2+3=8\), dan menghasilkan manfaat \(5+3+6=14\). Kombinasi A, B, C berbiaya 9 sehingga tidak layak; A, C bernilai 13, B, D bernilai 9, dan A, B bernilai 8. Maka A, B, D optimal; urutan B, A, D memberi hasil setara.</li><li>Latihan: Dengan data contoh, catat biaya dan manfaat urutan B, D, lalu tentukan apakah urutan itu layak. Kunci: Layak; B mendahului D, biaya \(2+3=5\le8\), dan manfaat \(3+6=9\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 9D berada pada mencatat hasil (kendala urutan pemilihan); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membatasi pembahasan pada pencatatan dan verifikasi solusi proyek yang telah dibandingkan. Pemodelan prasyarat dan pencarian solusi dibahas pada subbab terkait, bukan dikembangkan sebagai algoritme optimasi tersendiri.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 9.C dan mengantar ke Subbab 9.E; Sumber: Winston (2004), Bab 9 (kendala prasyarat logis).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(8{,}3333;\,0)$ pada 9D sebagai solusi akhir tanpa uji kelayakan tenda posko dan meja.</p>
+<p>Mencatat himpunan proyek tanpa urutan sehingga prasyarat tidak dapat diperiksa; menjumlahkan biaya atau manfaat secara keliru; serta menyebut solusi optimal tanpa membandingkannya dengan kombinasi layak lain.</p>
 </details>
 
-<details><summary><h3>E. Latihan menulis kendala biner</h3></summary>
+<details><summary><h3>E. Kendala urutan audit dan migrasi server</h3></summary>
 <p><strong>Brief:</strong> Subbab 9.E melatih perumusan kendala biner untuk menyatakan urutan kegiatan dan mengaktifkan kegiatan bersyarat. Contoh utama mengatur audit fase A, audit fase B, lalu migrasi server.</p>
 <h4>Tujuan</h4>
 <p>Mahasiswa mampu menulis kendala logis dalam model biner, menghubungkan keputusan pelaksanaan dengan waktu mulai kegiatan, serta memilih konstanta relaksasi yang cukup besar tetapi terikat pada horizon jadwal.</p>
@@ -1056,66 +1056,66 @@
 </details>
 
 <details><summary><h3>B. Memeriksa hasil</h3></summary>
-<p><strong>Brief:</strong> Membahas memeriksa hasil pada studi portofolio proyek TI (kode 10B, plafon 10 dan 20).</p>
+<p><strong>Brief:</strong> Subbab ini memeriksa kelayakan dan nilai solusi pada model ransel biner 0-1 dengan batas anggaran.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan memeriksa hasil untuk portofolio proyek TI hingga optimum bulat (0, 5) bernilai 60.</p>
+<p>Menilai kandidat pilihan proyek dengan menguji batas anggaran dan menghitung nilai totalnya, lalu membandingkan kandidat yang layak.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (6; 12) bagi portofolio proyek TI.</li><li>Dua kendala sumber daya ditulis $2x+1y\le 10$ serta $3x+4y\le 20$.</li><li>Evaluasi celah integritas menghasilkan selisih $0$ ($0\%$).</li></ul>
+<ul><li>Representasi keputusan proyek menggunakan variabel biner.</li><li>Pengujian kelayakan berdasarkan total biaya dan anggaran.</li><li>Perbandingan nilai kandidat layak untuk memeriksa solusi terbaik.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{10B}, y_{10B} \in \mathbb{Z}_{\ge 0}$ mencatat unit portofolio proyek TI; vektor batas kanan $b_{10B}=(10,20)$.</p>
+<p>Untuk proyek ke-i, y<sub>i</sub> = 1 berarti proyek dipilih dan y<sub>i</sub> = 0 berarti tidak dipilih. Biaya proyek adalah c = (4, 5, 3, 6), nilainya v = (40, 48, 28, 55), dan anggaran B = 10. Kandidat y layak jika ∑c<sub>i</sub>y<sub>i</sub> ≤ 10; nilai kandidat dihitung dengan ∑v<sub>i</sub>y<sub>i</sub>.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=6x+12y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{10B}=60$; (4) Cek sisa (5; 0).</p>
+<p>Untuk setiap kandidat biner, hitung C(y) = 4y<sub>1</sub> + 5y<sub>2</sub> + 3y<sub>3</sub> + 6y<sub>4</sub> dan V(y) = 40y<sub>1</sub> + 48y<sub>2</sub> + 28y<sub>3</sub> + 55y<sub>4</sub>. Terima kandidat sebagai layak hanya jika C(y) ≤ 10; bandingkan V(y) di antara kandidat layak. Misalnya, (1,0,0,1) memiliki C = 4 + 6 = 10 dan V = 40 + 55 = 95; (0,1,1,0) memiliki C = 5 + 3 = 8 dan V = 48 + 28 = 76; (1,1,0,0) memiliki C = 4 + 5 = 9 dan V = 40 + 48 = 88; sedangkan (0,1,0,1) memiliki C = 5 + 6 = 11 sehingga tidak layak. Di antara kandidat layak tersebut, (1,0,0,1) memberi nilai tertinggi, yaitu 95.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (10B): Model portofolio proyek TI memberi titik LP $(0;\,5)\Rightarrow 60$ dan optimum bulat $(0,\,5)\Rightarrow 60$ (celah $0$ / $0\%$).</li><li>Latihan (10B): Bandingkan titik optimum $(0,\,5)$ dengan kandidat layak $(0,\,4)$. Kunci: nilai kandidat 48 (lebih rendah 12); sisa optimum (5; 0).</li></ul>
+<ul><li>Contoh: Kandidat (1,0,0,1) memenuhi anggaran tepat sebesar 10 dan menghasilkan nilai 95. Kandidat (0,1,0,1) bernilai 103, tetapi biayanya 11 sehingga harus ditolak.</li><li>Latihan: Periksa kandidat (0,1,1,0) dan (1,1,0,0). Tentukan biaya, nilai, dan kandidat yang lebih baik. Kunci: Biayanya berturut-turut 8 dan 9; nilainya 76 dan 88. Keduanya layak, dan (1,1,0,0) lebih baik.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 10B berada pada memeriksa hasil (model pemilihan proyek terbatas anggaran); model nonlinier dibahas pada Buku 22.</p>
+<p>Bahasan dibatasi pada pemeriksaan kandidat biner dengan biaya, nilai, dan anggaran yang telah ditetapkan. Pembuktian optimalitas melalui enumerasi seluruh kombinasi dan metode penyelesaian lain tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 10.A dan mengantar ke Subbab 10.C; Sumber: Nemhauser & Wolsey (1999), Bab I.1 (model ransel biner 0-1).</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira titik LP yang kebetulan bulat $(0,\,5)$ pada 10B menjamin pembulatan selalu sah saat batas $b$ berubah.</p>
+<p>Menganggap nilai tinggi cukup untuk menerima kandidat tanpa menguji anggaran; menjumlahkan biaya atau nilai proyek yang tidak dipilih; dan memperlakukan variabel biner seolah-olah dapat mengambil nilai pecahan.</p>
 </details>
 
 <details><summary><h3>C. Menyimpulkan</h3></summary>
-<p><strong>Brief:</strong> Membahas menyimpulkan pada studi portofolio proyek TI (kode 10C, plafon 12 dan 23).</p>
+<p><strong>Brief:</strong> Menutup pembahasan model ransel biner 0-1 dengan memeriksa kelayakan solusi, menghitung nilai total, dan membandingkan hasil optimasi dengan heuristik rasio nilai terhadap biaya.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan menyimpulkan untuk portofolio proyek TI hingga optimum bulat (1, 5) bernilai 57.</p>
+<p>Pembaca dapat memverifikasi kendala anggaran dan nilai solusi, lalu menjelaskan mengapa pemilihan berdasarkan rasio belum tentu menghasilkan nilai maksimum.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (7; 10) bagi portofolio proyek TI.</li><li>Dua kendala sumber daya ditulis $2x+1y\le 12$ serta $3x+4y\le 23$.</li><li>Evaluasi celah integritas menghasilkan selisih $0{,}5$ ($0{,}88\%$).</li></ul>
+<ul><li>Uji kelayakan pilihan proyek melalui kendala anggaran.</li><li>Hitung nilai total pilihan dan bandingkan dengan solusi optimal.</li><li>Evaluasi heuristik rasio nilai/biaya sebagai pembanding, bukan pengganti pembuktian optimalitas.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{10C}, y_{10C} \in \mathbb{Z}_{\ge 0}$ mencatat unit portofolio proyek TI; vektor batas kanan $b_{10C}=(12,23)$.</p>
+<p>Untuk proyek \(i=1,\ldots,4\), \(x_i\in\{0,1\}\) menyatakan apakah proyek dipilih. Biaya \(c=(4,5,3,6)\), nilai \(v=(40,48,28,55)\), dan anggaran \(B=10\). Model memaksimumkan \(\sum_i v_i x_i\) dengan kendala \(\sum_i c_i x_i\leq B\).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=7x+10y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{10C}=57$; (4) Cek sisa (5; 0).</p>
+<p>Untuk setiap pilihan, hitung \(C=\sum_i c_i x_i\) dan \(V=\sum_i v_i x_i\); pilihan layak jika \(C\leq10\). Urutan rasio \(v_i/c_i\) ialah \(10,\ 9{,}6,\ 28/3\approx9{,}33,\ 55/6\approx9{,}17\). Heuristik yang memeriksa urutan tersebut dan mengambil proyek selama anggaran masih cukup memilih proyek 1 dan 2: \(C=4+5=9\leq10\), \(V=40+48=88\). Namun, proyek 1 dan 4 memberi \(C=4+6=10\) dan \(V=40+55=95\); pilihan ini layak dan lebih bernilai. Pemeriksaan seluruh pasangan menunjukkan nilai maksimum 95 dicapai oleh proyek 1 dan 4.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (10C): Model portofolio proyek TI memberi titik LP $(0;\,5{,}75)\Rightarrow 57{,}5$ dan optimum bulat $(1,\,5)\Rightarrow 57$ (celah $0{,}5$ / $0{,}88\%$).</li><li>Latihan (10C): Bandingkan titik optimum $(1,\,5)$ dengan kandidat layak $(0,\,5)$. Kunci: nilai kandidat 50 (lebih rendah 7); sisa optimum (5; 0).</li></ul>
+<ul><li>Contoh: Vektor pilihan \((1,0,0,1)\) menghasilkan biaya \(4+6=10\) dan nilai \(40+55=95\). Karena biayanya tidak melebihi anggaran, pilihan ini layak.</li><li>Latihan: Uji pilihan proyek 2 dan 3 terhadap anggaran, lalu hitung nilainya. Kunci: Biaya \(5+3=8\leq10\), sehingga layak; nilainya \(48+28=76\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 10C berada pada menyimpulkan (model pemilihan proyek terbatas anggaran); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membatasi pembahasan pada verifikasi solusi contoh dan perbandingan dengan heuristik rasio; tidak membahas algoritma umum atau bukti formal optimalitas untuk semua instans.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 10.B dan mengantar ke Subbab 10.D; Sumber: Nemhauser & Wolsey (1999), Bab I.1 (model ransel biner 0-1).</p>
+<p>Melanjutkan Subbab 10.B dan mengantar ke Subbab 10.D; Sumber: Nemhauser &amp; Wolsey (1999), Bab I.1 (model ransel biner 0-1).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(0;\,5{,}75)$ pada 10C sebagai solusi akhir tanpa uji kelayakan portofolio proyek TI.</p>
+<p>Menganggap urutan rasio selalu menghasilkan solusi optimal, menerima pilihan yang melampaui anggaran, atau menghitung nilai tanpa menjumlahkan kontribusi setiap proyek terpilih.</p>
 </details>
 
 <details><summary><h3>D. Mencatat hasil</h3></summary>
-<p><strong>Brief:</strong> Subbab 10.D mencatat hasil model portofolio proyek TI berkode 10D dengan batas sumber daya 14 dan 26, termasuk perbandingan solusi relaksasi dan solusi bulat.</p>
+<p><strong>Brief:</strong> Subbab ini menetapkan cara mencatat dan memeriksa keluaran model ransel biner, lalu membandingkan portofolio optimal dengan pilihan hasil heuristik serakah.</p>
 <h4>Tujuan</h4>
-<p>Pembaca mampu menentukan dan melaporkan solusi bulat terbaik untuk portofolio proyek TI, yaitu $(x,y)=(2,5)$ dengan nilai objektif 86.</p>
+<p>Mahasiswa mampu menuliskan solusi optimal beserta nilai, pemakaian anggaran, dan sisa anggarannya, serta menjelaskan selisih hasilnya dari heuristik serakah.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Kontribusi objektif setiap unit proyek dinyatakan dengan koefisien 8 untuk $x$ dan 14 untuk $y$.</li><li>Pemakaian sumber daya dibatasi oleh $2x+y\le 14$ dan $3x+4y\le 26$.</li><li>Selisih nilai relaksasi linear dan solusi bulat adalah 5, setara dengan sekitar 5,81% dari nilai solusi bulat.</li></ul>
+<ul><li>Format pencatatan vektor keputusan, nilai portofolio, biaya, dan sisa anggaran.</li><li>Portofolio optimal y*=(1,0,0,1), bernilai 95, dengan sisa anggaran 0.</li><li>Perbandingan dengan pilihan serakah y1+y2 yang berbiaya 9 dan bernilai 88.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Variabel $x_{10D},y_{10D}\in\mathbb{Z}_{\ge 0}$ menyatakan jumlah unit proyek dalam portofolio TI. Batas sumber daya ditulis sebagai vektor $b_{10D}=(14,26)$.</p>
+<p>Untuk proyek ke-i, y_i∈{0,1} menyatakan apakah proyek dipilih. Vektor y mencatat seluruh keputusan, V(y) menyatakan nilai portofolio, B anggaran, dan C(y) biaya total. Sisa anggaran dihitung sebagai B−C(y).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Formulasikan $\max Z=8x+14y$ dengan kendala $2x+y\le14$, $3x+4y\le26$, serta $x,y\in\mathbb{Z}_{\ge0}$. Tentukan titik optimum relaksasi linear, lalu bandingkan kandidat yang memenuhi syarat bilangan bulat untuk memperoleh $Z^*_{10D}=86$ pada $(2,5)$. Selisih nilai terhadap relaksasi adalah $91-86=5$; jika dibagi nilai bulat 86, persentasenya sekitar $5{,}81\%$. Sisa sumber daya pada solusi optimum ialah $(5,0)$.</p>
+<p>Catat solusi sebagai (y*, V(y*), C(y*), B−C(y*)). Untuk data pada subbab ini, y*=(1,0,0,1), V(y*)=95, dan B−C(y*)=0. Pilihan serakah y1+y2 menggunakan biaya 9 dan menghasilkan nilai 88; karena 95&gt;88, pilihan itu tertinggal 7 satuan nilai dari optimum. Perbandingan ini menunjukkan bahwa urutan pemilihan berdasarkan rasio atau nilai lokal tidak menjamin nilai total terbesar.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh 10D: Relaksasi linear mencapai $(0;6{,}5)$ dengan nilai 91, sedangkan solusi bulat terbaik adalah $(2,5)$ dengan nilai 86. Selisihnya 5 atau sekitar $5{,}81\%$ jika dinormalisasi terhadap nilai bulat.</li><li>Latihan 10D: Bandingkan solusi optimum $(2,5)$ dengan kandidat layak $(1,5)$. Nilai kandidat adalah 78, lebih rendah 8; sisa sumber daya pada solusi optimum adalah $(5,0)$.</li></ul>
+<ul><li>Contoh: Catatan akhir model ialah y*=(1,0,0,1), nilai 95, dan sisa anggaran 0. Heuristik yang memilih y1+y2 memperoleh nilai 88 dengan biaya 9, sehingga selisih terhadap optimum adalah 95−88=7.</li><li>Latihan: Berapa selisih nilai portofolio optimal dan pilihan serakah? Kunci: 7.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 10D terbatas pada pencatatan hasil model pemilihan proyek dengan anggaran terbatas. Model nonlinier berada di luar cakupan dan dibahas dalam Buku 22.</p>
+<p>Subbab ini berfokus pada pencatatan dan interpretasi hasil. Pembuktian optimalitas, perancangan heuristik, dan analisis sensitivitas tidak dibahas di sini.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 10.C dan mengantar ke Subbab 10.E; Sumber: Nemhauser & Wolsey (1999), Bab I.1 (model ransel biner 0-1).</p>
+<p>Melanjutkan Subbab 10.C dan mengantar ke Subbab 10.E; Sumber: Nemhauser &amp; Wolsey (1999), Bab I.1 (model ransel biner 0-1).</p>
 <h4>Kesalahan umum</h4>
-<p>Menganggap titik pecahan $(0;6{,}5)$ sebagai pilihan portofolio akhir, padahal jumlah proyek harus bulat dan titik tersebut tidak memenuhi syarat integritas.</p>
+<p>Menganggap pilihan serakah pasti optimal, menyamakan biaya dengan nilai, atau mencatat sisa anggaran tanpa mengurangkan biaya dari anggaran. Periksa pula bahwa setiap komponen vektor keputusan biner dan bahwa nilai perbandingan menggunakan besaran yang sama.</p>
 </details>
 
-<details><summary><h3>E. Latihan menulis kendala biner</h3></summary>
+<details><summary><h3>E. Kendala biner portofolio riset pertanian</h3></summary>
 <p><strong>Brief:</strong> Subbab ini melatih perumusan kendala biner melalui seleksi portofolio riset pupuk, irigasi, dan sensor lahan dengan anggaran terbatas.</p>
 <h4>Tujuan</h4>
 <p>Merumuskan batas anggaran, syarat minimum, dan hubungan kebergantungan proyek sebagai pertidaksamaan linear berbasis peubah biner.</p>
@@ -1135,7 +1135,7 @@
 <p>Kesalahan yang perlu dihindari meliputi memasukkan biaya proyek yang tidak dipilih, membalik arah pertidaksamaan anggaran, dan menulis kebergantungan sebagai i ≤ s sehingga irigasi justru diwajibkan setiap kali sensor tidak dipilih.</p>
 </details>
 
-<details><summary><h3>F. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>F. Pemangkasan cabang dengan ransel fraksional</h3></summary>
 <p><strong>Brief:</strong> Menggunakan batas atas relaksasi knapsack fraksional untuk menilai apakah suatu cabang pencarian masih dapat mengungguli solusi bulat terbaik.</p>
 <h4>Tujuan</h4>
 <p>Menentukan kapan cabang pada model pemilihan proyek dapat dihentikan dengan membandingkan nilai maksimum relaksasinya dan nilai incumbent.</p>
@@ -1161,86 +1161,95 @@
 <p><strong>Catatan:</strong> Bab ini membakukan format tabel iterasi simpul, batas LP, status bulat, dan nilai petahana.</p>
 
 <details><summary><h3>A. Kolom simpul</h3></summary>
-<p><strong>Brief:</strong> Membahas kolom simpul pada studi pompa irigasi dan pipa (kode 11A, plafon 21 dan 9).</p>
+<p><strong>Brief:</strong> Subbab ini merinci kolom simpul dalam tabel cabang dan batas untuk mencatat relaksasi LP, batas nilai, status pemrosesan, dan nilai petahana.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan kolom simpul untuk pompa irigasi dan pipa hingga optimum bulat (3, 2) bernilai 37.</p>
+<p>Peserta mampu membaca dan mengisi kolom simpul secara konsisten saat menelusuri pohon cabang dan batas, serta membedakan nilai relaksasi LP dari nilai petahana.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (9; 5) bagi pompa irigasi dan pipa.</li><li>Dua kendala sumber daya ditulis $5x+3y\le 21$ serta $1x+2y\le 9$.</li><li>Evaluasi celah integritas menghasilkan selisih $0{,}8$ ($2{,}16\%$).</li></ul>
+<ul><li><strong>ID Simpul</strong> mengidentifikasi simpul dan posisinya dalam pohon; ID anak dapat mencantumkan ID induk atau tingkat percabangan.</li><li><strong>Kendala Tambahan</strong> merekam syarat yang dibentuk oleh percabangan dan ditambahkan pada kendala model asal.</li><li><strong>Solusi LP</strong> berisi solusi relaksasi pada simpul; <strong>Batas LP</strong> berisi nilai fungsi tujuan relaksasi yang menjadi batas bagi solusi integer di simpul itu.</li><li><strong>Status</strong> mencatat simpul sebagai Aktif, Terpangkas, atau Optimal; <strong>Nilai Petahana (incumbent)</strong> mencatat nilai terbaik dari solusi integer layak yang sudah ditemukan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{11A}, y_{11A} \in \mathbb{Z}_{\ge 0}$ mencatat unit pompa irigasi dan pipa; vektor batas kanan $b_{11A}=(21,9)$.</p>
+<p>Tabel cabang dan batas menata informasi tiap simpul dalam satu baris. Untuk maksimisasi, nilai relaksasi LP pada simpul \(i\), ditulis \(z_i^{LP}\), merupakan batas atas bagi nilai solusi integer di simpul tersebut. Nilai petahana \(z^*\) adalah nilai fungsi tujuan solusi integer layak terbaik yang telah ditemukan. Status Aktif berarti simpul belum diselesaikan; Terpangkas berarti simpul tidak perlu dikembangkan lagi; Optimal berarti solusi simpul telah memenuhi syarat optimalitas integer. Nilai petahana dapat diperbarui ketika ditemukan solusi integer yang lebih baik.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=9x+5y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{11A}=37$; (4) Cek sisa (0; 2).</p>
+<p>Untuk setiap simpul, salin kendala model asal, tambahkan Kendala Tambahan, lalu selesaikan relaksasi LP untuk memperoleh Solusi LP dan Batas LP. Pada masalah maksimisasi, pangkas simpul jika relaksasinya tak layak, solusinya integer, atau \(z_i^{LP}\le z^*\). Jika belum terpenuhi salah satu kondisi tersebut, tandai Aktif dan cabangkan variabel integer yang bernilai pecahan. Untuk minimisasi, batas relaksasi menjadi batas bawah dan aturan pembandingan disesuaikan. Perbarui Nilai Petahana hanya dari solusi integer layak.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (11A): Model pompa irigasi dan pipa memberi titik LP $(4{,}2;\,0)\Rightarrow 37{,}8$ dan optimum bulat $(3,\,2)\Rightarrow 37$ (celah $0{,}8$ / $2{,}16\%$).</li><li>Latihan (11A): Bandingkan titik optimum $(3,\,2)$ dengan kandidat layak $(2,\,2)$. Kunci: nilai kandidat 28 (lebih rendah 9); sisa optimum (0; 2).</li></ul>
+<ul><li>Contoh: Maksimalkan \(3x+2y\), dengan \(2x+y\le4\), \(x+2y\le4\), \(x,y\ge0\) dan integer. Pada relaksasi LP di simpul akar, solusi \((x,y)=(4/3,4/3)\) memberi Batas LP \(20/3\). Solusi integer layak \((2,0)\) memberi Nilai Petahana 6. Baris simpul dapat mencatat ID Simpul Akar, Kendala Tambahan “—”, Solusi LP \((4/3,4/3)\), Batas LP \(20/3\), Status Aktif, dan Nilai Petahana 6. Karena \(20/3>6\) dan solusi LP pecahan, simpul belum dapat dipangkas berdasarkan batas.</li><li>Latihan: Untuk simpul maksimisasi dengan Batas LP 8, solusi LP pecahan, dan Nilai Petahana 8, tentukan status simpul menurut aturan batas. Kunci: Terpangkas, sebab \(8\le8\); simpul tidak dapat menghasilkan nilai yang melampaui petahana.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 11A berada pada kolom simpul (tabel cabang dan batas); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membahas arti dan pengisian kolom tabel pada tiap simpul. Pemilihan variabel cabang, strategi penelusuran pohon, serta pembuktian optimalitas global dibahas di bagian lain.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Bab 10 dan mengantar ke Subbab 11.B; Sumber: Land & Doig (1960); Taha (2017), Bab 9 (tabel iterasi cabang-batas).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(4{,}2;\,0)$ pada 11A sebagai solusi akhir tanpa uji kelayakan pompa irigasi dan pipa.</p>
+<p>Menyamakan Batas LP dengan Nilai Petahana, mencatat batas tanpa menyebut arah optimisasi, atau memperbarui petahana memakai solusi pecahan. Kesalahan lain ialah menandai simpul Terpangkas hanya karena solusi LP pecahan; simpul seperti itu tetap perlu diperiksa terhadap batas dan kondisi pemangkasan lainnya.</p>
 </details>
 
 <details><summary><h3>B. Kolom batas</h3></summary>
-<p><strong>Brief:</strong> Membahas kolom batas pada studi pompa irigasi dan pipa (kode 11B, plafon 23 dan 12).</p>
+<p><strong>Brief:</strong> Subbab ini menjelaskan pencatatan batas relaksasi LP dan nilai petahana dalam tabel cabang-batas untuk masalah maksimisasi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan kolom batas untuk pompa irigasi dan pipa hingga optimum bulat (2, 4) bernilai 56.</p>
+<p>Pembaca mampu membedakan batas LP dari nilai petahana, memperbarui keduanya pada simpul bertahap, dan menggunakan perbandingannya untuk menentukan apakah simpul perlu dicabangkan atau dapat dipangkas.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (10; 9) bagi pompa irigasi dan pipa.</li><li>Dua kendala sumber daya ditulis $5x+3y\le 23$ serta $1x+2y\le 12$.</li><li>Evaluasi celah integritas menghasilkan selisih $5{,}8571$ ($10{,}46\%$).</li></ul>
+<ul><li>Batas LP diperoleh dengan menyelesaikan relaksasi linear pada simpul.</li><li>Nilai petahana berasal dari solusi bulat layak terbaik yang telah ditemukan.</li><li>Untuk maksimisasi, simpul dapat dipangkas jika batas LP-nya tidak melebihi nilai petahana.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{11B}, y_{11B} \in \mathbb{Z}_{\ge 0}$ mencatat unit pompa irigasi dan pipa; vektor batas kanan $b_{11B}=(23,12)$.</p>
+<p><em>UB</em> menyatakan batas atas dari nilai objektif pada relaksasi LP simpul; <em>z<sub>inc</sub></em> menyatakan nilai petahana. Pada masalah maksimisasi, relaksasi LP memberikan batas atas karena wilayah layaknya mencakup seluruh solusi bulat layak. Petahana hanya diperbarui ketika ditemukan solusi bulat layak dengan nilai objektif lebih besar.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=10x+9y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{11B}=56$; (4) Cek sisa (1; 2).</p>
+<p>Untuk setiap simpul, selesaikan relaksasi LP dan catat nilai objektifnya sebagai UB. Jika solusi yang ditemukan bulat dan layak, bandingkan nilainya dengan z<sub>inc</sub> lalu perbarui petahana bila nilainya lebih besar. Jika UB ≤ z<sub>inc</sub>, pangkas simpul; jika tidak, simpul masih berpotensi menghasilkan solusi yang lebih baik dan dapat dicabangkan.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (11B): Model pompa irigasi dan pipa memberi titik LP $(1{,}4286;\,5{,}2857)\Rightarrow 61{,}8571$ dan optimum bulat $(2,\,4)\Rightarrow 56$ (celah $5{,}8571$ / $10{,}46\%$).</li><li>Latihan (11B): Bandingkan titik optimum $(2,\,4)$ dengan kandidat layak $(1,\,4)$. Kunci: nilai kandidat 46 (lebih rendah 10); sisa optimum (1; 2).</li></ul>
+<ul><li>Contoh: Maksimalkan 5x + 4y dengan kendala 2x + y ≤ 4, x + 2y ≤ 4, x,y ≥ 0, dan x,y bilangan bulat. Akar relaksasi LP memiliki solusi (4/3, 4/3) dengan nilai 12. Pada simpul 1, tambahkan x ≤ 1; solusi LP-nya (1, 3/2), bernilai 11. Cabangkan akar pada x: simpul 2 memakai x ≥ 2 dan menghasilkan solusi bulat (2, 0), bernilai 10; petahana menjadi 10. Simpul 3 berasal dari simpul 1 dengan tambahan y ≤ 1; solusi LP-nya (1, 1), bernilai 9, sehingga simpul dipangkas karena batasnya tidak melampaui petahana.
+<table><thead><tr><th>Simpul</th><th>Syarat cabang</th><th>Solusi relaksasi LP</th><th>Batas LP (UB)</th><th>Nilai petahana (z<sub>inc</sub>)</th><th>Tindakan</th></tr></thead><tbody><tr><td>0</td><td>Akar</td><td>(4/3, 4/3)</td><td>12</td><td>Belum ada</td><td>Cabangkan pada x</td></tr><tr><td>1</td><td>x ≤ 1</td><td>(1, 3/2)</td><td>11</td><td>Belum ada</td><td>Cabangkan pada y</td></tr><tr><td>2</td><td>x ≥ 2</td><td>(2, 0), bulat</td><td>10</td><td>10</td><td>Petahana diperbarui; simpul selesai</td></tr><tr><td>3</td><td>x ≤ 1, y ≤ 1</td><td>(1, 1), bulat</td><td>9</td><td>10</td><td>Pangkas karena 9 ≤ 10</td></tr></tbody></table></li><li>Latihan: Pada masalah maksimisasi, sebuah simpul memiliki UB = 14 dan nilai petahana 14. Apakah simpul perlu dicabangkan? Kunci: Tidak; pangkas simpul karena UB ≤ z<sub>inc</sub>.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 11B berada pada kolom batas (tabel cabang dan batas); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan dibatasi pada pencatatan batas LP dan petahana untuk masalah maksimisasi. Pemilihan variabel cabang, teknik penyelesaian relaksasi LP, dan penanganan masalah minimisasi tidak diuraikan.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 11.A dan mengantar ke Subbab 11.C; Sumber: Land & Doig (1960); Taha (2017), Bab 9 (tabel iterasi cabang-batas).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(1{,}4286;\,5{,}2857)$ pada 11B sebagai solusi akhir tanpa uji kelayakan pompa irigasi dan pipa.</p>
+<p>Menyamakan batas LP dengan nilai petahana, memperbarui petahana menggunakan solusi pecahan, atau memangkas simpul maksimisasi hanya karena UB lebih kecil daripada batas LP simpul lain tanpa membandingkannya dengan petahana.</p>
 </details>
 
 <details><summary><h3>C. Contoh pengisian</h3></summary>
-<p><strong>Brief:</strong> Membahas contoh pengisian pada studi pompa irigasi dan pipa (kode 11C, plafon 25 dan 15).</p>
+<p><strong>Brief:</strong> Contoh ini memperagakan pengisian tabel iterasi cabang-batas untuk program linear bilangan bulat, dari relaksasi akar hingga pemangkasan simpul karena batas dan keutuhan solusi.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan contoh pengisian untuk pompa irigasi dan pipa hingga optimum bulat (2, 5) bernilai 57.</p>
+<p>Pembaca dapat mencatat batas atas, solusi relaksasi, keputusan pencabangan, incumbent, dan alasan penghentian setiap simpul dalam tabel yang dapat diaudit.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (11; 7) bagi pompa irigasi dan pipa.</li><li>Dua kendala sumber daya ditulis $5x+3y\le 25$ serta $1x+2y\le 15$.</li><li>Evaluasi celah integritas menghasilkan selisih $0{,}8571$ ($1{,}5\%$).</li></ul>
+<ul><li>Perhitungan relaksasi linear pada simpul akar dan simpul turunannya.</li><li>Pemilihan variabel pecahan untuk pencabangan serta pembaruan incumbent.</li><li>Pemangkasan berdasarkan batas, keutuhan solusi, dan infeasibilitas.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{11C}, y_{11C} \in \mathbb{Z}_{\ge 0}$ mencatat unit pompa irigasi dan pipa; vektor batas kanan $b_{11C}=(25,15)$.</p>
+<p>Untuk masalah maksimisasi, UB menyatakan batas atas nilai tujuan pada relaksasi simpul, sedangkan LB adalah nilai incumbent—nilai terbaik dari solusi bilangan bulat layak yang telah ditemukan. Simpul disebut integral jika seluruh variabel keputusan bernilai bulat; simpul infeasible jika relaksasinya tidak memiliki solusi layak. Variabel \(x,y\) pada contoh adalah bilangan bulat nonnegatif.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=11x+7y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{11C}=57$; (4) Cek sisa (0; 3).</p>
+<p>Contoh: Maksimalkan \(z=3x+2y\), dengan kendala \(2x+y\le4\), \(x+2y\le4\), dan \(x,y\ge0\) bilangan bulat. Relaksasi akar memberi \((x,y)=(4/3,4/3)\), \(UB=20/3\); cabangkan pada \(x\). Tabel di bawah menggunakan urutan eksplorasi yang menuntaskan cabang \(x\le1\) lebih dahulu. UB dihitung dari relaksasi LP setiap simpul.<br><br>
+<table><thead><tr><th>Simpul</th><th>Syarat tambahan</th><th>Solusi LP; UB</th><th>Keputusan</th></tr></thead><tbody>
+<tr><td>1</td><td>Tidak ada</td><td>\((4/3,4/3)\); \(20/3\)</td><td>Cabangkan: \(x\le1\) atau \(x\ge2\).</td></tr>
+<tr><td>2</td><td>\(x\le1\)</td><td>\((1,3/2)\); \(13/2\)</td><td>Cabangkan: \(y\le1\) atau \(y\ge2\).</td></tr>
+<tr><td>3</td><td>\(x\le1,\ y\le1\)</td><td>\((1,1)\); \(5\)</td><td>Integral; incumbent menjadi \(5\). Pangkas karena keutuhan.</td></tr>
+<tr><td>4</td><td>\(x\le1,\ y\ge2\)</td><td>\((0,2)\); \(4\)</td><td>Integral; tidak memperbaiki incumbent. Pangkas karena keutuhan.</td></tr>
+<tr><td>5</td><td>\(x\ge2\)</td><td>\((2,0)\); \(6\)</td><td>Integral; incumbent menjadi \(6\). Pangkas karena keutuhan.</td></tr>
+</tbody></table>
+Dengan incumbent \(6\), simpul lain yang masih terbuka dapat dipangkas berdasarkan batas bila \(UB\le6\). Simpul dipangkas karena infeasibilitas bila relaksasi LP-nya tidak layak; tidak ada simpul infeasible dalam tabel contoh ini. Prosedur: pilih simpul terbuka, selesaikan relaksasi, pangkas jika infeasible, integral, atau \(UB\le LB\); jika tidak, cabangkan pada variabel pecahan dan perbarui tabel serta incumbent.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (11C): Model pompa irigasi dan pipa memberi titik LP $(0{,}7143;\,7{,}1429)\Rightarrow 57{,}8571$ dan optimum bulat $(2,\,5)\Rightarrow 57$ (celah $0{,}8571$ / $1{,}5\%$).</li><li>Latihan (11C): Bandingkan titik optimum $(2,\,5)$ dengan kandidat layak $(1,\,5)$. Kunci: nilai kandidat 46 (lebih rendah 11); sisa optimum (0; 3).</li></ul>
+<ul><li>Contoh: Dari tabel, solusi bilangan bulat terbaik adalah \((x,y)=(2,0)\) dengan \(z=6\). Simpul 4 memiliki nilai \(z=4\), sehingga tidak menggantikan incumbent. Aturan pemangkasan infeasibilitas tetap berlaku, meskipun tidak terpicu pada pohon ini.</li><li>Latihan: Hitung nilai tujuan pada simpul 3 dan 4, lalu tentukan incumbent akhir. Kunci: Simpul 3 bernilai \(3(1)+2(1)=5\); simpul 4 bernilai \(3(0)+2(2)=4\); incumbent akhir \(6\) pada \((2,0)\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 11C berada pada contoh pengisian (tabel cabang dan batas); model nonlinier dibahas pada Buku 22.</p>
+<p>Contoh dibatasi pada satu model maksimisasi dengan dua variabel dan pencabangan biner pada batas variabel. Pemilihan simpul, aturan pemutus seri, serta implementasi perangkat lunak tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 11.B dan mengantar ke Subbab 11.D; Sumber: Land & Doig (1960); Taha (2017), Bab 9 (tabel iterasi cabang-batas).</p>
+<p>Melanjutkan Subbab 11.B dan mengantar ke Subbab 11.D; Sumber: Land &amp; Doig (1960); Taha (2017), Bab 9 (tabel iterasi cabang-batas).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(0{,}7143;\,7{,}1429)$ pada 11C sebagai solusi akhir tanpa uji kelayakan pompa irigasi dan pipa.</p>
+<p>Mencampuradukkan UB dan LB, memangkas simpul maksimisasi saat \(UB>LB\), mencatat nilai relaksasi sebagai solusi bulat, atau menyebut simpul infeasible tanpa memeriksa kelayakan relaksasinya.</p>
 </details>
 
 <details><summary><h3>D. Memeriksa hasil</h3></summary>
-<p><strong>Brief:</strong> Membahas memeriksa hasil pada studi pompa irigasi dan pipa (kode 11D, plafon 27 dan 18).</p>
+<p><strong>Brief:</strong> Subbab ini menetapkan optimalitas dengan membaca status simpul dan batasnya: solusi incumbent menjadi kandidat terbaik, sedangkan batas simpul aktif diuji untuk memastikan tidak ada kandidat yang dapat mengunggulinya.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan memeriksa hasil untuk pompa irigasi dan pipa hingga optimum bulat (0, 9) bernilai 99.</p>
+<p>Menentukan apakah solusi incumbent telah optimal dengan memeriksa semua simpul aktif dalam tabel cabang-batas dan membandingkan batas masing-masing dengan nilai incumbent.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (12; 11) bagi pompa irigasi dan pipa.</li><li>Dua kendala sumber daya ditulis $5x+3y\le 27$ serta $1x+2y\le 18$.</li><li>Evaluasi celah integritas menghasilkan selisih $0$ ($0\%$).</li></ul>
+<ul><li>Mengidentifikasi solusi incumbent, simpul aktif, dan batas atas atau batas bawah sesuai arah optimasi.</li><li>Menyimpulkan optimalitas ketika tidak ada simpul aktif yang dapat menghasilkan nilai lebih baik daripada incumbent.</li><li>Membedakan simpul yang dapat dipangkas dari simpul yang masih berpotensi memperbaiki nilai terbaik.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{11D}, y_{11D} \in \mathbb{Z}_{\ge 0}$ mencatat unit pompa irigasi dan pipa; vektor batas kanan $b_{11D}=(27,18)$.</p>
+<p><em>Incumbent</em> adalah solusi layak terbaik yang telah ditemukan, dengan nilai objektif \(z_I\). Untuk maksimisasi, \(U_j\) menyatakan batas atas pada simpul aktif \(j\); simpul itu tidak dapat memperbaiki incumbent jika \(U_j \le z_I\). Untuk minimisasi, \(L_j\) adalah batas bawah dan simpul tidak dapat memperbaiki incumbent jika \(L_j \ge z_I\). Simpul aktif ialah simpul yang belum ditutup atau dipangkas.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=12x+11y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{11D}=99$; (4) Cek sisa (0; 0).</p>
+<p>Untuk maksimisasi, hitung \(U_{\max}=\max_{j\in A} U_j\), dengan \(A\) himpunan simpul aktif. Jika \(U_{\max}\le z_I\), incumbent optimal; jika \(U_{\max}>z_I\), optimalitas belum terbukti dan pencarian dilanjutkan. Untuk minimisasi, gunakan \(L_{\min}=\min_{j\in A}L_j\): incumbent optimal jika \(L_{\min}\ge z_I\). Periksa pula bahwa setiap batas berasal dari relaksasi yang sah dan bahwa simpul yang ditandai selesai memang tidak lagi berpotensi memperbaiki solusi.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (11D): Model pompa irigasi dan pipa memberi titik LP $(0;\,9)\Rightarrow 99$ dan optimum bulat $(0,\,9)\Rightarrow 99$ (celah $0$ / $0\%$).</li><li>Latihan (11D): Bandingkan titik optimum $(0,\,9)$ dengan kandidat layak $(0,\,8)$. Kunci: nilai kandidat 88 (lebih rendah 11); sisa optimum (0; 0).</li></ul>
+<ul><li>Contoh: Dalam masalah maksimisasi, incumbent bernilai \(25\). Tiga simpul aktif memiliki batas atas \(24\), \(22\), dan \(25\). Karena batas terbesar adalah \(25\), tidak ada simpul aktif yang dapat melampaui incumbent; nilai \(25\) terbukti optimal, meskipun simpul terakhir masih mungkin menghasilkan solusi setara.</li><li>Latihan: Incumbent masalah maksimisasi bernilai \(31\); batas atas simpul aktif adalah \(29\), \(30\), dan \(32\). Apakah optimalitas telah terbukti? Kunci: Belum; batas \(32>31\) masih memungkinkan perbaikan.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 11D berada pada memeriksa hasil (tabel cabang dan batas); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan terbatas pada verifikasi hasil dari tabel cabang-batas. Pemilihan variabel percabangan, pembentukan relaksasi, dan perhitungan batas tiap simpul tidak diuraikan. Kesimpulan optimalitas bergantung pada ketepatan batas serta kelengkapan pencatatan simpul aktif.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 11.C dan mengantar ke Subbab 11.E; Sumber: Land & Doig (1960); Taha (2017), Bab 9 (tabel iterasi cabang-batas).</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira titik LP yang kebetulan bulat $(0,\,9)$ pada 11D menjamin pembulatan selalu sah saat batas $b$ berubah.</p>
+<p>Menyatakan optimalitas hanya karena incumbent layak, tanpa membandingkannya dengan seluruh simpul aktif; memakai batas bawah untuk menguji maksimisasi atau batas atas untuk minimisasi; serta menganggap batas yang sama dengan nilai incumbent sebagai bukti bahwa solusi lain yang setara tidak mungkin.</p>
 </details>
 
-<details><summary><h3>E. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>E. Audit status simpul pada tabel cabang-batas</h3></summary>
 <p><strong>Brief:</strong> Menafsirkan status simpul dalam tabel cabang dan batas dengan memeriksa kelayakan, batas relaksasi, serta incumbent.</p>
 <h4>Tujuan</h4>
 <p>Membaca status simpul aktif, terpangkas, dan optimal secara konsisten, lalu memeriksa apakah alasan perubahan status sesuai dengan batas dan nilai solusi yang tercatat.</p>
@@ -1266,103 +1275,103 @@
 <p><strong>Catatan:</strong> Bab ini mendiagnosis jebakan pembulatan, salah tanda prasyarat, serta pemangkasan simpul keliru.</p>
 
 <details><summary><h3>A. Membulatkan tanpa memeriksa kendala</h3></summary>
-<p><strong>Brief:</strong> Membahas membulatkan tanpa memeriksa kendala pada studi kotak obat dan tandu (kode 12A, plafon 13 dan 18).</p>
+<p><strong>Brief:</strong> Mendiagnosis kegagalan pembulatan langsung atas solusi relaksasi linear dengan memeriksa kelayakan hasil terhadap seluruh kendala.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan membulatkan tanpa memeriksa kendala untuk kotak obat dan tandu hingga optimum bulat (1, 3) bernilai 24.</p>
+<p>Mahasiswa dapat membedakan solusi relaksasi linear dari solusi integer layak, menguji hasil pembulatan pada setiap kendala, lalu mencari perbaikan yang mempertahankan keutuhan variabel.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (3; 7) bagi kotak obat dan tandu.</li><li>Dua kendala sumber daya ditulis $1x+4y\le 13$ serta $4x+3y\le 18$.</li><li>Evaluasi celah integritas menghasilkan selisih $1{,}9231$ ($8{,}01\%$).</li></ul>
+<ul><li>Solusi optimum relaksasi linear dapat bernilai pecahan meskipun variabel keputusan diwajibkan integer.</li><li>Pembulatan tiap variabel secara terpisah tidak menjamin semua kendala tetap terpenuhi.</li><li>Perbaikan dilakukan dengan menguji kandidat integer terhadap kendala dan nilai fungsi tujuan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{12A}, y_{12A} \in \mathbb{Z}_{\ge 0}$ mencatat unit kotak obat dan tandu; vektor batas kanan $b_{12A}=(13,18)$.</p>
+<p>Relaksasi linear adalah model yang diperoleh dengan mengabaikan syarat keutuhan variabel. Solusi relaksasi dinyatakan sebagai <em>x</em><sup>LP</sup>; hasil pembulatannya sebagai <em>x</em><sup>bulat</sup>. Solusi integer layak harus memenuhi setiap kendala model dan syarat <em>x</em><sub>j</sub> ∈ ℤ, selain batas variabel yang ditetapkan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=3x+7y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{12A}=24$; (4) Cek sisa (0; 5).</p>
+<p>Untuk model <em>max c</em><sup>T</sup><em>x</em> dengan kendala <em>Ax</em> ≤ <em>b</em>, hitung dahulu <em>x</em><sup>LP</sup>, lalu bulatkan komponennya untuk memperoleh kandidat <em>x</em><sup>bulat</sup>. Uji <em>Ax</em><sup>bulat</sup> ≤ <em>b</em> serta batas variabel. Jika ada kendala yang dilanggar, tolak kandidat tersebut; cari kandidat integer lain yang memenuhi seluruh kendala, lalu bandingkan nilai objektifnya.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (12A): Model kotak obat dan tandu memberi titik LP $(2{,}5385;\,2{,}6154)\Rightarrow 25{,}9231$ dan optimum bulat $(1,\,3)\Rightarrow 24$ (celah $1{,}9231$ / $8{,}01\%$).</li><li>Latihan (12A): Bandingkan titik optimum $(1,\,3)$ dengan kandidat layak $(0,\,3)$. Kunci: nilai kandidat 21 (lebih rendah 3); sisa optimum (0; 5).</li></ul>
+<ul><li>Contoh: Maksimumkan 3<em>x</em> + 2<em>y</em> dengan kendala 2<em>x</em> + <em>y</em> ≤ 7, <em>x</em> + 2<em>y</em> ≤ 6, <em>x</em>, <em>y</em> ≥ 0, dan <em>x</em>, <em>y</em> integer. Relaksasi linear mencapai optimum pada (<em>x</em>, <em>y</em>) = (8/3, 5/3), dengan nilai objektif 34/3. Pembulatan ke bilangan terdekat menghasilkan (3, 2), tetapi 2(3) + 2 = 8 &gt; 7 dan 3 + 2(2) = 7 &gt; 6; kandidat itu tidak layak. Perbaikan (2, 2) memenuhi kendala: 2(2) + 2 = 6 ≤ 7 dan 2 + 2(2) = 6 ≤ 6, dengan nilai objektif 10.</li><li>Latihan: Untuk model maksimumkan <em>x</em> + 2<em>y</em> dengan kendala 2<em>x</em> + <em>y</em> ≤ 5, <em>x</em> + 2<em>y</em> ≤ 5, serta <em>x</em>, <em>y</em> ≥ 0 dan integer, uji apakah pembulatan (2, 2) layak. Berikan satu perbaikan integer layak. Kunci: (2, 2) melanggar kendala pertama karena 2(2) + 2 = 6 &gt; 5; (1, 2) layak karena 4 ≤ 5 dan 5 ≤ 5.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 12A berada pada membulatkan tanpa memeriksa kendala (kesalahan umum pemrograman integer); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan terbatas pada diagnosis ketidaklayakan akibat pembulatan dan pemeriksaan kandidat integer sederhana. Metode pencarian optimum integer berskala besar, seperti branch-and-bound, tidak diuraikan.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Bab 11 dan mengantar ke Subbab 12.B; Sumber: Taha (2017), Bab 9 (diagnosis kesalahan IP).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(2{,}5385;\,2{,}6154)$ pada 12A sebagai solusi akhir tanpa uji kelayakan kotak obat dan tandu.</p>
+<p>Menganggap pembulatan solusi relaksasi otomatis menghasilkan solusi integer layak; hanya memeriksa satu kendala; atau menyebut kandidat sebagai perbaikan tanpa menguji seluruh kendala dan batas variabel.</p>
 </details>
 
 <details><summary><h3>B. Salah tanda kendala biner</h3></summary>
-<p><strong>Brief:</strong> Membahas salah tanda kendala biner pada studi kotak obat dan tandu (kode 12B, plafon 15 dan 21).</p>
+<p><strong>Brief:</strong> Subbab ini membahas diagnosis kendala biner yang arah tandanya terbalik, cara menemukan kombinasi ilegal yang tetap lolos, dan perbaikan modelnya.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan salah tanda kendala biner untuk kotak obat dan tandu hingga optimum bulat (3, 3) bernilai 45.</p>
+<p>Mampu menguji arah implikasi dalam kendala biner, menunjukkan penugasan ilegal yang diterima oleh kendala keliru, lalu menuliskan kendala pengganti yang tepat.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (4; 11) bagi kotak obat dan tandu.</li><li>Dua kendala sumber daya ditulis $1x+4y\le 15$ serta $4x+3y\le 21$.</li><li>Evaluasi celah integritas menghasilkan selisih $0$ ($0\%$).</li></ul>
+<ul><li>Makna arah pertaksamaan pada kendala biner.</li><li>Uji kombinasi nilai biner terhadap aturan logis yang dimaksud.</li><li>Perbaikan tanda dan verifikasi ulang kendala.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{12B}, y_{12B} \in \mathbb{Z}_{\ge 0}$ mencatat unit kotak obat dan tandu; vektor batas kanan $b_{12B}=(15,21)$.</p>
+<p>Variabel biner \(y_A,y_B\in\{0,1\}\) masing-masing menandai apakah A dan B dipilih. Jika pemilihan B mensyaratkan A dipilih, aturan logisnya adalah \(y_B=1\Rightarrow y_A=1\), yang dinyatakan dengan \(y_B\le y_A\).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=4x+11y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{12B}=45$; (4) Cek sisa (0; 0).</p>
+<p>Diagnosis: tuliskan aturan implikasi, uji seluruh kombinasi biner yang relevan, lalu bandingkan hasilnya dengan kendala model. Jika kendala keliru \(y_A\le y_B\), kombinasi \((y_A,y_B)=(0,1)\) lolos karena \(0\le1\), padahal melanggar aturan. Perbaikannya ialah \(y_B\le y_A\); kombinasi tersebut kemudian gagal karena \(1\not\le0\). Untuk syarat \(y\le1\), tanda \(y\ge1\) juga keliru: nilai \(y=0\) ditolak, sedangkan \(y=1\) diterima; gunakan \(y\le1\).</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (12B): Model kotak obat dan tandu memberi titik LP $(3;\,3)\Rightarrow 45$ dan optimum bulat $(3,\,3)\Rightarrow 45$ (celah $0$ / $0\%$).</li><li>Latihan (12B): Bandingkan titik optimum $(3,\,3)$ dengan kandidat layak $(2,\,3)$. Kunci: nilai kandidat 41 (lebih rendah 4); sisa optimum (0; 0).</li></ul>
+<ul><li>Contoh: B hanya boleh dipilih jika A dipilih. Kendala yang benar adalah \(y_B\le y_A\). Kendala terbalik \(y_A\le y_B\) menerima \((0,1)\), sehingga pilihan B tanpa A lolos secara keliru.</li><li>Latihan: C hanya boleh dipilih jika D dipilih. Model memakai \(y_D\le y_C\). Tunjukkan kombinasi ilegal yang lolos dan perbaiki kendala. Kunci: \((y_C,y_D)=(0,1)\) lolos karena \(1\le0\) adalah salah—koreksi: kombinasi itu tidak lolos; kombinasi ilegal yang lolos adalah \((1,0)\), sebab \(0\le1\). Kendala yang benar: \(y_C\le y_D\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 12B berada pada salah tanda kendala biner (kesalahan umum pemrograman integer); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan dibatasi pada kendala logis biner dan pemeriksaan arah pertaksamaan; formulasi kendala big-M, relaksasi kontinu, serta penguatan model tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 12.A dan mengantar ke Subbab 12.C; Sumber: Taha (2017), Bab 9 (diagnosis kesalahan IP).</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira titik LP yang kebetulan bulat $(3,\,3)$ pada 12B menjamin pembulatan selalu sah saat batas $b$ berubah.</p>
+<p>Menganggap \(y_A\le y_B\) setara dengan \(y_B\le y_A\), atau memeriksa kendala tanpa menguji penugasan biner. Tetapkan dahulu variabel yang menjadi syarat dan variabel yang bergantung padanya, lalu uji kombinasi yang melanggar aturan.</p>
 </details>
 
 <details><summary><h3>C. Salah memilih simpul</h3></summary>
-<p><strong>Brief:</strong> Membahas salah memilih simpul pada studi kotak obat dan tandu (kode 12C, plafon 17 dan 24).</p>
+<p><strong>Brief:</strong> Mendiagnosis dua kekeliruan dalam branch-and-bound: memilih simpul yang tidak semestinya diproses dan memangkas simpul sebelum batasnya membuktikan bahwa simpul itu tidak dapat memperbaiki incumbent.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan salah memilih simpul untuk kotak obat dan tandu hingga optimum bulat (3, 3) bernilai 42.</p>
+<p>Mahasiswa mampu membedakan kesalahan strategi pemilihan simpul dari pemangkasan yang tidak sah, lalu memeriksa keputusan tersebut menggunakan batas optimistis dan incumbent.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (5; 9) bagi kotak obat dan tandu.</li><li>Dua kendala sumber daya ditulis $1x+4y\le 17$ serta $4x+3y\le 24$.</li><li>Evaluasi celah integritas menghasilkan selisih $5{,}7692$ ($13{,}74\%$).</li></ul>
+<ul><li>Peran simpul aktif, simpul terpilih, batas optimistis, dan incumbent dalam branch-and-bound.</li><li>Uji sah pemangkasan untuk masalah maksimisasi dan minimisasi, termasuk pengaruh keutuhan nilai objektif.</li><li>Diagnosis dampak pemilihan simpul yang keliru terhadap efisiensi dan ketepatan penyelesaian.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{12C}, y_{12C} \in \mathbb{Z}_{\ge 0}$ mencatat unit kotak obat dan tandu; vektor batas kanan $b_{12C}=(17,24)$.</p>
+<p>Simpul aktif adalah submasalah yang belum diproses atau dipangkas. Incumbent \(z^*\) ialah nilai solusi integer terbaik yang telah ditemukan. Untuk maksimisasi, \(U(N)\) menyatakan batas atas optimistis simpul \(N\); untuk minimisasi, \(L(N)\) menyatakan batas bawah optimistisnya. Pemilihan simpul menentukan urutan eksplorasi, sedangkan pemangkasan menghapus simpul dari eksplorasi dan wajib didukung bukti batas.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=5x+9y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{12C}=42$; (4) Cek sisa (2; 3).</p>
+<p>Untuk maksimisasi, pangkas \(N\) bila \(U(N)\le z^*\); untuk minimisasi, pangkas bila \(L(N)\ge z^*\). Jika nilai objektif solusi integer hanya dapat berupa bilangan bulat, batas atas \(40{,}5\) pada maksimisasi menjamin nilai integer paling tinggi \(40\); simpul boleh dipangkas saat incumbent \(40\), sepanjang batas itu sah. Namun, bila nilai objektif integer dapat pecahan, misalnya kelipatan \(0{,}5\), batas \(40{,}5\) masih memungkinkan solusi bernilai \(40{,}5\), sehingga pemangkasan terhadap incumbent \(40\) terlalu dini. Prosedur diagnosis: periksa arah optimisasi dan validitas batas, tentukan nilai objektif terbaik yang masih mungkin pada simpul, bandingkan dengan incumbent, lalu pastikan simpul yang dipilih masih aktif.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (12C): Model kotak obat dan tandu memberi titik LP $(3{,}4615;\,3{,}3846)\Rightarrow 47{,}7692$ dan optimum bulat $(3,\,3)\Rightarrow 42$ (celah $5{,}7692$ / $13{,}74\%$).</li><li>Latihan (12C): Bandingkan titik optimum $(3,\,3)$ dengan kandidat layak $(2,\,3)$. Kunci: nilai kandidat 37 (lebih rendah 5); sisa optimum (2; 3).</li></ul>
+<ul><li>Contoh: Pada masalah maksimisasi dengan nilai objektif integer, simpul memiliki batas atas \(40{,}5\) dan incumbent \(40\). Karena nilai objektif integer tertinggi yang tidak melampaui \(40{,}5\) adalah \(40\), pemangkasan sah. Jika nilai objektif dapat berupa kelipatan \(0{,}5\), simpul belum boleh dipangkas karena masih mungkin menghasilkan \(40{,}5\).</li><li>Latihan: Pada maksimisasi dengan nilai objektif integer, batas atas suatu simpul adalah \(37{,}8\) dan incumbent \(37\). Apakah simpul boleh dipangkas? Kunci: Ya. Nilai integer tertinggi yang tidak melampaui \(37{,}8\) adalah \(37\), sehingga simpul tidak dapat memperbaiki incumbent.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 12C berada pada salah memilih simpul (kesalahan umum pemrograman integer); model nonlinier dibahas pada Buku 22.</p>
+<p>Bahasan dibatasi pada diagnosis pemilihan dan pemangkasan simpul dalam branch-and-bound. Pembuktian validitas relaksasi, teknik branching, serta perbandingan strategi pencarian seperti best-bound dan depth-first tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 12.B dan mengantar ke Subbab 12.D; Sumber: Taha (2017), Bab 9 (diagnosis kesalahan IP).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(3{,}4615;\,3{,}3846)$ pada 12C sebagai solusi akhir tanpa uji kelayakan kotak obat dan tandu.</p>
+<p>Menganggap setiap batas pecahan otomatis membenarkan pemangkasan; mengabaikan arah optimisasi atau jenis nilai objektif; menyamakan urutan pemilihan simpul yang kurang efisien dengan pemangkasan yang salah; serta memilih kembali simpul yang sudah dipangkas atau tidak lagi aktif.</p>
 </details>
 
 <details><summary><h3>D. Cara memperbaiki</h3></summary>
-<p><strong>Brief:</strong> Membahas cara memperbaiki pada studi kotak obat dan tandu (kode 12D, plafon 19 dan 27).</p>
+<p><strong>Brief:</strong> Diagnosis and repair of two modeling errors in integer programming: omitting a fixed activation cost and choosing an upper bound \(M\) that excludes valid optimal solutions.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan cara memperbaiki untuk kotak obat dan tandu hingga optimum bulat (3, 4) bernilai 70.</p>
+<p>Pembaca dapat membedakan kedua kesalahan tersebut, menelusuri dampaknya pada model, lalu memperbaiki fungsi tujuan atau batas variabel tanpa mengubah himpunan solusi yang sah.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (6; 13) bagi kotak obat dan tandu.</li><li>Dua kendala sumber daya ditulis $1x+4y\le 19$ serta $4x+3y\le 27$.</li><li>Evaluasi celah integritas menghasilkan selisih $2{,}5385$ ($3{,}63\%$).</li></ul>
+<ul><li>Biaya tetap harus dikaitkan dengan variabel biner yang menandai apakah aktivitas atau fasilitas diaktifkan.</li><li>Kendala penghubung \(x\le My\) membatasi \(x\) ketika \(y=0\), tetapi nilai \(M\) yang terlalu kecil dapat menyingkirkan solusi layak.</li><li>Perbaikan memerlukan pemeriksaan satuan, logika aktivasi, dan batas atas yang terbukti sah serta cukup longgar.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{12D}, y_{12D} \in \mathbb{Z}_{\ge 0}$ mencatat unit kotak obat dan tandu; vektor batas kanan $b_{12D}=(19,27)$.</p>
+<p>Misalkan \(x\) menyatakan tingkat aktivitas, \(y\in\{0,1\}\) menandai aktivasi, \(c\) biaya variabel per unit, dan \(F\) biaya tetap. Model minimisasi yang tepat memuat \(cx+Fy\) pada fungsi tujuan serta kendala \(x\le My\). Jika \(y=0\), kendala memaksa \(x=0\); jika \(y=1\), \(x\) dapat positif hingga batas sahnya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=6x+13y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{12D}=70$; (4) Cek sisa (0; 3).</p>
+<p>Gunakan fungsi tujuan \(\min cx+Fy\), dengan \(x\le My\), \(y\in\{0,1\}\), dan kendala lain sesuai masalah. Untuk diagnosis, bandingkan model dengan struktur biaya asli: jika aktivasi menimbulkan biaya, pastikan suku \(Fy\) tercantum. Selanjutnya, turunkan batas atas \(U\) dari kendala masalah atau data; tetapkan \(M\ge U\) untuk memastikan seluruh nilai \(x\) yang sah tetap tercakup. Jangan memilih \(M\) lebih kecil dari nilai \(x\) pada solusi optimal yang mungkin.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (12D): Model kotak obat dan tandu memberi titik LP $(3{,}9231;\,3{,}7692)\Rightarrow 72{,}5385$ dan optimum bulat $(3,\,4)\Rightarrow 70$ (celah $2{,}5385$ / $3{,}63\%$).</li><li>Latihan (12D): Bandingkan titik optimum $(3,\,4)$ dengan kandidat layak $(2,\,4)$. Kunci: nilai kandidat 64 (lebih rendah 6); sisa optimum (0; 3).</li></ul>
+<ul><li>Contoh: Minimalkan biaya untuk memenuhi \(x\ge3\), dengan \(x\) bilangan bulat tak negatif dan \(y\in\{0,1\}\). Biaya sebenarnya \(8x+20y\), serta \(x\le10y\). Model yang melupakan biaya tetap memakai \(8x\) saja dan memberi biaya \(24\) pada \(x=3\). Model lengkap memberi \(8(3)+20(1)=44\). Jika \(M=2\), kendala \(x\le2y\) bertentangan dengan \(x\ge3\), sehingga solusi sah terpotong; \(M=10\) mencakup \(x=3\).</li><li>Latihan: Minimalkan \(4x+15y\), dengan \(x\ge4\), \(x\) bilangan bulat tak negatif, \(y\in\{0,1\}\), dan \(x\le My\). Tunjukkan akibat pemilihan \(M=3\), lalu tentukan nilai \(M\) yang cukup dan biaya minimum. Kunci: \(M=3\) membuat model tidak layak; \(M=4\) cukup, dengan \(x=4\), \(y=1\), dan biaya \(4(4)+15=31\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 12D berada pada cara memperbaiki (kesalahan umum pemrograman integer); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membahas diagnosis biaya tetap yang terlewat dan batas \(M\) yang terlalu kecil pada model aktivasi biner. Pembahasan tidak mencakup teknik umum penentuan batas ketat, relaksasi Lagrange, atau algoritme penyelesaian IP.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 12.C dan mengantar ke Subbab 12.E; Sumber: Taha (2017), Bab 9 (diagnosis kesalahan IP).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(3{,}9231;\,3{,}7692)$ pada 12D sebagai solusi akhir tanpa uji kelayakan kotak obat dan tandu.</p>
+<p>Menganggap \(M\) sebagai konstanta bebas tanpa membuktikan batasnya, menghilangkan \(Fy\) karena biaya variabel sudah tercantum, atau memperbaiki ketidaklayakan dengan memperbesar \(M\) tanpa memeriksa batas fisik dan kendala lain. Setiap perubahan harus mempertahankan logika aktivasi serta seluruh solusi yang sah.</p>
 </details>
 
 <details><summary><h3>E. Mencatat hasil</h3></summary>
-<p><strong>Brief:</strong> Membahas mencatat hasil pada studi kotak obat dan tandu (kode 12E, plafon 21 dan 30).</p>
+<p><strong>Brief:</strong> Daftar periksa audit akhir untuk mencatat dan memeriksa formulasi pemrograman integer sebelum model diserahkan ke produksi atau dijalankan oleh solver.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan mencatat hasil untuk kotak obat dan tandu hingga optimum bulat (4, 4) bernilai 72.</p>
+<p>Menetapkan rekaman audit yang dapat ditelusuri untuk memeriksa empat sumber kesalahan formulasi: domain variabel, fungsi tujuan, kendala, serta hubungan logis dan batas variabel. Audit dilakukan terhadap model tertulis, bukan terhadap kinerja solver.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (7; 11) bagi kotak obat dan tandu.</li><li>Dua kendala sumber daya ditulis $1x+4y\le 21$ serta $4x+3y\le 30$.</li><li>Evaluasi celah integritas menghasilkan selisih $4{,}3846$ ($6{,}09\%$).</li></ul>
+<ul><li>Verifikasi nama, indeks, satuan, domain, dan batas setiap variabel keputusan.</li><li>Cocokkan arah optimasi, koefisien, serta satuan fungsi tujuan dengan spesifikasi masalah.</li><li>Periksa koefisien, tanda pertidaksamaan, ruas kanan, indeks, dan implikasi logis pada setiap kendala.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{12E}, y_{12E} \in \mathbb{Z}_{\ge 0}$ mencatat unit kotak obat dan tandu; vektor batas kanan $b_{12E}=(21,30)$.</p>
+<p>Daftar periksa audit adalah catatan terstruktur tentang unsur model, hasil pemeriksaan, dan tindakan koreksi. Untuk model dengan variabel keputusan \(x\), fungsi tujuan \(c^\mathsf{T}x\), serta kendala \(Ax\leq b\), \(A\) menyatakan matriks koefisien, \(b\) ruas kanan, dan \(c\) koefisien tujuan. Domain \(x\) menetapkan apakah variabel kontinu, integer, atau biner beserta batasnya.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=7x+11y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{12E}=72$; (4) Cek sisa (1; 2).</p>
+<p>Catat versi spesifikasi dan model, lalu periksa berurutan: (1) domain dan batas setiap variabel sesuai definisi keputusan; (2) arah optimasi dan setiap koefisien tujuan sesuai satuan serta kriteria; (3) setiap kendala sesuai indeks, koefisien, tanda, dan ruas kanannya; (4) hubungan logis, termasuk implikasi dan batas pengikat, sesuai kondisi yang dimaksud. Tandai tiap butir “lulus”, “gagal”, atau “belum diverifikasi”; koreksi semua butir gagal dan ulangi pemeriksaan sebelum produksi atau pemanggilan solver. Simpan pemeriksa, tanggal, versi, temuan, dan koreksi.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (12E): Model kotak obat dan tandu memberi titik LP $(4{,}3846;\,4{,}1538)\Rightarrow 76{,}3846$ dan optimum bulat $(4,\,4)\Rightarrow 72$ (celah $4{,}3846$ / $6{,}09\%$).</li><li>Latihan (12E): Bandingkan titik optimum $(4,\,4)$ dengan kandidat layak $(3,\,4)$. Kunci: nilai kandidat 65 (lebih rendah 7); sisa optimum (1; 2).</li></ul>
+<ul><li>Contoh: Untuk memaksimalkan \(3x+2y\), dengan \(x,y\in\{0,1\}\) dan \(x+y\leq1\), catatan audit menyatakan: domain biner—lulus; arah maksimisasi dan koefisien tujuan—lulus setelah dicocokkan dengan spesifikasi; kendala paling banyak satu pilihan—lulus; indeks dan batas—lulus.</li><li>Latihan: Audit model dengan tujuan meminimalkan \(4x+5y\), kendala \(2x+3y\leq7\), serta domain \(x,y\in\mathbb{Z}_{\geq0}\). Sebutkan satu pemeriksaan domain dan satu pemeriksaan kendala. Kunci: Pastikan \(x,y\) integer nonnegatif; pastikan koefisien \(2,3\), tanda \(\leq\), dan ruas kanan \(7\) sesuai spesifikasi.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 12E berada pada mencatat hasil (kesalahan umum pemrograman integer); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membahas pencatatan dan pemeriksaan formulasi sebelum solver dijalankan. Pembahasan tidak mencakup pemilihan algoritme, diagnosis status solver, analisis sensitivitas, atau penafsiran kualitas solusi.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 12.D dan mengantar ke Bab 13; Sumber: Taha (2017), Bab 9 (diagnosis kesalahan IP).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(4{,}3846;\,4{,}1538)$ pada 12E sebagai solusi akhir tanpa uji kelayakan kotak obat dan tandu.</p>
+<p>Menganggap label “integer” sudah cukup tanpa memeriksa batas variabel; menyalin arah optimasi atau tanda kendala secara keliru; melewatkan indeks dan satuan; serta mencatat “lulus” tanpa bukti pencocokan dengan spesifikasi.</p>
 </details>
 
 </details>
@@ -1450,7 +1459,7 @@
 <p>Mengira titik LP yang kebetulan bulat $(4,\,4)$ pada 13D menjamin pembulatan selalu sah saat batas $b$ berubah.</p>
 </details>
 
-<details><summary><h3>E. Latihan menulis kendala biner</h3></summary>
+<details><summary><h3>E. Kendala biner shift malam dan lembur bengkel</h3></summary>
 <p><strong>Brief:</strong> Subbab ini melatih perumusan kendala biner melalui keputusan menyewa shift malam dan memberlakukan lembur di bengkel bubut. Model mencakup target produksi, anggaran, dan ketergantungan operasional antar-keputusan.</p>
 <h4>Tujuan</h4>
 <p>Merumuskan keputusan ya/tidak sebagai peubah biner, menerjemahkan kebutuhan kapasitas dan batas biaya menjadi pertidaksamaan, serta menyatakan ketergantungan logis antarkeputusan secara tepat.</p>
@@ -1470,7 +1479,7 @@
 <p>Kesalahan yang perlu dihindari meliputi mencampur satuan rupiah dengan satuan Rp100.000 dalam satu pertidaksamaan, memakai tanda pertidaksamaan yang keliru untuk target minimum, dan menulis implikasi lembur mengharuskan shift malam sebagai <em>s</em> ≤ <em>l</em>. Bentuk yang benar untuk ketergantungan tersebut ialah <em>l</em> ≤ <em>s</em>.</p>
 </details>
 
-<details><summary><h3>F. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>F. Pemeriksaan petahana bulat pengadaan genset</h3></summary>
 <p><strong>Brief:</strong> Audit dua cabang batas dalam pencarian solusi bulat sementara untuk pengadaan genset, dengan membandingkan batas relaksasi terhadap incumbent.</p>
 <h4>Tujuan</h4>
 <p>Menilai apakah incumbent memenuhi kendala pengadaan dan apakah batas pada cabang yang diperiksa cukup untuk menyingkirkan cabang atau membuktikan keoptimalan.</p>
@@ -1496,86 +1505,86 @@
 <p><strong>Catatan:</strong> Bab ini melatih perumusan pilihan eksklusif, prasyarat, dan anggaran pada peubah 0-1.</p>
 
 <details><summary><h3>A. Soal dua pilihan</h3></summary>
-<p><strong>Brief:</strong> Membahas soal dua pilihan pada studi server rak dan switch (kode 14A, plafon 19 dan 9).</p>
+<p><strong>Brief:</strong> Subbab ini melatih pemodelan dan penyelesaian soal dua pilihan dengan peubah biner, fungsi tujuan, serta batas anggaran atau kapasitas.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan soal dua pilihan untuk server rak dan switch hingga optimum bulat (4, 1) bernilai 46.</p>
+<p>Menetapkan peubah biner untuk dua keputusan, merumuskan kendala sumber daya, dan menentukan solusi optimal beserta nilai fungsi tujuannya.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (10; 6) bagi server rak dan switch.</li><li>Dua kendala sumber daya ditulis $4x+3y\le 19$ serta $1x+2y\le 9$.</li><li>Evaluasi celah integritas menghasilkan selisih $1{,}5$ ($3{,}26\%$).</li></ul>
+<ul><li>Makna peubah keputusan biner untuk pilihan diambil atau tidak diambil.</li><li>Pemodelan fungsi tujuan dan kendala anggaran atau kapasitas.</li><li>Pemeriksaan kelayakan dan penentuan solusi optimal melalui enumerasi.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{14A}, y_{14A} \in \mathbb{Z}_{\ge 0}$ mencatat unit server rak dan switch; vektor batas kanan $b_{14A}=(19,9)$.</p>
+<p>Gunakan \(y_1,y_2\in\{0,1\}\), dengan \(y_i=1\) jika pilihan \(i\) diambil dan \(y_i=0\) jika tidak. Jika pilihan \(i\) memakai sumber daya sebanyak \(a_i\), memberi nilai \(v_i\), dan kapasitas tersedia sebesar \(B\), model maksimumnya ialah \(\max v_1y_1+v_2y_2\), dengan kendala \(a_1y_1+a_2y_2\le B\).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=10x+6y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{14A}=46$; (4) Cek sisa (0; 3).</p>
+<p>Evaluasi empat pasangan \((y_1,y_2)\in\{(0,0),(1,0),(0,1),(1,1)\}\). Untuk tiap pasangan, hitung pemakaian sumber daya dan nilai tujuan. Tolak pasangan yang melanggar kendala; di antara pasangan layak, pilih nilai tujuan terbesar untuk masalah maksimum atau terkecil untuk masalah minimum.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (14A): Model server rak dan switch memberi titik LP $(4{,}75;\,0)\Rightarrow 47{,}5$ dan optimum bulat $(4,\,1)\Rightarrow 46$ (celah $1{,}5$ / $3{,}26\%$).</li><li>Latihan (14A): Bandingkan titik optimum $(4,\,1)$ dengan kandidat layak $(3,\,1)$. Kunci: nilai kandidat 36 (lebih rendah 10); sisa optimum (0; 3).</li></ul>
+<ul><li>Contoh: Maksimalkan \(4y_1+7y_2\) dengan kendala \(3y_1+5y_2\le7\) dan \(y_1,y_2\in\{0,1\}\). Pasangan \((0,0),(1,0),(0,1)\) layak, sedangkan \((1,1)\) memakai \(8>7\). Nilai tujuan pasangan layak berturut-turut \(0,4,7\); jadi solusi optimalnya \((y_1,y_2)=(0,1)\), dengan nilai \(7\).</li><li>Latihan: Maksimalkan \(3y_1+5y_2\) dengan kendala \(2y_1+4y_2\le6\) dan \(y_1,y_2\in\{0,1\}\). Kunci: Keempat pasangan layak; nilai tujuannya untuk \((0,0),(1,0),(0,1),(1,1)\) berturut-turut \(0,3,5,8\). Solusi optimal \((1,1)\), dengan nilai \(8\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 14A berada pada soal dua pilihan (latihan peubah biner); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan dibatasi pada dua peubah biner, satu kendala anggaran atau kapasitas, dan evaluasi enumeratif; tidak mencakup banyak pilihan, banyak kendala, atau algoritme optimasi umum.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Bab 13 dan mengantar ke Subbab 14.B; Sumber: Wolsey (2020), Bab 1 (latihan peubah biner).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(4{,}75;\,0)$ pada 14A sebagai solusi akhir tanpa uji kelayakan server rak dan switch.</p>
+<p>Mengizinkan nilai peubah selain 0 atau 1, membalik tanda kendala kapasitas, menganggap pasangan tak layak sebagai kandidat solusi, atau memilih nilai tujuan tanpa membandingkan seluruh pasangan layak.</p>
 </details>
 
 <details><summary><h3>B. Soal empat pilihan</h3></summary>
-<p><strong>Brief:</strong> Membahas soal empat pilihan pada studi server rak dan switch (kode 14B, plafon 21 dan 12).</p>
+<p><strong>Brief:</strong> Latihan ransel biner 0–1 dengan empat pilihan, kapasitas terbatas, dan kunci optimasi eksak.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan soal empat pilihan untuk server rak dan switch hingga optimum bulat (3, 3) bernilai 63.</p>
+<p>Merumuskan dan menyelesaikan soal pemilihan empat objek ketika setiap objek hanya dapat diambil atau ditolak dan total bobot tidak boleh melampaui kapasitas.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (11; 10) bagi server rak dan switch.</li><li>Dua kendala sumber daya ditulis $4x+3y\le 21$ serta $1x+2y\le 12$.</li><li>Evaluasi celah integritas menghasilkan selisih $4{,}2$ ($6{,}67\%$).</li></ul>
+<ul><li>Peubah keputusan biner untuk tiap objek.</li><li>Fungsi tujuan yang memaksimalkan nilai total dengan kendala kapasitas.</li><li>Pemeriksaan kombinasi layak untuk memastikan solusi optimal.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{14B}, y_{14B} \in \mathbb{Z}_{\ge 0}$ mencatat unit server rak dan switch; vektor batas kanan $b_{14B}=(21,12)$.</p>
+<p>Untuk empat objek, tetapkan bobot \(w_i\), nilai \(v_i\), kapasitas \(B\), dan peubah \(x_i\in\{0,1\}\), untuk \(i=1,2,3,4\). Nilai \(x_i=1\) berarti objek ke-\(i\) dipilih; \(x_i=0\) berarti tidak dipilih.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=11x+10y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{14B}=63$; (4) Cek sisa (0; 3).</p>
+<p>Maksimalkan \(\sum_{i=1}^{4}v_i x_i\) dengan kendala \(\sum_{i=1}^{4}w_i x_i\le B\) dan \(x_i\in\{0,1\}\). Uji kombinasi pilihan yang memenuhi kapasitas, hitung nilai masing-masing, lalu pilih nilai terbesar.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (14B): Model server rak dan switch memberi titik LP $(1{,}2;\,5{,}4)\Rightarrow 67{,}2$ dan optimum bulat $(3,\,3)\Rightarrow 63$ (celah $4{,}2$ / $6{,}67\%$).</li><li>Latihan (14B): Bandingkan titik optimum $(3,\,3)$ dengan kandidat layak $(2,\,3)$. Kunci: nilai kandidat 52 (lebih rendah 11); sisa optimum (0; 3).</li></ul>
+<ul><li>Contoh: Jika empat objek berbobot \(1,2,3,4\) memiliki nilai \(2,3,5,6\) dan kapasitas \(5\), modelnya memaksimalkan \(2x_1+3x_2+5x_3+6x_4\), dengan \(x_1+2x_2+3x_3+4x_4\le5\) dan \(x_i\in\{0,1\}\).</li><li>Latihan: Empat objek memiliki bobot berturut-turut \(2,3,4,5\) dan nilai \(3,4,5,7\). Kapasitas ransel adalah \(7\). Tentukan pilihan dengan nilai total maksimum. Kunci: Pilih objek 1 dan 4; bobot total \(2+5=7\), nilai total \(3+7=10\). Kombinasi layak lainnya dengan lebih dari satu objek ialah \(\{1,2\}\) (bobot 5, nilai 7), \(\{1,3\}\) (bobot 6, nilai 8), dan \(\{2,3\}\) (bobot 7, nilai 9); objek tunggal bernilai paling tinggi 7. Jadi nilai maksimum 10.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 14B berada pada soal empat pilihan (latihan peubah biner); model nonlinier dibahas pada Buku 22.</p>
+<p>Bahasan dibatasi pada satu kendala kapasitas, empat objek, dan keputusan biner tanpa pengambilan parsial. Tidak dibahas algoritme umum untuk instans berukuran besar.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 14.A dan mengantar ke Subbab 14.C; Sumber: Wolsey (2020), Bab 1 (latihan peubah biner).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(1{,}2;\,5{,}4)$ pada 14B sebagai solusi akhir tanpa uji kelayakan server rak dan switch.</p>
+<p>Mengizinkan \(x_i\) bernilai pecahan, melampaui kapasitas, atau membandingkan kombinasi hanya berdasarkan nilai tanpa memeriksa bobot total.</p>
 </details>
 
 <details><summary><h3>C. Soal campuran</h3></summary>
-<p><strong>Brief:</strong> Membahas soal campuran pada studi server rak dan switch (kode 14C, plafon 23 dan 15).</p>
+<p><strong>Brief:</strong> Subbab ini memadukan kendala saling meniadakan, prasyarat, dan anggaran dalam model optimasi peubah biner, lalu menguji kelayakan serta nilai solusi secara eksak.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan soal campuran untuk server rak dan switch hingga optimum bulat (5, 1) bernilai 68.</p>
+<p>Merumuskan model peubah biner dengan beberapa jenis kendala sekaligus, memeriksa kelayakan kombinasi keputusan, dan menentukan solusi optimal beserta nilai objektifnya.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (12; 8) bagi server rak dan switch.</li><li>Dua kendala sumber daya ditulis $4x+3y\le 23$ serta $1x+2y\le 15$.</li><li>Evaluasi celah integritas menghasilkan selisih $1$ ($1{,}47\%$).</li></ul>
+<ul><li>Kendala saling meniadakan membatasi agar paling banyak satu dari dua keputusan dipilih.</li><li>Kendala prasyarat mewajibkan suatu keputusan dipilih hanya jika keputusan lain juga dipilih.</li><li>Kendala anggaran membatasi total biaya keputusan terpilih; semua kendala harus dipenuhi serentak.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{14C}, y_{14C} \in \mathbb{Z}_{\ge 0}$ mencatat unit server rak dan switch; vektor batas kanan $b_{14C}=(23,15)$.</p>
+<p>Untuk keputusan ke-i, gunakan peubah biner \(x_i\in\{0,1\}\), dengan \(x_i=1\) jika keputusan dipilih dan \(x_i=0\) jika tidak. Kendala saling meniadakan untuk keputusan i dan j ditulis \(x_i+x_j\leq 1\). Jika keputusan i mensyaratkan keputusan j, tulis \(x_i\leq x_j\). Dengan biaya \(c_i\) dan anggaran \(B\), kendala anggaran berbentuk \(\sum_i c_i x_i\leq B\).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=12x+8y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{14C}=68$; (4) Cek sisa (0; 8).</p>
+<p>Nyatakan fungsi tujuan sebagai \(\max \sum_i v_i x_i\), dengan \(v_i\) nilai keputusan i. Tetapkan domain biner, lalu tulis kendala saling meniadakan, prasyarat, dan anggaran. Untuk soal berukuran kecil, enumerasikan vektor biner, gugurkan setiap vektor yang melanggar sekurang-kurangnya satu kendala, hitung nilai fungsi tujuan bagi vektor yang tersisa, kemudian pilih nilai terbesar.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (14C): Model server rak dan switch memberi titik LP $(5{,}75;\,0)\Rightarrow 69$ dan optimum bulat $(5,\,1)\Rightarrow 68$ (celah $1$ / $1{,}47\%$).</li><li>Latihan (14C): Bandingkan titik optimum $(5,\,1)$ dengan kandidat layak $(4,\,1)$. Kunci: nilai kandidat 56 (lebih rendah 12); sisa optimum (0; 8).</li></ul>
+<ul><li>Contoh: Jika keputusan 1 dan 2 saling meniadakan, sedangkan keputusan 3 mensyaratkan keputusan 2, kendalanya ialah \(x_1+x_2\leq1\) dan \(x_3\leq x_2\). Kombinasi \((1,0,0)\) memenuhi kedua kendala; \((0,0,1)\) melanggar prasyarat.</li><li>Latihan: Tiga keputusan memiliki nilai \(v=(7,4,3)\) dan biaya \(c=(4,3,2)\), dengan anggaran \(B=5\). Keputusan 1 dan 2 saling meniadakan; keputusan 3 mensyaratkan keputusan 2. Formulasikan model dan tentukan semua solusi optimal. Kunci: Modelnya \(\max 7x_1+4x_2+3x_3\), dengan \(x_1+x_2\leq1\), \(x_3\leq x_2\), \(4x_1+3x_2+2x_3\leq5\), dan \(x_i\in\{0,1\}\). Vektor layak \((x_1,x_2,x_3)\) beserta biaya dan nilainya: \((0,0,0)\): \(0,0\); \((1,0,0)\): \(4,7\); \((0,1,0)\): \(3,4\); \((0,1,1)\): \(5,7\). Vektor lain tidak layak karena melanggar sekurang-kurangnya satu kendala. Nilai optimum \(7\), dicapai oleh \((1,0,0)\) dan \((0,1,1)\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 14C berada pada soal campuran (latihan peubah biner); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan dibatasi pada model berukuran kecil dengan peubah biner, kendala saling meniadakan berpasangan, prasyarat tunggal, dan satu kendala anggaran. Metode enumerasi digunakan untuk pemeriksaan dan penyelesaian latihan; algoritme optimasi skala besar tidak dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 14.B dan mengantar ke Subbab 14.D; Sumber: Wolsey (2020), Bab 1 (latihan peubah biner).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(5{,}75;\,0)$ pada 14C sebagai solusi akhir tanpa uji kelayakan server rak dan switch.</p>
+<p>Mengubah arah prasyarat menjadi \(x_j\leq x_i\), memakai \(x_i+x_j=1\) padahal cukup membatasi paling banyak satu pilihan, atau memeriksa anggaran tanpa menguji kendala lain. Kesalahan lain ialah menyatakan satu solusi optimal ketika beberapa vektor memiliki nilai objektif maksimum yang sama.</p>
 </details>
 
 <details><summary><h3>D. Pembahasan</h3></summary>
-<p><strong>Brief:</strong> Membahas pembahasan pada studi server rak dan switch (kode 14D, plafon 25 dan 18).</p>
+<p><strong>Brief:</strong> Subbab ini memeriksa jawaban latihan peubah biner 14A–14C melalui uji domain, kelayakan, nilai tujuan, dan optimalitas, disertai rubrik penilaian yang konsisten.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan pembahasan untuk server rak dan switch hingga optimum bulat (1, 7) bernilai 97.</p>
+<p>Mahasiswa mampu memvalidasi solusi, menunjukkan langkah pemeriksaan yang dapat ditelusuri, dan menerapkan rubrik untuk menilai ketepatan model serta hasil latihan.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (13; 12) bagi server rak dan switch.</li><li>Dua kendala sumber daya ditulis $4x+3y\le 25$ serta $1x+2y\le 18$.</li><li>Evaluasi celah integritas menghasilkan selisih $3$ ($3{,}09\%$).</li></ul>
+<ul><li>Uji domain setiap peubah dan substitusi solusi ke seluruh kendala.</li><li>Hitung ulang nilai fungsi tujuan, lalu bandingkan dengan solusi layak lain atau batas yang tersedia untuk menguji optimalitas.</li><li>Terapkan rubrik: formulasi dan domain (30%), kelayakan (30%), perhitungan nilai tujuan (20%), serta bukti optimalitas dan penyajian (20%).</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{14D}, y_{14D} \in \mathbb{Z}_{\ge 0}$ mencatat unit server rak dan switch; vektor batas kanan $b_{14D}=(25,18)$.</p>
+<p>Peubah biner memenuhi \(x_i\in\{0,1\}\). Solusi layak memenuhi domain dan semua kendala; solusi optimal ialah solusi layak dengan nilai fungsi tujuan terbaik menurut arah optimasi. Untuk maksimisasi, nilai tujuan solusi optimal tidak lebih kecil daripada nilai solusi layak lain.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=13x+12y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{14D}=97$; (4) Cek sisa (0; 3).</p>
+<p>Untuk setiap jawaban 14A–14C, periksa berurutan: (1) pastikan setiap \(x_i\in\{0,1\}\); (2) substitusikan nilai peubah ke semua kendala; (3) hitung ulang \(z=c^\mathsf{T}x\); (4) uji optimalitas dengan enumerasi kasus yang relevan atau argumen batas; (5) cocokkan tiap tahap dengan rubrik. Kesalahan domain atau kendala menggugurkan klaim kelayakan, sedangkan kesalahan nilai tujuan atau bukti optimalitas dinilai pada komponen terkait.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (14D): Model server rak dan switch memberi titik LP $(0;\,8{,}3333)\Rightarrow 100$ dan optimum bulat $(1,\,7)\Rightarrow 97$ (celah $3$ / $3{,}09\%$).</li><li>Latihan (14D): Bandingkan titik optimum $(1,\,7)$ dengan kandidat layak $(0,\,7)$. Kunci: nilai kandidat 84 (lebih rendah 13); sisa optimum (0; 3).</li></ul>
+<ul><li>Contoh: Maksimumkan \(z=3x_1+2x_2\), dengan \(x_1+x_2=1\) dan \(x_1,x_2\in\{0,1\}\). Pasangan yang memenuhi kendala ialah \((1,0)\) dan \((0,1)\), dengan nilai tujuan masing-masing 3 dan 2. Jadi, \((1,0)\) optimal.</li><li>Latihan: Maksimumkan \(z=4x+3y\), dengan \(x+y\leq1\) dan \(x,y\in\{0,1\}\). Kunci: Solusi optimal \((x,y)=(1,0)\), dengan \(z=4\); solusi layak lain memberi \(z=0\) atau \(z=3\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 14D berada pada pembahasan (latihan peubah biner); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan terbatas pada verifikasi dan penilaian jawaban latihan 14A–14C. Subbab ini tidak memperkenalkan teknik pemodelan atau algoritme optimasi baru; penilaian mengikuti data, kendala, dan tujuan yang tercantum pada latihan.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 14.C dan mengantar ke Subbab 14.E; Sumber: Wolsey (2020), Bab 1 (latihan peubah biner).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(0;\,8{,}3333)$ pada 14D sebagai solusi akhir tanpa uji kelayakan server rak dan switch.</p>
+<p>Menerima nilai peubah di luar \(\{0,1\}\), memeriksa sebagian kendala saja, salah menghitung fungsi tujuan, atau menyatakan suatu solusi optimal tanpa membandingkannya dengan alternatif layak maupun memberikan argumen batas.</p>
 </details>
 
-<details><summary><h3>E. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>E. Batas bawah pada latihan penugasan biner</h3></summary>
 <p><strong>Brief:</strong> Subbab ini memeriksa kelayakan cabang dan batas bawah pada masalah penugasan biner melalui pembatasan satu keputusan dan perbandingan biaya.</p>
 <h4>Tujuan</h4>
 <p>Menentukan apakah suatu cabang memiliki solusi penugasan yang memenuhi seluruh kendala, menghitung batas bawah biayanya, lalu membandingkan batas tersebut dengan solusi terbaik yang telah diketahui.</p>
@@ -1785,7 +1794,7 @@
 <p>Menganggap titik pecahan $(2{,}4286;\,5{,}8571)$ sebagai solusi akhir tanpa memeriksa syarat bahwa jumlah truk boks dan pikap harus berupa bilangan bulat tak negatif.</p>
 </details>
 
-<details><summary><h3>E. Latihan menulis kendala biner</h3></summary>
+<details><summary><h3>E. Kendala biner penalti kelebihan muatan truk</h3></summary>
 <p><strong>Brief:</strong> Subbab ini melatih perumusan kendala biner untuk mengaktifkan biaya penalti tetap saat muatan truk melampaui kapasitas, dengan batas muatan dan satuan yang dinyatakan eksplisit.</p>
 <h4>Tujuan</h4>
 <p>Mahasiswa dapat menghubungkan peubah biner dengan kondisi kapasitas terlampaui, memastikan kondisi tersebut terwakili tepat, lalu memasukkan penalti tetap ke fungsi tujuan.</p>
@@ -1805,7 +1814,7 @@
 <p>Menggunakan \(q\le8.000+Ms\) saja tidak menjamin bahwa \(s=1\) hanya ketika kapasitas terlampaui: nilai \(s=1\) masih mungkin untuk muatan di bawah kapasitas. Kendala \(q\ge8.001s\) melengkapi hubungan tersebut karena muatan dinyatakan dalam kilogram bulat. Batas \(2.000\) pada kendala pertama juga harus sesuai dengan selisih antara batas muatan maksimum dan kapasitas.</p>
 </details>
 
-<details><summary><h3>F. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>F. Celah optimalitas LP dan cabang bulat</h3></summary>
 <p><strong>Brief:</strong> Mengukur celah optimalitas antara relaksasi LP dan solusi bulat melalui batas cabang pada model produksi paket sensor.</p>
 <h4>Tujuan</h4>
 <p>Menghitung selisih nilai relaksasi LP dan nilai optimal bulat, lalu menggunakan batas atas cabang untuk menilai apakah cabang masih dapat memperbaiki incumbent.</p>
@@ -1831,86 +1840,86 @@
 <p><strong>Catatan:</strong> Bab ini mengintegrasikan peubah jumlah unit bulat dan indikator pembukaan fasilitas (MILP).</p>
 
 <details><summary><h3>A. Membaca soal</h3></summary>
-<p><strong>Brief:</strong> Membahas membaca soal pada studi lini perakitan A dan B (kode 17A, plafon 12 dan 17).</p>
+<p><strong>Brief:</strong> Membaca soal MILP dengan membedakan keputusan jumlah unit dan keputusan membuka fasilitas, lalu menerjemahkan hubungan keduanya ke dalam kendala linear.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan membaca soal untuk lini perakitan A dan B hingga optimum bulat (3, 1) bernilai 41.</p>
+<p>Mahasiswa mampu mengenali peubah bulat dan biner dalam narasi, menentukan makna serta satuan tiap peubah, dan menyusun kendala penghubung \(x \leq My\) yang konsisten dengan kondisi fasilitas dibuka atau ditutup.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (11; 8) bagi lini perakitan A dan B.</li><li>Dua kendala sumber daya ditulis $2x+3y\le 12$ serta $5x+2y\le 17$.</li><li>Evaluasi celah integritas menghasilkan selisih $4{,}9091$ ($11{,}97\%$).</li></ul>
+<ul><li>Menafsirkan keputusan jumlah unit sebagai peubah bulat taknegatif dan keputusan buka fasilitas sebagai peubah biner.</li><li>Mengubah aturan operasional dalam soal menjadi batas kapasitas yang menghubungkan kedua peubah.</li><li>Menentukan nilai \(M\) yang sah dari batas maksimum jumlah unit, bukan memilih konstanta tanpa dasar.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{17A}, y_{17A} \in \mathbb{Z}_{\ge 0}$ mencatat unit lini perakitan A dan B; vektor batas kanan $b_{17A}=(12,17)$.</p>
+<p>Misalkan \(x\in\mathbb{Z}_{\geq 0}\) menyatakan jumlah unit yang diproses atau diproduksi, sedangkan \(y\in\{0,1\}\) menyatakan status fasilitas: \(y=1\) jika dibuka dan \(y=0\) jika ditutup. Parameter \(M\) adalah batas atas valid bagi \(x\). Kendala \(x\leq My\) memaksa \(x=0\) saat \(y=0\), dan mengizinkan \(x\) bernilai hingga \(M\) saat \(y=1\).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=11x+8y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{17A}=41$; (4) Cek sisa (3; 0).</p>
+<p>Mulai dengan menandai kata yang menyatakan jumlah, status, kapasitas, dan syarat operasi. Tetapkan \(x\in\mathbb{Z}_{\geq 0}\) untuk jumlah unit serta \(y\in\{0,1\}\) untuk status fasilitas. Jika fasilitas hanya dapat beroperasi ketika dibuka dan kapasitasnya paling banyak \(M\) unit, tulis \(x\leq My\). Contohnya, dengan \(M=80\), kendala \(x\leq80y\) memberi \(x=0\) ketika \(y=0\) dan \(x\leq80\) ketika \(y=1\). Gabungkan kendala ini dengan batas permintaan atau kapasitas lain yang disebutkan dalam soal.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (17A): Model lini perakitan A dan B memberi titik LP $(2{,}4545;\,2{,}3636)\Rightarrow 45{,}9091$ dan optimum bulat $(3,\,1)\Rightarrow 41$ (celah $4{,}9091$ / $11{,}97\%$).</li><li>Latihan (17A): Bandingkan titik optimum $(3,\,1)$ dengan kandidat layak $(2,\,1)$. Kunci: nilai kandidat 30 (lebih rendah 11); sisa optimum (3; 0).</li></ul>
+<ul><li>Contoh: Sebuah fasilitas dapat memproses paling banyak 60 unit. Tetapkan \(x\in\mathbb{Z}_{\geq0}\) sebagai jumlah unit dan \(y\in\{0,1\}\) sebagai status buka. Model penghubungnya adalah \(x\leq60y\). Jika \(y=0\), maka \(x=0\); jika \(y=1\), maka \(0\leq x\leq60\).</li><li>Latihan: Kapasitas fasilitas paling banyak 45 unit. Tuliskan kendala yang menghubungkan jumlah unit \(x\) dan status buka \(y\), lalu tentukan nilai maksimum \(x\) saat \(y=1\). Kunci: \(x\leq45y\), dengan \(x\in\mathbb{Z}_{\geq0}\), \(y\in\{0,1\}\); maksimum \(x=45\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 17A berada pada membaca soal (gabungan bulat dan biner); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini berfokus pada pembacaan narasi dan pembentukan peubah serta kendala penghubung MILP. Pembahasan belum mencakup pemilihan fungsi tujuan, penyelesaian model, atau teknik komputasi untuk optimasi integer.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Bab 16 dan mengantar ke Subbab 17.B; Sumber: Hillier & Lieberman (2021), Bab 12 (model integer campuran MILP).</p>
+<p>Melanjutkan Bab 16 dan mengantar ke Subbab 17.B; Sumber: Hillier &amp; Lieberman (2021), Bab 12 (model integer campuran MILP).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(2{,}4545;\,2{,}3636)$ pada 17A sebagai solusi akhir tanpa uji kelayakan lini perakitan A dan B.</p>
+<p>Kesalahan yang sering terjadi meliputi memperlakukan \(x\) sebagai peubah kontinu, membatasi \(y\) hanya dengan \(y\geq0\) tanpa menetapkan sifat biner, membalik hubungan menjadi \(y\leq Mx\), serta memilih \(M\) yang lebih kecil daripada kapasitas sebenarnya atau terlalu besar tanpa alasan. Pastikan \(M\) berasal dari batas atas yang valid dan satuan \(x\) konsisten dengan data soal.</p>
 </details>
 
 <details><summary><h3>B. Menyusun</h3></summary>
-<p><strong>Brief:</strong> Membahas menyusun pada studi lini perakitan A dan B (kode 17B, plafon 14 dan 20).</p>
+<p><strong>Brief:</strong> Subbab ini menyusun model program linear bilangan bulat campuran (MILP) dengan variabel keputusan biner untuk pembukaan fasilitas dan variabel bulat untuk jumlah pengiriman.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan menyusun untuk lini perakitan A dan B hingga optimum bulat (1, 4) bernilai 60.</p>
+<p>Merumuskan keputusan pembukaan depot dan alokasi pengiriman dalam satu model, lalu membandingkan biaya dua skenario pembukaan.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (12; 12) bagi lini perakitan A dan B.</li><li>Dua kendala sumber daya ditulis $2x+3y\le 14$ serta $5x+2y\le 20$.</li><li>Evaluasi celah integritas menghasilkan selisih $7{,}6364$ ($12{,}73\%$).</li></ul>
+<ul><li>Menentukan variabel biner dan variabel bulat nonnegatif sesuai keputusan yang dimodelkan.</li><li>Menghubungkan status pembukaan depot dengan jumlah pengiriman melalui kendala logis.</li><li>Menyusun fungsi biaya dan mengevaluasi total biaya untuk dua skenario.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{17B}, y_{17B} \in \mathbb{Z}_{\ge 0}$ mencatat unit lini perakitan A dan B; vektor batas kanan $b_{17B}=(14,20)$.</p>
+<p>Untuk depot i ∈ {1, 2}, yᵢ ∈ {0, 1} bernilai 1 jika depot dibuka dan 0 jika tidak; xᵢ ∈ ℤ≥0 menyatakan jumlah unit yang dikirim dari depot i. Biaya tetap pembukaan depot adalah fᵢ, biaya per unit kiriman adalah cᵢ, dan kebutuhan total adalah D. Batas pengiriman Mᵢ dipilih agar xᵢ ≤ Mᵢ.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=12x+12y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{17B}=60$; (4) Cek sisa (0; 7).</p>
+<p>Minimalkan Z = ∑ᵢ(fᵢyᵢ + cᵢxᵢ), dengan kendala ∑ᵢxᵢ = D dan 0 ≤ xᵢ ≤ Mᵢyᵢ; yᵢ ∈ {0, 1}, xᵢ ∈ ℤ≥0. Kendala penghubung memastikan depot yang tidak dibuka tidak mengirim barang. Prosedur penyusunan: tetapkan keputusan, tulis biaya tetap dan biaya variabel, rumuskan pemenuhan kebutuhan, lalu tambahkan kendala penghubung serta domain variabel.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (17B): Model lini perakitan A dan B memberi titik LP $(2{,}9091;\,2{,}7273)\Rightarrow 67{,}6364$ dan optimum bulat $(1,\,4)\Rightarrow 60$ (celah $7{,}6364$ / $12{,}73\%$).</li><li>Latihan (17B): Bandingkan titik optimum $(1,\,4)$ dengan kandidat layak $(0,\,4)$. Kunci: nilai kandidat 48 (lebih rendah 12); sisa optimum (0; 7).</li></ul>
+<ul><li>Contoh: Kebutuhan D = 8 unit. Depot 1 memiliki biaya tetap 30 dan biaya kirim 4 per unit; depot 2 memiliki biaya tetap 20 dan biaya kirim 6 per unit. Ambil M₁ = M₂ = 8. Skenario 1 membuka depot 1 saja: y₁ = 1, y₂ = 0, x₁ = 8, x₂ = 0, sehingga biaya = 30 + 4(8) = 62. Skenario 2 membuka depot 2 saja: y₁ = 0, y₂ = 1, x₁ = 0, x₂ = 8, sehingga biaya = 20 + 6(8) = 68. Model memilih skenario 1 karena biayanya lebih rendah.</li><li>Latihan: Kebutuhan 6 unit dipenuhi dari satu depot. Depot A berbiaya tetap 18 dan biaya kirim 3 per unit; depot B berbiaya tetap 10 dan biaya kirim 5 per unit. Hitung biaya jika masing-masing depot dibuka sendiri. Kunci: A = 18 + 3(6) = 36; B = 10 + 5(6) = 40; depot A lebih murah.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 17B berada pada menyusun (gabungan bulat dan biner); model nonlinier dibahas pada Buku 22.</p>
+<p>Model dibatasi pada dua depot, satu jenis barang, kebutuhan yang diketahui, biaya tetap pembukaan, dan biaya kirim linear. Biaya kapasitas, biaya persediaan, serta ketidakpastian permintaan tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 17.A dan mengantar ke Subbab 17.C; Sumber: Hillier & Lieberman (2021), Bab 12 (model integer campuran MILP).</p>
+<p>Melanjutkan Subbab 17.A dan mengantar ke Subbab 17.C; Sumber: Hillier &amp; Lieberman (2021), Bab 12 (model integer campuran MILP).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(2{,}9091;\,2{,}7273)$ pada 17B sebagai solusi akhir tanpa uji kelayakan lini perakitan A dan B.</p>
+<p>Menggunakan variabel kontinu untuk jumlah unit ketika pengiriman harus bulat; membebankan biaya tetap tanpa mengaitkannya dengan yᵢ; atau menghilangkan kendala xᵢ ≤ Mᵢyᵢ sehingga depot tertutup masih dapat mengirim.</p>
 </details>
 
 <details><summary><h3>C. Menyelesaikan</h3></summary>
-<p><strong>Brief:</strong> Membahas menyelesaikan pada studi lini perakitan A dan B (kode 17C, plafon 16 dan 23).</p>
+<p><strong>Brief:</strong> Memeriksa kelayakan solusi MILP dengan menguji konsistensi kapasitas, variabel biner, dan pemenuhan permintaan.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan menyelesaikan untuk lini perakitan A dan B hingga optimum bulat (3, 3) bernilai 69.</p>
+<p>Menentukan apakah nilai variabel memenuhi kendala penghubung kapasitas \(x_i \leq C_i y_i\) dan kendala permintaan, sebelum solusi dinyatakan layak.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (13; 10) bagi lini perakitan A dan B.</li><li>Dua kendala sumber daya ditulis $2x+3y\le 16$ serta $5x+2y\le 23$.</li><li>Evaluasi celah integritas menghasilkan selisih $5{,}6364$ ($8{,}17\%$).</li></ul>
+<ul><li>Memeriksa domain variabel kontinu dan biner.</li><li>Menguji hubungan antara tingkat aktivitas \(x_i\) dan keputusan operasi \(y_i\).</li><li>Membandingkan kapasitas yang tersedia dengan kebutuhan permintaan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{17C}, y_{17C} \in \mathbb{Z}_{\ge 0}$ mencatat unit lini perakitan A dan B; vektor batas kanan $b_{17C}=(16,23)$.</p>
+<p>\(x_i \geq 0\) menyatakan jumlah yang diproduksi atau dialirkan pada fasilitas \(i\); \(y_i \in \{0,1\}\) menandai apakah fasilitas tersebut beroperasi; \(C_i \geq 0\) adalah kapasitas maksimumnya; dan \(D\) adalah permintaan yang harus dipenuhi. Kendala \(x_i \leq C_i y_i\) mengharuskan \(x_i=0\) ketika \(y_i=0\), serta membatasi \(x_i\) hingga \(C_i\) ketika \(y_i=1\).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=13x+10y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{17C}=69$; (4) Cek sisa (1; 2).</p>
+<p>Untuk setiap fasilitas, periksa \(x_i \geq 0\), \(y_i \in \{0,1\}\), dan \(x_i \leq C_i y_i\). Lalu uji syarat permintaan, misalnya \(\sum_i x_i \geq D\) untuk pemenuhan minimum atau \(\sum_i x_i=D\) untuk pemenuhan tepat. Jika permintaan minimum, syarat awal kelayakan kapasitas adalah \(D \leq \sum_i C_i\); jika sejumlah fasilitas wajib beroperasi atau ada kendala lain, periksa pula batas-batas tersebut. Kandidat solusi layak hanya jika seluruh kendala terpenuhi bersamaan.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (17C): Model lini perakitan A dan B memberi titik LP $(3{,}3636;\,3{,}0909)\Rightarrow 74{,}6364$ dan optimum bulat $(3,\,3)\Rightarrow 69$ (celah $5{,}6364$ / $8{,}17\%$).</li><li>Latihan (17C): Bandingkan titik optimum $(3,\,3)$ dengan kandidat layak $(2,\,3)$. Kunci: nilai kandidat 56 (lebih rendah 13); sisa optimum (1; 2).</li></ul>
+<ul><li>Contoh: Dua fasilitas memiliki kapasitas \(C_1=8\) dan \(C_2=7\), dengan permintaan minimum \(D=10\). Kandidat \(x_1=6, y_1=0, x_2=4, y_2=1\) tidak layak karena \(6 \nleq 8(0)=0\). Kandidat \(x_1=8, y_1=1, x_2=2, y_2=1\) layak: \(8 \leq 8\), \(2 \leq 7\), dan \(8+2=10 \geq 10\).</li><li>Latihan: Dengan kapasitas \(C_1=5\), \(C_2=6\), permintaan minimum \(D=12\), tentukan apakah model layak berdasarkan kapasitas total. Kunci: Tidak layak, sebab \(5+6=11<12\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 17C berada pada menyelesaikan (gabungan bulat dan biner); model nonlinier dibahas pada Buku 22.</p>
+<p>Pembahasan terbatas pada verifikasi kelayakan kendala penghubung kapasitas dan permintaan. Pemilihan algoritme MILP, pembuktian optimalitas, serta penentuan nilai fungsi tujuan tidak dibahas.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 17.B dan mengantar ke Subbab 17.D; Sumber: Hillier & Lieberman (2021), Bab 12 (model integer campuran MILP).</p>
+<p>Melanjutkan Subbab 17.B dan mengantar ke Subbab 17.D; Sumber: Hillier &amp; Lieberman (2021), Bab 12 (model integer campuran MILP).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(3{,}3636;\,3{,}0909)$ pada 17C sebagai solusi akhir tanpa uji kelayakan lini perakitan A dan B.</p>
+<p>Menerima solusi hanya karena jumlah \(x_i\) memenuhi permintaan, tanpa menguji kendala penghubung; memperlakukan \(y_i\) sebagai variabel kontinu; atau menyimpulkan model layak dari kapasitas total tanpa memeriksa kendala lain yang berlaku.</p>
 </details>
 
 <details><summary><h3>D. Memeriksa</h3></summary>
-<p><strong>Brief:</strong> Membahas memeriksa pada studi lini perakitan A dan B (kode 17D, plafon 18 dan 26).</p>
+<p><strong>Brief:</strong> Subbab ini memeriksa hasil model MILP melalui nilai optimum, kelayakan alokasi, dan perbandingan dengan skenario semua fasilitas dibuka.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan memeriksa untuk lini perakitan A dan B hingga optimum bulat (3, 4) bernilai 98.</p>
+<p>Menentukan apakah kombinasi keputusan biner pembukaan fasilitas dan alokasi unit bulat menghasilkan biaya minimum yang memenuhi seluruh kendala.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (14; 14) bagi lini perakitan A dan B.</li><li>Dua kendala sumber daya ditulis $2x+3y\le 18$ serta $5x+2y\le 26$.</li><li>Evaluasi celah integritas menghasilkan selisih $3{,}8182$ ($3{,}9\%$).</li></ul>
+<ul><li>Memeriksa keterkaitan antara variabel pembukaan fasilitas dan kapasitas alokasinya.</li><li>Menghitung nilai fungsi tujuan untuk solusi MILP dan skenario semua fasilitas dibuka.</li><li>Memastikan alokasi memenuhi permintaan, kapasitas, dan syarat keutuhan.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{17D}, y_{17D} \in \mathbb{Z}_{\ge 0}$ mencatat unit lini perakitan A dan B; vektor batas kanan $b_{17D}=(18,26)$.</p>
+<p>Untuk fasilitas \(i\), \(y_i\in\{0,1\}\) menyatakan status buka, sedangkan \(x_i\in\mathbb{Z}_{\ge 0}\) menyatakan jumlah unit yang dialokasikan. Biaya tetap pembukaan adalah \(f_i\), biaya per unit \(c_i\), kapasitas \(u_i\), dan permintaan total \(d\). Kendala \(x_i\le u_i y_i\) melarang alokasi pada fasilitas tertutup.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=14x+14y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{17D}=98$; (4) Cek sisa (0; 3).</p>
+<p>Minimalkan \(Z=\sum_i(f_i y_i+c_i x_i)\), dengan \(\sum_i x_i=d\), \(x_i\le u_i y_i\), \(y_i\in\{0,1\}\), dan \(x_i\in\mathbb{Z}_{\ge0}\). Periksa solusi \((y^*,x^*)\) terhadap seluruh kendala, hitung \(Z^*\), lalu hitung ulang biaya ketika semua \(y_i=1\) dan alokasi terbaik untuk status tersebut. Contoh: dua fasilitas melayani permintaan \(d=4\). Fasilitas A memiliki \(f_A=5\), \(c_A=1\), \(u_A=4\); fasilitas B memiliki \(f_B=2\), \(c_B=3\), \(u_B=4\). Solusi optimum adalah \(y^*=(1,0)\), \(x^*=(4,0)\), dengan biaya \(Z^*=5+4=9\). Jika semua fasilitas dibuka, alokasi termurah tetap \(x=(4,0)\), tetapi biayanya \(5+2+4=11\). Jadi, membuka B tidak menurunkan biaya dan menambah biaya tetap sebesar 2.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (17D): Model lini perakitan A dan B memberi titik LP $(3{,}8182;\,3{,}4545)\Rightarrow 101{,}8182$ dan optimum bulat $(3,\,4)\Rightarrow 98$ (celah $3{,}8182$ / $3{,}9\%$).</li><li>Latihan (17D): Bandingkan titik optimum $(3,\,4)$ dengan kandidat layak $(2,\,4)$. Kunci: nilai kandidat 84 (lebih rendah 14); sisa optimum (0; 3).</li></ul>
+<ul><li>Contoh: Pada data di atas, permintaan terpenuhi karena \(4+0=4\); kapasitas A tidak terlampaui karena \(4\le4(1)\), dan B tidak menerima alokasi karena \(0\le4(0)\). Biaya solusi MILP adalah 9, lebih rendah daripada biaya 11 saat semua fasilitas dibuka.</li><li>Latihan: Gunakan data contoh dan tetapkan \(y_A=0, y_B=1\). Tentukan alokasi termurah yang memenuhi permintaan serta biayanya. Kunci: \(x_A=0, x_B=4\); biaya \(2+3(4)=14\).</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 17D berada pada memeriksa (gabungan bulat dan biner); model nonlinier dibahas pada Buku 22.</p>
+<p>Pemeriksaan dibatasi pada kelayakan, perhitungan biaya, dan perbandingan dengan skenario semua fasilitas dibuka. Pembahasan tidak mencakup metode pencarian solusi, relaksasi linear, atau analisis sensitivitas.</p>
 <h4>Keterkaitan</h4>
-<p>Melanjutkan Subbab 17.C dan mengantar ke Subbab 17.E; Sumber: Hillier & Lieberman (2021), Bab 12 (model integer campuran MILP).</p>
+<p>Melanjutkan Subbab 17.C dan mengantar ke Subbab 17.E; Sumber: Hillier &amp; Lieberman (2021), Bab 12 (model integer campuran MILP).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(3{,}8182;\,3{,}4545)$ pada 17D sebagai solusi akhir tanpa uji kelayakan lini perakitan A dan B.</p>
+<p>Menghitung biaya variabel tanpa biaya tetap, mengalokasikan unit pada fasilitas dengan \(y_i=0\), mengabaikan batas kapasitas, atau membandingkan solusi MILP dengan skenario semua fasilitas dibuka tanpa mengoptimalkan alokasinya.</p>
 </details>
 
-<details><summary><h3>E. Memeriksa cabang batas</h3></summary>
+<details><summary><h3>E. Evaluasi cabang MILP armada dan depot</h3></summary>
 <p><strong>Brief:</strong> Menelusuri batas cabang pada MILP yang menghubungkan jumlah armada dengan keputusan pembukaan depot, lalu memeriksa kelayakan dan batas objektif setiap cabang.</p>
 <h4>Tujuan</h4>
 <p>Menafsirkan batas relaksasi dan solusi incumbent saat percabangan dilakukan pada peubah bulat maupun biner, serta menentukan cabang yang dapat ditutup karena tidak layak atau tidak berpotensi memperbaiki incumbent.</p>
@@ -1936,43 +1945,43 @@
 <p><strong>Catatan:</strong> Bab ini mengevaluasi penuh 7 konfigurasi pembukaan tiga calon gudang distribusi.</p>
 
 <details><summary><h3>A. Membaca data</h3></summary>
-<p><strong>Brief:</strong> Membahas membaca data pada studi calon gudang distribusi (kode 18A, plafon 8 dan 7).</p>
+<p><strong>Brief:</strong> Subbab ini menyajikan cara membaca data biaya untuk kasus pemilihan satu lokasi gudang di antara G1, G2, dan G3, yang melayani pasar P1, P2, dan P3. Data memuat biaya tetap setiap gudang dan biaya pengiriman dari tiap gudang ke tiap pasar.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan membaca data untuk calon gudang distribusi hingga optimum bulat (2, 3) bernilai 54.</p>
+<p>Mengidentifikasi arti indeks, satuan, dan nilai pada data biaya, lalu membedakan biaya tetap gudang dari biaya pengiriman ke pasar.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (9; 12) bagi calon gudang distribusi.</li><li>Dua kendala sumber daya ditulis $1x+2y\le 8$ serta $2x+1y\le 7$.</li><li>Evaluasi celah integritas menghasilkan selisih $0$ ($0\%$).</li></ul>
+<ul><li>Biaya tetap pembukaan atau pengoperasian gudang: G1 sebesar 120 juta, G2 sebesar 100 juta, dan G3 sebesar 140 juta.</li><li>Biaya pengiriman dalam juta: dari G1 ke P1, P2, P3 berturut-turut 25, 45, 70; dari G2 berturut-turut 50, 20, 40; dari G3 berturut-turut 65, 35, 18.</li><li>Baris menyatakan calon gudang, sedangkan kolom menyatakan pasar; nilai pada perpotongannya adalah biaya pengiriman dari gudang tersebut ke pasar terkait.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{18A}, y_{18A} \in \mathbb{Z}_{\ge 0}$ mencatat unit calon gudang distribusi; vektor batas kanan $b_{18A}=(8,7)$.</p>
+<p>Indeks gudang \(i\in\{1,2,3\}\) mewakili G1, G2, G3, dan indeks pasar \(j\in\{1,2,3\}\) mewakili P1, P2, P3. Biaya tetap gudang \(f_i\), dalam juta, adalah \(f=(120,100,140)\). Biaya pengiriman \(c_{ij}\), juga dalam juta, diberikan oleh matriks \(C=\begin{bmatrix}25&45&70\\50&20&40\\65&35&18\end{bmatrix}\); baris matriks berurutan G1–G3 dan kolomnya P1–P3. Data ini menyatakan biaya per rute, bukan jumlah barang yang dikirim.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=9x+12y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{18A}=54$; (4) Cek sisa (0; 0).</p>
+<p>Untuk membaca data, tentukan dahulu gudang \(G_i\), kemudian pasar \(P_j\), lalu ambil nilai \(c_{ij}\) pada baris \(i\) dan kolom \(j\). Jika satu gudang melayani ketiga pasar dan seluruh nilai biaya dijumlahkan, biaya tercatatnya adalah \(f_i+\sum_{j=1}^{3}c_{ij}\). Perhitungan ini hanya menjumlahkan data yang tersedia; tidak memasukkan volume permintaan atau keputusan alokasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (18A): Model calon gudang distribusi memberi titik LP $(2;\,3)\Rightarrow 54$ dan optimum bulat $(2,\,3)\Rightarrow 54$ (celah $0$ / $0\%$).</li><li>Latihan (18A): Bandingkan titik optimum $(2,\,3)$ dengan kandidat layak $(1,\,3)$. Kunci: nilai kandidat 45 (lebih rendah 9); sisa optimum (0; 0).</li></ul>
+<ul><li>Contoh: Jika G2 melayani P1, P2, dan P3, jumlah biaya pengirimannya ialah \(50+20+40=110\) juta. Setelah biaya tetap G2 sebesar 100 juta ditambahkan, total biaya tercatat menjadi \(100+110=210\) juta.</li><li>Latihan: Berapa biaya pengiriman dari G3 ke P3, dan berapa total biaya tercatat jika G3 melayani ketiga pasar? Kunci: Biaya G3 ke P3 adalah 18 juta; totalnya \(140+(65+35+18)=258\) juta.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 18A berada pada membaca data (kajian kasus pemilihan lokasi gudang); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini membahas pembacaan dan pengelompokan data biaya saja. Volume permintaan, kapasitas gudang, jumlah gudang yang dibuka, serta metode penentuan lokasi belum dibahas.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Bab 17 dan mengantar ke Subbab 18.B; Sumber: Wolsey (2020), Bab 1; Winston (2004), Bab 9 (lokasi fasilitas gudang).</p>
 <h4>Kesalahan umum</h4>
-<p>Mengira titik LP yang kebetulan bulat $(2,\,3)$ pada 18A menjamin pembulatan selalu sah saat batas $b$ berubah.</p>
+<p>Mengambil nilai dari baris atau kolom yang keliru, mencampur biaya tetap dengan biaya pengiriman, atau menafsirkan biaya rute sebagai biaya per unit tanpa keterangan volume.</p>
 </details>
 
 <details><summary><h3>B. Menyusun model biner</h3></summary>
-<p><strong>Brief:</strong> Membahas menyusun model biner pada studi calon gudang distribusi (kode 18B, plafon 10 dan 10).</p>
+<p><strong>Brief:</strong> Subbab ini merumuskan pemilihan lokasi gudang sebagai model optimasi biner: keputusan membuka gudang dan penugasan setiap titik permintaan dinyatakan dengan variabel 0–1.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan menyusun model biner untuk calon gudang distribusi hingga optimum bulat (2, 4) bernilai 84.</p>
+<p>Menerjemahkan pilihan lokasi gudang G1, G2, G3 dan penugasan titik P1, P2, P3 ke dalam fungsi tujuan serta kendala biner yang konsisten.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (10; 16) bagi calon gudang distribusi.</li><li>Dua kendala sumber daya ditulis $1x+2y\le 10$ serta $2x+1y\le 10$.</li><li>Evaluasi celah integritas menghasilkan selisih $2{,}6667$ ($3{,}17\%$).</li></ul>
+<ul><li>Variabel biner untuk keputusan membuka gudang dan menetapkan penugasan.</li><li>Fungsi tujuan yang menggabungkan biaya tetap pembukaan dan biaya penugasan.</li><li>Kendala satu gudang per titik permintaan serta larangan menugaskan titik ke gudang yang tidak dibuka.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{18B}, y_{18B} \in \mathbb{Z}_{\ge 0}$ mencatat unit calon gudang distribusi; vektor batas kanan $b_{18B}=(10,10)$.</p>
+<p>Indeks gudang j ∈ {1, 2, 3} mewakili G1, G2, G3; indeks titik permintaan i ∈ {1, 2, 3} mewakili P1, P2, P3. Biaya tetap pembukaan gudang adalah f₁ = 120, f₂ = 100, dan f₃ = 140. Parameter cᵢⱼ menyatakan biaya melayani titik Pᵢ dari gudang Gⱼ, sesuai data biaya penugasan. Variabel yⱼ bernilai 1 jika Gⱼ dibuka dan 0 jika tidak; xᵢⱼ bernilai 1 jika Pᵢ ditugaskan ke Gⱼ dan 0 jika tidak.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=10x+16y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{18B}=84$; (4) Cek sisa (0; 2).</p>
+<p>Minimalkan Z = ∑ᵢ₌₁³∑ⱼ₌₁³ cᵢⱼxᵢⱼ + 120y₁ + 100y₂ + 140y₃, dengan kendala ∑ⱼ₌₁³ xᵢⱼ = 1 untuk setiap i = 1, 2, 3; xᵢⱼ ≤ yⱼ untuk setiap i, j; dan xᵢⱼ, yⱼ ∈ {0, 1}. Kendala pertama menetapkan tepat satu gudang bagi setiap titik permintaan. Kendala kedua mengizinkan penugasan hanya ke gudang yang dibuka. Masukkan biaya cᵢⱼ dari dataset, lalu cari nilai variabel yang meminimalkan Z.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (18B): Model calon gudang distribusi memberi titik LP $(3{,}3333;\,3{,}3333)\Rightarrow 86{,}6667$ dan optimum bulat $(2,\,4)\Rightarrow 84$ (celah $2{,}6667$ / $3{,}17\%$).</li><li>Latihan (18B): Bandingkan titik optimum $(2,\,4)$ dengan kandidat layak $(1,\,4)$. Kunci: nilai kandidat 74 (lebih rendah 10); sisa optimum (0; 2).</li></ul>
+<ul><li>Contoh: Jika G1 dan G3 dibuka, maka y = (1, 0, 1). Penugasan P1→G1, P2→G3, P3→G1 memenuhi kendala tepat satu penugasan dan xᵢⱼ ≤ yⱼ. Biaya tetapnya 120 + 140 = 260; biaya totalnya 260 + c₁₁ + c₂₃ + c₃₁. Ini merupakan solusi layak, bukan klaim solusi optimal.</li><li>Latihan: Jika hanya G2 dibuka dan ketiga titik ditugaskan ke G2, tentukan biaya tetap serta biaya total. Kunci: Biaya tetap = 100; biaya total = 100 + c₁₂ + c₂₂ + c₃₂.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 18B berada pada menyusun model biner (kajian kasus pemilihan lokasi gudang); model nonlinier dibahas pada Buku 22.</p>
+<p>Model ini mencakup biaya tetap pembukaan, biaya penugasan, dan kelayakan penugasan. Kapasitas gudang, batas anggaran, jumlah minimum gudang, serta ketidakpastian biaya tidak dimodelkan.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 18.A dan mengantar ke Subbab 18.C; Sumber: Wolsey (2020), Bab 1; Winston (2004), Bab 9 (lokasi fasilitas gudang).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(3{,}3333;\,3{,}3333)$ pada 18B sebagai solusi akhir tanpa uji kelayakan calon gudang distribusi.</p>
+<p>Menghilangkan biaya tetap dari fungsi tujuan, memakai kendala ∑ⱼ xᵢⱼ ≤ 1 sehingga titik boleh tidak dilayani, atau tidak menghubungkan xᵢⱼ dengan yⱼ. Variabel xᵢⱼ dan yⱼ juga harus dinyatakan biner, bukan sekadar tak negatif.</p>
 </details>
 
 <details><summary><h3>C. Menghitung</h3></summary>
@@ -2016,23 +2025,23 @@
 </details>
 
 <details><summary><h3>E. Mencatat hasil</h3></summary>
-<p><strong>Brief:</strong> Membahas mencatat hasil pada studi calon gudang distribusi (kode 18E, plafon 16 dan 19).</p>
+<p><strong>Brief:</strong> Subbab ini merangkum hasil kajian lokasi gudang: konfigurasi G2 = (0,1,0) menghasilkan total biaya 210 juta, terdiri atas biaya tetap 100 juta dan biaya pengiriman 110 juta. Hasil tersebut menjadi dasar rekomendasi manajerial dan pemeriksaan sensitivitas biaya.</p>
 <h4>Tujuan</h4>
-<p>Pembaca menyelesaikan mencatat hasil untuk calon gudang distribusi hingga optimum bulat (6, 5) bernilai 158.</p>
+<p>Mencatat keputusan lokasi terpilih, memeriksa kembali komponen biaya, dan menyajikan implikasi keputusan bagi pengelolaan gudang.</p>
 <h4>Poin bahasan</h4>
-<ul><li>Koefisien kontribusi objektif ditetapkan (13; 16) bagi calon gudang distribusi.</li><li>Dua kendala sumber daya ditulis $1x+2y\le 16$ serta $2x+1y\le 19$.</li><li>Evaluasi celah integritas menghasilkan selisih $6{,}6667$ ($4{,}22\%$).</li></ul>
+<ul><li>Konfigurasi G2 = (0,1,0) menandai lokasi gudang yang dipilih dalam kajian.</li><li>Total biaya 210 juta diperoleh dari biaya tetap 100 juta ditambah biaya pengiriman 50 juta, 20 juta, dan 40 juta.</li><li>Rekomendasi manajerial dan sensitivitas perlu mempertimbangkan perubahan biaya serta membandingkannya dengan hasil alternatif.</li></ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Peubah $x_{18E}, y_{18E} \in \mathbb{Z}_{\ge 0}$ mencatat unit calon gudang distribusi; vektor batas kanan $b_{18E}=(16,19)$.</p>
+<p>G2 = (0,1,0) adalah vektor keputusan biner yang menunjukkan pilihan lokasi gudang kedua; angka 1 menandai lokasi terpilih, sedangkan angka 0 menandai lokasi yang tidak dipilih. Biaya tetap adalah biaya pembukaan atau pengoperasian lokasi, dan biaya pengiriman adalah jumlah biaya untuk melayani tujuan-tujuan yang dikaji. Semua nilai biaya dinyatakan dalam juta.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) Susun $\max Z=13x+16y$; (2) Hitung titik LP; (3) Terapkan syarat bulat hingga $Z^*_{18E}=158$; (4) Cek sisa (0; 2).</p>
+<p>Total biaya G2 = biaya tetap + biaya pengiriman = 100 + (50 + 20 + 40) = 100 + 110 = 210 juta. Catat konfigurasi dan setiap komponen biaya, verifikasi jumlahnya, lalu rekomendasikan G2 sesuai hasil kajian. Untuk analisis sensitivitas, ubah satu atau beberapa biaya masukan, hitung ulang total biaya, dan bandingkan hasilnya dengan biaya alternatif; tanpa data alternatif, ambang perubahan yang membalik pilihan tidak dapat ditetapkan.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh (18E): Model calon gudang distribusi memberi titik LP $(7{,}3333;\,4{,}3333)\Rightarrow 164{,}6667$ dan optimum bulat $(6,\,5)\Rightarrow 158$ (celah $6{,}6667$ / $4{,}22\%$).</li><li>Latihan (18E): Bandingkan titik optimum $(6,\,5)$ dengan kandidat layak $(5,\,5)$. Kunci: nilai kandidat 145 (lebih rendah 13); sisa optimum (0; 2).</li></ul>
+<ul><li>Contoh: G2 = (0,1,0) memiliki biaya tetap 100 juta dan biaya pengiriman 50 + 20 + 40 = 110 juta. Total biaya adalah 100 + 110 = 210 juta. Rekomendasi: gunakan G2 sebagai lokasi terpilih berdasarkan hasil kajian, lalu pantau tarif pengiriman dan biaya operasi. Jika salah satu biaya berubah, hitung ulang total dan evaluasi kembali terhadap alternatif.</li><li>Latihan: Jika biaya pengiriman sebesar 20 juta naik menjadi 25 juta, berapakah total biaya G2? Kunci: 100 + 50 + 25 + 40 = 215 juta.</li></ul>
 <h4>Batas Cakupan</h4>
-<p>Fokus 18E berada pada mencatat hasil (kajian kasus pemilihan lokasi gudang); model nonlinier dibahas pada Buku 22.</p>
+<p>Subbab ini mencatat hasil akhir dan memberi pemeriksaan sensitivitas sederhana. Perhitungan ulang seluruh alternatif, estimasi perubahan permintaan, serta analisis risiko operasional berada di luar cakupan karena data pendukungnya tidak disediakan.</p>
 <h4>Keterkaitan</h4>
 <p>Melanjutkan Subbab 18.D dan mengantar ke Buku 22; Sumber: Wolsey (2020), Bab 1; Winston (2004), Bab 9 (lokasi fasilitas gudang).</p>
 <h4>Kesalahan umum</h4>
-<p>Memilih titik pecahan $(7{,}3333;\,4{,}3333)$ pada 18E sebagai solusi akhir tanpa uji kelayakan calon gudang distribusi.</p>
+<p>Kesalahan yang perlu dihindari meliputi mengabaikan biaya tetap, salah menjumlahkan biaya pengiriman, mencampur satuan biaya, serta menyatakan G2 tetap unggul setelah perubahan biaya tanpa membandingkannya dengan alternatif.</p>
 </details>
 
 </details>
