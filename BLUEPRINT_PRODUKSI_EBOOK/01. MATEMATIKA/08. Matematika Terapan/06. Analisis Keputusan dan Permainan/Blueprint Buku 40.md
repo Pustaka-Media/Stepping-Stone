@@ -135,7 +135,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlahkan seluruh pembilang pecahan; hasilnya harus persis sama dengan penyebut bersama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada Model C Diskon Dua Ritel [[6, 2], [1, 5]]: baris min = (2, 1) &rarr; v<sub>&minus;</sub> = 2; kolom max = (6, 5) &rarr; v<sup>+</sup> = 5. Latihan: uji apakah p = (0,6; 0,4) sah secara peluang dan hitung E terhadap kolom 1 dan kolom 2.</p>
+  <p>Pada Model C Diskon Dua Ritel [[6, 2], [1, 5]]: baris min = (2, 1) &rarr; v<sub>&minus;</sub> = 2; kolom max = (6, 5) &rarr; v<sup>+</sup> = 5. Latihan: uji apakah p = (0,6; 0,4) sah secara peluang dan hitung E terhadap kolom 1 dan kolom 2. (Kunci: sah karena 0,6 + 0,4 = 1 dan tiap komponen &ge; 0; E terhadap kolom 1 = 0,6(6) + 0,4(1) = 4,0; E terhadap kolom 2 = 0,6(2) + 0,4(5) = 3,2.)</p>
   <h4>Batas Cakupan</h4>
   <p>Pencarian peluang optimal Model C diselesaikan penuh pada Bab 18.</p>
   <h4>Keterkaitan</h4>
@@ -268,7 +268,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Naikkan satu entri di baris 1 kolom 1 pada Model B (misal 4 menjadi 5).</li>
-    <li>Amati bahwa untuk membuat lawan tetap tak peduli, pemain baris justru harus mengurangi p<sub>1</sub> sedikit? Uji langsung!</li>
+    <li>Uji dengan persamaan ketidakpedulian apakah kenaikan a justru menurunkan nilai p<sub>1</sub>.</li>
     <li>Gunakan persamaan ketidakpedulian untuk memastikan intuisi tanpa menebak.</li>
     <li>Catat apakah perubahan besar memunculkan titik pelana baru.</li>
   </ul>
@@ -676,7 +676,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tambahkan satu kolom 'Keuntungan Relatif' untuk memudahkan pembaca bisnis menangkap inti angka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ringkasan Model B: v<sub>&minus;</sub>=0, v=+1,5, v<sup>+</sup>=3 (memihak pemain baris); Model E: v<sub>&minus;</sub>=&minus;2, v=&minus;0,9083, v<sup>+</sup>=&minus;1? Cek Model E: max(min baris)=max(&minus;3,&minus;2,&minus;6)=&minus;2; min(max kolom)=min(3,4,2)=2 &rarr; &minus;2 &le; &minus;0,9083 &le; 2.</p>
+  <p>Ringkasan Model B: v<sub>&minus;</sub>=0, v=+1,5, v<sup>+</sup>=3 (memihak pemain baris); Model E: v<sub>&minus;</sub> = &minus;2, v = &minus;0,9083, v<sup>+</sup> = 2 (dari max(min baris) = max(&minus;3, &minus;2, &minus;6) = &minus;2 dan min(max kolom) = min(3, 4, 2) = 2), sehingga &minus;2 &le; &minus;0,9083 &le; 2.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya menyajikan ringkasan permainan nol-sum dua orang.</p>
   <h4>Keterkaitan</h4>
@@ -1837,7 +1837,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Hukum bilangan besar menjelaskan konvergensi rata-rata bayaran menuju E(p*, q*) = v.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis zawsze 'rata-rata per putaran' di samping setiap nilai v pada kesimpulan bisnis.</p>
+  <p>Tulis selalu 'rata-rata per putaran' di samping setiap nilai v pada kesimpulan bisnis.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada Model B [[4, &minus;1], [0, 3]] dengan v = 1,5, tidak satu pun sel matriks bernilai 1,5! Dalam satu kampanye, hasilnya pasti 4, &minus;1, 0, atau 3; angka 1,5 muncul sebagai rata-rata jangka panjang.</p>
   <h4>Batas Cakupan</h4>
@@ -2198,13 +2198,13 @@
   <p><strong>Catatan:</strong> Menghitung vektor peluang optimal p* dan q* beserta nilai permainan v menggunakan rumus tertutup 2&times;2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Setelah mempelajari subbab ini, pembaca mampu menyelesaikan Model B dan memverifikasi keseimbangannya secara aljabar (Winston, 2004, Bab 14).</p>
+  <p>Setelah mempelajari subbab ini, pembaca mampu menerjemahkan solusi tertutup Model B (yang diturunkan di Bab 3B) ke keputusan bauran kampanye TV dan Digital per kuartal bagi Perusahaan A dan B (Winston, 2004, Bab 14).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Hitung D = (4+3) &minus; (&minus;1+0) = 8.</li>
-    <li>Peluang A: p<sub>1</sub> = (3&minus;0)/8 = 3/8 (37,5% TV), p<sub>2</sub> = 5/8 (62,5% Digital).</li>
-    <li>Peluang B: q<sub>1</sub> = (3&minus;(&minus;1))/8 = 4/8 = 1/2 (50% Promo Harga), q<sub>2</sub> = 1/2 (50% Bundling).</li>
-    <li>Nilai permainan: v = (12 &minus; 0)/8 = 3/2 = +1,5 poin/kuartal.</li>
+    <li>Merujuk hasil aljabar Bab 3B (D = 8), komposisi kampanye optimal A ialah 37,5% kuartal TV (p<sub>1</sub> = 3/8) dan 62,5% kuartal Digital (p<sub>2</sub> = 5/8).</li>
+    <li>Respons seimbang B ialah membagi rata 50% Promo Harga (q<sub>1</sub> = 1/2) dan 50% Bundling (q<sub>2</sub> = 1/2) sepanjang horizon kampanye.</li>
+    <li>Rata-rata keunggulan jangka panjang A sebesar v = +1,5 poin pangsa pasar per kuartal (dari rentang &minus;1 hingga +4 per kuartal).</li>
+    <li>Interpretasi manajerial: porsi Digital lebih besar karena meredam risiko rugi &minus;1 saat B meluncurkan Bundling.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Solusi optimal: p* = (3/8, 5/8), q* = (1/2, 1/2), v = +1,5.</p>
