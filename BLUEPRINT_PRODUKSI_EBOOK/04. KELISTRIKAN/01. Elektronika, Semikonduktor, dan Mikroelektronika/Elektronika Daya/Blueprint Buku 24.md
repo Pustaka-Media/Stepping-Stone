@@ -1031,19 +1031,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Batasan termometer inframerah titik pada permukaan logam mengilap</li>
-    <li>Penggunaan selotip hitam emisivitas diketahui ($arepsilon \approx 0{,}95$)</li>
+    <li>Penggunaan selotip hitam emisivitas diketahui ($\varepsilon \approx 0{,}95$)</li>
     <li>Interpretasi gradien suhu antara tab dan kaki komponen</li>
     <li>Rujukan: FLIR Thermal Imaging Guidebook (ed. terkini, 2024)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Emisivitas permukaan ($arepsilon$), temperatur pantulan latar ($T_{refl}$), dan suhu terukur kamera IR ($T_{IR}$).</p>
+  <p>Emisivitas permukaan ($\varepsilon$), temperatur pantulan latar ($T_{refl}$), dan suhu terukur kamera IR ($T_{IR}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tempelkan sepotong pita listrik hitam ($arepsilon \approx 0{,}95$) di permukaan logam heatsink yang mengilap sebelum membidik dengan termometer IR atau kamera termal.</p>
+  <p>Tempelkan sepotong pita listrik hitam ($\varepsilon \approx 0{,}95$) di permukaan logam heatsink yang mengilap sebelum membidik dengan termometer IR atau kamera termal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Aluminium polos ($arepsilon = 0{,}10$) yang bersuhu asli $85\text{ °C}$ dalam ruangan $25\text{ °C}$ dapat terbaca hanya $31\text{ °C}$ oleh kamera IR yang disetel $\varepsilon = 0{,}95$. Setelah ditempeli pita hitam $arepsilon = 0{,}95$, pembacaan kembali mendekati $84{,}5\text{ °C}$. Latihan: hitung rasio radiasi palsu jika $\varepsilon$ salah diatur $0{,}50$.</p>
+  <p>Aluminium polos ($\varepsilon = 0{,}10$) yang bersuhu asli $85\text{ °C}$ dalam ruangan $25\text{ °C}$ dapat terbaca hanya $31\text{ °C}$ oleh kamera IR yang disetel $\varepsilon = 0{,}95$. Setelah ditempeli pita hitam $\varepsilon = 0{,}95$, pembacaan kembali mendekati $84{,}5\text{ °C}$. Latihan: hitung rasio radiasi palsu jika $\varepsilon$ salah diatur $0{,}50$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Panduan teknis pengukuran optik tanpa membahas desain sensor CMOS termal.</p>
@@ -1370,7 +1370,7 @@
   <p>Tulis $Z(s) = \sum \frac{R_i}{1 + s R_i C_i}$. Ubah ke bentuk pecahan tunggal lalu lakukan ekspansi fraksi berlanjut (Cauer-I): $\frac{1}{Y(s)} = \frac{1}{s C_{c1} + \frac{1}{R_{c1} + \dots}}$. Untuk 2 tingkat, dapat pula dihitung nilai $C_{c1}$ dari batas $s \to \infty$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk Foster 2-tingkat $R_1=0{,}5, C_1=0{,}01$ dan $R_2=0{,}5, C_2=0{,}1$: saat $s \to \infty$, $1/Z(s) \approx s(C_1 \parallel C_2)$ salah — yang benar $Z(s) \approx \frac{1}{s C_1} + \frac{1}{s C_2} = \frac{1}{s C_{c1}}$ sehingga $C_{c1} = \frac{C_1 C_2}{C_1 + C_2} = 0{,}00909\text{ J/K}$. Latihan: verifikasi bahwa resistansi total tetap $1{,}0\text{ °C/W}$.</p>
+  <p>Untuk Foster 2-tingkat $R_1=0{,}5, C_1=0{,}01$ dan $R_2=0{,}5, C_2=0{,}1$: saat $s \to \infty$, $Z(s) \approx \frac{1}{s C_1} + \frac{1}{s C_2} = \frac{1}{s C_{c1}}$, sehingga $C_{c1} = \frac{C_1 C_2}{C_1 + C_2} = 0{,}00909\text{ J/K}$. Latihan: verifikasi bahwa resistansi total tetap $1{,}0\text{ °C/W}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada transformasi analitis 2 tingkat; untuk 4+ tingkat gunakan skrip Python atau MATLAB.</p>
@@ -2094,7 +2094,7 @@
   <p>Hitung $m = \sqrt{\frac{2h}{kt}}$, lalu $\eta_f = \frac{\tanh(mH_c)}{mH_c}$. Efisiensi total seluruh permukaan adalah $\eta_0 = 1 - \frac{N A_f}{A_t}(1 - \eta_f)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sirip aluminium ($k=167\text{ W/(m}\cdot\text{K)}$) tebal $t=1{,}5\text{ mm}$, tinggi $H=50\text{ mm}$ di bawah aliran paksa $h=60\text{ W/(m}^2\cdot\text{K)}$: $m = 21.89\text{ m}^{-1}$, $mH = 1.094$, sehingga $\eta_f = 0.730$. Latihan: hitung jika diganti baja ($k=45\text{ W/(m}\cdot\text{K)}$).</p>
+  <p>Sirip aluminium ($k=167\text{ W/(m}\cdot\text{K)}$) tebal $t=1{,}5\text{ mm}$, tinggi $H=50\text{ mm}$ di bawah aliran paksa $h=60\text{ W/(m}^2\cdot\text{K)}$: $H_c = 0{,}05075\text{ m}$, $m = 21.89\text{ m}^{-1}$, $mH_c = 1.111$, sehingga $\eta_f = 0.724$. Latihan: hitung jika diganti baja ($k=45\text{ W/(m}\cdot\text{K)}$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Asumsi konveksi seragam di seluruh tinggi sirip.</p>
@@ -2561,7 +2561,7 @@
   <p>Hubungkan suhu NTC ke kurva PWM linier: kecepatan minimum $25\%$ di bawah $45\text{ °C}$, naik linier ke $100\%$ di $75\text{ °C}$. Aktifkan alarm atau derating daya jika tachometer membaca 0 RPM.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kipas bantalan bola berumur $L_{10}=70.000\text{ jam}$ pada $40\text{ °C}$ umumnya mengalami penurunan umur separuh setiap kenaikan suhu operasi bantalan $10\text{–}15\text{ °C}$. Jika diletakkan di aliran keluar $65\text{ °C}$, umur efektif turun mendekati $20.000\text{ jam}$ ($pprox 2{,}3\text{ tahun}$). Latihan: hitung manfaat menaruh kipas di sisi udara masuk yang lebih dingin.</p>
+  <p>Kipas bantalan bola berumur $L_{10}=70.000\text{ jam}$ pada $40\text{ °C}$ umumnya mengalami penurunan umur separuh setiap kenaikan suhu operasi bantalan $10\text{–}15\text{ °C}$. Jika diletakkan di aliran keluar $65\text{ °C}$, umur efektif turun mendekati $20.000\text{ jam}$ ($\approx 2{,}3\text{ tahun}$). Latihan: hitung manfaat menaruh kipas di sisi udara masuk yang lebih dingin.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada manajemen daya dan kendali kipas DC 12 V / 24 V.</p>
@@ -2624,8 +2624,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Aluminium polos ($arepsilon \approx 0{,}05\text{–}0{,}10$)</li>
-    <li>Anodisasi hitam maupun anodisasi bening ($arepsilon \approx 0{,}80\text{–}0{,}90$)</li>
+    <li>Aluminium polos ($\varepsilon \approx 0{,}05\text{–}0{,}10$)</li>
+    <li>Anodisasi hitam maupun anodisasi bening ($\varepsilon \approx 0{,}80\text{–}0{,}90$)</li>
     <li>Mengapa anodisasi bening hampir seefektif hitam untuk radiasi dalam ruang</li>
     <li>Rujukan: Bergman et al. (2011); Infineon Heatsink design (2026)</li>
   </ul>
@@ -2637,7 +2637,7 @@
   <p>Gunakan nilai $\varepsilon$ pita inframerah jauh, bukan warna tampak. Untuk penggunaan di dalam ruangan tanpa sinar matahari langsung, pilih lapisan anodisasi (bening atau hitam) atau cat tipis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $T_s=85\text{ °C}$, $T_a=35\text{ °C}$, dan luas terpapar $0{,}025\text{ m}^2$, aluminium polos ($arepsilon=0{,}08$) hanya meradiasikan $0{,}08\times 5{,}67\times 10^{-8}\times 0{,}025\times (358{,}15^4-308{,}15^4) = 0{,}85\text{ W}$, sedangkan anodisasi ($arepsilon=0{,}85$) meradiasikan $9{,}02\text{ W}$ (lebih dari $10\times$ lipat). Latihan: hitung selisih daya jika $T_s$ hanya $60\text{ °C}$.</p>
+  <p>Pada $T_s=85\text{ °C}$, $T_a=35\text{ °C}$, dan luas terpapar $0{,}025\text{ m}^2$, aluminium polos ($\varepsilon=0{,}08$) hanya meradiasikan $0{,}08\times 5{,}67\times 10^{-8}\times 0{,}025\times (358{,}15^4-308{,}15^4) = 0{,}85\text{ W}$, sedangkan anodisasi ($\varepsilon=0{,}85$) meradiasikan $9{,}02\text{ W}$ (lebih dari $10\times$ lipat). Latihan: hitung selisih daya jika $T_s$ hanya $60\text{ °C}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada radiasi termal dalam ruangan; pengaruh beban surya luar ruang disinggung singkat.</p>
@@ -3028,7 +3028,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jarak kopling termal, isolasi tegangan tinggi sensor, dan konstanta waktu termal ($	au_{th}$, s).</p>
+  <p>Jarak kopling termal, isolasi tegangan tinggi sensor, dan konstanta waktu termal ($\tau_{th}$, s).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih lokasi sedekat mungkin dengan titik terpanas (hotspot), pastikan tegangan isolasi selubung sensor memenuhi syarat keselamatan jika menempel pada tab bertegangan tinggi.</p>
@@ -3047,7 +3047,7 @@
   </details>
 
   <details>
-  <summary><h3>C. Konstanta waktu termal ($	au_{th}$) dan faktor disipasi ($\delta_{th}$)</h3></summary>
+  <summary><h3>C. Konstanta waktu termal ($\tau_{th}$) dan faktor disipasi ($\delta_{th}$)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -3361,7 +3361,7 @@
   <p>Untuk sensitivitas optimal di suhu proteksi $T_{mid}$, pilih $R_s = R_{NTC}(T_{mid}) \frac{B - 2T_{mid}}{B + 2T_{mid}}$ (pendekatan praktis: $R_s \approx R_{NTC}(T_{mid})$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>NTC $10\text{ k}\Omega$ ($B=3950\text{ K}$) untuk proteksi pada $T_{mid}=85\text{ °C}$ ($358{,}15\text{ K}$) memiliki $R_{NTC}(85\text{ °C}) = 10000\cdot e^{3950(1/358{,}15 - 1/298{,}15)} = 1072\text{ }\Omega$. Pilih $R_s = 1{,}0\text{ k}\Omega$ (1%) daripada $10\text{ k}\Omega$ agar resolusi tegangan per °C paling tinggi di sekitar $85\text{ °C}$. Latihan: hitung beda tegangan antara $80\text{ °C}$ dan $90\text{ °C}$ dengan $V_{cc}=3{,}3\text{ V}$.</p>
+  <p>NTC $10\text{ k}\Omega$ ($B=3950\text{ K}$) untuk proteksi pada $T_{mid}=85\text{ °C}$ ($358{,}15\text{ K}$) memiliki $R_{NTC}(85\text{ °C}) = 10000\cdot e^{3950(1/358{,}15 - 1/298{,}15)} = 1087\text{ }\Omega$. Pilih $R_s = 1{,}0\text{ k}\Omega$ (1%) daripada $10\text{ k}\Omega$ agar resolusi tegangan per °C paling tinggi di sekitar $85\text{ °C}$. Latihan: hitung beda tegangan antara $80\text{ °C}$ dan $90\text{ °C}$ dengan $V_{cc}=3{,}3\text{ V}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada antarmuka analog satu suplai (single-supply).</p>
@@ -3962,19 +3962,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kalibrasi jarak, fokus optik, dan nilai emisivitas</li>
-    <li>Menempelkan pita hitam ($arepsilon=0{,}95$) di tab logam</li>
+    <li>Menempelkan pita hitam ($\varepsilon=0{,}95$) di tab logam</li>
     <li>Identifikasi cepat komponen abnormal sebelum memasang termokopel</li>
     <li>Rujukan: FLIR Thermal Imaging Guidebook (ed. terkini, 2024)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Resolusi spasial (IFOV), emisivitas ($arepsilon$), dan temperatur refleksi ($T_{refl}$).</p>
+  <p>Resolusi spasial (IFOV), emisivitas ($\varepsilon$), dan temperatur refleksi ($T_{refl}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Lakukan pemindaian awal tanpa menyentuh papan untuk memetakan 5 komponen terpanas. Gunakan kamera IR untuk melihat gradasi warna relatif, lalu konfirmasi nilai absolut komponen logam memakai pita hitam atau termokopel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Resistor shunt SMD 2512 yang tampak terang pada kamera IR terbaca $112\text{ °C}$ ($arepsilon=0{,}90$), sedangkan kaki MOSFET tembaga di sebelahnya tampak dingin ($45\text{ °C}$) akibat pantulan atap. Setelah diberi pita hitam tipis, kaki MOSFET ternyata $98\text{ °C}$. Latihan: jelaskan kapan perlu menyemprot tipis bedak matt non-konduktif.</p>
+  <p>Resistor shunt SMD 2512 yang tampak terang pada kamera IR terbaca $112\text{ °C}$ ($\varepsilon=0{,}90$), sedangkan kaki MOSFET tembaga di sebelahnya tampak dingin ($45\text{ °C}$) akibat pantulan atap. Setelah diberi pita hitam tipis, kaki MOSFET ternyata $98\text{ °C}$. Latihan: jelaskan kapan perlu menyemprot tipis bedak matt non-konduktif.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Panduan penggunaan alat uji kamera termal untuk papan elektronik.</p>
