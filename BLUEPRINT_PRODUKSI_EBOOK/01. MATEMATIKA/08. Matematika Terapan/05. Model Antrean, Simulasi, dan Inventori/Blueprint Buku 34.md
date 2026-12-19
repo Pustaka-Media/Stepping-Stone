@@ -1105,7 +1105,7 @@
 <h4>Poin bahasan</h4><p>Kejadian stockout: D_i &gt; Q_i; indikator I_i = 1 jika D_i &gt; Q_i, 0 selainnya.</p>
 <h4>Definisi &amp; notasi</h4><p>Peluang kehabisan stok ditaksir dari rata-rata peubah indikator I_i selama N hari.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tandai setiap hari dengan angka 1 jika permintaan melampaui pasokan, jumlahkan, lalu bagi N.</p>
-<h4>Contoh &amp; latihan</h4><p>Misal pasokan tetap Q = 2 unit/hari. Dari 10 hari Subbab B (D = 1,3,1,2,0,2,3,2,1,4), hari dengan D &gt; 2 terjadi 3 kali (hari ke-2, 7, dan 10). Peluang stockout = 3/10 = 30%. Latihan: Jika pasokan dinaikkan menjadi Q = 3, berapa peluang stockout? Kunci: Hanya hari ke-10 (D=4), jadi 1/10 = 10%.</p>
+<h4>Contoh &amp; latihan</h4><p>Misal pasokan tetap Q = 2 unit/hari. Dari 10 hari Subbab B (D = 1,3,2,2,0,2,3,2,1,4), hari dengan D &gt; 2 terjadi 3 kali (hari ke-2, 7, dan 10). Peluang stockout = 3/10 = 30%. Latihan: Jika pasokan dinaikkan menjadi Q = 3, berapa peluang stockout? Kunci: Hanya hari ke-10 (D=4), jadi 1/10 = 10%.</p>
 <h4>Batas Cakupan</h4><p>Estimasi peluang kejadian bersyarat/majemuk.</p>
 <h4>Keterkaitan</h4><p>Menuju pembahasan lengkap di Subbab D. Sumber: Winston (2004), Ch. 21.</p>
 <h4>Kesalahan umum</h4><p>Menghitung stockout sebagai D &gt;= Q alih-alih D &gt; Q (saat D = Q semua pembeli masih terlayani).</p>
