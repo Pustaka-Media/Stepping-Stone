@@ -675,7 +675,7 @@
 <h4>Poin bahasan</h4><ul><li>Brace di 0,3L memberi segmen kritis 0,7L.</li><li>P_cr hanya naik 2,04x alih-alih 4x.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>L_kritis = max(a, b).</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan segmen terpanjang di antara dua simpul.</p>
-<h4>Contoh &amp; latihan</h4><p>L=4 m ditahan di 1 m -> segmen kritis 3 m -> naik 1,78x saja. Latihan: brace di 1,6 m dan 2,4 m? (kunci: 2,78x).</p>
+<h4>Contoh &amp; latihan</h4><p>L=4 m ditahan di 1 m -> segmen kritis 3 m -> naik 1,78x saja. Latihan: bila satu brace dipasang di 1,6 m (membagi bentang 4 m menjadi 1,6 m dan 2,4 m)? (kunci: segmen kritis 2,4 m, naik 2,78x).</p>
 <h4>Batas Cakupan</h4><p>Konservatif mengabaikan kontinuitas antar-segmen.</p>
 <h4>Keterkaitan</h4><p>Panduan tata letak pengaku.</p>
 <p><strong>Sumber:</strong> Beer et al. (2020), Sec. 10.3.</p>
