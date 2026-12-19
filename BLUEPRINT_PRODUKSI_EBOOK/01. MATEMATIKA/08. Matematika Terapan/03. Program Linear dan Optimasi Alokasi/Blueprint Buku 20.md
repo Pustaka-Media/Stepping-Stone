@@ -291,7 +291,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$Z^* = \min_{\pi \in S_3} \sum_{i=1}^3 c_{i,\pi(i)}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Pada $M_{3B}$ ([10, 12, 9]; [14, 11, 13]; [8, 15, 12]), nilai seluruh permutasi: P1→T1, P2→T2, P3→T3=33, P1→T1, P2→T3, P3→T2=38, P1→T2, P2→T1, P3→T3=38, P1→T2, P2→T3, P3→T1=33, P1→T3, P2→T1, P3→T2=38, P1→T3, P2→T2, P3→T1=28. Minimum: P1→T3, P2→T2, P3→T1 dengan $Z^* = 28$.</li><li>Latihan: Berapa selisih antara susunan termahal dan termurah pada $M_{3B}$? Kunci: $40 - 30 = 10$.</li></ul>
+<ul><li>Contoh: Pada $M_{3B}$ ([10, 12, 9]; [14, 11, 13]; [8, 15, 12]), nilai seluruh permutasi: P1→T1, P2→T2, P3→T3=33, P1→T1, P2→T3, P3→T2=38, P1→T2, P2→T1, P3→T3=38, P1→T2, P2→T3, P3→T1=33, P1→T3, P2→T1, P3→T2=38, P1→T3, P2→T2, P3→T1=28. Minimum: P1→T3, P2→T2, P3→T1 dengan $Z^* = 28$.</li><li>Latihan: Berapa selisih antara susunan termahal dan termurah pada $M_{3B}$? Kunci: $38 - 28 = 10$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Studi pencacahan penuh matriks $3\times 3$.</p>
 <h4>Keterkaitan</h4>
@@ -331,7 +331,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Ambang praktis manual: $n \le 3$ (pencacahan), $n \ge 4$ (Hungarian).</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Memverifikasi hasil Hungarian $M_{3A}$ ($Z^*=16$) menggunakan 6 permutasi.</li><li>Latihan: Untuk $n=5$ ($120$ permutasi), metode mana lebih efisien? Kunci: Metode Hungarian ($O(n^3)$).</li></ul>
+<ul><li>Contoh: Memverifikasi hasil Hungarian $M_{3A}$ ($Z^*=15$) menggunakan 6 permutasi.</li><li>Latihan: Untuk $n=5$ ($120$ permutasi), metode mana lebih efisien? Kunci: Metode Hungarian ($O(n^3)$).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Kriteria pemilihan metode kerja.</p>
 <h4>Keterkaitan</h4>
@@ -351,7 +351,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\bar{Z} = \frac{1}{n}\sum_{i=1}^n\sum_{j=1}^n c_{ij}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Pada $M_{3A}$, jumlah semua entri $= 60$, sehingga $\bar{Z} = 60/3 = 20$. Optimum $Z^* = 15$ menghemat $4$ dibanding rata-rata.</li><li>Latihan: Cek rata-rata biaya 6 permutasi $M_{3B}$ dari rumus cepat. Kunci: Jumlah entri $= 107$, maka $\bar{Z} = 107/3 = 35{,}67$.</li></ul>
+<ul><li>Contoh: Pada $M_{3A}$, jumlah semua entri $= 60$, sehingga $\bar{Z} = 60/3 = 20$. Optimum $Z^* = 15$ menghemat $5$ dibanding rata-rata.</li><li>Latihan: Cek rata-rata biaya 6 permutasi $M_{3B}$ dari rumus cepat. Kunci: Jumlah entri $= 104$, maka $\bar{Z} = 104/3 = 34{,}67$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Dokumentasi pencacahan dan rumus cepat rata-rata.</p>
 <h4>Keterkaitan</h4>
@@ -436,7 +436,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika terdapat $j$ dengan $k_j > 0$, lanjutkan ke tahap reduksi kolom $c''_{ij} = c'_{ij} - k_j$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Pada $M_{4A}$, pasca reduksi baris $[9,0,3,2; 0,10,4,3; 4,5,0,6; 0,2,4,8]$, kolom 4 tidak memiliki nol ($k_4=2$).</li><li>Latihan: Berapakah nilai $k_j$ pada $M_{4B}$ setelah reduksi baris? Kunci: $k_1=0, k_2=2, k_3=5, k_4=0$.</li></ul>
+<ul><li>Contoh: Pada $M_{4A}$, pasca reduksi baris $[9,0,3,2; 0,10,4,3; 4,5,0,6; 0,2,4,8]$, kolom 4 tidak memiliki nol ($k_4=2$).</li><li>Latihan: Berapakah nilai $k_j$ pada $M_{4B}$ setelah reduksi baris? Kunci: $k_1=0, k_2=2, k_3=4, k_4=0$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Penjelasan transisi dari reduksi baris ke reduksi kolom.</p>
 <h4>Keterkaitan</h4>
@@ -501,7 +501,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$c''_{ij} = c'_{ij} - \min_{1\le p\le n} c'_{pj}$; batas bawah baru $L = \sum r_i + \sum k_j$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Matriks $M_{5A}$: [11, 7, 10, 17]; [13, 21, 7, 11]; [13, 13, 15, 13]; [18, 10, 13, 16]. Minimum baris $r_i = [7, 7, 13, 10]$ menghasilkan [4, 0, 3, 10]; [6, 14, 0, 4]; [0, 0, 2, 0]; [8, 0, 3, 6]. Minimum kolom $k_j = [0, 0, 0, 0]$ menghasilkan [4, 0, 3, 10]; [6, 14, 0, 4]; [0, 0, 2, 0]; [8, 0, 3, 6]. Optimum asli: P1→T1, P2→T3, P3→T4, P4→T2 ($Z^* = 41$).</li><li>Latihan: Berapakah batas bawah total $L = L_r + L_c$ pada $M_{5A}$? Kunci: $L_r=37$, $L_c=0+0+0+4=4$, sehingga $L=41$.</li></ul>
+<ul><li>Contoh: Matriks $M_{5A}$: [11, 7, 10, 17]; [13, 21, 7, 11]; [13, 13, 15, 13]; [18, 10, 13, 16]. Minimum baris $r_i = [7, 7, 13, 10]$ menghasilkan [4, 0, 3, 10]; [6, 14, 0, 4]; [0, 0, 2, 0]; [8, 0, 3, 6]. Minimum kolom $k_j = [0, 0, 0, 0]$ menghasilkan [4, 0, 3, 10]; [6, 14, 0, 4]; [0, 0, 2, 0]; [8, 0, 3, 6]. Optimum asli: P1→T1, P2→T3, P3→T4, P4→T2 ($Z^* = 41$).</li><li>Latihan: Berapakah batas bawah total $L = L_r + L_c$ pada $M_{5A}$? Kunci: $L_r=37$, $L_c=0+0+0+0=0$, sehingga $L=37$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Tahap reduksi kolom dari matriks hasil reduksi baris.</p>
 <h4>Keterkaitan</h4>
@@ -541,7 +541,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$Z^* = L$ jika dan hanya jika ada penugasan sah seluruhnya pada entri bernilai $0$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Pada $M_{5A}$, $Z^* = 41$ dibanding $L=41$, menunjukkan selisih penalti $1$ yang perlu diselesaikan dengan perbaikan matriks.</li><li>Latihan: Pada $M_{4A}$, $L_r=12, L_c=2$ ($L=14$) sedangkan $Z^*=19$; apakah reduksi awal langsung optimal? Kunci: Tidak, perlu iterasi penutupan garis dan perbaikan.</li></ul>
+<ul><li>Contoh: Pada $M_{5A}$, $Z^* = 41$ dibanding $L=37$, menunjukkan selisih penalti $4$ yang perlu diselesaikan dengan perbaikan matriks.</li><li>Latihan: Pada $M_{4A}$, $L_r=12, L_c=2$ ($L=14$) sedangkan $Z^*=15$; apakah reduksi awal langsung optimal? Kunci: Tidak, perlu iterasi penutupan garis dan perbaikan.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Interpretasi biaya peluang matriks tereduksi.</p>
 <h4>Keterkaitan</h4>
@@ -561,7 +561,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Rekonsiliasi batas bawah: $L = \mathbf{1}^T \mathbf{r} + \mathbf{1}^T \mathbf{k}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Untuk $M_{4B}$: $L_r = 39$, $L_c = 7$, sehingga $L = 46$ dicatat sebagai referensi batas bawah.</li><li>Latihan: Mengapa matriks asli $C$ tidak boleh dicoret atau dihapus? Kunci: Diperlukan untuk menjumlahkan biaya penugasan akhir.</li></ul>
+<ul><li>Contoh: Untuk $M_{4B}$: $L_r = 39$, $L_c = 6$, sehingga $L = 45$ dicatat sebagai referensi batas bawah.</li><li>Latihan: Mengapa matriks asli $C$ tidak boleh dicoret atau dihapus? Kunci: Diperlukan untuk menjumlahkan biaya penugasan akhir.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Standar kerapian kertas kerja metode Hungarian.</p>
 <h4>Keterkaitan</h4>
@@ -626,7 +626,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jumlah garis $k = |\text{baris tak bertanda}| + |\text{kolom bertanda}|$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Matriks $M_{6B}$: [15, 10, 9]; [9, 15, 10]; [10, 12, 8]. Minimum baris $r_i = [9, 9, 8]$ menghasilkan [6, 1, 0]; [0, 6, 1]; [2, 4, 0]. Minimum kolom $k_j = [0, 1, 0]$ menghasilkan [6, 0, 0]; [0, 5, 1]; [2, 3, 0]. Optimum asli: P1→T2, P2→T1, P3→T3 ($Z^* = 27$).</li><li>Latihan: Mengapa garis ditarik pada baris yang *tidak* bertanda? Kunci: Karena seluruh nol di baris bertanda pasti berada pada kolom bertanda sehingga tidak ada nol tersisa terbuka.</li></ul>
+<ul><li>Contoh: Matriks $M_{6B}$: [14, 11, 7]; [10, 16, 12]; [13, 9, 15]. Minimum baris $r_i = [7, 10, 9]$ menghasilkan [7, 4, 0]; [0, 6, 2]; [4, 0, 6]. Minimum kolom $k_j = [0, 0, 0]$ sehingga matriks sudah siap. Optimum asli: P1→T3, P2→T1, P3→T2 ($Z^* = 26$).</li><li>Latihan: Mengapa garis ditarik pada baris yang *tidak* bertanda? Kunci: Karena seluruh nol di baris bertanda pasti berada pada kolom bertanda sehingga tidak ada nol tersisa terbuka.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Prosedur penandaan sistematis Munkres.</p>
 <h4>Keterkaitan</h4>
@@ -941,7 +941,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\max \sum v_{ij}x_{ij} \iff \min \sum (M_{\max} - v_{ij})x_{ij}$ dengan $Z_V^* = nM_{\max} - Z_C^*$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Matriks nilai $M_{9A}$: [40, 60, 55]; [50, 45, 65]; [35, 55, 50]. Penugasan optimal: P1→T1, P2→T3, P3→T2 dengan total maksimum $Z^* = 160$. Dengan $M_{\max}=65$, matriks biaya peluang menjadi $[[25,5,10],[15,20,0],[30,10,15]]$.</li><li>Latihan: Cek hubungan $nM_{\max} - Z_C^*$. Kunci: $3(65) - 25 = 170$ (tepat sama dengan $Z_V^*$!).</li></ul>
+<ul><li>Contoh: Matriks nilai $M_{9A}$: [40, 60, 55]; [50, 45, 65]; [35, 55, 50]. Penugasan optimal: P1→T1, P2→T3, P3→T2 dengan total maksimum $Z^* = 160$. Dengan $M_{\max}=65$, matriks biaya peluang menjadi $[[25,5,10],[15,20,0],[30,10,15]]$.</li><li>Latihan: Cek hubungan $nM_{\max} - Z_C^*$. Kunci: $3(65) - 35 = 160$ (tepat sama dengan $Z_V^*$!).</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Transformasi maksimasi ke minimasi; syarat tak seimbang ada di Bab 10.</p>
 <h4>Keterkaitan</h4>
@@ -961,7 +961,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$Z_V^* = \sum_{i=1}^n v_{i,\pi^*(i)}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Matriks nilai $M_{9B}$: [20, 30, 25, 15]; [35, 25, 20, 30]; [28, 32, 22, 24]; [18, 26, 34, 28]. Penugasan optimal: P1→T2, P2→T1, P3→T4, P4→T3 dengan total maksimum $Z^* = 123$.</li><li>Latihan: Hitung $4(35) - Z_V^*$ untuk mendapatkan biaya peluang minimum $Z_C^*$. Kunci: $140 - 127 = 13$.</li></ul>
+<ul><li>Contoh: Matriks nilai $M_{9B}$: [20, 30, 25, 15]; [35, 25, 20, 30]; [28, 32, 22, 24]; [18, 26, 34, 28]. Penugasan optimal: P1→T2, P2→T1, P3→T4, P4→T3 dengan total maksimum $Z^* = 123$.</li><li>Latihan: Hitung $4(35) - Z_V^*$ untuk mendapatkan biaya peluang minimum $Z_C^*$. Kunci: $140 - 123 = 17$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Kasus numerik maksimasi $4\times 4$.</p>
 <h4>Keterkaitan</h4>
@@ -981,7 +981,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Uji tepat: $\sum v_{i,\pi^*(i)} + \sum c_{i,\pi^*(i)} = nM_{\max}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Pada $M_{9A}$, $170 + 25 = 195 = 3 \times 65$ (seimbang).</li><li>Latihan: Jika pada $M_{9B}$ tertulis keuntungan total $130$, cek apakah mungkin. Kunci: Cek dengan $M_{\max}$ per baris: $30+35+32+34=131$; $130$ tidak tercapai oleh satu permutasi sah.</li></ul>
+<ul><li>Contoh: Pada $M_{9A}$, $160 + 35 = 195 = 3 \times 65$ (seimbang).</li><li>Latihan: Jika pada $M_{9B}$ tertulis keuntungan total $130$, cek apakah mungkin. Kunci: Cek dengan $M_{\max}$ per baris: $30+35+32+34=131$; $130$ tidak tercapai oleh satu permutasi sah.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Validasi khusus transformasi maksimasi.</p>
 <h4>Keterkaitan</h4>
@@ -1381,7 +1381,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$Z^* = \min_{\pi \in S_3} \sum_{i=1}^3 c_{i,\pi(i)}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh/Soal: Matriks $M_{13A}$: [18, 14, 22]; [15, 19, 16]; [20, 13, 17]. Penugasan optimal: P1→T2, P2→T1, P3→T3 dengan biaya minimum $Z^* = 46$.</li><li>Latihan: Hitung selisih antara penugasan optimum dan diagonal $(14+19+17=50)$? Kunci: Diagonal $= 18+19+17=54$; optimum $46$.</li></ul>
+<ul><li>Contoh/Soal: Matriks $M_{13A}$: [18, 14, 22]; [15, 19, 16]; [20, 13, 17]. Penugasan optimal: P1→T2, P2→T1, P3→T3 dengan biaya minimum $Z^* = 46$.</li><li>Latihan: Hitung selisih antara penugasan optimum dan diagonal $(18+19+17=54)$? Kunci: Diagonal $= 18+19+17=54$; optimum $= 46$; selisih $= 8$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Latihan dasar minimasi $3\times 3$.</p>
 <h4>Keterkaitan</h4>
@@ -1716,7 +1716,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\Delta Z = Z_{\mathrm{base}} - Z^*$ dan $\bar{Z} = \frac{1}{n}\sum_{i=1}^n\sum_{j=1}^n c_{ij}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Pada $M_{16}$ ([120, 150, 110, 135]; [140, 115, 130, 125]; [130, 145, 105, 140]; [115, 135, 125, 110]): Matriks $M_{16}$: [120, 150, 110, 135]; [140, 115, 130, 125]; [130, 145, 105, 140]; [115, 135, 125, 110]. Penugasan optimal: P1→T1, P2→T2, P3→T3, P4→T4 dengan biaya minimum $Z^* = 450$. Rata-rata semua 24 permutasi $\bar{Z} = 2030/4 = 507.50$. Hemat rata-rata $= 57.50$.</li><li>Latihan: Hitung persentase penghematan terhadap rata-rata $\bar{Z}$! Kunci: 11.33\%$.</li></ul>
+<ul><li>Contoh: Pada matriks $M_{16}$: [120, 150, 110, 135]; [140, 115, 130, 125]; [130, 145, 105, 140]; [115, 135, 125, 110]. Penugasan optimal: P1→T1, P2→T2, P3→T3, P4→T4 dengan biaya minimum $Z^* = 450$. Rata-rata semua 24 permutasi $\bar{Z} = 2030/4 = 507.50$. Hemat rata-rata $= 57.50$.</li><li>Latihan: Hitung persentase penghematan terhadap rata-rata $\bar{Z}$! Kunci: $11{,}33\%$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pengukuran nilai tambah optimasi terhadap baseline.</p>
 <h4>Keterkaitan</h4>
@@ -1736,7 +1736,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Jika $\Delta Z > \bar{Z} - n\cdot c_{\min}$, maka klaim penghematan pasti mengandung galat hitung.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Pada $M_{16}$, $c_{\min}=105$ sehingga $4(105)=420 \le Z^*=450 \le \bar{Z}=507.50$.</li><li>Latihan: Mengapa klaim hemat $150$ dari $\bar{Z}$ pada $M_{16}$ pasti salah? Kunci: Karena batas bawah mutlak $420$ hanya berselisih $86{,}25$ dari $\bar{Z}=506{,}25$.</li></ul>
+<ul><li>Contoh: Pada $M_{16}$, $c_{\min}=105$ sehingga $4(105)=420 \le Z^*=450 \le \bar{Z}=507.50$.</li><li>Latihan: Mengapa klaim hemat $150$ dari $\bar{Z}$ pada $M_{16}$ pasti salah? Kunci: Karena batas bawah mutlak $420$ hanya berselisih $87{,}50$ dari $\bar{Z}=507{,}50$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Audit kewajaran angka penghematan.</p>
 <h4>Keterkaitan</h4>
@@ -1776,7 +1776,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\eta = \frac{\Delta Z}{Z_{\mathrm{base}}} \times 100\%$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: Pada $M_{16}$ terhadap diagonal $(120+115+105+110=450)$ vs $Z^*=450$: $\Delta Z = 0$ (0.00\%).</li><li>Latihan: Mengapa tetap berguna mengecek baseline diagonal? Kunci: Sebagai pembanding cepat sebelum menghitung rata-rata seluruh matriks.</li></ul>
+<ul><li>Contoh: Pada $M_{16}$ terhadap diagonal $(120+115+105+110=450)$ vs $Z^*=450$: $\Delta Z = 0$ ($0{,}00\%$).</li><li>Latihan: Mengapa tetap berguna mengecek baseline diagonal? Kunci: Sebagai pembanding cepat sebelum menghitung rata-rata seluruh matriks.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Pelaporan dampak penghematan.</p>
 <h4>Keterkaitan</h4>
@@ -1881,7 +1881,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\bar{Z}(M_{17}) = 246/4 = 61.50$.</p>
 <h4>Contoh &amp; latihan</h4>
-<ul><li>Contoh: $Z^* = 52 \le \bar{Z} = 61.50$ (konsisten).</li><li>Latihan: Hitung persentase penghematan terhadap $\bar{Z}$. Kunci: 15.45\%$.</li></ul>
+<ul><li>Contoh: $Z^* = 52 \le \bar{Z} = 61.50$ (konsisten).</li><li>Latihan: Hitung persentase penghematan terhadap $\bar{Z}$. Kunci: $15{,}45\%$.</li></ul>
 <h4>Batas Cakupan</h4>
 <p>Audit terpadu hasil gabungan.</p>
 <h4>Keterkaitan</h4>
