@@ -583,11 +583,11 @@
 </details>
 <details>
 <summary><h3>C. Menyimpulkan</h3></summary>
-<p><strong>Catatan:</strong> Membandingkan hasil 2 pelayan paralel (W_q = 1,25 mnt) terhadap 1 pelayan (P1..P4 berurutan: W_q = 5,5 mnt) pada data yang sama.</p>
+<p><strong>Catatan:</strong> Membandingkan hasil 2 pelayan paralel (W_q = 1,25 mnt) terhadap 1 pelayan (P1..P4 berurutan: W_q = 6,0 mnt) pada data yang sama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu melihat dampak nyata penambahan pelayan kedua.</p>
 <h4>Poin bahasan</h4><p>Perbandingan c = 1 vs c = 2.</p>
-<h4>Definisi &amp; notasi</h4><p>Dengan dua pelayan, waktu tunggu rata-rata turun lebih dari 75% (5,5 mnt -&gt; 1,25 mnt).</p>
+<h4>Definisi &amp; notasi</h4><p>Dengan dua pelayan, waktu tunggu rata-rata turun lebih dari 75% (6,0 mnt -&gt; 1,25 mnt).</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan rata-rata WQ kedua skenario secara berdampingan.</p>
 <h4>Contoh &amp; latihan</h4><p>Bila hanya 1 pelayan (Arr=[0,1,2,4], ST=[6,4,5,3]): P1(0..6, WQ=0), P2(6..10, WQ=5), P3(10..15, WQ=8), P4(15..18, WQ=11) =&gt; rata-rata WQ = 24/4 = 6,0 mnt! Menambah pelayan ke-2 memangkas WQ dari 6,0 menjadi 1,25 mnt (hemat 4,75 mnt/pelanggan). Latihan: Apakah U total di c = 2 tetap sama tingginya bila dihitung per pelayan? Kunci: Ya, 90% hingga t = 10.</p>
 <h4>Batas Cakupan</h4><p>Bukti manfaat penambahan pelayan.</p>
@@ -703,7 +703,7 @@
 <h4>Poin bahasan</h4><p>R replikasi, rata-rata x_bar, simpangan baku s, half-width h = t x s / sqrt(R).</p>
 <h4>Definisi &amp; notasi</h4><p>Setiap replikasi menggunakan aliran bilangan acak independen (tidak tumpang tindih).</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung x_bar dan s dari R nilai W_q, lalu cari t kritis untuk df = R - 1.</p>
-<h4>Contoh &amp; latihan</h4><p>5 replikasi W_q (menit): [4,2; 5,8; 4,9; 6,1; 5,0]. x_bar = 5,20 menit; s = 0,745 menit; df = 4 =&gt; t_{0,025,4} = 2,776. Half-width h = 2,776 x (0,745 / sqrt(5)) = 0,925 menit. CI 95% = [4,28; 6,13] menit. Latihan: Bila R dinaikkan 4 kali lipat ke 20 (s sama), kira-kira mengecil berapa kali half-width h? Kunci: Sekitar setengahnya (sqrt(4) = 2 kali lebih sempit).</p>
+<h4>Contoh &amp; latihan</h4><p>5 replikasi W_q (menit): [4,2; 5,8; 4,9; 6,1; 5,0]. x_bar = 5,20 menit; s = 0,758 menit; df = 4 =&gt; t_{0,025,4} = 2,776. Half-width h = 2,776 x (0,758 / sqrt(5)) = 0,941 menit. CI 95% = [4,26; 6,14] menit. Latihan: Bila R dinaikkan 4 kali lipat ke 20 (s sama), kira-kira mengecil berapa kali half-width h? Kunci: Sekitar setengahnya (sqrt(4) = 2 kali lebih sempit).</p>
 <h4>Batas Cakupan</h4><p>Inferensi statistik lintas-replikasi DES.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 10 menuju pemeriksaan presisi di Subbab B. Sumber: Hillier &amp; Lieberman (2021), Ch. 20.</p>
 <h4>Kesalahan umum</h4><p>Menganggap R replikasi sebagai 1 replikasi raksasa dan memakai rumus CI tanpa memisahkan antar-replikasi.</p>
@@ -716,7 +716,7 @@
 <h4>Poin bahasan</h4><p>Rumus ukuran replikasi: R* = ceil((z x s / epsilon)^2).</p>
 <h4>Definisi &amp; notasi</h4><p>Memangkas margin galat menjadi separuhnya membutuhkan 4 kali lipat lebih banyak replikasi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Substitusikan s dari studi pendahuluan dan target epsilon.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan s = 0,745 menit dan target presisi epsilon = 0,50 menit (t ~ 2,0): R* ≈ ceil((2,0 x 0,745 / 0,50)^2) = ceil(8,88) = 9-10 replikasi. Latihan: Bila target diperketat menjadi epsilon = 0,25 menit, berapa R* dibutuhkan? Kunci: 4 kali lipat (~36 replikasi).</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan s = 0,758 menit dan target presisi epsilon = 0,50 menit (t ~ 2,0): R* ≈ ceil((2,0 x 0,758 / 0,50)^2) = ceil(9,19) = 10 replikasi. Latihan: Bila target diperketat menjadi epsilon = 0,25 menit, berapa R* dibutuhkan? Kunci: 4 kali lipat (~36 replikasi).</p>
 <h4>Batas Cakupan</h4><p>Perencanaan jumlah replikasi yang efisien.</p>
 <h4>Keterkaitan</h4><p>Menuju kesimpulan independensi di Subbab C. Sumber: Winston (2004), Ch. 21.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan seed acak yang sama persis di semua 5 replikasi (menghasilkan s = 0!).</p>
@@ -742,7 +742,7 @@
 <h4>Poin bahasan</h4><p>Format: R | Mean | SD | HW 95% | [Lower, Upper].</p>
 <h4>Definisi &amp; notasi</h4><p>Setiap angka rata-rata simulasi wajib ditemani ukuran ketidakpastiannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Sajikan kelima nilai dalam satu baris ringkas.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: 'W_q (c=1): R=5 | Mean=5,20 | SD=0,75 | HW=0,93 | CI 95%=[4,28; 6,13] menit.' Latihan: Seberapa lebar total selang kepercayaan tersebut? Kunci: 2 x 0,93 = 1,85 menit.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: 'W_q (c=1): R=5 | Mean=5,20 | SD=0,76 | HW=0,94 | CI 95%=[4,26; 6,14] menit.' Latihan: Seberapa lebar total selang kepercayaan tersebut? Kunci: 2 x 0,94 = 1,88 menit.</p>
 <h4>Batas Cakupan</h4><p>Standar pelaporan statistik DES.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan latihan menjalankan ulang jam simulasi di Subbab E. Sumber: Winston (2004), Ch. 21.</p>
 <h4>Kesalahan umum</h4><p>Hanya menuliskan 5,20 menit tanpa mencantumkan s atau CI.</p>
@@ -1022,7 +1022,7 @@
 <h4>Poin bahasan</h4><p>Start_i = max(Arr_i, Dep_{i-1}).</p>
 <h4>Definisi &amp; notasi</h4><p>P1(0..3), P2(3..7), jeda idle 7..9 (2 menit!), P3(9..11), P4(11..16), P5(16..19).</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung WQ tiap pelanggan, Total Idle, dan U sampai t = 19.</p>
-<h4>Contoh &amp; latihan</h4><p>WQ = [0, 1, 0, 1, 5] =&gt; rata-rata = 7/5 = 1,4 menit. Total ST = 17, Total Idle = 2 =&gt; cek 17 + 2 = 19 (tepat!). Utilisasi U = 17/19 = 89,5%. Latihan: Berapa panjang antrean maksimum yang pernah terjadi? Kunci: 2 orang (pada t = 11..16? Tunggu: t=11 P3 selesai, P4 mulai, hanya P5 antre =&gt; maks Q = 1 orang!).</p>
+<h4>Contoh &amp; latihan</h4><p>WQ = [0, 1, 0, 1, 5] =&gt; rata-rata = 7/5 = 1,4 menit. Total ST = 17, Total Idle = 2 =&gt; cek 17 + 2 = 19 (tepat!). Utilisasi U = 17/19 = 89,5%. Latihan: Berapa panjang antrean maksimum yang pernah terjadi? Kunci: 1 orang (pada t = 11 P3 selesai dan P4 mulai dilayani, sehingga sepanjang t = 11..16 hanya P5 yang mengantre).</p>
 <h4>Batas Cakupan</h4><p>Latihan kasus idle tengah periode.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju soal campuran berkapasitas K = 2 di Subbab C. Sumber: Hillier &amp; Lieberman (2021), Ch. 20.</p>
 <h4>Kesalahan umum</h4><p>Salah menaksir antrean maksimum karena lupa memeriksa apakah P3 sudah selesai di t = 11.</p>
@@ -1158,7 +1158,7 @@
 <summary><h3>B. Menjalankan simulasi</h3></summary>
 <p><strong>Catatan:</strong> Menjalankan 5 kedatangan (Arr=[0,1,2,3,4], ST=5 menit semua) dengan aturan ambang buka S2 saat Q &gt;= 2.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca mampu memicu pembukaan S2 tepat pada t = 3.</p>
+<h4>Tujuan</h4><p>Pembaca mampu memicu pembukaan S2 tepat pada t = 2.</p>
 <h4>Poin bahasan</h4><p>t=0(P1-&gt;S1 0..5); t=1(P2 antre, Q=1); t=2(P3 antre, Q=2 =&gt; BUKA S2! P2-&gt;S2 2..7, Q sisa=1!).</p>
 <h4>Definisi &amp; notasi</h4><p>Dengan P2 langsung dipindah ke S2 di t = 2, P3 masuk antrean sendiri (Q=1).</p>
 <h4>Rumus &amp; prosedur</h4><p>Lanjutkan hingga P5 selesai dan catat total jam aktif S2.</p>
