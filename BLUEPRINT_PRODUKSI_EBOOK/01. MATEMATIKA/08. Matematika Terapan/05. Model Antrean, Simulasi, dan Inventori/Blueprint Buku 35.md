@@ -1,275 +1,238 @@
 <h1>Model Inventori dan Titik Pemesanan</h1>
 
-<h2>Daftar Bab Buku 35</h2>
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA / Rumpun 08. Matematika Terapan / Cabang 05. Model Antrean, Simulasi, dan Inventori / Blueprint Buku 35.</p>
 
-<p><strong>Batas Cakupan:</strong> Buku 35 model inventori, EOQ, dan titik pemesanan beserta biaya persediaan; permintaan stokastik menjadi milik cabang Probabilitas, model penggantian beserta umur pakainya menjadi milik Buku 36.</p>
+<p><strong>Sumber Utama Terverifikasi:</strong> <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
+
+<h2>Daftar Bab Buku 35</h2>
+<ol>
+  <li>Bab 1: Gagasan persediaan</li>
+  <li>Bab 2: Biaya pesan dan biaya simpan</li>
+  <li>Bab 3: Ukuran pesanan ekonomis</li>
+  <li>Bab 4: Jumlah pesanan per tahun</li>
+  <li>Bab 5: Biaya persediaan total</li>
+  <li>Bab 6: Titik pemesanan ulang</li>
+  <li>Bab 7: Tenggang pesanan</li>
+  <li>Bab 8: Persediaan pengaman</li>
+  <li>Bab 9: Model dengan potongan harga</li>
+  <li>Bab 10: Model kekurangan persediaan</li>
+  <li>Bab 11: Model periode tetap</li>
+  <li>Bab 12: Tabel jadwal pesanan</li>
+  <li>Bab 13: Kesalahan umum persediaan</li>
+  <li>Bab 14: Latihan ukuran pesanan ekonomis</li>
+  <li>Bab 15: Latihan titik pesan ulang</li>
+  <li>Bab 16: Soal cerita persediaan beras</li>
+  <li>Bab 17: Menaksir biaya persediaan</li>
+  <li>Bab 18: Kajian kasus persediaan suku cadang</li>
+</ol>
 
 <details>
 <summary><h2>Bab 1: Gagasan persediaan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui menyimpan untuk memenuhi permintaan; Contoh toko; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan persediaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Peran stok dalam rantai pasok, alasan menyimpan persediaan, dan kategori biaya utama. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Menyimpan untuk memenuhi permintaan</h3></summary>
+  <summary><h3>A. Fungsi dasar persediaan dalam operasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpan untuk memenuhi permintaan secara tepat dalam rangkaian gagasan persediaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpan untuk memenuhi permintaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami alasan bisnis menyimpan stok sebagai penyangga antara pasokan dan permintaan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpan untuk memenuhi permintaan dalam gagasan persediaan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Fungsi dasar persediaan dalam operasi: Persediaan = stok siklus + pengaman + musiman.</li>
+    <li>Memahami alasan bisnis menyimpan stok sebagai penyangga antara pasokan dan permintaan.</li>
+    <li>Contoh acuan: Toko beras menyimpan 50 karung rutin ditambah 10 karung cadangan menghadapi keterlambatan kiriman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpan untuk memenuhi permintaan dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — menyimpan untuk memenuhi permintaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan persediaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Persediaan = stok siklus + pengaman + musiman (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpan untuk memenuhi permintaan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pisahkan stok siklus rutin dari stok pengaman untuk mengatasi ketidakpastian.</p>
   <ul>
-    <li>Tulis ulang soal menyimpan untuk memenuhi permintaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Persediaan = stok siklus + pengaman + musiman dalam kerangka fungsi dasar persediaan dalam operasi.</li>
+    <li>Jalankan langkah hitung: Pisahkan stok siklus rutin dari stok pengaman untuk mengatasi ketidakpastian.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Toko beras menyimpan 50 karung rutin ditambah 10 karung cadangan menghadapi keterlambatan kiriman.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan persediaan diambil kasus yang memuat menyimpan untuk memenuhi permintaan, lalu menyimpan untuk memenuhi permintaan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Toko beras menyimpan 50 karung rutin ditambah 10 karung cadangan menghadapi keterlambatan kiriman.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpan untuk memenuhi permintaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpan untuk memenuhi permintaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan dua fungsi persediaan di bengkel kendaraan.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan persediaan. Ruang subbab berikutnya ("Contoh toko") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 1A mencakup fungsi dasar persediaan dalam operasi untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyimpan untuk memenuhi permintaan meletakkan bekal bagi seluruh rangkaian gagasan persediaan. Ke depan, hasilnya diteruskan ke "Contoh toko", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan persediaan dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 1A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh toko</h3></summary>
+  <summary><h3>B. Jenis persediaan: bahan baku, WIP, barang jadi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh toko secara tepat dalam rangkaian gagasan persediaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh toko — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengelompokkan stok menurut posisinya pada alur produksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh toko dalam gagasan persediaan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Jenis persediaan: bahan baku, WIP, barang jadi: Raw Material → WIP → Finished Goods.</li>
+    <li>Mengelompokkan stok menurut posisinya pada alur produksi.</li>
+    <li>Contoh acuan: Pabrik mebel menyimpan kayu (bahan baku), kursi setengah jadi (WIP), dan kursi siap kirim.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh toko dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — contoh toko — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Raw Material → WIP → Finished Goods (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh toko bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pantau perputaran tiap jenis stok secara terpisah di laporan gudang.</p>
   <ul>
-    <li>Tulis ulang soal contoh toko dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Raw Material → WIP → Finished Goods dalam kerangka jenis persediaan: bahan baku, wip, barang jadi.</li>
+    <li>Jalankan langkah hitung: Pantau perputaran tiap jenis stok secara terpisah di laporan gudang.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pabrik mebel menyimpan kayu (bahan baku), kursi setengah jadi (WIP), dan kursi siap kirim.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan persediaan diambil kasus yang memuat contoh toko, lalu contoh toko dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pabrik mebel menyimpan kayu (bahan baku), kursi setengah jadi (WIP), dan kursi siap kirim.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh toko dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh toko harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Kelompokkan tepung, adonan, dan roti matang pada toko roti.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan persediaan. Ruang subbab sebelumnya ("Menyimpan untuk memenuhi permintaan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 1B mencakup jenis persediaan: bahan baku, wip, barang jadi untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpan untuk memenuhi permintaan" sebagai bekal masuk; tanpa bekal itu, contoh toko kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan persediaan dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 1B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Trade-off stok terlalu besar vs terlalu kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan persediaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyeimbangkan biaya modal tertahan dan gudang terhadap risiko kehabisan stok.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan persediaan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Trade-off stok terlalu besar vs terlalu kecil: Stok besar → H↑; Stok kecil → Stockout↑.</li>
+    <li>Menyeimbangkan biaya modal tertahan dan gudang terhadap risiko kehabisan stok.</li>
+    <li>Contoh acuan: Menumpuk stok 6 bulan menghemat ongkos kirim namun mengunci modal kerja Rp120 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan persediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Stok besar → H↑; Stok kecil → Stockout↑ (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Cari titik minimum total biaya tahunan pada kurva berbentuk U.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Stok besar → H↑; Stok kecil → Stockout↑ dalam kerangka trade-off stok terlalu besar vs terlalu kecil.</li>
+    <li>Jalankan langkah hitung: Cari titik minimum total biaya tahunan pada kurva berbentuk U.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menumpuk stok 6 bulan menghemat ongkos kirim namun mengunci modal kerja Rp120 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan persediaan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menumpuk stok 6 bulan menghemat ongkos kirim namun mengunci modal kerja Rp120 juta.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jelaskan kerugian reputasi saat barang laris sering kosong.</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan persediaan. Ruang subbab sebelumnya ("Contoh toko") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 1C mencakup trade-off stok terlalu besar vs terlalu kecil untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh toko" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan persediaan dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 1C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Dua keputusan inti: kapan dan berapa banyak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan persediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merumuskan seluruh buku ini sekitar dua pertanyaan operasional utama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gagasan persediaan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Dua keputusan inti: kapan dan berapa banyak: Q (berapa banyak) &amp; ROP / R (kapan pesan).</li>
+    <li>Merumuskan seluruh buku ini sekitar dua pertanyaan operasional utama.</li>
+    <li>Contoh acuan: Keputusan 'pesan 316 unit setiap kali stok menyentuh 20 unit' menjawab kedua pertanyaan sekaligus.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan persediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Q (berapa banyak) &amp; ROP / R (kapan pesan) (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Tetapkan Q dari keseimbangan biaya dan ROP dari waktu tunggu L.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Q (berapa banyak) &amp; ROP / R (kapan pesan) dalam kerangka dua keputusan inti: kapan dan berapa banyak.</li>
+    <li>Jalankan langkah hitung: Tetapkan Q dari keseimbangan biaya dan ROP dari waktu tunggu L.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Keputusan 'pesan 316 unit setiap kali stok menyentuh 20 unit' menjawab kedua pertanyaan sekaligus.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan persediaan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Keputusan 'pesan 316 unit setiap kali stok menyentuh 20 unit' menjawab kedua pertanyaan sekaligus.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan nilai Q dan ROP pada pengisian ulang galon air kantor.</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan persediaan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 1D mencakup dua keputusan inti: kapan dan berapa banyak untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung ukuran pesanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 1D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung ukuran pesanan</h3></summary>
+  <summary><h3>E. Klasifikasi ABC untuk prioritas pengawasan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung ukuran pesanan secara tepat dalam rangkaian gagasan persediaan. Pada akhir subbab, pembaca sanggup membedakan latihan menghitung ukuran pesanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan persediaan.</p>
+  <p>Mengelompokkan item berdasarkan persentase nilai pemakaian tahunan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung ukuran pesanan dalam gagasan persediaan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Klasifikasi ABC untuk prioritas pengawasan: A (≈70–80% nilai), B (≈15%), C (≈5–10%).</li>
+    <li>Mengelompokkan item berdasarkan persentase nilai pemakaian tahunan.</li>
+    <li>Contoh acuan: Dari 100 suku cadang, 15 item kelas A menyumbang 78% total nilai belanja tahunan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung ukuran pesanan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — latihan menghitung ukuran pesanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>A (≈70–80% nilai), B (≈15%), C (≈5–10%) (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung ukuran pesanan diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Berikan pengawasan ketat dan stok pengaman terukur khusus untuk kelas A.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menghitung ukuran pesanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi A (≈70–80% nilai), B (≈15%), C (≈5–10%) dalam kerangka klasifikasi abc untuk prioritas pengawasan.</li>
+    <li>Jalankan langkah hitung: Berikan pengawasan ketat dan stok pengaman terukur khusus untuk kelas A.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dari 100 suku cadang, 15 item kelas A menyumbang 78% total nilai belanja tahunan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung ukuran pesanan dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada latihan menghitung ukuran pesanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dari 100 suku cadang, 15 item kelas A menyumbang 78% total nilai belanja tahunan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung ukuran pesanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung ukuran pesanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa item murah seperti baut (kelas C) boleh dipesan dalam jumlah besar?</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan persediaan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 1E mencakup klasifikasi abc untuk prioritas pengawasan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menghitung ukuran pesanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung ukuran pesanan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung ukuran pesanan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan persediaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik pesan ulang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian gagasan persediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik pesan ulang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam gagasan persediaan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik pesan ulang, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik pesan ulang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan persediaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik pesan ulang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik pesan ulang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan persediaan yang memuat memeriksa titik pesan ulang: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa titik pesan ulang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik pesan ulang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik pesan ulang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan persediaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung ukuran pesanan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan persediaan untuk dipakai pada bab berikutnya, "Biaya pesan dan biaya simpan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 1E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -278,220 +241,210 @@
 <details>
 <summary><h2>Bab 2: Biaya pesan dan biaya simpan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui dua biaya berlawanan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan biaya pesan dan biaya simpan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memilah komponen biaya pemesanan tetap (S) dan biaya penyimpanan tahunan per unit (H). Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Dua biaya berlawanan</h3></summary>
+  <summary><h3>A. Komponen biaya pemesanan tetap (S)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua biaya berlawanan secara tepat dalam rangkaian biaya pesan dan biaya simpan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dua biaya berlawanan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung seluruh biaya yang timbul sekali per pesanan tanpa bergantung ukuran Q.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok dua biaya berlawanan dalam biaya pesan dan biaya simpan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Komponen biaya pemesanan tetap (S): S = admin + inspeksi + ongkos kirim tetap.</li>
+    <li>Menghitung seluruh biaya yang timbul sekali per pesanan tanpa bergantung ukuran Q.</li>
+    <li>Contoh acuan: Biaya admin Rp15.000 + ongkos kirim tetap Rp35.000 memberi S = Rp50.000 per pesanan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua biaya berlawanan, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (dua biaya berlawanan) diurai lebih dulu, sebab kekeliruan pada biaya pesan dan biaya simpan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>S = admin + inspeksi + ongkos kirim tetap (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua biaya berlawanan.</p>
+  <p>Keluarkan harga beli barang dari S agar tidak terhitung ganda.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua biaya berlawanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi S = admin + inspeksi + ongkos kirim tetap dalam kerangka komponen biaya pemesanan tetap (s).</li>
+    <li>Jalankan langkah hitung: Keluarkan harga beli barang dari S agar tidak terhitung ganda.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Biaya admin Rp15.000 + ongkos kirim tetap Rp35.000 memberi S = Rp50.000 per pesanan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang biaya pesan dan biaya simpan yang memuat dua biaya berlawanan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada dua biaya berlawanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Biaya admin Rp15.000 + ongkos kirim tetap Rp35.000 memberi S = Rp50.000 per pesanan.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua biaya berlawanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua biaya berlawanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Apakah biaya bensin pengantar yang tetap per trip masuk ke S?</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam biaya pesan dan biaya simpan. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 2A mencakup komponen biaya pemesanan tetap (s) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua biaya berlawanan meletakkan bekal bagi seluruh rangkaian biaya pesan dan biaya simpan. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 2A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Komponen biaya simpan tahunan (H)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian biaya pesan dan biaya simpan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengukur beban biaya memiliki satu unit stok selama satu tahun penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam biaya pesan dan biaya simpan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Komponen biaya simpan tahunan (H): H = h · c (modal + gudang + asuransi + susut).</li>
+    <li>Mengukur beban biaya memiliki satu unit stok selama satu tahun penuh.</li>
+    <li>Contoh acuan: Pada harga unit Rp10.000 dan tarif simpan 12%/tahun, diperoleh H = Rp1.200/unit/tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya pesan dan biaya simpan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>H = h · c (modal + gudang + asuransi + susut) (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Kalikan persentase biaya simpan tahunan h dengan harga beli per unit c.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi H = h · c (modal + gudang + asuransi + susut) dalam kerangka komponen biaya simpan tahunan (h).</li>
+    <li>Jalankan langkah hitung: Kalikan persentase biaya simpan tahunan h dengan harga beli per unit c.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada harga unit Rp10.000 dan tarif simpan 12%/tahun, diperoleh H = Rp1.200/unit/tahun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada harga unit Rp10.000 dan tarif simpan 12%/tahun, diperoleh H = Rp1.200/unit/tahun.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa biaya peluang modal biasanya menjadi porsi terbesar dalam H?</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam biaya pesan dan biaya simpan. Ruang subbab sebelumnya ("Dua biaya berlawanan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 2B mencakup komponen biaya simpan tahunan (h) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua biaya berlawanan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Konsep 2B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Hubungan berlawanan biaya pesan dan simpan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian biaya pesan dan biaya simpan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan mengapa memperbesar Q menurunkan biaya pesan tetapi menaikkan biaya simpan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam biaya pesan dan biaya simpan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hubungan berlawanan biaya pesan dan simpan: OC = (D/Q)·S turun; HC = (Q/2)·H naik.</li>
+    <li>Menunjukkan mengapa memperbesar Q menurunkan biaya pesan tetapi menaikkan biaya simpan.</li>
+    <li>Contoh acuan: Pada D=1.200, S=50.000, H=1.200: di Q=200 (OC=300.000, HC=120.000); di Q=500 (OC=120.000, HC=300.000).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya pesan dan biaya simpan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>OC = (D/Q)·S turun; HC = (Q/2)·H naik (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan kedua kurva untuk melihat titik potong optimal.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi OC = (D/Q)·S turun; HC = (Q/2)·H naik dalam kerangka hubungan berlawanan biaya pesan dan simpan.</li>
+    <li>Jalankan langkah hitung: Bandingkan kedua kurva untuk melihat titik potong optimal.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada D=1.200, S=50.000, H=1.200: di Q=200 (OC=300.000, HC=120.000); di Q=500 (OC=120.000, HC=300.000).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi biaya pesan dan biaya simpan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada D=1.200, S=50.000, H=1.200: di Q=200 (OC=300.000, HC=120.000); di Q=500 (OC=120.000, HC=300.000).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apa tanda bahwa ukuran pesanan saat ini terlalu kecil?</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam biaya pesan dan biaya simpan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 2C mencakup hubungan berlawanan biaya pesan dan simpan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan biaya pesan dan biaya simpan dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 2C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menjaga keselarasan satuan waktu D dan H</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian biaya pesan dan biaya simpan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya pesan dan biaya simpan.</p>
+  <p>Memastikan permintaan D dan biaya simpan H memakai periode waktu identik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam biaya pesan dan biaya simpan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menjaga keselarasan satuan waktu D dan H: D (unit/thn) ↔ H (Rp/unit/thn).</li>
+    <li>Memastikan permintaan D dan biaya simpan H memakai periode waktu identik.</li>
+    <li>Contoh acuan: Permintaan 100 unit/bulan wajib diubah menjadi D = 1.200 unit/tahun sebelum masuk EOQ.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya pesan dan biaya simpan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>D (unit/thn) ↔ H (Rp/unit/thn) (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Konversi permintaan bulanan ×12 bila H dinyatakan per tahun.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi D (unit/thn) ↔ H (Rp/unit/thn) dalam kerangka menjaga keselarasan satuan waktu d dan h.</li>
+    <li>Jalankan langkah hitung: Konversi permintaan bulanan ×12 bila H dinyatakan per tahun.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Permintaan 100 unit/bulan wajib diubah menjadi D = 1.200 unit/tahun sebelum masuk EOQ.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Permintaan 100 unit/bulan wajib diubah menjadi D = 1.200 unit/tahun sebelum masuk EOQ.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung galat jika D bulanan 100 dipakai bersama H tahunan 1.200.</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini biaya pesan dan biaya simpan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 2D mencakup menjaga keselarasan satuan waktu d dan h untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Konsep 2D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa titik pesan ulang</h3></summary>
+  <summary><h3>E. Memasukkan risiko keusangan dan kedaluwarsa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian biaya pesan dan biaya simpan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik pesan ulang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menambahkan premi penyusutan ke persentase h untuk produk musiman atau pangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam biaya pesan dan biaya simpan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Memasukkan risiko keusangan dan kedaluwarsa: h_total = h_modal + h_gudang + h_susut.</li>
+    <li>Menambahkan premi penyusutan ke persentase h untuk produk musiman atau pangan.</li>
+    <li>Contoh acuan: Barang elektronik dengan laju usang 15%/tahun memiliki H jauh lebih tinggi daripada baut baja.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik pesan ulang, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik pesan ulang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya pesan dan biaya simpan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>h_total = h_modal + h_gudang + h_susut (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik pesan ulang.</p>
+  <p>Naikkan tarif h agar model EOQ otomatis memilih batch lebih kecil.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik pesan ulang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi h_total = h_modal + h_gudang + h_susut dalam kerangka memasukkan risiko keusangan dan kedaluwarsa.</li>
+    <li>Jalankan langkah hitung: Naikkan tarif h agar model EOQ otomatis memilih batch lebih kecil.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Barang elektronik dengan laju usang 15%/tahun memiliki H jauh lebih tinggi daripada baut baja.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang biaya pesan dan biaya simpan yang memuat memeriksa titik pesan ulang: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada memeriksa titik pesan ulang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Barang elektronik dengan laju usang 15%/tahun memiliki H jauh lebih tinggi daripada baut baja.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik pesan ulang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik pesan ulang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke penurunan rumus EOQ di Bab 3.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam biaya pesan dan biaya simpan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 2E mencakup memasukkan risiko keusangan dan kedaluwarsa untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal biaya pesan dan biaya simpan untuk dipakai pada bab berikutnya, "Ukuran pesanan ekonomis". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 2E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -500,232 +453,210 @@
 <details>
 <summary><h2>Bab 3: Ukuran pesanan ekonomis</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui rumus keseimbangan biaya; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ukuran pesanan ekonomis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menurunkan formula Economic Order Quantity (EOQ), syarat asumsi, dan sifat keseimbangan OC = HC. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Rumus keseimbangan biaya</h3></summary>
+  <summary><h3>A. Penurunan rumus EOQ dari turunan TC</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus keseimbangan biaya secara tepat dalam rangkaian ukuran pesanan ekonomis. Pada akhir subbab, pembaca sanggup membedakan rumus keseimbangan biaya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ukuran pesanan ekonomis.</p>
+  <p>Menyetel turunan pertama dTC/dQ = 0 untuk menemukan Q* unik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok rumus keseimbangan biaya dalam ukuran pesanan ekonomis</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penurunan rumus EOQ dari turunan TC: EOQ = √(2 · D · S / H).</li>
+    <li>Menyetel turunan pertama dTC/dQ = 0 untuk menemukan Q* unik.</li>
+    <li>Contoh acuan: Dengan D=1.200, S=Rp50.000, H=Rp1.200: EOQ = √(100.000) = 316,23 ≈ 316 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rumus keseimbangan biaya, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — rumus keseimbangan biaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ukuran pesanan ekonomis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EOQ = √(2 · D · S / H) (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rumus keseimbangan biaya.</p>
+  <p>Evaluasi turunan kedua positif untuk memastikan titik minimum global.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rumus keseimbangan biaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi EOQ = √(2 · D · S / H) dalam kerangka penurunan rumus eoq dari turunan tc.</li>
+    <li>Jalankan langkah hitung: Evaluasi turunan kedua positif untuk memastikan titik minimum global.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dengan D=1.200, S=Rp50.000, H=Rp1.200: EOQ = √(100.000) = 316,23 ≈ 316 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ukuran pesanan ekonomis yang memuat rumus keseimbangan biaya: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada rumus keseimbangan biaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Dengan D=1.200, S=Rp50.000, H=Rp1.200: EOQ = √(100.000) = 316,23 ≈ 316 unit.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rumus keseimbangan biaya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rumus keseimbangan biaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Buktikan secara aljabar bahwa d²TC/dQ² = 2DS/Q³ &gt; 0.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ukuran pesanan ekonomis. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 3A mencakup penurunan rumus eoq dari turunan tc untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rumus keseimbangan biaya meletakkan bekal bagi seluruh rangkaian ukuran pesanan ekonomis. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rumus keseimbangan biaya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 3A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Kesetaraan OC = HC tepat di titik EOQ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ukuran pesanan ekonomis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan biaya pemesanan tahunan tepat sama dengan biaya simpan tahunan pada Q*.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam ukuran pesanan ekonomis</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kesetaraan OC = HC tepat di titik EOQ: Pada Q*: (D/Q*)·S = (Q*/2)·H.</li>
+    <li>Membuktikan biaya pemesanan tahunan tepat sama dengan biaya simpan tahunan pada Q*.</li>
+    <li>Contoh acuan: Di Q*=316,23: OC = Rp189.737 dan HC = Rp189.737 — tepat seimbang!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ukuran pesanan ekonomis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada Q*: (D/Q*)·S = (Q*/2)·H (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan sifat ini sebagai uji kilat kebenaran hasil perhitungan EOQ.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Pada Q*: (D/Q*)·S = (Q*/2)·H dalam kerangka kesetaraan oc = hc tepat di titik eoq.</li>
+    <li>Jalankan langkah hitung: Gunakan sifat ini sebagai uji kilat kebenaran hasil perhitungan EOQ.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Di Q*=316,23: OC = Rp189.737 dan HC = Rp189.737 — tepat seimbang!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Di Q*=316,23: OC = Rp189.737 dan HC = Rp189.737 — tepat seimbang!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Cek apa yang terjadi bila Q yang dipakai 20% lebih besar dari EOQ.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ukuran pesanan ekonomis. Ruang subbab sebelumnya ("Rumus keseimbangan biaya") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 3B mencakup kesetaraan oc = hc tepat di titik eoq untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus keseimbangan biaya" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Konsep 3B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Enam asumsi dasar model EOQ klasik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ukuran pesanan ekonomis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencatat batas berlakunya EOQ: D konstan, L konstan, tanpa diskon, tanpa stockout.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam ukuran pesanan ekonomis</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Enam asumsi dasar model EOQ klasik: D, S, H, L tetap; kiriman sekaligus.</li>
+    <li>Mencatat batas berlakunya EOQ: D konstan, L konstan, tanpa diskon, tanpa stockout.</li>
+    <li>Contoh acuan: Model diskon (Bab 9) dan backorder (Bab 10) muncul karena melonggarkan asumsi EOQ.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ukuran pesanan ekonomis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>D, S, H, L tetap; kiriman sekaligus (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Identifikasi asumsi mana yang dilanggar di kasus nyata sebelum memilih variasi model.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi D, S, H, L tetap; kiriman sekaligus dalam kerangka enam asumsi dasar model eoq klasik.</li>
+    <li>Jalankan langkah hitung: Identifikasi asumsi mana yang dilanggar di kasus nyata sebelum memilih variasi model.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Model diskon (Bab 9) dan backorder (Bab 10) muncul karena melonggarkan asumsi EOQ.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Model diskon (Bab 9) dan backorder (Bab 10) muncul karena melonggarkan asumsi EOQ.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Asumsi mana yang paling sering dilanggar di toko ritel musiman?</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ukuran pesanan ekonomis. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 3C mencakup enam asumsi dasar model eoq klasik untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ukuran pesanan ekonomis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 3C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Ketangguhan (insensitivitas) kurva EOQ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ukuran pesanan ekonomis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan kurva total biaya sangat datar di sekitar Q* sehingga pembulatan aman.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam ukuran pesanan ekonomis</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ketangguhan (insensitivitas) kurva EOQ: Q = 1,1·Q* hanya menaikkan TC ≈ 0,45%.</li>
+    <li>Menunjukkan kurva total biaya sangat datar di sekitar Q* sehingga pembulatan aman.</li>
+    <li>Contoh acuan: Membulatkan EOQ 316 menjadi 300 unit (6 dus × 50) hampir tidak mengubah total biaya.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ukuran pesanan ekonomis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Q = 1,1·Q* hanya menaikkan TC ≈ 0,45% (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bulatkan EOQ ke kelipatan dus/palet terdekat tanpa khawatir pemborosan besar.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Q = 1,1·Q* hanya menaikkan TC ≈ 0,45% dalam kerangka ketangguhan (insensitivitas) kurva eoq.</li>
+    <li>Jalankan langkah hitung: Bulatkan EOQ ke kelipatan dus/palet terdekat tanpa khawatir pemborosan besar.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Membulatkan EOQ 316 menjadi 300 unit (6 dus × 50) hampir tidak mengubah total biaya.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Membulatkan EOQ 316 menjadi 300 unit (6 dus × 50) hampir tidak mengubah total biaya.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Buktikan rasio kenaikan biaya memakai rumus 0,5·(k + 1/k).</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ukuran pesanan ekonomis. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 3D mencakup ketangguhan (insensitivitas) kurva eoq untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ukuran pesanan ekonomis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 3D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Menyesuaikan EOQ dengan batasan kemasan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian ukuran pesanan ekonomis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan dua kelipatan kemasan terdekat di bawah dan di atas EOQ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam ukuran pesanan ekonomis</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menyesuaikan EOQ dengan batasan kemasan: Pilih argmin TC(Q_bawah, Q_atas).</li>
+    <li>Membandingkan dua kelipatan kemasan terdekat di bawah dan di atas EOQ.</li>
+    <li>Contoh acuan: Bandingkan Q=300 vs Q=350 bila supplier hanya menjual kelipatan 50 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ukuran pesanan ekonomis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pilih argmin TC(Q_bawah, Q_atas) (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Evaluasi TC untuk kedua kandidat bulat guna menentukan pilihan termurah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Pilih argmin TC(Q_bawah, Q_atas) dalam kerangka menyesuaikan eoq dengan batasan kemasan.</li>
+    <li>Jalankan langkah hitung: Evaluasi TC untuk kedua kandidat bulat guna menentukan pilihan termurah.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Bandingkan Q=300 vs Q=350 bila supplier hanya menjual kelipatan 50 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ukuran pesanan ekonomis yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Bandingkan Q=300 vs Q=350 bila supplier hanya menjual kelipatan 50 unit.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke jumlah pesanan per tahun di Bab 4.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ukuran pesanan ekonomis. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 3E mencakup menyesuaikan eoq dengan batasan kemasan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ukuran pesanan ekonomis untuk dipakai pada bab berikutnya, "Jumlah pesanan per tahun". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 3E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -734,269 +665,210 @@
 <details>
 <summary><h2>Bab 4: Jumlah pesanan per tahun</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jumlah pesanan per tahun sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung frekuensi pesan N = D/EOQ dan panjang siklus antar-pesanan T = 360/N. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Rumus frekuensi pesanan tahunan (N)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian jumlah pesanan per tahun. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jumlah pesanan per tahun.</p>
+  <p>Menentukan berapa kali pemesanan dilakukan dalam satu tahun penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam jumlah pesanan per tahun</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus frekuensi pesanan tahunan (N): N = D / Q*.</li>
+    <li>Menentukan berapa kali pemesanan dilakukan dalam satu tahun penuh.</li>
+    <li>Contoh acuan: Untuk D=1.200 dan Q*=316,23, frekuensi pesan adalah N = 3,79 kali/tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada jumlah pesanan per tahun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>N = D / Q* (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Gunakan Q* hasil EOQ yang sudah dibulatkan sesuai kemasan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi N = D / Q* dalam kerangka rumus frekuensi pesanan tahunan (n).</li>
+    <li>Jalankan langkah hitung: Gunakan Q* hasil EOQ yang sudah dibulatkan sesuai kemasan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Untuk D=1.200 dan Q*=316,23, frekuensi pesan adalah N = 3,79 kali/tahun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jumlah pesanan per tahun yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Untuk D=1.200 dan Q*=316,23, frekuensi pesan adalah N = 3,79 kali/tahun.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung N baru bila Q dibulatkan menjadi 300 unit.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jumlah pesanan per tahun. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 4A mencakup rumus frekuensi pesanan tahunan (n) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian jumlah pesanan per tahun. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 4A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghitung panjang siklus pemesanan (T)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian jumlah pesanan per tahun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengonversi frekuensi N menjadi selang hari antara dua kedatangan barang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam jumlah pesanan per tahun</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menghitung panjang siklus pemesanan (T): T = Hari_kerja / N = (Q* / D) × 360.</li>
+    <li>Mengonversi frekuensi N menjadi selang hari antara dua kedatangan barang.</li>
+    <li>Contoh acuan: Dengan N=3,79 kali/tahun (basis 360 hari), siklus pesan T = 94,9 hari sekali.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jumlah pesanan per tahun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>T = Hari_kerja / N = (Q* / D) × 360 (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan 360 hari atau jumlah hari kerja efektif perusahaan (misal 300 hari).</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi T = Hari_kerja / N = (Q* / D) × 360 dalam kerangka menghitung panjang siklus pemesanan (t).</li>
+    <li>Jalankan langkah hitung: Gunakan 360 hari atau jumlah hari kerja efektif perusahaan (misal 300 hari).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dengan N=3,79 kali/tahun (basis 360 hari), siklus pesan T = 94,9 hari sekali.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dengan N=3,79 kali/tahun (basis 360 hari), siklus pesan T = 94,9 hari sekali.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung T bila perusahaan memakai basis 300 hari kerja.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini jumlah pesanan per tahun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 4B mencakup menghitung panjang siklus pemesanan (t) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jumlah pesanan per tahun. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 4B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Membulatkan siklus ke jadwal kalender praktis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian jumlah pesanan per tahun. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jumlah pesanan per tahun.</p>
+  <p>Menyelaraskan interval T dengan jadwal mingguan atau bulanan pemasok.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam jumlah pesanan per tahun</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Membulatkan siklus ke jadwal kalender praktis: Misal 95 hari → tiap kuartal (90 hari).</li>
+    <li>Menyelaraskan interval T dengan jadwal mingguan atau bulanan pemasok.</li>
+    <li>Contoh acuan: Memesan 4 kali setahun (tiap 90 hari, Q=300) jauh lebih rapi diadministrasi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada jumlah pesanan per tahun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Misal 95 hari → tiap kuartal (90 hari) (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Periksa kenaikan tipis TC akibat penyesuaian jadwal kalender.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Misal 95 hari → tiap kuartal (90 hari) dalam kerangka membulatkan siklus ke jadwal kalender praktis.</li>
+    <li>Jalankan langkah hitung: Periksa kenaikan tipis TC akibat penyesuaian jadwal kalender.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Memesan 4 kali setahun (tiap 90 hari, Q=300) jauh lebih rapi diadministrasi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jumlah pesanan per tahun yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Memesan 4 kali setahun (tiap 90 hari, Q=300) jauh lebih rapi diadministrasi.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung selisih total biaya tahunan antara Q=300 dan Q=316,23.</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini jumlah pesanan per tahun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 4C mencakup membulatkan siklus ke jadwal kalender praktis untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 4C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Hubungan N terhadap pertumbuhan permintaan D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian jumlah pesanan per tahun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahwa ketika D berlipat 4×, frekuensi pesan N hanya berlipat 2×.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam jumlah pesanan per tahun</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Hubungan N terhadap pertumbuhan permintaan D: N* = √(D · H / 2S) ∝ √D.</li>
+    <li>Menunjukkan bahwa ketika D berlipat 4×, frekuensi pesan N hanya berlipat 2×.</li>
+    <li>Contoh acuan: Kenaikan permintaan 4× menaikkan EOQ 2× dan jumlah pesanan 2×.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jumlah pesanan per tahun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>N* = √(D · H / 2S) ∝ √D (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Gunakan sifat akar kuadrat ini untuk proyeksi beban kerja staf pembelian.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi N* = √(D · H / 2S) ∝ √D dalam kerangka hubungan n terhadap pertumbuhan permintaan d.</li>
+    <li>Jalankan langkah hitung: Gunakan sifat akar kuadrat ini untuk proyeksi beban kerja staf pembelian.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kenaikan permintaan 4× menaikkan EOQ 2× dan jumlah pesanan 2×.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jumlah pesanan per tahun yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Kenaikan permintaan 4× menaikkan EOQ 2× dan jumlah pesanan 2×.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa persen kenaikan N apabila permintaan naik 21%?</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini jumlah pesanan per tahun dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 4D mencakup hubungan n terhadap pertumbuhan permintaan d untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung ukuran pesanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 4D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung ukuran pesanan</h3></summary>
+  <summary><h3>E. Ringkasan parameter siklus EOQ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung ukuran pesanan secara tepat dalam rangkaian jumlah pesanan per tahun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung ukuran pesanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyandingkan D, Q*, N, dan T dalam satu baris kontrol operasional.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung ukuran pesanan dalam jumlah pesanan per tahun</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ringkasan parameter siklus EOQ: D = N × Q* (uji konsistensi).</li>
+    <li>Menyandingkan D, Q*, N, dan T dalam satu baris kontrol operasional.</li>
+    <li>Contoh acuan: Empat angka ini menjadi dasar pengawasan pembelian tahunan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung ukuran pesanan sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung ukuran pesanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jumlah pesanan per tahun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>D = N × Q* (uji konsistensi) (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung ukuran pesanan diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Lanjut ke biaya persediaan total di Bab 5.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menghitung ukuran pesanan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi D = N × Q* (uji konsistensi) dalam kerangka ringkasan parameter siklus eoq.</li>
+    <li>Jalankan langkah hitung: Lanjut ke biaya persediaan total di Bab 5.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Empat angka ini menjadi dasar pengawasan pembelian tahunan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung ukuran pesanan dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada latihan menghitung ukuran pesanan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Empat angka ini menjadi dasar pengawasan pembelian tahunan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung ukuran pesanan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung ukuran pesanan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke biaya persediaan total di Bab 5.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jumlah pesanan per tahun. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 4E mencakup ringkasan parameter siklus eoq untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung ukuran pesanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung ukuran pesanan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung ukuran pesanan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jumlah pesanan per tahun. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik pesan ulang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian jumlah pesanan per tahun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa titik pesan ulang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam jumlah pesanan per tahun</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa titik pesan ulang dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — memeriksa titik pesan ulang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jumlah pesanan per tahun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa titik pesan ulang bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa titik pesan ulang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jumlah pesanan per tahun diambil kasus yang memuat memeriksa titik pesan ulang, lalu memeriksa titik pesan ulang dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa titik pesan ulang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa titik pesan ulang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jumlah pesanan per tahun. Ruang subbab sebelumnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung ukuran pesanan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jumlah pesanan per tahun untuk dipakai pada bab berikutnya, "Biaya persediaan total". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan jumlah pesanan per tahun dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 4E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -1005,226 +877,210 @@
 <details>
 <summary><h2>Bab 5: Biaya persediaan total</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan biaya persediaan total sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung TC relevan (OC + HC) dan TC lengkap termasuk harga beli D·c. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Biaya persediaan relevan (TRC)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian biaya persediaan total. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya persediaan total.</p>
+  <p>Menjumlahkan biaya pemesanan dan biaya simpan tahunan tanpa harga beli.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam biaya persediaan total</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Biaya persediaan relevan (TRC): TRC(Q) = (D/Q)·S + (Q/2)·H.</li>
+    <li>Menjumlahkan biaya pemesanan dan biaya simpan tahunan tanpa harga beli.</li>
+    <li>Contoh acuan: Pada EOQ=316,23, TRC minimum adalah Rp379.473 per tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada biaya persediaan total umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>TRC(Q) = (D/Q)·S + (Q/2)·H (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan TRC untuk mengoptimalkan Q ketika harga beli unit c konstan.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi TRC(Q) = (D/Q)·S + (Q/2)·H dalam kerangka biaya persediaan relevan (trc).</li>
+    <li>Jalankan langkah hitung: Gunakan TRC untuk mengoptimalkan Q ketika harga beli unit c konstan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada EOQ=316,23, TRC minimum adalah Rp379.473 per tahun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada EOQ=316,23, TRC minimum adalah Rp379.473 per tahun.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung TRC pada Q=600 unit dan lihat besar pemborosannya.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam biaya persediaan total. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 5A mencakup biaya persediaan relevan (trc) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian biaya persediaan total. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam biaya persediaan total. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 5A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Rumus pintas TRC minimum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian biaya persediaan total. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung total biaya relevan optimal tanpa mencari EOQ terlebih dahulu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam biaya persediaan total</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus pintas TRC minimum: TRC* = √(2 · D · S · H).</li>
+    <li>Menghitung total biaya relevan optimal tanpa mencari EOQ terlebih dahulu.</li>
+    <li>Contoh acuan: √(2×1.200×50.000×1.200) = Rp379.473 — cocok persis!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biaya persediaan total. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>TRC* = √(2 · D · S · H) (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan sebagai uji silang langsung terhadap hasil (OC + HC).</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi TRC* = √(2 · D · S · H) dalam kerangka rumus pintas trc minimum.</li>
+    <li>Jalankan langkah hitung: Gunakan sebagai uji silang langsung terhadap hasil (OC + HC).</li>
+    <li>Uji silang hasil numerik terhadap contoh: √(2×1.200×50.000×1.200) = Rp379.473 — cocok persis!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi biaya persediaan total diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>√(2×1.200×50.000×1.200) = Rp379.473 — cocok persis!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Uji ulang rumus pintas bila S turun menjadi Rp25.000.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam biaya persediaan total. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 5B mencakup rumus pintas trc minimum untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan biaya persediaan total dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 5B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Kapan biaya pembelian D·c wajib disertakan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian biaya persediaan total. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya persediaan total.</p>
+  <p>Menambahkan D·c saat membandingkan skema diskon kuantitas berbeda harga.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam biaya persediaan total</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kapan biaya pembelian D·c wajib disertakan: TC_total = D·c + (D/Q)·S + (Q/2)·H.</li>
+    <li>Menambahkan D·c saat membandingkan skema diskon kuantitas berbeda harga.</li>
+    <li>Contoh acuan: Dengan harga c=Rp10.000, TC_total = Rp12.000.000 + Rp379.473 = Rp12.379.473.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam biaya persediaan total. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>TC_total = D·c + (D/Q)·S + (Q/2)·H (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Wajib pakai TC_total pada evaluasi potongan harga Bab 9.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi TC_total = D·c + (D/Q)·S + (Q/2)·H dalam kerangka kapan biaya pembelian d·c wajib disertakan.</li>
+    <li>Jalankan langkah hitung: Wajib pakai TC_total pada evaluasi potongan harga Bab 9.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dengan harga c=Rp10.000, TC_total = Rp12.000.000 + Rp379.473 = Rp12.379.473.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dengan harga c=Rp10.000, TC_total = Rp12.000.000 + Rp379.473 = Rp12.379.473.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan mengapa D·c tidak memengaruhi lokasi Q* bila c konstan.</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam biaya persediaan total. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 5C mencakup kapan biaya pembelian d·c wajib disertakan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Konsep 5C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menghitung penalti salah ukuran pesanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian biaya persediaan total. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam biaya persediaan total.</p>
+  <p>Mengukur berapa persen lebih mahal memakai Q sembarang dibanding EOQ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam biaya persediaan total</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menghitung penalti salah ukuran pesanan: Rasio = 0,5 · (Q/EOQ + EOQ/Q).</li>
+    <li>Mengukur berapa persen lebih mahal memakai Q sembarang dibanding EOQ.</li>
+    <li>Contoh acuan: Memesan 2× EOQ menaikkan TRC sebesar 0,5(2 + 0,5) = 1,25× (+25%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya persediaan total, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rasio = 0,5 · (Q/EOQ + EOQ/Q) (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan rasio ini untuk menjustifikasi proyek perbaikan ukuran lot.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Rasio = 0,5 · (Q/EOQ + EOQ/Q) dalam kerangka menghitung penalti salah ukuran pesanan.</li>
+    <li>Jalankan langkah hitung: Gunakan rasio ini untuk menjustifikasi proyek perbaikan ukuran lot.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Memesan 2× EOQ menaikkan TRC sebesar 0,5(2 + 0,5) = 1,25× (+25%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi biaya persediaan total diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Memesan 2× EOQ menaikkan TRC sebesar 0,5(2 + 0,5) = 1,25× (+25%).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung penalti persen bila hanya memesan 0,5× EOQ.</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam biaya persediaan total. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 5D mencakup menghitung penalti salah ukuran pesanan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan biaya persediaan total dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 5D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa titik pesan ulang</h3></summary>
+  <summary><h3>E. Ringkasan audit biaya persediaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian biaya persediaan total. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik pesan ulang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan tidak ada biaya tersembunyi seperti modal kerja yang terlupa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam biaya persediaan total</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ringkasan audit biaya persediaan: TRC = OC + HC; TC = D·c + TRC.</li>
+    <li>Memastikan tidak ada biaya tersembunyi seperti modal kerja yang terlupa.</li>
+    <li>Contoh acuan: Angka TRC menjadi tolok ukur keberhasilan pengendalian persediaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik pesan ulang, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik pesan ulang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di biaya persediaan total, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>TRC = OC + HC; TC = D·c + TRC (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik pesan ulang.</p>
+  <p>Lanjut ke titik pemesanan ulang (ROP) di Bab 6.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik pesan ulang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi TRC = OC + HC; TC = D·c + TRC dalam kerangka ringkasan audit biaya persediaan.</li>
+    <li>Jalankan langkah hitung: Lanjut ke titik pemesanan ulang (ROP) di Bab 6.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Angka TRC menjadi tolok ukur keberhasilan pengendalian persediaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang biaya persediaan total yang memuat memeriksa titik pesan ulang: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memeriksa titik pesan ulang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Angka TRC menjadi tolok ukur keberhasilan pengendalian persediaan.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik pesan ulang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik pesan ulang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke titik pemesanan ulang di Bab 6.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam biaya persediaan total. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 5E mencakup ringkasan audit biaya persediaan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal biaya persediaan total untuk dipakai pada bab berikutnya, "Titik pemesanan ulang". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 5E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -1233,220 +1089,210 @@
 <details>
 <summary><h2>Bab 6: Titik pemesanan ulang</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui permintaan selama tenggang; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan titik pemesanan ulang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menentukan kapan pesanan baru wajib diterbitkan (ROP) berdasarkan permintaan harian dan waktu tunggu L. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Permintaan selama tenggang</h3></summary>
+  <summary><h3>A. Pengertian Reorder Point (ROP)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan permintaan selama tenggang secara tepat dalam rangkaian titik pemesanan ulang. Pada akhir subbab, pembaca sanggup membedakan permintaan selama tenggang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik pemesanan ulang.</p>
+  <p>Menetapkan tingkat stok pemicu saat pesanan baru harus dikirim ke pemasok.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok permintaan selama tenggang dalam titik pemesanan ulang</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian Reorder Point (ROP): ROP = d × L (deterministik).</li>
+    <li>Menetapkan tingkat stok pemicu saat pesanan baru harus dikirim ke pemasok.</li>
+    <li>Contoh acuan: Untuk D=1.200 (300 hari kerja → d=4 unit/hari) dan L=5 hari: ROP = 4 × 5 = 20 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: permintaan selama tenggang dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — permintaan selama tenggang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titik pemesanan ulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ROP = d × L (deterministik) (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada permintaan selama tenggang bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung permintaan rata-rata harian d dari D dibagi hari kerja setahun.</p>
   <ul>
-    <li>Tulis ulang soal permintaan selama tenggang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi ROP = d × L (deterministik) dalam kerangka pengertian reorder point (rop).</li>
+    <li>Jalankan langkah hitung: Hitung permintaan rata-rata harian d dari D dibagi hari kerja setahun.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Untuk D=1.200 (300 hari kerja → d=4 unit/hari) dan L=5 hari: ROP = 4 × 5 = 20 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik pemesanan ulang diambil kasus yang memuat permintaan selama tenggang, lalu permintaan selama tenggang dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Untuk D=1.200 (300 hari kerja → d=4 unit/hari) dan L=5 hari: ROP = 4 × 5 = 20 unit.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data permintaan selama tenggang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga permintaan selama tenggang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung ROP apabila waktu tunggu L memanjang menjadi 8 hari.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini titik pemesanan ulang dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 6A mencakup pengertian reorder point (rop) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, permintaan selama tenggang meletakkan bekal bagi seluruh rangkaian titik pemesanan ulang. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan titik pemesanan ulang dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 6A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Membaca posisi stok (inventory position)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian titik pemesanan ulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan stok fisik di rak (on-hand) dari stok posisi (on-hand + on-order - backorder).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam titik pemesanan ulang</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Membaca posisi stok (inventory position): IP = OH + OO - BO.</li>
+    <li>Membedakan stok fisik di rak (on-hand) dari stok posisi (on-hand + on-order - backorder).</li>
+    <li>Contoh acuan: Jika OH=15 dan ada pesanan di jalan OO=20, IP=35 (&gt; ROP 20) sehingga belum perlu pesan lagi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada titik pemesanan ulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>IP = OH + OO - BO (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan IP sebagai pembanding terhadap ROP agar tidak memesan ganda!</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi IP = OH + OO - BO dalam kerangka membaca posisi stok (inventory position).</li>
+    <li>Jalankan langkah hitung: Gunakan IP sebagai pembanding terhadap ROP agar tidak memesan ganda!</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika OH=15 dan ada pesanan di jalan OO=20, IP=35 (&gt; ROP 20) sehingga belum perlu pesan lagi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik pemesanan ulang diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika OH=15 dan ada pesanan di jalan OO=20, IP=35 (&gt; ROP 20) sehingga belum perlu pesan lagi.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa selalu memakai OH saja memicu pemesanan ganda saat L panjang?</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titik pemesanan ulang. Ruang subbab sebelumnya ("Permintaan selama tenggang") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 6B mencakup membaca posisi stok (inventory position) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Permintaan selama tenggang" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan titik pemesanan ulang dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 6B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Kondisi ketika L melebihi panjang siklus T</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian titik pemesanan ulang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan posisi stok tetap rapi meski dua pesanan sama-sama sedang dalam perjalanan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam titik pemesanan ulang</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kondisi ketika L melebihi panjang siklus T: ROP = d · L tetap berlaku dengan IP.</li>
+    <li>Menunjukkan posisi stok tetap rapi meski dua pesanan sama-sama sedang dalam perjalanan.</li>
+    <li>Contoh acuan: Pada d=4, L=20 hari (ROP=80) dan T=15 hari, satu pesanan baru selalu berangkat saat masih ada yang di jalan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada titik pemesanan ulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ROP = d · L tetap berlaku dengan IP (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jangan kurangi ROP meski L &gt; T; cukup bandingkan dengan IP.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi ROP = d · L tetap berlaku dengan IP dalam kerangka kondisi ketika l melebihi panjang siklus t.</li>
+    <li>Jalankan langkah hitung: Jangan kurangi ROP meski L &gt; T; cukup bandingkan dengan IP.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada d=4, L=20 hari (ROP=80) dan T=15 hari, satu pesanan baru selalu berangkat saat masih ada yang di jalan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada d=4, L=20 hari (ROP=80) dan T=15 hari, satu pesanan baru selalu berangkat saat masih ada yang di jalan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan perbedaan visual grafik on-hand vs inventory position.</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titik pemesanan ulang. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 6C mencakup kondisi ketika l melebihi panjang siklus t untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 6C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menyesuaikan ROP dengan ketidakpastian permintaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian titik pemesanan ulang. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam titik pemesanan ulang.</p>
+  <p>Menambahkan stok pengaman (SS) di atas permintaan rata-rata selama L.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam titik pemesanan ulang</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menyesuaikan ROP dengan ketidakpastian permintaan: ROP = (d × L) + SS.</li>
+    <li>Menambahkan stok pengaman (SS) di atas permintaan rata-rata selama L.</li>
+    <li>Contoh acuan: Dengan SS=4,4 unit (CSL 95%), ROP naik dari 20 menjadi 25 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titik pemesanan ulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ROP = (d × L) + SS (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung SS berdasarkan target layanan dan variasi permintaan (Bab 8).</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi ROP = (d × L) + SS dalam kerangka menyesuaikan rop dengan ketidakpastian permintaan.</li>
+    <li>Jalankan langkah hitung: Hitung SS berdasarkan target layanan dan variasi permintaan (Bab 8).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dengan SS=4,4 unit (CSL 95%), ROP naik dari 20 menjadi 25 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik pemesanan ulang diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Dengan SS=4,4 unit (CSL 95%), ROP naik dari 20 menjadi 25 unit.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tafsirkan arti selisih antara 20 dan 25 unit.</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini titik pemesanan ulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 6D mencakup menyesuaikan rop dengan ketidakpastian permintaan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan titik pemesanan ulang dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 6D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Ringkasan aturan operasi harian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian titik pemesanan ulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyatukan keputusan Q* dan ROP ke satu instruksi gudang sederhana.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam titik pemesanan ulang</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ringkasan aturan operasi harian: Jika IP ≤ ROP, terbitkan pesanan sebesar Q*.</li>
+    <li>Menyatukan keputusan Q* dan ROP ke satu instruksi gudang sederhana.</li>
+    <li>Contoh acuan: Aturan (Q, ROP) adalah kebijakan persediaan kontinu paling populer di industri.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam titik pemesanan ulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika IP ≤ ROP, terbitkan pesanan sebesar Q* (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke analisis waktu tenggang pesanan di Bab 7.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Jika IP ≤ ROP, terbitkan pesanan sebesar Q* dalam kerangka ringkasan aturan operasi harian.</li>
+    <li>Jalankan langkah hitung: Lanjut ke analisis waktu tenggang pesanan di Bab 7.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Aturan (Q, ROP) adalah kebijakan persediaan kontinu paling populer di industri.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi titik pemesanan ulang diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Aturan (Q, ROP) adalah kebijakan persediaan kontinu paling populer di industri.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke tenggang pesanan di Bab 7.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam titik pemesanan ulang. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 6E mencakup ringkasan aturan operasi harian untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal titik pemesanan ulang untuk dipakai pada bab berikutnya, "Tenggang pesanan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan titik pemesanan ulang dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 6E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -1455,272 +1301,210 @@
 <details>
 <summary><h2>Bab 7: Tenggang pesanan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tenggang pesanan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengurai komponen lead time (L), risiko keterlambatan pemasok, dan dampaknya pada kebutuhan stok pengaman. Rujukan: <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>; <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Empat komponen pembentuk lead time L</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian tenggang pesanan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tenggang pesanan.</p>
+  <p>Memecah L menjadi waktu administrasi, produksi pemasok, pengiriman, dan bongkar-muat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam tenggang pesanan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Empat komponen pembentuk lead time L: L = L_admin + L_prod + L_kirim + L_terima.</li>
+    <li>Memecah L menjadi waktu administrasi, produksi pemasok, pengiriman, dan bongkar-muat.</li>
+    <li>Contoh acuan: L_admin(1) + L_kirim(3) + L_terima(1) membentuk total lead time 5 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada tenggang pesanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>L = L_admin + L_prod + L_kirim + L_terima (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ukur keempat komponen untuk menemukan bagian terlama yang bisa dipangkas.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi L = L_admin + L_prod + L_kirim + L_terima dalam kerangka empat komponen pembentuk lead time l.</li>
+    <li>Jalankan langkah hitung: Ukur keempat komponen untuk menemukan bagian terlama yang bisa dipangkas.</li>
+    <li>Uji silang hasil numerik terhadap contoh: L_admin(1) + L_kirim(3) + L_terima(1) membentuk total lead time 5 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>L_admin(1) + L_kirim(3) + L_terima(1) membentuk total lead time 5 hari.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bagaimana pemesanan digital memangkas komponen L_admin?</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tenggang pesanan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 7A mencakup empat komponen pembentuk lead time l untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian tenggang pesanan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tenggang pesanan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 7A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghitung rata-rata dan varians lead time</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tenggang pesanan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merekam data aktual kedatangan pesanan untuk memperoleh μ_L dan σ_L.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tenggang pesanan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menghitung rata-rata dan varians lead time: μ_L = Σ L_i / k ; σ_L = √[Σ(L_i - μ_L)^2 / (k-1)].</li>
+    <li>Merekam data aktual kedatangan pesanan untuk memperoleh μ_L dan σ_L.</li>
+    <li>Contoh acuan: Pengiriman (4, 5, 5, 6, 10 hari) mencatat rata-rata 6 hari dengan simpangan baku 2,35 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tenggang pesanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>μ_L = Σ L_i / k ; σ_L = √[Σ(L_i - μ_L)^2 / (k-1)] (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Jangan hanya memakai janji brosur pemasok jika realisasinya sering molor.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi μ_L = Σ L_i / k ; σ_L = √[Σ(L_i - μ_L)^2 / (k-1)] dalam kerangka menghitung rata-rata dan varians lead time.</li>
+    <li>Jalankan langkah hitung: Jangan hanya memakai janji brosur pemasok jika realisasinya sering molor.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pengiriman (4, 5, 5, 6, 10 hari) mencatat rata-rata 6 hari dengan simpangan baku 2,35 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tenggang pesanan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pengiriman (4, 5, 5, 6, 10 hari) mencatat rata-rata 6 hari dengan simpangan baku 2,35 hari.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apa akibatnya bila gudang tetap memakai L = 5 hari?</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tenggang pesanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 7B mencakup menghitung rata-rata dan varians lead time untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tenggang pesanan dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 7B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Dampak memangkas L terhadap stok pengaman</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian tenggang pesanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan SS berkurang sebanding akar kuadrat pengurangan lead time.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam tenggang pesanan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Dampak memangkas L terhadap stok pengaman: SS ∝ √L.</li>
+    <li>Membuktikan SS berkurang sebanding akar kuadrat pengurangan lead time.</li>
+    <li>Contoh acuan: Memangkas L dari 16 hari ke 4 hari menurunkan kebutuhan SS sebesar tepat 50%!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada tenggang pesanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SS ∝ √L (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ukur penghematan modal kerja dari memilih pemasok lokal ber-L lebih singkat.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi SS ∝ √L dalam kerangka dampak memangkas l terhadap stok pengaman.</li>
+    <li>Jalankan langkah hitung: Ukur penghematan modal kerja dari memilih pemasok lokal ber-L lebih singkat.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Memangkas L dari 16 hari ke 4 hari menurunkan kebutuhan SS sebesar tepat 50%!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tenggang pesanan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Memangkas L dari 16 hari ke 4 hari menurunkan kebutuhan SS sebesar tepat 50%!</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bandingkan selisih harga pemasok lokal vs impor terhadap hemat SS.</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tenggang pesanan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 7C mencakup dampak memangkas l terhadap stok pengaman untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tenggang pesanan dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 7C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Gabungan ketidakpastian permintaan &amp; L</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tenggang pesanan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tenggang pesanan.</p>
+  <p>Menghitung varians permintaan selama lead time ketika d dan L sama-sama acak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam tenggang pesanan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gabungan ketidakpastian permintaan &amp; L: σ_DL = √(μ_L · σ_d^2 + μ_d^2 · σ_L^2).</li>
+    <li>Menghitung varians permintaan selama lead time ketika d dan L sama-sama acak.</li>
+    <li>Contoh acuan: Pada μ_d=4, σ_d=1,2, μ_L=5, σ_L=1,0: σ_DL = √(7,2 + 16) = 4,82 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tenggang pesanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>σ_DL = √(μ_L · σ_d^2 + μ_d^2 · σ_L^2) (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan formula lengkap ini saat pemasok tidak konsisten.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi σ_DL = √(μ_L · σ_d^2 + μ_d^2 · σ_L^2) dalam kerangka gabungan ketidakpastian permintaan &amp; l.</li>
+    <li>Jalankan langkah hitung: Gunakan formula lengkap ini saat pemasok tidak konsisten.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada μ_d=4, σ_d=1,2, μ_L=5, σ_L=1,0: σ_DL = √(7,2 + 16) = 4,82 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada μ_d=4, σ_d=1,2, μ_L=5, σ_L=1,0: σ_DL = √(7,2 + 16) = 4,82 unit.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bandingkan angka 4,82 terhadap kasus L pasti (2,68).</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tenggang pesanan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 7D mencakup gabungan ketidakpastian permintaan &amp; l untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung ukuran pesanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Konsep 7D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung ukuran pesanan</h3></summary>
+  <summary><h3>E. Ringkasan pengendalian lead time</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung ukuran pesanan secara tepat dalam rangkaian tenggang pesanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung ukuran pesanan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyiapkan input risiko waktu tunggu ke perhitungan stok pengaman Bab 8.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung ukuran pesanan dalam tenggang pesanan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ringkasan pengendalian lead time: Catat μ_L dan σ_L secara berkala.</li>
+    <li>Menyiapkan input risiko waktu tunggu ke perhitungan stok pengaman Bab 8.</li>
+    <li>Contoh acuan: Menjaga disiplin pemasok sering lebih murah daripada menambah stok pengaman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung ukuran pesanan, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung ukuran pesanan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tenggang pesanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Catat μ_L dan σ_L secara berkala (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung ukuran pesanan.</p>
+  <p>Lanjut ke persediaan pengaman (safety stock) di Bab 8.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung ukuran pesanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Catat μ_L dan σ_L secara berkala dalam kerangka ringkasan pengendalian lead time.</li>
+    <li>Jalankan langkah hitung: Lanjut ke persediaan pengaman (safety stock) di Bab 8.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menjaga disiplin pemasok sering lebih murah daripada menambah stok pengaman.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tenggang pesanan yang memuat latihan menghitung ukuran pesanan: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada latihan menghitung ukuran pesanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Menjaga disiplin pemasok sering lebih murah daripada menambah stok pengaman.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung ukuran pesanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung ukuran pesanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke persediaan pengaman di Bab 8.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tenggang pesanan. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 7E mencakup ringkasan pengendalian lead time untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung ukuran pesanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung ukuran pesanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik pesan ulang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian tenggang pesanan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa titik pesan ulang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam tenggang pesanan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa titik pesan ulang, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa titik pesan ulang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tenggang pesanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa titik pesan ulang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa titik pesan ulang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tenggang pesanan yang memuat memeriksa titik pesan ulang: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada memeriksa titik pesan ulang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa titik pesan ulang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa titik pesan ulang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tenggang pesanan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung ukuran pesanan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tenggang pesanan untuk dipakai pada bab berikutnya, "Persediaan pengaman". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 7E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -1729,223 +1513,210 @@
 <details>
 <summary><h2>Bab 8: Persediaan pengaman</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui ketidakpastian permintaan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persediaan pengaman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung safety stock (SS) memakai distribusi normal berdasarkan target cycle service level (CSL). Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Ketidakpastian permintaan</h3></summary>
+  <summary><h3>A. Arti cycle service level (CSL)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketidakpastian permintaan secara tepat dalam rangkaian persediaan pengaman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketidakpastian permintaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami CSL sebagai peluang tidak terjadi kehabisan stok dalam satu siklus pesan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok ketidakpastian permintaan dalam persediaan pengaman</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Arti cycle service level (CSL): CSL = P(Permintaan selama L ≤ ROP).</li>
+    <li>Memahami CSL sebagai peluang tidak terjadi kehabisan stok dalam satu siklus pesan.</li>
+    <li>Contoh acuan: CSL 95% berarti dalam 100 siklus pesan, rata-rata hanya 5 siklus yang berisiko habis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ketidakpastian permintaan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — ketidakpastian permintaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persediaan pengaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>CSL = P(Permintaan selama L ≤ ROP) (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ketidakpastian permintaan.</p>
+  <p>Pilih nilai CSL lebih tinggi untuk barang kritis atau ber-margin besar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ketidakpastian permintaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi CSL = P(Permintaan selama L ≤ ROP) dalam kerangka arti cycle service level (csl).</li>
+    <li>Jalankan langkah hitung: Pilih nilai CSL lebih tinggi untuk barang kritis atau ber-margin besar.</li>
+    <li>Uji silang hasil numerik terhadap contoh: CSL 95% berarti dalam 100 siklus pesan, rata-rata hanya 5 siklus yang berisiko habis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persediaan pengaman yang memuat ketidakpastian permintaan: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada ketidakpastian permintaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>CSL 95% berarti dalam 100 siklus pesan, rata-rata hanya 5 siklus yang berisiko habis.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ketidakpastian permintaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ketidakpastian permintaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bedakan CSL 95% dari fill rate 95%.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persediaan pengaman. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 8A mencakup arti cycle service level (csl) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketidakpastian permintaan meletakkan bekal bagi seluruh rangkaian persediaan pengaman. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 8A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Menghitung σ_L untuk permintaan acak L tetap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian persediaan pengaman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengalikan simpangan baku harian σ_d dengan akar lead time √L.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam persediaan pengaman</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menghitung σ_L untuk permintaan acak L tetap: σ_L = σ_d · √L.</li>
+    <li>Mengalikan simpangan baku harian σ_d dengan akar lead time √L.</li>
+    <li>Contoh acuan: Untuk σ_d=1,2 dan L=5 hari: σ_L = 1,2 × √5 = 2,68 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persediaan pengaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>σ_L = σ_d · √L (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Jangan kalikan σ_d langsung dengan L (itu akan melebih-lebihkan risiko).</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi σ_L = σ_d · √L dalam kerangka menghitung σ_l untuk permintaan acak l tetap.</li>
+    <li>Jalankan langkah hitung: Jangan kalikan σ_d langsung dengan L (itu akan melebih-lebihkan risiko).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Untuk σ_d=1,2 dan L=5 hari: σ_L = 1,2 × √5 = 2,68 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Untuk σ_d=1,2 dan L=5 hari: σ_L = 1,2 × √5 = 2,68 unit.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung σ_L jika L bertambah menjadi 20 hari.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini persediaan pengaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ketidakpastian permintaan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 8B mencakup menghitung σ_l untuk permintaan acak l tetap untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketidakpastian permintaan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Konsep 8B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Rumus inti safety stock SS = z · σ_L</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian persediaan pengaman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memilih skor-z normal baku sesuai target CSL yang disepakati.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam persediaan pengaman</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Rumus inti safety stock SS = z · σ_L: SS = z_{CSL} · σ_d · √L.</li>
+    <li>Memilih skor-z normal baku sesuai target CSL yang disepakati.</li>
+    <li>Contoh acuan: Pada CSL 95% (z=1,645) dan σ_L=2,68: SS = 4,41 ≈ 5 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persediaan pengaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>SS = z_{CSL} · σ_d · √L (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan z = 1,28 (90%), z = 1,645 (95%), dan z = 2,33 (99%).</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi SS = z_{CSL} · σ_d · √L dalam kerangka rumus inti safety stock ss = z · σ_l.</li>
+    <li>Jalankan langkah hitung: Gunakan z = 1,28 (90%), z = 1,645 (95%), dan z = 2,33 (99%).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada CSL 95% (z=1,645) dan σ_L=2,68: SS = 4,41 ≈ 5 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persediaan pengaman diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada CSL 95% (z=1,645) dan σ_L=2,68: SS = 4,41 ≈ 5 unit.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung SS apabila target dinaikkan ke 99% (z=2,33).</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini persediaan pengaman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 8C mencakup rumus inti safety stock ss = z · σ_l untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan persediaan pengaman dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 8C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Lonjakan biaya eksponensial di atas CSL 95%</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian persediaan pengaman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan kenaikan z semakin curam saat mendekati layanan 100%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam persediaan pengaman</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Lonjakan biaya eksponensial di atas CSL 95%: Biaya SS = SS × H.</li>
+    <li>Menunjukkan kenaikan z semakin curam saat mendekati layanan 100%.</li>
+    <li>Contoh acuan: Menaikkan CSL dari 95% ke 99,9% (z=3,09) hampir menggandakan jumlah dan biaya SS.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam persediaan pengaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Biaya SS = SS × H (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Bandingkan tambahan biaya simpan terhadap nilai penjualan yang terselamatkan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Biaya SS = SS × H dalam kerangka lonjakan biaya eksponensial di atas csl 95%.</li>
+    <li>Jalankan langkah hitung: Bandingkan tambahan biaya simpan terhadap nilai penjualan yang terselamatkan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menaikkan CSL dari 95% ke 99,9% (z=3,09) hampir menggandakan jumlah dan biaya SS.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang persediaan pengaman yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Menaikkan CSL dari 95% ke 99,9% (z=3,09) hampir menggandakan jumlah dan biaya SS.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa target CSL 100% tidak pernah ekonomis secara matematis?</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persediaan pengaman. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 8D mencakup lonjakan biaya eksponensial di atas csl 95% untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 8D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa titik pesan ulang</h3></summary>
+  <summary><h3>E. Rekapitulasi nilai ROP penuh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian persediaan pengaman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa titik pesan ulang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggabungkan permintaan selama L dengan SS dalam satu angka aksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam persediaan pengaman</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rekapitulasi nilai ROP penuh: ROP = μ_d·L + z·σ_L.</li>
+    <li>Menggabungkan permintaan selama L dengan SS dalam satu angka aksi.</li>
+    <li>Contoh acuan: ROP lengkap = 20 + 4,41 = 24,41 → bulatkan ke atas menjadi 25 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa titik pesan ulang dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (memeriksa titik pesan ulang) diurai lebih dulu, sebab kekeliruan pada persediaan pengaman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ROP = μ_d·L + z·σ_L (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa titik pesan ulang bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke model potongan harga kuantitas di Bab 9.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa titik pesan ulang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi ROP = μ_d·L + z·σ_L dalam kerangka rekapitulasi nilai rop penuh.</li>
+    <li>Jalankan langkah hitung: Lanjut ke model potongan harga kuantitas di Bab 9.</li>
+    <li>Uji silang hasil numerik terhadap contoh: ROP lengkap = 20 + 4,41 = 24,41 → bulatkan ke atas menjadi 25 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persediaan pengaman diambil kasus yang memuat memeriksa titik pesan ulang, lalu memeriksa titik pesan ulang dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>ROP lengkap = 20 + 4,41 = 24,41 → bulatkan ke atas menjadi 25 unit.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa titik pesan ulang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa titik pesan ulang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke model dengan potongan harga di Bab 9.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persediaan pengaman. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 8E mencakup rekapitulasi nilai rop penuh untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persediaan pengaman untuk dipakai pada bab berikutnya, "Model dengan potongan harga". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan persediaan pengaman dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 8E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -1954,229 +1725,210 @@
 <details>
 <summary><h2>Bab 9: Model dengan potongan harga</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model dengan potongan harga sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Algoritma evaluasi all-units quantity discount menggunakan biaya total termasuk harga beli D·c. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Mengapa harga beli D·c wajib dihitung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian model dengan potongan harga. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model dengan potongan harga.</p>
+  <p>Menunjukkan penghematan diskon dapat mengalahkan kenaikan biaya simpan Q besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam model dengan potongan harga</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengapa harga beli D·c wajib dihitung: TC(Q) = D·c_j + (D/Q)·S + (Q/2)·(h·c_j).</li>
+    <li>Menunjukkan penghematan diskon dapat mengalahkan kenaikan biaya simpan Q besar.</li>
+    <li>Contoh acuan: Diskon 2% pada Q≥500 menghemat 2%×12 juta = Rp240.000/tahun dari harga pokok.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model dengan potongan harga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>TC(Q) = D·c_j + (D/Q)·S + (Q/2)·(h·c_j) (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa apakah H dinyatakan sebagai persen h dari harga unit c_j.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi TC(Q) = D·c_j + (D/Q)·S + (Q/2)·(h·c_j) dalam kerangka mengapa harga beli d·c wajib dihitung.</li>
+    <li>Jalankan langkah hitung: Periksa apakah H dinyatakan sebagai persen h dari harga unit c_j.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Diskon 2% pada Q≥500 menghemat 2%×12 juta = Rp240.000/tahun dari harga pokok.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Diskon 2% pada Q≥500 menghemat 2%×12 juta = Rp240.000/tahun dari harga pokok.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung nilai H baru untuk c=9.800 dan h=12%.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model dengan potongan harga. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 9A mencakup mengapa harga beli d·c wajib dihitung untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian model dengan potongan harga. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Konsep 9A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Langkah evaluasi diskon all-units</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian model dengan potongan harga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hitung EOQ dari harga terendah ke tertinggi, sesuaikan ke batas minimum bila tak layak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam model dengan potongan harga</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Langkah evaluasi diskon all-units: Jika Q_j* &lt; batas_j, uji Q = batas_j.</li>
+    <li>Hitung EOQ dari harga terendah ke tertinggi, sesuaikan ke batas minimum bila tak layak.</li>
+    <li>Contoh acuan: EOQ dasar (c=10.000) memberi TC=Rp12.379.473; batas diskon Q=500 memberi TC=Rp12.174.000.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model dengan potongan harga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika Q_j* di bawah  batas_j, uji Q = batas_j (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Bandingkan TC_total seluruh kandidat layak lalu pilih angka terkecil.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Jika Q_j* &lt; batas_j, uji Q = batas_j dalam kerangka langkah evaluasi diskon all-units.</li>
+    <li>Jalankan langkah hitung: Bandingkan TC_total seluruh kandidat layak lalu pilih angka terkecil.</li>
+    <li>Uji silang hasil numerik terhadap contoh: EOQ dasar (c=10.000) memberi TC=Rp12.379.473; batas diskon Q=500 memberi TC=Rp12.174.000.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model dengan potongan harga yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>EOQ dasar (c=10.000) memberi TC=Rp12.379.473; batas diskon Q=500 memberi TC=Rp12.174.000.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Simpulkan apakah tawaran diskon 2% di Q=500 layak diambil.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model dengan potongan harga. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 9B mencakup langkah evaluasi diskon all-units untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 9B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Uji kapasitas gudang dan kadaluarsa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian model dengan potongan harga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan batch besar demi diskon tidak merusak produk atau memenuhi gudang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam model dengan potongan harga</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Uji kapasitas gudang dan kadaluarsa: Cek Q_diskon ≤ Kapasitas_gudang &amp; umur simpan.</li>
+    <li>Memastikan batch besar demi diskon tidak merusak produk atau memenuhi gudang.</li>
+    <li>Contoh acuan: Pada D=1.200/thn, Q=500 bertahan 5 bulan — aman untuk barang tahan lama tetapi berisiko untuk pangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model dengan potongan harga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Cek Q_diskon ≤ Kapasitas_gudang &amp; umur simpan (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung lama siklus T_diskon = Q/D dalam bulan sebelum menyetujui pembelian.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Cek Q_diskon ≤ Kapasitas_gudang &amp; umur simpan dalam kerangka uji kapasitas gudang dan kadaluarsa.</li>
+    <li>Jalankan langkah hitung: Hitung lama siklus T_diskon = Q/D dalam bulan sebelum menyetujui pembelian.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada D=1.200/thn, Q=500 bertahan 5 bulan — aman untuk barang tahan lama tetapi berisiko untuk pangan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada D=1.200/thn, Q=500 bertahan 5 bulan — aman untuk barang tahan lama tetapi berisiko untuk pangan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berapa lama stok habis bila diskon menuntut Q=1.200?</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model dengan potongan harga. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 9C mencakup uji kapasitas gudang dan kadaluarsa untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Konsep 9C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menghitung persen diskon impas minimum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian model dengan potongan harga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan batas bawah diskon agar pembeli tidak merugi akibat biaya simpan ekstra.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam model dengan potongan harga</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung persen diskon impas minimum: Hemat harga ≥ Δ(OC + HC).</li>
+    <li>Menentukan batas bawah diskon agar pembeli tidak merugi akibat biaya simpan ekstra.</li>
+    <li>Contoh acuan: Jika tambahan TRC Rp60.000 dan belanja Rp12 juta, diskon minimum harus &gt; 0,5%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model dengan potongan harga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Hemat harga ≥ Δ(OC + HC) (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan angka ini saat bernegosiasi langsung dengan pemasok.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Hemat harga ≥ Δ(OC + HC) dalam kerangka menghitung persen diskon impas minimum.</li>
+    <li>Jalankan langkah hitung: Gunakan angka ini saat bernegosiasi langsung dengan pemasok.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika tambahan TRC Rp60.000 dan belanja Rp12 juta, diskon minimum harus &gt; 0,5%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika tambahan TRC Rp60.000 dan belanja Rp12 juta, diskon minimum harus &gt; 0,5%.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke model kekurangan persediaan di Bab 10.</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model dengan potongan harga. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 9D mencakup menghitung persen diskon impas minimum untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung ukuran pesanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model dengan potongan harga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 9D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung ukuran pesanan</h3></summary>
+  <summary><h3>E. Ringkasan aturan keputusan diskon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung ukuran pesanan secara tepat dalam rangkaian model dengan potongan harga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menghitung ukuran pesanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum tiga gerbang: TC_total lebih murah, ruang cukup, dan tidak basi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung ukuran pesanan dalam model dengan potongan harga</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ringkasan aturan keputusan diskon: TC ↓ · Ruang Aman · Umur Simpan Aman.</li>
+    <li>Merangkum tiga gerbang: TC_total lebih murah, ruang cukup, dan tidak basi.</li>
+    <li>Contoh acuan: Diskon 2% lolos uji TC dan ruang, namun tetap cek masa simpan 5 bulan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menghitung ukuran pesanan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — latihan menghitung ukuran pesanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model dengan potongan harga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>TC ↓ · Ruang Aman · Umur Simpan Aman (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menghitung ukuran pesanan bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Terapkan ketiga gerbang pada semua tawaran promo pembelian grosir.</p>
   <ul>
-    <li>Tulis ulang soal latihan menghitung ukuran pesanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi TC ↓ · Ruang Aman · Umur Simpan Aman dalam kerangka ringkasan aturan keputusan diskon.</li>
+    <li>Jalankan langkah hitung: Terapkan ketiga gerbang pada semua tawaran promo pembelian grosir.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Diskon 2% lolos uji TC dan ruang, namun tetap cek masa simpan 5 bulan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model dengan potongan harga diambil kasus yang memuat latihan menghitung ukuran pesanan, lalu latihan menghitung ukuran pesanan dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Diskon 2% lolos uji TC dan ruang, namun tetap cek masa simpan 5 bulan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menghitung ukuran pesanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menghitung ukuran pesanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke model kekurangan persediaan di Bab 10.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model dengan potongan harga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 9E mencakup ringkasan aturan keputusan diskon untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung ukuran pesanan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model dengan potongan harga untuk dipakai pada bab berikutnya, "Model kekurangan persediaan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model dengan potongan harga dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menghitung ukuran pesanan, kekeliruan khas pembaca adalah tertukar antara latihan menghitung ukuran pesanan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 9E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -2185,269 +1937,210 @@
 <details>
 <summary><h2>Bab 10: Model kekurangan persediaan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model kekurangan persediaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Formulasi EOQ dengan backorder terencana (planned shortages) menggunakan biaya kekurangan B. Rujukan: <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>; <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Perbedaan backorder dan lost sales</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian model kekurangan persediaan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model kekurangan persediaan.</p>
+  <p>Memisahkan pelanggan yang bersedia menunggu pesanan dari yang pindah ke pesaing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam model kekurangan persediaan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perbedaan backorder dan lost sales: Backorder: tertunda; Lost sale: batal beli.</li>
+    <li>Memisahkan pelanggan yang bersedia menunggu pesanan dari yang pindah ke pesaing.</li>
+    <li>Contoh acuan: Pembeli mesin pabrik biasanya menunggu backorder, sedangkan pembeli air minum pindah toko.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada model kekurangan persediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Backorder: tertunda; Lost sale: batal beli (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Model backorder cocok untuk barang khusus atau pesanan B2B.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Backorder: tertunda; Lost sale: batal beli dalam kerangka perbedaan backorder dan lost sales.</li>
+    <li>Jalankan langkah hitung: Model backorder cocok untuk barang khusus atau pesanan B2B.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pembeli mesin pabrik biasanya menunggu backorder, sedangkan pembeli air minum pindah toko.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kekurangan persediaan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pembeli mesin pabrik biasanya menunggu backorder, sedangkan pembeli air minum pindah toko.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Beri satu contoh lain untuk masing-masing kasus.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model kekurangan persediaan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 10A mencakup perbedaan backorder dan lost sales untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian model kekurangan persediaan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model kekurangan persediaan dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 10A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghitung ukuran pesanan optimal Q_bo*</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian model kekurangan persediaan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model kekurangan persediaan.</p>
+  <p>Memperbesar lot pesanan dasar dengan faktor √[(H+B)/B].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam model kekurangan persediaan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menghitung ukuran pesanan optimal Q_bo*: Q_bo* = EOQ × √[(H + B) / B].</li>
+    <li>Memperbesar lot pesanan dasar dengan faktor √[(H+B)/B].</li>
+    <li>Contoh acuan: Pada EOQ=316,23, H=1.200, B=3.000: Q_bo* = 374,17 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada model kekurangan persediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Q_bo* = EOQ × √[(H + B) / B] (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan hasil terhadap EOQ polos; Q_bo* selalu ≥ EOQ.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Q_bo* = EOQ × √[(H + B) / B] dalam kerangka menghitung ukuran pesanan optimal q_bo*.</li>
+    <li>Jalankan langkah hitung: Bandingkan hasil terhadap EOQ polos; Q_bo* selalu ≥ EOQ.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada EOQ=316,23, H=1.200, B=3.000: Q_bo* = 374,17 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kekurangan persediaan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada EOQ=316,23, H=1.200, B=3.000: Q_bo* = 374,17 unit.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung apa yang terjadi pada Q_bo* saat B sangat besar (B → ∞).</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model kekurangan persediaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 10B mencakup menghitung ukuran pesanan optimal q_bo* untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model kekurangan persediaan dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 10B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menghitung tingkat stok maksimum S_max</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian model kekurangan persediaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan porsi pesanan yang langsung masuk gudang setelah menutup backorder.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam model kekurangan persediaan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menghitung tingkat stok maksimum S_max: S_max = Q_bo* × [B / (H + B)].</li>
+    <li>Menentukan porsi pesanan yang langsung masuk gudang setelah menutup backorder.</li>
+    <li>Contoh acuan: Dengan Q_bo*=374,17, stok maksimum S_max = 267,26 unit (backorder maks ≈ 108 unit).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model kekurangan persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>S_max = Q_bo* × [B / (H + B)] (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Selisih (Q_bo* - S_max) adalah jumlah backorder maksimum per siklus.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi S_max = Q_bo* × [B / (H + B)] dalam kerangka menghitung tingkat stok maksimum s_max.</li>
+    <li>Jalankan langkah hitung: Selisih (Q_bo* - S_max) adalah jumlah backorder maksimum per siklus.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dengan Q_bo*=374,17, stok maksimum S_max = 267,26 unit (backorder maks ≈ 108 unit).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dengan Q_bo*=374,17, stok maksimum S_max = 267,26 unit (backorder maks ≈ 108 unit).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa kebutuhan ruang gudang justru lebih kecil dari EOQ?</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model kekurangan persediaan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 10C mencakup menghitung tingkat stok maksimum s_max untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Konsep 10C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menghitung total biaya model backorder</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian model kekurangan persediaan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model kekurangan persediaan.</p>
+  <p>Menunjukkan pengurangan TRC sebesar faktor √[B/(H+B)].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam model kekurangan persediaan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menghitung total biaya model backorder: TRC_bo* = TRC_EOQ* × √[B / (H + B)].</li>
+    <li>Menunjukkan pengurangan TRC sebesar faktor √[B/(H+B)].</li>
+    <li>Contoh acuan: Pada rasio B/(H+B) = 0,714, TRC turun menjadi 84,5% dari model tanpa kekurangan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada model kekurangan persediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>TRC_bo* = TRC_EOQ* × √[B / (H + B)] (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Evaluasi apakah penghematan biaya sepadan dengan potensi keluhan pelanggan.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi TRC_bo* = TRC_EOQ* × √[B / (H + B)] dalam kerangka menghitung total biaya model backorder.</li>
+    <li>Jalankan langkah hitung: Evaluasi apakah penghematan biaya sepadan dengan potensi keluhan pelanggan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada rasio B/(H+B) = 0,714, TRC turun menjadi 84,5% dari model tanpa kekurangan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kekurangan persediaan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada rasio B/(H+B) = 0,714, TRC turun menjadi 84,5% dari model tanpa kekurangan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Kapan model ini tidak layak dipakai meski secara biaya tampak lebih murah?</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model kekurangan persediaan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 10D mencakup menghitung total biaya model backorder untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung ukuran pesanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model kekurangan persediaan dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 10D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung ukuran pesanan</h3></summary>
+  <summary><h3>E. Ringkasan batas penggunaan planned shortage</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung ukuran pesanan secara tepat dalam rangkaian model kekurangan persediaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menghitung ukuran pesanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menutup Bab 10 sebelum memasuki sistem peninjauan berkala (P-model) di Bab 11.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung ukuran pesanan dalam model kekurangan persediaan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ringkasan batas penggunaan planned shortage: Gunakan hanya bila pelanggan mau menunggu.</li>
+    <li>Menutup Bab 10 sebelum memasuki sistem peninjauan berkala (P-model) di Bab 11.</li>
+    <li>Contoh acuan: Banyak bisnis menaikkan B secara sengaja agar model menghindari backorder.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menghitung ukuran pesanan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — latihan menghitung ukuran pesanan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model kekurangan persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Gunakan hanya bila pelanggan mau menunggu (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menghitung ukuran pesanan bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke model periode tetap di Bab 11.</p>
   <ul>
-    <li>Tulis ulang soal latihan menghitung ukuran pesanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Gunakan hanya bila pelanggan mau menunggu dalam kerangka ringkasan batas penggunaan planned shortage.</li>
+    <li>Jalankan langkah hitung: Lanjut ke model periode tetap di Bab 11.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Banyak bisnis menaikkan B secara sengaja agar model menghindari backorder.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kekurangan persediaan diambil kasus yang memuat latihan menghitung ukuran pesanan, lalu latihan menghitung ukuran pesanan dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Banyak bisnis menaikkan B secara sengaja agar model menghindari backorder.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menghitung ukuran pesanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menghitung ukuran pesanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke model periode tetap di Bab 11.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model kekurangan persediaan. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 10E mencakup ringkasan batas penggunaan planned shortage untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung ukuran pesanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model kekurangan persediaan dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menghitung ukuran pesanan, kekeliruan khas pembaca adalah tertukar antara latihan menghitung ukuran pesanan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik pesan ulang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian model kekurangan persediaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik pesan ulang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam model kekurangan persediaan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa titik pesan ulang dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik pesan ulang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model kekurangan persediaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa titik pesan ulang bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa titik pesan ulang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model kekurangan persediaan diambil kasus yang memuat memeriksa titik pesan ulang, lalu memeriksa titik pesan ulang dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa titik pesan ulang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa titik pesan ulang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model kekurangan persediaan. Ruang subbab sebelumnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung ukuran pesanan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model kekurangan persediaan untuk dipakai pada bab berikutnya, "Model periode tetap". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model kekurangan persediaan dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 10E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -2456,223 +2149,210 @@
 <details>
 <summary><h2>Bab 11: Model periode tetap</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model periode tetap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sistem peninjauan berkala (periodic review, P-model) di mana stok dicek setiap P hari dengan ukuran pesan variabel. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Perbedaan sistem Q (kontinu) vs sistem P (periodik)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian model periode tetap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih antara pesan tetap Q saat ROP tersentuh atau pesan variabel tiap P hari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam model periode tetap</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perbedaan sistem Q (kontinu) vs sistem P (periodik): P-model: waktu tetap P, jumlah pesan variabel.</li>
+    <li>Memilih antara pesan tetap Q saat ROP tersentuh atau pesan variabel tiap P hari.</li>
+    <li>Contoh acuan: Menggabungkan banyak item dari satu pemasok lebih mudah memakai sistem P.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model periode tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P-model: waktu tetap P, jumlah pesan variabel (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Cocok untuk toko ritel yang dikunjungi pemasok satu kali per pekan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi P-model: waktu tetap P, jumlah pesan variabel dalam kerangka perbedaan sistem q (kontinu) vs sistem p (periodik).</li>
+    <li>Jalankan langkah hitung: Cocok untuk toko ritel yang dikunjungi pemasok satu kali per pekan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menggabungkan banyak item dari satu pemasok lebih mudah memakai sistem P.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model periode tetap yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Menggabungkan banyak item dari satu pemasok lebih mudah memakai sistem P.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Kapan sistem kontinu (Q-model) lebih efisien daripada periodik?</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model periode tetap. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 11A mencakup perbedaan sistem q (kontinu) vs sistem p (periodik) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian model periode tetap. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 11A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menghitung target stok maksimum (OUL / T)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian model periode tetap. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model periode tetap.</p>
+  <p>Menetapkan tingkat target yang cukup menutup permintaan selama (P + L) hari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam model periode tetap</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menghitung target stok maksimum (OUL / T): T = d · (P + L) + z · σ_d · √(P + L).</li>
+    <li>Menetapkan tingkat target yang cukup menutup permintaan selama (P + L) hari.</li>
+    <li>Contoh acuan: Untuk d=4, P=15, L=5, σ_d=1,2, CSL 95%: SS = 8,83 dan T = 88,83 ≈ 89 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model periode tetap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>T = d · (P + L) + z · σ_d · √(P + L) (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Perhatikan periode perlindungan kini (P + L), bukan L saja!</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi T = d · (P + L) + z · σ_d · √(P + L) dalam kerangka menghitung target stok maksimum (oul / t).</li>
+    <li>Jalankan langkah hitung: Perhatikan periode perlindungan kini (P + L), bukan L saja!</li>
+    <li>Uji silang hasil numerik terhadap contoh: Untuk d=4, P=15, L=5, σ_d=1,2, CSL 95%: SS = 8,83 dan T = 88,83 ≈ 89 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model periode tetap diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Untuk d=4, P=15, L=5, σ_d=1,2, CSL 95%: SS = 8,83 dan T = 88,83 ≈ 89 unit.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bandingkan kebutuhan SS P-model (8,83) terhadap Q-model (4,41).</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model periode tetap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 11B mencakup menghitung target stok maksimum (oul / t) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model periode tetap dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 11B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menentukan jumlah pesan variabel di hari tinjau</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian model periode tetap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengurangkan posisi stok saat ini (IP) dari target maksimum T.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam model periode tetap</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menentukan jumlah pesan variabel di hari tinjau: Q_pesan = T - IP.</li>
+    <li>Mengurangkan posisi stok saat ini (IP) dari target maksimum T.</li>
+    <li>Contoh acuan: Jika target T=89 dan posisi stok saat tinjau IP=32, pesan tepat 57 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model periode tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Q_pesan = T - IP (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Hitung IP = OH + OO - BO tepat di jadwal pemeriksaan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Q_pesan = T - IP dalam kerangka menentukan jumlah pesan variabel di hari tinjau.</li>
+    <li>Jalankan langkah hitung: Hitung IP = OH + OO - BO tepat di jadwal pemeriksaan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika target T=89 dan posisi stok saat tinjau IP=32, pesan tepat 57 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model periode tetap yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika target T=89 dan posisi stok saat tinjau IP=32, pesan tepat 57 unit.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa yang dipesan jika IP = 92?</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model periode tetap. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 11C mencakup menentukan jumlah pesan variabel di hari tinjau untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 11C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Alasan P-model butuh stok pengaman lebih besar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian model periode tetap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan eksposur risiko tambahan selama selang tunggu P sebelum pesanan dibuat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam model periode tetap</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Alasan P-model butuh stok pengaman lebih besar: Rasio SS_P / SS_Q = √[(P + L) / L].</li>
+    <li>Menjelaskan eksposur risiko tambahan selama selang tunggu P sebelum pesanan dibuat.</li>
+    <li>Contoh acuan: Pada P=15 dan L=5, stok pengaman P-model tepat 2× lebih besar daripada Q-model.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada model periode tetap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio SS_P / SS_Q = √[(P + L) / L] (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Gunakan penghematan ongkos kirim gabungan sebagai penyeimbang tambahan biaya SS.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Rasio SS_P / SS_Q = √[(P + L) / L] dalam kerangka alasan p-model butuh stok pengaman lebih besar.</li>
+    <li>Jalankan langkah hitung: Gunakan penghematan ongkos kirim gabungan sebagai penyeimbang tambahan biaya SS.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada P=15 dan L=5, stok pengaman P-model tepat 2× lebih besar daripada Q-model.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model periode tetap yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada P=15 dan L=5, stok pengaman P-model tepat 2× lebih besar daripada Q-model.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Bagaimana memperkecil rasio tersebut tanpa mengganti sistem?</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini model periode tetap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 11D mencakup alasan p-model butuh stok pengaman lebih besar untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 11D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa titik pesan ulang</h3></summary>
+  <summary><h3>E. Ringkasan pemilihan sistem persediaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian model periode tetap. Pada akhir subbab, pembaca sanggup membedakan memeriksa titik pesan ulang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model periode tetap.</p>
+  <p>Memetakan Q-model untuk kelas A bernilai tinggi dan P-model untuk kelas C murah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam model periode tetap</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ringkasan pemilihan sistem persediaan: A → Q-model ; C → P-model.</li>
+    <li>Memetakan Q-model untuk kelas A bernilai tinggi dan P-model untuk kelas C murah.</li>
+    <li>Contoh acuan: Menggabungkan kedua model mengoptimalkan efisiensi tenaga administrasi dan modal kerja.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa titik pesan ulang dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa titik pesan ulang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model periode tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>A → Q-model ; C → P-model (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa titik pesan ulang bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke penyusunan tabel jadwal pesanan di Bab 12.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa titik pesan ulang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi A → Q-model ; C → P-model dalam kerangka ringkasan pemilihan sistem persediaan.</li>
+    <li>Jalankan langkah hitung: Lanjut ke penyusunan tabel jadwal pesanan di Bab 12.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menggabungkan kedua model mengoptimalkan efisiensi tenaga administrasi dan modal kerja.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model periode tetap diambil kasus yang memuat memeriksa titik pesan ulang, lalu memeriksa titik pesan ulang dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menggabungkan kedua model mengoptimalkan efisiensi tenaga administrasi dan modal kerja.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa titik pesan ulang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa titik pesan ulang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke tabel jadwal pesanan di Bab 12.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model periode tetap. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 11E mencakup ringkasan pemilihan sistem persediaan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model periode tetap untuk dipakai pada bab berikutnya, "Tabel jadwal pesanan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan model periode tetap dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 11E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -2681,224 +2361,210 @@
 <details>
 <summary><h2>Bab 12: Tabel jadwal pesanan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui kolom bulan; Kolom permintaan dan sisa; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel jadwal pesanan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Template tabel pelacakan stok harian/mingguan guna memantau saldo, pesanan datang, dan pemicu ROP. Rujukan: <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>; <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>.</p>
 
   <details>
-  <summary><h3>A. Kolom bulan</h3></summary>
+  <summary><h3>A. Kolom wajib tabel kontrol persediaan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom bulan secara tepat dalam rangkaian tabel jadwal pesanan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom bulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengatur Periode, Stok Awal, Permintaan, Datang, Stok Akhir, IP, dan Status Pesan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom bulan dalam tabel jadwal pesanan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kolom wajib tabel kontrol persediaan: OH_akhir = OH_awal + Datang - D.</li>
+    <li>Mengatur Periode, Stok Awal, Permintaan, Datang, Stok Akhir, IP, dan Status Pesan.</li>
+    <li>Contoh acuan: Tabel mingguan rapi mencegah keterlambatan penerbitan order oleh staf gudang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom bulan, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (kolom bulan) diurai lebih dulu, sebab kekeliruan pada tabel jadwal pesanan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>OH_akhir = OH_awal + Datang - D (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom bulan.</p>
+  <p>Isi baris berurutan dari minggu ke-1 hingga siklus selesai.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom bulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi OH_akhir = OH_awal + Datang - D dalam kerangka kolom wajib tabel kontrol persediaan.</li>
+    <li>Jalankan langkah hitung: Isi baris berurutan dari minggu ke-1 hingga siklus selesai.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tabel mingguan rapi mencegah keterlambatan penerbitan order oleh staf gudang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jadwal pesanan yang memuat kolom bulan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada kolom bulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Tabel mingguan rapi mencegah keterlambatan penerbitan order oleh staf gudang.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom bulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom bulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tambahkan kolom 'Tgl Estimasi Tiba' untuk melacak OO.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jadwal pesanan. Ruang subbab berikutnya ("Kolom permintaan dan sisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 12A mencakup kolom wajib tabel kontrol persediaan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom bulan meletakkan bekal bagi seluruh rangkaian tabel jadwal pesanan. Ke depan, hasilnya diteruskan ke "Kolom permintaan dan sisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 12A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom permintaan dan sisa</h3></summary>
+  <summary><h3>B. Menandai pemicu pesan saat IP ≤ ROP</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom permintaan dan sisa secara tepat dalam rangkaian tabel jadwal pesanan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom permintaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjalankan aturan otomatis IF(IP&lt;=ROP, Q*, 0) pada spreadsheet.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom permintaan dalam tabel jadwal pesanan</li>
-    <li>Pokok sisa pada subbab ini</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menandai pemicu pesan saat IP ≤ ROP: Order = Q* bila IP ≤ ROP.</li>
+    <li>Menjalankan aturan otomatis IF(IP&lt;=ROP, Q*, 0) pada spreadsheet.</li>
+    <li>Contoh acuan: Pada ROP=25, saat IP turun ke 23 kolom Order otomatis mencetak 316 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom permintaan dan sisa, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — kolom permintaan; sisa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jadwal pesanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Order = Q* bila IP ≤ ROP (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom permintaan dan sisa.</p>
+  <p>Pastikan OO langsung bertambah sebesar Q* di baris yang sama.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom permintaan dan sisa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Order = Q* bila IP ≤ ROP dalam kerangka menandai pemicu pesan saat ip ≤ rop.</li>
+    <li>Jalankan langkah hitung: Pastikan OO langsung bertambah sebesar Q* di baris yang sama.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada ROP=25, saat IP turun ke 23 kolom Order otomatis mencetak 316 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jadwal pesanan yang memuat kolom permintaan: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada kolom permintaan dan sisa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada ROP=25, saat IP turun ke 23 kolom Order otomatis mencetak 316 unit.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom permintaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom permintaan dan sisa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Cek apa yang terjadi di baris berikutnya agar tidak pesan dobel.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jadwal pesanan. Ruang subbab sebelumnya ("Kolom bulan") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 12B mencakup menandai pemicu pesan saat ip ≤ rop untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom bulan" sebagai bekal masuk; tanpa bekal itu, kolom permintaan dan sisa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom permintaan dan sisa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 12B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>C. Merekam dan mengaudit selisih stock opname</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel jadwal pesanan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan saldo catatan sistem terhadap hasil hitung fisik rak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel jadwal pesanan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Merekam dan mengaudit selisih stock opname: Selisih = Fisik - Sistem.</li>
+    <li>Membandingkan saldo catatan sistem terhadap hasil hitung fisik rak.</li>
+    <li>Contoh acuan: Audit rutin menjaga keandalan sistem ROP otomatis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel jadwal pesanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Selisih = Fisik - Sistem (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Selidiki tiap selisih di atas 2% sebagai potensi salah catat atau susut.</p>
   <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Selisih = Fisik - Sistem dalam kerangka merekam dan mengaudit selisih stock opname.</li>
+    <li>Jalankan langkah hitung: Selidiki tiap selisih di atas 2% sebagai potensi salah catat atau susut.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Audit rutin menjaga keandalan sistem ROP otomatis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel jadwal pesanan diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Audit rutin menjaga keandalan sistem ROP otomatis.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan tiga penyebab umum selisih fisik vs catatan.</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel jadwal pesanan. Ruang subbab sebelumnya ("Kolom permintaan dan sisa") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 12C mencakup merekam dan mengaudit selisih stock opname untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom permintaan dan sisa" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel jadwal pesanan dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 12C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Indikator perputaran persediaan (inventory turnover)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel jadwal pesanan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel jadwal pesanan.</p>
+  <p>Mengukur berapa kali stok rata-rata terjual dan diganti dalam satu tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel jadwal pesanan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Indikator perputaran persediaan (inventory turnover): Turnover = D / Stok_rata-rata ; DOS = 360 / Turnover.</li>
+    <li>Mengukur berapa kali stok rata-rata terjual dan diganti dalam satu tahun.</li>
+    <li>Contoh acuan: D=1.200 dan stok rata-rata 163 unit memberi turnover 7,36× (≈49 hari stok).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jadwal pesanan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Turnover = D / Stok_rata-rata ; DOS = 360 / Turnover (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan tren perputaran antarkuartal untuk mendeteksi penumpukan barang lambat laku.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Turnover = D / Stok_rata-rata ; DOS = 360 / Turnover dalam kerangka indikator perputaran persediaan (inventory turnover).</li>
+    <li>Jalankan langkah hitung: Bandingkan tren perputaran antarkuartal untuk mendeteksi penumpukan barang lambat laku.</li>
+    <li>Uji silang hasil numerik terhadap contoh: D=1.200 dan stok rata-rata 163 unit memberi turnover 7,36× (≈49 hari stok).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel jadwal pesanan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>D=1.200 dan stok rata-rata 163 unit memberi turnover 7,36× (≈49 hari stok).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung kenaikan turnover bila stok pengaman berhasil ditekan.</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel jadwal pesanan. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 12D mencakup indikator perputaran persediaan (inventory turnover) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel jadwal pesanan dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 12D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Ringkasan audit jadwal gudang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tabel jadwal pesanan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel jadwal pesanan.</p>
+  <p>Memastikan seluruh parameter EOQ, ROP, dan opname selaras satu halaman.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam tabel jadwal pesanan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Ringkasan audit jadwal gudang: EOQ · ROP · IP · Turnover.</li>
+    <li>Memastikan seluruh parameter EOQ, ROP, dan opname selaras satu halaman.</li>
+    <li>Contoh acuan: Tabel terkendali menjamin ketersediaan barang tanpa pembengkakan modal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel jadwal pesanan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>EOQ · ROP · IP · Turnover (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Lanjut ke enam kesalahan umum persediaan di Bab 13.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi EOQ · ROP · IP · Turnover dalam kerangka ringkasan audit jadwal gudang.</li>
+    <li>Jalankan langkah hitung: Lanjut ke enam kesalahan umum persediaan di Bab 13.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tabel terkendali menjamin ketersediaan barang tanpa pembengkakan modal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jadwal pesanan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Tabel terkendali menjamin ketersediaan barang tanpa pembengkakan modal.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke kesalahan umum persediaan di Bab 13.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel jadwal pesanan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 12E mencakup ringkasan audit jadwal gudang untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel jadwal pesanan untuk dipakai pada bab berikutnya, "Kesalahan umum persediaan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 12E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -2907,270 +2573,251 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum persediaan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui mencampur biaya pesan dan simpan; Lupa tenggang; Salah satuan waktu; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum persediaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Enam kekeliruan teknis paling sering muncul pada EOQ, satuan waktu, diskon, dan stok pengaman. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Mencampur biaya pesan dan simpan</h3></summary>
+  <summary><h3>A. Mencampur D bulanan dengan H tahunan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur biaya pesan dan simpan secara tepat dalam rangkaian kesalahan umum persediaan. Pada akhir subbab, pembaca sanggup membedakan mencampur biaya pesan dari simpan dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum persediaan.</p>
+  <p>Menghindari salah akar kuadrat EOQ sebesar √12 kali lipat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencampur biaya pesan dalam kesalahan umum persediaan</li>
-    <li>Pokok simpan pada subbab ini</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mencampur D bulanan dengan H tahunan: Samakan unit waktu D dan H.</li>
+    <li>Menghindari salah akar kuadrat EOQ sebesar √12 kali lipat.</li>
+    <li>Contoh acuan: Salah memakai D=100/bln dengan H=1.200/thn memangkas EOQ dari 316 menjadi hanya 91 unit!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencampur biaya pesan dan simpan sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — mencampur biaya pesan; simpan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Samakan unit waktu D dan H (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencampur biaya pesan dan simpan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Cek dimensi pembilang dan penyebut sebelum menekan tanda akar.</p>
   <ul>
-    <li>Berangkat dari definisi mencampur biaya pesan dan simpan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Samakan unit waktu D dan H dalam kerangka mencampur d bulanan dengan h tahunan.</li>
+    <li>Jalankan langkah hitung: Cek dimensi pembilang dan penyebut sebelum menekan tanda akar.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Salah memakai D=100/bln dengan H=1.200/thn memangkas EOQ dari 316 menjadi hanya 91 unit!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencampur biaya pesan dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada mencampur biaya pesan dan simpan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Salah memakai D=100/bln dengan H=1.200/thn memangkas EOQ dari 316 menjadi hanya 91 unit!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencampur biaya pesan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencampur biaya pesan dan simpan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Selalu konversi ke basis tahunan sebelum menghitung EOQ.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum persediaan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lupa tenggang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13A mencakup mencampur d bulanan dengan h tahunan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencampur biaya pesan dan simpan meletakkan bekal bagi seluruh rangkaian kesalahan umum persediaan. Ke depan, hasilnya diteruskan ke "Lupa tenggang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencampur biaya pesan dan simpan sebagai bahan mentahnya.</p>
+  <p>Konsep 13A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Lupa tenggang</h3></summary>
+  <summary><h3>B. Memakai on-hand alih-alih inventory position</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa tenggang secara tepat dalam rangkaian kesalahan umum persediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lupa tenggang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencegah pemesanan ganda saat pesanan sebelumnya masih di jalan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa tenggang dalam kesalahan umum persediaan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Memakai on-hand alih-alih inventory position: Bandingkan ROP dengan IP = OH + OO - BO.</li>
+    <li>Mencegah pemesanan ganda saat pesanan sebelumnya masih di jalan.</li>
+    <li>Contoh acuan: Mengabaikan pesanan di jalan OO=300 langsung memicu order dobel yang memenuhi gudang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lupa tenggang dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — lupa tenggang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bandingkan ROP dengan IP = OH + OO - BO (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lupa tenggang bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tampilkan kolom OO secara tegas pada layar pembelian.</p>
   <ul>
-    <li>Tulis ulang soal lupa tenggang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Bandingkan ROP dengan IP = OH + OO - BO dalam kerangka memakai on-hand alih-alih inventory position.</li>
+    <li>Jalankan langkah hitung: Tampilkan kolom OO secara tegas pada layar pembelian.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Mengabaikan pesanan di jalan OO=300 langsung memicu order dobel yang memenuhi gudang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum persediaan diambil kasus yang memuat lupa tenggang, lalu lupa tenggang dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Mengabaikan pesanan di jalan OO=300 langsung memicu order dobel yang memenuhi gudang.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lupa tenggang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lupa tenggang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Audit ulang aturan IF pada lembar spreadsheet Anda.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum persediaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencampur biaya pesan dan simpan") dan subbab berikutnya ("Salah satuan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13B mencakup memakai on-hand alih-alih inventory position untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur biaya pesan dan simpan" sebagai bekal masuk; tanpa bekal itu, lupa tenggang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah satuan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum persediaan dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 13B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah satuan waktu</h3></summary>
+  <summary><h3>C. Mengabaikan harga beli pada evaluasi diskon</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah satuan waktu secara tepat dalam rangkaian kesalahan umum persediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah satuan waktu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Meluruskan kesalahan hanya membandingkan TRC (OC+HC) antar tingkat diskon.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah satuan waktu dalam kesalahan umum persediaan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengabaikan harga beli pada evaluasi diskon: Wajib bandingkan TC_total = D·c + OC + HC.</li>
+    <li>Meluruskan kesalahan hanya membandingkan TRC (OC+HC) antar tingkat diskon.</li>
+    <li>Contoh acuan: Jika hanya memakai TRC, batch diskon besar hampir selalu tampak salah lebih mahal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah satuan waktu, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — salah satuan waktu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Wajib bandingkan TC_total = D·c + OC + HC (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah satuan waktu.</p>
+  <p>Hitung ulang nilai H baru tiap kali harga unit c berubah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah satuan waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Wajib bandingkan TC_total = D·c + OC + HC dalam kerangka mengabaikan harga beli pada evaluasi diskon.</li>
+    <li>Jalankan langkah hitung: Hitung ulang nilai H baru tiap kali harga unit c berubah.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika hanya memakai TRC, batch diskon besar hampir selalu tampak salah lebih mahal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum persediaan yang memuat salah satuan waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada salah satuan waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika hanya memakai TRC, batch diskon besar hampir selalu tampak salah lebih mahal.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah satuan waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah satuan waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Jelaskan contoh konkret diskon 2% Bab 9B.</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum persediaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa tenggang") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13C mencakup mengabaikan harga beli pada evaluasi diskon untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa tenggang" sebagai bekal masuk; tanpa bekal itu, salah satuan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah satuan waktu ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 13C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Mengalikan σ_d langsung dengan L (tanpa akar)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum persediaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencegah penumpukan stok pengaman berlebih yang mengunci modal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum persediaan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengalikan σ_d langsung dengan L (tanpa akar): Benar: σ_d · √L ; Salah: σ_d · L.</li>
+    <li>Mencegah penumpukan stok pengaman berlebih yang mengunci modal.</li>
+    <li>Contoh acuan: Pada L=9 hari, mengalikan langsung memberi 3× lipat SS lebih besar dari yang dibutuhkan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum persediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Benar: σ_d · √L ; Salah: σ_d · L (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan selalu √L untuk penjumlahan varians harian independen.</p>
   <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Benar: σ_d · √L ; Salah: σ_d · L dalam kerangka mengalikan σ_d langsung dengan l (tanpa akar).</li>
+    <li>Jalankan langkah hitung: Gunakan selalu √L untuk penjumlahan varians harian independen.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada L=9 hari, mengalikan langsung memberi 3× lipat SS lebih besar dari yang dibutuhkan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada L=9 hari, mengalikan langsung memberi 3× lipat SS lebih besar dari yang dibutuhkan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Kapan pengecualian korelasi positif permintaan perlu diperhatikan?</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum persediaan. Ruang subbab sebelumnya ("Salah satuan waktu") dan subbab berikutnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13D mencakup mengalikan σ_d langsung dengan l (tanpa akar) untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah satuan waktu" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung ukuran pesanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
+  <p>Konsep 13D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung ukuran pesanan</h3></summary>
+  <summary><h3>E. Lupa menambahkan periode P pada P-model</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung ukuran pesanan secara tepat dalam rangkaian kesalahan umum persediaan. Pada akhir subbab, pembaca sanggup membedakan latihan menghitung ukuran pesanan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum persediaan.</p>
+  <p>Menghindari kekurangan stok sistemik di sistem tinjauan berkala.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung ukuran pesanan dalam kesalahan umum persediaan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Lupa menambahkan periode P pada P-model: P-model memakai √(P + L), bukan √L.</li>
+    <li>Menghindari kekurangan stok sistemik di sistem tinjauan berkala.</li>
+    <li>Contoh acuan: Melupakan P membuat target stok selalu kurang selama masa jeda pemeriksaan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menghitung ukuran pesanan dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (latihan menghitung ukuran pesanan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum persediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P-model memakai √(P + L), bukan √L (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menghitung ukuran pesanan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan waktu perlindungan mencakup jarak antar-tinjau ditambah waktu kirim.</p>
   <ul>
-    <li>Tulis ulang soal latihan menghitung ukuran pesanan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi P-model memakai √(P + L), bukan √L dalam kerangka lupa menambahkan periode p pada p-model.</li>
+    <li>Jalankan langkah hitung: Pastikan waktu perlindungan mencakup jarak antar-tinjau ditambah waktu kirim.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Melupakan P membuat target stok selalu kurang selama masa jeda pemeriksaan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum persediaan diambil kasus yang memuat latihan menghitung ukuran pesanan, lalu latihan menghitung ukuran pesanan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Melupakan P membuat target stok selalu kurang selama masa jeda pemeriksaan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menghitung ukuran pesanan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menghitung ukuran pesanan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung selisih unit bila P=15 hari dilupakan.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum persediaan. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13E mencakup lupa menambahkan periode p pada p-model untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan menghitung ukuran pesanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum persediaan dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menghitung ukuran pesanan, kekeliruan khas pembaca adalah tertukar antara latihan menghitung ukuran pesanan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 13E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa titik pesan ulang</h3></summary>
+  <summary><h3>F. Menganggap angka EOQ tidak boleh dibulatkan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian kesalahan umum persediaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik pesan ulang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyadari fleksibilitas kurva datar TC di sekitar titik optimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam kesalahan umum persediaan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menganggap angka EOQ tidak boleh dibulatkan: Bulatkan sesuai kelipatan kemasan/palet.</li>
+    <li>Menyadari fleksibilitas kurva datar TC di sekitar titik optimum.</li>
+    <li>Contoh acuan: Membulatkan 316,23 ke 300 hanya menaikkan TRC kurang dari 0,2%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa titik pesan ulang dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik pesan ulang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum persediaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bulatkan sesuai kelipatan kemasan/palet (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa titik pesan ulang bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Evaluasi selisih biaya tipis sebelum memutuskan jumlah final.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa titik pesan ulang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Bulatkan sesuai kelipatan kemasan/palet dalam kerangka menganggap angka eoq tidak boleh dibulatkan.</li>
+    <li>Jalankan langkah hitung: Evaluasi selisih biaya tipis sebelum memutuskan jumlah final.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Membulatkan 316,23 ke 300 hanya menaikkan TRC kurang dari 0,2%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum persediaan diambil kasus yang memuat memeriksa titik pesan ulang, lalu memeriksa titik pesan ulang dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Membulatkan 316,23 ke 300 hanya menaikkan TRC kurang dari 0,2%.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa titik pesan ulang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa titik pesan ulang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke latihan EOQ di Bab 14.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum persediaan. Ruang subbab sebelumnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 13F mencakup menganggap angka eoq tidak boleh dibulatkan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung ukuran pesanan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum persediaan untuk dipakai pada bab berikutnya, "Latihan ukuran pesanan ekonomis". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum persediaan dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 13F menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -3179,220 +2826,210 @@
 <details>
 <summary><h2>Bab 14: Latihan ukuran pesanan ekonomis</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui soal sederhana; Soal tiga komponen biaya; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan ukuran pesanan ekonomis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan langkah demi langkah EOQ, frekuensi N, panjang siklus T, dan total biaya TRC. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal sederhana</h3></summary>
+  <summary><h3>A. Latihan EOQ dasar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sederhana secara tepat dalam rangkaian latihan ukuran pesanan ekonomis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hitung EOQ untuk D=1.200 unit/thn, S=Rp50.000, H=Rp1.200/unit/thn.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal sederhana dalam latihan ukuran pesanan ekonomis</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Latihan EOQ dasar: EOQ = √(2×1.200×50.000 / 1.200).</li>
+    <li>Hitung EOQ untuk D=1.200 unit/thn, S=Rp50.000, H=Rp1.200/unit/thn.</li>
+    <li>Contoh acuan: Hasil eksak: EOQ = 316,23 ≈ 316 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal sederhana, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — soal sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan ukuran pesanan ekonomis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>EOQ = √(2×1.200×50.000 / 1.200) (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal sederhana.</p>
+  <p>Sederhanakan angka pembilang dan penyebut sebelum menarik akar.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi EOQ = √(2×1.200×50.000 / 1.200) dalam kerangka latihan eoq dasar.</li>
+    <li>Jalankan langkah hitung: Sederhanakan angka pembilang dan penyebut sebelum menarik akar.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Hasil eksak: EOQ = 316,23 ≈ 316 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan ukuran pesanan ekonomis yang memuat soal sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada soal sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Hasil eksak: EOQ = 316,23 ≈ 316 unit.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Ulangi untuk D=2.400 unit/thn dengan S dan H sama.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan ukuran pesanan ekonomis. Ruang subbab berikutnya ("Soal tiga komponen biaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 14A mencakup latihan eoq dasar untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal sederhana meletakkan bekal bagi seluruh rangkaian latihan ukuran pesanan ekonomis. Ke depan, hasilnya diteruskan ke "Soal tiga komponen biaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 14A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal tiga komponen biaya</h3></summary>
+  <summary><h3>B. Latihan frekuensi dan siklus hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tiga komponen biaya secara tepat dalam rangkaian latihan ukuran pesanan ekonomis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal tiga komponen biaya tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Hitung N dan T (basis 360 hari) dari hasil latihan 14A.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal tiga komponen biaya dalam latihan ukuran pesanan ekonomis</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Latihan frekuensi dan siklus hari: N = D/EOQ ; T = 360/N.</li>
+    <li>Hitung N dan T (basis 360 hari) dari hasil latihan 14A.</li>
+    <li>Contoh acuan: Hasil: N = 3,79 kali/thn dan T = 94,9 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal tiga komponen biaya sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (soal tiga komponen biaya) diurai lebih dulu, sebab kekeliruan pada latihan ukuran pesanan ekonomis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>N = D/EOQ ; T = 360/N (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal tiga komponen biaya diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bulatkan T ke bilangan hari terdekat untuk jadwal praktis.</p>
   <ul>
-    <li>Berangkat dari definisi soal tiga komponen biaya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi N = D/EOQ ; T = 360/N dalam kerangka latihan frekuensi dan siklus hari.</li>
+    <li>Jalankan langkah hitung: Bulatkan T ke bilangan hari terdekat untuk jadwal praktis.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Hasil: N = 3,79 kali/thn dan T = 94,9 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal tiga komponen biaya dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada soal tiga komponen biaya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Hasil: N = 3,79 kali/thn dan T = 94,9 hari.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal tiga komponen biaya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal tiga komponen biaya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Ulangi menggunakan basis 300 hari kerja.</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan ukuran pesanan ekonomis. Ruang subbab sebelumnya ("Soal sederhana") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 14B mencakup latihan frekuensi dan siklus hari untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sederhana" sebagai bekal masuk; tanpa bekal itu, soal tiga komponen biaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal tiga komponen biaya sebagai bahan mentahnya.</p>
+  <p>Konsep 14B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Latihan verifikasi OC = HC dan TRC</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan ukuran pesanan ekonomis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hitung biaya pesan, biaya simpan, dan jumlahnya di Q*.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan ukuran pesanan ekonomis</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Latihan verifikasi OC = HC dan TRC: OC=(D/Q*)S ; HC=(Q*/2)H.</li>
+    <li>Hitung biaya pesan, biaya simpan, dan jumlahnya di Q*.</li>
+    <li>Contoh acuan: OC = Rp189.737, HC = Rp189.737, TRC = Rp379.473.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan ukuran pesanan ekonomis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>OC=(D/Q*)S ; HC=(Q*/2)H (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan selisih OC dan HC tepat nol.</p>
   <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi OC=(D/Q*)S ; HC=(Q*/2)H dalam kerangka latihan verifikasi oc = hc dan trc.</li>
+    <li>Jalankan langkah hitung: Pastikan selisih OC dan HC tepat nol.</li>
+    <li>Uji silang hasil numerik terhadap contoh: OC = Rp189.737, HC = Rp189.737, TRC = Rp379.473.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan ukuran pesanan ekonomis diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>OC = Rp189.737, HC = Rp189.737, TRC = Rp379.473.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Cocokkan terhadap rumus pintas √(2DSH).</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan ukuran pesanan ekonomis. Ruang subbab sebelumnya ("Soal tiga komponen biaya") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 14C mencakup latihan verifikasi oc = hc dan trc untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tiga komponen biaya" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan ukuran pesanan ekonomis dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 14C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan perbandingan kemasan 300 vs 350</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan ukuran pesanan ekonomis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Bandingkan TRC pada dua kelipatan dus terdekat di sekitar 316.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan ukuran pesanan ekonomis</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Latihan perbandingan kemasan 300 vs 350: Hitung TRC(300) dan TRC(350).</li>
+    <li>Bandingkan TRC pada dua kelipatan dus terdekat di sekitar 316.</li>
+    <li>Contoh acuan: Di Q=300: TRC=Rp380.000; di Q=350: TRC=Rp381.429 → pilih 300 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan ukuran pesanan ekonomis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Hitung TRC(300) dan TRC(350) (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
+  <p>Pilih ukuran lot kemasan yang menghasilkan TRC terendah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Hitung TRC(300) dan TRC(350) dalam kerangka latihan perbandingan kemasan 300 vs 350.</li>
+    <li>Jalankan langkah hitung: Pilih ukuran lot kemasan yang menghasilkan TRC terendah.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Di Q=300: TRC=Rp380.000; di Q=350: TRC=Rp381.429 → pilih 300 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan ukuran pesanan ekonomis yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Di Q=300: TRC=Rp380.000; di Q=350: TRC=Rp381.429 → pilih 300 unit.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung selisih biaya tahunan kedua pilihan tersebut.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan ukuran pesanan ekonomis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 14D mencakup latihan perbandingan kemasan 300 vs 350 untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 14D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa titik pesan ulang</h3></summary>
+  <summary><h3>E. Audit kunci Bab 14</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian latihan ukuran pesanan ekonomis. Pada akhir subbab, pembaca sanggup membedakan memeriksa titik pesan ulang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan ukuran pesanan ekonomis.</p>
+  <p>Memverifikasi seluruh hasil latihan A–D terhadap sifat EOQ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam latihan ukuran pesanan ekonomis</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Audit kunci Bab 14: Cek OC=HC &amp; Q* antara 300 dan 350.</li>
+    <li>Memverifikasi seluruh hasil latihan A–D terhadap sifat EOQ.</li>
+    <li>Contoh acuan: Keempat latihan Bab 14 lolos pemeriksaan silang penuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik pesan ulang sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (memeriksa titik pesan ulang) diurai lebih dulu, sebab kekeliruan pada latihan ukuran pesanan ekonomis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cek OC=HC &amp; Q* antara 300 dan 350 (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik pesan ulang diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup Bab 14 sebelum latihan ROP di Bab 15.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa titik pesan ulang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Cek OC=HC &amp; Q* antara 300 dan 350 dalam kerangka audit kunci bab 14.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 14 sebelum latihan ROP di Bab 15.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Keempat latihan Bab 14 lolos pemeriksaan silang penuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik pesan ulang dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada memeriksa titik pesan ulang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Keempat latihan Bab 14 lolos pemeriksaan silang penuh.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik pesan ulang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik pesan ulang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke latihan titik pesan ulang di Bab 15.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan ukuran pesanan ekonomis. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 14E mencakup audit kunci bab 14 untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan ukuran pesanan ekonomis untuk dipakai pada bab berikutnya, "Latihan titik pesan ulang". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik pesan ulang sebagai bahan mentahnya.</p>
+  <p>Konsep 14E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -3401,220 +3038,210 @@
 <details>
 <summary><h2>Bab 15: Latihan titik pesan ulang</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui soal tenggang tetap; Soal permintaan acak; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan titik pesan ulang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan lengkap perhitungan ROP deterministik, stok pengaman CSL 95%, dan sistem tinjauan berkala P-model. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal tenggang tetap</h3></summary>
+  <summary><h3>A. Latihan ROP deterministik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tenggang tetap secara tepat dalam rangkaian latihan titik pesan ulang. Pada akhir subbab, pembaca sanggup membedakan soal tenggang tetap dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan titik pesan ulang.</p>
+  <p>Hitung ROP untuk D=1.200 (300 hari kerja) dan L=5 hari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal tenggang tetap dalam latihan titik pesan ulang</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Latihan ROP deterministik: d = 4 unit/hari; ROP = 4 × 5.</li>
+    <li>Hitung ROP untuk D=1.200 (300 hari kerja) dan L=5 hari.</li>
+    <li>Contoh acuan: Hasil: ROP deterministik = 20 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal tenggang tetap sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — soal tenggang tetap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan titik pesan ulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>d = 4 unit/hari; ROP = 4 × 5 (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal tenggang tetap diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tunjukkan cara mengubah D tahunan menjadi permintaan harian.</p>
   <ul>
-    <li>Berangkat dari definisi soal tenggang tetap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi d = 4 unit/hari; ROP = 4 × 5 dalam kerangka latihan rop deterministik.</li>
+    <li>Jalankan langkah hitung: Tunjukkan cara mengubah D tahunan menjadi permintaan harian.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Hasil: ROP deterministik = 20 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal tenggang tetap dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada soal tenggang tetap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Hasil: ROP deterministik = 20 unit.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal tenggang tetap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal tenggang tetap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung ROP jika L bertambah menjadi 7 hari.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan titik pesan ulang. Ruang subbab berikutnya ("Soal permintaan acak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 15A mencakup latihan rop deterministik untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal tenggang tetap meletakkan bekal bagi seluruh rangkaian latihan titik pesan ulang. Ke depan, hasilnya diteruskan ke "Soal permintaan acak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal tenggang tetap sebagai bahan mentahnya.</p>
+  <p>Konsep 15A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal permintaan acak</h3></summary>
+  <summary><h3>B. Latihan stok pengaman CSL 95%</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal permintaan acak secara tepat dalam rangkaian latihan titik pesan ulang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal permintaan acak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Hitung SS dengan σ_d=1,2 unit/hari, L=5 hari, z=1,645.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal permintaan acak dalam latihan titik pesan ulang</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Latihan stok pengaman CSL 95%: SS = 1,645 × 1,2 × √5.</li>
+    <li>Hitung SS dengan σ_d=1,2 unit/hari, L=5 hari, z=1,645.</li>
+    <li>Contoh acuan: Hasil eksak: SS = 4,41 → bulatkan ke 5 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal permintaan acak dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — soal permintaan acak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan titik pesan ulang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>SS = 1,645 × 1,2 × √5 (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal permintaan acak bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bulatkan SS ke atas agar target layanan minimal 95% tercapai.</p>
   <ul>
-    <li>Tulis ulang soal soal permintaan acak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi SS = 1,645 × 1,2 × √5 dalam kerangka latihan stok pengaman csl 95%.</li>
+    <li>Jalankan langkah hitung: Bulatkan SS ke atas agar target layanan minimal 95% tercapai.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Hasil eksak: SS = 4,41 → bulatkan ke 5 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan titik pesan ulang diambil kasus yang memuat soal permintaan acak, lalu soal permintaan acak dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hasil eksak: SS = 4,41 → bulatkan ke 5 unit.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal permintaan acak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal permintaan acak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung SS untuk CSL 90% (z=1,28).</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan titik pesan ulang. Ruang subbab sebelumnya ("Soal tenggang tetap") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 15B mencakup latihan stok pengaman csl 95% untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tenggang tetap" sebagai bekal masuk; tanpa bekal itu, soal permintaan acak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan titik pesan ulang dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 15B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Latihan ROP lengkap dengan SS</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan titik pesan ulang. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan titik pesan ulang.</p>
+  <p>Gabungkan ROP deterministik dan SS dari latihan 15A–B.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan titik pesan ulang</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Latihan ROP lengkap dengan SS: ROP = 20 + 5 = 25 unit.</li>
+    <li>Gabungkan ROP deterministik dan SS dari latihan 15A–B.</li>
+    <li>Contoh acuan: Saat IP=24 terbitkan pesanan Q*; saat IP=28 tunda pesanan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan titik pesan ulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ROP = 20 + 5 = 25 unit (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Verifikasi keputusan pesan apabila IP saat ini 24 vs 28.</p>
   <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi ROP = 20 + 5 = 25 unit dalam kerangka latihan rop lengkap dengan ss.</li>
+    <li>Jalankan langkah hitung: Verifikasi keputusan pesan apabila IP saat ini 24 vs 28.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Saat IP=24 terbitkan pesanan Q*; saat IP=28 tunda pesanan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Saat IP=24 terbitkan pesanan Q*; saat IP=28 tunda pesanan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berapa peluang stockout jika tetap memakai ROP=20?</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan titik pesan ulang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal permintaan acak") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 15C mencakup latihan rop lengkap dengan ss untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal permintaan acak" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Konsep 15C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan target stok P-model</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan titik pesan ulang. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan titik pesan ulang.</p>
+  <p>Hitung T pada P=15 hari, L=5 hari, d=4, σ_d=1,2, CSL 95%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan titik pesan ulang</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Latihan target stok P-model: T = 4(20) + 1,645·1,2·√20.</li>
+    <li>Hitung T pada P=15 hari, L=5 hari, d=4, σ_d=1,2, CSL 95%.</li>
+    <li>Contoh acuan: Target T = 88,83 ≈ 89 unit; Q_pesan = 89 - 35 = 54 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan titik pesan ulang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>T = 4(20) + 1,645·1,2·√20 (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
+  <p>Hitung Q_pesan jika saat tinjau IP = 35.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi T = 4(20) + 1,645·1,2·√20 dalam kerangka latihan target stok p-model.</li>
+    <li>Jalankan langkah hitung: Hitung Q_pesan jika saat tinjau IP = 35.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Target T = 88,83 ≈ 89 unit; Q_pesan = 89 - 35 = 54 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan titik pesan ulang yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Target T = 88,83 ≈ 89 unit; Q_pesan = 89 - 35 = 54 unit.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung ulang jika P diperpendek menjadi 10 hari.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan titik pesan ulang. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 15D mencakup latihan target stok p-model untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 15D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Audit kunci Bab 15</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan titik pesan ulang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan seluruh pembulatan SS dan ROP selalu ke atas (konservatif).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam latihan titik pesan ulang</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Audit kunci Bab 15: Cek σ_PL &gt; σ_L dan ROP_SS &gt; ROP_det.</li>
+    <li>Memastikan seluruh pembulatan SS dan ROP selalu ke atas (konservatif).</li>
+    <li>Contoh acuan: Semua latihan Bab 15 terverifikasi konsisten.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan titik pesan ulang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cek σ_PL di atas  σ_L dan ROP_SS di atas  ROP_det (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tutup Bab 15 sebelum soal cerita beras di Bab 16.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Cek σ_PL &gt; σ_L dan ROP_SS &gt; ROP_det dalam kerangka audit kunci bab 15.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 15 sebelum soal cerita beras di Bab 16.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Semua latihan Bab 15 terverifikasi konsisten.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan titik pesan ulang diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Semua latihan Bab 15 terverifikasi konsisten.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke soal cerita persediaan beras di Bab 16.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan titik pesan ulang. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 15E mencakup audit kunci bab 15 untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan titik pesan ulang untuk dipakai pada bab berikutnya, "Soal cerita persediaan beras". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan titik pesan ulang dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 15E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -3623,272 +3250,210 @@
 <details>
 <summary><h2>Bab 16: Soal cerita persediaan beras</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita persediaan beras sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Penerapan praktis EOQ, diskon kuantitas, kapasitas gudang, dan stok pengaman pada toko beras. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Parameter penjualan dan biaya toko beras</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita persediaan beras. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Kebutuhan 1.200 karung/tahun, ongkos pesan Rp50.000, biaya simpan Rp1.200/karung/thn.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam soal cerita persediaan beras</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Parameter penjualan dan biaya toko beras: D=1.200, S=50.000, H=1.200.</li>
+    <li>Kebutuhan 1.200 karung/tahun, ongkos pesan Rp50.000, biaya simpan Rp1.200/karung/thn.</li>
+    <li>Contoh acuan: EOQ dasar adalah 316 karung setiap sekitar 95 hari (≈4 kali setahun).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita persediaan beras, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>D=1.200, S=50.000, H=1.200 (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
+  <p>Tentukan ukuran pesanan ekonomis tanpa diskon terlebih dahulu.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi D=1.200, S=50.000, H=1.200 dalam kerangka parameter penjualan dan biaya toko beras.</li>
+    <li>Jalankan langkah hitung: Tentukan ukuran pesanan ekonomis tanpa diskon terlebih dahulu.</li>
+    <li>Uji silang hasil numerik terhadap contoh: EOQ dasar adalah 316 karung setiap sekitar 95 hari (≈4 kali setahun).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita persediaan beras yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>EOQ dasar adalah 316 karung setiap sekitar 95 hari (≈4 kali setahun).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa karung rata-rata tersimpan di lantai gudang?</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita persediaan beras. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 16A mencakup parameter penjualan dan biaya toko beras untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita persediaan beras. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 16A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Menilai tawaran diskon 2% di 500 karung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita persediaan beras. Pada akhir subbab, pembaca sanggup membedakan menghitung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita persediaan beras.</p>
+  <p>Hitung TC_total untuk EOQ dasar (harga Rp10.000/kg) vs Q=500 (Rp9.800/kg).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam soal cerita persediaan beras</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menilai tawaran diskon 2% di 500 karung: Bandingkan D·c + OC + HC.</li>
+    <li>Hitung TC_total untuk EOQ dasar (harga Rp10.000/kg) vs Q=500 (Rp9.800/kg).</li>
+    <li>Contoh acuan: TC dasar Rp12.379.473 vs TC diskon Rp12.174.000 — hemat Rp205.473/thn!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — menghitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita persediaan beras, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bandingkan D·c + OC + HC (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
+  <p>Periksa pula batas daya tampung ruang toko.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Bandingkan D·c + OC + HC dalam kerangka menilai tawaran diskon 2% di 500 karung.</li>
+    <li>Jalankan langkah hitung: Periksa pula batas daya tampung ruang toko.</li>
+    <li>Uji silang hasil numerik terhadap contoh: TC dasar Rp12.379.473 vs TC diskon Rp12.174.000 — hemat Rp205.473/thn!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita persediaan beras yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>TC dasar Rp12.379.473 vs TC diskon Rp12.174.000 — hemat Rp205.473/thn!</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa lama stok 500 karung bertahan di toko?</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita persediaan beras. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 16B mencakup menilai tawaran diskon 2% di 500 karung untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 16B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Uji risiko kutu dan kelembapan beras</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita persediaan beras. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan 5 bulan penyimpanan tidak menurunkan kualitas beras.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita persediaan beras</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Uji risiko kutu dan kelembapan beras: Cek batas umur simpan ≤ 4 bulan.</li>
+    <li>Memastikan 5 bulan penyimpanan tidak menurunkan kualitas beras.</li>
+    <li>Contoh acuan: Jika batas aman simpan hanya 4 bulan (400 karung), negosiasikan batas diskon lebih rendah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita persediaan beras umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cek batas umur simpan ≤ 4 bulan (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Sesuaikan keputusan bila risiko rusak melampaui penghematan diskon.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Cek batas umur simpan ≤ 4 bulan dalam kerangka uji risiko kutu dan kelembapan beras.</li>
+    <li>Jalankan langkah hitung: Sesuaikan keputusan bila risiko rusak melampaui penghematan diskon.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika batas aman simpan hanya 4 bulan (400 karung), negosiasikan batas diskon lebih rendah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika batas aman simpan hanya 4 bulan (400 karung), negosiasikan batas diskon lebih rendah.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berapa biaya simpan tambahan bila butuh palet anti-lembap?</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita persediaan beras. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 16C mencakup uji risiko kutu dan kelembapan beras untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita persediaan beras. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 16C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
+  <summary><h3>D. Menetapkan ROP musiman panen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita persediaan beras. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menambahkan stok pengaman ekstra menjelang masa paceklik dan libur lebaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam soal cerita persediaan beras</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menetapkan ROP musiman panen: ROP = d·L + SS_musiman.</li>
+    <li>Menambahkan stok pengaman ekstra menjelang masa paceklik dan libur lebaran.</li>
+    <li>Contoh acuan: Menjelang lebaran, ROP dinaikkan agar toko tidak kehilangan omzet puncak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada soal cerita persediaan beras umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ROP = d·L + SS_musiman (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Perbarui parameter d harian saat tren penjualan naik 25%.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi ROP = d·L + SS_musiman dalam kerangka menetapkan rop musiman panen.</li>
+    <li>Jalankan langkah hitung: Perbarui parameter d harian saat tren penjualan naik 25%.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menjelang lebaran, ROP dinaikkan agar toko tidak kehilangan omzet puncak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Menjelang lebaran, ROP dinaikkan agar toko tidak kehilangan omzet puncak.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke teknik menaksir biaya persediaan di Bab 17.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita persediaan beras. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 16D mencakup menetapkan rop musiman panen untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung ukuran pesanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
+  <p>Konsep 16D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung ukuran pesanan</h3></summary>
+  <summary><h3>E. Daftar periksa eksekusi toko beras</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung ukuran pesanan secara tepat dalam rangkaian soal cerita persediaan beras. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menghitung ukuran pesanan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum audit ruang, umur simpan, modal kerja, dan jadwal pesan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung ukuran pesanan dalam soal cerita persediaan beras</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Daftar periksa eksekusi toko beras: Ruang · Mutu · Modal · ROP.</li>
+    <li>Merangkum audit ruang, umur simpan, modal kerja, dan jadwal pesan.</li>
+    <li>Contoh acuan: Lanjut ke taksiran biaya persediaan di Bab 17.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung ukuran pesanan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (latihan menghitung ukuran pesanan) diurai lebih dulu, sebab kekeliruan pada soal cerita persediaan beras umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ruang · Mutu · Modal · ROP (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung ukuran pesanan.</p>
+  <p>Pastikan staf toko memahami pemicu pesan ulang.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung ukuran pesanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Ruang · Mutu · Modal · ROP dalam kerangka daftar periksa eksekusi toko beras.</li>
+    <li>Jalankan langkah hitung: Pastikan staf toko memahami pemicu pesan ulang.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Lanjut ke taksiran biaya persediaan di Bab 17.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita persediaan beras yang memuat latihan menghitung ukuran pesanan: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada latihan menghitung ukuran pesanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Lanjut ke taksiran biaya persediaan di Bab 17.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung ukuran pesanan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung ukuran pesanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke Bab 17.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita persediaan beras. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 16E mencakup daftar periksa eksekusi toko beras untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, latihan menghitung ukuran pesanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung ukuran pesanan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa titik pesan ulang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian soal cerita persediaan beras. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa titik pesan ulang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam soal cerita persediaan beras</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa titik pesan ulang dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik pesan ulang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita persediaan beras, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa titik pesan ulang bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa titik pesan ulang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita persediaan beras diambil kasus yang memuat memeriksa titik pesan ulang, lalu memeriksa titik pesan ulang dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa titik pesan ulang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa titik pesan ulang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita persediaan beras. Ruang subbab sebelumnya ("Latihan menghitung ukuran pesanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung ukuran pesanan" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita persediaan beras untuk dipakai pada bab berikutnya, "Menaksir biaya persediaan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita persediaan beras dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 16E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -3897,229 +3462,210 @@
 <details>
 <summary><h2>Bab 17: Menaksir biaya persediaan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir biaya persediaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Aturan cepat estimasi kenaikan biaya salah ukuran lot, batas simpan, dan rasio perputaran. Rujukan: <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>; <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Aturan mental rasio deviasi Q/EOQ</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir biaya persediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pembanding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menaksir cepat persentase pemborosan biaya saat lot melenceng dari EOQ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir biaya persediaan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Aturan mental rasio deviasi Q/EOQ: k=1,5 → +8,3%; k=2,0 → +25%.</li>
+    <li>Menaksir cepat persentase pemborosan biaya saat lot melenceng dari EOQ.</li>
+    <li>Contoh acuan: Memesan 50% di atas EOQ hanya menaikkan TRC sekitar 8% (masih relatif toleran).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir biaya persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>k=1,5 → +8,3%; k=2,0 → +25% (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
+  <p>Gunakan tabel mental ini saat rapat evaluasi pembelian.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi k=1,5 → +8,3%; k=2,0 → +25% dalam kerangka aturan mental rasio deviasi q/eoq.</li>
+    <li>Jalankan langkah hitung: Gunakan tabel mental ini saat rapat evaluasi pembelian.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Memesan 50% di atas EOQ hanya menaikkan TRC sekitar 8% (masih relatif toleran).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir biaya persediaan yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Memesan 50% di atas EOQ hanya menaikkan TRC sekitar 8% (masih relatif toleran).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung rasio tepat bila Q hanya 0,4 × EOQ.</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir biaya persediaan. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 17A mencakup aturan mental rasio deviasi q/eoq untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir biaya persediaan. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 17A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
+  <summary><h3>B. Menaksir kebutuhan ruang gudang rata-rata</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir biaya persediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengalikan (Q/2 + SS) dengan luas lantai atau volume per unit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir biaya persediaan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menaksir kebutuhan ruang gudang rata-rata: Ruang = (Q/2 + SS) × volume_unit.</li>
+    <li>Mengalikan (Q/2 + SS) dengan luas lantai atau volume per unit.</li>
+    <li>Contoh acuan: Puncak stok 316 + 5 = 321 unit menentukan luas minimum rak penyimpanan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir biaya persediaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ruang = (Q/2 + SS) × volume_unit (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Uji puncak ruang saat pesanan baru tiba: (Q + SS).</p>
   <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Ruang = (Q/2 + SS) × volume_unit dalam kerangka menaksir kebutuhan ruang gudang rata-rata.</li>
+    <li>Jalankan langkah hitung: Uji puncak ruang saat pesanan baru tiba: (Q + SS).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Puncak stok 316 + 5 = 321 unit menentukan luas minimum rak penyimpanan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir biaya persediaan diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Puncak stok 316 + 5 = 321 unit menentukan luas minimum rak penyimpanan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bandingkan ruang rata-rata terhadap ruang puncak.</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir biaya persediaan. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 17B mencakup menaksir kebutuhan ruang gudang rata-rata untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir biaya persediaan dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 17B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Deteksi anomali nilai EOQ terlalu besar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir biaya persediaan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir biaya persediaan.</p>
+  <p>Mengecek kewajaran T siklus: curigai bila T &gt; 1 tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir biaya persediaan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Deteksi anomali nilai EOQ terlalu besar: Cek D, S, H bila T melampaui 360 hari.</li>
+    <li>Mengecek kewajaran T siklus: curigai bila T &gt; 1 tahun.</li>
+    <li>Contoh acuan: EOQ 1.500 untuk D=1.200/thn langsung memberi sinyal periksa ulang unit H.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir biaya persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Cek D, S, H bila T melampaui 360 hari (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Kesalahan umum berasal dari salah menaruh angka nol pada S atau H.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Cek D, S, H bila T melampaui 360 hari dalam kerangka deteksi anomali nilai eoq terlalu besar.</li>
+    <li>Jalankan langkah hitung: Kesalahan umum berasal dari salah menaruh angka nol pada S atau H.</li>
+    <li>Uji silang hasil numerik terhadap contoh: EOQ 1.500 untuk D=1.200/thn langsung memberi sinyal periksa ulang unit H.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir biaya persediaan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>EOQ 1.500 untuk D=1.200/thn langsung memberi sinyal periksa ulang unit H.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Sebutkan dua sebab lain EOQ tampak ekstrem.</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir biaya persediaan. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 17C mencakup deteksi anomali nilai eoq terlalu besar untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 17C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menaksir modal kerja rata-rata tertahan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir biaya persediaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengalikan stok rata-rata (Q/2 + SS) dengan harga beli c.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir biaya persediaan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menaksir modal kerja rata-rata tertahan: Modal = (Q/2 + SS) × c.</li>
+    <li>Mengalikan stok rata-rata (Q/2 + SS) dengan harga beli c.</li>
+    <li>Contoh acuan: Menurunkan Q rata-rata dari 400 ke 200 unit membebaskan kas sebesar 100 × c.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir biaya persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Modal = (Q/2 + SS) × c (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan angka ini untuk menghitung penghematan kas saat EOQ diperbaiki.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Modal = (Q/2 + SS) × c dalam kerangka menaksir modal kerja rata-rata tertahan.</li>
+    <li>Jalankan langkah hitung: Gunakan angka ini untuk menghitung penghematan kas saat EOQ diperbaiki.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menurunkan Q rata-rata dari 400 ke 200 unit membebaskan kas sebesar 100 × c.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Menurunkan Q rata-rata dari 400 ke 200 unit membebaskan kas sebesar 100 × c.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke kajian kasus suku cadang di Bab 18.</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir biaya persediaan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa titik pesan ulang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 17D mencakup menaksir modal kerja rata-rata tertahan untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik pesan ulang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir biaya persediaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 17D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa titik pesan ulang</h3></summary>
+  <summary><h3>E. Kalibrasi aturan mental terhadap perhitungan penuh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik pesan ulang secara tepat dalam rangkaian menaksir biaya persediaan. Pada akhir subbab, pembaca sanggup membedakan memeriksa titik pesan ulang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir biaya persediaan.</p>
+  <p>Menandai kapan perhitungan eksak wajib dijalankan pada SKU bernilai besar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa titik pesan ulang dalam menaksir biaya persediaan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kalibrasi aturan mental terhadap perhitungan penuh: SKU kelas A → wajib eksak.</li>
+    <li>Menandai kapan perhitungan eksak wajib dijalankan pada SKU bernilai besar.</li>
+    <li>Contoh acuan: Saringan cepat menghemat waktu untuk ratusan SKU kelas C.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa titik pesan ulang sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa titik pesan ulang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir biaya persediaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>SKU kelas A → wajib eksak (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa titik pesan ulang diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup Bab 17 sebelum kajian kasus terpadu Bab 18.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa titik pesan ulang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi SKU kelas A → wajib eksak dalam kerangka kalibrasi aturan mental terhadap perhitungan penuh.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 17 sebelum kajian kasus terpadu Bab 18.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Saringan cepat menghemat waktu untuk ratusan SKU kelas C.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa titik pesan ulang dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada memeriksa titik pesan ulang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Saringan cepat menghemat waktu untuk ratusan SKU kelas C.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa titik pesan ulang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa titik pesan ulang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke kajian kasus persediaan suku cadang di Bab 18.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir biaya persediaan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 17E mencakup kalibrasi aturan mental terhadap perhitungan penuh untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa titik pesan ulang kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir biaya persediaan untuk dipakai pada bab berikutnya, "Kajian kasus persediaan suku cadang". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa titik pesan ulang sebagai bahan mentahnya.</p>
+  <p>Konsep 17E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
@@ -4128,229 +3674,210 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus persediaan suku cadang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Inventori dan Titik Pemesanan" (Bidang Matematika, cabang Matematika Terapan, kelompok 05. Model Antrean, Simulasi, dan Inventori). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus persediaan suku cadang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup memadukan klasifikasi ABC, EOQ, ROP, SS, dan evaluasi biaya downtime pada gudang suku cadang pabrik. Rujukan: <a href="https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/decision-science/Chopra-supply-chain-management.html">Chopra (2020)</a>; <a href="https://www.routledge.com/Inventory-and-Production-Management-in-Supply-Chains/Silver-Pyke-Thomas/p/book/9781032179322">Silver, Pyke, &amp; Thomas (2017)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Klasifikasi ABC suku cadang mesin</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus persediaan suku cadang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memisahkan bantalan kritis kelas A dari baut murah kelas C.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus persediaan suku cadang</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Klasifikasi ABC suku cadang mesin: Kelas A: 10% item, 75% nilai.</li>
+    <li>Memisahkan bantalan kritis kelas A dari baut murah kelas C.</li>
+    <li>Contoh acuan: Suku cadang bantalan utama digolongkan kelas A dengan biaya henti mesin tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus persediaan suku cadang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kelas A: 10% item, 75% nilai (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Fokuskan perhitungan eksak Q-model hanya pada item kelas A.</p>
   <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Kelas A: 10% item, 75% nilai dalam kerangka klasifikasi abc suku cadang mesin.</li>
+    <li>Jalankan langkah hitung: Fokuskan perhitungan eksak Q-model hanya pada item kelas A.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Suku cadang bantalan utama digolongkan kelas A dengan biaya henti mesin tinggi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus persediaan suku cadang diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Suku cadang bantalan utama digolongkan kelas A dengan biaya henti mesin tinggi.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa baut kelas C cukup dikelola dengan sistem dua kotak (two-bin)?</li>
+    <li>Periksa bagaimana titik pemesanan ulang ROP bergeser saat waktu tunggu L bertambah 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus persediaan suku cadang. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 18A mencakup klasifikasi abc suku cadang mesin untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus persediaan suku cadang. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus persediaan suku cadang dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membaca data, kekeliruan khas pembaca adalah tertukar antara membaca data dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Konsep 18A menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Penetapan EOQ dan siklus pesan item A</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus persediaan suku cadang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung ukuran pesanan ekonomis, frekuensi N, dan biaya TRC tahunan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam kajian kasus persediaan suku cadang</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penetapan EOQ dan siklus pesan item A: EOQ=316, N=3,8/thn, T=95 hari.</li>
+    <li>Menghitung ukuran pesanan ekonomis, frekuensi N, dan biaya TRC tahunan.</li>
+    <li>Contoh acuan: Penyesuaian ke Q=300 (4×/tahun) menjaga biaya TRC tetap sangat dekat dengan titik minimum.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus persediaan suku cadang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>EOQ=316, N=3,8/thn, T=95 hari (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
+  <p>Cocokkan terhadap kebijakan pengiriman bulanan pemasok.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi EOQ=316, N=3,8/thn, T=95 hari dalam kerangka penetapan eoq dan siklus pesan item a.</li>
+    <li>Jalankan langkah hitung: Cocokkan terhadap kebijakan pengiriman bulanan pemasok.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Penyesuaian ke Q=300 (4×/tahun) menjaga biaya TRC tetap sangat dekat dengan titik minimum.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus persediaan suku cadang yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Penyesuaian ke Q=300 (4×/tahun) menjaga biaya TRC tetap sangat dekat dengan titik minimum.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung selisih modal kerja antara Q=300 dan pemesanan lama Q=600.</li>
+    <li>Catat perubahan stok pengaman SS bila target tingkat layanan (CSL) dinaikkan ke 99%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus persediaan suku cadang. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 18B mencakup penetapan eoq dan siklus pesan item a untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Konsep 18B menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Penetapan SS dan ROP untuk CSL 95% vs 99%</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus persediaan suku cadang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menimbang tambahan biaya simpan SS terhadap kerugian pabrik berhenti.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus persediaan suku cadang</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penetapan SS dan ROP untuk CSL 95% vs 99%: CSL 95% (SS=5) vs 99% (SS=7).</li>
+    <li>Menimbang tambahan biaya simpan SS terhadap kerugian pabrik berhenti.</li>
+    <li>Contoh acuan: Untuk suku cadang kritis pabrik, target CSL 99% jauh lebih optimal secara ekonomi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus persediaan suku cadang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>CSL 95% (SS=5) vs 99% (SS=7) (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Tambahan hanya 2 unit SS (Rp2.400/tahun) sangat kecil dibanding kerugian downtime jutaan rupiah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi CSL 95% (SS=5) vs 99% (SS=7) dalam kerangka penetapan ss dan rop untuk csl 95% vs 99%.</li>
+    <li>Jalankan langkah hitung: Tambahan hanya 2 unit SS (Rp2.400/tahun) sangat kecil dibanding kerugian downtime jutaan rupiah.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Untuk suku cadang kritis pabrik, target CSL 99% jauh lebih optimal secara ekonomi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus persediaan suku cadang yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Untuk suku cadang kritis pabrik, target CSL 99% jauh lebih optimal secara ekonomi.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung titik impas biaya downtime per kejadian untuk memilih 99%.</li>
+    <li>Bandingkan efisiensi frekuensi pesan per tahun terhadap kapasitas ruang gudang tersedia.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus persediaan suku cadang. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 18C mencakup penetapan ss dan rop untuk csl 95% vs 99% untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep 18C menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>D. Evaluasi kontrak konsinyasi dan pemotongan L</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus persediaan suku cadang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguji manfaat kesepakatan pemasok memangkas lead time dari 10 hari menjadi 5 hari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus persediaan suku cadang</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Evaluasi kontrak konsinyasi dan pemotongan L: L 10→5 hari memangkas SS ≈ 29%.</li>
+    <li>Menguji manfaat kesepakatan pemasok memangkas lead time dari 10 hari menjadi 5 hari.</li>
+    <li>Contoh acuan: Penurunan L sekaligus menurunkan risiko stok habis saat puncak produksi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus persediaan suku cadang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>L 10→5 hari memangkas SS ≈ 29% (Silver, Pyke, &amp; Thomas, 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Rekomendasikan SLA waktu kirim tertulis pada perpanjangan kontrak.</p>
   <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi L 10→5 hari memangkas SS ≈ 29% dalam kerangka evaluasi kontrak konsinyasi dan pemotongan l.</li>
+    <li>Jalankan langkah hitung: Rekomendasikan SLA waktu kirim tertulis pada perpanjangan kontrak.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Penurunan L sekaligus menurunkan risiko stok habis saat puncak produksi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Penurunan L sekaligus menurunkan risiko stok habis saat puncak produksi.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bagaimana menggabungkan stok bersama untuk dua pabrik berdekatan?</li>
+    <li>Evaluasi ulang jumlah pesanan Q apabila permintaan tahunan D naik 20%.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus persediaan suku cadang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 18D mencakup evaluasi kontrak konsinyasi dan pemotongan l untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus persediaan suku cadang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Konsep 18D menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Rekomendasi akhir dan penutup Buku 35</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus persediaan suku cadang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum kebijakan persediaan siap jalan untuk tim gudang dan pembelian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus persediaan suku cadang</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Rekomendasi akhir dan penutup Buku 35: Kelas A: Q=300, ROP=27 (CSL 99%); audit bulanan.</li>
+    <li>Merangkum kebijakan persediaan siap jalan untuk tim gudang dan pembelian.</li>
+    <li>Contoh acuan: Kebijakan terukur menyeimbangkan kelancaran produksi pabrik dan efisiensi modal kerja.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus persediaan suku cadang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kelas A: Q=300, ROP=27 (CSL 99%); audit bulanan (Chopra, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tutup seluruh rangkaian Buku 35 (Model Inventori dan Titik Pemesanan).</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Kelas A: Q=300, ROP=27 (CSL 99%); audit bulanan dalam kerangka rekomendasi akhir dan penutup buku 35.</li>
+    <li>Jalankan langkah hitung: Tutup seluruh rangkaian Buku 35 (Model Inventori dan Titik Pemesanan).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kebijakan terukur menyeimbangkan kelancaran produksi pabrik dan efisiensi modal kerja.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus persediaan suku cadang diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kebijakan terukur menyeimbangkan kelancaran produksi pabrik dan efisiensi modal kerja.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tutup Buku 35 dan bersiap menuju Buku 36.</li>
+    <li>Hitung dampak perubahan biaya simpan H sebesar +10% terhadap biaya persediaan total.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus persediaan suku cadang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus 18E mencakup rekomendasi akhir dan penutup buku 35 untuk satu SKU tunggal dalam rantai pasok standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 05. Model Antrean, Simulasi, dan Inventori. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus persediaan suku cadang dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Konsep 18E menopang integrasi model pengendalian persediaan pada bab lanjutan Buku 35.</p>
 
   </details>
 
