@@ -1,278 +1,238 @@
 <h1>Model Keandalan Komponen</h1>
 
-<h2>Daftar Bab Buku 13</h2>
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA / Rumpun 08. Matematika Terapan / Cabang 02. Model Pertumbuhan, Populasi, dan Perubahan / Blueprint Buku 13.</p>
 
-<p><strong>Batas Cakupan:</strong> Buku 13 kegagalan komponen tunggal serta umur pakainya sebagai model; distribusi kegagalan beserta teori peluangnya menjadi milik cabang Probabilitas, susunan sistem menjadi milik Buku 14.</p>
+<p><strong>Sumber Utama Terverifikasi:</strong> <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
+
+<h2>Daftar Bab Buku 13</h2>
+<ol>
+  <li>Bab 1: Gagasan keandalan</li>
+  <li>Bab 2: Fungsi keandalan</li>
+  <li>Bab 3: Sebaran waktu sampai gagal</li>
+  <li>Bab 4: Laju kegagalan</li>
+  <li>Bab 5: Keandalan dengan laju tetap</li>
+  <li>Bab 6: Umur pakai rata-rata</li>
+  <li>Bab 7: Keandalan pada selang waktu</li>
+  <li>Bab 8: Data uji hidup</li>
+  <li>Bab 9: Tabel keandalan</li>
+  <li>Bab 10: Penaksiran dari data terbatas</li>
+  <li>Bab 11: Kesalahan umum keandalan komponen</li>
+  <li>Bab 12: Latihan fungsi keandalan</li>
+  <li>Bab 13: Latihan umur pakai</li>
+  <li>Bab 14: Soal cerita jadwal penggantian lampu</li>
+  <li>Bab 15: Menaksir peluang gagal</li>
+  <li>Bab 16: Keandalan dan biaya perawatan</li>
+  <li>Bab 17: Gabungan keandalan komponen</li>
+  <li>Bab 18: Kajian kasus pompa air pabrik</li>
+</ol>
 
 <details>
 <summary><h2>Bab 1: Gagasan keandalan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui peluang bekerja tanpa gagal; Contoh lampu; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan keandalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Definisi formal keandalan (reliability), kondisi operasi, waktu misi, dan sistem biner berfungsi/gagal. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Peluang bekerja tanpa gagal</h3></summary>
+  <summary><h3>A. Pengertian keandalan sebagai peluang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluang bekerja tanpa gagal secara tepat dalam rangkaian gagasan keandalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peluang bekerja tanpa gagal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami keandalan sebagai probabilitas komponen bekerja sesuai spesifikasi selama waktu misi tertentu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok peluang bekerja tanpa gagal dalam gagasan keandalan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian keandalan sebagai peluang: R(t) = P(T &gt; t).</li>
+    <li>Memahami keandalan sebagai probabilitas komponen bekerja sesuai spesifikasi selama waktu misi tertentu.</li>
+    <li>Contoh acuan: Jika 95 dari 100 sakelar bekerja melampaui 1.000 jam, estimasi keandalannya adalah R(1.000) = 0,95.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peluang bekerja tanpa gagal sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (peluang bekerja tanpa gagal) diurai lebih dulu, sebab kekeliruan pada gagasan keandalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R(t) = P(T di atas  t) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peluang bekerja tanpa gagal diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Nyatakan empat unsur definisi: peluang, fungsi yang jelas, waktu misi t, dan kondisi operasi.</p>
   <ul>
-    <li>Berangkat dari definisi peluang bekerja tanpa gagal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi R(t) = P(T &gt; t) sesuai konteks pengertian keandalan sebagai peluang.</li>
+    <li>Jalankan tahap hitung: Nyatakan empat unsur definisi: peluang, fungsi yang jelas, waktu misi t, dan kondisi operasi.</li>
+    <li>Uji silang hasil numerik: Jika 95 dari 100 sakelar bekerja melampaui 1.000 jam, estimasi keandalannya adalah R(1.000) = 0,95.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peluang bekerja tanpa gagal dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada peluang bekerja tanpa gagal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika 95 dari 100 sakelar bekerja melampaui 1.000 jam, estimasi keandalannya adalah R(1.000) = 0,95.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peluang bekerja tanpa gagal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peluang bekerja tanpa gagal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan empat unsur definisi keandalan untuk baterai ponsel.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan keandalan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh lampu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada definisi konseptual satu komponen tunggal tanpa membahas perbaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peluang bekerja tanpa gagal meletakkan bekal bagi seluruh rangkaian gagasan keandalan. Ke depan, hasilnya diteruskan ke "Contoh lampu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peluang bekerja tanpa gagal sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar matematis bagi fungsi R(t) dan F(t) pada Bab 2.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh lampu</h3></summary>
+  <summary><h3>B. Peran kondisi lingkungan dan beban</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh lampu secara tepat dalam rangkaian gagasan keandalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh lampu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan mengapa angka keandalan berubah saat suhu, getaran, atau beban listrik meningkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh lampu dalam gagasan keandalan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Peran kondisi lingkungan dan beban: R(t | kondisi berat) &lt; R(t | kondisi normal).</li>
+    <li>Menunjukkan mengapa angka keandalan berubah saat suhu, getaran, atau beban listrik meningkat.</li>
+    <li>Contoh acuan: Kapasitor ber-R(5.000) = 0,96 di suhu 40°C dapat merosot ke 0,82 saat bekerja kontinu pada 85°C.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh lampu dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — contoh lampu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan keandalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R(t | kondisi berat) di bawah  R(t | kondisi normal) (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh lampu bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat batas suhu dan beban nominal setiap kali mengutip spesifikasi pabrikan.</p>
   <ul>
-    <li>Tulis ulang soal contoh lampu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi R(t | kondisi berat) &lt; R(t | kondisi normal) sesuai konteks peran kondisi lingkungan dan beban.</li>
+    <li>Jalankan tahap hitung: Catat batas suhu dan beban nominal setiap kali mengutip spesifikasi pabrikan.</li>
+    <li>Uji silang hasil numerik: Kapasitor ber-R(5.000) = 0,96 di suhu 40°C dapat merosot ke 0,82 saat bekerja kontinu pada 85°C.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan keandalan diambil kasus yang memuat contoh lampu, lalu contoh lampu dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kapasitor ber-R(5.000) = 0,96 di suhu 40°C dapat merosot ke 0,82 saat bekerja kontinu pada 85°C.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh lampu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh lampu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa pengujian pabrik selalu menyertakan parameter suhu kerja?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan keandalan. Ruang subbab sebelumnya ("Peluang bekerja tanpa gagal") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan persamaan fisika kegagalan Arrhenius secara rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peluang bekerja tanpa gagal" sebagai bekal masuk; tanpa bekal itu, contoh lampu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan keandalan dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi pemahaman konteks operasi sebelum membedakan kualitas dan keandalan di 1C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Kualitas awal versus keandalan waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan keandalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan cacat produksi saat t = 0 dari kemampuan bertahan hidup di lapangan sepanjang waktu t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan keandalan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kualitas awal versus keandalan waktu: Kualitas: t = 0; Keandalan: t &gt; 0.</li>
+    <li>Membedakan cacat produksi saat t = 0 dari kemampuan bertahan hidup di lapangan sepanjang waktu t.</li>
+    <li>Contoh acuan: Dua merek lampu sama-sama lulus cek nyala t = 0 (100%), namun Merek A bertahan 8.000 jam sementara Merek B 2.000 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan keandalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kualitas: t = 0; Keandalan: t di atas  0 (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Uji kualitas menangkap barang cacat awal, sedangkan uji hidup menilai ketahanan jangka panjang.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Kualitas: t = 0; Keandalan: t &gt; 0 sesuai konteks kualitas awal versus keandalan waktu.</li>
+    <li>Jalankan tahap hitung: Uji kualitas menangkap barang cacat awal, sedangkan uji hidup menilai ketahanan jangka panjang.</li>
+    <li>Uji silang hasil numerik: Dua merek lampu sama-sama lulus cek nyala t = 0 (100%), namun Merek A bertahan 8.000 jam sementara Merek B 2.000 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dua merek lampu sama-sama lulus cek nyala t = 0 (100%), namun Merek A bertahan 8.000 jam sementara Merek B 2.000 jam.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Beri satu contoh produk berkualitas baik di awal namun berkeandalan rendah.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan keandalan. Ruang subbab sebelumnya ("Contoh lampu") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membatasi bahasan pada perbandingan definisi tanpa masuk ke bagan kendali mutu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh lampu" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Mengantarkan pembaca ke ruang peristiwa gagal/selamat di subbab 1D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Keadaan biner berfungsi dan gagal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan keandalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memodelkan umur komponen T sebagai variabel acak kontinu non-negatif dengan dua hasil komplementer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gagasan keandalan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Keadaan biner berfungsi dan gagal: T ≥ 0; Gagal: T ≤ t, Selamat: T &gt; t.</li>
+    <li>Memodelkan umur komponen T sebagai variabel acak kontinu non-negatif dengan dua hasil komplementer.</li>
+    <li>Contoh acuan: Sebuah katup dianggap gagal apabila tekanan bocor melampaui 0,5 bar pada menit ke-120 (T = 120).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan keandalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>T ≥ 0; Gagal: T ≤ t, Selamat: T di atas  t (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tentukan ambang kegagalan terukur sebelum mencatat waktu T.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi T ≥ 0; Gagal: T ≤ t, Selamat: T &gt; t sesuai konteks keadaan biner berfungsi dan gagal.</li>
+    <li>Jalankan tahap hitung: Tentukan ambang kegagalan terukur sebelum mencatat waktu T.</li>
+    <li>Uji silang hasil numerik: Sebuah katup dianggap gagal apabila tekanan bocor melampaui 0,5 bar pada menit ke-120 (T = 120).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Sebuah katup dianggap gagal apabila tekanan bocor melampaui 0,5 bar pada menit ke-120 (T = 120).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan mengapa definisi kriteria gagal harus objektif dan terukur.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan keandalan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memodelkan sistem tiga keadaan (baik, menurun, rusak).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung peluang hidup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan keandalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Langsung mendasari pelengkap peluang F(t) = 1 - R(t) pada Bab 2.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung peluang hidup</h3></summary>
+  <summary><h3>E. Peta aplikasi keandalan rekayasa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung peluang hidup secara tepat dalam rangkaian gagasan keandalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung peluang hidup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan manfaat model keandalan pada garansi produk, penjadwalan suku cadang, dan keselamatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung peluang hidup dalam gagasan keandalan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Peta aplikasi keandalan rekayasa: Keandalan → Garansi · Perawatan · Keselamatan.</li>
+    <li>Menunjukkan manfaat model keandalan pada garansi produk, penjadwalan suku cadang, dan keselamatan.</li>
+    <li>Contoh acuan: Target R(24 bulan) = 0,98 membantu produsen membatasi klaim garansi di bawah 2% dari total penjualan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung peluang hidup sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — latihan menghitung peluang hidup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan keandalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Keandalan → Garansi · Perawatan · Keselamatan (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung peluang hidup diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hubungkan target R(t) minimum dengan tingkat risiko teknis dan biaya klaim.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menghitung peluang hidup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Keandalan → Garansi · Perawatan · Keselamatan sesuai konteks peta aplikasi keandalan rekayasa.</li>
+    <li>Jalankan tahap hitung: Hubungkan target R(t) minimum dengan tingkat risiko teknis dan biaya klaim.</li>
+    <li>Uji silang hasil numerik: Target R(24 bulan) = 0,98 membantu produsen membatasi klaim garansi di bawah 2% dari total penjualan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung peluang hidup dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada latihan menghitung peluang hidup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Target R(24 bulan) = 0,98 membantu produsen membatasi klaim garansi di bawah 2% dari total penjualan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung peluang hidup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung peluang hidup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Identifikasi satu sistem kritis yang wajib memiliki R(t) di atas 0,9999.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan keandalan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup pengantar ruang lingkup aplikasi Buku 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menghitung peluang hidup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung peluang hidup sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung peluang hidup rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan keandalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa umur pakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian gagasan keandalan. Pada akhir subbab, pembaca sanggup membedakan memeriksa umur pakai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan keandalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa umur pakai dalam gagasan keandalan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa umur pakai dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (memeriksa umur pakai) diurai lebih dulu, sebab kekeliruan pada gagasan keandalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa umur pakai bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa umur pakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan keandalan diambil kasus yang memuat memeriksa umur pakai, lalu memeriksa umur pakai dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa umur pakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa umur pakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan keandalan. Ruang subbab sebelumnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung peluang hidup" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan keandalan untuk dipakai pada bab berikutnya, "Fungsi keandalan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan keandalan dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa umur pakai, kekeliruan khas pembaca adalah tertukar antara memeriksa umur pakai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membuka rangkaian analisis matematis fungsi keandalan di Bab 2.</p>
 
   </details>
 
@@ -281,229 +241,210 @@
 <details>
 <summary><h2>Bab 2: Fungsi keandalan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui peluang hidup sampai waktu t; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fungsi keandalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Hubungan saling melengkapi antara fungsi survival R(t), fungsi distribusi kumulatif F(t), dan fungsi kepadatan f(t). Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Peluang hidup sampai waktu t</h3></summary>
+  <summary><h3>A. Fungsi survival R(t) dan sifat monoton</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peluang hidup sampai waktu t secara tepat dalam rangkaian fungsi keandalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peluang hidup sampai waktu t dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menetapkan sifat wajib R(0) = 1, R(∞) = 0, dan R(t) tidak pernah naik seiring waktu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok peluang hidup sampai waktu t dalam fungsi keandalan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Fungsi survival R(t) dan sifat monoton: R(0) = 1; R(∞) = 0; R'(t) ≤ 0.</li>
+    <li>Menetapkan sifat wajib R(0) = 1, R(∞) = 0, dan R(t) tidak pernah naik seiring waktu.</li>
+    <li>Contoh acuan: Untuk model eksponensial λ=0,0005/jam: R(0)=1,00; R(500)=0,7788; R(1.000)=0,6065; R(1.500)=0,4724.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peluang hidup sampai waktu t sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (peluang hidup sampai waktu t) diurai lebih dulu, sebab kekeliruan pada fungsi keandalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R(0) = 1; R(∞) = 0; R'(t) ≤ 0 (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peluang hidup sampai waktu t diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa ketiga syarat batas tersebut setiap kali mengusulkan rumus R(t).</p>
   <ul>
-    <li>Berangkat dari definisi peluang hidup sampai waktu t pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi R(0) = 1; R(∞) = 0; R'(t) ≤ 0 sesuai konteks fungsi survival r(t) dan sifat monoton.</li>
+    <li>Jalankan tahap hitung: Periksa ketiga syarat batas tersebut setiap kali mengusulkan rumus R(t).</li>
+    <li>Uji silang hasil numerik: Untuk model eksponensial λ=0,0005/jam: R(0)=1,00; R(500)=0,7788; R(1.000)=0,6065; R(1.500)=0,4724.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peluang hidup sampai waktu t dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada peluang hidup sampai waktu t, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Untuk model eksponensial λ=0,0005/jam: R(0)=1,00; R(500)=0,7788; R(1.000)=0,6065; R(1.500)=0,4724.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peluang hidup sampai waktu t yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peluang hidup sampai waktu t dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Buktikan fungsi R(t) tidak mungkin bernilai negatif untuk t berapa pun.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini fungsi keandalan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada komponen tunggal tanpa perbaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peluang hidup sampai waktu t meletakkan bekal bagi seluruh rangkaian fungsi keandalan. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peluang hidup sampai waktu t sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peluang hidup sampai waktu t rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam fungsi keandalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Pasangan komplementernya, F(t), dibahas langsung pada 2B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Fungsi peluang gagal kumulatif F(t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian fungsi keandalan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam fungsi keandalan.</p>
+  <p>Menghitung peluang komponen sudah rusak sebelum atau tepat pada waktu t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam fungsi keandalan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Fungsi peluang gagal kumulatif F(t): F(t) = P(T ≤ t) = 1 - R(t).</li>
+    <li>Menghitung peluang komponen sudah rusak sebelum atau tepat pada waktu t.</li>
+    <li>Contoh acuan: Bila R(1.000) = 0,6065, maka peluang komponen gagal sebelum 1.000 jam adalah F(1.000) = 0,3935 (39,35%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fungsi keandalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>F(t) = P(T ≤ t) = 1 - R(t) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Kurangkan nilai keandalan dari 1 untuk memperoleh peluang gagal kumulatif.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi F(t) = P(T ≤ t) = 1 - R(t) sesuai konteks fungsi peluang gagal kumulatif f(t).</li>
+    <li>Jalankan tahap hitung: Kurangkan nilai keandalan dari 1 untuk memperoleh peluang gagal kumulatif.</li>
+    <li>Uji silang hasil numerik: Bila R(1.000) = 0,6065, maka peluang komponen gagal sebelum 1.000 jam adalah F(1.000) = 0,3935 (39,35%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fungsi keandalan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Bila R(1.000) = 0,6065, maka peluang komponen gagal sebelum 1.000 jam adalah F(1.000) = 0,3935 (39,35%).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung F(500) bila diketahui R(500) = 0,7788.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fungsi keandalan. Ruang subbab sebelumnya ("Peluang hidup sampai waktu t") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas fungsi gagal diskrit per siklus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peluang hidup sampai waktu t" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melengkapi hubungan integral f(t) pada subbab 2C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Kepadatan peluang gagal f(t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian fungsi keandalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghubungkan turunan F(t) dan negatif turunan R(t) sebagai kepadatan kegagalan sesaat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam fungsi keandalan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kepadatan peluang gagal f(t): f(t) = dF(t)/dt = -dR(t)/dt.</li>
+    <li>Menghubungkan turunan F(t) dan negatif turunan R(t) sebagai kepadatan kegagalan sesaat.</li>
+    <li>Contoh acuan: Pada model eksponensial λ=0,0005/jam, kepadatan di t=1.000 adalah f(1.000) = 0,0005 × 0,6065 = 0,000303.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada fungsi keandalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>f(t) = dF(t)/dt = -dR(t)/dt (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Integralkan f(t) dari t sampai ∞ untuk mendapatkan kembali R(t).</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi f(t) = dF(t)/dt = -dR(t)/dt sesuai konteks kepadatan peluang gagal f(t).</li>
+    <li>Jalankan tahap hitung: Integralkan f(t) dari t sampai ∞ untuk mendapatkan kembali R(t).</li>
+    <li>Uji silang hasil numerik: Pada model eksponensial λ=0,0005/jam, kepadatan di t=1.000 adalah f(1.000) = 0,0005 × 0,6065 = 0,000303.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fungsi keandalan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada model eksponensial λ=0,0005/jam, kepadatan di t=1.000 adalah f(1.000) = 0,0005 × 0,6065 = 0,000303.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Verifikasi luas total di bawah kurva f(t) dari 0 sampai ∞ sama dengan 1.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini fungsi keandalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada fungsi kepadatan kontinu satu variabel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Hubungan grafis f(t), F(t), dan R(t) diperdalam di subbab 2D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Hubungan grafis kurva R(t) dan F(t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian fungsi keandalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membaca titik perpotongan R(t) = F(t) = 0,5 sebagai umur median komponen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam fungsi keandalan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Hubungan grafis kurva R(t) dan F(t): R(t_med) = F(t_med) = 0,5.</li>
+    <li>Membaca titik perpotongan R(t) = F(t) = 0,5 sebagai umur median komponen.</li>
+    <li>Contoh acuan: Untuk λ=0,0005/jam, kurva R(t) dan F(t) berpotongan tepat pada umur median t_med = 1.386,3 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fungsi keandalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R(t_med) = F(t_med) = 0,5 (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Cari titik silang kurva naik F(t) dan kurva turun R(t) pada sumbu waktu.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi R(t_med) = F(t_med) = 0,5 sesuai konteks hubungan grafis kurva r(t) dan f(t).</li>
+    <li>Jalankan tahap hitung: Cari titik silang kurva naik F(t) dan kurva turun R(t) pada sumbu waktu.</li>
+    <li>Uji silang hasil numerik: Untuk λ=0,0005/jam, kurva R(t) dan F(t) berpotongan tepat pada umur median t_med = 1.386,3 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Untuk λ=0,0005/jam, kurva R(t) dan F(t) berpotongan tepat pada umur median t_med = 1.386,3 jam.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa titik median tidak sama dengan rata-rata MTTF pada kurva miring?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam fungsi keandalan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menganalisis interpretasi grafik satu dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menjadi pengantar untuk menghitung peluang gagal di selang waktu pada Bab 7.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa umur pakai</h3></summary>
+  <summary><h3>E. Ringkasan identitas antar-fungsi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian fungsi keandalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa umur pakai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengonversi dengan lancar antara ketiga representasi R(t), F(t), dan f(t).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa umur pakai dalam fungsi keandalan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ringkasan identitas antar-fungsi: F(t) = 1 - R(t) = ∫_0^t f(u) du.</li>
+    <li>Mengonversi dengan lancar antara ketiga representasi R(t), F(t), dan f(t).</li>
+    <li>Contoh acuan: Pada t=1.000 dan λ=0,0005: R=0,6065, F=0,3935, dan R + F = 1,0000.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa umur pakai dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (memeriksa umur pakai) diurai lebih dulu, sebab kekeliruan pada fungsi keandalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>F(t) = 1 - R(t) = ∫_0^t f(u) du (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa umur pakai bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pilih bentuk fungsi yang paling mudah dihitung sesuai data soal.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa umur pakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi F(t) = 1 - R(t) = ∫_0^t f(u) du sesuai konteks ringkasan identitas antar-fungsi.</li>
+    <li>Jalankan tahap hitung: Pilih bentuk fungsi yang paling mudah dihitung sesuai data soal.</li>
+    <li>Uji silang hasil numerik: Pada t=1.000 dan λ=0,0005: R=0,6065, F=0,3935, dan R + F = 1,0000.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fungsi keandalan diambil kasus yang memuat memeriksa umur pakai, lalu memeriksa umur pakai dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada t=1.000 dan λ=0,0005: R=0,6065, F=0,3935, dan R + F = 1,0000.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa umur pakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa umur pakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tuliskan rumus R(t) langsung dari fungsi f(t) tanpa melalui F(t).</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fungsi keandalan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 2 sebelum masuk ke ragam sebaran waktu hidup di Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal fungsi keandalan untuk dipakai pada bab berikutnya, "Sebaran waktu sampai gagal". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan fungsi keandalan dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa umur pakai, kekeliruan khas pembaca adalah tertukar antara memeriksa umur pakai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Seluruh sebaran waktu hidup pada Bab 3 bertumpu pada identitas ini.</p>
 
   </details>
 
@@ -512,223 +453,210 @@
 <details>
 <summary><h2>Bab 3: Sebaran waktu sampai gagal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui bentuk sebaran; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sebaran waktu sampai gagal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membandingkan distribusi eksponensial, Weibull, normal, dan lognormal untuk memodelkan umur pakai komponen. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Bentuk sebaran</h3></summary>
+  <summary><h3>A. Distribusi eksponensial satu parameter</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk sebaran secara tepat dalam rangkaian sebaran waktu sampai gagal. Pada akhir subbab, pembaca sanggup membedakan bentuk sebaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sebaran waktu sampai gagal.</p>
+  <p>Memodelkan kegagalan acak dengan laju konstan λ selama fase masa pakai berguna.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bentuk sebaran dalam sebaran waktu sampai gagal</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Distribusi eksponensial satu parameter: f(t) = λ e^{-λt}; R(t) = e^{-λt}.</li>
+    <li>Memodelkan kegagalan acak dengan laju konstan λ selama fase masa pakai berguna.</li>
+    <li>Contoh acuan: Baterai sensor dengan λ=0,0005/jam memiliki R(1.000) = 0,6065 dan F(1.000) = 0,3935.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bentuk sebaran sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (bentuk sebaran) diurai lebih dulu, sebab kekeliruan pada sebaran waktu sampai gagal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>f(t) = λ e^{-λt}; R(t) = e^{-λt} (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bentuk sebaran diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung parameter tunggal λ dari kebalikan umur rata-rata (1/MTTF).</p>
   <ul>
-    <li>Berangkat dari definisi bentuk sebaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi f(t) = λ e^{-λt}; R(t) = e^{-λt} sesuai konteks distribusi eksponensial satu parameter.</li>
+    <li>Jalankan tahap hitung: Hitung parameter tunggal λ dari kebalikan umur rata-rata (1/MTTF).</li>
+    <li>Uji silang hasil numerik: Baterai sensor dengan λ=0,0005/jam memiliki R(1.000) = 0,6065 dan F(1.000) = 0,3935.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bentuk sebaran dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada bentuk sebaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Baterai sensor dengan λ=0,0005/jam memiliki R(1.000) = 0,6065 dan F(1.000) = 0,3935.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bentuk sebaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bentuk sebaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung R(2.000) untuk komponen yang sama.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sebaran waktu sampai gagal. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada fase laju gagal konstan, bukan fase keausan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk sebaran meletakkan bekal bagi seluruh rangkaian sebaran waktu sampai gagal. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bentuk sebaran sebagai bahan mentahnya.</p>
+  <p>Dibandingkan dengan sebaran fleksibel Weibull pada subbab 3B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Distribusi Weibull dua parameter</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian sebaran waktu sampai gagal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan parameter bentuk β dan skala η untuk memodelkan gagal awal, acak, maupun aus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam sebaran waktu sampai gagal</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Distribusi Weibull dua parameter: R(t) = exp[-(t/η)^β].</li>
+    <li>Menggunakan parameter bentuk β dan skala η untuk memodelkan gagal awal, acak, maupun aus.</li>
+    <li>Contoh acuan: Bantalan bola dengan β=2 dan η=1.000 jam memiliki R(500) = exp(-0,25) = 0,7788.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sebaran waktu sampai gagal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R(t) = exp[-(t/η)^β] (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Identifikasi β &lt; 1 (gagal awal), β = 1 (konstan/eksponensial), β &gt; 1 (aus).</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi R(t) = exp[-(t/η)^β] sesuai konteks distribusi weibull dua parameter.</li>
+    <li>Jalankan tahap hitung: Identifikasi β &lt; 1 (gagal awal), β = 1 (konstan/eksponensial), β &gt; 1 (aus).</li>
+    <li>Uji silang hasil numerik: Bantalan bola dengan β=2 dan η=1.000 jam memiliki R(500) = exp(-0,25) = 0,7788.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bantalan bola dengan β=2 dan η=1.000 jam memiliki R(500) = exp(-0,25) = 0,7788.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Buktikan bahwa pada β=1 distribusi Weibull berubah persis menjadi eksponensial.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sebaran waktu sampai gagal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bentuk sebaran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada Weibull dua parameter tanpa parameter geser lokasi γ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk sebaran" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Laju gagal meningkat Weibull dihitung lebih lanjut di Bab 4.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Distribusi normal terpotong untuk keausan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sebaran waktu sampai gagal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memodelkan umur komponen mekanis yang gagal rapat di sekitar rata-rata μ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam sebaran waktu sampai gagal</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Distribusi normal terpotong untuk keausan: R(t) = 1 - Φ[(t - μ) / σ].</li>
+    <li>Memodelkan umur komponen mekanis yang gagal rapat di sekitar rata-rata μ.</li>
+    <li>Contoh acuan: Komponen ber-μ=1.000 jam dan σ=100 jam memiliki peluang bertahan t=900 sebesar 1 - Φ(-1) = 0,8413.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sebaran waktu sampai gagal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>R(t) = 1 - Φ[(t - μ) / σ] (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan skor-z pada tabel normal baku apabila μ jauh lebih besar dari 3σ.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi R(t) = 1 - Φ[(t - μ) / σ] sesuai konteks distribusi normal terpotong untuk keausan.</li>
+    <li>Jalankan tahap hitung: Gunakan skor-z pada tabel normal baku apabila μ jauh lebih besar dari 3σ.</li>
+    <li>Uji silang hasil numerik: Komponen ber-μ=1.000 jam dan σ=100 jam memiliki peluang bertahan t=900 sebesar 1 - Φ(-1) = 0,8413.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Komponen ber-μ=1.000 jam dan σ=100 jam memiliki peluang bertahan t=900 sebesar 1 - Φ(-1) = 0,8413.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung R(1.200) pada komponen mekanis dengan parameter sama.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sebaran waktu sampai gagal. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak cocok bila σ terlalu besar karena memberi ekor t negatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sebaran waktu sampai gagal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Diperbandingkan terhadap distribusi lognormal miring kanan di 3D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Distribusi lognormal untuk kelelahan material</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian sebaran waktu sampai gagal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memodelkan umur komponen yang logaritma waktunya berdistribusi normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam sebaran waktu sampai gagal</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Distribusi lognormal untuk kelelahan material: ln(T) ~ N(μ_L, σ_L^2).</li>
+    <li>Memodelkan umur komponen yang logaritma waktunya berdistribusi normal.</li>
+    <li>Contoh acuan: Komponen dengan μ_L=6,9 dan σ_L=0,5 pada t=1.000 (ln≈6,9078) bertahan dengan peluang ≈ 0,494.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sebaran waktu sampai gagal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ln(T) ~ N(μ_L, σ_L^2) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ambil logaritma natural dari waktu misi t sebelum menghitung skor-z.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi ln(T) ~ N(μ_L, σ_L^2) sesuai konteks distribusi lognormal untuk kelelahan material.</li>
+    <li>Jalankan tahap hitung: Ambil logaritma natural dari waktu misi t sebelum menghitung skor-z.</li>
+    <li>Uji silang hasil numerik: Komponen dengan μ_L=6,9 dan σ_L=0,5 pada t=1.000 (ln≈6,9078) bertahan dengan peluang ≈ 0,494.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sebaran waktu sampai gagal diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Komponen dengan μ_L=6,9 dan σ_L=0,5 pada t=1.000 (ln≈6,9078) bertahan dengan peluang ≈ 0,494.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa lognormal selalu bebas dari masalah waktu negatif t &lt; 0?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sebaran waktu sampai gagal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membahas definisi dan evaluasi peluang dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan sebaran waktu sampai gagal dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Kriteria memilih di antara keempat sebaran dirangkum di subbab 3E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Panduan memilih sebaran waktu gagal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian sebaran waktu sampai gagal. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sebaran waktu sampai gagal.</p>
+  <p>Mencocokkan mekanisme fisik kegagalan dengan distribusi probabilitas yang paling sesuai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam sebaran waktu sampai gagal</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Panduan memilih sebaran waktu gagal: Acak → Eksponensial; Aus → Weibull(β&gt;1)/Normal.</li>
+    <li>Mencocokkan mekanisme fisik kegagalan dengan distribusi probabilitas yang paling sesuai.</li>
+    <li>Contoh acuan: Komponen elektronik stabil cocok dengan eksponensial, sedangkan ban dan bantalan lebih pas dengan Weibull.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada sebaran waktu sampai gagal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Acak → Eksponensial; Aus → Weibull(βdi atas 1)/Normal (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Selalu uji kecocokan data aktual sebelum mengunci satu model.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Acak → Eksponensial; Aus → Weibull(β&gt;1)/Normal sesuai konteks panduan memilih sebaran waktu gagal.</li>
+    <li>Jalankan tahap hitung: Selalu uji kecocokan data aktual sebelum mengunci satu model.</li>
+    <li>Uji silang hasil numerik: Komponen elektronik stabil cocok dengan eksponensial, sedangkan ban dan bantalan lebih pas dengan Weibull.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sebaran waktu sampai gagal yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Komponen elektronik stabil cocok dengan eksponensial, sedangkan ban dan bantalan lebih pas dengan Weibull.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Sebaran mana yang paling tepat untuk retak lelah (fatigue) pada logam?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sebaran waktu sampai gagal. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menjalankan uji statistik Kolmogorov-Smirnov secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sebaran waktu sampai gagal untuk dipakai pada bab berikutnya, "Laju kegagalan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pijakan untuk memformalkan laju kegagalan h(t) pada Bab 4.</p>
 
   </details>
 
@@ -737,276 +665,210 @@
 <details>
 <summary><h2>Bab 4: Laju kegagalan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui kegagalan menurun tetap dan menaik; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan laju kegagalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Definisi fungsi hazard h(t), kurva bak mandi (bathtub curve), dan tiga fase umur komponen. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Kegagalan menurun tetap dan menaik</h3></summary>
+  <summary><h3>A. Fungsi hazard h(t) sebagai peluang sesaat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kegagalan menurun tetap dan menaik secara tepat dalam rangkaian laju kegagalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kegagalan menurun tetap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan laju kegagalan bersyarat komponen yang telah selamat hingga waktu t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kegagalan menurun tetap dalam laju kegagalan</li>
-    <li>Pokok menaik pada subbab ini</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Fungsi hazard h(t) sebagai peluang sesaat: h(t) = f(t) / R(t) = -d/dt [ln R(t)].</li>
+    <li>Menurunkan laju kegagalan bersyarat komponen yang telah selamat hingga waktu t.</li>
+    <li>Contoh acuan: Pada Weibull β=2, η=1.000 jam di t=500: h(500) = (2/1.000)(0,5) = 0,0010 gagal/jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kegagalan menurun tetap dan menaik, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — kegagalan menurun tetap; menaik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di laju kegagalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>h(t) = f(t) / R(t) = -d/dt [ln R(t)] (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kegagalan menurun tetap dan menaik.</p>
+  <p>Bagi kepadatan gagal f(t) dengan peluang bertahan R(t) di titik waktu yang sama.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kegagalan menurun tetap dan menaik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi h(t) = f(t) / R(t) = -d/dt [ln R(t)] sesuai konteks fungsi hazard h(t) sebagai peluang sesaat.</li>
+    <li>Jalankan tahap hitung: Bagi kepadatan gagal f(t) dengan peluang bertahan R(t) di titik waktu yang sama.</li>
+    <li>Uji silang hasil numerik: Pada Weibull β=2, η=1.000 jam di t=500: h(500) = (2/1.000)(0,5) = 0,0010 gagal/jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang laju kegagalan yang memuat kegagalan menurun tetap: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada kegagalan menurun tetap dan menaik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada Weibull β=2, η=1.000 jam di t=500: h(500) = (2/1.000)(0,5) = 0,0010 gagal/jam.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kegagalan menurun tetap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kegagalan menurun tetap dan menaik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Buktikan satuan h(t) adalah kebalikan satuan waktu (misal 1/jam).</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini laju kegagalan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada komponen tak diperbaiki (non-repairable).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kegagalan menurun tetap dan menaik meletakkan bekal bagi seluruh rangkaian laju kegagalan. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan untuk membangun fungsi hazard kumulatif H(t) di 4B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Hubungan hazard kumulatif H(t) dan R(t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian laju kegagalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengonversi integral laju kegagalan langsung menjadi fungsi keandalan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam laju kegagalan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hubungan hazard kumulatif H(t) dan R(t): H(t) = ∫_0^t h(u) du ; R(t) = exp[-H(t)].</li>
+    <li>Mengonversi integral laju kegagalan langsung menjadi fungsi keandalan.</li>
+    <li>Contoh acuan: Jika h(t) = λ = 0,0005 konstan, maka H(1.000) = 0,50 sehingga R(1.000) = e^{-0,50} = 0,6065.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada laju kegagalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>H(t) = ∫_0^t h(u) du ; R(t) = exp[-H(t)] (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Integralkan h(t) dari nol hingga waktu misi t lalu terapkan eksponensial negatif.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi H(t) = ∫_0^t h(u) du ; R(t) = exp[-H(t)] sesuai konteks hubungan hazard kumulatif h(t) dan r(t).</li>
+    <li>Jalankan tahap hitung: Integralkan h(t) dari nol hingga waktu misi t lalu terapkan eksponensial negatif.</li>
+    <li>Uji silang hasil numerik: Jika h(t) = λ = 0,0005 konstan, maka H(1.000) = 0,50 sehingga R(1.000) = e^{-0,50} = 0,6065.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang laju kegagalan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika h(t) = λ = 0,0005 konstan, maka H(1.000) = 0,50 sehingga R(1.000) = e^{-0,50} = 0,6065.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung R(t) apabila h(t) = 0,0002·t naik linear terhadap waktu.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini laju kegagalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kegagalan menurun tetap dan menaik") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup integral satu variabel terhadap waktu kontinu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kegagalan menurun tetap dan menaik" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar memahami kurva bak mandi pada subbab 4C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Kurva bak mandi (bathtub curve)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian laju kegagalan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam laju kegagalan.</p>
+  <p>Mengidentifikasi tiga rezim kegagalan: infant mortality, useful life, dan wear-out.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam laju kegagalan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kurva bak mandi (bathtub curve): Fase 1: h↓ ; Fase 2: h tetap ; Fase 3: h↑.</li>
+    <li>Mengidentifikasi tiga rezim kegagalan: infant mortality, useful life, dan wear-out.</li>
+    <li>Contoh acuan: Burn-in test di pabrik menyaring fase infant mortality agar pelanggan menerima unit pada fase berguna yang datar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam laju kegagalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fase 1: h↓ ; Fase 2: h tetap ; Fase 3: h↑ (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Kelompokkan mekanisme gagal berdasarkan arah kemiringan kurva h(t).</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Fase 1: h↓ ; Fase 2: h tetap ; Fase 3: h↑ sesuai konteks kurva bak mandi (bathtub curve).</li>
+    <li>Jalankan tahap hitung: Kelompokkan mekanisme gagal berdasarkan arah kemiringan kurva h(t).</li>
+    <li>Uji silang hasil numerik: Burn-in test di pabrik menyaring fase infant mortality agar pelanggan menerima unit pada fase berguna yang datar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Burn-in test di pabrik menyaring fase infant mortality agar pelanggan menerima unit pada fase berguna yang datar.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Sebutkan satu contoh penyebab fisik kegagalan pada fase keausan (wear-out).</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini laju kegagalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memodelkan sambungan kurva tiga segmen secara piecewise.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam laju kegagalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Implikasi praktis ketiga fase diulas terpisah pada subbab 4D–4E.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menafsirkan laju tetap dan tanpa memori</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian laju kegagalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahwa pada fase useful life umur lampau tidak memperburuk peluang gagal sesaat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam laju kegagalan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menafsirkan laju tetap dan tanpa memori: h(t) = λ konstan (eksponensial).</li>
+    <li>Menunjukkan bahwa pada fase useful life umur lampau tidak memperburuk peluang gagal sesaat.</li>
+    <li>Contoh acuan: Pada resistor elektronik fase stabil, unit berumur 2.000 jam memiliki laju gagal sama dengan unit baru.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam laju kegagalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>h(t) = λ konstan (eksponensial) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pastikan data lapangan tidak menunjukkan tren keausan sebelum mengasumsikan λ tetap.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi h(t) = λ konstan (eksponensial) sesuai konteks menafsirkan laju tetap dan tanpa memori.</li>
+    <li>Jalankan tahap hitung: Pastikan data lapangan tidak menunjukkan tren keausan sebelum mengasumsikan λ tetap.</li>
+    <li>Uji silang hasil numerik: Pada resistor elektronik fase stabil, unit berumur 2.000 jam memiliki laju gagal sama dengan unit baru.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada resistor elektronik fase stabil, unit berumur 2.000 jam memiliki laju gagal sama dengan unit baru.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa penggantian preventif tidak berguna bagi komponen ber-λ tetap?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini laju kegagalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penafsiran laju konstan satu komponen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung peluang hidup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam laju kegagalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memuluskan transisi ke Bab 5 (Keandalan dengan Laju Tetap).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung peluang hidup</h3></summary>
+  <summary><h3>E. Strategi menghadapi fase keausan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung peluang hidup secara tepat dalam rangkaian laju kegagalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung peluang hidup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memanfaatkan kenaikan h(t) untuk menetapkan jadwal penggantian preventif optimal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung peluang hidup dalam laju kegagalan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Strategi menghadapi fase keausan: h(t) meningkat ⇒ jadwalkan penggantian sebelum puncak aus.</li>
+    <li>Memanfaatkan kenaikan h(t) untuk menetapkan jadwal penggantian preventif optimal.</li>
+    <li>Contoh acuan: Sabuk transmisi mesin dengan β=3 diganti berkala setiap 4.000 jam sebelum laju gagal melonjak.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menghitung peluang hidup sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung peluang hidup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di laju kegagalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>h(t) meningkat ⇒ jadwalkan penggantian sebelum puncak aus (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menghitung peluang hidup diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan biaya penggantian terencana dengan kerugian akibat mogok mendadak.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menghitung peluang hidup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi h(t) meningkat ⇒ jadwalkan penggantian sebelum puncak aus sesuai konteks strategi menghadapi fase keausan.</li>
+    <li>Jalankan tahap hitung: Bandingkan biaya penggantian terencana dengan kerugian akibat mogok mendadak.</li>
+    <li>Uji silang hasil numerik: Sabuk transmisi mesin dengan β=3 diganti berkala setiap 4.000 jam sebelum laju gagal melonjak.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menghitung peluang hidup dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada latihan menghitung peluang hidup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Sabuk transmisi mesin dengan β=3 diganti berkala setiap 4.000 jam sebelum laju gagal melonjak.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menghitung peluang hidup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menghitung peluang hidup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Kapan inspeksi kondisi lebih hemat daripada penggantian berbasis waktu?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam laju kegagalan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan rumus optimasi interval perawatan penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menghitung peluang hidup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menghitung peluang hidup sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menghitung peluang hidup rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam laju kegagalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa umur pakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian laju kegagalan. Pada akhir subbab, pembaca sanggup membedakan memeriksa umur pakai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam laju kegagalan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa umur pakai dalam laju kegagalan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa umur pakai, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (memeriksa umur pakai) diurai lebih dulu, sebab kekeliruan pada laju kegagalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa umur pakai.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa umur pakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang laju kegagalan yang memuat memeriksa umur pakai: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa umur pakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa umur pakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa umur pakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam laju kegagalan. Ruang subbab sebelumnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung peluang hidup" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal laju kegagalan untuk dipakai pada bab berikutnya, "Keandalan dengan laju tetap". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa umur pakai ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menutup Bab 4 sebelum pembahasan khusus model eksponensial Bab 5.</p>
 
   </details>
 
@@ -1015,229 +877,210 @@
 <details>
 <summary><h2>Bab 5: Keandalan dengan laju tetap</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui bentuk eksponensial; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keandalan dengan laju tetap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sifat lengkap model eksponensial: sifat tanpa memori (memoryless), konversi satuan waktu, dan nilai B10 life. Rujukan: <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>; <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Bentuk eksponensial</h3></summary>
+  <summary><h3>A. Rumus inti R(t) = e^{-λt}</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bentuk eksponensial secara tepat dalam rangkaian keandalan dengan laju tetap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok bentuk eksponensial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung keandalan langsung dari laju gagal konstan dan lama misi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bentuk eksponensial dalam keandalan dengan laju tetap</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus inti R(t) = e^{-λt}: R(t) = exp(-λ · t).</li>
+    <li>Menghitung keandalan langsung dari laju gagal konstan dan lama misi.</li>
+    <li>Contoh acuan: Untuk λ = 0,0005/jam: R(500) = 0,7788, R(1.000) = 0,6065, dan R(2.000) = 0,3679.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bentuk eksponensial dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — bentuk eksponensial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan dengan laju tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R(t) = exp(-λ · t) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bentuk eksponensial bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan satuan λ dan t saling meniadakan (jam⁻¹ × jam).</p>
   <ul>
-    <li>Tulis ulang soal bentuk eksponensial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi R(t) = exp(-λ · t) sesuai konteks rumus inti r(t) = e^{-λt}.</li>
+    <li>Jalankan tahap hitung: Pastikan satuan λ dan t saling meniadakan (jam⁻¹ × jam).</li>
+    <li>Uji silang hasil numerik: Untuk λ = 0,0005/jam: R(500) = 0,7788, R(1.000) = 0,6065, dan R(2.000) = 0,3679.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keandalan dengan laju tetap diambil kasus yang memuat bentuk eksponensial, lalu bentuk eksponensial dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Untuk λ = 0,0005/jam: R(500) = 0,7788, R(1.000) = 0,6065, dan R(2.000) = 0,3679.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bentuk eksponensial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bentuk eksponensial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung keandalan pada t = 250 jam.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keandalan dengan laju tetap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus untuk laju gagal tetap tanpa efek penuaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bentuk eksponensial meletakkan bekal bagi seluruh rangkaian keandalan dengan laju tetap. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan keandalan dengan laju tetap dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada bentuk eksponensial, kekeliruan khas pembaca adalah tertukar antara bentuk eksponensial dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Sifat khas tanpa memori dibuktikan pada subbab 5B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Sifat tanpa memori (memoryless property)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian keandalan dengan laju tetap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan peluang bertahan tambahan s jam tidak bergantung pada lama pakai sebelumnya t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam keandalan dengan laju tetap</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Sifat tanpa memori (memoryless property): P(T &gt; t + s | T &gt; t) = P(T &gt; s) = e^{-λs}.</li>
+    <li>Membuktikan peluang bertahan tambahan s jam tidak bergantung pada lama pakai sebelumnya t.</li>
+    <li>Contoh acuan: R(1.500 | sudah hidup 1.000) = 0,4724 / 0,6065 = 0,7788 = R(500).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan dengan laju tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(T di atas  t + s | T di atas  t) = P(T di atas  s) = e^{-λs} (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Gunakan definisi peluang bersyarat R(t+s)/R(t) untuk menyederhanakan eksponen.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi P(T &gt; t + s | T &gt; t) = P(T &gt; s) = e^{-λs} sesuai konteks sifat tanpa memori (memoryless property).</li>
+    <li>Jalankan tahap hitung: Gunakan definisi peluang bersyarat R(t+s)/R(t) untuk menyederhanakan eksponen.</li>
+    <li>Uji silang hasil numerik: R(1.500 | sudah hidup 1.000) = 0,4724 / 0,6065 = 0,7788 = R(500).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keandalan dengan laju tetap yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>R(1.500 | sudah hidup 1.000) = 0,4724 / 0,6065 = 0,7788 = R(500).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Jelaskan akibat sifat ini terhadap nilai jual komponen bekas ber-λ tetap.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan dengan laju tetap. Ruang subbab sebelumnya ("Bentuk eksponensial") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak berlaku pada Weibull (β ≠ 1) maupun distribusi normal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bentuk eksponensial" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Diperkuat melalui konversi satuan waktu laju gagal di 5C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Konversi satuan λ (FIT, tahun, jam)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian keandalan dengan laju tetap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyeragamkan satuan laju gagal per jam, per tahun, dan Failures In Time (FIT).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam keandalan dengan laju tetap</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Konversi satuan λ (FIT, tahun, jam): 1 FIT = 10^{-9} gagal/jam; 1 thn ≈ 8.760 jam.</li>
+    <li>Menyeragamkan satuan laju gagal per jam, per tahun, dan Failures In Time (FIT).</li>
+    <li>Contoh acuan: Laju 500 FIT setara 5×10⁻⁷ gagal/jam atau 0,00438 gagal per tahun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keandalan dengan laju tetap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>1 FIT = 10^{-9} gagal/jam; 1 thn ≈ 8.760 jam (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Kalikan atau bagi λ dengan faktor konversi waktu sebelum memasukkan ke exp(-λt).</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi 1 FIT = 10^{-9} gagal/jam; 1 thn ≈ 8.760 jam sesuai konteks konversi satuan λ (fit, tahun, jam).</li>
+    <li>Jalankan tahap hitung: Kalikan atau bagi λ dengan faktor konversi waktu sebelum memasukkan ke exp(-λt).</li>
+    <li>Uji silang hasil numerik: Laju 500 FIT setara 5×10⁻⁷ gagal/jam atau 0,00438 gagal per tahun.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keandalan dengan laju tetap yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Laju 500 FIT setara 5×10⁻⁷ gagal/jam atau 0,00438 gagal per tahun.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Konversikan λ = 0,002 gagal/bulan ke satuan per jam (30 hari/bulan).</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keandalan dengan laju tetap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada keseragaman unit tanpa melibatkan siklus kerja intermiten.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membuka perhitungan target waktu misi B-life pada 5D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menghitung umur keandalan B_p (B10 life)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian keandalan dengan laju tetap. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan dengan laju tetap.</p>
+  <p>Menemukan waktu misi t ketika tepat p% populasi komponen telah gagal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam keandalan dengan laju tetap</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menghitung umur keandalan B_p (B10 life): t_p = -ln(1 - p) / λ.</li>
+    <li>Menemukan waktu misi t ketika tepat p% populasi komponen telah gagal.</li>
+    <li>Contoh acuan: Dengan λ=0,0005/jam, B10 life = -ln(0,90)/0,0005 = 210,7 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan dengan laju tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>t_p = -ln(1 - p) / λ (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan p = 0,10 (R = 0,90) untuk memperoleh nilai B10 life standar industri.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi t_p = -ln(1 - p) / λ sesuai konteks menghitung umur keandalan b_p (b10 life).</li>
+    <li>Jalankan tahap hitung: Gunakan p = 0,10 (R = 0,90) untuk memperoleh nilai B10 life standar industri.</li>
+    <li>Uji silang hasil numerik: Dengan λ=0,0005/jam, B10 life = -ln(0,90)/0,0005 = 210,7 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dengan λ=0,0005/jam, B10 life = -ln(0,90)/0,0005 = 210,7 jam.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung B5 life (saat R = 0,95) untuk komponen yang sama.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keandalan dengan laju tetap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dikhususkan untuk model laju tetap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Diterapkan pada contoh pemilihan komponen tunggal di 5E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa umur pakai</h3></summary>
+  <summary><h3>E. Aturan praktis e^{-x} ≈ 1 - x untuk misi pendek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian keandalan dengan laju tetap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa umur pakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperkirakan peluang gagal cepat ketika perkalian λt sangat kecil (&lt; 0,1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa umur pakai dalam keandalan dengan laju tetap</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Aturan praktis e^{-x} ≈ 1 - x untuk misi pendek: λt &lt; 0,1 ⇒ F(t) ≈ λt dan R(t) ≈ 1 - λt.</li>
+    <li>Memperkirakan peluang gagal cepat ketika perkalian λt sangat kecil (&lt; 0,1).</li>
+    <li>Contoh acuan: Untuk λ=0,0005 dan t=100 jam (λt=0,05): aproksimasi F≈5,00% mendekati nilai eksak 4,88%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa umur pakai, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — memeriksa umur pakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keandalan dengan laju tetap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>λt di bawah  0,1 ⇒ F(t) ≈ λt dan R(t) ≈ 1 - λt (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa umur pakai.</p>
+  <p>Gunakan aproksimasi linear hanya pada misi berisiko rendah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa umur pakai, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi λt &lt; 0,1 ⇒ F(t) ≈ λt dan R(t) ≈ 1 - λt sesuai konteks aturan praktis e^{-x} ≈ 1 - x untuk misi pendek.</li>
+    <li>Jalankan tahap hitung: Gunakan aproksimasi linear hanya pada misi berisiko rendah.</li>
+    <li>Uji silang hasil numerik: Untuk λ=0,0005 dan t=100 jam (λt=0,05): aproksimasi F≈5,00% mendekati nilai eksak 4,88%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keandalan dengan laju tetap yang memuat memeriksa umur pakai: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada memeriksa umur pakai baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Untuk λ=0,0005 dan t=100 jam (λt=0,05): aproksimasi F≈5,00% mendekati nilai eksak 4,88%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa umur pakai diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa umur pakai, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa besar galat bila aturan ini dipaksakan pada λt = 0,50?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan dengan laju tetap. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 5 sebelum masuk ke ukuran rata-rata MTTF di Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keandalan dengan laju tetap untuk dipakai pada bab berikutnya, "Umur pakai rata-rata". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Aproksimasi ini sering dipakai pada taksiran cepat Bab 15.</p>
 
   </details>
 
@@ -1246,229 +1089,210 @@
 <details>
 <summary><h2>Bab 6: Umur pakai rata-rata</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui hubungan dengan laju; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan umur pakai rata-rata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menurunkan Mean Time To Failure (MTTF), umur median, dan pembedaan MTTF terhadap MTBF. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Hubungan dengan laju</h3></summary>
+  <summary><h3>A. Definisi umum MTTF sebagai integral R(t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan dengan laju secara tepat dalam rangkaian umur pakai rata-rata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hubungan dengan laju dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung harapan waktu hidup dari luas total di bawah kurva keandalan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hubungan dengan laju dalam umur pakai rata-rata</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Definisi umum MTTF sebagai integral R(t): MTTF = E[T] = ∫_0^∞ R(t) dt.</li>
+    <li>Menghitung harapan waktu hidup dari luas total di bawah kurva keandalan.</li>
+    <li>Contoh acuan: Untuk eksponensial λ=0,0005/jam, MTTF = 1 / 0,0005 = 2.000 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hubungan dengan laju, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (hubungan dengan laju) diurai lebih dulu, sebab kekeliruan pada umur pakai rata-rata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>MTTF = E[T] = ∫_0^∞ R(t) dt (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hubungan dengan laju.</p>
+  <p>Evaluasi integral tentu dari nol sampai tak hingga.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hubungan dengan laju, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi MTTF = E[T] = ∫_0^∞ R(t) dt sesuai konteks definisi umum mttf sebagai integral r(t).</li>
+    <li>Jalankan tahap hitung: Evaluasi integral tentu dari nol sampai tak hingga.</li>
+    <li>Uji silang hasil numerik: Untuk eksponensial λ=0,0005/jam, MTTF = 1 / 0,0005 = 2.000 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang umur pakai rata-rata yang memuat hubungan dengan laju: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada hubungan dengan laju baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Untuk eksponensial λ=0,0005/jam, MTTF = 1 / 0,0005 = 2.000 jam.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hubungan dengan laju diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hubungan dengan laju, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Jelaskan mengapa luas di bawah R(t) sama dengan nilai harapan waktu hidup.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam umur pakai rata-rata. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus komponen tak diperbaiki (gagal sekali lalu dibuang).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hubungan dengan laju meletakkan bekal bagi seluruh rangkaian umur pakai rata-rata. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hubungan dengan laju ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Pembedaan terhadap MTBF diulas langsung di subbab 6B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Perbedaan MTTF versus MTBF</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian umur pakai rata-rata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memisahkan umur rata-rata komponen sekali pakai dari jarak antargagal sistem yang diperbaiki.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam umur pakai rata-rata</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perbedaan MTTF versus MTBF: MTBF = MTTF + MTTR.</li>
+    <li>Memisahkan umur rata-rata komponen sekali pakai dari jarak antargagal sistem yang diperbaiki.</li>
+    <li>Contoh acuan: Pompa dengan MTTF=1.000 jam dan waktu perbaikan MTTR=20 jam memiliki MTBF = 1.020 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di umur pakai rata-rata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>MTBF = MTTF + MTTR (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Gunakan MTTF untuk lampu/chip dan MTBF untuk pompa/server yang diservis.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi MTBF = MTTF + MTTR sesuai konteks perbedaan mttf versus mtbf.</li>
+    <li>Jalankan tahap hitung: Gunakan MTTF untuk lampu/chip dan MTBF untuk pompa/server yang diservis.</li>
+    <li>Uji silang hasil numerik: Pompa dengan MTTF=1.000 jam dan waktu perbaikan MTTR=20 jam memiliki MTBF = 1.020 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang umur pakai rata-rata yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pompa dengan MTTF=1.000 jam dan waktu perbaikan MTTR=20 jam memiliki MTBF = 1.020 jam.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa istilah MTBF keliru dipakai pada sekering listrik sekali putus?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam umur pakai rata-rata. Ruang subbab sebelumnya ("Hubungan dengan laju") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas distribusi waktu perbaikan MTTR secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan dengan laju" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Fakta bahwa R(MTTF) bukan 50% dibahas pada subbab 6C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Mengapa R(MTTF) hanya 36,8% pada eksponensial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian umur pakai rata-rata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Meluruskan kesalahpahaman bahwa separuh komponen masih hidup saat mencapai MTTF.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam umur pakai rata-rata</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengapa R(MTTF) hanya 36,8% pada eksponensial: R(MTTF) = e^{-1} ≈ 0,3679.</li>
+    <li>Meluruskan kesalahpahaman bahwa separuh komponen masih hidup saat mencapai MTTF.</li>
+    <li>Contoh acuan: Pada λ=0,0005/jam, hanya 36,79% komponen bertahan melampaui 2.000 jam; sisanya 63,21% sudah gagal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam umur pakai rata-rata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R(MTTF) = e^{-1} ≈ 0,3679 (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan t_med = 0,693 × MTTF terhadap MTTF penuh.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi R(MTTF) = e^{-1} ≈ 0,3679 sesuai konteks mengapa r(mttf) hanya 36,8% pada eksponensial.</li>
+    <li>Jalankan tahap hitung: Bandingkan t_med = 0,693 × MTTF terhadap MTTF penuh.</li>
+    <li>Uji silang hasil numerik: Pada λ=0,0005/jam, hanya 36,79% komponen bertahan melampaui 2.000 jam; sisanya 63,21% sudah gagal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada λ=0,0005/jam, hanya 36,79% komponen bertahan melampaui 2.000 jam; sisanya 63,21% sudah gagal.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung berapa persen populasi yang sudah gagal pada 0,5 × MTTF.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam umur pakai rata-rata. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada distribusi eksponensial yang miring ke kanan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Perbandingan numerik MTTF dan median dilanjutkan di 6D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. MTTF pada distribusi Weibull</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian umur pakai rata-rata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan fungsi Gamma untuk menghitung rata-rata umur komponen aus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam umur pakai rata-rata</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>MTTF pada distribusi Weibull: MTTF_Weib = η · Γ(1 + 1/β).</li>
+    <li>Menggunakan fungsi Gamma untuk menghitung rata-rata umur komponen aus.</li>
+    <li>Contoh acuan: Untuk β=2 dan η=1.000 jam, Γ(1,5) ≈ 0,8862 sehingga MTTF ≈ 886,2 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada umur pakai rata-rata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>MTTF_Weib = η · Γ(1 + 1/β) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Cari nilai fungsi Gamma berdasarkan parameter bentuk β.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi MTTF_Weib = η · Γ(1 + 1/β) sesuai konteks mttf pada distribusi weibull.</li>
+    <li>Jalankan tahap hitung: Cari nilai fungsi Gamma berdasarkan parameter bentuk β.</li>
+    <li>Uji silang hasil numerik: Untuk β=2 dan η=1.000 jam, Γ(1,5) ≈ 0,8862 sehingga MTTF ≈ 886,2 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Untuk β=2 dan η=1.000 jam, Γ(1,5) ≈ 0,8862 sehingga MTTF ≈ 886,2 jam.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tentukan MTTF jika β=1 dan bandingkan terhadap eksponensial.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam umur pakai rata-rata. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup rumus eksak tanpa penurunan integral Gamma.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam umur pakai rata-rata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ditutup dengan ukuran ketersediaan (availability) dasar di 6E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Ketersediaan intrinsik (availability)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian umur pakai rata-rata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung rasio waktu sistem aktif terhadap total waktu siklus operasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam umur pakai rata-rata</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Ketersediaan intrinsik (availability): A_i = MTTF / (MTTF + MTTR).</li>
+    <li>Menghitung rasio waktu sistem aktif terhadap total waktu siklus operasi.</li>
+    <li>Contoh acuan: Dengan MTTF=1.000 jam dan MTTR=20 jam, ketersediaan A_i = 1.000/1.020 = 98,04%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada umur pakai rata-rata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>A_i = MTTF / (MTTF + MTTR) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Substitusikan rata-rata waktu hidup dan rata-rata waktu perbaikan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi A_i = MTTF / (MTTF + MTTR) sesuai konteks ketersediaan intrinsik (availability).</li>
+    <li>Jalankan tahap hitung: Substitusikan rata-rata waktu hidup dan rata-rata waktu perbaikan.</li>
+    <li>Uji silang hasil numerik: Dengan MTTF=1.000 jam dan MTTR=20 jam, ketersediaan A_i = 1.000/1.020 = 98,04%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang umur pakai rata-rata yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Dengan MTTF=1.000 jam dan MTTR=20 jam, ketersediaan A_i = 1.000/1.020 = 98,04%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa MTTR maksimum agar availability mencapai minimal 99%?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam umur pakai rata-rata. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup availability intrinsik tanpa waktu tunggu logistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal umur pakai rata-rata untuk dipakai pada bab berikutnya, "Keandalan pada selang waktu". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 6 menuju perhitungan selang waktu pada Bab 7.</p>
 
   </details>
 
@@ -1477,269 +1301,210 @@
 <details>
 <summary><h2>Bab 7: Keandalan pada selang waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keandalan pada selang waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung peluang kegagalan di dalam selang [t_1, t_2] dan peluang bertahan bersyarat. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Peluang gagal dalam selang [t_1, t_2]</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian keandalan pada selang waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung selisih keandalan ujung awal dan akhir interval waktu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam keandalan pada selang waktu</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Peluang gagal dalam selang [t_1, t_2]: P(t_1 &lt; T ≤ t_2) = R(t_1) - R(t_2).</li>
+    <li>Menghitung selisih keandalan ujung awal dan akhir interval waktu.</li>
+    <li>Contoh acuan: Pada λ=0,0005/jam, peluang gagal antara 500–1.500 jam adalah 0,7788 - 0,4724 = 0,3064.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan pada selang waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(t_1 di bawah  T ≤ t_2) = R(t_1) - R(t_2) (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pastikan tanda urutan benar agar peluang tetap positif.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi P(t_1 &lt; T ≤ t_2) = R(t_1) - R(t_2) sesuai konteks peluang gagal dalam selang [t_1, t_2].</li>
+    <li>Jalankan tahap hitung: Pastikan tanda urutan benar agar peluang tetap positif.</li>
+    <li>Uji silang hasil numerik: Pada λ=0,0005/jam, peluang gagal antara 500–1.500 jam adalah 0,7788 - 0,4724 = 0,3064.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada λ=0,0005/jam, peluang gagal antara 500–1.500 jam adalah 0,7788 - 0,4724 = 0,3064.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung peluang gagal pada selang [0, 500] dan [1.500, ∞).</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan pada selang waktu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada satu interval waktu kontinu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian keandalan pada selang waktu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Diterapkan untuk peluang bertahan bersyarat pada 7B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Keandalan misi bersyarat R(t_0 + Δt | t_0)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian keandalan pada selang waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menilai peluang bertahan tambahan Δt jam bagi unit yang sudah lolos usia t_0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam keandalan pada selang waktu</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Keandalan misi bersyarat R(t_0 + Δt | t_0): R(Δt | t_0) = R(t_0 + Δt) / R(t_0).</li>
+    <li>Menilai peluang bertahan tambahan Δt jam bagi unit yang sudah lolos usia t_0.</li>
+    <li>Contoh acuan: Jika komponen sudah hidup 1.000 jam, peluang bertahan 500 jam lagi pada λ tetap adalah 0,7788.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada keandalan pada selang waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R(Δt | t_0) = R(t_0 + Δt) / R(t_0) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bagi keandalan total pada akhir misi dengan keandalan pada awal misi baru.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi R(Δt | t_0) = R(t_0 + Δt) / R(t_0) sesuai konteks keandalan misi bersyarat r(t_0 + δt | t_0).</li>
+    <li>Jalankan tahap hitung: Bagi keandalan total pada akhir misi dengan keandalan pada awal misi baru.</li>
+    <li>Uji silang hasil numerik: Jika komponen sudah hidup 1.000 jam, peluang bertahan 500 jam lagi pada λ tetap adalah 0,7788.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika komponen sudah hidup 1.000 jam, peluang bertahan 500 jam lagi pada λ tetap adalah 0,7788.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa nilai ini lebih kecil dari R(500) bila komponen mengalami keausan (Weibull β&gt;1)?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan pada selang waktu. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bentuk umum berlaku bagi semua distribusi kontinu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Diterapkan untuk menentukan garansi selisih waktu di 7C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Aplikasi burn-in untuk meningkatkan R misi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian keandalan pada selang waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan bagaimana pengujian awal t_b menyaring komponen cacat bayi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam keandalan pada selang waktu</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Aplikasi burn-in untuk meningkatkan R misi: Pilih t_b sehingga R(t_m | t_b) meningkat.</li>
+    <li>Menjelaskan bagaimana pengujian awal t_b menyaring komponen cacat bayi.</li>
+    <li>Contoh acuan: Untuk komponen elektronik ber-β=0,5, burn-in 100 jam menaikkan peluang lolos garansi 1 tahun secara signifikan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada keandalan pada selang waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pilih t_b sehingga R(t_m | t_b) meningkat (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Uji nilai R bersyarat hanya relevan bila h(t) menurun (β &lt; 1).</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Pilih t_b sehingga R(t_m | t_b) meningkat sesuai konteks aplikasi burn-in untuk meningkatkan r misi.</li>
+    <li>Jalankan tahap hitung: Uji nilai R bersyarat hanya relevan bila h(t) menurun (β &lt; 1).</li>
+    <li>Uji silang hasil numerik: Untuk komponen elektronik ber-β=0,5, burn-in 100 jam menaikkan peluang lolos garansi 1 tahun secara signifikan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keandalan pada selang waktu diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Untuk komponen elektronik ber-β=0,5, burn-in 100 jam menaikkan peluang lolos garansi 1 tahun secara signifikan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa burn-in justru merugikan bila diterapkan pada komponen aus (β &gt; 1)?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan pada selang waktu. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menghitung biaya listrik dan ruang uji burn-in.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan keandalan pada selang waktu dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membantu perencanaan jumlah kegagalan per periode di 7D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menaksir jumlah unit gagal dalam selang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian keandalan pada selang waktu. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan pada selang waktu.</p>
+  <p>Mengalikan ukuran populasi N dengan peluang gagal pada interval [t_1, t_2].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam keandalan pada selang waktu</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menaksir jumlah unit gagal dalam selang: E[Gagal] = N · [R(t_1) - R(t_2)].</li>
+    <li>Mengalikan ukuran populasi N dengan peluang gagal pada interval [t_1, t_2].</li>
+    <li>Contoh acuan: Dari 1.000 unit pada λ=0,0005/jam, diperkirakan 306 unit gagal antara jam 500–1.500.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keandalan pada selang waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E[Gagal] = N · [R(t_1) - R(t_2)] (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Gunakan untuk merencanakan stok suku cadang dan tim teknisi bulanan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi E[Gagal] = N · [R(t_1) - R(t_2)] sesuai konteks menaksir jumlah unit gagal dalam selang.</li>
+    <li>Jalankan tahap hitung: Gunakan untuk merencanakan stok suku cadang dan tim teknisi bulanan.</li>
+    <li>Uji silang hasil numerik: Dari 1.000 unit pada λ=0,0005/jam, diperkirakan 306 unit gagal antara jam 500–1.500.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keandalan pada selang waktu yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Dari 1.000 unit pada λ=0,0005/jam, diperkirakan 306 unit gagal antara jam 500–1.500.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung ekspektasi unit gagal pada 500 jam pertama.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keandalan pada selang waktu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengasumsikan seluruh unit mulai bekerja serentak dan independen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung peluang hidup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ringkasan pembagian selang waktu disajikan di 7E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung peluang hidup</h3></summary>
+  <summary><h3>E. Rekapitulasi evaluasi multi-selang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung peluang hidup secara tepat dalam rangkaian keandalan pada selang waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menghitung peluang hidup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memverifikasi bahwa jumlah peluang seluruh selang partisi sama dengan 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung peluang hidup dalam keandalan pada selang waktu</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Rekapitulasi evaluasi multi-selang: Σ P(selang_i) = 1,00.</li>
+    <li>Memverifikasi bahwa jumlah peluang seluruh selang partisi sama dengan 1.</li>
+    <li>Contoh acuan: Uji partisi [0,500] + [500,1.500] + [1.500,∞) = 0,2212 + 0,3064 + 0,4724 = 1,0000.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung peluang hidup, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung peluang hidup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keandalan pada selang waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Σ P(selang_i) = 1,00 (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung peluang hidup.</p>
+  <p>Gunakan identitas ini untuk mengecek hitungan manual.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung peluang hidup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Σ P(selang_i) = 1,00 sesuai konteks rekapitulasi evaluasi multi-selang.</li>
+    <li>Jalankan tahap hitung: Gunakan identitas ini untuk mengecek hitungan manual.</li>
+    <li>Uji silang hasil numerik: Uji partisi [0,500] + [500,1.500] + [1.500,∞) = 0,2212 + 0,3064 + 0,4724 = 1,0000.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keandalan pada selang waktu yang memuat latihan menghitung peluang hidup: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada latihan menghitung peluang hidup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Uji partisi [0,500] + [500,1.500] + [1.500,∞) = 0,2212 + 0,3064 + 0,4724 = 1,0000.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung peluang hidup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung peluang hidup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke pengolahan data uji hidup di Bab 8.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keandalan pada selang waktu. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 7 sebelum masuk ke estimasi empiris data lapangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung peluang hidup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung peluang hidup ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa umur pakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian keandalan pada selang waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa umur pakai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa umur pakai dalam keandalan pada selang waktu</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa umur pakai dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memeriksa umur pakai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan pada selang waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa umur pakai bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa umur pakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keandalan pada selang waktu diambil kasus yang memuat memeriksa umur pakai, lalu memeriksa umur pakai dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa umur pakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa umur pakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keandalan pada selang waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung peluang hidup" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keandalan pada selang waktu untuk dipakai pada bab berikutnya, "Data uji hidup". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan keandalan pada selang waktu dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berdampingan langsung dengan konsep data tersensor di Bab 8.</p>
 
   </details>
 
@@ -1748,229 +1513,210 @@
 <details>
 <summary><h2>Bab 8: Data uji hidup</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui mencatat waktu gagal; Contoh data kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan data uji hidup sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Jenis pengujian hidup, data lengkap versus tersensor (censoring), dan penghitungan total jam operasi T_tot. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Mencatat waktu gagal</h3></summary>
+  <summary><h3>A. Perbedaan data lengkap dan data tersensor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat waktu gagal secara tepat dalam rangkaian data uji hidup. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat waktu gagal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami alasan unit yang belum gagal tetap membawa informasi penting dalam uji hidup.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat waktu gagal dalam data uji hidup</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perbedaan data lengkap dan data tersensor: Gagal: t_i eksak; Tersensor: T_i &gt; t_i.</li>
+    <li>Memahami alasan unit yang belum gagal tetap membawa informasi penting dalam uji hidup.</li>
+    <li>Contoh acuan: Dari 10 pompa diuji 1.000 jam, 3 gagal di jam 400, 700, 900 dan 7 masih hidup (tersensor kanan di 1.000).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat waktu gagal sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (mencatat waktu gagal) diurai lebih dulu, sebab kekeliruan pada data uji hidup umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gagal: t_i eksak; Tersensor: T_i di atas  t_i (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat waktu gagal diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Catat status gagal (F) atau bertahan/tersensor (S) pada setiap unit sampel.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat waktu gagal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Gagal: t_i eksak; Tersensor: T_i &gt; t_i sesuai konteks perbedaan data lengkap dan data tersensor.</li>
+    <li>Jalankan tahap hitung: Catat status gagal (F) atau bertahan/tersensor (S) pada setiap unit sampel.</li>
+    <li>Uji silang hasil numerik: Dari 10 pompa diuji 1.000 jam, 3 gagal di jam 400, 700, 900 dan 7 masih hidup (tersensor kanan di 1.000).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat waktu gagal dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada mencatat waktu gagal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dari 10 pompa diuji 1.000 jam, 3 gagal di jam 400, 700, 900 dan 7 masih hidup (tersensor kanan di 1.000).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat waktu gagal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat waktu gagal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa membuang data 7 pompa yang masih hidup membuat estimasi MTTF bias rendah?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data uji hidup. Ruang subbab berikutnya ("Contoh data kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada penyensoran kanan (right censoring).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencatat waktu gagal meletakkan bekal bagi seluruh rangkaian data uji hidup. Ke depan, hasilnya diteruskan ke "Contoh data kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat waktu gagal sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat waktu gagal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam data uji hidup. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghitung total waktu uji T_tot dilanjutkan di 8B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh data kecil</h3></summary>
+  <summary><h3>B. Menghitung total waktu uji T_tot</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh data kecil secara tepat dalam rangkaian data uji hidup. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh data kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjumlahkan jam hidup seluruh unit gagal maupun unit yang belum gagal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh data kecil dalam data uji hidup</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menghitung total waktu uji T_tot: T_tot = Σ t_gagal + Σ t_tersensor.</li>
+    <li>Menjumlahkan jam hidup seluruh unit gagal maupun unit yang belum gagal.</li>
+    <li>Contoh acuan: Pada contoh 8A: T_tot = (400+700+900) + 7×1.000 = 9.000 jam operasi total.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh data kecil, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — contoh data kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di data uji hidup, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>T_tot = Σ t_gagal + Σ t_tersensor (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh data kecil.</p>
+  <p>Tambahkan seluruh waktu hingga gagal serta waktu henti uji bagi unit selamat.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh data kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi T_tot = Σ t_gagal + Σ t_tersensor sesuai konteks menghitung total waktu uji t_tot.</li>
+    <li>Jalankan tahap hitung: Tambahkan seluruh waktu hingga gagal serta waktu henti uji bagi unit selamat.</li>
+    <li>Uji silang hasil numerik: Pada contoh 8A: T_tot = (400+700+900) + 7×1.000 = 9.000 jam operasi total.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data uji hidup yang memuat contoh data kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada contoh data kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada contoh 8A: T_tot = (400+700+900) + 7×1.000 = 9.000 jam operasi total.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh data kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh data kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung T_tot jika pengujian dihentikan di jam ke-800 (2 gagal, 8 tersensor).</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data uji hidup. Ruang subbab sebelumnya ("Mencatat waktu gagal") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengasumsikan seluruh unit diuji di bawah kondisi beban serupa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat waktu gagal" sebagai bekal masuk; tanpa bekal itu, contoh data kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan untuk estimasi MLE laju gagal di subbab 8C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Estimator MLE laju gagal λ̂</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian data uji hidup. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam data uji hidup.</p>
+  <p>Membagi jumlah kegagalan teramati r dengan total jam operasi T_tot.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam data uji hidup</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Estimator MLE laju gagal λ̂: λ̂ = r / T_tot ; MTTF̂ = T_tot / r.</li>
+    <li>Membagi jumlah kegagalan teramati r dengan total jam operasi T_tot.</li>
+    <li>Contoh acuan: Dengan r=3 gagal dan T_tot=6.000 jam, λ̂ = 0,00050/jam dan MTTF̂ = 2.000 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data uji hidup. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>λ̂ = r / T_tot ; MTTF̂ = T_tot / r (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Gunakan formula ini saat mengasumsikan sebaran eksponensial.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi λ̂ = r / T_tot ; MTTF̂ = T_tot / r sesuai konteks estimator mle laju gagal λ̂.</li>
+    <li>Jalankan tahap hitung: Gunakan formula ini saat mengasumsikan sebaran eksponensial.</li>
+    <li>Uji silang hasil numerik: Dengan r=3 gagal dan T_tot=6.000 jam, λ̂ = 0,00050/jam dan MTTF̂ = 2.000 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data uji hidup yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Dengan r=3 gagal dan T_tot=6.000 jam, λ̂ = 0,00050/jam dan MTTF̂ = 2.000 jam.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung λ̂ untuk r=5 gagal dalam total 20.000 jam operasi.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data uji hidup. Ruang subbab sebelumnya ("Contoh data kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan fungsi likelihood secara simbolik penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh data kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Uji jenis penghentian waktu vs jumlah gagal dibahas di 8D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Penyensoran Tipe I vs Tipe II</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian data uji hidup. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan uji yang berhenti pada batas waktu tetap versus pada jumlah kegagalan tetap.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam data uji hidup</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penyensoran Tipe I vs Tipe II: Tipe I: waktu t_0 tetap; Tipe II: jumlah gagal r tetap.</li>
+    <li>Membedakan uji yang berhenti pada batas waktu tetap versus pada jumlah kegagalan tetap.</li>
+    <li>Contoh acuan: Menghentikan uji tepat di 1.000 jam adalah Tipe I; menunggu sampai tepat 5 unit rusak adalah Tipe II.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data uji hidup. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tipe I: waktu t_0 tetap; Tipe II: jumlah gagal r tetap (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pilih Tipe I bila jadwal rilis produk ketat, dan Tipe II bila butuh presisi statistik pasti.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Tipe I: waktu t_0 tetap; Tipe II: jumlah gagal r tetap sesuai konteks penyensoran tipe i vs tipe ii.</li>
+    <li>Jalankan tahap hitung: Pilih Tipe I bila jadwal rilis produk ketat, dan Tipe II bila butuh presisi statistik pasti.</li>
+    <li>Uji silang hasil numerik: Menghentikan uji tepat di 1.000 jam adalah Tipe I; menunggu sampai tepat 5 unit rusak adalah Tipe II.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data uji hidup diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menghentikan uji tepat di 1.000 jam adalah Tipe I; menunggu sampai tepat 5 unit rusak adalah Tipe II.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apa risiko utama uji Tipe I pada komponen sangat andal?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini data uji hidup dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membatasi bahasan pada rancangan uji laboratorium standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan data uji hidup dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengarah ke penyusunan tabel keandalan empiris pada Bab 9.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa umur pakai</h3></summary>
+  <summary><h3>E. Pencatatan uji dengan penggantian unit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian data uji hidup. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa umur pakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyederhanakan perhitungan T_tot saat unit rusak langsung diganti unit baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa umur pakai dalam data uji hidup</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pencatatan uji dengan penggantian unit: T_tot = N × t_uji (jika langsung diganti).</li>
+    <li>Menyederhanakan perhitungan T_tot saat unit rusak langsung diganti unit baru.</li>
+    <li>Contoh acuan: Sepuluh bangku uji berjalan 500 jam penuh dengan penggantian otomatis memberi T_tot = 5.000 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa umur pakai dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa umur pakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di data uji hidup, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>T_tot = N × t_uji (jika langsung diganti) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa umur pakai bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan waktu ganti sangat singkat sehingga dapat diabaikan.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa umur pakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi T_tot = N × t_uji (jika langsung diganti) sesuai konteks pencatatan uji dengan penggantian unit.</li>
+    <li>Jalankan tahap hitung: Pastikan waktu ganti sangat singkat sehingga dapat diabaikan.</li>
+    <li>Uji silang hasil numerik: Sepuluh bangku uji berjalan 500 jam penuh dengan penggantian otomatis memberi T_tot = 5.000 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data uji hidup diambil kasus yang memuat memeriksa umur pakai, lalu memeriksa umur pakai dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Sepuluh bangku uji berjalan 500 jam penuh dengan penggantian otomatis memberi T_tot = 5.000 jam.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa umur pakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa umur pakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke penyusunan tabel keandalan di Bab 9.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data uji hidup. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 8 sebelum masuk ke penyajian tabel empiris.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal data uji hidup untuk dipakai pada bab berikutnya, "Tabel keandalan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan data uji hidup dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Data T_tot dan r langsung dipakai pada Bab 9 dan Bab 10.</p>
 
   </details>
 
@@ -1979,220 +1725,210 @@
 <details>
 <summary><h2>Bab 9: Tabel keandalan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui kolom waktu; Kolom peluang hidup; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel keandalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyusun tabel keandalan empiris (life table) untuk data lapangan yang terbagi dalam kelas waktu. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Kolom waktu</h3></summary>
+  <summary><h3>A. Anatomi kolom tabel keandalan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom waktu secara tepat dalam rangkaian tabel keandalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom waktu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengatur interval waktu, jumlah awal n_i, gagal d_i, estimasi R̂, dan ĥ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom waktu dalam tabel keandalan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Anatomi kolom tabel keandalan: R̂_i = R̂_{i-1} × (1 - d_i / n_i).</li>
+    <li>Mengatur interval waktu, jumlah awal n_i, gagal d_i, estimasi R̂, dan ĥ.</li>
+    <li>Contoh acuan: Jika 100 unit memulai interval [0,200] dan 8 gagal, maka peluang bertahan interval 1 adalah 92/100 = 0,92.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom waktu, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — kolom waktu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel keandalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R̂_i = R̂_{i-1} × (1 - d_i / n_i) (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom waktu.</p>
+  <p>Susun baris berurutan secara kronologis dari interval pertama.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi R̂_i = R̂_{i-1} × (1 - d_i / n_i) sesuai konteks anatomi kolom tabel keandalan.</li>
+    <li>Jalankan tahap hitung: Susun baris berurutan secara kronologis dari interval pertama.</li>
+    <li>Uji silang hasil numerik: Jika 100 unit memulai interval [0,200] dan 8 gagal, maka peluang bertahan interval 1 adalah 92/100 = 0,92.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel keandalan yang memuat kolom waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada kolom waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika 100 unit memulai interval [0,200] dan 8 gagal, maka peluang bertahan interval 1 adalah 92/100 = 0,92.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung R̂_2 apabila 92 unit masuk interval [200,400] dan 10 gagal.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel keandalan. Ruang subbab berikutnya ("Kolom peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk data berkelompok tanpa penarikan unit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom waktu meletakkan bekal bagi seluruh rangkaian tabel keandalan. Ke depan, hasilnya diteruskan ke "Kolom peluang hidup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Penyesuaian jika ada unit tersensor di tengah disajikan di 9B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom peluang hidup</h3></summary>
+  <summary><h3>B. Penyesuaian unit tersensor di tengah interval</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom peluang hidup secara tepat dalam rangkaian tabel keandalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom peluang hidup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan pendekatan aktuaria n_i* = n_i - 0,5·c_i bagi unit keluar sebelum akhir interval.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom peluang hidup dalam tabel keandalan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penyesuaian unit tersensor di tengah interval: n_i* = n_i - (c_i / 2).</li>
+    <li>Menggunakan pendekatan aktuaria n_i* = n_i - 0,5·c_i bagi unit keluar sebelum akhir interval.</li>
+    <li>Contoh acuan: Masuk 50 unit, keluar tersensor 6, gagal 4: n_i* = 47 sehingga peluang gagal interval ≈ 4/47 = 0,0851.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom peluang hidup dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — kolom peluang hidup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel keandalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>n_i* = n_i - (c_i / 2) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom peluang hidup bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Kurangi setengah jumlah unit tersensor agar penyebut tidak bias.</p>
   <ul>
-    <li>Tulis ulang soal kolom peluang hidup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi n_i* = n_i - (c_i / 2) sesuai konteks penyesuaian unit tersensor di tengah interval.</li>
+    <li>Jalankan tahap hitung: Kurangi setengah jumlah unit tersensor agar penyebut tidak bias.</li>
+    <li>Uji silang hasil numerik: Masuk 50 unit, keluar tersensor 6, gagal 4: n_i* = 47 sehingga peluang gagal interval ≈ 4/47 = 0,0851.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel keandalan diambil kasus yang memuat kolom peluang hidup, lalu kolom peluang hidup dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Masuk 50 unit, keluar tersensor 6, gagal 4: n_i* = 47 sehingga peluang gagal interval ≈ 4/47 = 0,0851.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom peluang hidup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom peluang hidup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bandingkan hasil bila c_i salah dikurangkan penuh (4/44).</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel keandalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom waktu") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengasumsikan penarikan unit tersebar merata sepanjang interval.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom waktu" sebagai bekal masuk; tanpa bekal itu, kolom peluang hidup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel keandalan dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghitung laju gagal empiris interval dilanjutkan di 9C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>C. Menghitung laju gagal empiris ĥ_i</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel keandalan. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel keandalan.</p>
+  <p>Membagi proporsi gagal dengan lebar waktu interval Δt.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel keandalan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menghitung laju gagal empiris ĥ_i: ĥ_i = d_i / (n_i* · Δt).</li>
+    <li>Membagi proporsi gagal dengan lebar waktu interval Δt.</li>
+    <li>Contoh acuan: Jika 8 dari 100 unit gagal dalam lebar 200 jam, maka ĥ_1 = 8 / 20.000 = 0,0004 gagal/jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel keandalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ĥ_i = d_i / (n_i* · Δt) (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan ĥ_i untuk mendeteksi secara visual apakah komponen sedang aus.</p>
   <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi ĥ_i = d_i / (n_i* · Δt) sesuai konteks menghitung laju gagal empiris ĥ_i.</li>
+    <li>Jalankan tahap hitung: Gunakan ĥ_i untuk mendeteksi secara visual apakah komponen sedang aus.</li>
+    <li>Uji silang hasil numerik: Jika 8 dari 100 unit gagal dalam lebar 200 jam, maka ĥ_1 = 8 / 20.000 = 0,0004 gagal/jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel keandalan diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika 8 dari 100 unit gagal dalam lebar 200 jam, maka ĥ_1 = 8 / 20.000 = 0,0004 gagal/jam.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tafsirkan artinya bila ĥ naik dari 0,0004 ke 0,0009 pada interval berikutnya.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel keandalan. Ruang subbab sebelumnya ("Kolom peluang hidup") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sensitif terhadap pemilihan lebar interval Δt.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom peluang hidup" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel keandalan dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Diterapkan pada contoh lengkap lima baris di 9D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Menyusun tabel 4 interval lengkap</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel keandalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkai nilai R̂, F̂, dan ĥ dalam satu lembar ringkasan audit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel keandalan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menyusun tabel 4 interval lengkap: R̂_k + F̂_k = 1 di setiap baris.</li>
+    <li>Merangkai nilai R̂, F̂, dan ĥ dalam satu lembar ringkasan audit.</li>
+    <li>Contoh acuan: Dari 100 unit awal dengan gagal berturut-turut 5, 6, 8, 10, keandalan akhir baris ke-4 adalah 0,71.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel keandalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R̂_k + F̂_k = 1 di setiap baris (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa monoton turun kolom R̂ dan jumlah d_i ≤ n_0.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi R̂_k + F̂_k = 1 di setiap baris sesuai konteks menyusun tabel 4 interval lengkap.</li>
+    <li>Jalankan tahap hitung: Periksa monoton turun kolom R̂ dan jumlah d_i ≤ n_0.</li>
+    <li>Uji silang hasil numerik: Dari 100 unit awal dengan gagal berturut-turut 5, 6, 8, 10, keandalan akhir baris ke-4 adalah 0,71.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel keandalan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Dari 100 unit awal dengan gagal berturut-turut 5, 6, 8, 10, keandalan akhir baris ke-4 adalah 0,71.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lengkapi kolom F̂ dan ĥ bila tiap interval selebar 100 jam.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel keandalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pembuatan pita kepercayaan grafis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel keandalan dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berlanjut ke pembacaan cepat tren tabel pada 9E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Validasi visual tren tabel hidup</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tabel keandalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membaca pola laju gagal datar, turun, atau naik dari deret ĥ_i.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam tabel keandalan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Validasi visual tren tabel hidup: ĥ naik → Weibull β &gt; 1; ĥ datar → eksponensial.</li>
+    <li>Membaca pola laju gagal datar, turun, atau naik dari deret ĥ_i.</li>
+    <li>Contoh acuan: Deret ĥ: 0,0002 → 0,0003 → 0,0006 → 0,0012 jelas mengindikasikan fase keausan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel keandalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ĥ naik → Weibull β di atas  1; ĥ datar → eksponensial (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan grafik batang ĥ_i sebagai langkah awal pemilihan model parametrik.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi ĥ naik → Weibull β &gt; 1; ĥ datar → eksponensial sesuai konteks validasi visual tren tabel hidup.</li>
+    <li>Jalankan tahap hitung: Gunakan grafik batang ĥ_i sebagai langkah awal pemilihan model parametrik.</li>
+    <li>Uji silang hasil numerik: Deret ĥ: 0,0002 → 0,0003 → 0,0006 → 0,0012 jelas mengindikasikan fase keausan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Deret ĥ: 0,0002 → 0,0003 → 0,0006 → 0,0012 jelas mengindikasikan fase keausan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke penaksiran dari data terbatas pada Bab 10.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel keandalan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 9 sebelum isu sampel kecil di Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel keandalan untuk dipakai pada bab berikutnya, "Penaksiran dari data terbatas". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menjadi pijakan validasi model pada Bab 10.</p>
 
   </details>
 
@@ -2201,269 +1937,210 @@
 <details>
 <summary><h2>Bab 10: Penaksiran dari data terbatas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penaksiran dari data terbatas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung estimasi keandalan saat jumlah sampel atau jumlah kegagalan sangat kecil (termasuk nol kegagalan). Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Ketidakpastian estimasi titik pada sampel kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penaksiran dari data terbatas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyadari lebarnya selang kesalahan apabila hanya 3–5 komponen yang rusak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam penaksiran dari data terbatas</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ketidakpastian estimasi titik pada sampel kecil: Makin kecil r, makin lebar selang kepercayaan.</li>
+    <li>Menyadari lebarnya selang kesalahan apabila hanya 3–5 komponen yang rusak.</li>
+    <li>Contoh acuan: Dua kegagalan dalam 1.000 jam secara titik memberi λ̂=0,002, namun batas atas 90% jauh lebih tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada penaksiran dari data terbatas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Makin kecil r, makin lebar selang kepercayaan (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Sajikan selalu estimasi batas bawah konservatif di samping estimasi titik.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Makin kecil r, makin lebar selang kepercayaan sesuai konteks ketidakpastian estimasi titik pada sampel kecil.</li>
+    <li>Jalankan tahap hitung: Sajikan selalu estimasi batas bawah konservatif di samping estimasi titik.</li>
+    <li>Uji silang hasil numerik: Dua kegagalan dalam 1.000 jam secara titik memberi λ̂=0,002, namun batas atas 90% jauh lebih tinggi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dua kegagalan dalam 1.000 jam secara titik memberi λ̂=0,002, namun batas atas 90% jauh lebih tinggi.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa keputusan keselamatan dilarang hanya mengandalkan estimasi titik dari r=1?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penaksiran dari data terbatas. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan tabel kuantil chi-square penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian penaksiran dari data terbatas. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Penanganan kasus khusus nol kegagalan dibahas di 10B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Kasus nol kegagalan (zero-failure bound)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penaksiran dari data terbatas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung batas bawah keandalan memakai distribusi binomial atau chi-square.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam penaksiran dari data terbatas</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kasus nol kegagalan (zero-failure bound): R_bawah = (1 - CL)^{1 / N}.</li>
+    <li>Menghitung batas bawah keandalan memakai distribusi binomial atau chi-square.</li>
+    <li>Contoh acuan: Pada N=20 unit lulus penuh uji misi dengan keyakinan 90%, batas bawah R ≥ (0,10)^{1/20} = 0,8913.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penaksiran dari data terbatas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R_bawah = (1 - CL)^{1 / N} (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Gunakan rumus ini ketika seluruh N sampel lulus uji tanpa satu pun gagal.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi R_bawah = (1 - CL)^{1 / N} sesuai konteks kasus nol kegagalan (zero-failure bound).</li>
+    <li>Jalankan tahap hitung: Gunakan rumus ini ketika seluruh N sampel lulus uji tanpa satu pun gagal.</li>
+    <li>Uji silang hasil numerik: Pada N=20 unit lulus penuh uji misi dengan keyakinan 90%, batas bawah R ≥ (0,10)^{1/20} = 0,8913.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penaksiran dari data terbatas yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada N=20 unit lulus penuh uji misi dengan keyakinan 90%, batas bawah R ≥ (0,10)^{1/20} = 0,8913.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa unit N yang harus lulus tanpa gagal untuk menjamin R ≥ 0,95 di keyakinan 90%?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini penaksiran dari data terbatas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup uji lulus-gagal tanpa kerusakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Diterapkan pada batas atas laju gagal λ di 10C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Batas atas laju gagal λ_atas (keyakinan 90%)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penaksiran dari data terbatas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan estimasi konservatif λ maksimum menggunakan faktor χ².</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam penaksiran dari data terbatas</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Batas atas laju gagal λ_atas (keyakinan 90%): λ_atas = χ²_{α, 2r+2} / (2 · T_tot).</li>
+    <li>Menentukan estimasi konservatif λ maksimum menggunakan faktor χ².</li>
+    <li>Contoh acuan: Bila r=0 dalam T_tot=10.000 jam, batas atas λ pada keyakinan 90% adalah 4,605/20.000 = 0,00023/jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penaksiran dari data terbatas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>λ_atas = χ²_{α, 2r+2} / (2 · T_tot) (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Untuk r=0 dan keyakinan 90%, gunakan nilai χ²_{0,10; 2} ≈ 4,605.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi λ_atas = χ²_{α, 2r+2} / (2 · T_tot) sesuai konteks batas atas laju gagal λ_atas (keyakinan 90%).</li>
+    <li>Jalankan tahap hitung: Untuk r=0 dan keyakinan 90%, gunakan nilai χ²_{0,10; 2} ≈ 4,605.</li>
+    <li>Uji silang hasil numerik: Bila r=0 dalam T_tot=10.000 jam, batas atas λ pada keyakinan 90% adalah 4,605/20.000 = 0,00023/jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bila r=0 dalam T_tot=10.000 jam, batas atas λ pada keyakinan 90% adalah 4,605/20.000 = 0,00023/jam.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung batas bawah MTTF konservatif dari hasil λ_atas tersebut.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penaksiran dari data terbatas. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada asumsi eksponensial laju konstan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Diperbandingkan dengan uji percepatan di 10D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menghitung ukuran sampel minimum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian penaksiran dari data terbatas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merencanakan jumlah unit uji agar target keandalan dapat dibuktikan secara statistik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam penaksiran dari data terbatas</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung ukuran sampel minimum: N = ln(1 - CL) / ln(R_target).</li>
+    <li>Merencanakan jumlah unit uji agar target keandalan dapat dibuktikan secara statistik.</li>
+    <li>Contoh acuan: Untuk membuktikan R ≥ 0,90 pada CL=95% tanpa gagal, dibutuhkan N = ln(0,05)/ln(0,90) ≈ 29 unit.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penaksiran dari data terbatas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>N = ln(1 - CL) / ln(R_target) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Naikkan N apabila anggaran waktu uji terbatas.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi N = ln(1 - CL) / ln(R_target) sesuai konteks menghitung ukuran sampel minimum.</li>
+    <li>Jalankan tahap hitung: Naikkan N apabila anggaran waktu uji terbatas.</li>
+    <li>Uji silang hasil numerik: Untuk membuktikan R ≥ 0,90 pada CL=95% tanpa gagal, dibutuhkan N = ln(0,05)/ln(0,90) ≈ 29 unit.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Untuk membuktikan R ≥ 0,90 pada CL=95% tanpa gagal, dibutuhkan N = ln(0,05)/ln(0,90) ≈ 29 unit.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bandingkan jumlah unit untuk CL=90% versus CL=95%.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini penaksiran dari data terbatas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi tidak ada kegagalan selama pengujian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung peluang hidup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 10 dengan batasan uji dipercepat di 10E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung peluang hidup</h3></summary>
+  <summary><h3>E. Pengantar accelerated life testing (ALT)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung peluang hidup secara tepat dalam rangkaian penaksiran dari data terbatas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menghitung peluang hidup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami cara mempercepat kemunculan gagal memakai suhu atau tegangan tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung peluang hidup dalam penaksiran dari data terbatas</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengantar accelerated life testing (ALT): Beban tinggi → mempercepat waktu gagal.</li>
+    <li>Memahami cara mempercepat kemunculan gagal memakai suhu atau tegangan tinggi.</li>
+    <li>Contoh acuan: Menjalankan chip pada 125°C selama 500 jam dapat setara ribuan jam kerja di suhu ruang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menghitung peluang hidup dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (latihan menghitung peluang hidup) diurai lebih dulu, sebab kekeliruan pada penaksiran dari data terbatas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Beban tinggi → mempercepat waktu gagal (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menghitung peluang hidup bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Selalu catat model ekstrapolasi beban sebelum menarik kesimpulan kondisi normal.</p>
   <ul>
-    <li>Tulis ulang soal latihan menghitung peluang hidup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Beban tinggi → mempercepat waktu gagal sesuai konteks pengantar accelerated life testing (alt).</li>
+    <li>Jalankan tahap hitung: Selalu catat model ekstrapolasi beban sebelum menarik kesimpulan kondisi normal.</li>
+    <li>Uji silang hasil numerik: Menjalankan chip pada 125°C selama 500 jam dapat setara ribuan jam kerja di suhu ruang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penaksiran dari data terbatas diambil kasus yang memuat latihan menghitung peluang hidup, lalu latihan menghitung peluang hidup dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menjalankan chip pada 125°C selama 500 jam dapat setara ribuan jam kerja di suhu ruang.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menghitung peluang hidup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menghitung peluang hidup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke enam kesalahan umum keandalan pada Bab 11.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penaksiran dari data terbatas. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya pengantar konseptual tanpa regresi Arrhenius.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung peluang hidup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan penaksiran dari data terbatas dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menghitung peluang hidup, kekeliruan khas pembaca adalah tertukar antara latihan menghitung peluang hidup dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa umur pakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian penaksiran dari data terbatas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa umur pakai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa umur pakai dalam penaksiran dari data terbatas</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa umur pakai dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — memeriksa umur pakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penaksiran dari data terbatas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa umur pakai bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa umur pakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penaksiran dari data terbatas diambil kasus yang memuat memeriksa umur pakai, lalu memeriksa umur pakai dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa umur pakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa umur pakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penaksiran dari data terbatas. Ruang subbab sebelumnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung peluang hidup" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penaksiran dari data terbatas untuk dipakai pada bab berikutnya, "Kesalahan umum keandalan komponen". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan penaksiran dari data terbatas dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 10 menuju audit kesalahan umum di Bab 11.</p>
 
   </details>
 
@@ -2472,227 +2149,251 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum keandalan komponen</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui mencampur peluang gagal dan hidup; Salah satuan waktu; Mengabaikan pemakaian; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum keandalan komponen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Enam kekeliruan teknis paling lazim dalam pemodelan dan penaksiran keandalan. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Mencampur peluang gagal dan hidup</h3></summary>
+  <summary><h3>A. Menganggap R(MTTF) sama dengan 50%</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur peluang gagal dan hidup secara tepat dalam rangkaian kesalahan umum keandalan komponen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencampur peluang gagal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Meluruskan anggapan bahwa separuh unit masih hidup tepat pada umur rata-rata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencampur peluang gagal dalam kesalahan umum keandalan komponen</li>
-    <li>Pokok hidup pada subbab ini</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menganggap R(MTTF) sama dengan 50%: Eksponensial: R(MTTF) = 36,8% (bukan 50%).</li>
+    <li>Meluruskan anggapan bahwa separuh unit masih hidup tepat pada umur rata-rata.</li>
+    <li>Contoh acuan: Pada MTTF=2.000 jam, median baru berada di 1.386 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencampur peluang gagal dan hidup sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — mencampur peluang gagal; hidup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum keandalan komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Eksponensial: R(MTTF) = 36,8% (bukan 50%) (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencampur peluang gagal dan hidup diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pisahkan jelas antara rata-rata (MTTF) dan nilai tengah (median).</p>
   <ul>
-    <li>Berangkat dari definisi mencampur peluang gagal dan hidup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Eksponensial: R(MTTF) = 36,8% (bukan 50%) sesuai konteks menganggap r(mttf) sama dengan 50%.</li>
+    <li>Jalankan tahap hitung: Pisahkan jelas antara rata-rata (MTTF) dan nilai tengah (median).</li>
+    <li>Uji silang hasil numerik: Pada MTTF=2.000 jam, median baru berada di 1.386 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencampur peluang gagal dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada mencampur peluang gagal dan hidup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada MTTF=2.000 jam, median baru berada di 1.386 jam.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencampur peluang gagal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencampur peluang gagal dan hidup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berapa persen unit yang masih bertahan pada 2×MTTF?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum keandalan komponen. Ruang subbab berikutnya ("Salah satuan waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus meluruskan bias distribusi eksponensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencampur peluang gagal dan hidup meletakkan bekal bagi seluruh rangkaian kesalahan umum keandalan komponen. Ke depan, hasilnya diteruskan ke "Salah satuan waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencampur peluang gagal dan hidup sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencampur peluang gagal dan hidup rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum keandalan komponen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Melengkapi kesalahan asumsi λ tetap pada subbab 11B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah satuan waktu</h3></summary>
+  <summary><h3>B. Memakai model eksponensial untuk barang aus</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah satuan waktu secara tepat dalam rangkaian kesalahan umum keandalan komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah satuan waktu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencegah prediksi berlebihan pada komponen mekanis ber-β &gt; 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah satuan waktu dalam kesalahan umum keandalan komponen</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Memakai model eksponensial untuk barang aus: Cek tren h(t) sebelum memilih e^{-λt}.</li>
+    <li>Mencegah prediksi berlebihan pada komponen mekanis ber-β &gt; 1.</li>
+    <li>Contoh acuan: Bantalan roda yang makin sering rusak di atas 50.000 km tidak boleh dimodelkan dengan laju gagal konstan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah satuan waktu sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — salah satuan waktu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum keandalan komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cek tren h(t) sebelum memilih e^{-λt} (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah satuan waktu diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan Weibull atau normal bila keausan jelas terlihat.</p>
   <ul>
-    <li>Berangkat dari definisi salah satuan waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Cek tren h(t) sebelum memilih e^{-λt} sesuai konteks memakai model eksponensial untuk barang aus.</li>
+    <li>Jalankan tahap hitung: Gunakan Weibull atau normal bila keausan jelas terlihat.</li>
+    <li>Uji silang hasil numerik: Bantalan roda yang makin sering rusak di atas 50.000 km tidak boleh dimodelkan dengan laju gagal konstan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah satuan waktu dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada salah satuan waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Bantalan roda yang makin sering rusak di atas 50.000 km tidak boleh dimodelkan dengan laju gagal konstan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah satuan waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah satuan waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apa akibatnya jika manajer perawatan salah memakai λ tetap pada sabuk mesin?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum keandalan komponen. Ruang subbab sebelumnya ("Mencampur peluang gagal dan hidup") dan subbab berikutnya ("Mengabaikan pemakaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengaudit kesalahan pemilihan sebaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur peluang gagal dan hidup" sebagai bekal masuk; tanpa bekal itu, salah satuan waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengabaikan pemakaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah satuan waktu sebagai bahan mentahnya.</p>
+  <p>Berlanjut ke kekeliruan satuan waktu di 11C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mengabaikan pemakaian</h3></summary>
+  <summary><h3>C. Ketidakcocokan satuan waktu λ dan t</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan pemakaian secara tepat dalam rangkaian kesalahan umum keandalan komponen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengabaikan pemakaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencegah salah hitung akibat mencampur gagal/tahun dengan misi dalam jam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengabaikan pemakaian dalam kesalahan umum keandalan komponen</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Ketidakcocokan satuan waktu λ dan t: Konversi dulu: λ(jam⁻¹) × t(jam).</li>
+    <li>Mencegah salah hitung akibat mencampur gagal/tahun dengan misi dalam jam.</li>
+    <li>Contoh acuan: Memasukkan λ=0,05/tahun langsung dengan t=500 jam menghasilkan e^{-25} ≈ 0 (keliru besar!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengabaikan pemakaian dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — mengabaikan pemakaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum keandalan komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Konversi dulu: λ(jam⁻¹) × t(jam) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengabaikan pemakaian bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa pembatalan satuan dimensi sebelum menghitung exp(-λt).</p>
   <ul>
-    <li>Tulis ulang soal mengabaikan pemakaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Konversi dulu: λ(jam⁻¹) × t(jam) sesuai konteks ketidakcocokan satuan waktu λ dan t.</li>
+    <li>Jalankan tahap hitung: Periksa pembatalan satuan dimensi sebelum menghitung exp(-λt).</li>
+    <li>Uji silang hasil numerik: Memasukkan λ=0,05/tahun langsung dengan t=500 jam menghasilkan e^{-25} ≈ 0 (keliru besar!).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum keandalan komponen diambil kasus yang memuat mengabaikan pemakaian, lalu mengabaikan pemakaian dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Memasukkan λ=0,05/tahun langsung dengan t=500 jam menghasilkan e^{-25} ≈ 0 (keliru besar!).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengabaikan pemakaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengabaikan pemakaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Ubah λ=0,05/tahun menjadi satuan per jam terlebih dahulu.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum keandalan komponen. Ruang subbab sebelumnya ("Salah satuan waktu") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada konsistensi dimensi waktu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah satuan waktu" sebagai bekal masuk; tanpa bekal itu, mengabaikan pemakaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum keandalan komponen dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyoroti pembuangan data tersensor di 11D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Membuang data unit yang belum gagal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum keandalan komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghindari bias rendah akibat hanya menghitung rata-rata dari unit yang sudah rusak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum keandalan komponen</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Membuang data unit yang belum gagal: Sertakan t_tersensor ke dalam T_tot.</li>
+    <li>Menghindari bias rendah akibat hanya menghitung rata-rata dari unit yang sudah rusak.</li>
+    <li>Contoh acuan: Membuang 7 unit yang hidup 1.000 jam memangkas T_tot dari 9.000 menjadi 2.000 jam — salah 4,5× lipat!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum keandalan komponen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sertakan t_tersensor ke dalam T_tot (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan formula MLE r / T_tot yang menghargai seluruh jam operasi.</p>
   <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Sertakan t_tersensor ke dalam T_tot sesuai konteks membuang data unit yang belum gagal.</li>
+    <li>Jalankan tahap hitung: Gunakan formula MLE r / T_tot yang menghargai seluruh jam operasi.</li>
+    <li>Uji silang hasil numerik: Membuang 7 unit yang hidup 1.000 jam memangkas T_tot dari 9.000 menjadi 2.000 jam — salah 4,5× lipat!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Membuang 7 unit yang hidup 1.000 jam memangkas T_tot dari 9.000 menjadi 2.000 jam — salah 4,5× lipat!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Jelaskan dampak kesalahan ini terhadap biaya garansi perusahaan.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum keandalan komponen. Ruang subbab sebelumnya ("Mengabaikan pemakaian") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada seluruh pengumpulan data lapangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan pemakaian" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
+  <p>Kesalahan mengira R sistem seri rata-rata dibahas di 11E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa umur pakai</h3></summary>
+  <summary><h3>E. Mengira keandalan seri adalah rata-rata</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian kesalahan umum keandalan komponen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa umur pakai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan sistem seri selalu lebih lemah daripada komponen terlemahnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa umur pakai dalam kesalahan umum keandalan komponen</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mengira keandalan seri adalah rata-rata: R_seri = Π R_i ≤ min(R_i).</li>
+    <li>Membuktikan sistem seri selalu lebih lemah daripada komponen terlemahnya.</li>
+    <li>Contoh acuan: Tiga komponen seri (0,90; 0,95; 0,98) memberi R_seri = 0,8379, lebih rendah dari 0,90.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa umur pakai dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — memeriksa umur pakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum keandalan komponen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>R_seri = Π R_i ≤ min(R_i) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa umur pakai bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Kalikan seluruh keandalan komponen yang disusun seri.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa umur pakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi R_seri = Π R_i ≤ min(R_i) sesuai konteks mengira keandalan seri adalah rata-rata.</li>
+    <li>Jalankan tahap hitung: Kalikan seluruh keandalan komponen yang disusun seri.</li>
+    <li>Uji silang hasil numerik: Tiga komponen seri (0,90; 0,95; 0,98) memberi R_seri = 0,8379, lebih rendah dari 0,90.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum keandalan komponen diambil kasus yang memuat memeriksa umur pakai, lalu memeriksa umur pakai dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Tiga komponen seri (0,90; 0,95; 0,98) memberi R_seri = 0,8379, lebih rendah dari 0,90.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa umur pakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa umur pakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung R_seri untuk 10 komponen masing-masing R=0,95.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum keandalan komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengasumsikan kegagalan antarkomponen saling independen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum keandalan komponen untuk dipakai pada bab berikutnya, "Latihan fungsi keandalan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum keandalan komponen dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyoroti kesalahan paralel di 11F.</p>
 
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa umur pakai, kekeliruan khas pembaca adalah tertukar antara memeriksa umur pakai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Menjumlahkan peluang gagal pada paralel</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghindari nilai peluang &gt; 1 atau keliru pada konfigurasi cadangan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menjumlahkan peluang gagal pada paralel: R_par = 1 - Π (1 - R_i).</li>
+    <li>Menghindari nilai peluang &gt; 1 atau keliru pada konfigurasi cadangan.</li>
+    <li>Contoh acuan: Dua pompa paralel R=0,90 memberi R_par = 1 - (0,10)^2 = 0,99 (bukan 1,80).</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>R_par = 1 - Π (1 - R_i) (Ebeling, 2019).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kalikan peluang gagal tiap cabang lalu kurangkan dari 1.</p>
+  <ul>
+    <li>Gunakan relasi R_par = 1 - Π (1 - R_i) sesuai konteks menjumlahkan peluang gagal pada paralel.</li>
+    <li>Jalankan tahap hitung: Kalikan peluang gagal tiap cabang lalu kurangkan dari 1.</li>
+    <li>Uji silang hasil numerik: Dua pompa paralel R=0,90 memberi R_par = 1 - (0,10)^2 = 0,99 (bukan 1,80).</li>
+  </ul>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua pompa paralel R=0,90 memberi R_par = 1 - (0,10)^2 = 0,99 (bukan 1,80).</p>
+  <ul>
+    <li>Lanjut ke latihan fungsi keandalan di Bab 12.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
+  </ul>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 11 sebelum sesi latihan numerik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Disambung langsung oleh soal terhitung Bab 12–13.</p>
 
   </details>
 
@@ -2701,229 +2402,210 @@
 <details>
 <summary><h2>Bab 12: Latihan fungsi keandalan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui soal satu waktu; Soal dua waktu; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan fungsi keandalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan langkah demi langkah evaluasi R(t), F(t), B10 life, dan peluang selang waktu. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal satu waktu</h3></summary>
+  <summary><h3>A. Latihan R(t) dan F(t) eksponensial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal satu waktu secara tepat dalam rangkaian latihan fungsi keandalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal satu waktu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung R(1.000) dan F(1.000) untuk λ = 0,0005/jam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal satu waktu dalam latihan fungsi keandalan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Latihan R(t) dan F(t) eksponensial: R(1.000) = e^{-0,5}; F = 1 - R.</li>
+    <li>Menghitung R(1.000) dan F(1.000) untuk λ = 0,0005/jam.</li>
+    <li>Contoh acuan: Diperoleh R(1.000) = 0,6065 dan F(1.000) = 0,3935.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal satu waktu sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (soal satu waktu) diurai lebih dulu, sebab kekeliruan pada latihan fungsi keandalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R(1.000) = e^{-0,5}; F = 1 - R (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal satu waktu diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung eksponen -λt lalu evaluasi e^{-x} empat desimal.</p>
   <ul>
-    <li>Berangkat dari definisi soal satu waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi R(1.000) = e^{-0,5}; F = 1 - R sesuai konteks latihan r(t) dan f(t) eksponensial.</li>
+    <li>Jalankan tahap hitung: Hitung eksponen -λt lalu evaluasi e^{-x} empat desimal.</li>
+    <li>Uji silang hasil numerik: Diperoleh R(1.000) = 0,6065 dan F(1.000) = 0,3935.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal satu waktu dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada soal satu waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Diperoleh R(1.000) = 0,6065 dan F(1.000) = 0,3935.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal satu waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal satu waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung ulang bila λ turun separuh menjadi 0,00025/jam.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan fungsi keandalan. Ruang subbab berikutnya ("Soal dua waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus latihan model eksponensial satu komponen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal satu waktu meletakkan bekal bagi seluruh rangkaian latihan fungsi keandalan. Ke depan, hasilnya diteruskan ke "Soal dua waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal satu waktu sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal satu waktu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan fungsi keandalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Dilanjutkan ke latihan sifat tanpa memori pada 12B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal dua waktu</h3></summary>
+  <summary><h3>B. Latihan peluang bersyarat tanpa memori</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua waktu secara tepat dalam rangkaian latihan fungsi keandalan. Pada akhir subbab, pembaca sanggup membedakan soal dua waktu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan fungsi keandalan.</p>
+  <p>Menghitung R(1.500 | 1.000) dan membandingkannya terhadap R(500).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal dua waktu dalam latihan fungsi keandalan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Latihan peluang bersyarat tanpa memori: R(1.500)/R(1.000) = R(500).</li>
+    <li>Menghitung R(1.500 | 1.000) dan membandingkannya terhadap R(500).</li>
+    <li>Contoh acuan: Rasio memberi 0,7788 — identik dengan R(500).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal dua waktu, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (soal dua waktu) diurai lebih dulu, sebab kekeliruan pada latihan fungsi keandalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R(1.500)/R(1.000) = R(500) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal dua waktu.</p>
+  <p>Hitung rasio kedua eksponensial secara langsung.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal dua waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi R(1.500)/R(1.000) = R(500) sesuai konteks latihan peluang bersyarat tanpa memori.</li>
+    <li>Jalankan tahap hitung: Hitung rasio kedua eksponensial secara langsung.</li>
+    <li>Uji silang hasil numerik: Rasio memberi 0,7788 — identik dengan R(500).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan fungsi keandalan yang memuat soal dua waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada soal dua waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Rasio memberi 0,7788 — identik dengan R(500).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal dua waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal dua waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Apakah kesetaraan ini tetap berlaku jika β = 2?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan fungsi keandalan. Ruang subbab sebelumnya ("Soal satu waktu") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membandingkan pada satu pasangan waktu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal satu waktu" sebagai bekal masuk; tanpa bekal itu, soal dua waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berlanjut ke latihan Weibull di 12C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Latihan Weibull dua parameter</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan fungsi keandalan. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan fungsi keandalan.</p>
+  <p>Menghitung R(500) dan h(500) untuk β=2 dan η=1.000 jam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan fungsi keandalan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Latihan Weibull dua parameter: R(500)=e^{-0,25}; h(500)=(2/1.000)(0,5).</li>
+    <li>Menghitung R(500) dan h(500) untuk β=2 dan η=1.000 jam.</li>
+    <li>Contoh acuan: Hasil: R(500) = 0,7788 dan h(500) = 0,0010/jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan fungsi keandalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R(500)=e^{-0,25}; h(500)=(2/1.000)(0,5) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
+  <p>Substitusikan rasio t/η sebelum memangkatkan β.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi R(500)=e^{-0,25}; h(500)=(2/1.000)(0,5) sesuai konteks latihan weibull dua parameter.</li>
+    <li>Jalankan tahap hitung: Substitusikan rasio t/η sebelum memangkatkan β.</li>
+    <li>Uji silang hasil numerik: Hasil: R(500) = 0,7788 dan h(500) = 0,0010/jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan fungsi keandalan yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Hasil: R(500) = 0,7788 dan h(500) = 0,0010/jam.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan nilai R(1.000) untuk parameter Weibull sama.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan fungsi keandalan. Ruang subbab sebelumnya ("Soal dua waktu") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menyertakan estimasi parameter grafis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua waktu" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dilanjutkan ke latihan B10 life pada 12D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan target waktu B10 life</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan fungsi keandalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencari waktu misi saat keandalan tepat menyentuh 90%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan fungsi keandalan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Latihan target waktu B10 life: t_B10 = -ln(0,90) / 0,0005.</li>
+    <li>Mencari waktu misi saat keandalan tepat menyentuh 90%.</li>
+    <li>Contoh acuan: Hasil eksak: B10 = 210,7 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan fungsi keandalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>t_B10 = -ln(0,90) / 0,0005 (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ambil logaritma natural 0,90 lalu bagi negatif laju gagal.</p>
   <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi t_B10 = -ln(0,90) / 0,0005 sesuai konteks latihan target waktu b10 life.</li>
+    <li>Jalankan tahap hitung: Ambil logaritma natural 0,90 lalu bagi negatif laju gagal.</li>
+    <li>Uji silang hasil numerik: Hasil eksak: B10 = 210,7 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan fungsi keandalan diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hasil eksak: B10 = 210,7 jam.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung B10 bagi komponen Weibull β=2, η=1.000.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan fungsi keandalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membatasi latihan pada satu tingkat persen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan fungsi keandalan dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pembahasan, kekeliruan khas pembaca adalah tertukar antara pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Rekap audit Bab 12 disajikan di 12E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Audit kunci Bab 12</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan fungsi keandalan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memverifikasi bahwa semua hasil R berada di [0, 1] dan R + F = 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam latihan fungsi keandalan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Audit kunci Bab 12: 0 ≤ R ≤ 1 ; R(t) turun terhadap t.</li>
+    <li>Memverifikasi bahwa semua hasil R berada di [0, 1] dan R + F = 1.</li>
+    <li>Contoh acuan: Urutan sah: 0,7788 &gt; 0,6065 &gt; 0,4724.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan fungsi keandalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>0 ≤ R ≤ 1 ; R(t) turun terhadap t (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan R(500) &gt; R(1.000) &gt; R(1.500).</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi 0 ≤ R ≤ 1 ; R(t) turun terhadap t sesuai konteks audit kunci bab 12.</li>
+    <li>Jalankan tahap hitung: Bandingkan R(500) &gt; R(1.000) &gt; R(1.500).</li>
+    <li>Uji silang hasil numerik: Urutan sah: 0,7788 &gt; 0,6065 &gt; 0,4724.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan fungsi keandalan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Urutan sah: 0,7788 &gt; 0,6065 &gt; 0,4724.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke latihan umur pakai pada Bab 13.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan fungsi keandalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup audit internal Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan fungsi keandalan untuk dipakai pada bab berikutnya, "Latihan umur pakai". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan fungsi keandalan dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjadi pijakan latihan MTTF dan MLE di Bab 13.</p>
 
   </details>
 
@@ -2932,272 +2614,210 @@
 <details>
 <summary><h2>Bab 13: Latihan umur pakai</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui soal laju tetap; Soal data uji; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan umur pakai sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan perhitungan MTTF, median, estimasi MLE data tersensor, dan availability. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal laju tetap</h3></summary>
+  <summary><h3>A. Latihan MTTF dan median eksponensial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal laju tetap secara tepat dalam rangkaian latihan umur pakai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal laju tetap dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung umur rata-rata dan umur median dari λ=0,0005/jam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal laju tetap dalam latihan umur pakai</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Latihan MTTF dan median eksponensial: MTTF = 1/λ ; Median = ln(2)/λ.</li>
+    <li>Menghitung umur rata-rata dan umur median dari λ=0,0005/jam.</li>
+    <li>Contoh acuan: MTTF = 2.000 jam dan median = 1.386,3 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal laju tetap dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (soal laju tetap) diurai lebih dulu, sebab kekeliruan pada latihan umur pakai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>MTTF = 1/λ ; Median = ln(2)/λ (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal laju tetap bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tunjukkan bahwa median tepat 69,3% dari nilai MTTF.</p>
   <ul>
-    <li>Tulis ulang soal soal laju tetap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi MTTF = 1/λ ; Median = ln(2)/λ sesuai konteks latihan mttf dan median eksponensial.</li>
+    <li>Jalankan tahap hitung: Tunjukkan bahwa median tepat 69,3% dari nilai MTTF.</li>
+    <li>Uji silang hasil numerik: MTTF = 2.000 jam dan median = 1.386,3 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan umur pakai diambil kasus yang memuat soal laju tetap, lalu soal laju tetap dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>MTTF = 2.000 jam dan median = 1.386,3 jam.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal laju tetap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal laju tetap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung rasio t_med / MTTF untuk λ = 0,001/jam.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan umur pakai. Ruang subbab berikutnya ("Soal data uji") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan terbatas pada laju konstan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal laju tetap meletakkan bekal bagi seluruh rangkaian latihan umur pakai. Ke depan, hasilnya diteruskan ke "Soal data uji", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan umur pakai dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dilanjutkan ke latihan data tersensor pada 13B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal data uji</h3></summary>
+  <summary><h3>B. Latihan MLE λ̂ dan MTTF̂ tersensor</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data uji secara tepat dalam rangkaian latihan umur pakai. Pada akhir subbab, pembaca sanggup membedakan soal data uji dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan umur pakai.</p>
+  <p>Menghitung estimasi titik dari 3 gagal dengan total waktu 6.000 jam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal data uji dalam latihan umur pakai</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Latihan MLE λ̂ dan MTTF̂ tersensor: λ̂ = 3 / 6.000 ; MTTF̂ = 6.000 / 3.</li>
+    <li>Menghitung estimasi titik dari 3 gagal dengan total waktu 6.000 jam.</li>
+    <li>Contoh acuan: Hasil: λ̂ = 0,00050/jam dan MTTF̂ = 2.000 jam.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal data uji, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal data uji) diurai lebih dulu, sebab kekeliruan pada latihan umur pakai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>λ̂ = 3 / 6.000 ; MTTF̂ = 6.000 / 3 (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal data uji.</p>
+  <p>Pastikan seluruh jam hidup unit selamat ikut dijumlahkan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal data uji, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi λ̂ = 3 / 6.000 ; MTTF̂ = 6.000 / 3 sesuai konteks latihan mle λ̂ dan mttf̂ tersensor.</li>
+    <li>Jalankan tahap hitung: Pastikan seluruh jam hidup unit selamat ikut dijumlahkan.</li>
+    <li>Uji silang hasil numerik: Hasil: λ̂ = 0,00050/jam dan MTTF̂ = 2.000 jam.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan umur pakai yang memuat soal data uji: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada soal data uji baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Hasil: λ̂ = 0,00050/jam dan MTTF̂ = 2.000 jam.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal data uji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal data uji, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung ulang jika muncul 1 kegagalan lagi di jam ke-6.500.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan umur pakai. Ruang subbab sebelumnya ("Soal laju tetap") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup estimasi titik tanpa selang kepercayaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal laju tetap" sebagai bekal masuk; tanpa bekal itu, soal data uji kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal data uji ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Berlanjut ke latihan nol kegagalan di 13C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Latihan batas bawah nol kegagalan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan umur pakai. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan umur pakai.</p>
+  <p>Menghitung batas bawah R untuk N=20 unit lulus tanpa gagal (CL=90%).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan umur pakai</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Latihan batas bawah nol kegagalan: R_bawah = (1 - 0,90)^{1/20}.</li>
+    <li>Menghitung batas bawah R untuk N=20 unit lulus tanpa gagal (CL=90%).</li>
+    <li>Contoh acuan: Hasil: R_bawah = 0,8913 (89,13%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan umur pakai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R_bawah = (1 - 0,90)^{1/20} (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan pangkat 0,05 pada kalkulator ilmiah.</p>
   <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi R_bawah = (1 - 0,90)^{1/20} sesuai konteks latihan batas bawah nol kegagalan.</li>
+    <li>Jalankan tahap hitung: Gunakan pangkat 0,05 pada kalkulator ilmiah.</li>
+    <li>Uji silang hasil numerik: Hasil: R_bawah = 0,8913 (89,13%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan umur pakai diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Hasil: R_bawah = 0,8913 (89,13%).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tentukan R_bawah bila sampel dinaikkan menjadi N=40.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan umur pakai. Ruang subbab sebelumnya ("Soal data uji") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus skenario lulus-gagal tanpa waktu kontinu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data uji" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan umur pakai dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dilanjutkan ke latihan availability pada 13D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan availability sistem perbaikan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan umur pakai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung A_i dari MTTF=1.000 jam dan MTTR=20 jam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan umur pakai</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Latihan availability sistem perbaikan: A_i = 1.000 / (1.000 + 20).</li>
+    <li>Menghitung A_i dari MTTF=1.000 jam dan MTTR=20 jam.</li>
+    <li>Contoh acuan: Hasil: A_i = 98,04%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan umur pakai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>A_i = 1.000 / (1.000 + 20) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
+  <p>Nyatakan hasilnya dalam persentase dua desimal.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi A_i = 1.000 / (1.000 + 20) sesuai konteks latihan availability sistem perbaikan.</li>
+    <li>Jalankan tahap hitung: Nyatakan hasilnya dalam persentase dua desimal.</li>
+    <li>Uji silang hasil numerik: Hasil: A_i = 98,04%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan umur pakai yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Hasil: A_i = 98,04%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung perkiraan jam downtime dalam setahun (8.760 jam).</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan umur pakai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan waktu tunggu suku cadang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung peluang hidup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Rekap audit Bab 13 disajikan di 13E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung peluang hidup</h3></summary>
+  <summary><h3>E. Audit kunci Bab 13</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung peluang hidup secara tepat dalam rangkaian latihan umur pakai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menghitung peluang hidup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memeriksa konsistensi hubungan 1/λ̂ = MTTF̂ dan batas A_i &lt; 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung peluang hidup dalam latihan umur pakai</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Audit kunci Bab 13: Uji balik perkalian λ̂ × MTTF̂ = 1.</li>
+    <li>Memeriksa konsistensi hubungan 1/λ̂ = MTTF̂ dan batas A_i &lt; 1.</li>
+    <li>Contoh acuan: Seluruh latihan Bab 13 lulus uji konsistensi matematis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung peluang hidup, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — latihan menghitung peluang hidup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan umur pakai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Uji balik perkalian λ̂ × MTTF̂ = 1 (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung peluang hidup.</p>
+  <p>Verifikasi semua jawaban berada pada satuan jam yang seragam.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung peluang hidup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Uji balik perkalian λ̂ × MTTF̂ = 1 sesuai konteks audit kunci bab 13.</li>
+    <li>Jalankan tahap hitung: Verifikasi semua jawaban berada pada satuan jam yang seragam.</li>
+    <li>Uji silang hasil numerik: Seluruh latihan Bab 13 lulus uji konsistensi matematis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan umur pakai yang memuat latihan menghitung peluang hidup: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada latihan menghitung peluang hidup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Seluruh latihan Bab 13 lulus uji konsistensi matematis.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung peluang hidup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung peluang hidup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke soal cerita penggantian lampu di Bab 14.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan umur pakai. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 13 sebelum aplikasi praktis Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menghitung peluang hidup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung peluang hidup ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (reliabilitas RBD seri AND paralel redundansi dan Weibull beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa umur pakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian latihan umur pakai. Pada akhir subbab, pembaca sanggup membedakan memeriksa umur pakai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan umur pakai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa umur pakai dalam latihan umur pakai</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa umur pakai sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa umur pakai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan umur pakai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa umur pakai diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa umur pakai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa umur pakai dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa umur pakai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa umur pakai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa umur pakai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan umur pakai. Ruang subbab sebelumnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung peluang hidup" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan umur pakai untuk dipakai pada bab berikutnya, "Soal cerita jadwal penggantian lampu". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa umur pakai sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa umur pakai rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan umur pakai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjadi pengantar soal cerita jadwal perawatan Bab 14.</p>
 
   </details>
 
@@ -3206,223 +2826,210 @@
 <details>
 <summary><h2>Bab 14: Soal cerita jadwal penggantian lampu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jadwal penggantian lampu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Aplikasi keandalan untuk menghitung ekspektasi kegagalan massal dan membandingkan ganti individu vs massal. Rujukan: <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>; <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Menaksir jumlah lampu padam periode awal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita jadwal penggantian lampu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung berapa dari 100 lampu gagal dalam 200 jam pada λ=0,002/jam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam soal cerita jadwal penggantian lampu</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menaksir jumlah lampu padam periode awal: E[Gagal] = 100 · (1 - e^{-0,002×200}).</li>
+    <li>Menghitung berapa dari 100 lampu gagal dalam 200 jam pada λ=0,002/jam.</li>
+    <li>Contoh acuan: Dalam 200 jam pertama diperkirakan 33,0 lampu padam (sekitar 33 lampu).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal penggantian lampu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E[Gagal] = 100 · (1 - e^{-0,002×200}) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Evaluasi F(200) terlebih dahulu baru kalikan ukuran populasi 100.</p>
   <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi E[Gagal] = 100 · (1 - e^{-0,002×200}) sesuai konteks menaksir jumlah lampu padam periode awal.</li>
+    <li>Jalankan tahap hitung: Evaluasi F(200) terlebih dahulu baru kalikan ukuran populasi 100.</li>
+    <li>Uji silang hasil numerik: Dalam 200 jam pertama diperkirakan 33,0 lampu padam (sekitar 33 lampu).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal penggantian lampu diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Dalam 200 jam pertama diperkirakan 33,0 lampu padam (sekitar 33 lampu).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung ulang jumlah lampu padam bila t = 100 jam.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jadwal penggantian lampu. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi seluruh lampu menyala serentak di t = 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita jadwal penggantian lampu. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita jadwal penggantian lampu dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Biaya penggantian satuan vs massal dibahas di 14B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Biaya ganti satuan vs ganti massal (group replacement)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita jadwal penggantian lampu. Pada akhir subbab, pembaca sanggup membedakan menghitung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jadwal penggantian lampu.</p>
+  <p>Membandingkan biaya memanggil teknisi tiap satu lampu mati versus mengganti serentak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam soal cerita jadwal penggantian lampu</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Biaya ganti satuan vs ganti massal (group replacement): TC_massal = N·c_m + E[Gagal]·c_i.</li>
+    <li>Membandingkan biaya memanggil teknisi tiap satu lampu mati versus mengganti serentak.</li>
+    <li>Contoh acuan: Jika ganti satuan Rp50.000 dan ganti massal Rp15.000/lampu, mengganti serentak pada fase awal aus jauh lebih hemat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal penggantian lampu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>TC_massal = N·c_m + E[Gagal]·c_i (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
+  <p>Hitung total biaya kedua strategi selama satu siklus waktu T.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi TC_massal = N·c_m + E[Gagal]·c_i sesuai konteks biaya ganti satuan vs ganti massal (group replacement).</li>
+    <li>Jalankan tahap hitung: Hitung total biaya kedua strategi selama satu siklus waktu T.</li>
+    <li>Uji silang hasil numerik: Jika ganti satuan Rp50.000 dan ganti massal Rp15.000/lampu, mengganti serentak pada fase awal aus jauh lebih hemat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jadwal penggantian lampu yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika ganti satuan Rp50.000 dan ganti massal Rp15.000/lampu, mengganti serentak pada fase awal aus jauh lebih hemat.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan pada kondisi mana ganti satuan lebih ekonomis daripada massal.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal penggantian lampu. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan gangguan estetika cahaya redup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Diterapkan pada penjadwalan stok cadangan di 14C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Merencanakan stok cadangan lampu gudang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita jadwal penggantian lampu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan jumlah stok pengaman agar tidak kehabisan lampu sebelum kiriman baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita jadwal penggantian lampu</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Merencanakan stok cadangan lampu gudang: Stok = E[Gagal] + z · √Var[Gagal].</li>
+    <li>Menetapkan jumlah stok pengaman agar tidak kehabisan lampu sebelum kiriman baru.</li>
+    <li>Contoh acuan: Untuk E[Gagal]=33 dan SD≈4,7, menyimpan 41 lampu menutup lebih dari 95% risiko kehabisan stok.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal penggantian lampu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Stok = E[Gagal] + z · √Var[Gagal] (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tambahkan penyangga variansi binomial untuk menjaga tingkat layanan.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Stok = E[Gagal] + z · √Var[Gagal] sesuai konteks merencanakan stok cadangan lampu gudang.</li>
+    <li>Jalankan tahap hitung: Tambahkan penyangga variansi binomial untuk menjaga tingkat layanan.</li>
+    <li>Uji silang hasil numerik: Untuk E[Gagal]=33 dan SD≈4,7, menyimpan 41 lampu menutup lebih dari 95% risiko kehabisan stok.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Untuk E[Gagal]=33 dan SD≈4,7, menyimpan 41 lampu menutup lebih dari 95% risiko kehabisan stok.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa menyimpan persis 33 lampu hanya memberi tingkat layanan 50%?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal penggantian lampu. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model binomial satu siklus tanpa pemesanan ulang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Dihubungkan dengan efek keausan lampu di 14D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
+  <summary><h3>D. Keputusan saat lampu berjenis aus (β &gt; 1)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita jadwal penggantian lampu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan keuntungan besar penggantian terjadwal ketika laju gagal naik tajam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam soal cerita jadwal penggantian lampu</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Keputusan saat lampu berjenis aus (β &gt; 1): Ganti serentak sebelum lutut kurva aus.</li>
+    <li>Menunjukkan keuntungan besar penggantian terjadwal ketika laju gagal naik tajam.</li>
+    <li>Contoh acuan: Pada lampu filamen ber-β=3, mengganti massal pada 80% umur karakteristik mencegah lonjakan padam massal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal penggantian lampu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ganti serentak sebelum lutut kurva aus (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan puncak kegagalan beruntun jika dibiarkan melebihi umur rata-rata.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Ganti serentak sebelum lutut kurva aus sesuai konteks keputusan saat lampu berjenis aus (β &gt; 1).</li>
+    <li>Jalankan tahap hitung: Bandingkan puncak kegagalan beruntun jika dibiarkan melebihi umur rata-rata.</li>
+    <li>Uji silang hasil numerik: Pada lampu filamen ber-β=3, mengganti massal pada 80% umur karakteristik mencegah lonjakan padam massal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal penggantian lampu diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada lampu filamen ber-β=3, mengganti massal pada 80% umur karakteristik mencegah lonjakan padam massal.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apakah strategi ini cocok untuk lampu LED ber-λ konstan?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jadwal penggantian lampu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memodelkan pergantian otomatis berulang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita jadwal penggantian lampu dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Daftar periksa keputusan dirangkum pada 14E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa umur pakai</h3></summary>
+  <summary><h3>E. Daftar periksa jadwal perawatan fasilitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian soal cerita jadwal penggantian lampu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa umur pakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum tiga input kunci: sebaran gagal, rasio biaya c_i/c_m, dan risiko downtime.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa umur pakai dalam soal cerita jadwal penggantian lampu</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Daftar periksa jadwal perawatan fasilitas: Sebaran · Rasio Biaya · Risiko Operasional.</li>
+    <li>Merangkum tiga input kunci: sebaran gagal, rasio biaya c_i/c_m, dan risiko downtime.</li>
+    <li>Contoh acuan: Kombinasi rasio biaya tinggi dan komponen aus membenarkan jadwal penggantian massal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa umur pakai dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — memeriksa umur pakai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita jadwal penggantian lampu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sebaran · Rasio Biaya · Risiko Operasional (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa umur pakai bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa ketiga faktor sebelum mengunci jadwal perawatan tahunan.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa umur pakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Sebaran · Rasio Biaya · Risiko Operasional sesuai konteks daftar periksa jadwal perawatan fasilitas.</li>
+    <li>Jalankan tahap hitung: Periksa ketiga faktor sebelum mengunci jadwal perawatan tahunan.</li>
+    <li>Uji silang hasil numerik: Kombinasi rasio biaya tinggi dan komponen aus membenarkan jadwal penggantian massal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal penggantian lampu diambil kasus yang memuat memeriksa umur pakai, lalu memeriksa umur pakai dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kombinasi rasio biaya tinggi dan komponen aus membenarkan jadwal penggantian massal.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa umur pakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa umur pakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke teknik menaksir peluang gagal di Bab 15.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal penggantian lampu. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 14 sebelum taksiran mental Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jadwal penggantian lampu untuk dipakai pada bab berikutnya, "Menaksir peluang gagal". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita jadwal penggantian lampu dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengantarkan intuisi taksiran cepat pada Bab 15.</p>
 
   </details>
 
@@ -3431,223 +3038,210 @@
 <details>
 <summary><h2>Bab 15: Menaksir peluang gagal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir peluang gagal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Aturan praktis estimasi mental F(t) dan R(t), pembacaan FIT, serta deteksi salah angka. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Aturan mental 1 - e^{-x} ≈ x</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir peluang gagal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menaksir cepat peluang gagal saat perkalian λt di bawah 0,1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir peluang gagal</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Aturan mental 1 - e^{-x} ≈ x: x = λt &lt; 0,1 ⇒ F(t) ≈ x.</li>
+    <li>Menaksir cepat peluang gagal saat perkalian λt di bawah 0,1.</li>
+    <li>Contoh acuan: Pada λ=0,0002/jam dan t=250 jam (x=0,05), peluang gagal langsung terestimasi ≈ 5% (eksak 4,88%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir peluang gagal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>x = λt di bawah  0,1 ⇒ F(t) ≈ x (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Kalikan langsung laju gagal dengan waktu misi untuk saringan cepat.</p>
   <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi x = λt &lt; 0,1 ⇒ F(t) ≈ x sesuai konteks aturan mental 1 - e^{-x} ≈ x.</li>
+    <li>Jalankan tahap hitung: Kalikan langsung laju gagal dengan waktu misi untuk saringan cepat.</li>
+    <li>Uji silang hasil numerik: Pada λ=0,0002/jam dan t=250 jam (x=0,05), peluang gagal langsung terestimasi ≈ 5% (eksak 4,88%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir peluang gagal diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada λ=0,0002/jam dan t=250 jam (x=0,05), peluang gagal langsung terestimasi ≈ 5% (eksak 4,88%).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Gunakan aturan mental untuk λ=0,0001 dan t=800 jam.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir peluang gagal. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya akurat untuk probabilitas gagal rendah (&lt; 10%).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir peluang gagal. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir peluang gagal dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menaksir R pada misi panjang dibahas di 15B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
+  <summary><h3>B. Patokan kelipatan waktu paruh (0,693·MTTF)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir peluang gagal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan sifat pangkat setengah untuk memperkirakan sisa populasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir peluang gagal</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Patokan kelipatan waktu paruh (0,693·MTTF): Setiap 1 waktu paruh → R terbagi 2.</li>
+    <li>Menggunakan sifat pangkat setengah untuk memperkirakan sisa populasi.</li>
+    <li>Contoh acuan: Pada λ=0,0005/jam (t_med≈1.386 jam), sesudah 2 waktu paruh R≈0,25 dan sesudah 3 waktu paruh R≈0,125.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir peluang gagal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap 1 waktu paruh → R terbagi 2 (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hitung berapa kelipatan t_med dalam waktu misi t.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Setiap 1 waktu paruh → R terbagi 2 sesuai konteks patokan kelipatan waktu paruh (0,693·mttf).</li>
+    <li>Jalankan tahap hitung: Hitung berapa kelipatan t_med dalam waktu misi t.</li>
+    <li>Uji silang hasil numerik: Pada λ=0,0005/jam (t_med≈1.386 jam), sesudah 2 waktu paruh R≈0,25 dan sesudah 3 waktu paruh R≈0,125.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada λ=0,0005/jam (t_med≈1.386 jam), sesudah 2 waktu paruh R≈0,25 dan sesudah 3 waktu paruh R≈0,125.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Taksir R sesudah 4 waktu paruh.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir peluang gagal. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus distribusi eksponensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
+  <p>Mendeteksi galat unit waktu dibahas di 15C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Deteksi anomali orde besaran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir peluang gagal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menangkap kesalahan nol berlebih pada angka FIT atau jam operasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir peluang gagal</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Deteksi anomali orde besaran: Cek kewajaran t dibanding MTTF.</li>
+    <li>Menangkap kesalahan nol berlebih pada angka FIT atau jam operasi.</li>
+    <li>Contoh acuan: Jika komponen ber-MTTF 1.000 jam tercatat R(1.000)=0,95, dipastikan ada salah tempat desimal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir peluang gagal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Cek kewajaran t dibanding MTTF (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Curigai hasil R=0,99999 pada misi yang sama panjangnya dengan MTTF.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Cek kewajaran t dibanding MTTF sesuai konteks deteksi anomali orde besaran.</li>
+    <li>Jalankan tahap hitung: Curigai hasil R=0,99999 pada misi yang sama panjangnya dengan MTTF.</li>
+    <li>Uji silang hasil numerik: Jika komponen ber-MTTF 1.000 jam tercatat R(1.000)=0,95, dipastikan ada salah tempat desimal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir peluang gagal diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika komponen ber-MTTF 1.000 jam tercatat R(1.000)=0,95, dipastikan ada salah tempat desimal.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tandai dua penyebab umum salah orde besaran pada spreadsheet.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir peluang gagal. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berfokus pada audit kewajaran angka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir peluang gagal dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Estimasi kasar sistem seri dibahas di 15D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Aproksimasi seri untuk komponen sangat andal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir peluang gagal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjumlahkan peluang gagal kecil F_i untuk menaksir peluang gagal sistem seri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir peluang gagal</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Aproksimasi seri untuk komponen sangat andal: F_seri ≈ Σ F_i bila semua F_i &lt;&lt; 1.</li>
+    <li>Menjumlahkan peluang gagal kecil F_i untuk menaksir peluang gagal sistem seri.</li>
+    <li>Contoh acuan: Lima komponen seri masing-masing F=0,002 memiliki F_seri ≈ 0,010 (eksak 0,00996).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir peluang gagal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>F_seri ≈ Σ F_i bila semua F_i jauh lebih kecil dari  1 (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan penjumlahan hanya saat total ΣF_i masih di bawah 0,10.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi F_seri ≈ Σ F_i bila semua F_i &lt;&lt; 1 sesuai konteks aproksimasi seri untuk komponen sangat andal.</li>
+    <li>Jalankan tahap hitung: Gunakan penjumlahan hanya saat total ΣF_i masih di bawah 0,10.</li>
+    <li>Uji silang hasil numerik: Lima komponen seri masing-masing F=0,002 memiliki F_seri ≈ 0,010 (eksak 0,00996).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Lima komponen seri masing-masing F=0,002 memiliki F_seri ≈ 0,010 (eksak 0,00996).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Kapan pendekatan ΣF_i mulai meleset lebih dari 10%?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir peluang gagal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku pada konfigurasi seri berkeandalan tinggi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung peluang hidup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Kalibrasi terhadap eksak ditutup di 15E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung peluang hidup</h3></summary>
+  <summary><h3>E. Kalibrasi aturan mental terhadap kalkulator</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung peluang hidup secara tepat dalam rangkaian menaksir peluang gagal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menghitung peluang hidup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencatat batas ambang saat rumus eksak wajib menggantikan estimasi cepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung peluang hidup dalam menaksir peluang gagal</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kalibrasi aturan mental terhadap kalkulator: Pakai rumus eksak bila λt ≥ 0,1.</li>
+    <li>Mencatat batas ambang saat rumus eksak wajib menggantikan estimasi cepat.</li>
+    <li>Contoh acuan: Aturan mental efisien untuk diskusi lapangan, namun angka kontrak selalu memakai e^{-λt}.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung peluang hidup, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (latihan menghitung peluang hidup) diurai lebih dulu, sebab kekeliruan pada menaksir peluang gagal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pakai rumus eksak bila λt ≥ 0,1 (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung peluang hidup.</p>
+  <p>Lakukan verifikasi penuh sebelum menerbitkan dokumen garansi atau keselamatan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung peluang hidup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Pakai rumus eksak bila λt ≥ 0,1 sesuai konteks kalibrasi aturan mental terhadap kalkulator.</li>
+    <li>Jalankan tahap hitung: Lakukan verifikasi penuh sebelum menerbitkan dokumen garansi atau keselamatan.</li>
+    <li>Uji silang hasil numerik: Aturan mental efisien untuk diskusi lapangan, namun angka kontrak selalu memakai e^{-λt}.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir peluang gagal yang memuat latihan menghitung peluang hidup: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada latihan menghitung peluang hidup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Aturan mental efisien untuk diskusi lapangan, namun angka kontrak selalu memakai e^{-λt}.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung peluang hidup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung peluang hidup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke keandalan dan biaya perawatan di Bab 16.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir peluang gagal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 15 sebelum analisis biaya Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung peluang hidup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir peluang gagal untuk dipakai pada bab berikutnya, "Keandalan dan biaya perawatan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung peluang hidup ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyiapkan intuisi risiko menuju Bab 16.</p>
 
   </details>
 
@@ -3656,275 +3250,210 @@
 <details>
 <summary><h2>Bab 16: Keandalan dan biaya perawatan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keandalan dan biaya perawatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Trade-off ekonomi antara biaya pencegahan, biaya kegagalan mendadak, dan biaya siklus hidup (LCC). Rujukan: <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>; <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Biaya kegagalan tak terencana vs terencana</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian keandalan dan biaya perawatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung selisih kerugian produksi saat perbaikan dilakukan mendadak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam keandalan dan biaya perawatan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Biaya kegagalan tak terencana vs terencana: Rasio biaya = c_korektif / c_preventif.</li>
+    <li>Menghitung selisih kerugian produksi saat perbaikan dilakukan mendadak.</li>
+    <li>Contoh acuan: Ganti bantalan terencana Rp500.000 dibanding rusak mendadak Rp5.000.000 memberi rasio 10:1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan dan biaya perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio biaya = c_korektif / c_preventif (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Masukkan kerugian berhentinya mesin (downtime) ke biaya korektif.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Rasio biaya = c_korektif / c_preventif sesuai konteks biaya kegagalan tak terencana vs terencana.</li>
+    <li>Jalankan tahap hitung: Masukkan kerugian berhentinya mesin (downtime) ke biaya korektif.</li>
+    <li>Uji silang hasil numerik: Ganti bantalan terencana Rp500.000 dibanding rusak mendadak Rp5.000.000 memberi rasio 10:1.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keandalan dan biaya perawatan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Ganti bantalan terencana Rp500.000 dibanding rusak mendadak Rp5.000.000 memberi rasio 10:1.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa rasio biaya besar membenarkan perawatan lebih sering?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan dan biaya perawatan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model biaya sederhana satu periode.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian keandalan dan biaya perawatan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan keandalan dan biaya perawatan dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Total biaya diharapkan dihitung pada 16B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Model biaya harapan perawatan preventif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian keandalan dan biaya perawatan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan dan biaya perawatan.</p>
+  <p>Menjumlahkan biaya ganti pasti dan ekspektasi biaya gagal sebelum jadwal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam keandalan dan biaya perawatan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Model biaya harapan perawatan preventif: E[C(T)] = c_p · R(T) + c_f · F(T).</li>
+    <li>Menjumlahkan biaya ganti pasti dan ekspektasi biaya gagal sebelum jadwal.</li>
+    <li>Contoh acuan: Jika c_p=1, c_f=5, dan F(T)=0,05, biaya harapan satu siklus adalah 0,95 + 0,25 = 1,20.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan dan biaya perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E[C(T)] = c_p · R(T) + c_f · F(T) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan nilai biaya per satuan waktu E[C(T)] / E[T_siklus].</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi E[C(T)] = c_p · R(T) + c_f · F(T) sesuai konteks model biaya harapan perawatan preventif.</li>
+    <li>Jalankan tahap hitung: Bandingkan nilai biaya per satuan waktu E[C(T)] / E[T_siklus].</li>
+    <li>Uji silang hasil numerik: Jika c_p=1, c_f=5, dan F(T)=0,05, biaya harapan satu siklus adalah 0,95 + 0,25 = 1,20.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keandalan dan biaya perawatan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika c_p=1, c_f=5, dan F(T)=0,05, biaya harapan satu siklus adalah 0,95 + 0,25 = 1,20.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung E[C(T)] bila F(T) naik menjadi 0,20.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan dan biaya perawatan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi pembaruan penuh setelah setiap penggantian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan keandalan dan biaya perawatan dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Dampak keandalan pada biaya garansi dibahas di 16C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menaksir cadangan dana garansi produk</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian keandalan dan biaya perawatan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan dan biaya perawatan.</p>
+  <p>Mengalikan volume penjualan N dengan peluang gagal masa garansi dan biaya klaim.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam keandalan dan biaya perawatan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menaksir cadangan dana garansi produk: Cadangan = N · F(t_garansi) · c_klaim.</li>
+    <li>Mengalikan volume penjualan N dengan peluang gagal masa garansi dan biaya klaim.</li>
+    <li>Contoh acuan: Penjualan 10.000 unit, F(1 thn)=0,02, dan biaya ganti Rp200.000 memerlukan cadangan Rp40 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keandalan dan biaya perawatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cadangan = N · F(t_garansi) · c_klaim (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Uji kepekaan cadangan apabila λ lapangan 20% lebih buruk dari uji lab.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Cadangan = N · F(t_garansi) · c_klaim sesuai konteks menaksir cadangan dana garansi produk.</li>
+    <li>Jalankan tahap hitung: Uji kepekaan cadangan apabila λ lapangan 20% lebih buruk dari uji lab.</li>
+    <li>Uji silang hasil numerik: Penjualan 10.000 unit, F(1 thn)=0,02, dan biaya ganti Rp200.000 memerlukan cadangan Rp40 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keandalan dan biaya perawatan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Penjualan 10.000 unit, F(1 thn)=0,02, dan biaya ganti Rp200.000 memerlukan cadangan Rp40 juta.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa penghematan cadangan jika R(1 thn) ditingkatkan dari 0,98 ke 0,99?</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan dan biaya perawatan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memodelkan klaim berulang pada unit pengganti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Konsep biaya siklus hidup dibahas di 16D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Biaya siklus hidup (Life Cycle Cost)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian keandalan dan biaya perawatan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan dan biaya perawatan.</p>
+  <p>Membandingkan harga beli awal terhadap total biaya pemeliharaan selama umur pakai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam keandalan dan biaya perawatan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Biaya siklus hidup (Life Cycle Cost): LCC = Harga_beli + Σ Biaya_rawat + Biaya_downtime.</li>
+    <li>Membandingkan harga beli awal terhadap total biaya pemeliharaan selama umur pakai.</li>
+    <li>Contoh acuan: Mesin A (Rp100 juta, rawat Rp5 juta/thn) lebih murah LCC-nya selama 5 tahun daripada Mesin B (Rp80 juta, rawat Rp12 juta/thn).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan dan biaya perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>LCC = Harga_beli + Σ Biaya_rawat + Biaya_downtime (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan LCC agar tidak terjebak membeli komponen murah yang sering mogok.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi LCC = Harga_beli + Σ Biaya_rawat + Biaya_downtime sesuai konteks biaya siklus hidup (life cycle cost).</li>
+    <li>Jalankan tahap hitung: Gunakan LCC agar tidak terjebak membeli komponen murah yang sering mogok.</li>
+    <li>Uji silang hasil numerik: Mesin A (Rp100 juta, rawat Rp5 juta/thn) lebih murah LCC-nya selama 5 tahun daripada Mesin B (Rp80 juta, rawat Rp12 juta/thn).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Mesin A (Rp100 juta, rawat Rp5 juta/thn) lebih murah LCC-nya selama 5 tahun daripada Mesin B (Rp80 juta, rawat Rp12 juta/thn).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung titik impas tahun ke berapa Mesin A menyalip penghematan Mesin B.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keandalan dan biaya perawatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengabaikan nilai waktu uang (diskonto) untuk kesederhanaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menghitung peluang hidup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Ringkasan keputusan perawatan disajikan di 16E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menghitung peluang hidup</h3></summary>
+  <summary><h3>E. Prioritas investasi peningkatan keandalan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menghitung peluang hidup secara tepat dalam rangkaian keandalan dan biaya perawatan. Pada akhir subbab, pembaca sanggup membedakan latihan menghitung peluang hidup dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keandalan dan biaya perawatan.</p>
+  <p>Mengalokasikan anggaran ke komponen paling sering gagal dengan dampak biaya tertinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menghitung peluang hidup dalam keandalan dan biaya perawatan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prioritas investasi peningkatan keandalan: Skor prioritas = λ_i × Biaya_downtime_i.</li>
+    <li>Mengalokasikan anggaran ke komponen paling sering gagal dengan dampak biaya tertinggi.</li>
+    <li>Contoh acuan: Komponen ber-λ sedang namun mematikan jalur produksi utama wajib diprioritaskan di atas komponen ringan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menghitung peluang hidup, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — latihan menghitung peluang hidup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keandalan dan biaya perawatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Skor prioritas = λ_i × Biaya_downtime_i (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menghitung peluang hidup.</p>
+  <p>Urutkan daftar komponen dari risiko biaya terbesar ke terkecil.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menghitung peluang hidup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Skor prioritas = λ_i × Biaya_downtime_i sesuai konteks prioritas investasi peningkatan keandalan.</li>
+    <li>Jalankan tahap hitung: Urutkan daftar komponen dari risiko biaya terbesar ke terkecil.</li>
+    <li>Uji silang hasil numerik: Komponen ber-λ sedang namun mematikan jalur produksi utama wajib diprioritaskan di atas komponen ringan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keandalan dan biaya perawatan yang memuat latihan menghitung peluang hidup: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada latihan menghitung peluang hidup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Komponen ber-λ sedang namun mematikan jalur produksi utama wajib diprioritaskan di atas komponen ringan.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menghitung peluang hidup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menghitung peluang hidup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke gabungan keandalan komponen pada Bab 17.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini keandalan dan biaya perawatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 16 sebelum blok diagram sistem Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menghitung peluang hidup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menghitung peluang hidup ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa umur pakai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian keandalan dan biaya perawatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa umur pakai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa umur pakai dalam keandalan dan biaya perawatan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa umur pakai dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa umur pakai) diurai lebih dulu, sebab kekeliruan pada keandalan dan biaya perawatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa umur pakai bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa umur pakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keandalan dan biaya perawatan diambil kasus yang memuat memeriksa umur pakai, lalu memeriksa umur pakai dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa umur pakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa umur pakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keandalan dan biaya perawatan. Ruang subbab sebelumnya ("Latihan menghitung peluang hidup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menghitung peluang hidup" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keandalan dan biaya perawatan untuk dipakai pada bab berikutnya, "Gabungan keandalan komponen". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan keandalan dan biaya perawatan dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa umur pakai, kekeliruan khas pembaca adalah tertukar antara memeriksa umur pakai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjadi pijakan ekonomi untuk redundansi paralel di Bab 17.</p>
 
   </details>
 
@@ -3933,232 +3462,210 @@
 <details>
 <summary><h2>Bab 17: Gabungan keandalan komponen</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui membaca soal; Menghitung; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan keandalan komponen sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Diagram blok keandalan seri, paralel, seri-paralel, dan sistem redundansi k-out-of-n. Rujukan: <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>; <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
+  <summary><h3>A. Konfigurasi seri n komponen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan keandalan komponen. Pada akhir subbab, pembaca sanggup membedakan membaca soal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan keandalan komponen.</p>
+  <p>Menghitung keandalan sistem yang berhenti jika satu saja komponen gagal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam gabungan keandalan komponen</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Konfigurasi seri n komponen: R_seri = R_1 × R_2 × ... × R_n.</li>
+    <li>Menghitung keandalan sistem yang berhenti jika satu saja komponen gagal.</li>
+    <li>Contoh acuan: Tiga komponen seri (0,90; 0,95; 0,98) memberi R_seri = 0,8379.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca soal, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (membaca soal) diurai lebih dulu, sebab kekeliruan pada gabungan keandalan komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R_seri = R_1 × R_2 × ... × R_n (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca soal.</p>
+  <p>Untuk komponen eksponensial seri, jumlahkan laju gagalnya: λ_sys = Σλ_i.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca soal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi R_seri = R_1 × R_2 × ... × R_n sesuai konteks konfigurasi seri n komponen.</li>
+    <li>Jalankan tahap hitung: Untuk komponen eksponensial seri, jumlahkan laju gagalnya: λ_sys = Σλ_i.</li>
+    <li>Uji silang hasil numerik: Tiga komponen seri (0,90; 0,95; 0,98) memberi R_seri = 0,8379.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan keandalan komponen yang memuat membaca soal: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada membaca soal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Tiga komponen seri (0,90; 0,95; 0,98) memberi R_seri = 0,8379.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca soal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca soal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung R_seri untuk dua komponen identik masing-masing R=0,95.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan keandalan komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi kegagalan saling independen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan keandalan komponen. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca soal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Dibandingkan dengan konfigurasi paralel di 17B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Konfigurasi paralel m cabang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian gabungan keandalan komponen. Pada akhir subbab, pembaca sanggup membedakan menghitung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan keandalan komponen.</p>
+  <p>Menghitung peningkatan keandalan saat sistem tetap berjalan selama minimal satu cabang hidup.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam gabungan keandalan komponen</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Konfigurasi paralel m cabang: R_par = 1 - Π (1 - R_i).</li>
+    <li>Menghitung peningkatan keandalan saat sistem tetap berjalan selama minimal satu cabang hidup.</li>
+    <li>Contoh acuan: Dua komponen paralel R=0,90 mengangkat keandalan ke 0,99 (peluang gagal turun 10× lipat).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada gabungan keandalan komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R_par = 1 - Π (1 - R_i) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Kalikan peluang gagal seluruh cabang lalu kurangkan dari 1.</p>
   <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi R_par = 1 - Π (1 - R_i) sesuai konteks konfigurasi paralel m cabang.</li>
+    <li>Jalankan tahap hitung: Kalikan peluang gagal seluruh cabang lalu kurangkan dari 1.</li>
+    <li>Uji silang hasil numerik: Dua komponen paralel R=0,90 mengangkat keandalan ke 0,99 (peluang gagal turun 10× lipat).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan keandalan komponen diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Dua komponen paralel R=0,90 mengangkat keandalan ke 0,99 (peluang gagal turun 10× lipat).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung R_par untuk tiga komponen identik R=0,90.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan keandalan komponen. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi redundansi aktif penuh (active parallel).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan keandalan komponen dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Gabungan keduanya dibahas di subbab 17C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa</h3></summary>
+  <summary><h3>C. Reduksi blok seri-paralel campuran</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan keandalan komponen. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan keandalan komponen.</p>
+  <p>Menyederhanakan jaringan campuran tahap demi tahap dari subsistem terdalam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam gabungan keandalan komponen</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Reduksi blok seri-paralel campuran: Reduksi blok paralel → hitung seri total.</li>
+    <li>Menyederhanakan jaringan campuran tahap demi tahap dari subsistem terdalam.</li>
+    <li>Contoh acuan: Subsistem paralel (0,90 &amp; 0,90 → 0,99) yang disambung seri dengan kontrol (0,95) memberi R = 0,9405.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada gabungan keandalan komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Reduksi blok paralel → hitung seri total (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Ganti tiap kelompok paralel dengan satu blok ekuivalen sebelum mengalikan seri.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Reduksi blok paralel → hitung seri total sesuai konteks reduksi blok seri-paralel campuran.</li>
+    <li>Jalankan tahap hitung: Ganti tiap kelompok paralel dengan satu blok ekuivalen sebelum mengalikan seri.</li>
+    <li>Uji silang hasil numerik: Subsistem paralel (0,90 &amp; 0,90 → 0,99) yang disambung seri dengan kontrol (0,95) memberi R = 0,9405.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan keandalan komponen diambil kasus yang memuat memeriksa, lalu memeriksa dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Subsistem paralel (0,90 &amp; 0,90 → 0,99) yang disambung seri dengan kontrol (0,95) memberi R = 0,9405.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bandingkan dengan konfigurasi kebalikannya (dua jalur seri diparalelkan).</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan keandalan komponen. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup topologi seri-paralel murni.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan keandalan komponen dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa, kekeliruan khas pembaca adalah tertukar antara memeriksa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Model k-out-of-n diulas di 17D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Sistem redundansi k-out-of-n</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gabungan keandalan komponen. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan keandalan komponen.</p>
+  <p>Menghitung peluang minimal k dari n unit identik bekerja menggunakan distribusi binomial.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gabungan keandalan komponen</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Sistem redundansi k-out-of-n: R_{k/n} = Σ_{j=k}^n C(n,j) R^j (1-R)^{n-j}.</li>
+    <li>Menghitung peluang minimal k dari n unit identik bekerja menggunakan distribusi binomial.</li>
+    <li>Contoh acuan: Sistem 2-out-of-3 dengan R=0,90 memberi keandalan 3(0,81)(0,10) + 0,729 = 0,972.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gabungan keandalan komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R_{k/n} = Σ_{j=k}^n C(n,j) R^j (1-R)^{n-j} (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Jumlahkan suku binomial dari j = k sampai n.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi R_{k/n} = Σ_{j=k}^n C(n,j) R^j (1-R)^{n-j} sesuai konteks sistem redundansi k-out-of-n.</li>
+    <li>Jalankan tahap hitung: Jumlahkan suku binomial dari j = k sampai n.</li>
+    <li>Uji silang hasil numerik: Sistem 2-out-of-3 dengan R=0,90 memberi keandalan 3(0,81)(0,10) + 0,729 = 0,972.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan keandalan komponen diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Sistem 2-out-of-3 dengan R=0,90 memberi keandalan 3(0,81)(0,10) + 0,729 = 0,972.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung R untuk sistem 2-out-of-3 bila R tiap unit turun ke 0,80.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan keandalan komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Memeriksa umur pakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengasumsikan seluruh n unit identik dan independen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa umur pakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan keandalan komponen dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ringkasan batas menuju sistem lanjut di 17E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa umur pakai</h3></summary>
+  <summary><h3>E. Batas menuju keandalan sistem kompleks</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa umur pakai secara tepat dalam rangkaian gabungan keandalan komponen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa umur pakai dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menandai peralihan dari analisis komponen menuju fault tree dan sistem jaringan penuh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa umur pakai dalam gabungan keandalan komponen</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Batas menuju keandalan sistem kompleks: Komponen (B13) → Sistem &amp; Jaringan Lanjutan.</li>
+    <li>Menandai peralihan dari analisis komponen menuju fault tree dan sistem jaringan penuh.</li>
+    <li>Contoh acuan: Dua pompa paralel yang memakai satu sumber listrik sama tetap rentan padam serentak saat listrik mati.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa umur pakai dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (memeriksa umur pakai) diurai lebih dulu, sebab kekeliruan pada gabungan keandalan komponen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Komponen (B13) → Sistem &amp; Jaringan Lanjutan (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa umur pakai bertumpu pada pakem cabang ini: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat asumsi independensi yang sering dilanggar oleh common-cause failure.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa umur pakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Komponen (B13) → Sistem &amp; Jaringan Lanjutan sesuai konteks batas menuju keandalan sistem kompleks.</li>
+    <li>Jalankan tahap hitung: Catat asumsi independensi yang sering dilanggar oleh common-cause failure.</li>
+    <li>Uji silang hasil numerik: Dua pompa paralel yang memakai satu sumber listrik sama tetap rentan padam serentak saat listrik mati.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan keandalan komponen diambil kasus yang memuat memeriksa umur pakai, lalu memeriksa umur pakai dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Dua pompa paralel yang memakai satu sumber listrik sama tetap rentan padam serentak saat listrik mati.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa umur pakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa umur pakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke kajian kasus pompa air pabrik di Bab 18.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan keandalan komponen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 17 sebelum kajian kasus terpadu Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa umur pakai kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan keandalan komponen untuk dipakai pada bab berikutnya, "Kajian kasus pompa air pabrik". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan keandalan komponen dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Diterapkan langsung pada dua pompa air paralel di Bab 18.</p>
 
   </details>
 
@@ -4167,229 +3674,210 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus pompa air pabrik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Keandalan Komponen" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pompa air pabrik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup memadukan uji hidup, model eksponensial, redundansi paralel, dan evaluasi biaya perawatan satu sistem pompa pabrik. Rujukan: <a href="https://www.itl.nist.gov/div898/handbook/apr/apr.htm">NIST/SEMATECH (2022)</a>; <a href="https://www.waveland.com/browse.php?t=392">Ebeling (2019)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Spesifikasi operasional dan data lapangan pompa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus pompa air pabrik. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus pompa air pabrik.</p>
+  <p>Mendokumentasikan misi operasi 500 jam dan data gagal historis pompa tunggal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus pompa air pabrik</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Spesifikasi operasional dan data lapangan pompa: λ = 0,0004/jam; misi t = 500 jam.</li>
+    <li>Mendokumentasikan misi operasi 500 jam dan data gagal historis pompa tunggal.</li>
+    <li>Contoh acuan: Satu pompa tunggal memiliki MTTF = 2.500 jam dan R(500) = e^{-0,20} = 0,8187 (belum memenuhi target 95%).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus pompa air pabrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>λ = 0,0004/jam; misi t = 500 jam (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tetapkan target minimum keandalan sistem pabrik sebesar 95%.</p>
   <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi λ = 0,0004/jam; misi t = 500 jam sesuai konteks spesifikasi operasional dan data lapangan pompa.</li>
+    <li>Jalankan tahap hitung: Tetapkan target minimum keandalan sistem pabrik sebesar 95%.</li>
+    <li>Uji silang hasil numerik: Satu pompa tunggal memiliki MTTF = 2.500 jam dan R(500) = e^{-0,20} = 0,8187 (belum memenuhi target 95%).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pompa air pabrik diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Satu pompa tunggal memiliki MTTF = 2.500 jam dan R(500) = e^{-0,20} = 0,8187 (belum memenuhi target 95%).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung peluang gagal satu pompa tunggal selama misi 500 jam.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pompa air pabrik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menggunakan laju gagal konstan pada fase operasi stabil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus pompa air pabrik. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus pompa air pabrik dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Data ini memicu usulan penambahan pompa cadangan di 18B.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Evaluasi penambahan pompa cadangan paralel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus pompa air pabrik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung lonjakan keandalan sistem bila dua pompa identik dipasang paralel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam kajian kasus pompa air pabrik</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Evaluasi penambahan pompa cadangan paralel: R_sys = 1 - [1 - R_pump(500)]^2.</li>
+    <li>Menghitung lonjakan keandalan sistem bila dua pompa identik dipasang paralel.</li>
+    <li>Contoh acuan: Dengan dua pompa paralel, R_sys = 1 - (1 - 0,8187)^2 = 0,9671 (96,71%) — melampaui target 95%!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pompa air pabrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>R_sys = 1 - [1 - R_pump(500)]^2 (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Uji apakah sistem paralel berhasil melampaui target pabrik 95%.</p>
   <ul>
-    <li>Berangkat dari definisi menghitung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi R_sys = 1 - [1 - R_pump(500)]^2 sesuai konteks evaluasi penambahan pompa cadangan paralel.</li>
+    <li>Jalankan tahap hitung: Uji apakah sistem paralel berhasil melampaui target pabrik 95%.</li>
+    <li>Uji silang hasil numerik: Dengan dua pompa paralel, R_sys = 1 - (1 - 0,8187)^2 = 0,9671 (96,71%) — melampaui target 95%!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada menghitung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dengan dua pompa paralel, R_sys = 1 - (1 - 0,8187)^2 = 0,9671 (96,71%) — melampaui target 95%!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung R_sys bila misi diperpanjang menjadi 1.000 jam.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pompa air pabrik. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi kedua pompa memiliki pasokan listrik terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pompa air pabrik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengevaluasi ketersediaan sistem dan downtime di 18C.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Analisis ketersediaan dan waktu perbaikan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus pompa air pabrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung availability satu pompa apabila rata-rata perbaikan MTTR = 25 jam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus pompa air pabrik</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Analisis ketersediaan dan waktu perbaikan: A_pump = 2.500 / (2.500 + 25).</li>
+    <li>Menghitung availability satu pompa apabila rata-rata perbaikan MTTR = 25 jam.</li>
+    <li>Contoh acuan: Pompa tunggal mencatat A = 99,01%, sedangkan dua pompa paralel menekan waktu henti total secara drastis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pompa air pabrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>A_pump = 2.500 / (2.500 + 25) (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Bandingkan ketersediaan pompa tunggal terhadap sistem paralel.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi A_pump = 2.500 / (2.500 + 25) sesuai konteks analisis ketersediaan dan waktu perbaikan.</li>
+    <li>Jalankan tahap hitung: Bandingkan ketersediaan pompa tunggal terhadap sistem paralel.</li>
+    <li>Uji silang hasil numerik: Pompa tunggal mencatat A = 99,01%, sedangkan dua pompa paralel menekan waktu henti total secara drastis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pompa air pabrik diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pompa tunggal mencatat A = 99,01%, sedangkan dua pompa paralel menekan waktu henti total secara drastis.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung perkiraan jam henti pompa tunggal per tahun (8.760 jam).</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pompa air pabrik. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan waktu tunggu suku cadang segel pompa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus pompa air pabrik dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Analisis biaya manfaat pompa kedua dilakukan di 18D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>D. Evaluasi ekonomi pompa cadangan vs downtime</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus pompa air pabrik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan biaya pembelian pompa kedua terhadap kerugian produksi akibat pabrik berhenti.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus pompa air pabrik</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Evaluasi ekonomi pompa cadangan vs downtime: Layak jika PV(hemat downtime) &gt; Harga pompa ke-2.</li>
+    <li>Membandingkan biaya pembelian pompa kedua terhadap kerugian produksi akibat pabrik berhenti.</li>
+    <li>Contoh acuan: Jika satu kali pabrik berhenti merugikan Rp100 juta, pemangkasan risiko gagal 14,8% dalam satu siklus sangat bernilai.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus pompa air pabrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Layak jika PV(hemat downtime) di atas  Harga pompa ke-2 (NIST/SEMATECH, 2022).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat pengurangan ekspektasi kegagalan sistem dari 18,1% menjadi 3,3%.</p>
   <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Layak jika PV(hemat downtime) &gt; Harga pompa ke-2 sesuai konteks evaluasi ekonomi pompa cadangan vs downtime.</li>
+    <li>Jalankan tahap hitung: Catat pengurangan ekspektasi kegagalan sistem dari 18,1% menjadi 3,3%.</li>
+    <li>Uji silang hasil numerik: Jika satu kali pabrik berhenti merugikan Rp100 juta, pemangkasan risiko gagal 14,8% dalam satu siklus sangat bernilai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pompa air pabrik diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika satu kali pabrik berhenti merugikan Rp100 juta, pemangkasan risiko gagal 14,8% dalam satu siklus sangat bernilai.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan satu risiko penyebab gagal bersama (common-cause) yang tetap harus dicegah.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pompa air pabrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi dilakukan secara kasar satu periode misi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus pompa air pabrik dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Kesimpulan terpadu dirangkum di subbab penutup 18E.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Rekomendasi akhir dan penutup Buku 13</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus pompa air pabrik. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus pompa air pabrik.</p>
+  <p>Menyintesis hasil keandalan, availability, dan kelayakan biaya menjadi keputusan teknik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus pompa air pabrik</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rekomendasi akhir dan penutup Buku 13: Rekomendasi: Terapkan 2 pompa paralel + audit listrik.</li>
+    <li>Menyintesis hasil keandalan, availability, dan kelayakan biaya menjadi keputusan teknik.</li>
+    <li>Contoh acuan: Penambahan pompa kedua mengangkat keandalan misi 500 jam dari 81,87% ke 96,71% sekaligus memenuhi standar keselamatan pabrik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus pompa air pabrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rekomendasi: Terapkan 2 pompa paralel + audit listrik (Ebeling, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Rangkum disiplin pengumpulan data hidup dan pemantauan tren laju gagal.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Rekomendasi: Terapkan 2 pompa paralel + audit listrik sesuai konteks rekomendasi akhir dan penutup buku 13.</li>
+    <li>Jalankan tahap hitung: Rangkum disiplin pengumpulan data hidup dan pemantauan tren laju gagal.</li>
+    <li>Uji silang hasil numerik: Penambahan pompa kedua mengangkat keandalan misi 500 jam dari 81,87% ke 96,71% sekaligus memenuhi standar keselamatan pabrik.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pompa air pabrik diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Penambahan pompa kedua mengangkat keandalan misi 500 jam dari 81,87% ke 96,71% sekaligus memenuhi standar keselamatan pabrik.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tutup Buku 13 dan bersiap beralih ke Buku 14 pada cabang 02.</li>
+    <li>Catat perubahan hasil apabila waktu misi t digandakan menjadi dua kali lipat.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pompa air pabrik. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup seluruh rangkaian materi Buku 13 (Model Keandalan Komponen).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus pompa air pabrik dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi pijakan langsung untuk Buku 14 di cabang Model Pertumbuhan, Populasi, dan Perubahan.</p>
 
   </details>
 
