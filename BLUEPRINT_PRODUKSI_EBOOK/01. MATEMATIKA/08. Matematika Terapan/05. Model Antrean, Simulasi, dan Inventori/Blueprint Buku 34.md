@@ -895,7 +895,7 @@
 <h4>Poin bahasan</h4><p>Format catatan: Pilot n_0 | s_pilot | Target E | Kepercayaan | N_akhir | h_akhir.</p>
 <h4>Definisi &amp; notasi</h4><p>Laporan simulasi profesional selalu mencantumkan dasar penentuan jumlah ulangan agar pembaca yakin hasilnya stabil.</p>
 <h4>Rumus &amp; prosedur</h4><p>Sajikan keenam komponen dalam ringkasan singkat sebelum tabel hasil utama.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh catatan ringkas: Pilot n_0 = 25 menghasilkan s = 8 hari; target galat E = 2 hari pada kepercayaan 95% (z = 1,96); dijalankan total N = 72 ulangan dan diperoleh h_akhir = 1,98 hari (memenuhi syarat &lt;= 2 hari). Latihan: Sebutkan 1 informasi yang hilang bila analis hanya menulis 'N = 72 ulangan'! Kunci: Nilai batas galat h_akhir dan tingkat kepercayaannya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh catatan ringkas: Pilot n_0 = 25 menghasilkan s = 8 hari; target galat E = 2 hari pada kepercayaan 95% (z = 1,96); dijalankan total N = 72 ulangan (dengan s_akhir = 8,6 hari dari Bab 12B) dan diperoleh h_akhir = 1,99 hari (memenuhi syarat &lt;= 2 hari). Latihan: Sebutkan 1 informasi yang hilang bila analis hanya menulis 'N = 72 ulangan'! Kunci: Nilai batas galat h_akhir dan tingkat kepercayaannya.</p>
 <h4>Batas Cakupan</h4><p>Standar pelaporan jumlah ulangan simulasi.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan latihan pembangkitan bilangan di Subbab E. Sumber: Hillier &amp; Lieberman (2021), Ch. 20.</p>
 <h4>Kesalahan umum</h4><p>Menulis angka N bulat (misal N = 100) semata karena kebiasaan tanpa menyebut toleransi galat E.</p>
@@ -977,8 +977,8 @@
 <h4>Tujuan</h4><p>Pembaca mampu memakai generator kongruensial linear (LCG) sederhana untuk menjaga independensi dua aliran.</p>
 <h4>Poin bahasan</h4><p>X_{n+1} = (a * X_n + c) mod m; U_n = X_n / m.</p>
 <h4>Definisi &amp; notasi</h4><p>Memulai dari seed berbeda yang berjauhan menjaga kedua aliran tidak bertumpang tindih pada N kecil.</p>
-<h4>Rumus &amp; prosedur</h4><p>Hitung 3 langkah berurutan untuk Stream 1 (X_0 = 1) dan Stream 2 (X_0 = 7) dengan a=5, c=3, m=16.</p>
-<h4>Contoh &amp; latihan</h4><p>Stream 1 (X_0=1): X_1 = (5*1+3) mod 16 = 8 (U=0,500); X_2 = 11 (U=0,688); X_3 = 10 (U=0,625). Stream 2 (X_0=7): X_1 = (5*7+3) mod 16 = 6 (U=0,375); X_2 = 1 (U=0,063); X_3 = 8 (U=0,500). Perhatikan X_1=8 muncul lagi di Stream 2 langkah 3! Latihan: Mengapa m = 16 terlalu kecil untuk simulasi nyata? Kunci: Karena periodenya maksimal hanya 16 sehingga angka cepat berulang.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung 3 langkah berurutan untuk Stream 1 (X_0 = 1) dan Stream 2 (X_0 = 7) dengan a=5, c=1, m=16.</p>
+<h4>Contoh &amp; latihan</h4><p>Stream 1 (X_0=1): X_1 = (5*1+1) mod 16 = 6 (U=0,375); X_2 = 15 (U=0,938); X_3 = 12 (U=0,750). Stream 2 (X_0=7): X_1 = (5*7+1) mod 16 = 4 (U=0,250); X_2 = 5 (U=0,313); X_3 = 10 (U=0,625). Kedua aliran tidak bertumpang tindih pada tiga langkah awal! Latihan: Mengapa m = 16 terlalu kecil untuk simulasi nyata? Kunci: Karena periodenya maksimal hanya 16 sehingga angka cepat berulang.</p>
 <h4>Batas Cakupan</h4><p>Demonstrasi konkret keterbatasan periode LCG kecil.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan sebaran hasil di Subbab F. Sumber: Hillier &amp; Lieberman (2021), Ch. 20.</p>
 <h4>Kesalahan umum</h4><p>Memilih parameter modulus m kecil pada generator kongruensial untuk simulasi ratusan ulangan.</p>
@@ -1092,7 +1092,7 @@
 <h4>Poin bahasan</h4><p>Tabel CDF: 0 (0,10), 1 (0,25), 2 (0,35), 3 (0,20), 4 (0,10) -&gt; kumulatif: 0,10; 0,35; 0,70; 0,90; 1,00.</p>
 <h4>Definisi &amp; notasi</h4><p>Peluang gabungan P(D &gt;= 3) sama dengan selisih 1 - F(2) = 0,30 secara teoretis.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan U terhadap batas kumulatif; hitung berapa banyak ulangan menghasilkan D = 3 atau D = 4.</p>
-<h4>Contoh &amp; latihan</h4><p>Gunakan 10 nilai U Subbab A: D yang dihasilkan adalah [1; 3; 1; 2; 0; 2; 3; 2; 1; 4]. Kejadian D &gt;= 3 muncul 3 kali (U=0,74-&gt;3; 0,81-&gt;3; 0,93-&gt;4), maka p_topi = 3/10 = 0,30. Latihan: Berapa rata-rata permintaan harian dari 10 ulangan itu? Kunci: (1+3+1+2+0+2+3+2+1+4) / 10 = 19/10 = 1,9 unit (teoretisnya 1,95).</p>
+<h4>Contoh &amp; latihan</h4><p>Gunakan 10 nilai U Subbab A: D yang dihasilkan adalah [1; 3; 2; 2; 0; 2; 3; 2; 1; 4]. Kejadian D &gt;= 3 muncul 3 kali (U=0,74-&gt;3; 0,81-&gt;3; 0,93-&gt;4), maka p_topi = 3/10 = 0,30. Latihan: Berapa rata-rata permintaan harian dari 10 ulangan itu? Kunci: (1+3+2+2+0+2+3+2+1+4) / 10 = 20/10 = 2,0 unit (teoretisnya 1,95).</p>
 <h4>Batas Cakupan</h4><p>Pemetaan kategori jamak ke estimasi peluang gabungan.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju soal campuran di Subbab C. Sumber: Hillier &amp; Lieberman (2021), Ch. 20.</p>
 <h4>Kesalahan umum</h4><p>Salah menaruh batas D = 2 pada [0,35; 0,70) padahal peluang D=2 hanya 0,35 (sehingga 0,35+0,35=0,70).</p>
@@ -1341,7 +1341,7 @@
 <h4>Poin bahasan</h4><p>Rekomendasi awal: patokan teoretis Rp122,25 juta; cadangan kontingensi untuk menutup risiko pembengkakan.</p>
 <h4>Definisi &amp; notasi</h4><p>Laporan wajib mencantumkan secara jujur keterbatasan sampel pilot N = 5 dan usulan jumlah ulangan berikutnya N*.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung N* agar galat baku turun ke margin E = Rp3 juta pada kepercayaan 95% (z = 1,96).</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan s = 23,45 juta dan target E = 3 juta: N* = (1,96 x 23,45 / 3)^2 = (15,32)^2 = 234,7 -&gt; 235 ulangan tambahan perlu dijalankan di komputer sebelum menetapkan pagu final. Latihan: Sebutkan 3 bagian utama yang wajib ada pada ringkasan laporan eksekutif! Kunci: (1) Estimasi rata-rata &amp; rentang risiko, (2) Peluang melebihi pagu Rp135 juta, (3) Tingkat ketelitian/N yang dipakai.</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan s = 23,45 juta dan target E = 3 juta: N* = (1,96 x 23,45 / 3)^2 = (15,32)^2 = 234,7 -&gt; total 235 ulangan (yaitu 230 ulangan tambahan di luar 5 ulangan pilot) perlu dijalankan di komputer sebelum menetapkan pagu final. Latihan: Sebutkan 3 bagian utama yang wajib ada pada ringkasan laporan eksekutif! Kunci: (1) Estimasi rata-rata &amp; rentang risiko, (2) Peluang melebihi pagu Rp135 juta, (3) Tingkat ketelitian/N yang dipakai.</p>
 <h4>Batas Cakupan</h4><p>Komunikasi hasil teknis kepada pengambil keputusan.</p>
 <h4>Keterkaitan</h4><p>Menutup dengan pencatatan hasil dan rangkuman akhir buku di Subbab E. Sumber: Winston (2004), Ch. 21.</p>
 <h4>Kesalahan umum</h4><p>Menyembunyikan nilai SE dan N kecil dari laporan akhir proyek.</p>
