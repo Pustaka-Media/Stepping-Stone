@@ -483,7 +483,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Komposisi kesetimbangan D-glukosa (25 C, air): >99% piranosa (~36% alfa, ~64% beta), <1% furanosa, dan ~0,002% rantai terbuka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung jumlah mol bentuk rantai terbuka dalam 1 L larutan D-glukosa 0,1 M (fraksi ≈ 0,002%), lalu bandingkan komposisi cincin D-glukosa dengan D-fruktosa (~70% piranosa, ~30% furanosa pada 25 C). (Jawaban: n_terbuka = 0,1 mol × 0,00002 = 2,0 × 10^-6 mol.)</p>
+  <p>Bandingkan komposisi cincin D-glukosa (>99% piranosa, <1% furanosa) dengan D-fruktosa (~70% piranosa, ~30% furanosa pada 25 C). (Jawaban: selisih proporsi piranosa sekitar 29–30 poin persentase karena C-2 ketosa membentuk cincin lima lebih mudah secara sterik.)</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas dinamika simulasi molekuler (MD) lipatan cincin.</p>
   <h4>Keterkaitan</h4>
@@ -504,7 +504,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Fraksi rantai terbuka bergantung pada suhu, pH, dan halangan sterik substituen cincin.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung jumlah mol bentuk rantai terbuka sesaat dalam 1 liter larutan glukosa 0,1 M jika fraksinya 0,002%.</p>
+  <p>Hitung jumlah mol bentuk rantai terbuka sesaat dalam 1 liter larutan glukosa 0,1 M jika fraksinya 0,002%. (Jawaban: n_terbuka = 0,1 mol × 0,00002 = 2,0 × 10^-6 mol.)</p>
   <h4>Batas Cakupan</h4>
   <p>Laju kinetik pembukaan cincin tidak diturunkan sebagai persamaan diferensial kompleks.</p>
   <h4>Keterkaitan</h4>
@@ -1164,7 +1164,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gula invert: sukrosa ([a]_D = +66,5) + H2O -> D-glukosa (+52,7) + D-fruktosa (-92,4); rata-rata = -19,85 derajat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung rotasi optik spesifik campuran setelah 100% sukrosa terhidrolisis menjadi gula invert.</p>
+  <p>Hitung rotasi optik spesifik campuran setelah 100% sukrosa terhidrolisis menjadi gula invert. (Jawaban: [a]_D = (+52,7 + (−92,4))/2 = −19,85 derajat.)</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas ekstraksi industri gula tebu atau gula bit.</p>
   <h4>Keterkaitan</h4>
@@ -1289,7 +1289,7 @@
   <h4>Tujuan</h4>
   <p>Menjelaskan sifat permukaan luar hidrofilik dan rongga dalam hidrofobik siklodekstrin.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas struktur cincin 6 (alfa), 7 (beta), dan 8 (gama) residu D-glukosa berikatan alfa(1->4), pembentukan kompleks inklusi tamu-inang (host-guest), serta kegunaan dalam stabilisasi obat. Sumber: IUPAC; Nelson &amp; Cox (2021).</p>
+  <p>Membahas struktur cincin 6 (alfa), 7 (beta), dan 8 (gama) residu D-glukosa berikatan alfa(1->4), pembentukan kompleks inklusi tamu-inang (host-guest), serta kegunaan dalam stabilisasi obat. Sumber: IUPAC Carbohydrate Nomenclature (1996); Nelson &amp; Cox, Lehninger Principles of Biochemistry ed. 8 (2021), Bab 7.2.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Siklodekstrin: oligosakarida siklik non-pereduksi dengan rongga dalam non-polar berdiameter ~0,5-0,9 nm.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1640,7 +1640,7 @@
   <h4>Tujuan</h4>
   <p>Menghubungkan rasio blok G/M pada alginat dengan kekuatan gel kalsium alginat.</p>
   <h4>Poin bahasan</h4>
-  <p>Mengulas struktur alginat dari alga cokelat, perbedaan konformasi blok M (lurus/fleksibel) dan blok G (bertekuk/pengikat Ca2+), serta pemanfaatannya dalam enkapsulasi sel dan imobilisasi enzim. Sumber: Sigma-Aldrich; Voet &amp; Voet (2011).</p>
+  <p>Mengulas struktur alginat dari alga cokelat, perbedaan konformasi blok M (lurus/fleksibel) dan blok G (bertekuk/pengikat Ca2+), serta pemanfaatannya dalam enkapsulasi sel dan imobilisasi enzim. Sumber: Voet &amp; Voet, Biochemistry ed. 4 (2011), Bab 11; Varki et al., Essentials of Glycobiology ed. 4 (2022), Bab 17.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Alginat: polisakarida anionik linier tak bercabang yang tersusun dari blok homopolimer (MM, GG) dan blok heteropolimer (MG).</p>
   <h4>Rumus &amp; prosedur</h4>
