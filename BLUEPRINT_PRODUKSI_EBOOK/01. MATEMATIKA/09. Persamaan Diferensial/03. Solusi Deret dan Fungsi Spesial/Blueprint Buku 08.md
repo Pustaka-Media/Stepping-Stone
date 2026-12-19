@@ -1,6 +1,6 @@
 <h1>Solusi Deret Sekitar Titik Biasa Persamaan Linier</h1>
 
-<p><strong>Identitas Buku:</strong> Bidang 01 Matematika | Cabang 09. Persamaan Diferensial | Rumpun 03. Solusi Deret dan Fungsi Spesial | Buku 08 | Total: 18 Bab, 90 Subbab.</p>
+<p><strong>Identitas Buku:</strong> Bidang 01 Matematika | Cabang 09. Persamaan Diferensial | Rumpun 03. Solusi Deret dan Fungsi Spesial | Buku 08 | Total: 18 Bab, 91 Subbab.</p>
 
 <h2>Daftar Bab Buku 08</h2>
 
@@ -472,7 +472,7 @@
   <h4>Poin bahasan</h4><p>Keunggulan pengurangan kesalahan simbolik pada rekursi tiga-suku; interpretasi basis standar; kesetaraan dengan pemfaktoran langsung.</p>
   <h4>Definisi &amp; notasi</h4><p>Basis 1: $a_0 = 1, a_1 = 0 \implies y_1$; Basis 2: $a_0 = 0, a_1 = 1 \implies y_2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jalankan rekursi dua kali dengan angka murni $(1,0)$ dan $(0,1)$. Pada rekursi yang mencampur $a_n$ dan $a_{n+1}$, cara ini mencegah ekspresi aljabar membengkak [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $y'' - y' - xy = 0$, rekursi $a_{n+2} = \frac{a_{n+1} + a_{n-1}}{(n+2)(n+1)}$ ($n\ge 1$, $a_2 = a_1/2$). Set $(1,0)$ memberi $a_2=0, a_3=1/6, a_4=1/24$; set $(0,1)$ memberi $a_2=1/2, a_3=1/6, a_4=1/8$. Latihan: susun $y_1, y_2$ hingga $x^5$ dengan cara sama untuk $y'' + xy' + y = 0$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $y'' - y' - xy = 0$, rekursi $a_{n+2} = \frac{(n+1)a_{n+1} + a_{n-1}}{(n+2)(n+1)}$ ($n\ge 1$, $a_2 = a_1/2$). Set $(1,0)$ memberi $a_2=0, a_3=1/6, a_4=1/24$; set $(0,1)$ memberi $a_2=1/2, a_3=1/6, a_4=1/8$. Latihan: susun $y_1, y_2$ hingga $x^5$ dengan cara sama untuk $y'' + xy' + y = 0$ [S2].</p>
   <h4>Batas Cakupan</h4><p>Teknik numerik berderajat tinggi dibahas lebih lanjut pada Bab 15.</p>
   <h4>Keterkaitan</h4><p>Sangat membantu untuk rekursi multi-suku pada Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengatur $a_2 = 0$ untuk kasus $(1,0)$ bila persamaan luar bergantung pada $a_1$.</p>
@@ -646,7 +646,7 @@
   <h4>Poin bahasan</h4><p>Turunan ketiga $y''' = \sum_{m=0}^{\infty} (m+3)(m+2)(m+1) a_{m+3} x^m$; persamaan luar $6a_3 = 0$; tiga kelas indeks $n \equiv 0, 1, 2 \pmod 4$.</p>
   <h4>Definisi &amp; notasi</h4><p>Rekursi: $a_{m+3} = \frac{a_{m-1}}{(m+3)(m+2)(m+1)}$ untuk $m \ge 1$, dengan $a_3 = 0$ dan $a_0, a_1, a_2$ bebas.</p>
   <h4>Rumus &amp; prosedur</h4><p>Turunkan $y'''$ dengan batas bawah $n=3$, geser $m=n-3$, lalu selaraskan dengan $xy = \sum_{m=1}^{\infty} a_{m-1} x^m$. Pisahkan $m=0$ ($a_3=0$) lalu bangun tiga rantai terpisah [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Tiga basis: $y_1 = 1 + x^4/24 + x^8/8064 + \cdots$; $y_2 = x + x^5/60 + \cdots$; $y_3 = x^2/2 + x^6/120 + \cdots$ (dengan pilihan $a_2 = 1/2$ agar $y_3''(0)=1$). Latihan: hitung suku berikutnya untuk $y_1, y_2, y_3$ dari $y''' + x^2 y = 0$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Tiga basis: $y_1 = 1 + x^4/24 + x^8/8064 + \cdots$; $y_2 = x + x^5/60 + \cdots$; $y_3 = x^2/2 + x^6/240 + \cdots$ (dengan pilihan $a_2 = 1/2$ agar $y_3''(0)=1$). Latihan: hitung suku berikutnya untuk $y_1, y_2, y_3$ dari $y''' + x^2 y = 0$ [S2].</p>
   <h4>Batas Cakupan</h4><p>Nilai awal untuk $y_3$ memakai $y_3''(0) = 2a_2 = 1 \implies a_2 = 1/2$ untuk memperoleh matriks identitas pada Wronskian.</p>
   <h4>Keterkaitan</h4><p>Memperluas langsung konsep Airy orde dua menjadi orde tiga.</p>
   <h4>Kesalahan umum</h4><p>Menetapkan $a_2 = 1$ sambil mengira $y_3''(0) = 1$, sehingga determinan Wronskian menjadi $2$ bukannya $1$.</p>
@@ -1129,7 +1129,7 @@
   <h4>Poin bahasan</h4><p>Deret konvolusi $\cos x = 1 - x^2/2 + x^4/24 - \cdots$; perbandingan keringkasan metode Taylor terhadap perkalian deret Cauchy; penentuan batas $\rho = \pi/2$.</p>
   <h4>Definisi &amp; notasi</h4><p>Dengan $\cos z = 0$ di $z = \pm \pi/2$, titik $x_0=0$ adalah titik biasa dengan $\rho = \pi/2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan $x=0$ untuk $y''(0)$, lalu turunkan persamaan dengan aturan hasil kali untuk mendapatkan $y'''(0), y^{(4)}(0), y^{(5)}(0)$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $y(0)=1, y'(0)=0$: $y''(0)=-1$; $(-\sin x)y'' + (\cos x)y''' + y' = 0 \implies y'''(0)=0$; $(-\cos x)y'' - 2(\sin x)y''' + (\cos x)y^{(4)} + y'' = 0 \implies y^{(4)}(0) = -2y''(0) = 2$. Jadi $y = 1 - x^2/2 + x^4/12 + \cdots$. Latihan: hitung koefisien $x^5$ untuk $y(0)=0, y'(0)=1$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $y(0)=1, y'(0)=0$: $y''(0)=-1$; $(-\sin x)y'' + (\cos x)y''' + y' = 0 \implies y'''(0)=0$; $(-\cos x)y'' - 2(\sin x)y''' + (\cos x)y^{(4)} + y'' = 0$; di $x=0$ diperoleh $-y''(0) + y''(0) + y^{(4)}(0) = 0 \implies y^{(4)}(0) = 0$. Jadi $y = 1 - x^2/2 + O(x^6)$. Latihan: hitung koefisien $x^5$ untuk $y(0)=0, y'(0)=1$ [S1].</p>
   <h4>Batas Cakupan</h4><p>Untuk derajat sangat tinggi ($N>10$), ekspansi konvolusi berbasis komputer lebih efisien.</p>
   <h4>Keterkaitan</h4><p>Menutup bahasan metode konstruksi sebelum masuk ke diagnostik kesalahan di Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan singularitas $\cos x = 0$ di $x = \pm \pi/2$ sehingga mengira deret konvergen di seluruh $\mathbb{R}$.</p>
@@ -1271,7 +1271,7 @@
   <h4>Poin bahasan</h4><p>Vektor turunan $a'[k] = (k+1)a[k+1]$ ($0 \le k \le N-1$) dan $a''[k] = (k+2)(k+1)a[k+2]$ ($0 \le k \le N-2$); penurunan derajat polinomial sebanyak satu dan dua.</p>
   <h4>Definisi &amp; notasi</h4><p>$S_N(x) = \sum_{k=0}^N a_k x^k$; $S_N'(x) = \sum_{k=1}^N k a_k x^{k-1}$; $S_N''(x) = \sum_{k=2}^N k(k-1) a_k x^{k-2}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bangun $S_N'$ dan $S_N''$ langsung dari koefisien $a_k$ yang sama sebelum melakukan evaluasi titik uji $x_1$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila $S_4(x) = 1 + x + x^3/3 + x^4/12$ untuk Airy dengan $y(0)=1, y'(0)=1$, maka $S_4'(x) = 1 + x^2 + x^3/3$ dan $S_4''(x) = 2x + x^2$. Latihan: tentukan nilai $S_4(0{,}5), S_4'(0{,}5), S_4''(0{,}5)$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila $S_4(x) = 1 + x + x^3/6 + x^4/12$ untuk Airy dengan $y(0)=1, y'(0)=1$, maka $S_4'(x) = 1 + x^2/2 + x^3/3$ dan $S_4''(x) = x + x^2$. Latihan: tentukan nilai $S_4(0{,}5), S_4'(0{,}5), S_4''(0{,}5)$ [S1].</p>
   <h4>Batas Cakupan</h4><p>Perhatikan bahwa residu $S_N'' - x S_N$ hanya akan kecil bila $|x|$ berada jauh di dalam daerah konvergensi efektif.</p>
   <h4>Keterkaitan</h4><p>Digunakan langsung pada Subbab 15E (uji residu) dan Bab 16 (estimasi galat).</p>
   <h4>Kesalahan umum</h4><p>Menambah suku baru ke $S_N''$ tanpa menambahnya ke $S_N$, menyebabkan ketidaksesuaian orde pemotongan.</p>
