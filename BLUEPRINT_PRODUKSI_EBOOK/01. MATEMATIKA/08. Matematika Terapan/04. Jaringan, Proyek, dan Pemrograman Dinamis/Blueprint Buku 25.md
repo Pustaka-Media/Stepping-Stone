@@ -1,278 +1,238 @@
 <h1>Penjadwalan Proyek: PERT dan CPM</h1>
 
-<h2>Daftar Bab Buku 25</h2>
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA / Rumpun 08. Matematika Terapan / Cabang 04. Jaringan, Proyek, dan Pemrograman Dinamis / Blueprint Buku 25.md.</p>
 
-<p><strong>Batas Cakupan:</strong> Buku 25 jaringan aktivitas, jalur kritis, dan estimasi waktu PERT-CPM; struktur graf beserta algoritmanya menjadi milik cabang Matematika Diskrit Buku 17–23, penjadwalan urutan kerja menjadi milik Buku 27–28.</p>
+<p><strong>Sumber Utama Terverifikasi:</strong> <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
+
+<h2>Daftar Bab Buku 25</h2>
+<ol>
+  <li>Bab 1: Gagasan penjadwalan proyek</li>
+  <li>Bab 2: Menyusun daftar kegiatan</li>
+  <li>Bab 3: Menggambar jaringan kerja</li>
+  <li>Bab 4: Waktu mulai dan selesai tercepat</li>
+  <li>Bab 5: Waktu mulai dan selesai terlambat</li>
+  <li>Bab 6: Kelonggaran kegiatan</li>
+  <li>Bab 7: Jalur kritis</li>
+  <li>Bab 8: Umur proyek</li>
+  <li>Bab 9: Penaksiran tiga waktu PERT</li>
+  <li>Bab 10: Peluang selesai tepat waktu</li>
+  <li>Bab 11: Tabel kegiatan proyek</li>
+  <li>Bab 12: Mempercepat proyek</li>
+  <li>Bab 13: Kesalahan umum PERT CPM</li>
+  <li>Bab 14: Latihan jalur kritis</li>
+  <li>Bab 15: Latihan penaksiran waktu</li>
+  <li>Bab 16: Soal cerita pembangunan gudang</li>
+  <li>Bab 17: Menaksir percepatan proyek</li>
+  <li>Bab 18: Kajian kasus renovasi sekolah</li>
+</ol>
 
 <details>
 <summary><h2>Bab 1: Gagasan penjadwalan proyek</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui kegiatan saling bergantung; Contoh proyek kecil; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan penjadwalan proyek sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Peran metode jalur kritis (CPM) dan evaluasi probabilistik (PERT) dalam manajemen proyek modern. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Kegiatan saling bergantung</h3></summary>
+  <summary><h3>A. Pengertian proyek dan keterbatasan sumber daya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kegiatan saling bergantung secara tepat dalam rangkaian gagasan penjadwalan proyek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kegiatan saling bergantung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenali aktivitas unik berbatas awal-akhir yang saling bergantung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kegiatan saling bergantung dalam gagasan penjadwalan proyek</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian proyek dan keterbatasan sumber daya: Proyek: mulai t=0 hingga selesai T.</li>
+    <li>Mengenali aktivitas unik berbatas awal-akhir yang saling bergantung.</li>
+    <li>Contoh acuan: Pembangunan gudang terdiri dari 10 kegiatan berurutan mulai desain hingga serah terima.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kegiatan saling bergantung, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — kegiatan saling bergantung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan penjadwalan proyek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Proyek: mulai t=0 hingga selesai T (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kegiatan saling bergantung.</p>
+  <p>Pisahkan kegiatan proyek dari operasi harian yang berulang.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kegiatan saling bergantung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Proyek: mulai t=0 hingga selesai T sesuai konteks pengertian proyek dan keterbatasan sumber daya.</li>
+    <li>Jalankan langkah hitung: Pisahkan kegiatan proyek dari operasi harian yang berulang.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pembangunan gudang terdiri dari 10 kegiatan berurutan mulai desain hingga serah terima.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan penjadwalan proyek yang memuat kegiatan saling bergantung: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada kegiatan saling bergantung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pembangunan gudang terdiri dari 10 kegiatan berurutan mulai desain hingga serah terima.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kegiatan saling bergantung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kegiatan saling bergantung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Sebutkan tiga karakteristik utama suatu proyek.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan penjadwalan proyek. Ruang subbab berikutnya ("Contoh proyek kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 1A berfokus pada pengertian proyek dan keterbatasan sumber daya tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kegiatan saling bergantung meletakkan bekal bagi seluruh rangkaian gagasan penjadwalan proyek. Ke depan, hasilnya diteruskan ke "Contoh proyek kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 1A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh proyek kecil</h3></summary>
+  <summary><h3>B. Perbedaan CPM deterministik dan PERT probabilistik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh proyek kecil secara tepat dalam rangkaian gagasan penjadwalan proyek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh proyek kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih metode sesuai tingkat kepastian durasi masing-masing kegiatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh proyek kecil dalam gagasan penjadwalan proyek</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perbedaan CPM deterministik dan PERT probabilistik: CPM: 1 waktu pasti; PERT: 3 taksiran (a, m, b).</li>
+    <li>Memilih metode sesuai tingkat kepastian durasi masing-masing kegiatan.</li>
+    <li>Contoh acuan: Renovasi rutin memakai CPM, sedangkan pengembangan produk baru cocok memakai PERT.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh proyek kecil, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — contoh proyek kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan penjadwalan proyek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>CPM: 1 waktu pasti; PERT: 3 taksiran (a, m, b) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh proyek kecil.</p>
+  <p>Gunakan CPM untuk proyek berulang dan PERT untuk riset/inovasi baru.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh proyek kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi CPM: 1 waktu pasti; PERT: 3 taksiran (a, m, b) sesuai konteks perbedaan cpm deterministik dan pert probabilistik.</li>
+    <li>Jalankan langkah hitung: Gunakan CPM untuk proyek berulang dan PERT untuk riset/inovasi baru.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Renovasi rutin memakai CPM, sedangkan pengembangan produk baru cocok memakai PERT.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan penjadwalan proyek yang memuat contoh proyek kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada contoh proyek kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Renovasi rutin memakai CPM, sedangkan pengembangan produk baru cocok memakai PERT.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh proyek kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh proyek kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Kapan keduanya digabungkan dalam satu proyek besar?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan penjadwalan proyek. Ruang subbab sebelumnya ("Kegiatan saling bergantung") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 1B berfokus pada perbedaan cpm deterministik dan pert probabilistik tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kegiatan saling bergantung" sebagai bekal masuk; tanpa bekal itu, contoh proyek kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 1B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Ketergantungan pendahulu (precedence)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan penjadwalan proyek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengidentifikasi kegiatan mana yang wajib selesai sebelum kegiatan lain dimulai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan penjadwalan proyek</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Ketergantungan pendahulu (precedence): A mendahului B (A → B).</li>
+    <li>Mengidentifikasi kegiatan mana yang wajib selesai sebelum kegiatan lain dimulai.</li>
+    <li>Contoh acuan: Pengecoran fondasi wajib selesai sebelum pemasangan rangka dinding dimulai.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan penjadwalan proyek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>A mendahului B (A → B) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan tidak ada ketergantungan melingkar (siklus).</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi A mendahului B (A → B) sesuai konteks ketergantungan pendahulu (precedence).</li>
+    <li>Jalankan langkah hitung: Pastikan tidak ada ketergantungan melingkar (siklus).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pengecoran fondasi wajib selesai sebelum pemasangan rangka dinding dimulai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan penjadwalan proyek diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pengecoran fondasi wajib selesai sebelum pemasangan rangka dinding dimulai.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Berikan contoh dua kegiatan yang boleh berjalan paralel.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan penjadwalan proyek. Ruang subbab sebelumnya ("Contoh proyek kecil") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 1C berfokus pada ketergantungan pendahulu (precedence) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh proyek kecil" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan penjadwalan proyek dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 1C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Peran bagan Gantt dibanding jaringan kerja</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan penjadwalan proyek. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan keunggulan jaringan panah dalam menampilkan hubungan sebab-akibat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gagasan penjadwalan proyek</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Peran bagan Gantt dibanding jaringan kerja: Gantt: batang waktu; Jaringan: relasi dependensi.</li>
+    <li>Menjelaskan keunggulan jaringan panah dalam menampilkan hubungan sebab-akibat.</li>
+    <li>Contoh acuan: Bagan Gantt mudah dibaca mandor, sedangkan jaringan kerja memudahkan perhitungan slack.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan penjadwalan proyek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Gantt: batang waktu; Jaringan: relasi dependensi (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Gunakan jaringan untuk menghitung jalur kritis lalu Gantt untuk presentasi.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Gantt: batang waktu; Jaringan: relasi dependensi sesuai konteks peran bagan gantt dibanding jaringan kerja.</li>
+    <li>Jalankan langkah hitung: Gunakan jaringan untuk menghitung jalur kritis lalu Gantt untuk presentasi.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Bagan Gantt mudah dibaca mandor, sedangkan jaringan kerja memudahkan perhitungan slack.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan penjadwalan proyek yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Bagan Gantt mudah dibaca mandor, sedangkan jaringan kerja memudahkan perhitungan slack.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa perubahan satu tugas sulit dilacak hanya dari bagan Gantt polos?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan penjadwalan proyek. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 1D berfokus pada peran bagan gantt dibanding jaringan kerja tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun jaringan kerja", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 1D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun jaringan kerja</h3></summary>
+  <summary><h3>E. Peta langkah penjadwalan proyek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun jaringan kerja secara tepat dalam rangkaian gagasan penjadwalan proyek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun jaringan kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum urutan dari daftar tugas, forward/backward pass, jalur kritis, hingga crashing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun jaringan kerja dalam gagasan penjadwalan proyek</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Peta langkah penjadwalan proyek: Daftar → Graf → ES/EF/LS/LF → Jalur Kritis.</li>
+    <li>Merangkum urutan dari daftar tugas, forward/backward pass, jalur kritis, hingga crashing.</li>
+    <li>Contoh acuan: Lanjut ke penyusunan daftar kegiatan pada Bab 2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun jaringan kerja, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — latihan menyusun jaringan kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan penjadwalan proyek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Daftar → Graf → ES/EF/LS/LF → Jalur Kritis (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun jaringan kerja.</p>
+  <p>Gunakan alur lima tahap di setiap proyek baru.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun jaringan kerja, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Daftar → Graf → ES/EF/LS/LF → Jalur Kritis sesuai konteks peta langkah penjadwalan proyek.</li>
+    <li>Jalankan langkah hitung: Gunakan alur lima tahap di setiap proyek baru.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Lanjut ke penyusunan daftar kegiatan pada Bab 2.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan penjadwalan proyek yang memuat latihan menyusun jaringan kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada latihan menyusun jaringan kerja baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Lanjut ke penyusunan daftar kegiatan pada Bab 2.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun jaringan kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun jaringan kerja, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke daftar kegiatan pada Bab 2.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan penjadwalan proyek. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 1E berfokus pada peta langkah penjadwalan proyek tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun jaringan kerja kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun jaringan kerja ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jalur kritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian gagasan penjadwalan proyek. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jalur kritis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jalur kritis dalam gagasan penjadwalan proyek</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jalur kritis, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jalur kritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan penjadwalan proyek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jalur kritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jalur kritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan penjadwalan proyek yang memuat memeriksa jalur kritis: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada memeriksa jalur kritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jalur kritis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jalur kritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan penjadwalan proyek. Ruang subbab sebelumnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun jaringan kerja" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan penjadwalan proyek untuk dipakai pada bab berikutnya, "Menyusun daftar kegiatan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa jalur kritis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 1E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -281,223 +241,210 @@
 <details>
 <summary><h2>Bab 2: Menyusun daftar kegiatan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui nama kegiatan; Kegiatan pendahulu; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun daftar kegiatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memecah proyek menjadi Work Breakdown Structure (WBS), menetapkan kode, pendahulu langsung, dan durasi. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Nama kegiatan</h3></summary>
+  <summary><h3>A. Struktur pemecahan pekerjaan (WBS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nama kegiatan secara tepat dalam rangkaian menyusun daftar kegiatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai nama kegiatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memecah proyek besar menjadi paket tugas kecil yang mudah diukur dan dipimpin.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok nama kegiatan dalam menyusun daftar kegiatan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Struktur pemecahan pekerjaan (WBS): Proyek → Fase → Kegiatan A..Z.</li>
+    <li>Memecah proyek besar menjadi paket tugas kecil yang mudah diukur dan dipimpin.</li>
+    <li>Contoh acuan: Proyek gudang dipecah menjadi 4 fase: izin, struktur, utilitas, dan penyelesaian.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah nama kegiatan, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (nama kegiatan) diurai lebih dulu, sebab kekeliruan pada menyusun daftar kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Proyek → Fase → Kegiatan A..Z (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks nama kegiatan.</p>
+  <p>Hentikan pemecahan pada tingkat yang memiliki penanggung jawab jelas.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada nama kegiatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Proyek → Fase → Kegiatan A..Z sesuai konteks struktur pemecahan pekerjaan (wbs).</li>
+    <li>Jalankan langkah hitung: Hentikan pemecahan pada tingkat yang memiliki penanggung jawab jelas.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Proyek gudang dipecah menjadi 4 fase: izin, struktur, utilitas, dan penyelesaian.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun daftar kegiatan yang memuat nama kegiatan: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada nama kegiatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Proyek gudang dipecah menjadi 4 fase: izin, struktur, utilitas, dan penyelesaian.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada nama kegiatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada nama kegiatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan 3 kegiatan utama dalam fase struktur.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun daftar kegiatan. Ruang subbab berikutnya ("Kegiatan pendahulu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 2A berfokus pada struktur pemecahan pekerjaan (wbs) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nama kegiatan meletakkan bekal bagi seluruh rangkaian menyusun daftar kegiatan. Ke depan, hasilnya diteruskan ke "Kegiatan pendahulu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 2A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kegiatan pendahulu</h3></summary>
+  <summary><h3>B. Menetapkan pendahulu langsung (immediate predecessor)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kegiatan pendahulu secara tepat dalam rangkaian menyusun daftar kegiatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kegiatan pendahulu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencatat hanya prasyarat terdekat, bukan semua leluhur tak langsung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kegiatan pendahulu dalam menyusun daftar kegiatan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menetapkan pendahulu langsung (immediate predecessor): A→B dan B→C cukup ditulis C: pred B.</li>
+    <li>Mencatat hanya prasyarat terdekat, bukan semua leluhur tak langsung.</li>
+    <li>Contoh acuan: Jika fondasi mendahului dinding dan dinding mendahului atap, atap cukup menulis 'pred: dinding'.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kegiatan pendahulu dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — kegiatan pendahulu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun daftar kegiatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>A→B dan B→C cukup ditulis C: pred B (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kegiatan pendahulu bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pangkas panah redundan agar diagram tetap bersih.</p>
   <ul>
-    <li>Tulis ulang soal kegiatan pendahulu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi A→B dan B→C cukup ditulis C: pred B sesuai konteks menetapkan pendahulu langsung (immediate predecessor).</li>
+    <li>Jalankan langkah hitung: Pangkas panah redundan agar diagram tetap bersih.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika fondasi mendahului dinding dan dinding mendahului atap, atap cukup menulis 'pred: dinding'.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun daftar kegiatan diambil kasus yang memuat kegiatan pendahulu, lalu kegiatan pendahulu dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika fondasi mendahului dinding dan dinding mendahului atap, atap cukup menulis 'pred: dinding'.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kegiatan pendahulu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kegiatan pendahulu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa menulis 'pred: fondasi, dinding' membuat gambar terlalu ramai?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun daftar kegiatan. Ruang subbab sebelumnya ("Nama kegiatan") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 2B berfokus pada menetapkan pendahulu langsung (immediate predecessor) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nama kegiatan" sebagai bekal masuk; tanpa bekal itu, kegiatan pendahulu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menyusun daftar kegiatan dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 2B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
+  <summary><h3>C. Menetapkan durasi kerja realistis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menyusun daftar kegiatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan satuan waktu konsisten (hari kerja atau minggu) untuk seluruh tugas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menyusun daftar kegiatan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menetapkan durasi kerja realistis: d_i &gt; 0 dalam satu satuan sama.</li>
+    <li>Menentukan satuan waktu konsisten (hari kerja atau minggu) untuk seluruh tugas.</li>
+    <li>Contoh acuan: Jangan mencampur satu kegiatan dalam minggu (2 minggu) dan lainnya dalam hari (10 hari).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun daftar kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>d_i di atas  0 dalam satu satuan sama (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Sertakan hari libur kerja hanya bila menggunakan jadwal kalender.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi d_i &gt; 0 dalam satu satuan sama sesuai konteks menetapkan durasi kerja realistis.</li>
+    <li>Jalankan langkah hitung: Sertakan hari libur kerja hanya bila menggunakan jadwal kalender.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jangan mencampur satu kegiatan dalam minggu (2 minggu) dan lainnya dalam hari (10 hari).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jangan mencampur satu kegiatan dalam minggu (2 minggu) dan lainnya dalam hari (10 hari).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Konversikan seluruh daftar kegiatan ke satuan hari kerja.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun daftar kegiatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kegiatan pendahulu") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 2C berfokus pada menetapkan durasi kerja realistis tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kegiatan pendahulu" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Subbab 2C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Menangani tonggak capaian (milestone)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menyusun daftar kegiatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan kegiatan berdurasi nol untuk menandai persetujuan penting.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menyusun daftar kegiatan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menangani tonggak capaian (milestone): Milestone: d = 0.</li>
+    <li>Menggunakan kegiatan berdurasi nol untuk menandai persetujuan penting.</li>
+    <li>Contoh acuan: Persetujuan desain oleh klien berdurasi 0 hari sebagai gerbang sebelum beli bahan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menyusun daftar kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Milestone: d = 0 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pasang milestone pada titik izin resmi atau pembayaran termin.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Milestone: d = 0 sesuai konteks menangani tonggak capaian (milestone).</li>
+    <li>Jalankan langkah hitung: Pasang milestone pada titik izin resmi atau pembayaran termin.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Persetujuan desain oleh klien berdurasi 0 hari sebagai gerbang sebelum beli bahan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Persetujuan desain oleh klien berdurasi 0 hari sebagai gerbang sebelum beli bahan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Berikan dua contoh milestone dalam proyek perangkat lunak.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun daftar kegiatan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 2D berfokus pada menangani tonggak capaian (milestone) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun daftar kegiatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 2D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jalur kritis</h3></summary>
+  <summary><h3>E. Validasi tabel kegiatan sebelum menggambar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian menyusun daftar kegiatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jalur kritis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan setiap pendahulu benar-benar terdaftar di kolom kode kegiatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jalur kritis dalam menyusun daftar kegiatan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Validasi tabel kegiatan sebelum menggambar: Cek tidak ada referensi hilang atau siklus.</li>
+    <li>Memastikan setiap pendahulu benar-benar terdaftar di kolom kode kegiatan.</li>
+    <li>Contoh acuan: Tabel bersih 7 kegiatan siap diubah menjadi diagram kerja di Bab 3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jalur kritis sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jalur kritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun daftar kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cek tidak ada referensi hilang atau siklus (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jalur kritis diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup Bab 2 sebelum menggambar jaringan AON/AOA di Bab 3.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa jalur kritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Cek tidak ada referensi hilang atau siklus sesuai konteks validasi tabel kegiatan sebelum menggambar.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 2 sebelum menggambar jaringan AON/AOA di Bab 3.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tabel bersih 7 kegiatan siap diubah menjadi diagram kerja di Bab 3.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jalur kritis dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada memeriksa jalur kritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Tabel bersih 7 kegiatan siap diubah menjadi diagram kerja di Bab 3.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jalur kritis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jalur kritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke menggambar jaringan kerja di Bab 3.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun daftar kegiatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 2E berfokus pada validasi tabel kegiatan sebelum menggambar tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun daftar kegiatan untuk dipakai pada bab berikutnya, "Menggambar jaringan kerja". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jalur kritis sebagai bahan mentahnya.</p>
+  <p>Subbab 2E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -506,223 +453,210 @@
 <details>
 <summary><h2>Bab 3: Menggambar jaringan kerja</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui simpul kejadian; Panah kegiatan; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menggambar jaringan kerja sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Perbandingan notasi Activity-on-Node (AON) dan Activity-on-Arrow (AOA) beserta tata letak kiri ke kanan. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Simpul kejadian</h3></summary>
+  <summary><h3>A. Diagram Activity-on-Node (AON)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simpul kejadian secara tepat dalam rangkaian menggambar jaringan kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil simpul kejadian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menempatkan setiap kegiatan di dalam kotak simpul dan hubungan di panah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok simpul kejadian dalam menggambar jaringan kerja</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Diagram Activity-on-Node (AON): Kotak = kegiatan; Panah = dependensi.</li>
+    <li>Menempatkan setiap kegiatan di dalam kotak simpul dan hubungan di panah.</li>
+    <li>Contoh acuan: Kotak A berisi kode, durasi, ES, EF, LS, LF, dan slack sekaligus.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: simpul kejadian dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — simpul kejadian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menggambar jaringan kerja, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kotak = kegiatan; Panah = dependensi (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada simpul kejadian bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan AON sebagai standar utama karena tidak memerlukan dummy activity.</p>
   <ul>
-    <li>Tulis ulang soal simpul kejadian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Kotak = kegiatan; Panah = dependensi sesuai konteks diagram activity-on-node (aon).</li>
+    <li>Jalankan langkah hitung: Gunakan AON sebagai standar utama karena tidak memerlukan dummy activity.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kotak A berisi kode, durasi, ES, EF, LS, LF, dan slack sekaligus.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menggambar jaringan kerja diambil kasus yang memuat simpul kejadian, lalu simpul kejadian dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kotak A berisi kode, durasi, ES, EF, LS, LF, dan slack sekaligus.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data simpul kejadian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga simpul kejadian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa perangkat lunak proyek modern hampir semuanya memakai AON?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menggambar jaringan kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Panah kegiatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 3A berfokus pada diagram activity-on-node (aon) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, simpul kejadian meletakkan bekal bagi seluruh rangkaian menggambar jaringan kerja. Ke depan, hasilnya diteruskan ke "Panah kegiatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menggambar jaringan kerja dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 3A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Panah kegiatan</h3></summary>
+  <summary><h3>B. Diagram Activity-on-Arrow (AOA) &amp; dummy</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panah kegiatan secara tepat dalam rangkaian menggambar jaringan kerja. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai panah kegiatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenali notasi klasik di mana panah mewakili tugas dan simpul adalah kejadian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok panah kegiatan dalam menggambar jaringan kerja</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Diagram Activity-on-Arrow (AOA) &amp; dummy: Dummy: panah putus-putus berdurasi 0.</li>
+    <li>Mengenali notasi klasik di mana panah mewakili tugas dan simpul adalah kejadian.</li>
+    <li>Contoh acuan: Pada AOA, aktivitas paralel A dan B menuju C memerlukan dummy untuk keunikan identitas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: panah kegiatan dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (panah kegiatan) diurai lebih dulu, sebab kekeliruan pada menggambar jaringan kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dummy: panah putus-putus berdurasi 0 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada panah kegiatan bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan dummy hanya bila dua kegiatan berbagi kejadian awal dan akhir sama.</p>
   <ul>
-    <li>Tulis ulang soal panah kegiatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Dummy: panah putus-putus berdurasi 0 sesuai konteks diagram activity-on-arrow (aoa) &amp; dummy.</li>
+    <li>Jalankan langkah hitung: Gunakan dummy hanya bila dua kegiatan berbagi kejadian awal dan akhir sama.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada AOA, aktivitas paralel A dan B menuju C memerlukan dummy untuk keunikan identitas.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menggambar jaringan kerja diambil kasus yang memuat panah kegiatan, lalu panah kegiatan dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada AOA, aktivitas paralel A dan B menuju C memerlukan dummy untuk keunikan identitas.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data panah kegiatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga panah kegiatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Kapan diagram AOA wajib memakai aktivitas dummy?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menggambar jaringan kerja. Ruang subbab sebelumnya ("Simpul kejadian") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 3B berfokus pada diagram activity-on-arrow (aoa) &amp; dummy tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simpul kejadian" sebagai bekal masuk; tanpa bekal itu, panah kegiatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menggambar jaringan kerja dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada panah kegiatan, kekeliruan khas pembaca adalah tertukar antara panah kegiatan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 3B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
+  <summary><h3>C. Menambah simpul Mulai dan Selesai tunggal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menggambar jaringan kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan seluruh jaringan dimulai dari satu titik Start dan berakhir di satu Finish.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menggambar jaringan kerja</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menambah simpul Mulai dan Selesai tunggal: Start (d=0) → tugas awal; tugas akhir → Finish (d=0).</li>
+    <li>Memastikan seluruh jaringan dimulai dari satu titik Start dan berakhir di satu Finish.</li>
+    <li>Contoh acuan: Dua tugas awal A dan B sama-sama dihubungkan keluar dari kotak Start.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menggambar jaringan kerja. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Start (d=0) → tugas awal; tugas akhir → Finish (d=0) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hindari cabang menggantung tanpa sambungan ke simpul Finish.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Start (d=0) → tugas awal; tugas akhir → Finish (d=0) sesuai konteks menambah simpul mulai dan selesai tunggal.</li>
+    <li>Jalankan langkah hitung: Hindari cabang menggantung tanpa sambungan ke simpul Finish.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dua tugas awal A dan B sama-sama dihubungkan keluar dari kotak Start.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dua tugas awal A dan B sama-sama dihubungkan keluar dari kotak Start.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Cek gambar Anda tidak memiliki simpul tanpa panah masuk kecuali Start.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menggambar jaringan kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Panah kegiatan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 3C berfokus pada menambah simpul mulai dan selesai tunggal tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panah kegiatan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Subbab 3C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Aturan tata letak asiklik kiri ke kanan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menggambar jaringan kerja. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggambar aliran waktu dari kiri ke kanan agar bebas dari garis bersilang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menggambar jaringan kerja</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Aturan tata letak asiklik kiri ke kanan: Semua panah mengarah maju.</li>
+    <li>Menggambar aliran waktu dari kiri ke kanan agar bebas dari garis bersilang.</li>
+    <li>Contoh acuan: Menempatkan Start di kiri dan Finish di kanan mempercepat perhitungan forward pass.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menggambar jaringan kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Semua panah mengarah maju (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan urutan topologis agar proyek mudah dibaca sekilas.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Semua panah mengarah maju sesuai konteks aturan tata letak asiklik kiri ke kanan.</li>
+    <li>Jalankan langkah hitung: Gunakan urutan topologis agar proyek mudah dibaca sekilas.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menempatkan Start di kiri dan Finish di kanan mempercepat perhitungan forward pass.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Menempatkan Start di kiri dan Finish di kanan mempercepat perhitungan forward pass.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Susun ulang dua kotak yang menyebabkan panah melangkah mundur.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menggambar jaringan kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 3D berfokus pada aturan tata letak asiklik kiri ke kanan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab 3D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Pemeriksaan akhir topologi graf</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menggambar jaringan kerja. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan graf bersifat Directed Acyclic Graph (DAG) sempurna.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menggambar jaringan kerja</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemeriksaan akhir topologi graf: Syarat mutlak PERT/CPM: bebas siklus.</li>
+    <li>Memastikan graf bersifat Directed Acyclic Graph (DAG) sempurna.</li>
+    <li>Contoh acuan: Jaringan tanpa siklus menjamin seluruh nilai ES/EF dapat dihitung satu kali lewat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menggambar jaringan kerja umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Syarat mutlak PERT/CPM: bebas siklus (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke hitungan maju (forward pass) di Bab 4.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Syarat mutlak PERT/CPM: bebas siklus sesuai konteks pemeriksaan akhir topologi graf.</li>
+    <li>Jalankan langkah hitung: Lanjut ke hitungan maju (forward pass) di Bab 4.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jaringan tanpa siklus menjamin seluruh nilai ES/EF dapat dihitung satu kali lewat.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menggambar jaringan kerja diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jaringan tanpa siklus menjamin seluruh nilai ES/EF dapat dihitung satu kali lewat.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke waktu mulai dan selesai tercepat di Bab 4.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menggambar jaringan kerja dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 3E berfokus pada pemeriksaan akhir topologi graf tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menggambar jaringan kerja untuk dipakai pada bab berikutnya, "Waktu mulai dan selesai tercepat". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menggambar jaringan kerja dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 3E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -731,269 +665,210 @@
 <details>
 <summary><h2>Bab 4: Waktu mulai dan selesai tercepat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui penelusuran maju; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan waktu mulai dan selesai tercepat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjalankan perhitungan maju (forward pass) untuk memperoleh ES, EF, dan durasi total proyek T. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Penelusuran maju</h3></summary>
+  <summary><h3>A. Pengertian Earliest Start (ES) dan Finish (EF)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penelusuran maju secara tepat dalam rangkaian waktu mulai dan selesai tercepat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok penelusuran maju tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan waktu paling awal suatu kegiatan bisa dimulai dan selesai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penelusuran maju dalam waktu mulai dan selesai tercepat</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pengertian Earliest Start (ES) dan Finish (EF): EF_i = ES_i + d_i.</li>
+    <li>Menetapkan waktu paling awal suatu kegiatan bisa dimulai dan selesai.</li>
+    <li>Contoh acuan: Kegiatan A (d=4 hari) yang mulai di t=0 selesai paling cepat pada EF = 4.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penelusuran maju, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — penelusuran maju — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam waktu mulai dan selesai tercepat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>EF_i = ES_i + d_i (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penelusuran maju.</p>
+  <p>Mulai dari simpul Start dengan ES = 0.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penelusuran maju, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi EF_i = ES_i + d_i sesuai konteks pengertian earliest start (es) dan finish (ef).</li>
+    <li>Jalankan langkah hitung: Mulai dari simpul Start dengan ES = 0.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kegiatan A (d=4 hari) yang mulai di t=0 selesai paling cepat pada EF = 4.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu mulai dan selesai tercepat yang memuat penelusuran maju: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada penelusuran maju baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Kegiatan A (d=4 hari) yang mulai di t=0 selesai paling cepat pada EF = 4.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penelusuran maju diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penelusuran maju, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa aturan konvensi ES mulai dari 0 lebih praktis dari 1?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu mulai dan selesai tercepat. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 4A berfokus pada pengertian earliest start (es) dan finish (ef) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penelusuran maju meletakkan bekal bagi seluruh rangkaian waktu mulai dan selesai tercepat. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 4A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Aturan nilai maksimum pada titik temu (merge)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian waktu mulai dan selesai tercepat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengambil nilai EF terbesar dari seluruh pendahulu langsung sebagai ES.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam waktu mulai dan selesai tercepat</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Aturan nilai maksimum pada titik temu (merge): ES_j = max_{i ∈ pred(j)} EF_i.</li>
+    <li>Mengambil nilai EF terbesar dari seluruh pendahulu langsung sebagai ES.</li>
+    <li>Contoh acuan: Jika A selesai hari ke-4 dan B selesai hari ke-7, maka C baru boleh mulai pada hari ke-7.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu mulai dan selesai tercepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ES_j = max_{i ∈ pred(j)} EF_i (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Kegiatan tidak boleh dimulai sebelum semua prasyaratnya rampung.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi ES_j = max_{i ∈ pred(j)} EF_i sesuai konteks aturan nilai maksimum pada titik temu (merge).</li>
+    <li>Jalankan langkah hitung: Kegiatan tidak boleh dimulai sebelum semua prasyaratnya rampung.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika A selesai hari ke-4 dan B selesai hari ke-7, maka C baru boleh mulai pada hari ke-7.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi waktu mulai dan selesai tercepat diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Jika A selesai hari ke-4 dan B selesai hari ke-7, maka C baru boleh mulai pada hari ke-7.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung ES_C jika A selesai hari ke-9 dan B tetap hari ke-7.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu mulai dan selesai tercepat. Ruang subbab sebelumnya ("Penelusuran maju") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 4B berfokus pada aturan nilai maksimum pada titik temu (merge) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penelusuran maju" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan waktu mulai dan selesai tercepat dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 4B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Menelusuri forward pass proyek 6 kegiatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian waktu mulai dan selesai tercepat. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam waktu mulai dan selesai tercepat.</p>
+  <p>Mengisi ES dan EF berurutan dari Start hingga Finish.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam waktu mulai dan selesai tercepat</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menelusuri forward pass proyek 6 kegiatan: Isi simpul hanya bila semua pred sudah selesai.</li>
+    <li>Mengisi ES dan EF berurutan dari Start hingga Finish.</li>
+    <li>Contoh acuan: Proyek A(4), B(6), C(pred A, 5), D(pred B, 3) memberi selesai proyek pada max(9, 9) = 9 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada waktu mulai dan selesai tercepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Isi simpul hanya bila semua pred sudah selesai (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Catat nilai EF tertinggi pada simpul Finish sebagai umur proyek T.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Isi simpul hanya bila semua pred sudah selesai sesuai konteks menelusuri forward pass proyek 6 kegiatan.</li>
+    <li>Jalankan langkah hitung: Catat nilai EF tertinggi pada simpul Finish sebagai umur proyek T.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Proyek A(4), B(6), C(pred A, 5), D(pred B, 3) memberi selesai proyek pada max(9, 9) = 9 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Proyek A(4), B(6), C(pred A, 5), D(pred B, 3) memberi selesai proyek pada max(9, 9) = 9 hari.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tambahkan kegiatan E(pred C,D, 2) dan perbarui T.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu mulai dan selesai tercepat. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 4C berfokus pada menelusuri forward pass proyek 6 kegiatan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab 4C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menentukan total durasi proyek T</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian waktu mulai dan selesai tercepat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengambil EF terbesar di simpul penutup Finish.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam waktu mulai dan selesai tercepat</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menentukan total durasi proyek T: T_proyek = EF(Finish).</li>
+    <li>Mengambil EF terbesar di simpul penutup Finish.</li>
+    <li>Contoh acuan: Durasi total proyek 14 hari berarti proyek tidak bisa tuntas sebelum hari ke-14.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam waktu mulai dan selesai tercepat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>T_proyek = EF(Finish) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan angka T sebagai titik tolak perhitungan mundur (backward pass).</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi T_proyek = EF(Finish) sesuai konteks menentukan total durasi proyek t.</li>
+    <li>Jalankan langkah hitung: Gunakan angka T sebagai titik tolak perhitungan mundur (backward pass).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Durasi total proyek 14 hari berarti proyek tidak bisa tuntas sebelum hari ke-14.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Durasi total proyek 14 hari berarti proyek tidak bisa tuntas sebelum hari ke-14.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apa pengaruh penambahan tugas paralel berdurasi pendek terhadap T?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam waktu mulai dan selesai tercepat. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 4D berfokus pada menentukan total durasi proyek t tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun jaringan kerja", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam waktu mulai dan selesai tercepat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 4D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun jaringan kerja</h3></summary>
+  <summary><h3>E. Validasi cepat forward pass</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun jaringan kerja secara tepat dalam rangkaian waktu mulai dan selesai tercepat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun jaringan kerja tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memastikan setiap panah (i,j) memenuhi EF_i ≤ ES_j.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun jaringan kerja dalam waktu mulai dan selesai tercepat</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Validasi cepat forward pass: Tidak ada tugas dimulai sebelum prasyarat tuntas.</li>
+    <li>Memastikan setiap panah (i,j) memenuhi EF_i ≤ ES_j.</li>
+    <li>Contoh acuan: Pemeriksaan lima detik ini menangkap kesalahan memilih min alih-alih max.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun jaringan kerja, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — latihan menyusun jaringan kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam waktu mulai dan selesai tercepat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tidak ada tugas dimulai sebelum prasyarat tuntas (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun jaringan kerja.</p>
+  <p>Lanjut ke perhitungan mundur di Bab 5.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun jaringan kerja, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Tidak ada tugas dimulai sebelum prasyarat tuntas sesuai konteks validasi cepat forward pass.</li>
+    <li>Jalankan langkah hitung: Lanjut ke perhitungan mundur di Bab 5.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pemeriksaan lima detik ini menangkap kesalahan memilih min alih-alih max.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu mulai dan selesai tercepat yang memuat latihan menyusun jaringan kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada latihan menyusun jaringan kerja baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pemeriksaan lima detik ini menangkap kesalahan memilih min alih-alih max.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun jaringan kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun jaringan kerja, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke waktu mulai dan selesai terlambat di Bab 5.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini waktu mulai dan selesai tercepat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 4E berfokus pada validasi cepat forward pass tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun jaringan kerja kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun jaringan kerja ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jalur kritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian waktu mulai dan selesai tercepat. Pada akhir subbab, pembaca sanggup membedakan memeriksa jalur kritis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam waktu mulai dan selesai tercepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jalur kritis dalam waktu mulai dan selesai tercepat</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jalur kritis dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jalur kritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu mulai dan selesai tercepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jalur kritis bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jalur kritis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi waktu mulai dan selesai tercepat diambil kasus yang memuat memeriksa jalur kritis, lalu memeriksa jalur kritis dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jalur kritis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jalur kritis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu mulai dan selesai tercepat. Ruang subbab sebelumnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun jaringan kerja" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal waktu mulai dan selesai tercepat untuk dipakai pada bab berikutnya, "Waktu mulai dan selesai terlambat". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan waktu mulai dan selesai tercepat dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 4E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -1002,229 +877,210 @@
 <details>
 <summary><h2>Bab 5: Waktu mulai dan selesai terlambat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui penelusuran mundur; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan waktu mulai dan selesai terlambat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjalankan perhitungan mundur (backward pass) untuk memperoleh LF dan LS tanpa menunda selesai proyek. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Penelusuran mundur</h3></summary>
+  <summary><h3>A. Pengertian Latest Finish (LF) dan Start (LS)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penelusuran mundur secara tepat dalam rangkaian waktu mulai dan selesai terlambat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai penelusuran mundur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung batas waktu paling lambat kegiatan boleh selesai dan dimulai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penelusuran mundur dalam waktu mulai dan selesai terlambat</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian Latest Finish (LF) dan Start (LS): LS_i = LF_i - d_i.</li>
+    <li>Menghitung batas waktu paling lambat kegiatan boleh selesai dan dimulai.</li>
+    <li>Contoh acuan: Jika T = 14 dan tugas F berdurasi 3, maka LS_F = 14 - 3 = 11.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti penelusuran mundur sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — penelusuran mundur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam waktu mulai dan selesai terlambat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>LS_i = LF_i - d_i (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur penelusuran mundur diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Awali dari simpul Finish dengan menetapkan LF = T_proyek.</p>
   <ul>
-    <li>Berangkat dari definisi penelusuran mundur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi LS_i = LF_i - d_i sesuai konteks pengertian latest finish (lf) dan start (ls).</li>
+    <li>Jalankan langkah hitung: Awali dari simpul Finish dengan menetapkan LF = T_proyek.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika T = 14 dan tugas F berdurasi 3, maka LS_F = 14 - 3 = 11.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penelusuran mundur dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada penelusuran mundur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika T = 14 dan tugas F berdurasi 3, maka LS_F = 14 - 3 = 11.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data penelusuran mundur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang penelusuran mundur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa menunda F melewati hari ke-11 langsung menunda selesai proyek?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini waktu mulai dan selesai terlambat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 5A berfokus pada pengertian latest finish (lf) dan start (ls) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penelusuran mundur meletakkan bekal bagi seluruh rangkaian waktu mulai dan selesai terlambat. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil penelusuran mundur sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada penelusuran mundur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam waktu mulai dan selesai terlambat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 5A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Aturan nilai minimum pada percabangan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian waktu mulai dan selesai terlambat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengambil nilai LS terkecil dari semua kegiatan penerus langsung.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam waktu mulai dan selesai terlambat</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Aturan nilai minimum pada percabangan: LF_i = min_{j ∈ succ(i)} LS_j.</li>
+    <li>Mengambil nilai LS terkecil dari semua kegiatan penerus langsung.</li>
+    <li>Contoh acuan: Jika C mulai paling lambat hari ke-8 dan D hari ke-6, maka B wajib selesai paling lambat hari ke-6.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu mulai dan selesai terlambat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>LF_i = min_{j ∈ succ(i)} LS_j (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Selesaikan kegiatan sebelum penerus paling ketat harus mulai.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi LF_i = min_{j ∈ succ(i)} LS_j sesuai konteks aturan nilai minimum pada percabangan.</li>
+    <li>Jalankan langkah hitung: Selesaikan kegiatan sebelum penerus paling ketat harus mulai.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika C mulai paling lambat hari ke-8 dan D hari ke-6, maka B wajib selesai paling lambat hari ke-6.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu mulai dan selesai terlambat yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika C mulai paling lambat hari ke-8 dan D hari ke-6, maka B wajib selesai paling lambat hari ke-6.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung LF_B jika D bergeser ke LS = 5.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini waktu mulai dan selesai terlambat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penelusuran mundur") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 5B berfokus pada aturan nilai minimum pada percabangan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penelusuran mundur" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 5B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Menelusuri backward pass proyek 6 kegiatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian waktu mulai dan selesai terlambat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengisi LF dan LS mundur dari Finish kembali menuju Start.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam waktu mulai dan selesai terlambat</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menelusuri backward pass proyek 6 kegiatan: Isi simpul hanya bila semua penerus sudah selesai.</li>
+    <li>Mengisi LF dan LS mundur dari Finish kembali menuju Start.</li>
+    <li>Contoh acuan: Mendapat LS(Start) = 0 adalah bukti kuat bahwa forward dan backward pass konsisten.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu mulai dan selesai terlambat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Isi simpul hanya bila semua penerus sudah selesai (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan simpul Start kembali berakhir di LS = 0.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Isi simpul hanya bila semua penerus sudah selesai sesuai konteks menelusuri backward pass proyek 6 kegiatan.</li>
+    <li>Jalankan langkah hitung: Pastikan simpul Start kembali berakhir di LS = 0.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Mendapat LS(Start) = 0 adalah bukti kuat bahwa forward dan backward pass konsisten.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi waktu mulai dan selesai terlambat diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Mendapat LS(Start) = 0 adalah bukti kuat bahwa forward dan backward pass konsisten.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lakukan koreksi segera bila LS(Start) bernilai negatif atau positif.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam waktu mulai dan selesai terlambat. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 5C berfokus pada menelusuri backward pass proyek 6 kegiatan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan waktu mulai dan selesai terlambat dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 5C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menghadapi batas tenggat lebih ketat dari T</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian waktu mulai dan selesai terlambat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami munculnya LS negatif ketika tenggat kontrak D_kontrak &lt; T.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam waktu mulai dan selesai terlambat</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghadapi batas tenggat lebih ketat dari T: Jika LF(Finish) = D_kontrak &lt; T ⇒ LS &lt; 0.</li>
+    <li>Memahami munculnya LS negatif ketika tenggat kontrak D_kontrak &lt; T.</li>
+    <li>Contoh acuan: Jika proyek 14 hari diminta tuntas 12 hari, slack jalur kritis menjadi -2 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu mulai dan selesai terlambat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika LF(Finish) = D_kontrak di bawah  T ⇒ LS di bawah  0 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tanda minus menunjukkan jumlah hari proyek harus dipercepat.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Jika LF(Finish) = D_kontrak &lt; T ⇒ LS &lt; 0 sesuai konteks menghadapi batas tenggat lebih ketat dari t.</li>
+    <li>Jalankan langkah hitung: Tanda minus menunjukkan jumlah hari proyek harus dipercepat.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika proyek 14 hari diminta tuntas 12 hari, slack jalur kritis menjadi -2 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika proyek 14 hari diminta tuntas 12 hari, slack jalur kritis menjadi -2 hari.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Strategi apa yang dipakai untuk menghapus slack negatif?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam waktu mulai dan selesai terlambat. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 5D berfokus pada menghadapi batas tenggat lebih ketat dari t tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam waktu mulai dan selesai terlambat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 5D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jalur kritis</h3></summary>
+  <summary><h3>E. Validasi cepat backward pass</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian waktu mulai dan selesai terlambat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jalur kritis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan setiap panah (i,j) memenuhi LF_i ≤ LS_j.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jalur kritis dalam waktu mulai dan selesai terlambat</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Validasi cepat backward pass: Pastikan LS_i ≤ LF_i di setiap kotak.</li>
+    <li>Memastikan setiap panah (i,j) memenuhi LF_i ≤ LS_j.</li>
+    <li>Contoh acuan: Pemeriksaan ganda mencegah kekeliruan memilih max saat melangkah mundur.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jalur kritis, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jalur kritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di waktu mulai dan selesai terlambat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pastikan LS_i ≤ LF_i di setiap kotak (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jalur kritis.</p>
+  <p>Lanjut ke perhitungan kelonggaran (slack) di Bab 6.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jalur kritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Pastikan LS_i ≤ LF_i di setiap kotak sesuai konteks validasi cepat backward pass.</li>
+    <li>Jalankan langkah hitung: Lanjut ke perhitungan kelonggaran (slack) di Bab 6.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pemeriksaan ganda mencegah kekeliruan memilih max saat melangkah mundur.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang waktu mulai dan selesai terlambat yang memuat memeriksa jalur kritis: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada memeriksa jalur kritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pemeriksaan ganda mencegah kekeliruan memilih max saat melangkah mundur.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jalur kritis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jalur kritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke kelonggaran kegiatan di Bab 6.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam waktu mulai dan selesai terlambat. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 5E berfokus pada validasi cepat backward pass tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal waktu mulai dan selesai terlambat untuk dipakai pada bab berikutnya, "Kelonggaran kegiatan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa jalur kritis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 5E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -1233,226 +1089,210 @@
 <details>
 <summary><h2>Bab 6: Kelonggaran kegiatan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui selisih waktu; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kelonggaran kegiatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung total float (slack) dan free float untuk fleksibilitas penjadwalan sumber daya. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Selisih waktu</h3></summary>
+  <summary><h3>A. Rumus total slack (total float)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih waktu secara tepat dalam rangkaian kelonggaran kegiatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai selisih waktu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengukur ruang tunda maksimum kegiatan tanpa menggeser tanggal selesai proyek.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok selisih waktu dalam kelonggaran kegiatan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rumus total slack (total float): TF = LS - ES = LF - EF.</li>
+    <li>Mengukur ruang tunda maksimum kegiatan tanpa menggeser tanggal selesai proyek.</li>
+    <li>Contoh acuan: Tugas ber-ES=2, LS=5 memiliki total slack TF = 3 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: selisih waktu dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — selisih waktu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kelonggaran kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>TF = LS - ES = LF - EF (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada selisih waktu bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa kedua rumus selalu menghasilkan angka identik.</p>
   <ul>
-    <li>Tulis ulang soal selisih waktu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi TF = LS - ES = LF - EF sesuai konteks rumus total slack (total float).</li>
+    <li>Jalankan langkah hitung: Periksa kedua rumus selalu menghasilkan angka identik.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tugas ber-ES=2, LS=5 memiliki total slack TF = 3 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kelonggaran kegiatan diambil kasus yang memuat selisih waktu, lalu selisih waktu dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Tugas ber-ES=2, LS=5 memiliki total slack TF = 3 hari.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data selisih waktu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga selisih waktu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apakah tugas ber-TF=0 selalu berada di jalur kritis?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kelonggaran kegiatan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 6A berfokus pada rumus total slack (total float) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, selisih waktu meletakkan bekal bagi seluruh rangkaian kelonggaran kegiatan. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kelonggaran kegiatan dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada selisih waktu, kekeliruan khas pembaca adalah tertukar antara selisih waktu dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 6A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Rumus free slack (free float)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kelonggaran kegiatan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kelonggaran kegiatan.</p>
+  <p>Mengukur ruang tunda kegiatan tanpa menunda ES kegiatan penerusnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam kelonggaran kegiatan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Rumus free slack (free float): FF_i = min_{j ∈ succ(i)} ES_j - EF_i.</li>
+    <li>Mengukur ruang tunda kegiatan tanpa menunda ES kegiatan penerusnya.</li>
+    <li>Contoh acuan: Jika tugas B selesai EF=4 dan penerus C mulai ES=6, maka FF_B = 2 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kelonggaran kegiatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>FF_i = min_{j ∈ succ(i)} ES_j - EF_i (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Nilai FF selalu lebih kecil atau sama dengan TF.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi FF_i = min_{j ∈ succ(i)} ES_j - EF_i sesuai konteks rumus free slack (free float).</li>
+    <li>Jalankan langkah hitung: Nilai FF selalu lebih kecil atau sama dengan TF.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika tugas B selesai EF=4 dan penerus C mulai ES=6, maka FF_B = 2 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika tugas B selesai EF=4 dan penerus C mulai ES=6, maka FF_B = 2 hari.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bedakan FF dan TF saat menggeser jadwal tukang bangunan.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kelonggaran kegiatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Selisih waktu") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 6B berfokus pada rumus free slack (free float) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih waktu" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kelonggaran kegiatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 6B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Efek berantai penggunaan total slack</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kelonggaran kegiatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan dua tugas berurutan saling berbagi total slack yang sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam kelonggaran kegiatan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Efek berantai penggunaan total slack: Menunda tugas pertama memakan slack penerusnya.</li>
+    <li>Menunjukkan dua tugas berurutan saling berbagi total slack yang sama.</li>
+    <li>Contoh acuan: Jika A dan B sama-sama punya TF=3 lalu A ditunda 2 hari, sisa TF B tinggal 1 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kelonggaran kegiatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menunda tugas pertama memakan slack penerusnya (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Gunakan free slack bila ingin menunda tanpa mengganggu tugas sebelah.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Menunda tugas pertama memakan slack penerusnya sesuai konteks efek berantai penggunaan total slack.</li>
+    <li>Jalankan langkah hitung: Gunakan free slack bila ingin menunda tanpa mengganggu tugas sebelah.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika A dan B sama-sama punya TF=3 lalu A ditunda 2 hari, sisa TF B tinggal 1 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kelonggaran kegiatan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jika A dan B sama-sama punya TF=3 lalu A ditunda 2 hari, sisa TF B tinggal 1 hari.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa penting mencatat sisa slack tiap minggu?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kelonggaran kegiatan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 6C berfokus pada efek berantai penggunaan total slack tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 6C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Memanfaatkan slack untuk perataan tenaga kerja</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kelonggaran kegiatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggeser kegiatan non-kritis agar beban pekerja harian lebih merata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kelonggaran kegiatan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Memanfaatkan slack untuk perataan tenaga kerja: Resource leveling memakai TF tanpa mengubah T.</li>
+    <li>Menggeser kegiatan non-kritis agar beban pekerja harian lebih merata.</li>
+    <li>Contoh acuan: Meratakan 2 tugas non-kritis memangkas puncak kebutuhan pekerja dari 10 menjadi 6 orang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kelonggaran kegiatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Resource leveling memakai TF tanpa mengubah T (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Prioritaskan menggeser tugas ber-FF besar terlebih dahulu.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Resource leveling memakai TF tanpa mengubah T sesuai konteks memanfaatkan slack untuk perataan tenaga kerja.</li>
+    <li>Jalankan langkah hitung: Prioritaskan menggeser tugas ber-FF besar terlebih dahulu.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Meratakan 2 tugas non-kritis memangkas puncak kebutuhan pekerja dari 10 menjadi 6 orang.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kelonggaran kegiatan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Meratakan 2 tugas non-kritis memangkas puncak kebutuhan pekerja dari 10 menjadi 6 orang.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Bagaimana menjaga agar tugas tidak berubah menjadi jalur kritis baru?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kelonggaran kegiatan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 6D berfokus pada memanfaatkan slack untuk perataan tenaga kerja tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kelonggaran kegiatan dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 6D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Ringkasan tanda slack</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kelonggaran kegiatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menafsirkan slack positif (aman), nol (kritis), dan negatif (terlambat).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kelonggaran kegiatan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ringkasan tanda slack: TF &gt; 0 fleksibel; TF = 0 kritis; TF &lt; 0 terlambat.</li>
+    <li>Menafsirkan slack positif (aman), nol (kritis), dan negatif (terlambat).</li>
+    <li>Contoh acuan: Daftar tugas ber-slack nol langsung membentuk jalur kritis Bab 7.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kelonggaran kegiatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>TF di atas  0 fleksibel; TF = 0 kritis; TF di bawah  0 terlambat (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke identifikasi jalur kritis di Bab 7.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi TF &gt; 0 fleksibel; TF = 0 kritis; TF &lt; 0 terlambat sesuai konteks ringkasan tanda slack.</li>
+    <li>Jalankan langkah hitung: Lanjut ke identifikasi jalur kritis di Bab 7.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Daftar tugas ber-slack nol langsung membentuk jalur kritis Bab 7.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kelonggaran kegiatan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Daftar tugas ber-slack nol langsung membentuk jalur kritis Bab 7.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke jalur kritis di Bab 7.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kelonggaran kegiatan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 6E berfokus pada ringkasan tanda slack tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kelonggaran kegiatan untuk dipakai pada bab berikutnya, "Jalur kritis". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kelonggaran kegiatan dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 6E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -1461,272 +1301,210 @@
 <details>
 <summary><h2>Bab 7: Jalur kritis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui kegiatan tanpa kelonggaran; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jalur kritis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengidentifikasi critical path sebagai rantai tugas terpanjang tanpa ruang tunda yang menentukan umur proyek. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Kegiatan tanpa kelonggaran</h3></summary>
+  <summary><h3>A. Definisi jalur kritis (critical path)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kegiatan tanpa kelonggaran secara tepat dalam rangkaian jalur kritis. Pada akhir subbab, pembaca sanggup membedakan kegiatan tanpa kelonggaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jalur kritis.</p>
+  <p>Mengumpulkan seluruh rangkaian kegiatan ber-slack nol dari Start ke Finish.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kegiatan tanpa kelonggaran dalam jalur kritis</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Definisi jalur kritis (critical path): Semua simpul TF = 0 terhubung Start→Finish.</li>
+    <li>Mengumpulkan seluruh rangkaian kegiatan ber-slack nol dari Start ke Finish.</li>
+    <li>Contoh acuan: Pada proyek 14 hari, rantai A(4)→C(6)→F(4) berjumlah tepat 14 hari dan seluruhnya ber-TF=0.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kegiatan tanpa kelonggaran, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — kegiatan tanpa kelonggaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jalur kritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Semua simpul TF = 0 terhubung Start→Finish (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kegiatan tanpa kelonggaran.</p>
+  <p>Jumlahkan durasi seluruh tugas di jalur kritis dan cocokkan dengan T.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kegiatan tanpa kelonggaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Semua simpul TF = 0 terhubung Start→Finish sesuai konteks definisi jalur kritis (critical path).</li>
+    <li>Jalankan langkah hitung: Jumlahkan durasi seluruh tugas di jalur kritis dan cocokkan dengan T.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada proyek 14 hari, rantai A(4)→C(6)→F(4) berjumlah tepat 14 hari dan seluruhnya ber-TF=0.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jalur kritis yang memuat kegiatan tanpa kelonggaran: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada kegiatan tanpa kelonggaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pada proyek 14 hari, rantai A(4)→C(6)→F(4) berjumlah tepat 14 hari dan seluruhnya ber-TF=0.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kegiatan tanpa kelonggaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kegiatan tanpa kelonggaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Buktikan jalur lain pasti berjumlah &lt; 14 hari.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jalur kritis. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 7A berfokus pada definisi jalur kritis (critical path) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kegiatan tanpa kelonggaran meletakkan bekal bagi seluruh rangkaian jalur kritis. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kegiatan tanpa kelonggaran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 7A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Jalur kritis ganda (multiple critical paths)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian jalur kritis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyadari sebuah proyek dapat memiliki dua rantai paralel sama panjang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam jalur kritis</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Jalur kritis ganda (multiple critical paths): Dua atau lebih rantai mencapai max T.</li>
+    <li>Menyadari sebuah proyek dapat memiliki dua rantai paralel sama panjang.</li>
+    <li>Contoh acuan: Proyek dengan dua jalur paralel sama-sama 14 hari memiliki risiko keterlambatan lebih tinggi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada jalur kritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dua atau lebih rantai mencapai max T (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Awasi seluruh jalur kritis secara serentak karena penundaan di salah satunya menggeser proyek.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Dua atau lebih rantai mencapai max T sesuai konteks jalur kritis ganda (multiple critical paths).</li>
+    <li>Jalankan langkah hitung: Awasi seluruh jalur kritis secara serentak karena penundaan di salah satunya menggeser proyek.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Proyek dengan dua jalur paralel sama-sama 14 hari memiliki risiko keterlambatan lebih tinggi.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jalur kritis diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Proyek dengan dua jalur paralel sama-sama 14 hari memiliki risiko keterlambatan lebih tinggi.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Apa akibatnya bila manajer hanya mempercepat salah satu jalur kritis?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jalur kritis. Ruang subbab sebelumnya ("Kegiatan tanpa kelonggaran") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 7B berfokus pada jalur kritis ganda (multiple critical paths) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kegiatan tanpa kelonggaran" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan jalur kritis dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 7B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Mengenali jalur hampir kritis (near-critical)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian jalur kritis. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jalur kritis.</p>
+  <p>Menandai jalur non-kritis ber-slack tipis (1–2 hari) yang rawan menjadi kritis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam jalur kritis</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mengenali jalur hampir kritis (near-critical): Near-critical: 0 &lt; TF ≤ 2 hari.</li>
+    <li>Menandai jalur non-kritis ber-slack tipis (1–2 hari) yang rawan menjadi kritis.</li>
+    <li>Contoh acuan: Jalur 13 hari (TF=1) langsung mengambil alih posisi kritis jika terlambat 2 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jalur kritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Near-critical: 0 di bawah  TF ≤ 2 hari (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pantau ketat tugas hampir kritis agar tidak menyalip jalur utama.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Near-critical: 0 &lt; TF ≤ 2 hari sesuai konteks mengenali jalur hampir kritis (near-critical).</li>
+    <li>Jalankan langkah hitung: Pantau ketat tugas hampir kritis agar tidak menyalip jalur utama.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jalur 13 hari (TF=1) langsung mengambil alih posisi kritis jika terlambat 2 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jalur 13 hari (TF=1) langsung mengambil alih posisi kritis jika terlambat 2 hari.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Urutkan prioritas pantauan manajer proyek.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini jalur kritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 7C berfokus pada mengenali jalur hampir kritis (near-critical) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab 7C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Perubahan jalur kritis saat proyek berjalan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian jalur kritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperbarui nilai ES/LS berdasarkan progres aktual tiap pekan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam jalur kritis</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perubahan jalur kritis saat proyek berjalan: Hitung ulang slack dengan sisa durasi aktual.</li>
+    <li>Memperbarui nilai ES/LS berdasarkan progres aktual tiap pekan.</li>
+    <li>Contoh acuan: Keterlambatan 3 hari di tugas non-kritis ber-TF=2 menggeser jalur kritis proyek.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jalur kritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hitung ulang slack dengan sisa durasi aktual (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tangani keterlambatan lebih awal sebelum menumpuk di akhir proyek.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Hitung ulang slack dengan sisa durasi aktual sesuai konteks perubahan jalur kritis saat proyek berjalan.</li>
+    <li>Jalankan langkah hitung: Tangani keterlambatan lebih awal sebelum menumpuk di akhir proyek.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Keterlambatan 3 hari di tugas non-kritis ber-TF=2 menggeser jalur kritis proyek.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jalur kritis diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Keterlambatan 3 hari di tugas non-kritis ber-TF=2 menggeser jalur kritis proyek.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa jalur kritis bersifat dinamis sepanjang masa proyek?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jalur kritis. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 7D berfokus pada perubahan jalur kritis saat proyek berjalan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun jaringan kerja", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan jalur kritis dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 7D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun jaringan kerja</h3></summary>
+  <summary><h3>E. Prioritas manajemen di jalur kritis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun jaringan kerja secara tepat dalam rangkaian jalur kritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun jaringan kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memfokuskan pengawasan harian dan cadangan biaya pada aktivitas ber-TF=0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun jaringan kerja dalam jalur kritis</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prioritas manajemen di jalur kritis: Fokus: pengawasan ketat + sumber daya cadangan.</li>
+    <li>Memfokuskan pengawasan harian dan cadangan biaya pada aktivitas ber-TF=0.</li>
+    <li>Contoh acuan: Mempercepat tugas non-kritis sama sekali tidak mempercepat tanggal selesai proyek.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun jaringan kerja, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — latihan menyusun jaringan kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jalur kritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fokus: pengawasan ketat + sumber daya cadangan (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun jaringan kerja.</p>
+  <p>Lanjut ke analisis umur proyek di Bab 8.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun jaringan kerja, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Fokus: pengawasan ketat + sumber daya cadangan sesuai konteks prioritas manajemen di jalur kritis.</li>
+    <li>Jalankan langkah hitung: Lanjut ke analisis umur proyek di Bab 8.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Mempercepat tugas non-kritis sama sekali tidak mempercepat tanggal selesai proyek.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jalur kritis yang memuat latihan menyusun jaringan kerja: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada latihan menyusun jaringan kerja baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Mempercepat tugas non-kritis sama sekali tidak mempercepat tanggal selesai proyek.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun jaringan kerja diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun jaringan kerja, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke umur proyek di Bab 8.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jalur kritis. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 7E berfokus pada prioritas manajemen di jalur kritis tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun jaringan kerja kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun jaringan kerja ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (program linier titik pojok, infeasible-unbounded, simpleks slack-surplus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jalur kritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian jalur kritis. Pada akhir subbab, pembaca sanggup membedakan memeriksa jalur kritis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jalur kritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jalur kritis dalam jalur kritis</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jalur kritis sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (memeriksa jalur kritis) diurai lebih dulu, sebab kekeliruan pada jalur kritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jalur kritis diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jalur kritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jalur kritis dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada memeriksa jalur kritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jalur kritis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jalur kritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jalur kritis. Ruang subbab sebelumnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun jaringan kerja" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jalur kritis untuk dipakai pada bab berikutnya, "Umur proyek". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jalur kritis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jalur kritis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jalur kritis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 7E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -1735,226 +1513,210 @@
 <details>
 <summary><h2>Bab 8: Umur proyek</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui waktu selesai tercepat; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan umur proyek sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Penafsiran durasi total proyek T, hubungan dengan tanggal kalender, dan pengaruh perubahan durasi. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Waktu selesai tercepat</h3></summary>
+  <summary><h3>A. Umur proyek sebagai panjang jalur terpanjang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu selesai tercepat secara tepat dalam rangkaian umur proyek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil waktu selesai tercepat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan sebab T ditentukan oleh rantai maksimum, bukan jumlah seluruh tugas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok waktu selesai tercepat dalam umur proyek</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Umur proyek sebagai panjang jalur terpanjang: T = max_{jalur P} Σ d_i.</li>
+    <li>Menjelaskan sebab T ditentukan oleh rantai maksimum, bukan jumlah seluruh tugas.</li>
+    <li>Contoh acuan: Proyek 5 tugas berjumlah kerja 25 hari dapat selesai dalam 14 hari berkat pengerjaan paralel.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: waktu selesai tercepat dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Pembaca dikenalkan pada kosakata pokoknya — waktu selesai tercepat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di umur proyek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>T = max_{jalur P} Σ d_i (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada waktu selesai tercepat bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tunjukkan kegiatan paralel dikerjakan bersamaan sehingga menghemat waktu total.</p>
   <ul>
-    <li>Tulis ulang soal waktu selesai tercepat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi T = max_{jalur P} Σ d_i sesuai konteks umur proyek sebagai panjang jalur terpanjang.</li>
+    <li>Jalankan langkah hitung: Tunjukkan kegiatan paralel dikerjakan bersamaan sehingga menghemat waktu total.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Proyek 5 tugas berjumlah kerja 25 hari dapat selesai dalam 14 hari berkat pengerjaan paralel.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi umur proyek diambil kasus yang memuat waktu selesai tercepat, lalu waktu selesai tercepat dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Proyek 5 tugas berjumlah kerja 25 hari dapat selesai dalam 14 hari berkat pengerjaan paralel.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data waktu selesai tercepat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga waktu selesai tercepat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung efisiensi paralelisme (25 - 14) / 25 = 44%.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam umur proyek. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 8A berfokus pada umur proyek sebagai panjang jalur terpanjang tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, waktu selesai tercepat meletakkan bekal bagi seluruh rangkaian umur proyek. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan umur proyek dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada waktu selesai tercepat, kekeliruan khas pembaca adalah tertukar antara waktu selesai tercepat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 8A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Konversi hari kerja ke tanggal kalender</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian umur proyek. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam umur proyek.</p>
+  <p>Menghitung tanggal serah terima dengan melewati akhir pekan dan hari libur resmi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam umur proyek</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Konversi hari kerja ke tanggal kalender: Tambahkan hari libur ke durasi kerja.</li>
+    <li>Menghitung tanggal serah terima dengan melewati akhir pekan dan hari libur resmi.</li>
+    <li>Contoh acuan: Proyek 15 hari kerja yang mulai Senin selesai dalam tepat 3 minggu kalender (21 hari).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada umur proyek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tambahkan hari libur ke durasi kerja (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
+  <p>Bedakan tegas 'hari kerja' dan 'hari kalender' di kontrak.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Tambahkan hari libur ke durasi kerja sesuai konteks konversi hari kerja ke tanggal kalender.</li>
+    <li>Jalankan langkah hitung: Bedakan tegas 'hari kerja' dan 'hari kalender' di kontrak.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Proyek 15 hari kerja yang mulai Senin selesai dalam tepat 3 minggu kalender (21 hari).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang umur proyek yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Proyek 15 hari kerja yang mulai Senin selesai dalam tepat 3 minggu kalender (21 hari).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Sesuaikan tanggal selesai bila terdapat 2 hari libur nasional.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam umur proyek. Ruang subbab sebelumnya ("Waktu selesai tercepat") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 8B berfokus pada konversi hari kerja ke tanggal kalender tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu selesai tercepat" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 8B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Dampak memperpanjang satu tugas kritis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian umur proyek. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam umur proyek.</p>
+  <p>Menunjukkan penundaan k hari di tugas kritis menggeser T sebesar k hari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam umur proyek</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Dampak memperpanjang satu tugas kritis: ΔT = +k (pada tugas kritis tunggal).</li>
+    <li>Menunjukkan penundaan k hari di tugas kritis menggeser T sebesar k hari.</li>
+    <li>Contoh acuan: Menunda tugas C (+2 hari) langsung menggeser umur proyek dari 14 menjadi 16 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada umur proyek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>ΔT = +k (pada tugas kritis tunggal) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Cek apakah ada tugas paralel lain yang membatasi efek.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi ΔT = +k (pada tugas kritis tunggal) sesuai konteks dampak memperpanjang satu tugas kritis.</li>
+    <li>Jalankan langkah hitung: Cek apakah ada tugas paralel lain yang membatasi efek.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menunda tugas C (+2 hari) langsung menggeser umur proyek dari 14 menjadi 16 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang umur proyek yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Menunda tugas C (+2 hari) langsung menggeser umur proyek dari 14 menjadi 16 hari.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Apakah hal sama terjadi bila tugas non-kritis ber-TF=3 mundur 2 hari?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam umur proyek. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 8C berfokus pada dampak memperpanjang satu tugas kritis tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 8C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menambahkan cadangan waktu (project buffer)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian umur proyek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyisipkan waktu pengaman di akhir proyek tanpa menyembunyikannya di tiap tugas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam umur proyek</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menambahkan cadangan waktu (project buffer): T_komitmen = T_kritis + Buffer.</li>
+    <li>Menyisipkan waktu pengaman di akhir proyek tanpa menyembunyikannya di tiap tugas.</li>
+    <li>Contoh acuan: Pada T=14 hari, buffer 2 hari menetapkan tanggal komitmen di hari ke-16.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di umur proyek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>T_komitmen = T_kritis + Buffer (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Gunakan buffer 10%–15% untuk menjaga janji ke klien.</p>
   <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi T_komitmen = T_kritis + Buffer sesuai konteks menambahkan cadangan waktu (project buffer).</li>
+    <li>Jalankan langkah hitung: Gunakan buffer 10%–15% untuk menjaga janji ke klien.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada T=14 hari, buffer 2 hari menetapkan tanggal komitmen di hari ke-16.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi umur proyek diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Pada T=14 hari, buffer 2 hari menetapkan tanggal komitmen di hari ke-16.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke penaksiran tiga waktu PERT di Bab 9.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam umur proyek. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 8D berfokus pada menambahkan cadangan waktu (project buffer) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan umur proyek dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 8D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jalur kritis</h3></summary>
+  <summary><h3>E. Transisi menuju ketidakpastian PERT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian umur proyek. Pada akhir subbab, pembaca sanggup membedakan memeriksa jalur kritis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam umur proyek.</p>
+  <p>Menyadari durasi aktual di lapangan bersifat acak, bukan angka tunggal kaku.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jalur kritis dalam umur proyek</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Transisi menuju ketidakpastian PERT: CPM (d pasti) → PERT (a, m, b).</li>
+    <li>Menyadari durasi aktual di lapangan bersifat acak, bukan angka tunggal kaku.</li>
+    <li>Contoh acuan: Banyak proyek gagal tepat waktu karena memakai angka tunggal terlalu optimis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jalur kritis dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — memeriksa jalur kritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam umur proyek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>CPM (d pasti) → PERT (a, m, b) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jalur kritis bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tutup Bab 8 sebelum memodelkan tiga taksiran waktu Bab 9.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa jalur kritis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi CPM (d pasti) → PERT (a, m, b) sesuai konteks transisi menuju ketidakpastian pert.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 8 sebelum memodelkan tiga taksiran waktu Bab 9.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Banyak proyek gagal tepat waktu karena memakai angka tunggal terlalu optimis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi umur proyek diambil kasus yang memuat memeriksa jalur kritis, lalu memeriksa jalur kritis dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Banyak proyek gagal tepat waktu karena memakai angka tunggal terlalu optimis.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jalur kritis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jalur kritis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke penaksiran tiga waktu PERT di Bab 9.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam umur proyek. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 8E berfokus pada transisi menuju ketidakpastian pert tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal umur proyek untuk dipakai pada bab berikutnya, "Penaksiran tiga waktu PERT". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan umur proyek dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 8E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -1963,223 +1725,210 @@
 <details>
 <summary><h2>Bab 9: Penaksiran tiga waktu PERT</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui optimis most likely pesimis; Waktu harapan; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penaksiran tiga waktu PERT sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung rata-rata t_e, simpangan baku σ, dan varians σ² dari taksiran optimis (a), paling mungkin (m), dan pesimis (b). Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Optimis most likely pesimis</h3></summary>
+  <summary><h3>A. Pengertian taksiran a, m, dan b</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan optimis most likely pesimis secara tepat dalam rangkaian penaksiran tiga waktu PERT. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok optimis most likely pesimis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengumpulkan tiga perkiraan waktu berdasarkan distribusi Beta.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok optimis most likely pesimis dalam penaksiran tiga waktu PERT</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengertian taksiran a, m, dan b: a ≤ m ≤ b (optimis, modus, pesimis).</li>
+    <li>Mengumpulkan tiga perkiraan waktu berdasarkan distribusi Beta.</li>
+    <li>Contoh acuan: Pengecatan gedung: optimis a=4 hari, paling mungkin m=6 hari, pesimis b=14 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti optimis most likely pesimis sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — optimis most likely pesimis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penaksiran tiga waktu PERT, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>a ≤ m ≤ b (optimis, modus, pesimis) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur optimis most likely pesimis diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ajak pelaksana teknis memberi ketiga angka secara jujur.</p>
   <ul>
-    <li>Berangkat dari definisi optimis most likely pesimis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi a ≤ m ≤ b (optimis, modus, pesimis) sesuai konteks pengertian taksiran a, m, dan b.</li>
+    <li>Jalankan langkah hitung: Ajak pelaksana teknis memberi ketiga angka secara jujur.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pengecatan gedung: optimis a=4 hari, paling mungkin m=6 hari, pesimis b=14 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus optimis most likely pesimis dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada optimis most likely pesimis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pengecatan gedung: optimis a=4 hari, paling mungkin m=6 hari, pesimis b=14 hari.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data optimis most likely pesimis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang optimis most likely pesimis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Mengapa b - m biasanya lebih lebar daripada m - a (miring kanan)?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penaksiran tiga waktu PERT. Ruang subbab berikutnya ("Waktu harapan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 9A berfokus pada pengertian taksiran a, m, dan b tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, optimis most likely pesimis meletakkan bekal bagi seluruh rangkaian penaksiran tiga waktu PERT. Ke depan, hasilnya diteruskan ke "Waktu harapan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil optimis most likely pesimis sebagai bahan mentahnya.</p>
+  <p>Subbab 9A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Waktu harapan</h3></summary>
+  <summary><h3>B. Rumus waktu harapan t_e (expected time)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan waktu harapan secara tepat dalam rangkaian penaksiran tiga waktu PERT. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil waktu harapan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membobot modus m empat kali lebih besar dari ujung optimis dan pesimis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok waktu harapan dalam penaksiran tiga waktu PERT</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus waktu harapan t_e (expected time): t_e = (a + 4m + b) / 6.</li>
+    <li>Membobot modus m empat kali lebih besar dari ujung optimis dan pesimis.</li>
+    <li>Contoh acuan: Untuk a=4, m=6, b=14: t_e = (4 + 24 + 14)/6 = 7,0 hari (lebih panjang dari modus 6!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti waktu harapan sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (waktu harapan) diurai lebih dulu, sebab kekeliruan pada penaksiran tiga waktu PERT umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>t_e = (a + 4m + b) / 6 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur waktu harapan diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa hasil t_e selalu berada di antara a dan b.</p>
   <ul>
-    <li>Berangkat dari definisi waktu harapan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi t_e = (a + 4m + b) / 6 sesuai konteks rumus waktu harapan t_e (expected time).</li>
+    <li>Jalankan langkah hitung: Periksa hasil t_e selalu berada di antara a dan b.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Untuk a=4, m=6, b=14: t_e = (4 + 24 + 14)/6 = 7,0 hari (lebih panjang dari modus 6!).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus waktu harapan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada waktu harapan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Untuk a=4, m=6, b=14: t_e = (4 + 24 + 14)/6 = 7,0 hari (lebih panjang dari modus 6!).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data waktu harapan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang waktu harapan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung t_e bila taksiran simetris a=4, m=6, b=8.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penaksiran tiga waktu PERT. Ruang subbab sebelumnya ("Optimis most likely pesimis") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 9B berfokus pada rumus waktu harapan t_e (expected time) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Optimis most likely pesimis" sebagai bekal masuk; tanpa bekal itu, waktu harapan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil waktu harapan sebagai bahan mentahnya.</p>
+  <p>Subbab 9B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
+  <summary><h3>C. Rumus varians dan simpangan baku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penaksiran tiga waktu PERT. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengukur ketidakpastian durasi menggunakan seperenam rentang (b - a).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam penaksiran tiga waktu PERT</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Rumus varians dan simpangan baku: σ = (b - a) / 6 ; σ² = [(b - a)/6]^2.</li>
+    <li>Mengukur ketidakpastian durasi menggunakan seperenam rentang (b - a).</li>
+    <li>Contoh acuan: Pada a=4, b=14: σ = 10/6 = 1,67 hari dan varians σ² = 2,78.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penaksiran tiga waktu PERT, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>σ = (b - a) / 6 ; σ² = [(b - a)/6]^2 (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan varians σ² (bukan σ) saat menjumlahkan sepanjang jalur kritis.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi σ = (b - a) / 6 ; σ² = [(b - a)/6]^2 sesuai konteks rumus varians dan simpangan baku.</li>
+    <li>Jalankan langkah hitung: Gunakan varians σ² (bukan σ) saat menjumlahkan sepanjang jalur kritis.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pada a=4, b=14: σ = 10/6 = 1,67 hari dan varians σ² = 2,78.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pada a=4, b=14: σ = 10/6 = 1,67 hari dan varians σ² = 2,78.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Bandingkan risiko tugas (4,6,14) vs tugas (5,7,9) yang sama-sama t_e=7.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penaksiran tiga waktu PERT. Ruang subbab sebelumnya ("Waktu harapan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 9C berfokus pada rumus varians dan simpangan baku tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Waktu harapan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Subbab 9C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Menjumlahkan varians jalur kritis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penaksiran tiga waktu PERT. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung total varians proyek Σσ² dari seluruh tugas pada jalur kritis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam penaksiran tiga waktu PERT</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menjumlahkan varians jalur kritis: Var(T) = Σ_{i ∈ CP} σ_i² ; SD(T) = √Var(T).</li>
+    <li>Menghitung total varians proyek Σσ² dari seluruh tugas pada jalur kritis.</li>
+    <li>Contoh acuan: Tiga tugas kritis dengan varians (2,78 + 1,00 + 0,22) memberi Var(T)=4,00 dan SD(T)=2,00 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penaksiran tiga waktu PERT. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Var(T) = Σ_{i ∈ CP} σ_i² ; SD(T) = √Var(T) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Asumsikan durasi antarkegiatan saling independen.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Var(T) = Σ_{i ∈ CP} σ_i² ; SD(T) = √Var(T) sesuai konteks menjumlahkan varians jalur kritis.</li>
+    <li>Jalankan langkah hitung: Asumsikan durasi antarkegiatan saling independen.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tiga tugas kritis dengan varians (2,78 + 1,00 + 0,22) memberi Var(T)=4,00 dan SD(T)=2,00 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penaksiran tiga waktu PERT diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Tiga tugas kritis dengan varians (2,78 + 1,00 + 0,22) memberi Var(T)=4,00 dan SD(T)=2,00 hari.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa simpangan baku tidak boleh dijumlahkan secara langsung?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penaksiran tiga waktu PERT. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 9D berfokus pada menjumlahkan varians jalur kritis tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan penaksiran tiga waktu PERT dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 9D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Menyusun tabel lengkap PERT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian penaksiran tiga waktu PERT. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggabungkan kolom a, m, b, t_e, σ², dan status kritis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam penaksiran tiga waktu PERT</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menyusun tabel lengkap PERT: Gunakan t_e untuk menjalankan forward/backward pass.</li>
+    <li>Menggabungkan kolom a, m, b, t_e, σ², dan status kritis.</li>
+    <li>Contoh acuan: Tabel PERT siap diteruskan ke perhitungan skor-z di Bab 10.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penaksiran tiga waktu PERT, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Gunakan t_e untuk menjalankan forward/backward pass (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Lanjut ke perhitungan peluang selesai tepat waktu di Bab 10.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Gunakan t_e untuk menjalankan forward/backward pass sesuai konteks menyusun tabel lengkap pert.</li>
+    <li>Jalankan langkah hitung: Lanjut ke perhitungan peluang selesai tepat waktu di Bab 10.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tabel PERT siap diteruskan ke perhitungan skor-z di Bab 10.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Tabel PERT siap diteruskan ke perhitungan skor-z di Bab 10.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke peluang selesai tepat waktu di Bab 10.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini penaksiran tiga waktu PERT dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 9E berfokus pada menyusun tabel lengkap pert tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penaksiran tiga waktu PERT untuk dipakai pada bab berikutnya, "Peluang selesai tepat waktu". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Subbab 9E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -2188,272 +1937,210 @@
 <details>
 <summary><h2>Bab 10: Peluang selesai tepat waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peluang selesai tepat waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengaplikasikan Teorema Limit Pusat dan distribusi normal untuk menaksir peluang proyek tuntas sebelum tenggat D. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Skor-z terhadap target tenggat D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian peluang selesai tepat waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menstandarkan selisih tenggat D terhadap rata-rata umur proyek T_e.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam peluang selesai tepat waktu</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Skor-z terhadap target tenggat D: z = (D - T_e) / SD(T).</li>
+    <li>Menstandarkan selisih tenggat D terhadap rata-rata umur proyek T_e.</li>
+    <li>Contoh acuan: Untuk T_e=20, SD=2,0, tenggat D=23 memberi z = (23-20)/2 = +1,50.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada peluang selesai tepat waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>z = (D - T_e) / SD(T) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pastikan SD(T) diambil dari akar jumlah varians jalur kritis.</p>
   <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi z = (D - T_e) / SD(T) sesuai konteks skor-z terhadap target tenggat d.</li>
+    <li>Jalankan langkah hitung: Pastikan SD(T) diambil dari akar jumlah varians jalur kritis.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Untuk T_e=20, SD=2,0, tenggat D=23 memberi z = (23-20)/2 = +1,50.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peluang selesai tepat waktu diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Untuk T_e=20, SD=2,0, tenggat D=23 memberi z = (23-20)/2 = +1,50.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung skor-z bila tenggat diperketat menjadi D = 18 hari.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peluang selesai tepat waktu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 10A berfokus pada skor-z terhadap target tenggat d tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian peluang selesai tepat waktu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan peluang selesai tepat waktu dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 10A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Membaca peluang dari tabel normal baku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian peluang selesai tepat waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengonversi skor-z menjadi persentase peluang proyek selesai tepat waktu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam peluang selesai tepat waktu</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Membaca peluang dari tabel normal baku: P(T ≤ D) = Φ(z).</li>
+    <li>Mengonversi skor-z menjadi persentase peluang proyek selesai tepat waktu.</li>
+    <li>Contoh acuan: Skor z = +1,50 menghasilkan peluang tepat waktu Φ(1,50) ≈ 93,32%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada peluang selesai tepat waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(T ≤ D) = Φ(z) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
+  <p>Ingat bahwa tepat di T_e (z=0), peluang selesai hanya tepat 50%.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi P(T ≤ D) = Φ(z) sesuai konteks membaca peluang dari tabel normal baku.</li>
+    <li>Jalankan langkah hitung: Ingat bahwa tepat di T_e (z=0), peluang selesai hanya tepat 50%.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Skor z = +1,50 menghasilkan peluang tepat waktu Φ(1,50) ≈ 93,32%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peluang selesai tepat waktu yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Skor z = +1,50 menghasilkan peluang tepat waktu Φ(1,50) ≈ 93,32%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berapa peluang proyek selesai pada tenggat 18 hari (z = -1,00)?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peluang selesai tepat waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 10B berfokus pada membaca peluang dari tabel normal baku tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 10B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menentukan tanggal janji untuk keyakinan 95%</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian peluang selesai tepat waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membalik rumus guna mencari tenggat D pada tingkat keyakinan tinggi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam peluang selesai tepat waktu</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menentukan tanggal janji untuk keyakinan 95%: D = T_e + z_{CL} · SD(T).</li>
+    <li>Membalik rumus guna mencari tenggat D pada tingkat keyakinan tinggi.</li>
+    <li>Contoh acuan: Dengan T_e=20 dan SD=2,0, keyakinan 95% menuntut D = 20 + 1,645×2 = 23,29 (24 hari).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada peluang selesai tepat waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>D = T_e + z_{CL} · SD(T) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan z = 1,28 (90%), z = 1,645 (95%), atau z = 2,33 (99%).</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi D = T_e + z_{CL} · SD(T) sesuai konteks menentukan tanggal janji untuk keyakinan 95%.</li>
+    <li>Jalankan langkah hitung: Gunakan z = 1,28 (90%), z = 1,645 (95%), atau z = 2,33 (99%).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dengan T_e=20 dan SD=2,0, keyakinan 95% menuntut D = 20 + 1,645×2 = 23,29 (24 hari).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dengan T_e=20 dan SD=2,0, keyakinan 95% menuntut D = 20 + 1,645×2 = 23,29 (24 hari).</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung tanggal janji untuk keyakinan 90%.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peluang selesai tepat waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 10C berfokus pada menentukan tanggal janji untuk keyakinan 95% tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peluang selesai tepat waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 10C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Waspada bias jalur paralel (merge event bias)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian peluang selesai tepat waktu. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peluang selesai tepat waktu.</p>
+  <p>Menyadari peluang proyek riil sedikit lebih kecil bila banyak jalur hampir kritis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam peluang selesai tepat waktu</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Waspada bias jalur paralel (merge event bias): Dua jalur paralel 90% ⇒ peluang bersama 81%.</li>
+    <li>Menyadari peluang proyek riil sedikit lebih kecil bila banyak jalur hampir kritis.</li>
+    <li>Contoh acuan: Proyek ber-jalur kembar menuntut cadangan waktu ekstra dibanding jalur tunggal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peluang selesai tepat waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dua jalur paralel 90% ⇒ peluang bersama 81% (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Uji juga jalur terpanjang kedua yang punya varians besar.</p>
   <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Dua jalur paralel 90% ⇒ peluang bersama 81% sesuai konteks waspada bias jalur paralel (merge event bias).</li>
+    <li>Jalankan langkah hitung: Uji juga jalur terpanjang kedua yang punya varians besar.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Proyek ber-jalur kembar menuntut cadangan waktu ekstra dibanding jalur tunggal.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peluang selesai tepat waktu diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Proyek ber-jalur kembar menuntut cadangan waktu ekstra dibanding jalur tunggal.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa PERT polos cenderung agak optimis?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peluang selesai tepat waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 10D berfokus pada waspada bias jalur paralel (merge event bias) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun jaringan kerja", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan peluang selesai tepat waktu dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 10D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun jaringan kerja</h3></summary>
+  <summary><h3>E. Ringkasan manajemen risiko jadwal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun jaringan kerja secara tepat dalam rangkaian peluang selesai tepat waktu. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun jaringan kerja dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peluang selesai tepat waktu.</p>
+  <p>Merangkum angka peluang ke dalam komunikasi jelas untuk pemangku kepentingan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun jaringan kerja dalam peluang selesai tepat waktu</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ringkasan manajemen risiko jadwal: Sajikan tanggal 50%, 85%, dan 95%.</li>
+    <li>Merangkum angka peluang ke dalam komunikasi jelas untuk pemangku kepentingan.</li>
+    <li>Contoh acuan: Menyampaikan rentang peluang menghindari janji tenggat terlalu kaku.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun jaringan kerja dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — latihan menyusun jaringan kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peluang selesai tepat waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sajikan tanggal 50%, 85%, dan 95% (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun jaringan kerja bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Lanjut ke penyusunan tabel kegiatan proyek di Bab 11.</p>
   <ul>
-    <li>Tulis ulang soal latihan menyusun jaringan kerja dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Sajikan tanggal 50%, 85%, dan 95% sesuai konteks ringkasan manajemen risiko jadwal.</li>
+    <li>Jalankan langkah hitung: Lanjut ke penyusunan tabel kegiatan proyek di Bab 11.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menyampaikan rentang peluang menghindari janji tenggat terlalu kaku.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peluang selesai tepat waktu diambil kasus yang memuat latihan menyusun jaringan kerja, lalu latihan menyusun jaringan kerja dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menyampaikan rentang peluang menghindari janji tenggat terlalu kaku.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun jaringan kerja dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun jaringan kerja harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke tabel kegiatan proyek di Bab 11.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peluang selesai tepat waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 10E berfokus pada ringkasan manajemen risiko jadwal tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun jaringan kerja kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan peluang selesai tepat waktu dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun jaringan kerja, kekeliruan khas pembaca adalah tertukar antara latihan menyusun jaringan kerja dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jalur kritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian peluang selesai tepat waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jalur kritis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jalur kritis dalam peluang selesai tepat waktu</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jalur kritis sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (memeriksa jalur kritis) diurai lebih dulu, sebab kekeliruan pada peluang selesai tepat waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jalur kritis diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jalur kritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jalur kritis dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa jalur kritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jalur kritis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jalur kritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peluang selesai tepat waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun jaringan kerja" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peluang selesai tepat waktu untuk dipakai pada bab berikutnya, "Tabel kegiatan proyek". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jalur kritis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jalur kritis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peluang selesai tepat waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 10E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -2462,230 +2149,210 @@
 <details>
 <summary><h2>Bab 11: Tabel kegiatan proyek</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui kolom kegiatan; Kolom waktu dan kelonggaran; Contoh pengisian; Memeriksa jalur kritis tabel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel kegiatan proyek sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Format baku tabel audit CPM/PERT untuk mencatat seluruh parameter kegiatan dalam satu halaman. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Kolom kegiatan</h3></summary>
+  <summary><h3>A. Kolom wajib tabel CPM</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom kegiatan secara tepat dalam rangkaian tabel kegiatan proyek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom kegiatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun Kode, Prasyarat, Durasi, ES, EF, LS, LF, TF, dan Status Kritis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom kegiatan dalam tabel kegiatan proyek</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kolom wajib tabel CPM: TF = LS - ES ; Kritis jika TF = 0.</li>
+    <li>Menyusun Kode, Prasyarat, Durasi, ES, EF, LS, LF, TF, dan Status Kritis.</li>
+    <li>Contoh acuan: Tabel 6 baris rapi langsung menonjolkan 3 kegiatan ber-status Ya pada kolom Kritis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom kegiatan, dibaca persis dalam pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — kolom kegiatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel kegiatan proyek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>TF = LS - ES ; Kritis jika TF = 0 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom kegiatan.</p>
+  <p>Urutkan baris sesuai urutan topologis kiri ke kanan.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom kegiatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi TF = LS - ES ; Kritis jika TF = 0 sesuai konteks kolom wajib tabel cpm.</li>
+    <li>Jalankan langkah hitung: Urutkan baris sesuai urutan topologis kiri ke kanan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tabel 6 baris rapi langsung menonjolkan 3 kegiatan ber-status Ya pada kolom Kritis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel kegiatan proyek yang memuat kolom kegiatan: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada kolom kegiatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Tabel 6 baris rapi langsung menonjolkan 3 kegiatan ber-status Ya pada kolom Kritis.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom kegiatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom kegiatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tambahkan kolom FF (free float) untuk tim pelaksana.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel kegiatan proyek. Ruang subbab berikutnya ("Kolom waktu dan kelonggaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 11A berfokus pada kolom wajib tabel cpm tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom kegiatan meletakkan bekal bagi seluruh rangkaian tabel kegiatan proyek. Ke depan, hasilnya diteruskan ke "Kolom waktu dan kelonggaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom kegiatan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 11A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom waktu dan kelonggaran</h3></summary>
+  <summary><h3>B. Menambahkan kolom biaya percepatan (crash)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom waktu dan kelonggaran secara tepat dalam rangkaian tabel kegiatan proyek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom waktu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyiapkan kolom Waktu Normal, Waktu Crash, Biaya Normal, Biaya Crash, dan Slope.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom waktu dalam tabel kegiatan proyek</li>
-    <li>Pokok kelonggaran pada subbab ini</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menambahkan kolom biaya percepatan (crash): Slope = (C_crash - C_normal) / (T_normal - T_crash).</li>
+    <li>Menyiapkan kolom Waktu Normal, Waktu Crash, Biaya Normal, Biaya Crash, dan Slope.</li>
+    <li>Contoh acuan: Kegiatan A (Rp10 jt→16 jt, 6→4 hari) memiliki slope biaya Rp3 juta/hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom waktu dan kelonggaran sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (kolom waktu; kelonggaran) diurai lebih dulu, sebab kekeliruan pada tabel kegiatan proyek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Slope = (C_crash - C_normal) / (T_normal - T_crash) (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom waktu dan kelonggaran diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Gunakan tabel ini untuk optimasi crashing Bab 12.</p>
   <ul>
-    <li>Berangkat dari definisi kolom waktu dan kelonggaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Slope = (C_crash - C_normal) / (T_normal - T_crash) sesuai konteks menambahkan kolom biaya percepatan (crash).</li>
+    <li>Jalankan langkah hitung: Gunakan tabel ini untuk optimasi crashing Bab 12.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kegiatan A (Rp10 jt→16 jt, 6→4 hari) memiliki slope biaya Rp3 juta/hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom waktu dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada kolom waktu dan kelonggaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kegiatan A (Rp10 jt→16 jt, 6→4 hari) memiliki slope biaya Rp3 juta/hari.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom waktu dan kelonggaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung slope untuk kegiatan B (Rp5 jt→8 jt, 5→2 hari).</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel kegiatan proyek dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom kegiatan") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 11B berfokus pada menambahkan kolom biaya percepatan (crash) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom kegiatan" sebagai bekal masuk; tanpa bekal itu, kolom waktu dan kelonggaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom waktu dan kelonggaran sebagai bahan mentahnya.</p>
+  <p>Subbab 11B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>C. Pelacakan progres mingguan (actual vs plan)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel kegiatan proyek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menambahkan kolom % selesai dan estimasi tanggal akhir terbaru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel kegiatan proyek</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pelacakan progres mingguan (actual vs plan): Bandingkan tanggal rencana vs prediksi.</li>
+    <li>Menambahkan kolom % selesai dan estimasi tanggal akhir terbaru.</li>
+    <li>Contoh acuan: Tugas kritis C baru 40% di pertengahan waktu menandakan risiko keterlambatan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel kegiatan proyek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bandingkan tanggal rencana vs prediksi (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Perbarui hanya kegiatan yang sedang berjalan atau tertunda.</p>
   <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Bandingkan tanggal rencana vs prediksi sesuai konteks pelacakan progres mingguan (actual vs plan).</li>
+    <li>Jalankan langkah hitung: Perbarui hanya kegiatan yang sedang berjalan atau tertunda.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tugas kritis C baru 40% di pertengahan waktu menandakan risiko keterlambatan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel kegiatan proyek diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Tugas kritis C baru 40% di pertengahan waktu menandakan risiko keterlambatan.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Tentukan tindakan koreksi cepat bila TF tinggal 0.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel kegiatan proyek. Ruang subbab sebelumnya ("Kolom waktu dan kelonggaran") dan subbab berikutnya ("Memeriksa jalur kritis tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 11C berfokus pada pelacakan progres mingguan (actual vs plan) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom waktu dan kelonggaran" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel kegiatan proyek dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 11C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa jalur kritis tabel</h3></summary>
+  <summary><h3>D. Validasi silang tabel dan diagram</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis tabel secara tepat dalam rangkaian tabel kegiatan proyek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jalur kritis tabel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan semua panah, prasyarat, dan durasi cocok seratus persen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jalur kritis tabel dalam tabel kegiatan proyek</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Validasi silang tabel dan diagram: Cek EF-ES = d dan LF-LS = d di tiap baris.</li>
+    <li>Memastikan semua panah, prasyarat, dan durasi cocok seratus persen.</li>
+    <li>Contoh acuan: Uji silang mencegah salah salin angka antar lembar kerja.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jalur kritis tabel dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa jalur kritis tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel kegiatan proyek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Cek EF-ES = d dan LF-LS = d di tiap baris (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jalur kritis tabel bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Periksa jumlah durasi baris kritis sama dengan T proyek.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa jalur kritis tabel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Cek EF-ES = d dan LF-LS = d di tiap baris sesuai konteks validasi silang tabel dan diagram.</li>
+    <li>Jalankan langkah hitung: Periksa jumlah durasi baris kritis sama dengan T proyek.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Uji silang mencegah salah salin angka antar lembar kerja.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel kegiatan proyek diambil kasus yang memuat memeriksa jalur kritis tabel, lalu memeriksa jalur kritis tabel dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Uji silang mencegah salah salin angka antar lembar kerja.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jalur kritis tabel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jalur kritis tabel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke strategi mempercepat proyek di Bab 12.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel kegiatan proyek. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 11D berfokus pada validasi silang tabel dan diagram tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis tabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel kegiatan proyek dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa jalur kritis tabel, kekeliruan khas pembaca adalah tertukar antara memeriksa jalur kritis tabel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 11D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jalur kritis</h3></summary>
+  <summary><h3>E. Standar dokumentasi laporan proyek</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian tabel kegiatan proyek. Pada akhir subbab, pembaca sanggup membedakan memeriksa jalur kritis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel kegiatan proyek.</p>
+  <p>Menyajikan tabel ringkas satu halaman disertai diagram jalur kritis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jalur kritis dalam tabel kegiatan proyek</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Standar dokumentasi laporan proyek: Tabel + Diagram + Tanggal 95%.</li>
+    <li>Menyajikan tabel ringkas satu halaman disertai diagram jalur kritis.</li>
+    <li>Contoh acuan: Lanjut ke teknik crashing di Bab 12.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jalur kritis sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jalur kritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel kegiatan proyek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tabel + Diagram + Tanggal 95% (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jalur kritis diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Memudahkan pimpinan menyetujui jadwal maupun dana tambahan.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa jalur kritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Tabel + Diagram + Tanggal 95% sesuai konteks standar dokumentasi laporan proyek.</li>
+    <li>Jalankan langkah hitung: Memudahkan pimpinan menyetujui jadwal maupun dana tambahan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Lanjut ke teknik crashing di Bab 12.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jalur kritis dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada memeriksa jalur kritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Lanjut ke teknik crashing di Bab 12.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jalur kritis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jalur kritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke mempercepat proyek di Bab 12.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel kegiatan proyek. Ruang subbab sebelumnya ("Memeriksa jalur kritis tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 11E berfokus pada standar dokumentasi laporan proyek tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jalur kritis tabel" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel kegiatan proyek untuk dipakai pada bab berikutnya, "Mempercepat proyek". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jalur kritis sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jalur kritis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel kegiatan proyek. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 11E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -2694,223 +2361,210 @@
 <details>
 <summary><h2>Bab 12: Mempercepat proyek</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui menambah tenaga pada kegiatan kritis; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mempercepat proyek sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Metode crashing (time-cost trade-off) untuk memangkas durasi proyek dengan biaya tambahan paling rendah. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Menambah tenaga pada kegiatan kritis</h3></summary>
+  <summary><h3>A. Pengertian crashing dan batas waktu crash</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah tenaga pada kegiatan kritis secara tepat dalam rangkaian mempercepat proyek. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menambah tenaga pada kegiatan kritis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menambah lembur atau tenaga kerja guna memangkas durasi kegiatan kritis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menambah tenaga pada kegiatan kritis dalam mempercepat proyek</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengertian crashing dan batas waktu crash: Batas maksimum potong = T_normal - T_crash.</li>
+    <li>Menambah lembur atau tenaga kerja guna memangkas durasi kegiatan kritis.</li>
+    <li>Contoh acuan: Tugas B dapat dipangkas dari 6 menjadi 4 hari (maksimal potong 2 hari).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menambah tenaga pada kegiatan kritis, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — menambah tenaga pada kegiatan kritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mempercepat proyek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Batas maksimum potong = T_normal - T_crash (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menambah tenaga pada kegiatan kritis.</p>
+  <p>Hanya kegiatan di jalur kritis yang boleh di-crash.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menambah tenaga pada kegiatan kritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Batas maksimum potong = T_normal - T_crash sesuai konteks pengertian crashing dan batas waktu crash.</li>
+    <li>Jalankan langkah hitung: Hanya kegiatan di jalur kritis yang boleh di-crash.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tugas B dapat dipangkas dari 6 menjadi 4 hari (maksimal potong 2 hari).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mempercepat proyek yang memuat menambah tenaga pada kegiatan kritis: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada menambah tenaga pada kegiatan kritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Tugas B dapat dipangkas dari 6 menjadi 4 hari (maksimal potong 2 hari).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menambah tenaga pada kegiatan kritis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menambah tenaga pada kegiatan kritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Mengapa memangkas tugas non-kritis hanya membuang uang?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mempercepat proyek dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 12A berfokus pada pengertian crashing dan batas waktu crash tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menambah tenaga pada kegiatan kritis meletakkan bekal bagi seluruh rangkaian mempercepat proyek. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 12A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Menghitung crash cost per hari (slope)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian mempercepat proyek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan kegiatan kritis termurah untuk dipercepat terlebih dahulu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam mempercepat proyek</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menghitung crash cost per hari (slope): Slope = ΔBiaya / ΔWaktu.</li>
+    <li>Menentukan kegiatan kritis termurah untuk dipercepat terlebih dahulu.</li>
+    <li>Contoh acuan: A (Rp3 jt/hari) lebih murah di-crash daripada D (Rp5 jt/hari) sehingga A dipilih dulu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mempercepat proyek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Slope = ΔBiaya / ΔWaktu (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Urutkan seluruh kegiatan kritis dari slope termurah ke termahal.</p>
   <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Slope = ΔBiaya / ΔWaktu sesuai konteks menghitung crash cost per hari (slope).</li>
+    <li>Jalankan langkah hitung: Urutkan seluruh kegiatan kritis dari slope termurah ke termahal.</li>
+    <li>Uji silang hasil numerik terhadap contoh: A (Rp3 jt/hari) lebih murah di-crash daripada D (Rp5 jt/hari) sehingga A dipilih dulu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>A (Rp3 jt/hari) lebih murah di-crash daripada D (Rp5 jt/hari) sehingga A dipilih dulu.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apakah slope selalu konstan atau makin mahal di hari terakhir?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mempercepat proyek. Ruang subbab sebelumnya ("Menambah tenaga pada kegiatan kritis") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 12B berfokus pada menghitung crash cost per hari (slope) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah tenaga pada kegiatan kritis" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Subbab 12B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Langkah crashing satu hari demi satu hari</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian mempercepat proyek. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mempercepat proyek.</p>
+  <p>Memangkas 1 hari di jalur kritis lalu mengecek apakah muncul jalur kritis baru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam mempercepat proyek</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Langkah crashing satu hari demi satu hari: Cek ulang seluruh jalur setiap pengurangan 1 hari.</li>
+    <li>Memangkas 1 hari di jalur kritis lalu mengecek apakah muncul jalur kritis baru.</li>
+    <li>Contoh acuan: Memangkas 2 hari pada jalur kritis A→C menjadikan jalur paralel B→D ikut kritis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada mempercepat proyek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Cek ulang seluruh jalur setiap pengurangan 1 hari (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Jika ada 2 jalur kritis paralel, wajib pangkas keduanya sekaligus!</p>
   <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Cek ulang seluruh jalur setiap pengurangan 1 hari sesuai konteks langkah crashing satu hari demi satu hari.</li>
+    <li>Jalankan langkah hitung: Jika ada 2 jalur kritis paralel, wajib pangkas keduanya sekaligus!</li>
+    <li>Uji silang hasil numerik terhadap contoh: Memangkas 2 hari pada jalur kritis A→C menjadikan jalur paralel B→D ikut kritis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mempercepat proyek diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Memangkas 2 hari pada jalur kritis A→C menjadikan jalur paralel B→D ikut kritis.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Hitung biaya tambahan hari ke-3 saat kedua jalur wajib di-crash serentak.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mempercepat proyek dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 12C berfokus pada langkah crashing satu hari demi satu hari tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan mempercepat proyek dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 12C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menemukan titik biaya total minimum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian mempercepat proyek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjumlahkan biaya langsung (direct) dan biaya tidak langsung (overhead/denda).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam mempercepat proyek</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menemukan titik biaya total minimum: Total Biaya = Langsung + Tak Langsung.</li>
+    <li>Menjumlahkan biaya langsung (direct) dan biaya tidak langsung (overhead/denda).</li>
+    <li>Contoh acuan: Jika overhead Rp4 jt/hari, crashing A (Rp3 jt/hari) menguntungkan tetapi D (Rp5 jt/hari) merugikan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada mempercepat proyek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Total Biaya = Langsung + Tak Langsung (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Hentikan crashing tepat saat slope termurah melebihi biaya overhead harian.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Total Biaya = Langsung + Tak Langsung sesuai konteks menemukan titik biaya total minimum.</li>
+    <li>Jalankan langkah hitung: Hentikan crashing tepat saat slope termurah melebihi biaya overhead harian.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jika overhead Rp4 jt/hari, crashing A (Rp3 jt/hari) menguntungkan tetapi D (Rp5 jt/hari) merugikan.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Jika overhead Rp4 jt/hari, crashing A (Rp3 jt/hari) menguntungkan tetapi D (Rp5 jt/hari) merugikan.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung penghematan bersih 2 hari crashing pada kasus tersebut.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini mempercepat proyek dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 12D berfokus pada menemukan titik biaya total minimum tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab 12D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Fast-tracking sebagai alternatif non-biaya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian mempercepat proyek. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjalankan dua tugas berurutan secara tumpang tindih sebagian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam mempercepat proyek</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Fast-tracking sebagai alternatif non-biaya: Fast-tracking menaikkan risiko pengerjaan ulang.</li>
+    <li>Menjalankan dua tugas berurutan secara tumpang tindih sebagian.</li>
+    <li>Contoh acuan: Memulai instalasi listrik di lantai 1 saat lantai 2 masih dicor adalah contoh fast-tracking.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada mempercepat proyek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Fast-tracking menaikkan risiko pengerjaan ulang (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bandingkan risiko revisi fast-tracking terhadap biaya pasti crashing.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Fast-tracking menaikkan risiko pengerjaan ulang sesuai konteks fast-tracking sebagai alternatif non-biaya.</li>
+    <li>Jalankan langkah hitung: Bandingkan risiko revisi fast-tracking terhadap biaya pasti crashing.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Memulai instalasi listrik di lantai 1 saat lantai 2 masih dicor adalah contoh fast-tracking.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Memulai instalasi listrik di lantai 1 saat lantai 2 masih dicor adalah contoh fast-tracking.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke kesalahan umum PERT/CPM di Bab 13.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mempercepat proyek. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 12E berfokus pada fast-tracking sebagai alternatif non-biaya tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mempercepat proyek untuk dipakai pada bab berikutnya, "Kesalahan umum PERT CPM". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Subbab 12E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -2919,278 +2573,251 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum PERT CPM</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui lupa kegiatan pendahulu; Salah arah panah; Salah menghitung kelonggaran; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum PERT CPM sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Enam kekeliruan teknis paling sering muncul pada perhitungan pass, slack, jalur kritis, PERT, dan crashing. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Lupa kegiatan pendahulu</h3></summary>
+  <summary><h3>A. Memakai min saat forward pass atau max saat backward pass</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa kegiatan pendahulu secara tepat dalam rangkaian kesalahan umum PERT CPM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa kegiatan pendahulu dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengoreksi terbaliknya aturan pada titik temu dan percabangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa kegiatan pendahulu dalam kesalahan umum PERT CPM</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Memakai min saat forward pass atau max saat backward pass: Forward: max ; Backward: min.</li>
+    <li>Mengoreksi terbaliknya aturan pada titik temu dan percabangan.</li>
+    <li>Contoh acuan: Salah mengambil min saat forward membuat tugas dimulai sebelum prasyarat terlama selesai.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa kegiatan pendahulu sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — lupa kegiatan pendahulu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum PERT CPM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Forward: max ; Backward: min (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa kegiatan pendahulu diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Periksa kondisi EF_i ≤ ES_j di setiap panah.</p>
   <ul>
-    <li>Berangkat dari definisi lupa kegiatan pendahulu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Forward: max ; Backward: min sesuai konteks memakai min saat forward pass atau max saat backward pass.</li>
+    <li>Jalankan langkah hitung: Periksa kondisi EF_i ≤ ES_j di setiap panah.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Salah mengambil min saat forward membuat tugas dimulai sebelum prasyarat terlama selesai.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa kegiatan pendahulu dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada lupa kegiatan pendahulu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Salah mengambil min saat forward membuat tugas dimulai sebelum prasyarat terlama selesai.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa kegiatan pendahulu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa kegiatan pendahulu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Buat cara mengingat sederhana: maju=max, mundur=min.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum PERT CPM. Ruang subbab berikutnya ("Salah arah panah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13A berfokus pada memakai min saat forward pass atau max saat backward pass tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lupa kegiatan pendahulu meletakkan bekal bagi seluruh rangkaian kesalahan umum PERT CPM. Ke depan, hasilnya diteruskan ke "Salah arah panah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa kegiatan pendahulu sebagai bahan mentahnya.</p>
+  <p>Subbab 13A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah arah panah</h3></summary>
+  <summary><h3>B. Menjumlahkan simpangan baku alih-alih varians</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah arah panah secara tepat dalam rangkaian kesalahan umum PERT CPM. Pada akhir subbab, pembaca sanggup membedakan salah arah panah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum PERT CPM.</p>
+  <p>Menghindari overestimasi ketidakpastian akibat melupakan kuadrat varians.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah arah panah dalam kesalahan umum PERT CPM</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menjumlahkan simpangan baku alih-alih varians: Benar: √(Σ σ_i²) ; Salah: Σ σ_i.</li>
+    <li>Menghindari overestimasi ketidakpastian akibat melupakan kuadrat varians.</li>
+    <li>Contoh acuan: Dua tugas SD=3 memberi SD gabungan √18 = 4,24 (bukan 6,00).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah arah panah dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — salah arah panah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum PERT CPM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Benar: √(Σ σ_i²) ; Salah: Σ σ_i (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah arah panah bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Selalu kuadratkan σ menjadi σ² sebelum menjumlahkan.</p>
   <ul>
-    <li>Tulis ulang soal salah arah panah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Benar: √(Σ σ_i²) ; Salah: Σ σ_i sesuai konteks menjumlahkan simpangan baku alih-alih varians.</li>
+    <li>Jalankan langkah hitung: Selalu kuadratkan σ menjadi σ² sebelum menjumlahkan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dua tugas SD=3 memberi SD gabungan √18 = 4,24 (bukan 6,00).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum PERT CPM diambil kasus yang memuat salah arah panah, lalu salah arah panah dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Dua tugas SD=3 memberi SD gabungan √18 = 4,24 (bukan 6,00).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah arah panah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah arah panah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Berapa besar galat bila salah menjumlahkan langsung?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum PERT CPM. Ruang subbab sebelumnya ("Lupa kegiatan pendahulu") dan subbab berikutnya ("Salah menghitung kelonggaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13B berfokus pada menjumlahkan simpangan baku alih-alih varians tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa kegiatan pendahulu" sebagai bekal masuk; tanpa bekal itu, salah arah panah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menghitung kelonggaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum PERT CPM dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada salah arah panah, kekeliruan khas pembaca adalah tertukar antara salah arah panah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 13B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah menghitung kelonggaran</h3></summary>
+  <summary><h3>C. Melakukan crashing pada tugas non-kritis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menghitung kelonggaran secara tepat dalam rangkaian kesalahan umum PERT CPM. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah menghitung kelonggaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencegah pemborosan biaya lembur yang tidak memajukan tanggal selesai.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menghitung kelonggaran dalam kesalahan umum PERT CPM</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Melakukan crashing pada tugas non-kritis: Cek TF = 0 sebelum menyetujui biaya crash.</li>
+    <li>Mencegah pemborosan biaya lembur yang tidak memajukan tanggal selesai.</li>
+    <li>Contoh acuan: Mempercepat tugas ber-TF=4 sama sekali tidak mengurangi umur proyek.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah menghitung kelonggaran, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Pembaca dikenalkan pada kosakata pokoknya — salah menghitung kelonggaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum PERT CPM, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cek TF = 0 sebelum menyetujui biaya crash (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah menghitung kelonggaran.</p>
+  <p>Prioritaskan slope terendah hanya dari himpunan kritis.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah menghitung kelonggaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Cek TF = 0 sebelum menyetujui biaya crash sesuai konteks melakukan crashing pada tugas non-kritis.</li>
+    <li>Jalankan langkah hitung: Prioritaskan slope terendah hanya dari himpunan kritis.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Mempercepat tugas ber-TF=4 sama sekali tidak mengurangi umur proyek.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum PERT CPM yang memuat salah menghitung kelonggaran: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada salah menghitung kelonggaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Mempercepat tugas ber-TF=4 sama sekali tidak mengurangi umur proyek.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah menghitung kelonggaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah menghitung kelonggaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tunjukkan bagaimana mengaudit usulan lembur tim.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum PERT CPM. Ruang subbab sebelumnya ("Salah arah panah") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13C berfokus pada melakukan crashing pada tugas non-kritis tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah arah panah" sebagai bekal masuk; tanpa bekal itu, salah menghitung kelonggaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah menghitung kelonggaran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Nash tanggapan terbaik dan strategi campuran titik pelana); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 13C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Lupa memperbarui jalur kritis kedua saat crashing</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum PERT CPM. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum PERT CPM.</p>
+  <p>Menghindari kenaikan biaya ganda yang tidak terduga saat jalur paralel menyusul.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum PERT CPM</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Lupa memperbarui jalur kritis kedua saat crashing: Pantau semua jalur mendekati T setelah tiap potong.</li>
+    <li>Menghindari kenaikan biaya ganda yang tidak terduga saat jalur paralel menyusul.</li>
+    <li>Contoh acuan: Berhenti memeriksa jalur paralel membuat proyek tetap telat meski uang sudah keluar.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum PERT CPM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pantau semua jalur mendekati T setelah tiap potong (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
+  <p>Pangkas bersama kedua jalur saat keduanya sudah kritis.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Pantau semua jalur mendekati T setelah tiap potong sesuai konteks lupa memperbarui jalur kritis kedua saat crashing.</li>
+    <li>Jalankan langkah hitung: Pangkas bersama kedua jalur saat keduanya sudah kritis.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Berhenti memeriksa jalur paralel membuat proyek tetap telat meski uang sudah keluar.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum PERT CPM yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Berhenti memeriksa jalur paralel membuat proyek tetap telat meski uang sudah keluar.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung contoh dua jalur kritis paralel di Bab 12C.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum PERT CPM. Ruang subbab sebelumnya ("Salah menghitung kelonggaran") dan subbab berikutnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13D berfokus pada lupa memperbarui jalur kritis kedua saat crashing tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menghitung kelonggaran" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun jaringan kerja", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cara memperbaiki ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 13D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun jaringan kerja</h3></summary>
+  <summary><h3>E. Mengira proyek pasti selesai tepat di T_e (100%)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun jaringan kerja secara tepat dalam rangkaian kesalahan umum PERT CPM. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun jaringan kerja dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum PERT CPM.</p>
+  <p>Meluruskan fakta bahwa di titik rata-rata PERT peluang selesai hanya 50%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun jaringan kerja dalam kesalahan umum PERT CPM</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mengira proyek pasti selesai tepat di T_e (100%): P(T ≤ T_e) = 0,50 (bukan 1,00).</li>
+    <li>Meluruskan fakta bahwa di titik rata-rata PERT peluang selesai hanya 50%.</li>
+    <li>Contoh acuan: Menjanjikan tepat di T_e memberi risiko keterlambatan 50-50.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun jaringan kerja sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (latihan menyusun jaringan kerja) diurai lebih dulu, sebab kekeliruan pada kesalahan umum PERT CPM umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(T ≤ T_e) = 0,50 (bukan 1,00) (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun jaringan kerja diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Sertakan buffer keyakinan 90%–95% saat menandatangani kontrak.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menyusun jaringan kerja pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi P(T ≤ T_e) = 0,50 (bukan 1,00) sesuai konteks mengira proyek pasti selesai tepat di t_e (100%).</li>
+    <li>Jalankan langkah hitung: Sertakan buffer keyakinan 90%–95% saat menandatangani kontrak.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menjanjikan tepat di T_e memberi risiko keterlambatan 50-50.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun jaringan kerja dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada latihan menyusun jaringan kerja, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Menjanjikan tepat di T_e memberi risiko keterlambatan 50-50.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun jaringan kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun jaringan kerja dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Hitung tambahan hari untuk beralih dari 50% ke 90%.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum PERT CPM dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13E berfokus pada mengira proyek pasti selesai tepat di t_e (100%) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan menyusun jaringan kerja kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun jaringan kerja sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun jaringan kerja rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum PERT CPM. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 13E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa jalur kritis</h3></summary>
+  <summary><h3>F. Mencampur hari kerja dan hari kalender</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian kesalahan umum PERT CPM. Pada akhir subbab, pembaca sanggup membedakan memeriksa jalur kritis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum PERT CPM.</p>
+  <p>Menghindari selisih minggu akibat mengabaikan akhir pekan dan libur.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jalur kritis dalam kesalahan umum PERT CPM</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mencampur hari kerja dan hari kalender: Seragamkan seluruh satuan waktu di tabel.</li>
+    <li>Menghindari selisih minggu akibat mengabaikan akhir pekan dan libur.</li>
+    <li>Contoh acuan: Menyebut 20 hari kerja sama dengan 20 hari kalender membuat jadwal meleset 1 minggu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jalur kritis dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — memeriksa jalur kritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum PERT CPM. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Seragamkan seluruh satuan waktu di tabel (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jalur kritis bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Konversi eksplisit ke tanggal kalender di akhir analisis.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa jalur kritis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Seragamkan seluruh satuan waktu di tabel sesuai konteks mencampur hari kerja dan hari kalender.</li>
+    <li>Jalankan langkah hitung: Konversi eksplisit ke tanggal kalender di akhir analisis.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menyebut 20 hari kerja sama dengan 20 hari kalender membuat jadwal meleset 1 minggu.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum PERT CPM diambil kasus yang memuat memeriksa jalur kritis, lalu memeriksa jalur kritis dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Menyebut 20 hari kerja sama dengan 20 hari kalender membuat jadwal meleset 1 minggu.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jalur kritis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jalur kritis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Lanjut ke latihan jalur kritis di Bab 14.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum PERT CPM. Ruang subbab sebelumnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 13F berfokus pada mencampur hari kerja dan hari kalender tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun jaringan kerja" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum PERT CPM untuk dipakai pada bab berikutnya, "Latihan jalur kritis". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum PERT CPM dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa jalur kritis, kekeliruan khas pembaca adalah tertukar antara memeriksa jalur kritis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 13F terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -3199,226 +2826,210 @@
 <details>
 <summary><h2>Bab 14: Latihan jalur kritis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui soal enam kegiatan; Soal sembilan kegiatan; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan jalur kritis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Penyelesaian lengkap proyek 6 kegiatan: ES, EF, LS, LF, slack, dan identifikasi jalur kritis. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal enam kegiatan</h3></summary>
+  <summary><h3>A. Forward pass proyek 6 kegiatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal enam kegiatan secara tepat dalam rangkaian latihan jalur kritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal enam kegiatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>A(4), B(6), C(pred A, 5), D(pred B, 3), E(pred C, 2), F(pred D,E, 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal enam kegiatan dalam latihan jalur kritis</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Forward pass proyek 6 kegiatan: ES mulai dari 0; merge ambil max.</li>
+    <li>A(4), B(6), C(pred A, 5), D(pred B, 3), E(pred C, 2), F(pred D,E, 4).</li>
+    <li>Contoh acuan: Hasil: A[0,4], B[0,6], C[4,9], D[6,9], E[9,11], F[11,15] → T = 15 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal enam kegiatan, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — soal enam kegiatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan jalur kritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ES mulai dari 0; merge ambil max (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal enam kegiatan.</p>
+  <p>Hitung ES dan EF berurutan dari A hingga F.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal enam kegiatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi ES mulai dari 0; merge ambil max sesuai konteks forward pass proyek 6 kegiatan.</li>
+    <li>Jalankan langkah hitung: Hitung ES dan EF berurutan dari A hingga F.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Hasil: A[0,4], B[0,6], C[4,9], D[6,9], E[9,11], F[11,15] → T = 15 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan jalur kritis yang memuat soal enam kegiatan: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada soal enam kegiatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Hasil: A[0,4], B[0,6], C[4,9], D[6,9], E[9,11], F[11,15] → T = 15 hari.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal enam kegiatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal enam kegiatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Cek EF mana yang menentukan ES_F.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan jalur kritis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal sembilan kegiatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 14A berfokus pada forward pass proyek 6 kegiatan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal enam kegiatan meletakkan bekal bagi seluruh rangkaian latihan jalur kritis. Ke depan, hasilnya diteruskan ke "Soal sembilan kegiatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 14A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal sembilan kegiatan</h3></summary>
+  <summary><h3>B. Backward pass proyek 6 kegiatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sembilan kegiatan secara tepat dalam rangkaian latihan jalur kritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal sembilan kegiatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mulai dari LF_F = 15 mundur sampai A dan B.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal sembilan kegiatan dalam latihan jalur kritis</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Backward pass proyek 6 kegiatan: LS = LF - d ; branch ambil min.</li>
+    <li>Mulai dari LF_F = 15 mundur sampai A dan B.</li>
+    <li>Contoh acuan: Hasil: F[11,15], E[9,11], D[8,11], C[4,9], B[2,8], A[0,4].</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal sembilan kegiatan sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (soal sembilan kegiatan) diurai lebih dulu, sebab kekeliruan pada latihan jalur kritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>LS = LF - d ; branch ambil min (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal sembilan kegiatan diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Lengkapi seluruh angka LF dan LS.</p>
   <ul>
-    <li>Berangkat dari definisi soal sembilan kegiatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi LS = LF - d ; branch ambil min sesuai konteks backward pass proyek 6 kegiatan.</li>
+    <li>Jalankan langkah hitung: Lengkapi seluruh angka LF dan LS.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Hasil: F[11,15], E[9,11], D[8,11], C[4,9], B[2,8], A[0,4].</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal sembilan kegiatan dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada soal sembilan kegiatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Hasil: F[11,15], E[9,11], D[8,11], C[4,9], B[2,8], A[0,4].</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal sembilan kegiatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal sembilan kegiatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Pastikan LS_A = 0 sebagai bukti konsistensi.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan jalur kritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal enam kegiatan") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 14B berfokus pada backward pass proyek 6 kegiatan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal enam kegiatan" sebagai bekal masuk; tanpa bekal itu, soal sembilan kegiatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal sembilan kegiatan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal sembilan kegiatan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan jalur kritis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 14B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Menghitung slack dan menentukan jalur kritis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan jalur kritis. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan jalur kritis.</p>
+  <p>Cari TF = LS - ES untuk seluruh 6 tugas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan jalur kritis</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menghitung slack dan menentukan jalur kritis: TF=0 ⇒ Jalur Kritis.</li>
+    <li>Cari TF = LS - ES untuk seluruh 6 tugas.</li>
+    <li>Contoh acuan: Jalur kritis adalah A→C→E→F (4+5+2+4 = 15 hari). B dan D memiliki TF = 2 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan jalur kritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>TF=0 ⇒ Jalur Kritis (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
+  <p>Rangkai semua simpul kritis dari awal ke akhir.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi TF=0 ⇒ Jalur Kritis sesuai konteks menghitung slack dan menentukan jalur kritis.</li>
+    <li>Jalankan langkah hitung: Rangkai semua simpul kritis dari awal ke akhir.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Jalur kritis adalah A→C→E→F (4+5+2+4 = 15 hari). B dan D memiliki TF = 2 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan jalur kritis yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Jalur kritis adalah A→C→E→F (4+5+2+4 = 15 hari). B dan D memiliki TF = 2 hari.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tandai jalur B→D sebagai jalur hampir kritis.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan jalur kritis. Ruang subbab sebelumnya ("Soal sembilan kegiatan") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 14C berfokus pada menghitung slack dan menentukan jalur kritis tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sembilan kegiatan" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 14C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Menguji dampak keterlambatan tugas D</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan jalur kritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Apa terjadi jika D mundur 1 hari vs 4 hari?</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan jalur kritis</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menguji dampak keterlambatan tugas D: Bandingkan keterlambatan terhadap TF_D = 2.</li>
+    <li>Apa terjadi jika D mundur 1 hari vs 4 hari?</li>
+    <li>Contoh acuan: Mundur 1 hari tidak mengubah T=15; mundur 4 hari mendorong T menjadi 17 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan jalur kritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bandingkan keterlambatan terhadap TF_D = 2 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Mundur ≤ 2 hari aman; &gt; 2 hari menggeser T.</p>
   <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Bandingkan keterlambatan terhadap TF_D = 2 sesuai konteks menguji dampak keterlambatan tugas d.</li>
+    <li>Jalankan langkah hitung: Mundur ≤ 2 hari aman; &gt; 2 hari menggeser T.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Mundur 1 hari tidak mengubah T=15; mundur 4 hari mendorong T menjadi 17 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan jalur kritis diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Mundur 1 hari tidak mengubah T=15; mundur 4 hari mendorong T menjadi 17 hari.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Jalur mana yang menjadi kritis baru saat D mundur 4 hari?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan jalur kritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 14D berfokus pada menguji dampak keterlambatan tugas d tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan jalur kritis dengan pakem Nash tanggapan terbaik dan strategi campuran titik pelana; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 14D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jalur kritis</h3></summary>
+  <summary><h3>E. Audit kunci Bab 14</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian latihan jalur kritis. Pada akhir subbab, pembaca sanggup membedakan memeriksa jalur kritis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan jalur kritis.</p>
+  <p>Memastikan semua identitas EF-ES=d dan TF_CP=0 terpenuhi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jalur kritis dalam latihan jalur kritis</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Audit kunci Bab 14: Jumlah durasi CP = T = 15.</li>
+    <li>Memastikan semua identitas EF-ES=d dan TF_CP=0 terpenuhi.</li>
+    <li>Contoh acuan: Seluruh 6 tugas Bab 14 terverifikasi tanpa selisih.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jalur kritis, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (memeriksa jalur kritis) diurai lebih dulu, sebab kekeliruan pada latihan jalur kritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jumlah durasi CP = T = 15 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jalur kritis.</p>
+  <p>Tutup Bab 14 sebelum latihan PERT di Bab 15.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jalur kritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Jumlah durasi CP = T = 15 sesuai konteks audit kunci bab 14.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 14 sebelum latihan PERT di Bab 15.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Seluruh 6 tugas Bab 14 terverifikasi tanpa selisih.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan jalur kritis yang memuat memeriksa jalur kritis: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada memeriksa jalur kritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Seluruh 6 tugas Bab 14 terverifikasi tanpa selisih.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jalur kritis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jalur kritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke latihan penaksiran waktu PERT di Bab 15.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan jalur kritis. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 14E berfokus pada audit kunci bab 14 tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan jalur kritis untuk dipakai pada bab berikutnya, "Latihan penaksiran waktu". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 14E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -3427,226 +3038,210 @@
 <details>
 <summary><h2>Bab 15: Latihan penaksiran waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui soal tiga waktu; Soal peluang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan penaksiran waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan t_e, varians, skor-z, dan peluang selesai pada proyek tiga tugas kritis. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Soal tiga waktu</h3></summary>
+  <summary><h3>A. Latihan t_e dan σ² tugas pertama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tiga waktu secara tepat dalam rangkaian latihan penaksiran waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal tiga waktu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hitung untuk a=4, m=6, b=14 hari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal tiga waktu dalam latihan penaksiran waktu</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Latihan t_e dan σ² tugas pertama: t_e=(4+24+14)/6 ; σ²=(10/6)^2.</li>
+    <li>Hitung untuk a=4, m=6, b=14 hari.</li>
+    <li>Contoh acuan: Hasil: t_e = 7,0 hari dan σ² = 2,78.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal tiga waktu sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (soal tiga waktu) diurai lebih dulu, sebab kekeliruan pada latihan penaksiran waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>t_e=(4+24+14)/6 ; σ²=(10/6)^2 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal tiga waktu diringkas oleh pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Bulatkan varians ke dua desimal untuk penjumlahan.</p>
   <ul>
-    <li>Berangkat dari definisi soal tiga waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi t_e=(4+24+14)/6 ; σ²=(10/6)^2 sesuai konteks latihan t_e dan σ² tugas pertama.</li>
+    <li>Jalankan langkah hitung: Bulatkan varians ke dua desimal untuk penjumlahan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Hasil: t_e = 7,0 hari dan σ² = 2,78.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal tiga waktu dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada soal tiga waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Hasil: t_e = 7,0 hari dan σ² = 2,78.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal tiga waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal tiga waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Ulangi untuk a=2, m=5, b=8.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan penaksiran waktu. Ruang subbab berikutnya ("Soal peluang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 15A berfokus pada latihan t_e dan σ² tugas pertama tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal tiga waktu meletakkan bekal bagi seluruh rangkaian latihan penaksiran waktu. Ke depan, hasilnya diteruskan ke "Soal peluang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal tiga waktu sebagai bahan mentahnya.</p>
+  <p>Subbab 15A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal peluang</h3></summary>
+  <summary><h3>B. Menggabungkan varians 3 tugas kritis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal peluang secara tepat dalam rangkaian latihan penaksiran waktu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal peluang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Varians: 2,78, 1,00, dan 0,22 dengan t_e: 7, 8, 5.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal peluang dalam latihan penaksiran waktu</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menggabungkan varians 3 tugas kritis: T_e = 20 ; Var = 4,00 ; SD = 2,00.</li>
+    <li>Varians: 2,78, 1,00, dan 0,22 dengan t_e: 7, 8, 5.</li>
+    <li>Contoh acuan: Rata-rata proyek 20 hari dengan SD tepat 2,00 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal peluang dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — soal peluang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan penaksiran waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>T_e = 20 ; Var = 4,00 ; SD = 2,00 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal peluang bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Tarik akar kuadrat dari jumlah varians.</p>
   <ul>
-    <li>Tulis ulang soal soal peluang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi T_e = 20 ; Var = 4,00 ; SD = 2,00 sesuai konteks menggabungkan varians 3 tugas kritis.</li>
+    <li>Jalankan langkah hitung: Tarik akar kuadrat dari jumlah varians.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Rata-rata proyek 20 hari dengan SD tepat 2,00 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan penaksiran waktu diambil kasus yang memuat soal peluang, lalu soal peluang dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Rata-rata proyek 20 hari dengan SD tepat 2,00 hari.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal peluang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal peluang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Mengapa angka SD ini mudah dipakai untuk menghitung skor-z?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan penaksiran waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal tiga waktu") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 15B berfokus pada menggabungkan varians 3 tugas kritis tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tiga waktu" sebagai bekal masuk; tanpa bekal itu, soal peluang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan penaksiran waktu dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 15B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Latihan peluang tuntas di hari ke-23</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan penaksiran waktu. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan penaksiran waktu.</p>
+  <p>Hitung z = (23 - 20) / 2,00 lalu baca tabel normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan penaksiran waktu</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Latihan peluang tuntas di hari ke-23: z = +1,50 ⇒ Φ(1,50) ≈ 93,32%.</li>
+    <li>Hitung z = (23 - 20) / 2,00 lalu baca tabel normal.</li>
+    <li>Contoh acuan: Peluang selesai dalam 23 hari mencapai 93,32%.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan penaksiran waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>z = +1,50 ⇒ Φ(1,50) ≈ 93,32% (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
+  <p>Bandingkan terhadap tenggat 20 hari (50%).</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi z = +1,50 ⇒ Φ(1,50) ≈ 93,32% sesuai konteks latihan peluang tuntas di hari ke-23.</li>
+    <li>Jalankan langkah hitung: Bandingkan terhadap tenggat 20 hari (50%).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Peluang selesai dalam 23 hari mencapai 93,32%.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan penaksiran waktu yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Peluang selesai dalam 23 hari mencapai 93,32%.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Hitung peluang selesai dalam 24 hari (z=+2,00).</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan penaksiran waktu. Ruang subbab sebelumnya ("Soal peluang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 15C berfokus pada latihan peluang tuntas di hari ke-23 tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal peluang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 15C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan mencari tenggat keyakinan 95%</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan penaksiran waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Cari D untuk P(T ≤ D) = 0,95.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan penaksiran waktu</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Latihan mencari tenggat keyakinan 95%: D = 20 + 1,645 × 2,00.</li>
+    <li>Cari D untuk P(T ≤ D) = 0,95.</li>
+    <li>Contoh acuan: Tenggat aman 95% adalah 23,29 → tetapkan 24 hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan penaksiran waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>D = 20 + 1,645 × 2,00 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
+  <p>Bulatkan ke atas menjadi hari kerja utuh.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi D = 20 + 1,645 × 2,00 sesuai konteks latihan mencari tenggat keyakinan 95%.</li>
+    <li>Jalankan langkah hitung: Bulatkan ke atas menjadi hari kerja utuh.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tenggat aman 95% adalah 23,29 → tetapkan 24 hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan penaksiran waktu yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Tenggat aman 95% adalah 23,29 → tetapkan 24 hari.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Tentukan tenggat bila standar dinaikkan ke 99% (z=2,33).</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan penaksiran waktu. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 15D berfokus pada latihan mencari tenggat keyakinan 95% tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 15D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Audit kunci Bab 15</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan penaksiran waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memastikan semua peluang berada di [0, 1] dan D_95 &gt; T_e.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam latihan penaksiran waktu</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Audit kunci Bab 15: Semua hasil konsisten secara statistik.</li>
+    <li>Memastikan semua peluang berada di [0, 1] dan D_95 &gt; T_e.</li>
+    <li>Contoh acuan: Keempat latihan Bab 15 terverifikasi penuh.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan penaksiran waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Semua hasil konsisten secara statistik (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup Bab 15 sebelum soal cerita gudang di Bab 16.</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Semua hasil konsisten secara statistik sesuai konteks audit kunci bab 15.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 15 sebelum soal cerita gudang di Bab 16.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Keempat latihan Bab 15 terverifikasi penuh.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Keempat latihan Bab 15 terverifikasi penuh.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke soal cerita pembangunan gudang di Bab 16.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan penaksiran waktu. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 15E berfokus pada audit kunci bab 15 tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan penaksiran waktu untuk dipakai pada bab berikutnya, "Soal cerita pembangunan gudang". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan penaksiran waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 15E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -3655,275 +3250,210 @@
 <details>
 <summary><h2>Bab 16: Soal cerita pembangunan gudang</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui membaca daftar kegiatan; Menyusun jaringan; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita pembangunan gudang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Penerapan lengkap CPM dan crashing pada proyek konstruksi gudang sederhana. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca daftar kegiatan</h3></summary>
+  <summary><h3>A. Daftar tahapan pembangunan gudang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca daftar kegiatan secara tepat dalam rangkaian soal cerita pembangunan gudang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca daftar kegiatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Izin, fondasi, rangka baja, atap, lantai, dan kelistrikan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca daftar kegiatan dalam soal cerita pembangunan gudang</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Daftar tahapan pembangunan gudang: Urutkan dependensi fisik lapangan.</li>
+    <li>Izin, fondasi, rangka baja, atap, lantai, dan kelistrikan.</li>
+    <li>Contoh acuan: Pekerjaan struktur mendominasi jalur kritis dari awal hingga atap tertutup.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca daftar kegiatan sebagaimana dirumuskan pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (membaca daftar kegiatan) diurai lebih dulu, sebab kekeliruan pada soal cerita pembangunan gudang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Urutkan dependensi fisik lapangan (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca daftar kegiatan diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tandai pekerjaan paralel seperti lantai dan kelistrikan.</p>
   <ul>
-    <li>Berangkat dari definisi membaca daftar kegiatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Urutkan dependensi fisik lapangan sesuai konteks daftar tahapan pembangunan gudang.</li>
+    <li>Jalankan langkah hitung: Tandai pekerjaan paralel seperti lantai dan kelistrikan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pekerjaan struktur mendominasi jalur kritis dari awal hingga atap tertutup.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca daftar kegiatan dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada membaca daftar kegiatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Pekerjaan struktur mendominasi jalur kritis dari awal hingga atap tertutup.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca daftar kegiatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca daftar kegiatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Identifikasi dua pekerjaan yang aman berjalan paralel.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pembangunan gudang. Ruang subbab berikutnya ("Menyusun jaringan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 16A berfokus pada daftar tahapan pembangunan gudang tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca daftar kegiatan meletakkan bekal bagi seluruh rangkaian soal cerita pembangunan gudang. Ke depan, hasilnya diteruskan ke "Menyusun jaringan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca daftar kegiatan sebagai bahan mentahnya.</p>
+  <p>Subbab 16A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyusun jaringan</h3></summary>
+  <summary><h3>B. Menetapkan jadwal dasar dan tanggal buka</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun jaringan secara tepat dalam rangkaian soal cerita pembangunan gudang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun jaringan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjalankan CPM untuk mendapatkan umur proyek normal 20 minggu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun jaringan dalam soal cerita pembangunan gudang</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menetapkan jadwal dasar dan tanggal buka: T_normal = 20 minggu.</li>
+    <li>Menjalankan CPM untuk mendapatkan umur proyek normal 20 minggu.</li>
+    <li>Contoh acuan: Tanpa percepatan, gudang siap digunakan mulai minggu ke-21.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun jaringan sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (menyusun jaringan) diurai lebih dulu, sebab kekeliruan pada soal cerita pembangunan gudang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>T_normal = 20 minggu (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun jaringan diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Konversikan ke jadwal minggu kalender dengan buffer 2 minggu.</p>
   <ul>
-    <li>Berangkat dari definisi menyusun jaringan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi T_normal = 20 minggu sesuai konteks menetapkan jadwal dasar dan tanggal buka.</li>
+    <li>Jalankan langkah hitung: Konversikan ke jadwal minggu kalender dengan buffer 2 minggu.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tanpa percepatan, gudang siap digunakan mulai minggu ke-21.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun jaringan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada menyusun jaringan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Tanpa percepatan, gudang siap digunakan mulai minggu ke-21.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun jaringan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun jaringan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Apa dampak denda keterlambatan Rp10 jt/minggu bila mundur ke minggu 23?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita pembangunan gudang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca daftar kegiatan") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 16B berfokus pada menetapkan jadwal dasar dan tanggal buka tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca daftar kegiatan" sebagai bekal masuk; tanpa bekal itu, menyusun jaringan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun jaringan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun jaringan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita pembangunan gudang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 16B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
+  <summary><h3>C. Memilih paket percepatan (crashing)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita pembangunan gudang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menghitung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memangkas 2 minggu pada rangka baja (slope Rp6 jt/mgg) dibanding overhead Rp10 jt/mgg.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam soal cerita pembangunan gudang</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Memilih paket percepatan (crashing): Bandingkan slope terhadap denda/overhead.</li>
+    <li>Memangkas 2 minggu pada rangka baja (slope Rp6 jt/mgg) dibanding overhead Rp10 jt/mgg.</li>
+    <li>Contoh acuan: Memangkas 2 minggu menghemat biaya bersih 2 × (10 - 6) = Rp8 juta.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada soal cerita pembangunan gudang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bandingkan slope terhadap denda/overhead (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
+  <p>Berhenti sebelum memicu jalur kritis kedua.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Bandingkan slope terhadap denda/overhead sesuai konteks memilih paket percepatan (crashing).</li>
+    <li>Jalankan langkah hitung: Berhenti sebelum memicu jalur kritis kedua.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Memangkas 2 minggu menghemat biaya bersih 2 × (10 - 6) = Rp8 juta.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita pembangunan gudang yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Memangkas 2 minggu menghemat biaya bersih 2 × (10 - 6) = Rp8 juta.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Cek apakah ada jalur paralel yang ikut menjadi kritis.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita pembangunan gudang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun jaringan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 16C berfokus pada memilih paket percepatan (crashing) tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun jaringan" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 16C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menyiapkan rencana cadangan hujan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita pembangunan gudang. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita pembangunan gudang.</p>
+  <p>Menempatkan tugas luar ruangan pada musim kering serta buffer PERT.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita pembangunan gudang</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menyiapkan rencana cadangan hujan: Uji peluang dengan varians cuaca.</li>
+    <li>Menempatkan tugas luar ruangan pada musim kering serta buffer PERT.</li>
+    <li>Contoh acuan: Pengaturan jadwal sebelum musim hujan menurunkan risiko varians secara drastis.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita pembangunan gudang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Uji peluang dengan varians cuaca (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Siapkan terpal pelindung agar pengecoran tidak mundur.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Uji peluang dengan varians cuaca sesuai konteks menyiapkan rencana cadangan hujan.</li>
+    <li>Jalankan langkah hitung: Siapkan terpal pelindung agar pengecoran tidak mundur.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Pengaturan jadwal sebelum musim hujan menurunkan risiko varians secara drastis.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita pembangunan gudang yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Pengaturan jadwal sebelum musim hujan menurunkan risiko varians secara drastis.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke teknik menaksir percepatan proyek di Bab 17.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita pembangunan gudang. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 16D berfokus pada menyiapkan rencana cadangan hujan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun jaringan kerja", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Subbab 16D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun jaringan kerja</h3></summary>
+  <summary><h3>E. Daftar periksa serah terima gudang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun jaringan kerja secara tepat dalam rangkaian soal cerita pembangunan gudang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun jaringan kerja dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum audit jadwal, biaya crash, dan pemeriksaan mutu akhir.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun jaringan kerja dalam soal cerita pembangunan gudang</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Daftar periksa serah terima gudang: Jadwal · Biaya · Kualitas · Keselamatan.</li>
+    <li>Merangkum audit jadwal, biaya crash, dan pemeriksaan mutu akhir.</li>
+    <li>Contoh acuan: Lanjut ke menaksir percepatan proyek di Bab 17.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun jaringan kerja sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — latihan menyusun jaringan kerja — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita pembangunan gudang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jadwal · Biaya · Kualitas · Keselamatan (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun jaringan kerja diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Pastikan semua milestone disetujui bersama kontraktor.</p>
   <ul>
-    <li>Berangkat dari definisi latihan menyusun jaringan kerja pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Jadwal · Biaya · Kualitas · Keselamatan sesuai konteks daftar periksa serah terima gudang.</li>
+    <li>Jalankan langkah hitung: Pastikan semua milestone disetujui bersama kontraktor.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Lanjut ke menaksir percepatan proyek di Bab 17.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun jaringan kerja dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada latihan menyusun jaringan kerja, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Lanjut ke menaksir percepatan proyek di Bab 17.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun jaringan kerja yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun jaringan kerja dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke Bab 17.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pembangunan gudang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 16E berfokus pada daftar periksa serah terima gudang tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun jaringan kerja kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun jaringan kerja sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun jaringan kerja rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita pembangunan gudang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jalur kritis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian soal cerita pembangunan gudang. Pada akhir subbab, pembaca sanggup membedakan memeriksa jalur kritis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita pembangunan gudang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jalur kritis dalam soal cerita pembangunan gudang</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jalur kritis, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jalur kritis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita pembangunan gudang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jalur kritis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jalur kritis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita pembangunan gudang yang memuat memeriksa jalur kritis: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memeriksa jalur kritis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jalur kritis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jalur kritis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita pembangunan gudang. Ruang subbab sebelumnya ("Latihan menyusun jaringan kerja") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun jaringan kerja" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita pembangunan gudang untuk dipakai pada bab berikutnya, "Menaksir percepatan proyek". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 16E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -3932,223 +3462,210 @@
 <details>
 <summary><h2>Bab 17: Menaksir percepatan proyek</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir percepatan proyek sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Aturan praktis memperkirakan kelayakan crashing, batas maksimum potong, dan risiko jalur paralel. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Aturan saringan slope vs overhead</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir percepatan proyek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pembanding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Langsung setujui crashing hanya bila biaya/hari di bawah overhead/hari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir percepatan proyek</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Aturan saringan slope vs overhead: Setujui jika slope &lt; overhead/denda.</li>
+    <li>Langsung setujui crashing hanya bila biaya/hari di bawah overhead/hari.</li>
+    <li>Contoh acuan: Slope Rp3 jt terhadap denda Rp5 jt jelas menguntungkan Rp2 jt/hari.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir percepatan proyek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setujui jika slope di bawah  overhead/denda (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tolak lembur mahal pada hari tanpa tekanan denda.</p>
   <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Setujui jika slope &lt; overhead/denda sesuai konteks aturan saringan slope vs overhead.</li>
+    <li>Jalankan langkah hitung: Tolak lembur mahal pada hari tanpa tekanan denda.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Slope Rp3 jt terhadap denda Rp5 jt jelas menguntungkan Rp2 jt/hari.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Slope Rp3 jt terhadap denda Rp5 jt jelas menguntungkan Rp2 jt/hari.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Uji titik impas saat slope tepat sama dengan denda.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir percepatan proyek. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 17A berfokus pada aturan saringan slope vs overhead tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir percepatan proyek. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pembanding rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir percepatan proyek. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 17A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
+  <summary><h3>B. Menaksir batas aman pemangkasan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir percepatan proyek. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Waspadai aturan praktis bahwa memangkas di atas 25% durasi menaikkan risiko cacat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir percepatan proyek</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menaksir batas aman pemangkasan: Pemangkasan ideal ≤ 20%–25%.</li>
+    <li>Waspadai aturan praktis bahwa memangkas di atas 25% durasi menaikkan risiko cacat.</li>
+    <li>Contoh acuan: Memangkas pengecoran beton terlalu cepat justru membahayakan kekuatan struktur.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Matematika Terapan — kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir percepatan proyek, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pemangkasan ideal ≤ 20%–25% (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Pertimbangkan kelelahan tenaga kerja dan waktu tunggu kering bahan.</p>
   <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Pemangkasan ideal ≤ 20%–25% sesuai konteks menaksir batas aman pemangkasan.</li>
+    <li>Jalankan langkah hitung: Pertimbangkan kelelahan tenaga kerja dan waktu tunggu kering bahan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Memangkas pengecoran beton terlalu cepat justru membahayakan kekuatan struktur.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir percepatan proyek diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Memangkas pengecoran beton terlalu cepat justru membahayakan kekuatan struktur.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Sebutkan alternatif fast-tracking untuk kasus ini.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir percepatan proyek. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 17B berfokus pada menaksir batas aman pemangkasan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir percepatan proyek dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 17B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Mengenali lonjakan biaya di jalur kembar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir percepatan proyek. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Saat dua jalur sama-sama kritis, biaya crashing menjadi jumlah slope keduanya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir percepatan proyek</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mengenali lonjakan biaya di jalur kembar: Slope_eff = Slope_1 + Slope_2.</li>
+    <li>Saat dua jalur sama-sama kritis, biaya crashing menjadi jumlah slope keduanya.</li>
+    <li>Contoh acuan: Dua jalur masing-masing Rp3 jt menghasilkan beban Rp6 jt/hari (di atas overhead Rp5 jt).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir percepatan proyek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Slope_eff = Slope_1 + Slope_2 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
+  <p>Hitung ulang kelayakan terhadap overhead sesudah jalur kembar muncul.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Slope_eff = Slope_1 + Slope_2 sesuai konteks mengenali lonjakan biaya di jalur kembar.</li>
+    <li>Jalankan langkah hitung: Hitung ulang kelayakan terhadap overhead sesudah jalur kembar muncul.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dua jalur masing-masing Rp3 jt menghasilkan beban Rp6 jt/hari (di atas overhead Rp5 jt).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir percepatan proyek yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Dua jalur masing-masing Rp3 jt menghasilkan beban Rp6 jt/hari (di atas overhead Rp5 jt).</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Berhenti crashing tepat sebelum biaya gabungan melampaui manfaat.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir percepatan proyek dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 17C berfokus pada mengenali lonjakan biaya di jalur kembar tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 17C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menaksir pengurangan varians lewat lembur</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir percepatan proyek. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyadari penambahan pekerja kadang menurunkan risiko pesimis b.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir percepatan proyek</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menaksir pengurangan varians lewat lembur: Pantau rasio biaya tambahan terhadap kepastian jadwal.</li>
+    <li>Menyadari penambahan pekerja kadang menurunkan risiko pesimis b.</li>
+    <li>Contoh acuan: Menurunkan nilai b pada tugas berisiko menaikkan peluang tepat waktu secara berarti.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menaksir percepatan proyek umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pantau rasio biaya tambahan terhadap kepastian jadwal (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
+  <p>Prioritaskan tugas ber-varians besar di jalur kritis.</p>
   <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+    <li>Gunakan relasi Pantau rasio biaya tambahan terhadap kepastian jadwal sesuai konteks menaksir pengurangan varians lewat lembur.</li>
+    <li>Jalankan langkah hitung: Prioritaskan tugas ber-varians besar di jalur kritis.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Menurunkan nilai b pada tugas berisiko menaikkan peluang tepat waktu secara berarti.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir percepatan proyek yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <p>Menurunkan nilai b pada tugas berisiko menaikkan peluang tepat waktu secara berarti.</p>
   <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+    <li>Lanjut ke kajian kasus renovasi sekolah di Bab 18.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir percepatan proyek. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jalur kritis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 17D berfokus pada menaksir pengurangan varians lewat lembur tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jalur kritis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab 17D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jalur kritis</h3></summary>
+  <summary><h3>E. Ringkasan disiplin percepatan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jalur kritis secara tepat dalam rangkaian menaksir percepatan proyek. Pada akhir subbab, pembaca sanggup membedakan memeriksa jalur kritis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir percepatan proyek.</p>
+  <p>Merangkum empat gerbang: kritis, slope &lt; overhead, mutu terjaga, dan pantau jalur paralel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa jalur kritis dalam menaksir percepatan proyek</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ringkasan disiplin percepatan: 4 gerbang keputusan crashing.</li>
+    <li>Merangkum empat gerbang: kritis, slope &lt; overhead, mutu terjaga, dan pantau jalur paralel.</li>
+    <li>Contoh acuan: Keempat aturan mencegah pembengkakan biaya proyek tanpa hasil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jalur kritis sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — memeriksa jalur kritis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir percepatan proyek. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>4 gerbang keputusan crashing (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jalur kritis diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup Bab 17 sebelum kajian kasus terpadu Bab 18.</p>
   <ul>
-    <li>Berangkat dari definisi memeriksa jalur kritis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi 4 gerbang keputusan crashing sesuai konteks ringkasan disiplin percepatan.</li>
+    <li>Jalankan langkah hitung: Tutup Bab 17 sebelum kajian kasus terpadu Bab 18.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Keempat aturan mencegah pembengkakan biaya proyek tanpa hasil.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jalur kritis dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa jalur kritis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Keempat aturan mencegah pembengkakan biaya proyek tanpa hasil.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jalur kritis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jalur kritis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Lanjut ke kajian kasus renovasi sekolah di Bab 18.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir percepatan proyek. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 17E berfokus pada ringkasan disiplin percepatan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa jalur kritis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir percepatan proyek untuk dipakai pada bab berikutnya, "Kajian kasus renovasi sekolah". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jalur kritis sebagai bahan mentahnya.</p>
+  <p>Subbab 17E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
@@ -4157,229 +3674,210 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus renovasi sekolah</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjadwalan Proyek: PERT dan CPM" (Bidang Matematika, cabang Matematika Terapan, kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis). Isi bab bergerak melalui membaca data; Menyusun jaringan; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus renovasi sekolah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup memadukan CPM, PERT, perataan pekerja, dan crashing untuk merampungkan renovasi tepat sebelum tahun ajaran baru. Rujukan: <a href="https://info.mheducation.com/rs/128-SJW-347/images/Preface_Hillier_Intro_Operations_Research_11e.pdf">Hillier &amp; Lieberman (2021)</a>; <a href="https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/lecture-notes/">MIT OCW 15.053 (2013)</a>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Spesifikasi jadwal libur sekolah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus renovasi sekolah. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus renovasi sekolah.</p>
+  <p>Batas tenggat mutlak 30 hari kalender (sekitar 25 hari kerja) sebelum masuk kelas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus renovasi sekolah</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Spesifikasi jadwal libur sekolah: Target D = 25 hari kerja.</li>
+    <li>Batas tenggat mutlak 30 hari kalender (sekitar 25 hari kerja) sebelum masuk kelas.</li>
+    <li>Contoh acuan: Kegiatan non-kritis seperti perbaikan pagar diberi fleksibilitas slack.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus renovasi sekolah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Target D = 25 hari kerja (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Susun daftar kegiatan mulai bongkar, atap, plafon, cat, hingga pembersihan.</p>
   <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi Target D = 25 hari kerja sesuai konteks spesifikasi jadwal libur sekolah.</li>
+    <li>Jalankan langkah hitung: Susun daftar kegiatan mulai bongkar, atap, plafon, cat, hingga pembersihan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kegiatan non-kritis seperti perbaikan pagar diberi fleksibilitas slack.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus renovasi sekolah diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Kegiatan non-kritis seperti perbaikan pagar diberi fleksibilitas slack.</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Verifikasi tidak ada tugas melebihi tanggal masuk kelas.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus renovasi sekolah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun jaringan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 18A berfokus pada spesifikasi jadwal libur sekolah tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus renovasi sekolah. Ke depan, hasilnya diteruskan ke "Menyusun jaringan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus renovasi sekolah dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab 18A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyusun jaringan</h3></summary>
+  <summary><h3>B. Analisis jalur kritis dan varians PERT</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun jaringan secara tepat dalam rangkaian kajian kasus renovasi sekolah. Pada akhir subbab, pembaca sanggup membedakan menyusun jaringan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus renovasi sekolah.</p>
+  <p>Menemukan proyek normal T_e = 26 hari dengan SD = 2,0 hari.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun jaringan dalam kajian kasus renovasi sekolah</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Analisis jalur kritis dan varians PERT: z = (25 - 26) / 2 = -0,50.</li>
+    <li>Menemukan proyek normal T_e = 26 hari dengan SD = 2,0 hari.</li>
+    <li>Contoh acuan: Tanpa intervensi, peluang renovasi tuntas di hari ke-25 hanya ≈ 30,85% (terlalu berisiko!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun jaringan dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — menyusun jaringan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus renovasi sekolah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>z = (25 - 26) / 2 = -0,50 (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun jaringan bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Hitung peluang selesai tepat waktu tanpa percepatan.</p>
   <ul>
-    <li>Tulis ulang soal menyusun jaringan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Gunakan relasi z = (25 - 26) / 2 = -0,50 sesuai konteks analisis jalur kritis dan varians pert.</li>
+    <li>Jalankan langkah hitung: Hitung peluang selesai tepat waktu tanpa percepatan.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Tanpa intervensi, peluang renovasi tuntas di hari ke-25 hanya ≈ 30,85% (terlalu berisiko!).</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus renovasi sekolah diambil kasus yang memuat menyusun jaringan, lalu menyusun jaringan dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <p>Tanpa intervensi, peluang renovasi tuntas di hari ke-25 hanya ≈ 30,85% (terlalu berisiko!).</p>
   <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun jaringan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun jaringan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+    <li>Berapa hari perlu dipotong agar peluang mencapai minimal 84% (z=+1)?</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus renovasi sekolah. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 18B berfokus pada analisis jalur kritis dan varians pert tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun jaringan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus renovasi sekolah dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun jaringan, kekeliruan khas pembaca adalah tertukar antara menyusun jaringan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Subbab 18B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Usulan crashing 3 hari termurah</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus renovasi sekolah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memangkas T_e dari 26 menjadi 23 hari pada dua kegiatan kritis termurah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus renovasi sekolah</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Usulan crashing 3 hari termurah: z_baru = (25 - 23) / 2 = +1,00.</li>
+    <li>Memangkas T_e dari 26 menjadi 23 hari pada dua kegiatan kritis termurah.</li>
+    <li>Contoh acuan: Dengan T_e=23 hari, peluang selesai tepat waktu melonjak dari 30,85% menjadi 84,13%!</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus renovasi sekolah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>z_baru = (25 - 23) / 2 = +1,00 (MIT OCW 15.053, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Uji kembali peluang tepat waktu sesudah pemangkasan 3 hari.</p>
   <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi z_baru = (25 - 23) / 2 = +1,00 sesuai konteks usulan crashing 3 hari termurah.</li>
+    <li>Jalankan langkah hitung: Uji kembali peluang tepat waktu sesudah pemangkasan 3 hari.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Dengan T_e=23 hari, peluang selesai tepat waktu melonjak dari 30,85% menjadi 84,13%!</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Dengan T_e=23 hari, peluang selesai tepat waktu melonjak dari 30,85% menjadi 84,13%!</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Pastikan tidak ada jalur hampir kritis lain yang menjadi penghalang.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus renovasi sekolah. Ruang subbab sebelumnya ("Menyusun jaringan") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 18C berfokus pada usulan crashing 3 hari termurah tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun jaringan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab 18C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>D. Perataan tenaga kerja dan pemantauan mingguan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus renovasi sekolah. Pada akhir subbab, pembaca sanggup membedakan menyusun laporan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus renovasi sekolah.</p>
+  <p>Menggeser perbaikan pagar ke pekan kedua memakai total slack.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus renovasi sekolah</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perataan tenaga kerja dan pemantauan mingguan: Resource leveling tanpa menggeser T_e.</li>
+    <li>Menggeser perbaikan pagar ke pekan kedua memakai total slack.</li>
+    <li>Contoh acuan: Perataan menjaga jumlah tukang stabil sehingga koordinasi lapangan lebih aman.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus renovasi sekolah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Resource leveling tanpa menggeser T_e (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Lakukan rapat tinjauan tiap Senin pagi selama 4 minggu renovasi.</p>
   <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Resource leveling tanpa menggeser T_e sesuai konteks perataan tenaga kerja dan pemantauan mingguan.</li>
+    <li>Jalankan langkah hitung: Lakukan rapat tinjauan tiap Senin pagi selama 4 minggu renovasi.</li>
+    <li>Uji silang hasil numerik terhadap contoh: Perataan menjaga jumlah tukang stabil sehingga koordinasi lapangan lebih aman.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Perataan menjaga jumlah tukang stabil sehingga koordinasi lapangan lebih aman.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Susun kriteria peringatan dini bila satu tugas kritis telat 1 hari.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus renovasi sekolah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 18D berfokus pada perataan tenaga kerja dan pemantauan mingguan tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus renovasi sekolah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 18D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Rekomendasi akhir dan penutup Buku 25</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus renovasi sekolah. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus renovasi sekolah.</p>
+  <p>Menyintesis hasil CPM, PERT, dan crashing ke rekomendasi siap tanda tangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus renovasi sekolah</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Rekomendasi akhir dan penutup Buku 25: Rekomendasi: Setujui crashing 3 hari + tinjauan mingguan.</li>
+    <li>Menyintesis hasil CPM, PERT, dan crashing ke rekomendasi siap tanda tangan.</li>
+    <li>Contoh acuan: Kombinasi jadwal terukur dan cadangan keyakinan 84% mengamankan hari pertama sekolah.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus renovasi sekolah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rekomendasi: Setujui crashing 3 hari + tinjauan mingguan (Hillier &amp; Lieberman, 2021).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Tutup seluruh rangkaian Buku 25 (PERT dan CPM).</p>
   <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Gunakan relasi Rekomendasi: Setujui crashing 3 hari + tinjauan mingguan sesuai konteks rekomendasi akhir dan penutup buku 25.</li>
+    <li>Jalankan langkah hitung: Tutup seluruh rangkaian Buku 25 (PERT dan CPM).</li>
+    <li>Uji silang hasil numerik terhadap contoh: Kombinasi jadwal terukur dan cadangan keyakinan 84% mengamankan hari pertama sekolah.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <p>Kombinasi jadwal terukur dan cadangan keyakinan 84% mengamankan hari pertama sekolah.</p>
   <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+    <li>Tutup Buku 25 dan bersiap beralih ke Buku 26.</li>
+    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus renovasi sekolah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cakupan 18E berfokus pada rekomendasi akhir dan penutup buku 25 tanpa memasukkan model stokastik acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 04. Jaringan, Proyek, dan Pemrograman Dinamis. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus renovasi sekolah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Subbab 18E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
 
   </details>
 
