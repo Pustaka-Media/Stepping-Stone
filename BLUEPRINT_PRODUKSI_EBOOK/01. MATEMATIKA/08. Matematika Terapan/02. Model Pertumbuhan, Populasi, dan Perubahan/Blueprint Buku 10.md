@@ -444,7 +444,7 @@
 <p>Periksa tanda dN/dt pada kepadatan sangat rendah: bila individu terisolasi gagal berkembang biak sehingga kematian melampaui kelahiran, gunakan model dengan ambang Allee kuat.</p>
 
 <h4>Contoh & latihan</h4>
-<p>Spesies koral laut pemijah massal mengalami penurunan laju pertumbuhan ketika kepadatan koloni turun di bawah ambang A: untuk r = 0,4, K = 1.000, dan A = 150, laju dN/dt = rN(1 − N/K)(N/A − 1) bernilai −10,8 koloni/tahun pada N = 100 (turun menuju punah), tetapi +12,8 koloni/tahun pada N = 200 (tumbuh menuju K). Latihan: hitung dN/dt saat N = 150 dan N = 600.</p>
+<p>Spesies koral laut pemijah massal mengalami penurunan laju pertumbuhan ketika kepadatan koloni turun di bawah ambang A: untuk r = 0,4, K = 1.000, dan A = 150, laju dN/dt = rN(1 − N/K)(N/A − 1) bernilai −12,0 koloni/tahun pada N = 100 (turun menuju punah), tetapi +21,3 koloni/tahun pada N = 200 (tumbuh menuju K). Latihan: hitung dN/dt saat N = 150 dan N = 600.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Pembahasan 3A mengenai Mekanisme biologis efek Allee dibatasi secara ketat pada dinamika satu spesies di sekitar ambang kepunahan minimum (Allee); penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
@@ -1864,7 +1864,7 @@
 <p>Hutan jati atau kolam ikan dengan r = 0,4 tahun⁻¹ dan K = 2.000 ton memiliki puncak pertumbuhan rK/4 = 200 ton/tahun. Jika ditetapkan panen tetap H = 150 ton/tahun, garis mendatar y = 150 memotong parabola di dua titik positif. Latihan: tuliskan persamaan kuadratnya.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 10A mengenai Persamaan logistik dengan kuota panen tetap H dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 10A mengenai Persamaan logistik dengan kuota panen tetap H dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Dibandingkan langsung dengan pemanenan proporsional (upaya tetap E) pada Bab 11. <strong>Sumber:</strong> Kot (2001), Bab 2, hlm. 13–17; Brauer & Castillo-Chavez (2012), Bab 2.</p>
@@ -1900,7 +1900,7 @@
 <p>Untuk r = 0,4, K = 2.000, H = 150: h = 600/800 = 0,75. Maka s = √0,25 = 0,5. Diperoleh N_+ = 1.000(1,5) = 1.500 ton dan N_- = 1.000(0,5) = 500 ton. Verifikasi: f(1.500) = 0,4(1.500)(0,25) = 150. Latihan: hitung N_+ dan N_- jika H = 128 ton/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 10B mengenai Menghitung dua titik keseimbangan panen tetap dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 10B mengenai Menghitung dua titik keseimbangan panen tetap dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Sifat kritis N_- serupa dengan ambang efek Allee pada Bab 3B. <strong>Sumber:</strong> Kot (2001), Bab 2; Murray (2002), Bab 1.</p>
@@ -1936,7 +1936,7 @@
 <p>Dengan r = 0,4 dan K = 2.000, H_maks = 200 ton/tahun. Pada H = 200, kedua titik menyatu di N* = 1.000 ton. Gangguan cuaca apa pun yang menurunkan stok ke 950 ton membuat dN/dt = 0,4(950)(0,525) − 200 = −0,5 &lt; 0 sehingga stok terus merosot sampai habis. Latihan: hitung H_maks untuk K = 3.200 dan r = 0,25.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 10C mengenai Ambang panen kritis H_maks = rK/4 dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 10C mengenai Ambang panen kritis H_maks = rK/4 dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Pengaturan kuota aman di bawah H_maks dibahas sebagai kebijakan konservasi pada Bab 18. <strong>Sumber:</strong> Schaefer (1954; repr. 1991); Kot (2001), Bab 2.</p>
@@ -1972,7 +1972,7 @@
 <p>Dari contoh H = 150 (N_- = 500), bila stok merosot ke N = 400 ton, pertumbuhan alami hanya f(400) = 0,4(400)(0,8) = 128 ton/tahun. Mempertahankan H = 150 menyebabkan defisit −22 ton/tahun dan makin dalam. Panen harus diturunkan di bawah 128 (atau moratorium H = 0). Latihan: hitung f(300).</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 10D mengenai Mekanisme keruntuhan mendadak dan pemulihan dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 10D mengenai Mekanisme keruntuhan mendadak dan pemulihan dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi pengantar langsung mengapa banyak perikanan beralih ke skema upaya tangkap proporsional di Bab 11. <strong>Sumber:</strong> Kot (2001), Bab 2; Brauer & Castillo-Chavez (2012), Bab 2.</p>
@@ -2008,7 +2008,7 @@
 <p>Pada K = 2.000, r = 0,4 (H_maks = 200): H = 150 (75%) memberi ΔN_aman = 1.000 ton (N_+ = 1.500, N_- = 500); H = 192 (96%) menyempitkan ΔN_aman menjadi 400 ton (N_+ = 1.200, N_- = 800). Latihan: hitung ΔN_aman untuk H = 100 ton/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 10E mengenai Menguji sensitivitas kuota tetap terhadap guncangan dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 10E mengenai Menguji sensitivitas kuota tetap terhadap guncangan dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menutup analisis kuota tetap dan membuka kajian model Schaefer proporsional di Bab 11. <strong>Sumber:</strong> Schaefer (1954; repr. 1991); Kot (2001), Bab 2.</p>
@@ -2051,7 +2051,7 @@
 <p>Perikanan pantai memiliki r = 0,6 tahun⁻¹, K = 2.000 ton, q = 0,002 (kapal·hari)⁻¹, dan E = 100 kapal·hari/tahun. Saat B = 1.000 ton, laju pertumbuhan alami ialah 0,6×1.000×(1 − 0,5) = 300 ton/tahun, sedangkan panen ialah 0,002×100×1.000 = 200 ton/tahun, sehingga dB/dt = +100 ton/tahun. Latihan: hitung dB/dt jika E dinaikkan menjadi 200 kapal·hari/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 11A mengenai Laju pemanenan proporsional terhadap upaya dan stok dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 11A mengenai Laju pemanenan proporsional terhadap upaya dan stok dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Mengganti suku kuota tetap H pada Bab 10 menjadi suku proporsional qEB yang secara alami menurunkan panen saat stok menipis. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), Bulletin of Mathematical Biology 53, hlm. 253–262; Kot (2001), Bab 6.</p>
@@ -2087,7 +2087,7 @@
 <p>Dengan r = 0,6 tahun⁻¹, K = 2.000 ton, dan q = 0,002 (kapal·hari)⁻¹, ambang kritis adalah E_kritis = 0,6/0,002 = 300 kapal·hari/tahun. Pada E = 120, biomassa keseimbangan adalah B* = 2.000×(1 − 0,24/0,6) = 1.200 ton (60% dari K). Latihan: tentukan nilai E agar biomassa keseimbangan tetap di 50% dari K.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 11B mengenai Keseimbangan biomassa sebagai fungsi upaya tangkap dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 11B mengenai Keseimbangan biomassa sebagai fungsi upaya tangkap dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Hubungan B*(E) digunakan langsung untuk menyusun kurva hasil lestari terhadap upaya pada subbab 11C. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), hlm. 256–265; Brauer & Castillo-Chavez (2012), Bab 1.</p>
@@ -2123,7 +2123,7 @@
 <p>Untuk r = 0,6 tahun⁻¹, K = 2.000 ton, dan q = 0,002 (kapal·hari)⁻¹, diperoleh E_MSY = 0,6/(2×0,002) = 150 kapal·hari/tahun, B_MSY = 1.000 ton, dan MSY = (0,6×2.000)/4 = 300 ton/tahun. Pada E = 100 dan E = 200, hasil sama-sama 266,7 ton/tahun, tetapi biomassa jatuh dari 1.333,3 ton menjadi 666,7 ton. Latihan: hitung Y(E) pada E = 250 kapal·hari/tahun.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 11C mengenai Kurva hasil lestari dan maksimum MSY dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 11C mengenai Kurva hasil lestari dan maksimum MSY dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi acuan langsung bagi pembedaan target biologis (MSY) dan ekonomi (MEY) pada subbab 11D serta kajian kasus Bab 19. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), hlm. 265–272; Kot (2001), Bab 6.</p>
@@ -2159,7 +2159,7 @@
 <p>Lanjutkan kasus subbab 11C dengan harga ikan p = 10 (juta rupiah/ton) dan biaya operasi c = 4 (juta rupiah per kapal·hari). Maka c/(pqK) = 4/(10×0,002×2.000) = 0,1. Diperoleh E_MEY = 150×0,9 = 135 kapal·hari/tahun, sedangkan E_OA = 270 kapal·hari/tahun (biomassa tinggal 200 ton!). Pada E_MEY, laba mencapai 2.430 juta rupiah/tahun; pada E_OA laba jatuh menjadi nol. Latihan: hitung E_MEY bila biaya bahan bakar naik menjadi c = 8.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 11D mengenai Keseimbangan ekonomi dan hasil ekonomi maksimum (MEY) dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 11D mengenai Keseimbangan ekonomi dan hasil ekonomi maksimum (MEY) dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjelaskan secara matematis fenomena kelebihan armada yang dikupas pada Bab 19 (Kajian Kasus Penangkapan Ikan Berlebih). <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Edelstein-Keshet (2005), Bab 6.</p>
@@ -2195,7 +2195,7 @@
 <p>Pada perikanan dengan q = 0,002 dan K = 2.000 ton, CPUE kondisi alami adalah U₀ = 4,0 ton per kapal·hari, sedangkan di B_MSY bernilai U_MSY = 2,0 ton per kapal·hari. Bila catatan pelabuhan turun dari 3,2 menjadi 1,4 ton per kapal·hari dalam lima tahun, biomassa diduga turun dari 1.600 ton ke 700 ton. Latihan: taksir rasio B/K saat CPUE tercatat 1,8 ton per kapal·hari.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 11E mengenai Hasil tangkap per satuan upaya (CPUE) sebagai indikator stok dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 11E mengenai Hasil tangkap per satuan upaya (CPUE) sebagai indikator stok dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Rasio CPUE menjadi sumber data utama dalam penaksiran parameter model pada Bab 14. <strong>Sumber:</strong> Schaefer (1954; repr. 1991), hlm. 254–262; Murray (2002), Bab 1.</p>
@@ -2231,7 +2231,7 @@
 <p>Pada r = 0,6, K = 2.000, MSY = 300 ton/tahun. Misalkan pengelola memilih 90% MSY: kuota tetap H = 270 ton/tahun atau upaya tetap E = 135 (qE = 0,27). Jika r turun 30% menjadi 0,42, MSY baru menjadi 210 ton/tahun: kuota tetap 270 ton memicu kolaps total karena H &gt; 210, sedangkan upaya tetap masih memberi keseimbangan B* = 2.000×(1 − 0,27/0,42) = 714 ton. Latihan: hitung hasil tahunan pada strategi upaya tetap saat r turun menjadi 0,42.</p>
 
 <h4>Batas Cakupan</h4>
-<p>Pembahasan 11F mengenai Perbandingan strategi pemanenan: kuota tetap vs upaya tetap dibatasi secara ketat pada pemanenan kuota tetap, ambang runtuh, dan sensitivitas stok terhadap kesalahan; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
+<p>Pembahasan 11F mengenai Perbandingan strategi pemanenan: kuota tetap vs upaya tetap dibatasi secara ketat pada pemanenan proporsional dan penentuan hasil lestari maksimum (MSY) Schaefer; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
 <p>Menjadi sintesis langsung dari Bab 10 dan Bab 11 sebelum melangkah ke penilaian keseimbangan di Bab 12. <strong>Sumber:</strong> Brauer & Castillo-Chavez (2012), Bab 1; Kot (2001), Bab 6.</p>
@@ -2536,7 +2536,7 @@
 <p>Pembahasan 13C mengenai Membaca pola lag fase pada tabel dua spesies dibatasi secara ketat pada validasi pola kualitatif model terhadap seri data ekologi historis; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
-<p>Pengamatan keterlambatan fase ini menghubungkan tabel data nyata dengan model Bab 6 (Predator–Mangsa) dan Bab 7 (Persaingan). <strong>Sumber:</strong> Volterra (1926), Nature 118, hlm. 558–560; Kot (2001), Bab 7.</p>
+<p>Pengamatan keterlambatan fase ini menghubungkan tabel data nyata dengan model Bab 4–6 (Mangsa–Pemangsa) dan Bab 7 (Persaingan). <strong>Sumber:</strong> Volterra (1926), Nature 118, hlm. 558–560; Kot (2001), Bab 7.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah langsung menyatakan hubungan sebab–akibat predator–mangsa dari satu pasangan puncak tanpa memeriksa siklus berikutnya atau faktor cuaca bersama.</p>
@@ -2893,7 +2893,7 @@
 <ul>
   <li>Asumsi salah logistik: laju per kapita tertinggi saat populasi nyaris nol</li>
   <li>Realitas biologis: kesulitan mencari pasangan dan hilangnya pertahanan kelompok</li>
-  <li>Peran model efek Allee (Bab 4) dalam mengidentifikasi ambang minimum A</li>
+  <li>Peran model efek Allee (Bab 3) dalam mengidentifikasi ambang minimum A</li>
   <li>Risiko kepunahan acak ketika populasi kurang dari beberapa puluh individu</li>
 </ul>
 
@@ -2910,7 +2910,7 @@
 <p>Pembahasan 15C mengenai Mengabaikan ambang kepunahan (efek Allee) dan stok kecil dibatasi secara ketat pada identifikasi galat ekstrapolasi dan kegagalan asumsi model tunggal; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
-<p>Merujuk langsung ke Bab 4 (Efek Allee) dan diteruskan ke evaluasi kebijakan konservasi di Bab 18. <strong>Sumber:</strong> Kot (2001), Bab 1; Murray (2002), Bab 1.</p>
+<p>Merujuk langsung ke Bab 3 (Efek Allee) dan diteruskan ke evaluasi kebijakan konservasi di Bab 18. <strong>Sumber:</strong> Kot (2001), Bab 1; Murray (2002), Bab 1.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan ini sering berakibat fatal pada kebijakan konservasi satwa endemik dengan koloni kecil.</p>
@@ -2982,7 +2982,7 @@
 <p>Pembahasan 15E mengenai Mengabaikan umpan balik dan struktur interaksi antarspesies dibatasi secara ketat pada identifikasi galat ekstrapolasi dan kegagalan asumsi model tunggal; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
 
 <h4>Keterkaitan</h4>
-<p>Menghubungkan kegagalan model tunggal dengan kebutuhan model interaksi Bab 6–9. <strong>Sumber:</strong> Volterra (1926); Lotka (1925); Edelstein-Keshet (2005), Bab 6.</p>
+<p>Menghubungkan kegagalan model tunggal dengan kebutuhan model interaksi Bab 4–9. <strong>Sumber:</strong> Volterra (1926); Lotka (1925); Edelstein-Keshet (2005), Bab 6.</p>
 
 <h4>Kesalahan umum</h4>
 <p>Kesalahan reduksionis ini sering memicu efek bumerang pada pertanian, kehutanan, maupun pengelolaan taman nasional.</p>
@@ -3616,7 +3616,7 @@
 <p>Gunakan rumus MSY = a²/(4b) dan E_MSY = a/(2b). Bila informasi survei akustik memberi q = 0,002, hitung K = a/q dan r = q·a/b (diturunkan dari b = q²K/r = q·a/r).</p>
 
 <h4>Contoh & latihan</h4>
-<p>Dengan a = 8,0 dan b = 0,04 (persamaan regresi kasus U = 8,0 − 0,04E) diperoleh E_MSY = 8,0/(2×0,04) = 100 hari/tahun dan MSY = 64/(4×0,04) = 400 ton/tahun. Bila diketahui q = 0,002 (hari)⁻¹, maka K = a/q = 8,0/0,002 = 4.000 ton dan r = q·a/b = (0,002×8,0)/0,04 = 0,4 tahun⁻¹. Uji silang: rK/4 = (0,4×4.000)/4 = 400 ton/tahun (cocok). Latihan: hitung ulang E_MSY dan MSY jika a turun 10% menjadi 7,2 akibat perubahan suhu perairan.</p>
+<p>Dengan a = 6,0 dan b = 0,02 (persamaan regresi kasus U = 6,0 − 0,02E) diperoleh E_MSY = 6,0/(2×0,02) = 150 hari/tahun dan MSY = 36/(4×0,02) = 450 ton/tahun. Bila diketahui q = 0,002 (hari)⁻¹, maka K = a/q = 6,0/0,002 = 3.000 ton dan r = q·a/b = (0,002×6,0)/0,02 = 0,6 tahun⁻¹. Uji silang: rK/4 = (0,6×3.000)/4 = 450 ton/tahun (cocok). Latihan: hitung ulang E_MSY dan MSY jika a turun 10% menjadi 5,4 akibat perubahan suhu perairan.</p>
 
 <h4>Batas Cakupan</h4>
 <p>Pembahasan 19B mengenai Menaksir parameter stok r, K, dan MSY dari catatan kasus dibatasi secara ketat pada sintesis audit penuh mulai dari data mentah hingga rekomendasi stok; penurunan formal di luar ranah Buku 10 seperti bukti kestabilan Lyapunov, medan arah planar, dan iterasi diskret tidak dikembangkan pada subbab ini.</p>
