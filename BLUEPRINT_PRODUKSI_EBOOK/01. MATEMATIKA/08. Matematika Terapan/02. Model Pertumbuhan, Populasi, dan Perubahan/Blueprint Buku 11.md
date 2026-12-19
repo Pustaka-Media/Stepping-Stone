@@ -2,278 +2,161 @@
 
 <h2>Daftar Bab Buku 11</h2>
 
-<p><strong>Batas Cakupan:</strong> Buku 11 medan arah, isoklin, dan diagram fase sebagai output interpretasi; kestabilan, analisis titik tetap, serta penyelesaian sistem menjadi milik cabang Persamaan Diferensial serta cabang Calculus Buku 37, populasi serta keseimbangan dasar menjadi milik Buku 10.</p>
+<p><strong>Batas Cakupan:</strong> Buku 11 membahas konstruksi dan pembacaan medan arah, isoklin, nulklina, titik tetap, daerah tarikan, serta interpretasi kualitatif sistem otonom planar kontinu. Fondasi pertumbuhan dan model populasi Lotka-Volterra menjadi cakupan Buku 10; model waktu diskrit dan persamaan beda dibahas pada Buku 12; teori pembuktian formal nilai eigen, linearisasi Jacobian, dan siklus limit dipelajari pada cabang Persamaan Diferensial serta Calculus.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan bidang fase</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui bidang dua peubah; Lintasan solusi; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan bidang fase sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka membangun koordinat dua peubah keadaan untuk membaca sistem dinamik otonom kontinu tanpa menyelesaikan rumus analitik tertutup (Strogatz, 2018).</p>
 
   <details>
-  <summary><h3>A. Bidang dua peubah</h3></summary>
-
+  <summary><h3>A. Bidang dua peubah keadaan</h3></summary>
+  <p><strong>Catatan:</strong> Representasi simultan dua besaran terhadap waktu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bidang dua peubah secara tepat dalam rangkaian gagasan bidang fase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bidang dua peubah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memetakan pasangan peubah keadaan ke bidang Kartesius dan menafsirkan arti fisis tiap sumbu.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bidang dua peubah dalam gagasan bidang fase</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Peubah keadaan pada sistem otonom planar</li>
+    <li>Perbedaan grafik waktu terhadap diagram bidang fase (Herman, 2024)</li>
+    <li>Pemilihan rentang domain dan satuan sumbu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: bidang dua peubah dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — bidang dua peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan bidang fase. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sistem otonom planar berbentuk <em>dx/dt = f(x, y)</em> dan <em>dy/dt = g(x, y)</em> pada bidang (<em>x</em>, <em>y</em>) (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada bidang dua peubah bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal bidang dua peubah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tetapkan sumbu mendatar <em>x</em> dan sumbu tegak <em>y</em>, lalu tulis laju perubahan masing-masing tanpa memunculkan <em>t</em> eksplisit di ruas kanan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan bidang fase diambil kasus yang memuat bidang dua peubah, lalu bidang dua peubah dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data bidang dua peubah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga bidang dua peubah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: suhu inti <em>x</em> = 40 &deg;C dan selubung <em>y</em> = 25 &deg;C ditulis sebagai (40, 25). Latihan: petakan (1, 5), (3, 2), dan (4, 4) pada bidang fase lalu tentukan kuadrannya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan bidang fase. Ruang subbab berikutnya ("Lintasan solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada dua peubah keadaan; sistem tiga dimensi dan metode Runge-Kutta masuk ke cabang Persamaan Diferensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, bidang dua peubah meletakkan bekal bagi seluruh rangkaian gagasan bidang fase. Ke depan, hasilnya diteruskan ke "Lintasan solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan bidang fase dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Lintasan solusi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lintasan solusi secara tepat dalam rangkaian gagasan bidang fase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lintasan solusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lintasan solusi dalam gagasan bidang fase</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lintasan solusi, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — lintasan solusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan bidang fase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lintasan solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lintasan solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan bidang fase yang memuat lintasan solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada lintasan solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lintasan solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lintasan solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan bidang fase. Ruang subbab sebelumnya ("Bidang dua peubah") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bidang dua peubah" sebagai bekal masuk; tanpa bekal itu, lintasan solusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Dasar bagi pembacaan lintasan solusi di Subbab B dan seluruh diagram di Buku 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lintasan solusi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menempatkan waktu <em>t</em> pada sumbu mendatar bidang fase sehingga bukan diagram keadaan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Lintasan solusi dan orbit parametrik</h3></summary>
+  <p><strong>Catatan:</strong> Visualisasi kurva solusi berparameter waktu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan bidang fase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menggambar lintasan parametrik sederhana lengkap dengan panah orientasi waktu (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam gagasan bidang fase</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Definisi orbit (<em>x(t)</em>, <em>y(t)</em>)</li>
+    <li>Arah panah untuk <em>t</em> membesar dan mengecil</li>
+    <li>Pembedaan kurva parametrik dari titik tetap</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada gagasan bidang fase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Lintasan solusi adalah himpunan {(<em>x(t)</em>, <em>y(t)</em>) | <em>t &isin; I</em>}, sedangkan potret fase merangkum beberapa lintasan representatif (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Eliminasi <em>t</em> melalui <em>dy/dx = g(x, y)/f(x, y)</em> atau hitung pasangan nilai pada <em>t</em> = 0, 1, 2 untuk melihat arah gerak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = &minus;2x</em>, <em>dy/dt = &minus;y</em> melalui (2, 4) memberi <em>y = 2x<sup>1/2</sup></em> menuju asal. Latihan: cari persamaan orbit <em>dx/dt = x</em>, <em>dy/dt = &minus;2y</em> melalui (1, 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan bidang fase. Ruang subbab sebelumnya ("Lintasan solusi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menekankan interpretasi geometri; teknik faktor integrasi analitik berada di cabang Calculus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lintasan solusi" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Melanjutkan Subbab A dan menyiapkan konstruksi medan arah pada Bab 2.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Ketunggalan dan lintasan tak berpotongan</h3></summary>
+  <p><strong>Catatan:</strong> Sifat topologis yang melarang dua orbit bersilangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan bidang fase. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan secara kualitatif alasan dua lintasan berbeda tidak memotong di titik biasa (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan bidang fase</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Syarat kehalusan <em>f</em> dan <em>g</em></li>
+    <li>Larangan persilangan diri kecuali siklus tertutup</li>
+    <li>Beda titik biasa dengan titik tetap</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan bidang fase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jika <em>f</em>, <em>g</em>, dan turunan parsial pertamanya kontinu pada daerah <em>D</em>, teorema Picard-Lindelof menjamin satu solusi tunggal tiap titik awal (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa sketsa: bila dua lintasan bersilangan di luar titik tetap, koreksi arah panah atau periksa ulang apakah titik itu kesetimbangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan bidang fase diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = y</em>, <em>dy/dt = &minus;x</em> menghasilkan lingkaran <em>x<sup>2</sup> + y<sup>2</sup> = r<sup>2</sup></em> yang konsentris. Latihan: uji apakah <em>y = x</em> dan <em>y = x<sup>2</sup></em> bisa menjadi orbit sistem otonom halus yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan bidang fase. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukti formal teorema eksistensi dan ketunggalan dipelajari pada Persamaan Diferensial lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan bidang fase dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aturan validasi visual wajib untuk seluruh potret fase di Bab 2 sampai Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggambar dua kurva solusi yang bersilangan di titik biasa.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar arah</h3></summary>
-
+  <summary><h3>D. Sistem otonom dibanding tak-otonom</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan medan vektor stasioner dari sistem terpaksa waktu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar arah secara tepat dalam rangkaian gagasan bidang fase. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggambar arah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menilai apakah suatu model planar layak memakai bidang fase statis (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar arah dalam gagasan bidang fase</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Ketiadaan peubah <em>t</em> eksplisit</li>
+    <li>Sifat pergeseran waktu solusi otonom</li>
+    <li>Dampak suku gaya luar periodik terhadap panah arah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar arah, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — latihan menggambar arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan bidang fase. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sistem otonom hanya bergantung pada (<em>x</em>, <em>y</em>), sedangkan tak-otonom memuat <em>t</em> eksplisit dalam <em>f(x, y, t)</em> atau <em>g(x, y, t)</em> (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar arah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar arah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pindai ruas kanan; bila ada <em>sin(t)</em> atau <em>e<sup>&minus;t</sup></em>, jangan memakai satu diagram bidang fase statis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan bidang fase yang memuat latihan menggambar arah: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada latihan menggambar arah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar arah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar arah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: <em>dx/dt = 3x &minus; xy</em> bersifat otonom, sedangkan <em>dx/dt = &minus;x + 2 cos(t)</em> tak-otonom. Latihan: klasifikasikan empat model fisik sederhana menjadi otonom atau tak-otonom.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan bidang fase. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Peta Poincare untuk sistem periodik berada di luar lingkup pengantar ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menegaskan syarat berlakunya metode medan arah dan isoklin pada bab selanjutnya.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Skala sumbu dan proporsi geometri</h3></summary>
+  <p><strong>Catatan:</strong> Memilih rasio aspek kisi agar sudut panah tidak terdistorsi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menentukan rentang sumbu dan jarak kisi supaya ciri lokal terbaca jujur (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengaruh rasio aspek terhadap sudut kemiringan</li>
+    <li>Jendela pengamatan di dekat titik tetap</li>
+    <li>Kisi seragam dibanding kisi rapat lokal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio aspek satuan adalah perbandingan panjang visual satu satuan <em>x</em> terhadap satu satuan <em>y</em>; gradien <em>m = dy/dx</em> akurat jika proporsi dijaga (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi rentang tiap peubah menjadi 6 hingga 10 sel dan verifikasi kemiringan dengan rasio numerik alih-alih pengamatan mata semata.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila <em>x</em> &isin; [0, 100] dan <em>y</em> &isin; [0, 5], garis <em>dy/dx = 0,05</em> tampak miring 45&deg; di layar meski landai di skala asli. Latihan: hitung sudut sebenarnya bila skala 1 satuan <em>x</em> = 0,2 cm dan 1 satuan <em>y</em> = 2 cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penskalaan tak-berdimensi penuh seperti bilangan Reynolds tidak dibahas di buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Bekal penyusunan sketsa manual di Bab 2 dan koreksi distorsi di Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar arah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpulkan orbit berupa lingkaran padahal sebenarnya elips akibat skala berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa isoklin</h3></summary>
-
+  <summary><h3>F. Verifikasi titik uji dan kewajaran arah</h3></summary>
+  <p><strong>Catatan:</strong> Pengecekan silang numerik pada setiap kuadran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian gagasan bidang fase. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa isoklin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memvalidasi arah panah sketsa lewat substitusi titik uji (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa isoklin dalam gagasan bidang fase</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemilihan titik di sumbu dan tiap kuadran</li>
+    <li>Tanda <em>dx/dt</em> sebagai arah kiri atau kanan</li>
+    <li>Tanda <em>dy/dt</em> sebagai arah atas atau bawah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa isoklin dipahami mengikuti pakem cabang Matematika Terapan — reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa isoklin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan bidang fase. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Vektor kecepatan fase adalah <em>v(x, y) = (f(x, y), g(x, y))</em> dengan komponen horizontal <em>f</em> dan vertikal <em>g</em> (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa isoklin bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa isoklin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pilih minimal empat titik uji di luar isoklin, hitung (<em>f</em>, <em>g</em>), dan cocokkan arah kuadran panah sketsa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan bidang fase diambil kasus yang memuat memeriksa isoklin, lalu memeriksa isoklin dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa isoklin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa isoklin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada <em>dx/dt = &minus;2x</em>, <em>dy/dt = &minus;y</em> di (2, 4), didapat <em>v = (&minus;4, &minus;4)</em> ke kiri-bawah. Latihan: uji titik (&minus;2, 4) dan (4, 2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan bidang fase. Ruang subbab sebelumnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis galat numerik deret Taylor tidak dicakup pada bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar arah" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan bidang fase untuk dipakai pada bab berikutnya, "Medan arah". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gagasan bidang fase dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 1 dan melatih verifikasi sebelum membangun medan arah penuh di Bab 2.</p>
   </details>
 
 </details>
@@ -281,455 +164,261 @@
 <details>
 <summary><h2>Bab 2: Medan arah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui panah arah gerak; Cara menggambar tangan; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan medan arah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan penyusunan medan vektor dan medan kemiringan secara terstruktur pada kisi Kartesius (Boyce &amp; DiPrima, 2017).</p>
 
   <details>
-  <summary><h3>A. Panah arah gerak</h3></summary>
-
+  <summary><h3>A. Vektor singgung dan panah arah gerak</h3></summary>
+  <p><strong>Catatan:</strong> Kaitan pasangan laju perubahan dengan garis singgung lintasan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan panah arah gerak secara tepat dalam rangkaian medan arah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai panah arah gerak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menurunkan komponen arah dan kemiringan tangen dari sistem diferensial planar (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok panah arah gerak dalam medan arah</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Komponen (<em>f(x, y)</em>, <em>g(x, y)</em>) sebagai vektor kecepatan</li>
+    <li>Beda medan arah tak berpanah dengan medan vektor berpanah</li>
+    <li>Normalisasi panjang panah agar kisi terbaca</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah panah arah gerak, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (panah arah gerak) diurai lebih dulu, sebab kekeliruan pada medan arah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk <em>f(x, y) &ne; 0</em>, kemiringan garis singgung ialah <em>dy/dx = g(x, y)/f(x, y)</em>, dengan vektor satuan <em>u = v / ||v||</em> (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks panah arah gerak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada panah arah gerak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung (<em>f</em>, <em>g</em>) di tiap simpul, cari <em>||v|| = &radic;(f<sup>2</sup> + g<sup>2</sup>)</em>, lalu gambar panah pendek 0,3 sampai 0,5 lebar sel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang medan arah yang memuat panah arah gerak: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada panah arah gerak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada panah arah gerak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada panah arah gerak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = y</em>, <em>dy/dt = &minus;x</em> di (3, 4) memberi <em>v = (4, &minus;3)</em>, panjang 5, gradien <em>&minus;0,75</em>. Latihan: hitung vektor satuan di (&minus;3, 4) dan (0, &minus;2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam medan arah. Ruang subbab berikutnya ("Cara menggambar tangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Operator divergensi dan curl tidak diturunkan lengkap di bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, panah arah gerak meletakkan bekal bagi seluruh rangkaian medan arah. Ke depan, hasilnya diteruskan ke "Cara menggambar tangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan lintasan Bab 1 dengan konstruksi kisi manual di Subbab B.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Langkah menggambar medan arah dengan tangan</h3></summary>
+  <p><strong>Catatan:</strong> Prosedur berurutan mengisi kisi 5 &times; 5 tanpa komputer.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun tabel nilai dan sketsa panah rapi pada kertas berpetak (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tabel evaluasi (<em>x</em>, <em>y</em>, <em>f</em>, <em>g</em>, <em>dy/dx</em>)</li>
+    <li>Pemanfaatan simetri untuk menghemat hitungan</li>
+    <li>Penandaan panah mendatar dan vertikal lebih dulu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Medan arah diskret adalah sampel berhingga pasangan titik kisi <em>G</em> beserta arah terarahnya; saat <em>f = 0</em> dan <em>g &ne; 0</em> garis singgung tegak (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat kisi simetris, isi satu kuadran dahulu, cerminkan memakai simetri bila ada, dan cantumkan mata panah sesuai tanda <em>f</em>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk <em>dx/dt = x</em>, <em>dy/dt = &minus;2y</em>, titik (1, 1) bergradien &minus;2 ke kanan-bawah; titik (&minus;1, 1) bergradien +2 ke kiri-bawah. Latihan: lengkapi kisi 9 titik pada [&minus;1, 1]<sup>2</sup>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuatan visualisasi jutaan titik komputasional berada di luar lingkup buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Keterampilan inti bagi seluruh latihan Bab 3 sampai Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada panah arah gerak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggambar gradien tepat tetapi mata panah terbalik karena mengabaikan tanda <em>dx/dt</em>.</p>
   </details>
 
   <details>
-  <summary><h3>B. Cara menggambar tangan</h3></summary>
-
+  <summary><h3>C. Kemiringan tegak dan titik singular</h3></summary>
+  <p><strong>Catatan:</strong> Perlakuan saat penyebut <em>f(x, y)</em> bernilai nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara menggambar tangan secara tepat dalam rangkaian medan arah. Pada akhir subbab, pembaca sanggup membedakan cara menggambar tangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam medan arah.</p>
-
+  <p>Membedakan garis singgung vertikal dari titik tetap tanpa arah tunggal (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara menggambar tangan dalam medan arah</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Arti geometri <em>dx/dt = 0</em> dan <em>dy/dt &ne; 0</em></li>
+    <li>Kondisi titik tetap <em>f = 0</em> sekaligus <em>g = 0</em></li>
+    <li>Menghindari pembagian nol pada tabel evaluasi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara menggambar tangan dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — cara menggambar tangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam medan arah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika <em>f = 0</em> dan <em>g &gt; 0</em>, orbit memotong tegak ke atas; jika keduanya nol, titik disebut kesetimbangan dan ditandai lingkaran kecil (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara menggambar tangan bertumpu pada pakem cabang ini: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara menggambar tangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Cari akar <em>f(x, y) = 0</em> terlebih dahulu sebelum membagi <em>g/f</em>, lalu tandai perpotongan dengan <em>g = 0</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi medan arah diambil kasus yang memuat cara menggambar tangan, lalu cara menggambar tangan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara menggambar tangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara menggambar tangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = y</em>, <em>dy/dt = &minus;x</em> memiliki panah vertikal ke bawah di sumbu <em>x &gt; 0</em> dan ke atas di <em>x &lt; 0</em>. Latihan: cari seluruh segmen tegak untuk <em>dx/dt = x &minus; 2</em>, <em>dy/dt = y + 1</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam medan arah. Ruang subbab sebelumnya ("Panah arah gerak") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Titik singular tak-terisolasi pada sistem degenerasi tidak dibahas mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Panah arah gerak" sebagai bekal masuk; tanpa bekal itu, cara menggambar tangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan medan arah dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi jembatan langsung menuju definisi nulklina pada Bab 3.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Simetri dan transformasi tanda</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan refleksi atau rotasi aljabar untuk memangkas hitungan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi simetri sumbu dan titik asal langsung dari rumus laju (Strogatz, 2018).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji simetri terhadap sumbu <em>x</em>, sumbu <em>y</em>, dan asal</li>
+    <li>Ciri sistem reversibel menurut (Strogatz, 2018)</li>
+    <li>Deteksi salah tanda lewat cerminan kuadran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Medan vektor simetris terhadap asal jika <em>f(&minus;x, &minus;y) = &minus;f(x, y)</em> dan <em>g(&minus;x, &minus;y) = &minus;g(x, y)</em>, sifat yang dimiliki semua sistem linear homogen (Strogatz, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusi tanda negatif pada <em>x</em>, <em>y</em>, atau keduanya; bila berpola tetap, salin hasil kuadran pertama ke kuadran pasangan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk <em>dx/dt = &minus;x + 2y</em>, <em>dy/dt = &minus;2x &minus; y</em>, nilai di (1, 0) adalah (&minus;1, &minus;2), otomatis di (&minus;1, 0) menjadi (1, 2). Latihan: uji simetri sumbu <em>y</em> pada <em>dx/dt = x<sup>2</sup> &minus; y</em>, <em>dy/dt = xy</em>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teori grup simetri Lie tidak masuk dalam ruang lingkup pengantar planar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempercepat pembacaan arah putaran di Bab 6 dan latihan isoklin di Bab 12.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Studi kasus medan arah pendinginan ganda</h3></summary>
+  <p><strong>Catatan:</strong> Aplikasi medan arah pada pertukaran kalor dua ruang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun medan arah model dua suhu dan membaca arah menuju kesetimbangan termal (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Model selisih suhu linier tanpa sumber panas luar</li>
+    <li>Arah panah di atas dan di bawah garis <em>y = x</em></li>
+    <li>Makna fisis garis titik setimbang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan <em>dx/dt = k(y &minus; x)</em> dan <em>dy/dt = k(x &minus; y)</em> (<em>k &gt; 0</em>), seluruh titik pada <em>x = y</em> adalah kesetimbangan termal (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tetapkan <em>k = 0,2</em>/menit, evaluasi kisi 10 &deg;C hingga 40 &deg;C, lalu amati apakah semua panah menghadap garis diagonal <em>y = x</em>.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada (20, 30), didapat <em>dx/dt = 2</em> dan <em>dy/dt = &minus;2</em> &deg;C/menit sehingga gradien &minus;1 menuju (25, 25). Latihan: buat medan arah jika <em>dy/dt = 0,1(x &minus; y)</em>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Persamaan panas parsial kontinu pada batang dibahas di cabang Persamaan Diferensial Parsial.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 dengan konteks nyata sebelum memasuki metode garis isoklin di Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada cara menggambar tangan, kekeliruan khas pembaca adalah tertukar antara cara menggambar tangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian medan arah. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam medan arah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam medan arah</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada medan arah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi medan arah diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam medan arah. Ruang subbab sebelumnya ("Cara menggambar tangan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara menggambar tangan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan medan arah dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian medan arah. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam medan arah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam medan arah</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di medan arah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi medan arah diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini medan arah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan medan arah dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa isoklin</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian medan arah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa isoklin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa isoklin dalam medan arah</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa isoklin, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (memeriksa isoklin) diurai lebih dulu, sebab kekeliruan pada medan arah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa isoklin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa isoklin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang medan arah yang memuat memeriksa isoklin: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada memeriksa isoklin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa isoklin diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa isoklin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini medan arah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal medan arah untuk dipakai pada bab berikutnya, "Isoklin". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengasumsikan titik tetap selalu tunggal padahal sistem konservasi dapat memiliki garis titik tetap.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Isoklin</h2></summary>
+<summary><h2>Bab 3: Isoklin dan nulklina</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui garis laju nol; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan isoklin sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Garis laju nol</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis laju nol secara tepat dalam rangkaian isoklin. Pada akhir subbab, pembaca sanggup membedakan garis laju nol dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam isoklin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok garis laju nol dalam isoklin</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis laju nol sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — garis laju nol — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isoklin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis laju nol diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis laju nol pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis laju nol dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada garis laju nol, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis laju nol yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis laju nol dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam isoklin. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, garis laju nol meletakkan bekal bagi seluruh rangkaian isoklin. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis laju nol sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Bab ini mengembangkan kurva kemiringan konstan dan nulklina sebagai kerangka utama menggambar potret fase (Strogatz, 2018).</p>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Definisi isoklin dan kemiringan konstan</h3></summary>
+  <p><strong>Catatan:</strong> Kurva tempat seluruh panah medan arah memiliki gradien sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian isoklin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menurunkan persamaan aljabar isoklin bagi berbagai nilai kemiringan <em>c</em> (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam isoklin</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Persamaan <em>g(x, y) = c &middot; f(x, y)</em></li>
+    <li>Perbedaan isoklin dari lintasan solusi</li>
+    <li>Pemilihan gradien kunci <em>c = 0, 1, &minus;1</em></li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada isoklin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Isoklin kemiringan <em>c</em> adalah himpunan titik dengan <em>g(x, y)/f(x, y) = c</em> untuk <em>f &ne; 0</em>; seluruh panah di sepanjang kurva itu sejajar (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pilih <em>c</em> sederhana, ubah menjadi persamaan eksplisit <em>y(x)</em> bila bisa, gambar putus-putus, lalu beri tanda panah pendek bergradien <em>c</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang isoklin yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada <em>dx/dt = &minus;2x</em>, <em>dy/dt = &minus;y</em>, isoklin adalah <em>y = 2cx</em>; untuk <em>c = 1</em> diperoleh <em>y = 2x</em>. Latihan: cari isoklin <em>c = 0, 1, &minus;1</em> dari <em>dx/dt = x</em>, <em>dy/dt = &minus;2y</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam isoklin. Ruang subbab sebelumnya ("Garis laju nol") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kurva isoklin implisit derajat tinggi yang memerlukan perangkat grafik tidak dicakup mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis laju nol" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian isoklin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam isoklin</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isoklin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini isoklin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Memperluas kisi manual Bab 2 menuju kerangka penentu titik tetap Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam isoklin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap garis isoklin otomatis merupakan lintasan solusi sistem.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Nulklina mendatar dan nulklina tegak</h3></summary>
+  <p><strong>Catatan:</strong> Dua isoklin khusus tempat salah satu komponen laju tepat nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian isoklin. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam isoklin.</p>
-
+  <p>Menurunkan serta membedakan <em>x</em>-nulklina dan <em>y</em>-nulklina beserta arah panahnya (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam isoklin</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Persamaan <em>x</em>-nulklina <em>dx/dt = 0</em> (panah tegak)</li>
+    <li>Persamaan <em>y</em>-nulklina <em>dy/dt = 0</em> (panah mendatar)</li>
+    <li>Konvensi pembedaan warna atau gaya garis</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di isoklin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p><em>x</em>-nulklina adalah {(<em>x, y</em>) | <em>f(x, y) = 0</em>} berpanah vertikal, sedangkan <em>y</em>-nulklina adalah {(<em>x, y</em>) | <em>g(x, y) = 0</em>} berpanah horizontal (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Faktorkan <em>f = 0</em> dan <em>g = 0</em> terpisah, beri label tiap cabang kurva, dan tambahkan panah potong tegak lurus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi isoklin diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = x(3 &minus; x &minus; 2y)</em>, <em>dy/dt = y(2 &minus; x &minus; y)</em> punya <em>x</em>-nulklina <em>x = 0</em> dan <em>3 &minus; x &minus; 2y = 0</em>, serta <em>y</em>-nulklina <em>y = 0</em> dan <em>2 &minus; x &minus; y = 0</em>. Latihan: gambar keempat garis di kuadran pertama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam isoklin. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Permukaan nulklina tiga dimensi berada di luar lingkup planar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan isoklin dengan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dasar pencarian titik tetap di Bab 4 dan pembagian daerah tanda di Bab 8.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Menentukan arah panah di segmen nulklina</h3></summary>
+  <p><strong>Catatan:</strong> Aturan tanda untuk memilih panah atas/bawah atau kiri/kanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian isoklin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Melengkapi arah vektor pada setiap potongan nulklina di antara titik tetap (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam isoklin</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Titik potong nulklina sebagai batas ganti tanda</li>
+    <li>Uji satu titik tengah per segmen terbuka</li>
+    <li>Pemeriksaan konsistensi antar sisi titik potong</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam isoklin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada segmen terbuka <em>x</em>-nulklina tanpa titik tetap, fungsi kontinu <em>g(x, y)</em> mempertahankan tanda seragam di sepanjang segmen tersebut (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tandai titik potong nulklina, ambil satu titik di setiap ruas terbuka, dan evaluasi tanda komponen pasangannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang isoklin yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada garis <em>3 &minus; x &minus; 2y = 0</em> di titik (2; 0,5), nilai <em>dy/dt = 0,5(2 &minus; 2 &minus; 0,5) = &minus;0,25 &lt; 0</em> sehingga panah menghadap bawah. Latihan: periksa arah di titik (0,5; 1,25).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini isoklin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Titik singgung nulklina non-transversal cukup dikenali sebagai kasus pengecualian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal isoklin untuk dipakai pada bab berikutnya, "Menemukan titik tetap". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan tabel tanda turunan Bab 8 dan penaksiran kestabilan visual Bab 5.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Pembagian bidang menjadi daerah monoton</h3></summary>
+  <p><strong>Catatan:</strong> Pemisahan bidang fase menjadi sel dengan tanda (<em>f</em>, <em>g</em>) tetap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membaca arah diagonal kompas lintasan di tiap daerah hasil potongan nulklina (Strogatz, 2018).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Empat kombinasi tanda (<em>+</em>, <em>+</em>), (<em>+</em>, <em>&minus;</em>), (<em>&minus;</em>, <em>&minus;</em>), (<em>&minus;</em>, <em>+</em>)</li>
+    <li>Penempatan panah kompas di tengah daerah</li>
+    <li>Arah belok lintasan saat menyeberangi garis batas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daerah monoton adalah komponen terhubung komplemen gabungan nulklina; pasangan tanda (sgn(<em>f</em>), sgn(<em>g</em>)) konstan di dalamnya (Strogatz, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi satu titik dalam tiap daerah, tuliskan tanda masing-masing laju, lalu gambar panah kompas diagonal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk sistem Subbab B di (0,5; 0,5), <em>dx/dt = 0,75 &gt; 0</em> dan <em>dy/dt = 0,5 &gt; 0</em> mengarah kanan-atas. Latihan: tentukan arah kompas di (2, 2) dan (0,5; 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konstruksi fungsi Lyapunov formal tidak dibahas pada buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani peta nulklina dengan tabel tanda sistematis Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tanda <em>dx/dt &gt; 0</em> menggerakkan kurva ke atas alih-alih ke kanan.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Dokumentasi peta isoklin terverifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Standar penyusunan legenda dan koordinat titik potong.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghasilkan lembar kerja isoklin yang jelas dan dapat diperiksa ulang (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembedaan gaya garis nulklina dan lintasan</li>
+    <li>Pencatatan daftar koordinat titik potong</li>
+    <li>Uji kemulusan transisi melewati garis batas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta isoklin lengkap memuat persamaan kurva, seluruh titik potong, tanda tiap daerah, dan minimal dua titik uji luar garis (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sertakan legenda warna/garis, daftarkan semua perpotongan, dan periksa bahwa lintasan bertransisi mulus tanpa sudut patah saat memotong nulklina.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: transisi dari daerah (<em>+</em>, <em>+</em>) ke (<em>+</em>, <em>&minus;</em>) melewati <em>y</em>-nulklina wajib berbentuk puncak mendatar. Latihan: revisi sketsa yang memiliki sudut tajam di garis batas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemrograman grafik TikZ atau matplotlib berada di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 3 dan membuka Bab 4 tentang titik tetap.</p>
   </details>
 
 </details>
@@ -737,267 +426,154 @@
 <details>
 <summary><h2>Bab 4: Menemukan titik tetap</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui perpotongan dua isoklin; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menemukan titik tetap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan pencarian titik kesetimbangan melalui perpotongan <em>x</em>-nulklina dan <em>y</em>-nulklina secara aljabar maupun grafis (Strogatz, 2018).</p>
 
   <details>
-  <summary><h3>A. Perpotongan dua isoklin</h3></summary>
-
+  <summary><h3>A. Perpotongan dua nulklina sebagai kesetimbangan</h3></summary>
+  <p><strong>Catatan:</strong> Arti geometri sekaligus aljabar titik diam pada bidang fase.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan perpotongan dua isoklin secara tepat dalam rangkaian menemukan titik tetap. Pada akhir subbab, pembaca sanggup membedakan perpotongan dua isoklin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menemukan titik tetap.</p>
-
+  <p>Menentukan seluruh titik tetap sebagai pasangan solusi serentak <em>f = 0</em> dan <em>g = 0</em> (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perpotongan dua isoklin dalam menemukan titik tetap</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Syarat simultan <em>dx/dt = 0</em> dan <em>dy/dt = 0</em></li>
+    <li>Perbedaan titik potong antar cabang nulklina sejenis dan berbeda jenis</li>
+    <li>Penandaan titik tetap dengan lingkaran kecil berlabel koordinat</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: perpotongan dua isoklin dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (perpotongan dua isoklin) diurai lebih dulu, sebab kekeliruan pada menemukan titik tetap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Titik (<em>x*</em>, <em>y*</em>) disebut titik tetap jika <em>f(x*, y*) = 0</em> dan <em>g(x*, y*) = 0</em> secara bersamaan (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada perpotongan dua isoklin bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal perpotongan dua isoklin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pasangkan setiap cabang <em>x</em>-nulklina dengan setiap cabang <em>y</em>-nulklina secara sistematis agar tidak ada akar yang terlewat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menemukan titik tetap diambil kasus yang memuat perpotongan dua isoklin, lalu perpotongan dua isoklin dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data perpotongan dua isoklin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga perpotongan dua isoklin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada <em>dx/dt = x(3 &minus; x &minus; 2y)</em> dan <em>dy/dt = y(2 &minus; x &minus; y)</em>, empat pasang cabang menghasilkan titik tetap (0, 0), (3, 0), (0, 2), dan (1, 1). Latihan: temukan seluruh titik tetap sistem <em>dx/dt = y &minus; x<sup>2</sup></em>, <em>dy/dt = x &minus; 1</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menemukan titik tetap. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Metode iteratif Newton multivariat untuk sistem derajat tinggi berada di cabang Metode Numerik.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, perpotongan dua isoklin meletakkan bekal bagi seluruh rangkaian menemukan titik tetap. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menemukan titik tetap dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menemukan titik tetap. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menemukan titik tetap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menemukan titik tetap</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menemukan titik tetap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menemukan titik tetap yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menemukan titik tetap. Ruang subbab sebelumnya ("Perpotongan dua isoklin") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perpotongan dua isoklin" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menemukan titik tetap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menemukan titik tetap</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menemukan titik tetap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menemukan titik tetap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menemukan titik tetap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menemukan titik tetap</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menemukan titik tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menemukan titik tetap. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggambar arah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar arah secara tepat dalam rangkaian menemukan titik tetap. Pada akhir subbab, pembaca sanggup membedakan latihan menggambar arah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menemukan titik tetap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar arah dalam menemukan titik tetap</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menggambar arah sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — latihan menggambar arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menemukan titik tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menggambar arah diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menggambar arah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menggambar arah dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada latihan menggambar arah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menggambar arah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menggambar arah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menemukan titik tetap. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menggambar arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menggambar arah sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan peta nulklina Bab 3 dengan klasifikasi gambar titik tetap Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menggambar arah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menemukan titik tetap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira perpotongan dua cabang <em>x</em>-nulklina sesamanya sudah merupakan titik tetap padahal <em>dy/dt</em> belum tentu nol.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa isoklin</h3></summary>
-
+  <summary><h3>B. Menyaring titik tetap bermakna fisik</h3></summary>
+  <p><strong>Catatan:</strong> Eliminasi solusi aljabar yang berada di luar domain konteks nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian menemukan titik tetap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa isoklin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memilih titik kesetimbangan relevan berdasarkan batas tanda dan satuan peubah (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa isoklin dalam menemukan titik tetap</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pembatasan kuadran pertama untuk massa, suhu mutlak, atau jumlah individu</li>
+    <li>Pengecekan batas kapasitas maksimum sistem</li>
+    <li>Pencatatan alasan pembuangan akar tak fisik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa isoklin dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (memeriksa isoklin) diurai lebih dulu, sebab kekeliruan pada menemukan titik tetap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Domain layak <em>&Omega; &sube; R<sup>2</sup></em> membatasi himpunan titik tetap fisik menjadi <em>E<sub>fisik</sub> = E &cap; &Omega;</em> (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa isoklin bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa isoklin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Setelah memperoleh seluruh akar aljabar, uji tiap koordinat terhadap pertidaksamaan fisik seperti <em>x &ge; 0</em> dan <em>y &ge; 0</em>, lalu pisahkan yang ditolak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menemukan titik tetap diambil kasus yang memuat memeriksa isoklin, lalu memeriksa isoklin dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa isoklin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa isoklin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada model konsentrasi zat, akar (&minus;2, 4) ditolak karena konsentrasi tidak bernilai negatif, sementara (1, 1) diterima. Latihan: saring titik tetap <em>dx/dt = x(x &minus; 4)(x + 1)</em>, <em>dy/dt = y &minus; x</em> untuk <em>x, y &ge; 0</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menemukan titik tetap. Ruang subbab sebelumnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Optimasi berkendala dengan pengali Lagrange dipelajari di rumpun Program Linear dan Optimasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar arah" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menemukan titik tetap untuk dipakai pada bab berikutnya, "Jenis titik tetap secara gambar". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menemukan titik tetap dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga relevansi aplikasi terapan pada Bab 9, Bab 14, dan Bab 18.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Titik tetap terisolasi dibanding garis kesetimbangan</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan titik potong tajam dari kurva nulklina yang berimpit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengenali kapan suatu sistem memiliki tak hingga banyak titik setimbang yang membentuk garis (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kasus sistem linear determinan nol</li>
+    <li>Munculnya hukum kekekalan jumlah peubah</li>
+    <li>Makna garis kesetimbangan pada model pertukaran tertutup</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika <em>f</em> dan <em>g</em> memiliki faktor persekutuan non-konstan <em>h(x, y) = 0</em>, seluruh kurva tersebut menjadi himpunan titik tetap tak-terisolasi (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah kedua persamaan ruas kanan saling berkelipatan skalar; bila ya, nyatakan solusi sebagai satu garis penuh dan cari konstanta kekekalan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: model dua tangki garam tertutup <em>dx/dt = &minus;0,1x + 0,05y</em>, <em>dy/dt = 0,1x &minus; 0,05y</em> memiliki garis kesetimbangan <em>y = 2x</em>; dengan <em>x + y = 30</em> kg diperoleh titik akhir (10, 20). Latihan: tentukan garis titik tetap dari <em>dx/dt = x &minus; 3y</em>, <em>dy/dt = 2x &minus; 6y</em>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis manifold pusat non-linear berada di cabang teori sistem dinamik lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kunci penyelesaian soal cerita dua tangki air pada Bab 14.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Verifikasi substitusi ganda titik potong</h3></summary>
+  <p><strong>Catatan:</strong> Uji balik numerik untuk mencegah kesalahan aljabar saat menyelesaikan sistem.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memastikan koordinat calon titik tetap benar-benar menolkan kedua laju perubahan (Herman, 2024).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi serentak ke <em>f</em> dan <em>g</em></li>
+    <li>Toleransi pembulatan untuk akar desimal atau irasional</li>
+    <li>Deteksi akar asing akibat pengkuadratan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Calon titik (<em>x<sub>0</sub>, y<sub>0</sub></em>) sah bila <em>f(x<sub>0</sub>, y<sub>0</sub>) = 0</em> dan <em>g(x<sub>0</sub>, y<sub>0</sub>) = 0</em> tepat (atau residu mendekati nol pada bentuk desimal) (Herman, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Masukkan kembali setiap pasang (<em>x*</em>, <em>y*</em>) ke persamaan asli sebelum langkah manipulasi, bukan ke persamaan hasil substitusi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk (1, 1) pada sistem Subbab A, <em>f = 1(3 &minus; 1 &minus; 2) = 0</em> dan <em>g = 1(2 &minus; 1 &minus; 1) = 0</em>, terbukti sah. Latihan: periksa apakah (2, 1) adalah titik tetap sistem <em>dx/dt = x &minus; 2y</em>, <em>dy/dt = y<sup>2</sup> &minus; x + 1</em>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Galat mesin floating-point pada software komputasi tidak menjadi pokok bahasan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih ketelitian sebelum melangkah ke latihan klasifikasi Bab 5 dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung akar hanya pada satu persamaan dan lupa memeriksa nol pada persamaan pasangannya.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Membaca tanda laju di sekeliling titik tetap</h3></summary>
+  <p><strong>Catatan:</strong> Prediksi awal perilaku lokal hanya dari orientasi panah kompas terdekat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memperkirakan apakah panah mengarah masuk, keluar, atau melingkari titik tetap (Strogatz, 2018).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan lingkaran kecil berjari-jari <em>&epsilon;</em> di sekitar titik</li>
+    <li>Pemeriksaan empat arah mata angin dari nulklina</li>
+    <li>Pendeteksian awal tarikan, tolakan, atau putaran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perilaku lokal dekat titik tetap (<em>x*</em>, <em>y*</em>) dapat ditaksir dari pasangan tanda (sgn(<em>f</em>), sgn(<em>g</em>)) pada keempat sel yang bertemu di titik tersebut (Strogatz, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gambar lingkaran uji kecil mengelilingi titik tetap, perhatikan apakah panah pada sisi kiri/kanan/atas/bawah serentak masuk, keluar, atau berputar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di sekitar (0, 0) untuk <em>dx/dt = &minus;2x</em>, <em>dy/dt = &minus;y</em>, keempat kuadran menunjuk menuju asal sehingga terindikasi menarik. Latihan: evaluasi empat titik kecil di sekitar (1, 1) pada sistem Subbab A.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi nilai eigen formal matriks Jacobian menjadi materi cabang Persamaan Diferensial.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani pencarian titik tetap dengan penamaan jenisnya secara visual pada Bab 5.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Pencatatan ringkasan kesetimbangan</h3></summary>
+  <p><strong>Catatan:</strong> Format tabel standar untuk mendokumentasikan seluruh titik tetap satu model.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun inventaris titik tetap lengkap beserta status fisik dan tanda sekitarnya (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kolom koordinat, status domain, dan arah lokal</li>
+    <li>Pengurutan berdasarkan posisi kuadran atau besaran peubah</li>
+    <li>Keterlacakan ke persamaan nulklina asal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel kesetimbangan menyajikan pasangan (<em>x*</em>, <em>y*</em>), alasan fisik penerimaan, hasil uji residu nol, dan deskripsi kualitatif arus tetangga (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buat satu baris per pasangan cabang nulklina, lengkapi status valid atau ditolak, lalu simpan sebagai rujukan saat menggambar potret fase penuh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: baris (1, 1) mencatat valid (kuadran I), residu (0, 0), arus kuadran berputar pelana. Latihan: susun tabel serupa untuk sistem <em>dx/dt = x(2 &minus; x &minus; y)</em>, <em>dy/dt = y(x &minus; 1)</em>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas analisis kestabilan global diserahkan ke bab-bab berikutnya dan cabang lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 4 sebagai arsip titik acuan utama bagi Bab 5 sampai Bab 18.</p>
   </details>
 
 </details>
@@ -1005,221 +581,130 @@
 <details>
 <summary><h2>Bab 5: Jenis titik tetap secara gambar</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui simpul; Pelana; Pusaran; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jenis titik tetap secara gambar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pengenalan pola geometris utama titik tetap berdasarkan orientasi aliran panah di sekitarnya tanpa menghitung matriks Jacobian penuh (Herman, 2024).</p>
 
   <details>
-  <summary><h3>A. Simpul</h3></summary>
-
+  <summary><h3>A. Simpul stabil dan simpul tak stabil</h3></summary>
+  <p><strong>Catatan:</strong> Ciri visual lintasan yang semuanya masuk atau keluar tanpa berputar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simpul secara tepat dalam rangkaian jenis titik tetap secara gambar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok simpul tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan simpul penarik (<em>sink</em>) dari simpul penolak (<em>source</em>) secara grafis (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok simpul dalam jenis titik tetap secara gambar</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pola panah radial atau melengkung searah menuju titik</li>
+    <li>Ciri sumbu cepat dan sumbu lambat secara gambar</li>
+    <li>Pembedaan simpul stabil dari tak stabil melalui tanda waktu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: simpul dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (simpul) diurai lebih dulu, sebab kekeliruan pada jenis titik tetap secara gambar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Simpul stabil menarik semua lintasan terdekat menuju (<em>x*</em>, <em>y*</em>) saat <em>t &rarr; &infin;</em>; simpul tak stabil menjauhkan seluruh lintasan saat <em>t</em> bertambah (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada simpul bertumpu pada pakem cabang ini: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal simpul dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Amati apakah arah panah pada semua kuadran kecil mengelilingi titik tetap menunjuk ke dalam atau ke luar tanpa pola melingkar penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jenis titik tetap secara gambar diambil kasus yang memuat simpul, lalu simpul dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data simpul dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga simpul harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = &minus;2x</em>, <em>dy/dt = &minus;y</em> adalah simpul stabil; membalik tanda menjadi <em>dx/dt = 2x</em>, <em>dy/dt = y</em> menghasilkan simpul tak stabil. Latihan: sketsa tiga lintasan dari kuadran I dan III untuk kedua sistem.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini jenis titik tetap secara gambar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Pelana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Simpul bintang dan simpul degenerasi berorde tinggi dibahas pada Persamaan Diferensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, simpul meletakkan bekal bagi seluruh rangkaian jenis titik tetap secara gambar. Ke depan, hasilnya diteruskan ke "Pelana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan jenis titik tetap secara gambar dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambung taksiran panah Bab 4 dengan perbandingan pola pelana di Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan semua titik yang menarik lintasan sebagai pusaran padahal tidak ada perputaran sudut.</p>
   </details>
 
   <details>
-  <summary><h3>B. Pelana</h3></summary>
-
+  <summary><h3>B. Titik pelana dan arah pemisah</h3></summary>
+  <p><strong>Catatan:</strong> Pola aliran yang menarik pada satu arah namun menolak pada arah lain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pelana secara tepat dalam rangkaian jenis titik tetap secara gambar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pelana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengidentifikasi titik pelana (<em>saddle</em>) serta kurva pemisah (<em>separatrix</em>) pada potret fase (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pelana dalam jenis titik tetap secara gambar</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Dua lintasan khusus yang masuk dan dua yang keluar</li>
+    <li>Lintasan lain membelok hiperbolik menjauhi titik</li>
+    <li>Sifat ketidakstabilan pelana terhadap gangguan kecil</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pelana, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — pelana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jenis titik tetap secara gambar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Titik pelana adalah kesetimbangan tak stabil yang memiliki arah stabil penarik sekaligus arah tak stabil penolak yang membagi bidang menjadi empat sektor (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pelana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pelana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cari titik tempat panah pada dua sisi berseberangan menunjuk masuk sedangkan dua sisi tegak lurusnya menunjuk keluar, lalu tandai garis masuk/keluarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jenis titik tetap secara gambar yang memuat pelana: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada pelana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pelana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pelana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = x</em>, <em>dy/dt = &minus;2y</em> menarik sepanjang sumbu <em>y</em> dan menolak sepanjang sumbu <em>x</em>, menghasilkan orbit hiperbolik <em>xy<sup>1/2</sup> = C</em>. Latihan: gambar empat sektor panah di sekitar (0, 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini jenis titik tetap secara gambar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Simpul") dan subbab berikutnya ("Pusaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Teorema manifold stabil-takstabil non-linear tidak dibuktikan di buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Simpul" sebagai bekal masuk; tanpa bekal itu, pelana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pusaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kunci penting untuk memahami batas daerah tarikan di Bab 7.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pusaran</h3></summary>
-
+  <summary><h3>C. Pusaran dan titik pusat</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan aliran spiral yang menyusut atau melebar dari orbit tertutup murni.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pusaran secara tepat dalam rangkaian jenis titik tetap secara gambar. Pada akhir subbab, pembaca sanggup membedakan pusaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jenis titik tetap secara gambar.</p>
-
+  <p>Mengenali ciri pusaran stabil, pusaran tak stabil, dan titik pusat pada diagram fase (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pusaran dalam jenis titik tetap secara gambar</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Lintasan melingkar sambil mendekat (pusaran stabil)</li>
+    <li>Lintasan melingkar sambil menjauh (pusaran tak stabil)</li>
+    <li>Orbit tertutup konsentris (titik pusat atau <em>center</em>)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pusaran dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — pusaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jenis titik tetap secara gambar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada pusaran, jari-jari orbit <em>r(t)</em> berubah monoton sementara sudut <em>&theta;(t)</em> berputar terus; pada pusat, <em>r(t)</em> tetap sehingga orbit menutup sempurna (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pusaran bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pusaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji satu titik pada sumbu mendatar dan satu pada sumbu tegak untuk memastikan arah rotasi, lalu periksa apakah komponen laju radial menarik ke dalam atau keluar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jenis titik tetap secara gambar diambil kasus yang memuat pusaran, lalu pusaran dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pusaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pusaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: <em>dx/dt = &minus;x + 2y</em>, <em>dy/dt = &minus;2x &minus; y</em> adalah pusaran stabil searah jarum jam, sedangkan <em>dx/dt = y</em>, <em>dy/dt = &minus;x</em> adalah titik pusat. Latihan: bedakan arah rotasi dan kestabilan keduanya di (1, 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jenis titik tetap secara gambar. Ruang subbab sebelumnya ("Pelana") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bifurkasi Hopf yang melahirkan siklus limit dipelajari pada cabang Persamaan Diferensial lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pelana" sebagai bekal masuk; tanpa bekal itu, pusaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan jenis titik tetap secara gambar dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi dasar pembahasan arah putaran rinci di Bab 6.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Uji pembeda pusaran dibanding pusat</h3></summary>
+  <p><strong>Catatan:</strong> Kehati-hatian membaca sketsa agar pusaran sangat tipis tidak salah disebut pusat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian jenis titik tetap secara gambar. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jenis titik tetap secara gambar.</p>
-
+  <p>Mengevaluasi apakah orbit benar-benar tertutup atau menyimpang tipis setelah satu putaran penuh (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam jenis titik tetap secara gambar</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Keterbatasan resolusi gambar tangan pada rotasi lambat</li>
+    <li>Pengujian nilai <em>r dr/dt = x f + y g</em></li>
+    <li>Sikap hati-hati menyimpulkan netralitas stabilitas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jenis titik tetap secara gambar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tanda besaran <em>x &middot; dx/dt + y &middot; dy/dt</em> sama dengan tanda laju perubahan kuadrat jarak <em>(1/2) d(r<sup>2</sup>)/dt</em> dari titik asal (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jika gambar tampak seperti lingkaran tetapi belum pasti tertutup, hitung <em>x f + y g</em> pada beberapa titik di sekeliling asal; bila selalu negatif maka pusaran stabil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: untuk <em>dx/dt = &minus;x + 2y</em>, <em>dy/dt = &minus;2x &minus; y</em>, diperoleh <em>xf + yg = &minus;(x<sup>2</sup> + y<sup>2</sup>) &lt; 0</em>, membuktikan pusaran stabil. Latihan: hitung tanda <em>xf + yg</em> bagi sistem <em>dx/dt = y</em>, <em>dy/dt = &minus;x</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini jenis titik tetap secara gambar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pusaran") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Untuk sistem non-linear non-konservatif diperlukan teori indeks atau fungsi Lyapunov.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pusaran" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Melatih ketajaman verifikasi analitik ringan untuk melengkapi pembacaan gambar Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut sistem sebagai pusat stabil hanya karena lintasan terlihat melingkar dalam seperempat putaran.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa isoklin</h3></summary>
-
+  <summary><h3>E. Merangkum klasifikasi gambar lima pola dasar</h3></summary>
+  <p><strong>Catatan:</strong> Tabel perbandingan ringkas simpul, pelana, pusaran, dan pusat berdasarkan ciri panah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian jenis titik tetap secara gambar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa isoklin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengklasifikasikan potret fase contoh ke dalam pola yang tepat beserta batas keyakinannya (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa isoklin dalam jenis titik tetap secara gambar</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Matriks ciri visual: masuk, keluar, berputar, berbelok</li>
+    <li>Tingkat kestabilan kualitatif tiap pola</li>
+    <li>Penandaan kasus meragukan untuk verifikasi lanjutan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa isoklin sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (memeriksa isoklin) diurai lebih dulu, sebab kekeliruan pada jenis titik tetap secara gambar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Lima pola generik utama meliputi simpul stabil, simpul tak stabil, titik pelana, pusaran (stabil/tak stabil), dan pusat netral (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa isoklin diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa isoklin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cocokkan arah panah di keempat kuadran dengan ciri lima pola, lalu tulis catatan keyakinan (jelas atau butuh uji <em>r dr/dt</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa isoklin dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada memeriksa isoklin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa isoklin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa isoklin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sistem dengan dua sektor masuk dan dua sektor keluar diklasifikasikan sebagai pelana tak stabil. Latihan: klasifikasikan tiga gambar medan arah yang berbeda tanpa diberikan persamaan eksplisitnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jenis titik tetap secara gambar. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Klasifikasi sistem tak-linear non-hiperbolik berada di luar cakupan pengantar ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jenis titik tetap secara gambar untuk dipakai pada bab berikutnya, "Arah putaran lintasan". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa isoklin sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 5 dan membuka Bab 6 mengenai penentuan arah putaran lintasan.</p>
   </details>
 
 </details>
@@ -1227,227 +712,128 @@
 <details>
 <summary><h2>Bab 6: Arah putaran lintasan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan arah putaran lintasan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menajamkan teknik menentukan orientasi gerak melingkar searah atau berlawanan jarum jam pada sistem berosilasi planar (Blanchard, Devaney &amp; Hall, 2002).</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Uji sumbu untuk arah rotasi cepat</h3></summary>
+  <p><strong>Catatan:</strong> Penentuan arah putaran hanya dari tanda satu komponen di sumbu positif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian arah putaran lintasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan apakah orbit berputar searah atau berlawanan jarum jam dalam satu langkah substitusi (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam arah putaran lintasan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Evaluasi <em>dy/dt</em> pada titik sumbu <em>x &gt; 0, y = 0</em></li>
+    <li>Hubungan tanda positif dengan gerak berlawanan jarum jam</li>
+    <li>Pengecekan ulang memakai titik sumbu <em>x = 0, y &gt; 0</em></li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arah putaran lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Di titik (<em>a</em>, 0) dengan <em>a &gt; 0</em>, nilai <em>dy/dt &gt; 0</em> menandakan putaran berlawanan jarum jam, sedangkan <em>dy/dt &lt; 0</em> menandakan putaran searah jarum jam (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pilih titik uji sederhana (1, 0) pada sumbu mendatar positif, hitung <em>g(1, 0)</em>, dan cocokkan dengan arah gerak vertikal naik atau turun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = y</em>, <em>dy/dt = &minus;x</em> memberi <em>g(1, 0) = &minus;1 &lt; 0</em> sehingga berputar searah jarum jam. Latihan: tentukan arah putaran <em>dx/dt = &minus;y</em>, <em>dy/dt = x</em> memakai titik (1, 0) dan (0, 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arah putaran lintasan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak berlaku bila terdapat titik tetap di sepanjang sumbu positif atau putaran berbalik antar daerah.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian arah putaran lintasan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Melengkapi pengenalan pusaran dan pusat di Bab 5 dengan prosedur uji cepat.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Komponen sudut polar pada sistem planar</h3></summary>
+  <p><strong>Catatan:</strong> Penggunaan tanda laju perubahan sudut untuk verifikasi menyeluruh arah rotasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung dan menafsirkan ekspresi <em>x &middot; dy/dt &minus; y &middot; dx/dt</em> di sekitar titik asal (Strogatz, 2018).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penurunan singkat <em>r<sup>2</sup> d&theta;/dt = x g &minus; y f</em></li>
+    <li>Tanda positif sebagai putaran berlawanan jarum jam</li>
+    <li>Pemeriksaan konsistensi dengan uji sumbu</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam koordinat polar, laju sudut memenuhi <em>r<sup>2</sup> d&theta;/dt = x &middot; g(x, y) &minus; y &middot; f(x, y)</em> (Strogatz, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusi <em>f</em> dan <em>g</em> ke <em>xg &minus; yf</em>, sederhanakan ekspresinya, lalu periksa apakah tandanya selalu positif atau negatif di luar titik asal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk <em>dx/dt = &minus;x + 2y</em>, <em>dy/dt = &minus;2x &minus; y</em>, didapat <em>xg &minus; yf = &minus;2(x<sup>2</sup> + y<sup>2</sup>) &lt; 0</em>, menegaskan putaran searah jarum jam di seluruh bidang. Latihan: hitung <em>xg &minus; yf</em> untuk <em>dx/dt = 2x &minus; 3y</em>, <em>dy/dt = 3x + 2y</em>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Koordinat polar digeser ke (<em>x*, y*</em>) jika pusat rotasi bukan di titik asal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berpasangan erat dengan uji radial <em>xf + yg</em> dari Bab 5 Subbab D.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Menggambar panah orientasi di empat kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Membangun urutan panah mulus melingkari titik tetap tanpa patah sudut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melengkapi tanda arah pada empat kuadran agar putaran terlihat kontinu (Herman, 2024).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola urutan tanda (<em>+</em>, <em>+</em>), (<em>&minus;</em>, <em>+</em>), (<em>&minus;</em>, <em>&minus;</em>), (<em>+</em>, <em>&minus;</em>)</li>
+    <li>Pergeseran letak sumbu rotasi bila titik tetap di luar asal</li>
+    <li>Konsistensi panah saat menyeberangi garis nulklina</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Arah gerak global sekitar titik pusat mengikuti transisi berurutan tanda komponen pada keempat sektor yang dipisahkan nulklina (Herman, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gambarkan terlebih dahulu panah pada kedua nulklina, lalu tarik busur lengkung searah jarum jam atau berlawanan jarum jam yang menyinggung tegak panah nulklina tersebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada pusaran searah jarum jam berpusat di (2, 2), di titik (3, 2) panah menghadap ke bawah; di (2, 1) panah ke kiri; di (1, 2) ke atas; di (2, 3) ke kanan. Latihan: susun empat panah pemandu untuk pusaran berlawanan jarum jam di (1, 3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Siklus osilasi non-simetris seperti osilator Van der Pol hanya disentuh sebagai contoh batas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat akurasi sketsa untuk model osilasi pada Bab 9 dan Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam arah putaran lintasan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis panah di kuadran I searah jarum jam tetapi membalik panah di kuadran III berlawanan jarum jam.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Verifikasi pergeseran fase waktu</h3></summary>
+  <p><strong>Catatan:</strong> Mencocokkan arah putaran bidang fase dengan kurva waktu <em>x(t)</em> dan <em>y(t)</em>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian arah putaran lintasan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arah putaran lintasan.</p>
-
+  <p>Membaca peubah mana yang mencapai puncak lebih dahulu dari orientasi rotasi (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam arah putaran lintasan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Urutan puncak <em>x</em> dan <em>y</em> pada putaran searah jarum jam</li>
+    <li>Pembacaan keterlambatan fase seperempat siklus</li>
+    <li>Kaitan orientasi putaran dengan sebab-akibat terapan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di arah putaran lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika lintasan berputar searah jarum jam pada bidang (<em>x, y</em>), puncak <em>y</em> tercapai lebih dulu sebelum puncak <em>x</em> pada setiap osilasi (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ikuti lintasan bergerak di atas puncak <em>y</em> maksimum lalu berjalan ke kanan menuju <em>x</em> maksimum; catat selang urutan waktu terjadinya kedua puncak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada sistem mangsa-pemangsa, sumbu mendatar mangsa <em>x</em> dan sumbu tegak pemangsa <em>y</em> berputar berlawanan jarum jam sehingga puncak mangsa mendahului puncak pemangsa. Latihan: identifikasi peubah mana memuncak lebih dulu pada sistem <em>dx/dt = y</em>, <em>dy/dt = &minus;x</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini arah putaran lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis deret Fourier dan spektrum frekuensi berada di cabang lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Membantu pembaca menafsirkan makna fisik diagram fase pada Bab 9 dan Bab 16.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>E. Latihan terpadu arah putaran dan laju radial</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan uji <em>xg &minus; yf</em> dan <em>xf + yg</em> untuk memetakan empat kasus rotasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian arah putaran lintasan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam arah putaran lintasan.</p>
-
+  <p>Memilah sistem linear planar menjadi pusaran stabil, pusaran tak stabil, atau pusat dengan arah putaran pasti (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam arah putaran lintasan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Uji simultan tanda laju radial dan laju sudut</li>
+    <li>Pembuatan sketsa mini untuk tiap kombinasi tanda</li>
+    <li>Pencegahan tertukar antara sumbu <em>x</em> dan <em>y</em></li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada arah putaran lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Empat kombinasi tanda radial dan sudut menentukan geometri spiral secara lengkap di sekitar kesetimbangan terisolasi (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Susun tabel dua kolom (tanda <em>xf + yg</em>, tanda <em>xg &minus; yf</em>) untuk setiap soal, nyatakan jenis dan arah putaran, lalu gambar satu putaran orbit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = x + y</em>, <em>dy/dt = &minus;x + y</em> memberi <em>xf + yg = x<sup>2</sup> + y<sup>2</sup> &gt; 0</em> dan <em>xg &minus; yf = &minus;(x<sup>2</sup> + y<sup>2</sup>) &lt; 0</em>, berarti pusaran tak stabil searah jarum jam. Latihan: klasifikasikan <em>dx/dt = &minus;2x &minus; y</em>, <em>dy/dt = x &minus; 2y</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam arah putaran lintasan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sistem non-linear dengan perubahan arah rotasi lokal tidak dicakup pada latihan linear ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian arah putaran lintasan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam arah putaran lintasan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada arah putaran lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi arah putaran lintasan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini arah putaran lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan arah putaran lintasan dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggambar arah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar arah secara tepat dalam rangkaian arah putaran lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menggambar arah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar arah dalam arah putaran lintasan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar arah, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — latihan menggambar arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam arah putaran lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar arah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar arah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang arah putaran lintasan yang memuat latihan menggambar arah: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada latihan menggambar arah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar arah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar arah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam arah putaran lintasan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar arah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal arah putaran lintasan untuk dipakai pada bab berikutnya, "Daerah tarikan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar arah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menutup Bab 6 dan mempersiapkan pembahasan daerah tarikan pada Bab 7.</p>
   </details>
 
 </details>
@@ -1455,270 +841,154 @@
 <details>
 <summary><h2>Bab 7: Daerah tarikan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan daerah tarikan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas pengelompokan kondisi awal berdasarkan titik tetap tujuan akhir yang dicapai lintasan dalam jangka panjang (Blanchard, Devaney &amp; Hall, 2002).</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Konsep daerah tarikan suatu kesetimbangan</h3></summary>
+  <p><strong>Catatan:</strong> Himpunan seluruh kondisi awal yang pada akhirnya menuju satu titik tetap stabil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian daerah tarikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mendefinisikan dan menandai daerah tarikan (<em>basin of attraction</em>) pada potret fase multistabil (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam daerah tarikan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Definisi himpunan tarik berdasarkan limit <em>t &rarr; &infin;</em></li>
+    <li>Pentingnya kondisi awal pada sistem dengan lebih dari satu titik stabil</li>
+    <li>Makna praktis batas keputusan pada model terapan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam daerah tarikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Daerah tarikan titik tetap stabil <em>p*</em> adalah himpunan <em>B(p*) = {(x<sub>0</sub>, y<sub>0</sub>) | lim<sub>t&rarr;&infin;</sub> (x(t), y(t)) = p*}</em> (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Identifikasi seluruh titik tetap stabil terlebih dahulu, lalu warnai atau arsir daerah tempat kumpulan lintasan berakhir pada masing-masing titik tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang daerah tarikan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada persaingan dua spesies kuat, kuadran I terbagi menjadi daerah menuju (<em>K<sub>1</sub></em>, 0) dan daerah menuju (0, <em>K<sub>2</sub></em>). Latihan: jelaskan arti fisik bila titik awal berada tepat di daerah tarikan spesies pertama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini daerah tarikan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Daerah tarikan fraktal pada sistem tiga dimensi atau peta chaos tidak dibahas di buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian daerah tarikan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaitkan jenis simpul/pelana Bab 5 dengan konsekuensi jangka panjang di Bab 10.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Garis pemisah dan peran titik pelana</h3></summary>
+  <p><strong>Catatan:</strong> Lintasan khusus yang membagi bidang menjadi dua wilayah nasib akhir berbeda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian daerah tarikan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Melacak separatris yang masuk menuju titik pelana sebagai batas daerah tarikan (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam daerah tarikan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Lintasan masuk pelana (<em>stable manifold</em>) sebagai pagar pemisah</li>
+    <li>Sensitivitas tinggi di dekat garis batas</li>
+    <li>Mengapa titik awal tepat pada batas tidak menuju salah satu penarik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam daerah tarikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam sistem planar multistabil, batas antar daerah tarikan sering kali dibentuk oleh lintasan stabil (<em>separatrix</em>) yang berakhir tepat di sebuah titik pelana (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tentukan posisi titik pelana di antara dua simpul stabil, ikuti panah masuk ke pelana mundur dalam waktu untuk menggambar kurva pemisah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada <em>dx/dt = x(3 &minus; x &minus; 2y)</em>, <em>dy/dt = y(2 &minus; x &minus; y)</em>, titik (1, 1) adalah pelana yang memisahkan kondisi awal menuju (3, 0) dari kondisi awal menuju (0, 2). Latihan: sketsa posisi perkiraan garis pemisah melewati (1, 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini daerah tarikan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembuktian ketertutupan batas menggunakan teori himpunan topologi tidak dicakup.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem Nash tanggapan terbaik dan strategi campuran titik pelana; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian daerah tarikan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam daerah tarikan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada daerah tarikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam daerah tarikan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menjadi fondasi visual untuk analisis kepekaan keputusan pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam daerah tarikan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggambar garis lurus sembarang sebagai batas daerah tarikan tanpa memperhatikan arah panah di sekitar titik pelana.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Membandingkan dua nasib akhir dari kondisi awal dekat</h3></summary>
+  <p><strong>Catatan:</strong> Demonstrasi kualitatif bagaimana pergeseran kecil melintasi separatris membalik hasil akhir.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian daerah tarikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan dampak perubahan kecil nilai awal di dekat batas pemisah (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam daerah tarikan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pemilihan sepasang titik uji di kedua sisi separatris</li>
+    <li>Penelusuran arah gerak bertahap memakai panah medan</li>
+    <li>Implikasi ketidakpastian pengukuran data awal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam daerah tarikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bila dua kondisi awal <em>p<sub>a</sub></em> dan <em>p<sub>b</sub></em> dipisahkan oleh separatris, jarak keduanya dapat membesar tajam sehingga menuju kesetimbangan yang berlainan (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ambil dua titik berjarak kecil (misalnya &plusmn;0,2) di kiri dan kanan titik pelana, lalu ikuti panah daerah monoton masing-masing.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang daerah tarikan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada sistem Subbab B, titik (1,2; 0,8) cenderung bergerak menuju (3, 0), sedangkan (0,8; 1,2) bergerak menuju (0, 2). Latihan: periksa arah awal dari titik (1,5; 0,5) dan (0,5; 1,5) dengan menghitung tanda <em>dx/dt</em> dan <em>dy/dt</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam daerah tarikan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Eksponen Lyapunov kuantitatif berada di luar ruang lingkup buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan konsep peka batas secara nyata pada studi kasus Bab 16 dan Bab 18.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar arah</h3></summary>
-
+  <summary><h3>D. Menangani batas alami kuadran dan daerah tak terbatas</h3></summary>
+  <p><strong>Catatan:</strong> Peran sumbu koordinat dan lintasan lari menuju tak hingga dalam sistem terapan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar arah secara tepat dalam rangkaian daerah tarikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggambar arah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengidentifikasi kapan suatu kondisi awal tetap terkungkung di kuadran positif atau kabur tak terbatas (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar arah dalam daerah tarikan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Invariansi sumbu <em>x = 0</em> dan <em>y = 0</em> pada model populasi</li>
+    <li>Ciri lintasan yang menjauhi seluruh titik tetap terbatas</li>
+    <li>Pencatatan wilayah tak terbatas dalam peta daerah tarikan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar arah, dibaca persis dalam pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — latihan menggambar arah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di daerah tarikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika <em>f(0, y) = 0</em> dan <em>g(x, 0) = 0</em>, kedua sumbu koordinat adalah lintasan invarian yang tidak dapat ditembus oleh kondisi awal di kuadran I (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar arah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar arah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Periksa apakah sumbu koordinat merupakan bagian nulklina; jika ya, lintasan dari dalam kuadran pertama tidak akan pernah bernilai negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang daerah tarikan yang memuat latihan menggambar arah: diketahui dan ditanyakan ditulis lebih dulu, pakem Nash tanggapan terbaik dan strategi campuran titik pelana diterapkan pada latihan menggambar arah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar arah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar arah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada model persaingan di Subbab B, karena <em>f(0, y) = 0</em> dan <em>g(x, 0) = 0</em>, populasi yang awalnya positif tidak pernah melintas menjadi negatif. Latihan: uji invariansi kuadran I bagi <em>dx/dt = x(1 &minus; y)</em>, <em>dy/dt = y(x &minus; 1)</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam daerah tarikan. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan ledakan waktu hingga (<em>finite-time blow-up</em>) di luar pengantar ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menegaskan kepatuhan domain fisik sebelum masuk ke tabel tanda Bab 8.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Latihan menggambar arsir daerah tarikan</h3></summary>
+  <p><strong>Catatan:</strong> Praktik mandiri memetakan daerah tarikan dan batasnya dari peta nulklina.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghasilkan sketsa daerah tarikan berarsir rapi untuk sistem dua kesetimbangan stabil (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggabungan nulklina, titik tetap, dan panah kompas</li>
+    <li>Penempatan separatris yang konsisten dengan tanda daerah</li>
+    <li>Pemberian arsiran serta legenda nasib akhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sketsa daerah tarikan lengkap menunjukkan seluruh titik tetap, garis pemisah dari pelana, dan minimal satu lintasan contoh di dalam tiap wilayah (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Mulai dari menggambar nulklina dan arah panahnya, tandai titik pelana, tarik separatris dengan garis tebal berbeda, lalu arsir kedua wilayah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dua wilayah arsir pada sistem persaingan menuju (3, 0) dan (0, 2) dipisahkan oleh kurva melewati (1, 1). Latihan: lengkapi arsir daerah tarikan untuk sistem <em>dx/dt = x(2 &minus; x &minus; y)</em>, <em>dy/dt = y(2 &minus; x &minus; y)</em> atau modifikasinya <em>dy/dt = y(3 &minus; 2x &minus; y)</em>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bifurkasi yang menghilangkan salah satu daerah tarikan hanya dibahas konseptual di Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih penyusunan peta lengkap sebelum beralih ke tabel tanda terstruktur di Bab 8.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Evaluasi kesalahan membaca batas pemisah</h3></summary>
+  <p><strong>Catatan:</strong> Pengecekan ulang untuk menghindari klaim keliru mengenai wilayah keamanan sistem.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mendeteksi kekeliruan batas daerah tarikan ketika panah di sekitar garis batas tidak sejalan (Strogatz, 2018).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji lintasan penyeberangan separatris (terlarang karena ketunggalan)</li>
+    <li>Pemeriksaan ulang titik uji tepat di garis batas</li>
+    <li>Sikap hati-hati pada sketsa manual beresolusi kasar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Berdasarkan ketunggalan solusi, tidak ada lintasan lain yang boleh memotong separatris dari satu daerah tarikan ke daerah tarikan lainnya (Strogatz, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah panah kompas di sepanjang sketsa batas selalu sejajar atau menuju pelana; bila ada panah yang menyilang tegas, posisi separatris harus digeser.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila panah di (1, 0,5) mengarah kuat ke kanan-atas, separatris tidak dapat diletakkan vertikal tepat melintasi (1, 0,5). Latihan: evaluasi posisi garis pemisah buatan teman menggunakan tiga titik uji.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Analisis sensitivitas stokastik terhadap gangguan acak berada di luar ruang lingkup deterministik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 7 dan menjadi kontrol mutu bagi seluruh studi kasus Bab 16 sampai Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar arah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa isoklin</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian daerah tarikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa isoklin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa isoklin dalam daerah tarikan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa isoklin, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — memeriksa isoklin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di daerah tarikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa isoklin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa isoklin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang daerah tarikan yang memuat memeriksa isoklin: diketahui dan ditanyakan ditulis lebih dulu, pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu diterapkan pada memeriksa isoklin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa isoklin diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa isoklin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam daerah tarikan. Ruang subbab sebelumnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar arah" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal daerah tarikan untuk dipakai pada bab berikutnya, "Tabel tanda turunan". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengasumsikan jarak fisik terdekat ke suatu titik tetap otomatis menjamin lintasan berakhir di titik tersebut.</p>
   </details>
 
 </details>
@@ -1726,221 +996,128 @@
 <details>
 <summary><h2>Bab 8: Tabel tanda turunan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui kolom daerah; Kolom tanda laju; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel tanda turunan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menstandarkan pembuatan tabel tanda laju perubahan sebagai jembatan yang bebas salah tafsir antara persamaan aljabar dan sketsa panah (Boyce &amp; DiPrima, 2017).</p>
 
   <details>
-  <summary><h3>A. Kolom daerah</h3></summary>
-
+  <summary><h3>A. Kolom daerah hasil partisi nulklina</h3></summary>
+  <p><strong>Catatan:</strong> Cara menamai dan membatasi setiap daerah planar ke dalam baris tabel.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom daerah secara tepat dalam rangkaian tabel tanda turunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom daerah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyusun daftar daerah monoton tanpa ada bagian bidang yang terlewat atau tumpang tindih (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom daerah dalam tabel tanda turunan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penomoran daerah I, II, III, IV sesuai urutan ruang</li>
+    <li>Penulisan batas pertidaksamaan tiap daerah secara eksplisit</li>
+    <li>Pemilihan satu titik uji bersih di dalam masing-masing daerah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom daerah, dibaca persis dalam pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — kolom daerah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel tanda turunan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Partisi bidang oleh nulklina membentuk himpunan daerah saling lepas <em>D<sub>1</sub>, D<sub>2</sub>, &hellip;, D<sub>k</sub></em> dengan tanda <em>f</em> dan <em>g</em> tetap pada tiap <em>D<sub>i</sub></em> (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom daerah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom daerah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gambar dulu kedua nulklina dengan label nomor daerah, lalu tulis pertidaksamaan penentu masing-masing daerah di kolom pertama tabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel tanda turunan yang memuat kolom daerah: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada kolom daerah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom daerah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom daerah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dua garis <em>x = 2</em> dan <em>y = 1</em> membagi bidang menjadi empat kuadran geser, misalnya Daerah I: <em>x &gt; 2, y &gt; 1</em> dengan titik uji (3, 2). Latihan: daftarkan empat daerah dan titik ujinya untuk <em>dx/dt = y &minus; x</em>, <em>dy/dt = 2 &minus; x &minus; y</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel tanda turunan. Ruang subbab berikutnya ("Kolom tanda laju") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Partisi daerah pada ruang berdimensi tiga atau lebih berada di luar bahasan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom daerah meletakkan bekal bagi seluruh rangkaian tabel tanda turunan. Ke depan, hasilnya diteruskan ke "Kolom tanda laju", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengubah sketsa daerah monoton Bab 3 menjadi format tabular terstruktur.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom tanda laju</h3></summary>
-
+  <summary><h3>B. Kolom tanda laju dan arah kompas</h3></summary>
+  <p><strong>Catatan:</strong> Pengisian nilai numerik, tanda positif/negatif, dan terjemahan arah gerak panah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom tanda laju secara tepat dalam rangkaian tabel tanda turunan. Pada akhir subbab, pembaca sanggup membedakan kolom tanda laju dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel tanda turunan.</p>
-
+  <p>Mengisi kolom tanda <em>dx/dt</em> dan <em>dy/dt</em> secara konsisten lalu mengubahnya menjadi panah diagonal (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom tanda laju dalam tabel tanda turunan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pemisahan kolom nilai numerik dari kolom tanda</li>
+    <li>Terjemahan pasangan (+, +) menjadi timur laut dan seterusnya</li>
+    <li>Penambahan kolom catatan khusus untuk garis batas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom tanda laju, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (kolom tanda laju) diurai lebih dulu, sebab kekeliruan pada tabel tanda turunan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Korelasi arah standar menetapkan <em>f &gt; 0</em> (&rarr;), <em>f &lt; 0</em> (&larr;), <em>g &gt; 0</em> (&uarr;), dan <em>g &lt; 0</em> (&darr;) pada koordinat Kartesius kanan (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom tanda laju.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom tanda laju, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Masukkan titik uji ke rumus <em>f</em> dan <em>g</em>, tuliskan nilai angkanya terlebih dulu sebelum menyederhanakan ke simbol tanda dan panah kompas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel tanda turunan yang memuat kolom tanda laju: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada kolom tanda laju baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom tanda laju diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom tanda laju, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: untuk <em>dx/dt = x &minus; 2</em>, <em>dy/dt = 1 &minus; y</em> di titik (3, 2), didapat <em>dx/dt = +1</em> (&rarr;) dan <em>dy/dt = &minus;1</em> (&darr;), maka arah gerak tenggara. Latihan: lengkapi tiga baris daerah sisanya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel tanda turunan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom daerah") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan perhitungan panjang vektor apabila diperlukan untuk visualisasi proporsional.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom daerah" sebagai bekal masuk; tanpa bekal itu, kolom tanda laju kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi templat kerja cepat untuk latihan Bab 12, Bab 13, dan studi kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat langsung menuliskan panah tanpa mencatat nilai numerik sehingga kesalahan hitung tanda sulit dilacak.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Contoh pengisian lengkap sistem non-linear</h3></summary>
+  <p><strong>Catatan:</strong> Simulasi langkah demi langkah penyusunan tabel tanda untuk sistem dengan empat daerah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel tanda turunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membangun tabel tanda utuh dari sebuah model persaingan dua peubah non-linear (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel tanda turunan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penentuan titik potong dalam kuadran pertama</li>
+    <li>Uji empat daerah di antara dua garis nulklina miring</li>
+    <li>Pencocokan hasil tabel dengan panah pada sumbu batas</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Matematika Terapan — CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Unsur istilah yang menyusunnya (contoh pengisian) diurai lebih dulu, sebab kekeliruan pada tabel tanda turunan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk sistem <em>dx/dt = x(3 &minus; x &minus; 2y)</em>, <em>dy/dt = y(2 &minus; x &minus; y)</em>, tanda di dalam kuadran I ditentukan oleh faktor linear (<em>3 &minus; x &minus; 2y</em>) dan (<em>2 &minus; x &minus; y</em>) (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan titik uji (0,5; 0,5), (2; 0,5), (0,5; 2), dan (2, 2); evaluasi kedua faktor linear lalu isi arah kompas di tabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel tanda turunan diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di (0,5; 0,5) tanda (+, +) menuju kanan-atas; di (2, 2) tanda (&minus;, &minus;) menuju kiri-bawah; di (2; 0,5) tanda (0, &minus;0,25) atau tepat ke bawah. Latihan: ulangi evaluasi di titik (2,5; 0,2) dan (0,2; 1,8).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel tanda turunan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom tanda laju") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan kasus khusus saat nulklina bersinggungan tanpa memotong tidak dimasukkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom tanda laju" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan tabel tanda turunan dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menggabungkan materi Bab 3 dan Bab 4 menjadi tabel keputusan komprehensif.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Pengecekan silang perubahan tanda antar daerah</h3></summary>
+  <p><strong>Catatan:</strong> Aturan konsistensi bahwa menyeberangi satu nulklina hanya membalik tepat satu komponen tanda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel tanda turunan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mendeteksi salah hitung tabel secara cepat dengan memeriksa transisi antar daerah bersebelahan (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel tanda turunan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Prinsip satu garis batas, satu tanda berubah</li>
+    <li>Deteksi kejanggalan bila dua tanda berubah sekaligus tanpa melewati titik tetap</li>
+    <li>Verifikasi ulang baris yang dicurigai</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel tanda turunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Saat melintasi kurva <em>x</em>-nulklina sederhana secara transversal di luar titik tetap, tanda <em>dx/dt</em> berbalik sementara tanda <em>dy/dt</em> tetap sama (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bandingkan pasangan tanda pada setiap dua daerah yang berbagi sisi batas; bila keduanya berganti tanda serentak, hitung ulang nilai di kedua titik uji.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: daerah (+, +) bertetangga melintasi <em>y</em>-nulklina wajib menjadi (+, &minus;), bukan (&minus;, &minus;). Latihan: temukan satu kesalahan tanda sengaja pada tabel empat daerah yang diberikan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel tanda turunan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku untuk akar sederhana; faktor pangkat genap seperti <em>(x &minus; 1)<sup>2</sup></em> tidak membalik tanda.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Mengurangi tingkat kesalahan dasar pada Bab 11 dan mempercepat audit mandiri.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa isoklin</h3></summary>
-
+  <summary><h3>E. Konversi tabel tanda ke sketsa potret fase</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan baris tabel kembali menjadi diagram garis arah yang mulus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian tabel tanda turunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa isoklin tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggambar minimal empat lintasan contoh hanya dengan membaca tabel tanda terverifikasi (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa isoklin dalam tabel tanda turunan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pemindahan panah kompas ke tiap daerah pada kertas berpetak</li>
+    <li>Pengikatan arah masuk dan keluar di garis batas</li>
+    <li>Pengecekan bahwa tidak ada lintasan saling berpotongan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa isoklin sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Istilah penyusunnya — memeriksa isoklin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel tanda turunan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Potret fase kualitatif terbentuk ketika panah kompas tiap daerah dihubungkan secara kontinu melintasi segmen nulklina tegak atau mendatar (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa isoklin diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa isoklin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gambar batas nulklina dahulu, tempelkan panah dari tabel pada tengah tiap daerah, lalu tarik kurva mulus yang menyinggung arah panah tanpa sudut tajam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa isoklin dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada memeriksa isoklin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa isoklin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa isoklin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: lintasan dari (0,5; 0,5) bergerak kanan-atas hingga memotong salah satu nulklina lalu berbelok menuju (3, 0) atau (0, 2). Latihan: buat sketsa tiga lintasan berbeda dari tabel Subbab C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel tanda turunan. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kurva tepat berbasis integrasi numerik Euler/Runge-Kutta bukan tujuan bab ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel tanda turunan untuk dipakai pada bab berikutnya, "Medan arah untuk model terapan". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa isoklin sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 8 dan menyiapkan penerapan model terapan pada Bab 9.</p>
   </details>
 
 </details>
@@ -1948,227 +1125,128 @@
 <details>
 <summary><h2>Bab 9: Medan arah untuk model terapan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh dua jenis interaksi; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan medan arah untuk model terapan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan fenomena dunia nyata dua peubah menjadi diagram medan arah dan nulklina yang bermakna (Strogatz, 2018).</p>
 
   <details>
-  <summary><h3>A. Contoh dua jenis interaksi</h3></summary>
-
+  <summary><h3>A. Model interaksi dua peubah: persaingan dan simbiosis</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan tanda suku silang interaksi antar dua populasi atau agen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua jenis interaksi secara tepat dalam rangkaian medan arah untuk model terapan. Pada akhir subbab, pembaca sanggup membedakan contoh dua jenis interaksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam medan arah untuk model terapan.</p>
-
+  <p>Mengenali pola interaksi persaingan, mangsa-pemangsa, dan mutualisme dari tanda koefisien persamaan (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dua jenis interaksi dalam medan arah untuk model terapan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Arti fisis tanda negatif dan positif pada suku <em>xy</em></li>
+    <li>Perbedaan bentuk nulklina linear dan hiperbolik</li>
+    <li>Identifikasi arah panah di kuadran positif</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua jenis interaksi sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Istilah penyusunnya — contoh dua jenis interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam medan arah untuk model terapan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada sistem interaksi dua populasi, suku <em>&minus;a<sub>12</sub>xy</em> dan <em>&minus;a<sub>21</sub>xy</em> mencerminkan persaingan, sedangkan tanda berlawanan mencerminkan relasi mangsa-pemangsa (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua jenis interaksi diringkas oleh pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh dua jenis interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Periksa tanda koefisien <em>xy</em> pada kedua persamaan sebelum menggambar nulklina, lalu beri keterangan peran masing-masing peubah pada label sumbu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua jenis interaksi dari awal sampai akhir: rumusan soal, penerapan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu pada contoh dua jenis interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua jenis interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua jenis interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = x(3 &minus; x &minus; 2y)</em>, <em>dy/dt = y(2 &minus; x &minus; y)</em> memodelkan persaingan karena keduanya bertanda negatif di suku <em>xy</em>. Latihan: sebutkan jenis interaksi dari <em>dx/dt = x(2 &minus; y)</em>, <em>dy/dt = y(x &minus; 1)</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini medan arah untuk model terapan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengantar mendalam model Lotka-Volterra dan logistik tunggal telah dibahas pada Buku 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua jenis interaksi meletakkan bekal bagi seluruh rangkaian medan arah untuk model terapan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua jenis interaksi sebagai bahan mentahnya.</p>
+  <p>Menerapkan alat tabel tanda Bab 8 ke sistem kontekstual sebelum studi kasus dua tangki di Bab 14.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Model reaksi dua zat kimia berurutan</h3></summary>
+  <p><strong>Catatan:</strong> Representasi peluruhan berantai zat A menjadi zat B dalam bejana teraduk.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuat medan arah peluruhan seri dua kompartemen dan membaca posisi puncak zat antara (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Persamaan laju <em>dx/dt = &minus;k<sub>1</sub>x</em>, <em>dy/dt = k<sub>1</sub>x &minus; k<sub>2</sub>y</em></li>
+    <li>Makna <em>y</em>-nulklina <em>y = (k<sub>1</sub>/k<sub>2</sub>)x</em> sebagai lokasi puncak konsentrasi B</li>
+    <li>Kecenderungan jangka panjang menuju titik asal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada reaksi berurutan orde satu dengan <em>k<sub>1</sub>, k<sub>2</sub> &gt; 0</em>, konsentrasi zat antara <em>y</em> mencapai nilai maksimum tepat saat lintasan memotong <em>y</em>-nulklina <em>y = (k<sub>1</sub>/k<sub>2</sub>)x</em> (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gambar garis <em>y = (k<sub>1</sub>/k<sub>2</sub>)x</em> di kuadran I, beri panah mendatar ke kiri sepanjang garis, dan perhatikan lintasan naik di bawah garis lalu turun di atas garis.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila <em>k<sub>1</sub> = 0,4</em> dan <em>k<sub>2</sub> = 0,2</em> per jam, <em>y</em>-nulklina adalah garis <em>y = 2x</em>; saat (<em>x, y</em>) = (5, 4), <em>dx/dt = &minus;2</em> dan <em>dy/dt = 1,2</em> (naik ke kiri-atas). Latihan: hitung arah di (5, 12).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Reaksi reversibel orde tinggi dan kesetimbangan termodinamika tidak dicakup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kegunaan langsung nulklina untuk menemukan puncak fisis tanpa menyelesaikan rumus eksponensial.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Pegas teredam dalam koordinat posisi dan kecepatan</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah persamaan gerak orde dua menjadi sistem planar untuk dibaca di bidang fase.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menterjemahkan persamaan osilator pegas teredam ke pasangan (<em>x, v</em>) dan menafsirkan spiralnya (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Substitusi <em>v = dx/dt</em> dan <em>dv/dt = &minus;(b/m)v &minus; (k/m)x</em></li>
+    <li>Arti sumbu posisi <em>x</em> dan sumbu kecepatan <em>v</em></li>
+    <li>Perbedaan redaman kurang, kritis, dan lebih secara gambar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Substitusi <em>v = x&prime;</em> mereduksi osilator linier orde dua menjadi sistem otonom planar dengan <em>x</em>-nulklina sumbu <em>v = 0</em> (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tuliskan persamaan kecepatan <em>dx/dt = v</em> dan percepatan <em>dv/dt</em>, tandai sumbu <em>v = 0</em> dengan panah vertikal, lalu cek putaran searah jarum jam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk <em>m = 1, b = 2, k = 5</em> didapat <em>dx/dt = v</em>, <em>dv/dt = &minus;5x &minus; 2v</em>; di (1, 0) arah lurus ke bawah <em>(0, &minus;5)</em> sehingga berputar searah jarum jam menuju (0, 0). Latihan: uji tanda laju di (0, 1) dan (&minus;1, 0).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Osilator non-linear terpaksa dan fenomena resonansi berada di cabang Fisika dan Persamaan Diferensial.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung uji arah putaran Bab 6 dengan sistem mekanika klasik.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh dua jenis interaksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam medan arah untuk model terapan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis panah di atas sumbu <em>x</em> (saat <em>v &gt; 0</em>) mengarah ke kiri alih-alih ke kanan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Memeriksa satuan pada model terapan</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi konsistensi dimensi setiap suku di kedua ruas persamaan model.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian medan arah untuk model terapan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memastikan seluruh konstanta dan variabel memiliki satuan selaras sebelum menggambar medan (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam medan arah untuk model terapan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Uji dimensi laju <em>[x]/[t]</em> dan <em>[y]/[t]</em></li>
+    <li>Satuan konstanta perpindahan dan laju pertumbuhan</li>
+    <li>Pencegahan penjumlahan dua besaran berbeda dimensi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di medan arah untuk model terapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Homogenitas dimensi mensyaratkan setiap suku di ruas kanan <em>dx/dt</em> mempunyai satuan sama dengan peubah <em>x</em> dibagi satuan waktu <em>t</em> (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis satuan dalam tanda kurung siku untuk setiap variabel dan konstanta, lalu kalikan serta sederhanakan setiap suku satu per satu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi medan arah untuk model terapan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jika <em>x</em> dalam kg dan <em>t</em> dalam menit, maka koefisien <em>r</em> dalam <em>&minus;rx</em> bersatuan menit<sup>&minus;1</sup>. Latihan: tentukan satuan <em>k</em> pada model interaksi <em>dx/dt = &minus;kxy</em> bila <em>x</em> dan <em>y</em> dalam individu dan <em>t</em> dalam bulan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam medan arah untuk model terapan. Ruang subbab sebelumnya ("Contoh dua jenis interaksi") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis Buckingham-Pi penuh berada di cabang Mekanika Fluida, bukan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua jenis interaksi" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan medan arah untuk model terapan dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan pemeriksaan kewajaran satuan pada Bab 11, Bab 14, dan Bab 18.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>E. Menafsirkan makna bisnis dan rekayasa dari potret fase</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan pola kurva geometris kembali menjadi bahasa keputusan praktis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian medan arah untuk model terapan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyampaikan rekomendasi singkat berbasis sketsa medan arah kepada pembaca non-matematis (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam medan arah untuk model terapan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penyampaian arti titik tetap sebagai keadaan mantap</li>
+    <li>Penjelasan osilasi, puncak sementara, dan batas kritis</li>
+    <li>Penyertaan asumsi model agar interpretasi tetap jujur</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada medan arah untuk model terapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Laporan kualitatif yang baik menerjemahkan setiap fitur geometri (nulklina, titik tetap, daerah tarikan) ke dalam perubahan kuantitas nyata bersatuan jelas (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Mulailah dari kondisi awal nyata, jelaskan arah kecenderungan awal, sebutkan puncak atau ambang penting, lalu nyatakan nilai akhir jangka panjang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang medan arah untuk model terapan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada reaksi Subbab B, ketika konsentrasi zat antara melewati garis <em>y = 2x</em>, nilainya mulai menurun sehingga waktu panen optimum berada di dekat persilangan tersebut. Latihan: tulis satu paragraf interpretasi untuk pegas teredam di Subbab C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini medan arah untuk model terapan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis biaya-manfaat finansial terperinci dipelajari di Matematika Keuangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian medan arah untuk model terapan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam medan arah untuk model terapan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di medan arah untuk model terapan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam medan arah untuk model terapan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggambar arah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar arah secara tepat dalam rangkaian medan arah untuk model terapan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menggambar arah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar arah dalam medan arah untuk model terapan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar arah, dibaca persis dalam pakem cabang Matematika Terapan: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Unsur istilah yang menyusunnya (latihan menggambar arah) diurai lebih dulu, sebab kekeliruan pada medan arah untuk model terapan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar arah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar arah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang medan arah untuk model terapan yang memuat latihan menggambar arah: diketahui dan ditanyakan ditulis lebih dulu, pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa diterapkan pada latihan menggambar arah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar arah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar arah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini medan arah untuk model terapan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar arah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal medan arah untuk model terapan untuk dipakai pada bab berikutnya, "Penaksiran perilaku jangka panjang". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar arah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (program linier titik pojok, infeasible-unbounded, simpleks slack-surplus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menutup Bab 9 dan mengantar pembaca ke penaksiran perilaku jangka panjang di Bab 10.</p>
   </details>
 
 </details>
@@ -2176,276 +1254,152 @@
 <details>
 <summary><h2>Bab 10: Penaksiran perilaku jangka panjang</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui membaca lintasan; Contoh kasus; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penaksiran perilaku jangka panjang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkai pembacaan lintasan, nulklina, dan titik tetap untuk memprediksi kondisi asimtotik sistem saat <em>t &rarr; &infin;</em> (Strogatz, 2018).</p>
 
   <details>
-  <summary><h3>A. Membaca lintasan</h3></summary>
-
+  <summary><h3>A. Membaca lintasan menuju kesetimbangan</h3></summary>
+  <p><strong>Catatan:</strong> Menelusuri jejak kualitatif dari titik awal hingga berhenti di penarik stabil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca lintasan secara tepat dalam rangkaian penaksiran perilaku jangka panjang. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca lintasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyimpulkan nilai limit (<em>x(&infin;), y(&infin;)</em>) tanpa menyelesaikan persamaan secara eksplisit (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca lintasan dalam penaksiran perilaku jangka panjang</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pelacakan panah berurutan melintasi sel daerah monoton</li>
+    <li>Pembedaan pendekatan monoton dari pendekatan berosilasi</li>
+    <li>Pencatatan arah pendekatan terhadap sumbu</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca lintasan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — membaca lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penaksiran perilaku jangka panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bila lintasan masuk ke daerah terperangkap tertutup yang hanya memuat satu simpul stabil tanpa orbit tertutup, solusi menuju titik tetap tersebut (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Mulai dari titik awal yang diberikan, ikuti panah kompas sampai menyeberangi nulklina, ulangi tiap daerah hingga mendekati lingkaran penarik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penaksiran perilaku jangka panjang yang memuat membaca lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada membaca lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada reaksi seri <em>dx/dt = &minus;0,4x</em>, <em>dy/dt = 0,4x &minus; 0,2y</em> dari (10, 0), lintasan naik hingga memotong <em>y = 2x</em> lalu meluncur turun menuju (0, 0). Latihan: taksir perilaku akhir dari (0, 10).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penaksiran perilaku jangka panjang. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembuktian formal teorema Poincare-Bendixson tidak dicakup pada bab pengantar ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca lintasan meletakkan bekal bagi seluruh rangkaian penaksiran perilaku jangka panjang. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggabungkan keterampilan tabel tanda Bab 8 dengan analisis nasib akhir.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Mengenali kecenderungan menuju tak hingga</h3></summary>
+  <p><strong>Catatan:</strong> Ciri visual lintasan yang lolos dari seluruh titik tetap dan tumbuh tanpa batas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi kapan sebuah model gagal memiliki kesetimbangan penarik terbatas (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sel daerah luar yang semua panahnya mengarah menjauh</li>
+    <li>Perbandingan laju tumbuh kedua sumbu di wilayah besar</li>
+    <li>Peringatan keterbatasan fisik model saat peubah membesar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika seluruh panah pada batas kotak persegi besar [0, <em>M</em>]<sup>2</sup> menunjuk ke luar tanpa terkurung, lintasan cenderung menuju tak hingga atau keluar dari domain valid (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi tanda komponen pada garis besar seperti <em>x = 100</em> dan <em>y = 100</em> untuk memastikan apakah sistem mendorong keluar atau menahan ke dalam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada <em>dx/dt = x + y</em>, <em>dy/dt = x + 2y</em> di kuadran I, kedua laju selalu positif sehingga seluruh titik awal positif tumbuh menuju tak hingga. Latihan: uji tanda laju pada batas <em>x = 50, y = 50</em> untuk <em>dx/dt = x(x &minus; 1)</em>, <em>dy/dt = y(2 &minus; y)</em>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Istilah teknis <em>blow-up</em> waktu hingga dibahas pada cabang Persamaan Diferensial.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membantu pembaca mengenali kapan asumsi daya dukung hilang dalam model terapan.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Memprediksi osilasi menetap atau teredam</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan putaran yang mengecil menuju titik tetap dari siklus berulang terus-menerus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menilai apakah sebuah model akan stabil diam atau terus berosilasi secara kualitatif (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola spiral menyempit sebagai tanda redaman energi</li>
+    <li>Pola pita gelang atau lingkaran tertutup sebagai osilasi menetap</li>
+    <li>Contoh fisik bandul teredam dibanding tanpa redaman</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Osilasi teredam ditandai jarak ke titik tetap yang mengecil di setiap putaran; osilasi menetap membentuk kurva tertutup yang berulang periodik (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan jari-jari lintasan di dua perpotongan berturut-turut dengan sumbu mendatar positif setelah satu putaran penuh.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila perpotongan pertama berada di (4, 0) dan putaran berikutnya di (1,2; 0), osilasi teredam menuju titik tetap; bila kembali di (4, 0), osilasi menetap. Latihan: bandingkan hasil <em>xf + yg</em> untuk pegas dengan <em>b = 0</em> dan <em>b = 2</em>.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kriteria Dulac dan Bendixson untuk menyingkirkan siklus limit dipelajari di tingkat lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambung Bab 6 (putaran) dengan evaluasi keberlanjutan di Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menaksir nilai puncak sementara sebelum stabil</h3></summary>
+  <p><strong>Catatan:</strong> Membaca kondisi ekstrem transien yang terjadi sebelum sistem mencapai keadaan mantap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menemukan lokasi perpotongan nulklina tempat <em>x</em> atau <em>y</em> mencapai nilai maksimum atau minimum sementara (Herman, 2024).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Titik balik horizontal saat melintasi <em>x</em>-nulklina</li>
+    <li>Titik balik vertikal saat melintasi <em>y</em>-nulklina</li>
+    <li>Perbedaan nilai puncak transien dan nilai kesetimbangan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai ekstrem lokal <em>x(t)</em> terjadi saat lintasan memotong <em>x</em>-nulklina, sedangkan ekstrem lokal <em>y(t)</em> terjadi saat memotong <em>y</em>-nulklina (Herman, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tandai setiap titik potong lintasan terhadap kedua nulklina, lalu catat apakah nilainya lebih besar atau lebih kecil daripada keadaan akhir.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada reaksi seri Bab 9 Subbab B, meski nilai akhir zat antara <em>y(&infin;) = 0</em>, nilainya melonjak mencapai puncak saat melintasi <em>y = 2x</em>. Latihan: jelaskan kapan peubah <em>x</em> mencapai nilai minimum sementara sebelum naik kembali pada lintasan melingkar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penentuan koordinat waktu pasti <em>t<sub>puncak</sub></em> memerlukan solusi numerik atau analitik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sangat berguna dalam perancangan batas kapasitas tangki dan kolam pada Bab 14 dan Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menilai keamanan sistem hanya dari titik tetap akhir tanpa memeriksa puncak lonjakan transien.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>E. Membandingkan skenario dari beberapa kondisi awal</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan tabel prediksi jangka panjang untuk tiga atau lebih titik mulai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penaksiran perilaku jangka panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Merangkum perbandingan lintasan dalam satu tabel ringkas yang mudah dibaca (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam penaksiran perilaku jangka panjang</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemilihan titik awal di daerah tarikan berbeda</li>
+    <li>Pencatatan arah awal, puncak sementara, dan limit akhir</li>
+    <li>Verifikasi bahwa semua skenario patuh pada batas domain</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penaksiran perilaku jangka panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Analisis skenario awal memetakan pasangan (<em>x<sub>0</sub>, y<sub>0</sub></em>) &rarr; (<em>x(&infin;), y(&infin;)</em>) beserta deskripsi jalur transien utamanya (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pilih minimal tiga kondisi awal yang mewakili daerah monoton atau kuadran berbeda, susun jalur masing-masing, lalu rangkum dalam tabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penaksiran perilaku jangka panjang yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada model persaingan Bab 7, (0,5; 2) menuju (0, 2); (2; 0,5) menuju (3, 0); sedangkan (1, 1) tetap diam. Latihan: susun tabel tiga skenario untuk model dua tangki garam Bab 4 Subbab C dengan total 30 kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penaksiran perilaku jangka panjang. Ruang subbab sebelumnya ("Membaca lintasan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Optimasi pemilihan kondisi awal berdasarkan fungsi biaya berada di cabang lain.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca lintasan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempersiapkan Bab 16 tentang bidang fase untuk pengambilan keputusan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>F. Menguji kewajaran taksiran asimtotik</h3></summary>
+  <p><strong>Catatan:</strong> Langkah akhir memastikan ramalan jangka panjang masuk akal secara fisis dan matematis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penaksiran perilaku jangka panjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Melakukan uji kewajaran batas nilai akhir terhadap hukum kekekalan dan logika terapan (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam penaksiran perilaku jangka panjang</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pemeriksaan tanda positif/negatif limit akhir</li>
+    <li>Pengecekan hukum kekekalan massa atau energi</li>
+    <li>Konsistensi limit dengan seluruh panah sekitar</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penaksiran perilaku jangka panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Suatu prediksi asimtotik sah bila memenuhi persamaan kesetimbangan, masuk domain fisik, dan menghormati kuantitas kekal bila ada (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Substitusi nilai prediksi (<em>x*, y*</em>) ke hukum kekekalan awal (misalnya <em>x + y = C</em>) dan ke kedua ruas nol persamaan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: bila tangki awal memuat 30 kg garam total, prediksi akhir (12, 20) salah karena jumlahnya 32 kg; nilai benar adalah (10, 20). Latihan: uji kewajaran klaim bahwa pegas teredam berhenti di (1, 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penaksiran perilaku jangka panjang. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pengujian statistik data eksperimen nyata.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penaksiran perilaku jangka panjang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian penaksiran perilaku jangka panjang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam penaksiran perilaku jangka panjang</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penaksiran perilaku jangka panjang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penaksiran perilaku jangka panjang yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penaksiran perilaku jangka panjang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggambar arah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar arah secara tepat dalam rangkaian penaksiran perilaku jangka panjang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menggambar arah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar arah dalam penaksiran perilaku jangka panjang</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggambar arah dipahami mengikuti pakem cabang Matematika Terapan — dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Istilah penyusunnya — latihan menggambar arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penaksiran perilaku jangka panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggambar arah bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggambar arah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penaksiran perilaku jangka panjang diambil kasus yang memuat latihan menggambar arah, lalu latihan menggambar arah dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggambar arah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggambar arah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penaksiran perilaku jangka panjang. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan penaksiran perilaku jangka panjang dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menggambar arah, kekeliruan khas pembaca adalah tertukar antara latihan menggambar arah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa isoklin</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian penaksiran perilaku jangka panjang. Pada akhir subbab, pembaca sanggup membedakan memeriksa isoklin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penaksiran perilaku jangka panjang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa isoklin dalam penaksiran perilaku jangka panjang</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa isoklin sebagaimana dirumuskan pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — memeriksa isoklin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penaksiran perilaku jangka panjang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa isoklin diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa isoklin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa isoklin dari awal sampai akhir: rumusan soal, penerapan pakem Nash tanggapan terbaik dan strategi campuran titik pelana pada memeriksa isoklin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa isoklin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa isoklin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penaksiran perilaku jangka panjang. Ruang subbab sebelumnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar arah" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penaksiran perilaku jangka panjang untuk dipakai pada bab berikutnya, "Kesalahan umum bidang fase". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa isoklin sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa isoklin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penaksiran perilaku jangka panjang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menutup Bab 10 dan menyiapkan audit kesalahan klasik pada Bab 11.</p>
   </details>
 
 </details>
@@ -2453,227 +1407,128 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum bidang fase</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui salah tanda panah; Tertukar sumbu; Mengabaikan satuan; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum bidang fase sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum pola kesalahan yang paling sering muncul saat menggambar maupun membaca bidang fase beserta cara memperbaikinya (Blanchard, Devaney &amp; Hall, 2002).</p>
 
   <details>
-  <summary><h3>A. Salah tanda panah</h3></summary>
-
+  <summary><h3>A. Salah tanda panah dan arah mata panah</h3></summary>
+  <p><strong>Catatan:</strong> Kekeliruan membaca tanda <em>dx/dt</em> sehingga mata panah mengarah berlawanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tanda panah secara tepat dalam rangkaian kesalahan umum bidang fase. Pada akhir subbab, pembaca sanggup membedakan salah tanda panah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum bidang fase.</p>
-
+  <p>Mendeteksi serta mengoreksi panah yang memiliki kemiringan benar tetapi arah gerak terbalik (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tanda panah dalam kesalahan umum bidang fase</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penyebab utama: hanya menghitung rasio <em>g/f</em> dan melupakan tanda pembilang/penyebut</li>
+    <li>Gejala visual: panah bertabrakan berlawanan arah tanpa titik tetap</li>
+    <li>Aturan verifikasi tanda terpisah untuk komponen <em>x</em> dan <em>y</em></li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah tanda panah sebagaimana dirumuskan pakem cabang Matematika Terapan: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — salah tanda panah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum bidang fase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio <em>(&minus;g)/(&minus;f) = g/f</em> memberi garis singgung yang sama, namun arah panahnya berbalik 180&deg; (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah tanda panah diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah tanda panah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jangan pernah menentukan mata panah hanya dari nilai kemiringan; selalu periksa tanda <em>f(x, y)</em> untuk kiri/kanan dan tanda <em>g(x, y)</em> untuk atas/bawah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah tanda panah dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada salah tanda panah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah tanda panah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah tanda panah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di titik (&minus;2, 4) pada <em>dx/dt = &minus;2x</em>, <em>dy/dt = &minus;y</em>, rasio adalah &minus;1. Karena <em>f = +4 &gt; 0</em> dan <em>g = &minus;4 &lt; 0</em>, panah mengarah kanan-bawah, bukan kiri-atas. Latihan: perbaiki tiga arah panah yang berbalik pada soal uji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum bidang fase. Ruang subbab berikutnya ("Tertukar sumbu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menekankan koreksi sketsa manual; bug visualisasi kode pemrograman dibahas di Ilmu Komputer.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah tanda panah meletakkan bekal bagi seluruh rangkaian kesalahan umum bidang fase. Ke depan, hasilnya diteruskan ke "Tertukar sumbu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah tanda panah sebagai bahan mentahnya.</p>
+  <p>Menguatkan kembali disiplin verifikasi Bab 2 dan Bab 8.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Tertukar sumbu dan label nulklina</h3></summary>
+  <p><strong>Catatan:</strong> Kesalahan membalik peran sumbu <em>x</em> dengan <em>y</em> atau menukar panah tegak dan mendatar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi dan meluruskan tertukarnya persamaan <em>x</em>-nulklina dan <em>y</em>-nulklina (Herman, 2024).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dampak fatal menukar panah vertikal dan horizontal pada nulklina</li>
+    <li>Tips penulisan pengingat singkat langsung di sebelah persamaan</li>
+    <li>Pengecekan ulang koordinat titik uji (<em>x, y</em>)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>x</em>-nulklina berarti perubahan <em>x</em> nol sehingga titik hanya bergerak vertikal sepanjang <em>y</em>; kesalahan umum ialah menggambar panah horizontal pada garis tersebut (Herman, 2024).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis keterangan eksplisit &lsquo;<em>dx/dt = 0</em> &rArr; panah tegak&rsquo; dan &lsquo;<em>dy/dt = 0</em> &rArr; panah mendatar&rsquo; di atas halaman kerja sebelum menggambar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada <em>dx/dt = y &minus; 2</em>, garis <em>y = 2</em> adalah <em>x</em>-nulklina sehingga panahnya tegak ke atas atau ke bawah, bukan mendatar. Latihan: periksa apakah garis <em>x = 3</em> pada <em>dy/dt = x &minus; 3</em> berpanah mendatar atau tegak.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konvensi koordinat kidal pada grafika komputer tiga dimensi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kekeliruan klasifikasi simpul dan pelana pada Bab 12 dan Bab 13.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Mengabaikan satuan dan batas fisik domain</h3></summary>
+  <p><strong>Catatan:</strong> Meloloskan koordinat negatif atau menafsirkan skala berbeda tanpa konversi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengenali cacat dimensi dan domain pada sketsa model terapan (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bahaya membaca waktu dalam detik padahal laju tertulis per menit</li>
+    <li>Menggambar populasi negatif di kuadran II dan III sebagai solusi nyata</li>
+    <li>Memeriksa ulang batas maksimum fisik seperti volume tangki</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model fisik sah hanya pada domain bertanda dan bersatuan seragam; mencampur satuan waktu memutar rasio kemiringan secara keliru (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konversikan seluruh laju ke satu satuan waktu yang sama sebelum mengisi tabel angka, lalu tandai sumbu batas fisik dengan garis tebal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tangki A mengalir masuk 2 L/menit dan tangki B bocor 0,1 L/detik (setara 6 L/menit); salah satuan akan menukar posisi garis kesetimbangan. Latihan: koreksi persamaan <em>dx/dt</em> jika laju tertulis per jam tetapi <em>t</em> diukur dalam hari.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konversi satuan fisika lanjut di luar ruang lingkup matematika terapan dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi rambu peringatan menjelang soal cerita dua tangki air Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah tanda panah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum bidang fase. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyimpulkan suatu model populasi bangkrut ke nilai negatif padahal laju kelahiran dan kematian bernilai nol di nol.</p>
   </details>
 
   <details>
-  <summary><h3>B. Tertukar sumbu</h3></summary>
-
+  <summary><h3>D. Menggambar lintasan berpotongan atau patah</h3></summary>
+  <p><strong>Catatan:</strong> Pelanggaran prinsip ketunggalan dan kehalusan pada sketsa potret fase.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tertukar sumbu secara tepat dalam rangkaian kesalahan umum bidang fase. Pada akhir subbab, pembaca sanggup membedakan tertukar sumbu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum bidang fase.</p>
-
+  <p>Memperbaiki diagram tangan yang menampilkan sudut lancip di nulklina atau silangan orbit (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tertukar sumbu dalam kesalahan umum bidang fase</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penyebab silangan: menarik lintasan tergesa-gesa tanpa mengikuti panah antara</li>
+    <li>Penyebab sudut tajam: lupa bahwa kemiringan mendatar atau tegak saat memotong nulklina</li>
+    <li>Teknik menarik kurva bantu tipis dengan pensil</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tertukar sumbu dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (tertukar sumbu) diurai lebih dulu, sebab kekeliruan pada kesalahan umum bidang fase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada sistem halus, lintasan hanya boleh bertemu di titik tetap dan harus berbelok mulus melewati nulklina dengan garis singgung vertikal atau horizontal (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tertukar sumbu bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tertukar sumbu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hapus bagian kurva yang bersilangan, periksa nilai (<em>f, g</em>) tepat di sekitar titik silang, lalu tarik ulang lintasan secara paralel mengikuti jarak antar panah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum bidang fase diambil kasus yang memuat tertukar sumbu, lalu tertukar sumbu dikerjakan mengikuti pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tertukar sumbu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tertukar sumbu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: dua orbit yang berdekatan di sekitar simpul stabil mendekat beriringan tanpa pernah menempel sebelum limit <em>t &rarr; &infin;</em>. Latihan: perbaiki sketsa contoh yang memuat satu silangan dan dua belokan tajam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum bidang fase. Ruang subbab sebelumnya ("Salah tanda panah") dan subbab berikutnya ("Mengabaikan satuan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sistem tak-halus (<em>piecewise smooth</em>) yang membolehkan sudut patah tidak dibahas di buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tanda panah" sebagai bekal masuk; tanpa bekal itu, tertukar sumbu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengabaikan satuan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum bidang fase dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga kualitas teknis diagram untuk seluruh latihan Bab 12 sampai Bab 18.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mengabaikan satuan</h3></summary>
-
+  <summary><h3>E. Prosedur audit mandiri sketsa bidang fase</h3></summary>
+  <p><strong>Catatan:</strong> Daftar periksa lima langkah sebelum menyerahkan jawaban diagram fase.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan satuan secara tepat dalam rangkaian kesalahan umum bidang fase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengabaikan satuan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan rutinitas koreksi sistematis untuk menangkap seluruh kekeliruan utama dalam dua menit (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengabaikan satuan dalam kesalahan umum bidang fase</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Lima butir cek: satuan, nulklina, titik tetap, tanda kompas, dan ketunggalan</li>
+    <li>Penerapan tanda centang singkat pada lembar kerja</li>
+    <li>Peningkatan akurasi dari sketsa kasar ke sketsa final</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengabaikan satuan dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Unsur istilah yang menyusunnya (mengabaikan satuan) diurai lebih dulu, sebab kekeliruan pada kesalahan umum bidang fase umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Audit mandiri terstruktur memastikan kecocokan antara persamaan aljabar asli, tabel tanda, dan gambar final tanpa celah logika (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengabaikan satuan bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengabaikan satuan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Baca ulang lima butir cek secara berurutan dari sumbu &rarr; nulklina &rarr; titik tetap &rarr; panah daerah &rarr; lintasan solusi sebelum menyimpulkan jawaban.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum bidang fase diambil kasus yang memuat mengabaikan satuan, lalu mengabaikan satuan dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengabaikan satuan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengabaikan satuan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: seorang pelajar menemukan bahwa titik (1, 1) tidak menolkan <em>g(x, y)</em> saat menjalankan cek butir tiga, lalu segera mengoreksi aljabar nulklina. Latihan: audit sebuah sketsa contoh dengan menemukan minimal tiga cacat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum bidang fase. Ruang subbab sebelumnya ("Tertukar sumbu") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggantikan bukti formal stabilitas pada mata kuliah Persamaan Diferensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tertukar sumbu" sebagai bekal masuk; tanpa bekal itu, mengabaikan satuan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum bidang fase dengan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum bidang fase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum bidang fase</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Matematika Terapan — antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum bidang fase, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum bidang fase diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum bidang fase. Ruang subbab sebelumnya ("Mengabaikan satuan") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan satuan" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kesalahan umum bidang fase dengan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa isoklin</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian kesalahan umum bidang fase. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa isoklin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa isoklin dalam kesalahan umum bidang fase</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa isoklin sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa isoklin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum bidang fase. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa isoklin diringkas oleh pakem cabang berikut: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa isoklin pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa isoklin dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada memeriksa isoklin, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa isoklin yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa isoklin dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum bidang fase. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum bidang fase untuk dipakai pada bab berikutnya, "Latihan isoklin". Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa isoklin sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa isoklin rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum bidang fase. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menutup Bab 11 dan mempersiapkan serangkaian latihan terarah di Bab 12 dan Bab 13.</p>
   </details>
 
 </details>
@@ -2681,230 +1536,128 @@
 <details>
 <summary><h2>Bab 12: Latihan isoklin</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui soal dua garis; Soal tiga garis; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan isoklin sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan kumpulan latihan bertingkat untuk memantapkan keterampilan menggambar garis isoklin dan nulklina dari sistem linear hingga non-linear sederhana (Herman, 2024).</p>
 
   <details>
-  <summary><h3>A. Soal dua garis</h3></summary>
-
+  <summary><h3>A. Latihan dua garis nulklina linear</h3></summary>
+  <p><strong>Catatan:</strong> Soal dasar dengan satu pasang garis lurus berpotongan di satu titik tetap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua garis secara tepat dalam rangkaian latihan isoklin. Pada akhir subbab, pembaca sanggup membedakan soal dua garis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan isoklin.</p>
-
+  <p>Menyelesaikan sketsa dua nulklina linear lengkap dengan panah segmen secara mandiri (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal dua garis dalam latihan isoklin</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penyusunan persamaan garis dari <em>f = 0</em> dan <em>g = 0</em></li>
+    <li>Penentuan koordinat potong tunggal</li>
+    <li>Pengisian panah tegak dan mendatar pada empat segmen</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal dua garis, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal dua garis) diurai lebih dulu, sebab kekeliruan pada latihan isoklin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sistem linear <em>dx/dt = a x + b y + c<sub>1</sub></em>, <em>dy/dt = d x + e y + c<sub>2</sub></em> menghasilkan dua nulklina berbentuk garis lurus yang berpotongan jika <em>ae &minus; bd &ne; 0</em> (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal dua garis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal dua garis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tentukan dua titik potong sumbu untuk tiap garis, gambar keduanya, temukan perpotongan aljabar, lalu uji satu titik per segmen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan isoklin yang memuat soal dua garis: diketahui dan ditanyakan ditulis lebih dulu, pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta diterapkan pada soal dua garis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal dua garis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal dua garis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: untuk <em>dx/dt = x + y &minus; 3</em> dan <em>dy/dt = 2x &minus; y</em>, perpotongannya di (1, 2). Latihan: buat peta nulklina lengkap beserta arah panah segmen untuk <em>dx/dt = 2x &minus; y &minus; 2</em> dan <em>dy/dt = x + y &minus; 4</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan isoklin. Ruang subbab berikutnya ("Soal tiga garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sistem linear degenerasi berdeterminan nol cukup diidentifikasi sebagai kasus khusus.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal dua garis meletakkan bekal bagi seluruh rangkaian latihan isoklin. Ke depan, hasilnya diteruskan ke "Soal tiga garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melatih penerapan langsung Bab 3 dan Bab 8 pada level dasar.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Latihan tiga garis dan cabang faktor</h3></summary>
+  <p><strong>Catatan:</strong> Soal menengah saat salah satu nulklina terpecah menjadi dua garis hasil pemfaktoran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggambar seluruh cabang nulklina terfaktor serta membagi daerah monoton secara lengkap (Strogatz, 2018).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemfaktoran bentuk kuadratik seperti <em>x(a &minus; bx &minus; cy) = 0</em></li>
+    <li>Identifikasi tiga garis atau lebih pada kuadran pertama</li>
+    <li>Pencegahan cabang nol yang terlewat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika <em>f(x, y) = p(x, y) &middot; q(x, y)</em>, maka <em>x</em>-nulklina merupakan gabungan himpunan nol <em>p = 0</em> dan <em>q = 0</em> (Strogatz, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan ruas kanan selengkap mungkin, gambar tiap faktor dengan gaya garis seragam milik nulklina yang sama, lalu nomori seluruh sel daerah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: <em>dx/dt = x(4 &minus; x &minus; y)</em> memberi dua garis <em>x = 0</em> dan <em>x + y = 4</em>. Latihan: gambar gabungan ketiga garis bila <em>dy/dt = y(2 &minus; y)</em> dan tandai semua daerah di kuadran I.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pemfaktoran polinomial berderajat di atas dua berada di luar lingkup latihan manual ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengasah ketelitian sebelum menghadapi kurva melengkung di Subbab C.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Latihan isoklin miring dan kurva parabola</h3></summary>
+  <p><strong>Catatan:</strong> Soal campuran yang melibatkan isoklin bergradien <em>c = 1</em>, <em>c = &minus;1</em>, serta nulklina parabolik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggambar kurva nulklina non-linear dan menambahkan isoklin pemandu kemiringan (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Plot kurva kuadratik <em>y = x<sup>2</sup></em> atau <em>y = 4 &minus; x<sup>2</sup></em></li>
+    <li>Penambahan isoklin <em>dy/dx = &plusmn;1</em> di sekitar titik potong</li>
+    <li>Pengamatan kelengkungan lintasan saat melintasi parabola</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Isoklin kemiringan <em>c</em> diperoleh dari <em>g(x, y) = c f(x, y)</em> dan kerap membantu memandu arah lintasan di daerah yang luas (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan tabel lima nilai <em>x</em> untuk memplot parabola secara akurat, tambahkan nulklina pasangannya, lalu bubuhkan segmen panah bergradien 1 dan &minus;1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada <em>dx/dt = y &minus; x<sup>2</sup></em>, <em>dy/dt = 1 &minus; x</em>, <em>x</em>-nulklina adalah parabola <em>y = x<sup>2</sup></em> dan <em>y</em>-nulklina adalah garis tegak <em>x = 1</em>. Latihan: tentukan persamaan isoklin <em>c = 1</em> dan gambar di sekitar (1, 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kurva eliptik atau transenden rumit tidak dimasukkan pada latihan manual.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas kelincahan menggambar dari garis lurus menuju kurva lengkung Bab 17.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Pembahasan terperinci dan koreksi kunci jawaban</h3></summary>
+  <p><strong>Catatan:</strong> Langkah verifikasi silang untuk memastikan setiap hasil latihan Bab 12 tepat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan jawaban sendiri terhadap alur penyelesaian baku dan mengenali letak kesalahan hitung (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengecekan ulang titik potong sumbu dan perpotongan antar kurva</li>
+    <li>Validasi tanda <em>f</em> dan <em>g</em> pada satu titik di luar garis</li>
+    <li>Refleksi jenis kesalahan yang paling sering terulang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembahasan lengkap selalu memverifikasi koordinat perpotongan dengan substitusi kembali ke kedua persamaan asli sebelum menarik kesimpulan arah (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cocokkan tiga elemen kunci jawaban: persamaan tiap cabang, koordinat titik tetap, dan arah panah pada minimal dua daerah berbeda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada soal Subbab C di titik (1, 1), kedua laju tepat nol; di (0, 1), <em>dx/dt = 1 &gt; 0</em> dan <em>dy/dt = 1 &gt; 0</em> (kanan-atas). Latihan: lakukan pengecekan serupa pada soal Subbab A di titik (3, 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Variasi gambar manual tetap sah selama orientasi panah dan urutan daerah benar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi tolok ukur kesiapan sebelum melangkah ke latihan titik tetap di Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal dua garis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Langsung mencocokkan bentuk akhir tanpa memeriksa kembali titik potong aljabar.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal tiga garis</h3></summary>
-
+  <summary><h3>E. Catatan ringkas pola isoklin yang sering muncul</h3></summary>
+  <p><strong>Catatan:</strong> Daftar pustaka mini bentuk nulklina standar agar pembaca cepat mengenali pola.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tiga garis secara tepat dalam rangkaian latihan isoklin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal tiga garis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merangkum arsip pribadi pasangan persamaan dan bentuk geometris nulklina (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal tiga garis dalam latihan isoklin</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pola garis silang linear</li>
+    <li>Pola parabola dan garis tegak</li>
+    <li>Pola kurva hiperbola dari suku <em>xy = k</em></li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal tiga garis dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — soal tiga garis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan isoklin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mengenali bentuk dasar irisan kerucut (garis, parabola, hiperbola) mempercepat penyusunan peta isoklin tanpa menghitung tabel panjang (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal tiga garis bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal tiga garis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Catat tiap bentuk persamaan dan pasangan nulklina yang telah diselesaikan dalam satu halaman ringkasan berkolom tiga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan isoklin diambil kasus yang memuat soal tiga garis, lalu soal tiga garis dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal tiga garis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal tiga garis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: persamaan <em>dx/dt = xy &minus; 4</em> menghasilkan <em>x</em>-nulklina hiperbola <em>y = 4/x</em> dengan asimtot di kedua sumbu. Latihan: tambahkan dua bentuk baru dari buku catatan latihan sendiri.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan isoklin. Ruang subbab sebelumnya ("Soal dua garis") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Klasifikasi geometri aljabar lanjutan di luar kebutuhan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua garis" sebagai bekal masuk; tanpa bekal itu, soal tiga garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan isoklin dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan isoklin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan isoklin</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan isoklin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan isoklin yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan isoklin. Ruang subbab sebelumnya ("Soal tiga garis") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tiga garis" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan isoklin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan isoklin</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Matematika Terapan: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan isoklin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan isoklin yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan isoklin. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan isoklin. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan isoklin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan isoklin</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan isoklin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan isoklin diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan isoklin. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan isoklin untuk dipakai pada bab berikutnya, "Latihan titik tetap". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan isoklin dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menutup Bab 12 dan mengantar pembaca ke latihan pencarian titik tetap di Bab 13.</p>
   </details>
 
 </details>
@@ -2912,267 +1665,152 @@
 <details>
 <summary><h2>Bab 13: Latihan titik tetap</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui soal satu titik; Soal dua titik; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan titik tetap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan latihan terarah menemukan, menyaring, memverifikasi, dan mengklasifikasikan titik tetap dari berbagai sistem planar (Boyce &amp; DiPrima, 2017).</p>
 
   <details>
-  <summary><h3>A. Soal satu titik</h3></summary>
-
+  <summary><h3>A. Soal satu titik tetap linear</h3></summary>
+  <p><strong>Catatan:</strong> Latihan cepat menemukan dan menguji satu kesetimbangan unik pada sistem linear non-homogen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal satu titik secara tepat dalam rangkaian latihan titik tetap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal satu titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyelesaikan sistem dua persamaan linear dan menentukan jenis titik tetapnya secara gambar (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal satu titik dalam latihan titik tetap</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Eliminasi atau substitusi untuk mencari (<em>x*, y*</em>)</li>
+    <li>Pergeseran pengamatan ke sekitar titik tetap bukan di asal</li>
+    <li>Klasifikasi pola panah di empat kuadran lokal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal satu titik, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (soal satu titik) diurai lebih dulu, sebab kekeliruan pada latihan titik tetap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk sistem <em>dx/dt = f(x, y)</em>, <em>dy/dt = g(x, y)</em> yang menggeser titik asal ke (<em>x*, y*</em>), uji tanda dilakukan pada titik <em>(x* &plusmn; h, y* &plusmn; h)</em> (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal satu titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal satu titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selesaikan sistem aljabar, verifikasi residu nol, lalu ambil empat titik uji berjarak <em>h = 0,5</em> di sekeliling (<em>x*, y*</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan titik tetap yang memuat soal satu titik: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada soal satu titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal satu titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal satu titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = &minus;x + 2</em>, <em>dy/dt = &minus;3y + 6</em> memiliki titik tetap (2, 2); di (2,5; 2,5) didapat (&minus;0,5; &minus;1,5) menuju dalam (simpul stabil). Latihan: temukan dan klasifikasikan titik tetap <em>dx/dt = x &minus; 1</em>, <em>dy/dt = &minus;2y + 4</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan titik tetap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal dua titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memakai perhitungan determinan atau jejak matriks penuh sebagai syarat wajib.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal satu titik meletakkan bekal bagi seluruh rangkaian latihan titik tetap. Ke depan, hasilnya diteruskan ke "Soal dua titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaplikasikan prosedur Bab 4 dan Bab 5 pada satu kesetimbangan tunggal.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal dua titik</h3></summary>
-
+  <summary><h3>B. Soal dua titik tetap kuadratik</h3></summary>
+  <p><strong>Catatan:</strong> Latihan menemukan sepasang titik tetap hasil irisan garis lurus dengan parabola atau suku kuadrat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua titik secara tepat dalam rangkaian latihan titik tetap. Pada akhir subbab, pembaca sanggup membedakan soal dua titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan titik tetap.</p>
-
+  <p>Menemukan seluruh akar riil dua titik tetap tanpa kehilangan akar negatif atau nol (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal dua titik dalam latihan titik tetap</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Eliminasi salah satu peubah untuk membentuk persamaan kuadrat</li>
+    <li>Uji diskriminan untuk memastikan jumlah akar riil</li>
+    <li>Evaluasi jenis tiap titik tetap secara terpisah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal dua titik sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — soal dua titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan titik tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bila substitusi menghasilkan persamaan kuadrat <em>ax<sup>2</sup> + bx + c = 0</em>, jumlah titik tetap riil mengikuti tanda diskriminan <em>&Delta; = b<sup>2</sup> &minus; 4ac</em> (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal dua titik diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal dua titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Substitusi peubah yang paling sederhana, faktorkan atau pakai rumus kuadrat, lalu hitung pasangan nilai koordinat kedua untuk tiap akar riil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal dua titik dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada soal dua titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal dua titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal dua titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: sistem <em>dx/dt = y &minus; x<sup>2</sup></em>, <em>dy/dt = 4 &minus; y</em> memberi <em>x<sup>2</sup> = 4</em> sehingga dua titik tetap: (2, 4) dan (&minus;2, 4). Latihan: tentukan seluruh titik tetap dari <em>dx/dt = y &minus; x<sup>2</sup> + 1</em>, <em>dy/dt = 2x &minus; y</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan titik tetap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal satu titik") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Akar kompleks tidak digambarkan pada bidang fase riil dua dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal satu titik" sebagai bekal masuk; tanpa bekal itu, soal dua titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal dua titik sebagai bahan mentahnya.</p>
-
+  <p>Melatih ketelitian aljabar untuk sistem berbilang kesetimbangan di Bab 18.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Soal campuran empat titik tetap interaksi</h3></summary>
+  <p><strong>Catatan:</strong> Latihan memetakan seluruh kombinasi cabang nulklina model populasi dan persaingan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan titik tetap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengidentifikasi titik asal, dua titik sumbu, dan satu titik interior tanpa terlewat (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan titik tetap</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penyusunan daftar pasangan cabang secara matriks 2 &times; 2</li>
+    <li>Penyaringan titik interior di kuadran pertama</li>
+    <li>Perbandingan peran tiap titik tetap dalam dinamika</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan titik tetap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sistem persaingan standar <em>dx/dt = x(a<sub>1</sub> &minus; b<sub>1</sub>x &minus; c<sub>1</sub>y)</em>, <em>dy/dt = y(a<sub>2</sub> &minus; b<sub>2</sub>x &minus; c<sub>2</sub>y)</em> memiliki maksimum empat titik tetap terisolasi (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Buat tabel empat kombinasi cabang: (<em>x = 0, y = 0</em>), (<em>x = 0</em>, cabang 2), (cabang 1, <em>y = 0</em>), dan (cabang 1, cabang 2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: untuk <em>dx/dt = x(4 &minus; x &minus; y)</em>, <em>dy/dt = y(3 &minus; x &minus; y)</em>, cabang interior sejajar dan tidak berpotongan sehingga hanya ada tiga titik tetap: (0, 0), (4, 0), dan (0, 3). Latihan: cari semua titik tetap untuk <em>dx/dt = x(3 &minus; x &minus; 2y)</em>, <em>dy/dt = y(4 &minus; 2x &minus; y)</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan titik tetap. Ruang subbab sebelumnya ("Soal dua titik") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kasus koeksistensi stabil vs eksklusi kompetitif mendalam dirujuk ke Buku 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua titik" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan titik tetap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan titik tetap</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: reliabilitas RBD seri AND paralel redundansi dan Weibull beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan titik tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan titik tetap diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan titik tetap. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan latihan titik tetap dengan pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggambar arah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar arah secara tepat dalam rangkaian latihan titik tetap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menggambar arah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar arah dalam latihan titik tetap</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menggambar arah sebagaimana dirumuskan pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — latihan menggambar arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan titik tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menggambar arah diringkas oleh pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menggambar arah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menggambar arah dari awal sampai akhir: rumusan soal, penerapan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop pada latihan menggambar arah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menggambar arah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menggambar arah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan titik tetap. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menggambar arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menggambar arah sebagai bahan mentahnya.</p>
-
+  <p>Menjadi latihan jembatan sebelum studi kasus model budidaya Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menggambar arah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan titik tetap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Nash tanggapan terbaik dan strategi campuran titik pelana, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa memeriksa kemungkinan dua cabang garis interior sejajar sehingga tidak ada titik tetap keempat.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa isoklin</h3></summary>
-
+  <summary><h3>D. Pembahasan langkah substitusi dan residu nol</h3></summary>
+  <p><strong>Catatan:</strong> Audit aljabar kunci jawaban seluruh latihan titik tetap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian latihan titik tetap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa isoklin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memeriksa kelengkapan dan ketepatan setiap akar menggunakan uji substitusi langsung (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa isoklin dalam latihan titik tetap</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; kerangka kerja terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pencocokan kedua ruas kanan terhadap nol</li>
+    <li>Deteksi akar asing atau salah tanda kuadrat</li>
+    <li>Verifikasi bahwa semua akar fisik tercatat</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa isoklin, dibaca persis dalam pakem cabang Matematika Terapan: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — memeriksa isoklin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan titik tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Substitusi langsung (<em>x*, y*</em>) ke persamaan awal adalah bukti paling andal bahwa tidak ada galat pemfaktoran maupun perpindahan ruas (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Nash tanggapan terbaik dan strategi campuran titik pelana. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa isoklin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa isoklin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk setiap titik yang diperoleh, hitung <em>f(x*, y*)</em> dan <em>g(x*, y*)</em> terpisah serta tuliskan nilainya secara eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan titik tetap yang memuat memeriksa isoklin: diketahui dan ditanyakan ditulis lebih dulu, pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n diterapkan pada memeriksa isoklin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa isoklin diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa isoklin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: uji (2, 4) pada Subbab B memberi <em>f = 4 &minus; 2<sup>2</sup> = 0</em> dan <em>g = 4 &minus; 4 = 0</em>. Latihan: periksa residu seluruh titik tetap yang kamu peroleh di Subbab C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan titik tetap. Ruang subbab sebelumnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis sensitivitas numerik matriks kondisi tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar arah" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan titik tetap untuk dipakai pada bab berikutnya, "Soal cerita dua tangki air". Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjamin keandalan hasil sebelum membaca arah lokal di Subbab E.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Latihan membaca pola gambar di sekitar tiap titik</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan hasil koordinat dengan arah panah tetangga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menaksir apakah tiap titik tetap yang ditemukan tergolong simpul, pelana, pusaran, atau pusat (Strogatz, 2018).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penempatan lingkaran kecil uji sekitar tiap titik tetap</li>
+    <li>Pemeriksaan kuadran arah masuk dan keluar</li>
+    <li>Catatan pembeda antara dua titik tetap dalam satu gambar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di satu potret fase yang sama, berbagai jenis titik tetap dapat berdampingan, misalnya asal sebagai simpul tak stabil dan titik interior sebagai pelana (Strogatz, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Fokuskan pengamatan hanya dalam kotak kecil di sekitar satu titik pada satu waktu agar tidak terganggu arus dari titik tetap lain.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada Subbab B, titik (2, 4) mempunyai arus berbeda dari (&minus;2, 4); uji titik (2,5; 4) dan (1,5; 4) untuk membedakannya. Latihan: buat sketsa arah panah lokal di sekitar keempat titik tetap dari Subbab C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Linearisasi formal dengan matriks Jacobian dipelajari pada Persamaan Diferensial.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam keterampilan visualisasi Bab 5 untuk aplikasi di Bab 15.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Daftar periksa kelengkapan analisis titik tetap</h3></summary>
+  <p><strong>Catatan:</strong> Format ringkasan satu halaman yang menyatukan seluruh hasil Bab 13.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun inventaris final titik tetap secara sistematis sebelum beralih ke soal cerita (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Total titik aljabar dibanding total titik fisik</li>
+    <li>Status residu nol dan jenis kualitatif</li>
+    <li>Implikasi awal terhadap perilaku jangka panjang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ringkasan analitis yang utuh mencegah kehilangan skenario kesetimbangan ketika menerjemahkan model kembali ke kasus nyata (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat tiap titik pada satu baris lengkap: koordinat, validitas domain, bukti residu (0, 0), dan dugaan jenis gambar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: baris (0, 0) pada model persaingan dicatat valid di batas domain, residu (0, 0), simpul tak stabil. Latihan: susun daftar periksa final untuk soal Subbab C.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup penentuan parameter bifurkasi kritis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 13 dan membuka soal cerita terapan dua tangki air pada Bab 14.</p>
   </details>
 
 </details>
@@ -3180,224 +1818,128 @@
 <details>
 <summary><h2>Bab 14: Soal cerita dua tangki air</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui membaca data; Menggambar medan; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita dua tangki air sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membimbing penerapan bidang fase, nulklina, dan garis kesetimbangan pada model pencampuran zat terlarut di dua tangki saling terhubung (Boyce &amp; DiPrima, 2017).</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Membaca data dan menyusun neraca massa</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan volume, debit aliran, dan konsentrasi ke sistem dua persamaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita dua tangki air. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Merumuskan sistem laju massa garam pada dua tangki terhubung tertutup (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam soal cerita dua tangki air</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dimensi hitung terkait: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Identifikasi volume tetap <em>V<sub>1</sub>, V<sub>2</sub></em> dan debit resirkulasi <em>r</em></li>
+    <li>Laju masuk dikurangi laju keluar pada tiap tangki</li>
+    <li>Kesamaan satuan kg/menit pada semua suku</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita dua tangki air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bila dua tangki bervolume <em>V<sub>1</sub></em> dan <em>V<sub>2</sub></em> bertukar larutan pada debit sama <em>r</em>, maka <em>dx/dt = &minus;(r/V<sub>1</sub>)x + (r/V<sub>2</sub>)y</em> dan <em>dy/dt = (r/V<sub>1</sub>)x &minus; (r/V<sub>2</sub>)y</em> (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gambar kotak dua tangki, beri panah aliran beserta konsentrasi <em>x/V<sub>1</sub></em> dan <em>y/V<sub>2</sub></em>, lalu tulis selisih masuk minus keluar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita dua tangki air yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dengan <em>V<sub>1</sub> = 50</em> L, <em>V<sub>2</sub> = 100</em> L, <em>r = 5</em> L/menit, didapat <em>dx/dt = &minus;0,1x + 0,05y</em>, <em>dy/dt = 0,1x &minus; 0,05y</em>. Latihan: susun persamaan jika <em>V<sub>1</sub> = 40</em> L, <em>V<sub>2</sub> = 80</em> L, <em>r = 4</em> L/menit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita dua tangki air. Ruang subbab berikutnya ("Menggambar medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Volume tangki diasumsikan tetap dengan pencampuran sempurna seketika.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita dua tangki air. Ke depan, hasilnya diteruskan ke "Menggambar medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menerapkan disiplin satuan Bab 9 dan Bab 11 pada masalah rekayasa klasik.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menggambar medan</h3></summary>
-
+  <summary><h3>B. Menggambar medan arah dan garis kesetimbangan</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan himpunan titik setimbang dan arah aliran menuju garis konservasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar medan secara tepat dalam rangkaian soal cerita dua tangki air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menggambar medan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyusun peta nulklina berimpit dan medan arah untuk model dua tangki (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menggambar medan dalam soal cerita dua tangki air</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kedua nulklina berimpit pada <em>y = (V<sub>2</sub>/V<sub>1</sub>)x</em></li>
+    <li>Arti fisik kesamaan konsentrasi <em>x/V<sub>1</sub> = y/V<sub>2</sub></em></li>
+    <li>Arah panah bergradien &minus;1 menuju garis kesetimbangan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menggambar medan sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (menggambar medan) diurai lebih dulu, sebab kekeliruan pada soal cerita dua tangki air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Karena <em>dx/dt + dy/dt = 0</em>, setiap lintasan bergerak sepanjang garis lurus <em>x + y = C</em> dengan kemiringan <em>dy/dx = &minus;1</em> (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menggambar medan diringkas oleh pakem cabang berikut: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menggambar medan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gambar garis <em>y = 2x</em> di kuadran I, evaluasi titik di bawah dan di atas garis, lalu lukis panah bergradien &minus;1 menuju garis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menggambar medan dari awal sampai akhir: rumusan soal, penerapan pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta pada menggambar medan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menggambar medan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menggambar medan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di (30, 0), didapat <em>dx/dt = &minus;3</em> dan <em>dy/dt = +3</em> kg/menit sehingga lintasan bergerak menuju (10, 20). Latihan: evaluasi laju di titik (0, 30).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita dua tangki air. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tangki terbuka dengan aliran masuk air tawar menurunkan massa total menuju nol.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menggambar medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menggambar medan sebagai bahan mentahnya.</p>
-
+  <p>Menggunakan konsep garis kesetimbangan Bab 4 Subbab C secara nyata.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menggambar medan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita dua tangki air. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mencari satu titik potong unik padahal kedua persamaan saling bergantung.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Menafsirkan keadaan akhir dan laju peluruhan</h3></summary>
+  <p><strong>Catatan:</strong> Membaca perubahan konsentrasi kedua tangki dari kondisi awal hingga mantap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita dua tangki air. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung pembagian massa akhir antar tangki secara proporsional volume (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita dua tangki air</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dimensi hitung terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penggunaan kekekalan massa <em>x + y = C</em></li>
+    <li>Konsentrasi akhir seragam <em>C / (V<sub>1</sub> + V<sub>2</sub>)</em></li>
+    <li>Perubahan besar laju saat mendekati kesetimbangan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita dua tangki air, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada kesetimbangan tertutup, massa terbagi: <em>x* = C &middot; V<sub>1</sub>/(V<sub>1</sub> + V<sub>2</sub>)</em> dan <em>y* = C &middot; V<sub>2</sub>/(V<sub>1</sub> + V<sub>2</sub>)</em> (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Jumlahkan massa awal untuk memperoleh <em>C</em>, bagi proporsional terhadap volume, lalu amati penurunan besar laju |<em>dx/dt</em>|.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita dua tangki air diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Nash tanggapan terbaik dan strategi campuran titik pelana sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk <em>C = 30</em> kg, <em>V<sub>1</sub> = 50</em> L, <em>V<sub>2</sub> = 100</em> L, keadaan akhir (10, 20) kg dengan konsentrasi 0,2 kg/L. Latihan: tentukan (<em>x*, y*</em>) jika massa awal 15 kg dan 30 kg.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita dua tangki air. Ruang subbab sebelumnya ("Menggambar medan") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Waktu pasti mencapai 95% kesetimbangan memerlukan solusi eksponensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar medan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita dua tangki air dengan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan geometri bidang fase dengan interpretasi operator lapangan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Uji kekekalan dan pemeriksaan domain fisik</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi massa total konstan dan tidak ada nilai negatif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita dua tangki air. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengaudit jawaban soal dua tangki memakai persamaan kekekalan (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam soal cerita dua tangki air</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; kerangka kerja terkait: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uji jumlah <em>x(0) + y(0) = x* + y*</em></li>
+    <li>Uji kesamaan konsentrasi <em>x*/V<sub>1</sub> = y*/V<sub>2</sub></em></li>
+    <li>Pastikan sumbu negatif tidak terlintasi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (memeriksa) diurai lebih dulu, sebab kekeliruan pada soal cerita dua tangki air umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Invariant <em>I(x, y) = x + y</em> memenuhi <em>dI/dt = dx/dt + dy/dt = 0</em>, sehingga konstan di sepanjang lintasan (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Jumlahkan kedua persamaan diferensial untuk membuktikan <em>dI/dt = 0</em>, lalu cek titik akhir terhadap dua syarat kekekalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada (10, 20), <em>10 + 20 = 30</em> kg dan <em>10/50 = 20/100 = 0,2</em> kg/L. Latihan: deteksi kesalahan klaim akhir (15, 15) untuk volume 50 L dan 100 L.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita dua tangki air. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kebocoran atau reaksi pengendapan melanggar kekekalan massa garam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
+  <p>Memperkuat prosedur audit kewajaran Bab 10 Subbab F.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa isoklin</h3></summary>
-
+  <summary><h3>E. Variasi tangki dengan saluran buang</h3></summary>
+  <p><strong>Catatan:</strong> Perbandingan cepat saat tangki kedua diberi aliran pembuangan keluar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian soal cerita dua tangki air. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa isoklin dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan medan arah tangki tertutup dari tangki terbuka bocor (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa isoklin dalam soal cerita dua tangki air</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penambahan suku <em>&minus;(r<sub>out</sub>/V<sub>2</sub>)y</em> pada tangki 2</li>
+    <li>Runtuhnya garis kesetimbangan menjadi titik (0, 0)</li>
+    <li>Pergeseran lintasan meninggalkan <em>x + y = C</em></li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa isoklin dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Istilah penyusunnya — memeriksa isoklin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita dua tangki air. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Adanya debit keluar bersih tanpa pasokan zat terlarut baru meruntuhkan garis kesetimbangan menjadi titik tetap tunggal (0, 0) (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa isoklin bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa isoklin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gambar ulang kedua nulklina dengan suku buang baru, lalu periksa bahwa keduanya hanya berpotongan di asal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita dua tangki air diambil kasus yang memuat memeriksa isoklin, lalu memeriksa isoklin dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa isoklin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa isoklin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tambahan buang <em>&minus;0,05y</em> mengubah <em>dy/dt = 0,1x &minus; 0,1y</em> sehingga <em>y</em>-nulklina menjadi <em>y = x</em> dan titik tetap tunggal (0, 0). Latihan: gambar arah panah baru di kuadran I.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita dua tangki air. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Optimasi pengendalian katup otomatis berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita dua tangki air untuk dipakai pada bab berikutnya, "Menaksir kestabilan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan soal cerita dua tangki air dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 14 dan membuka evaluasi kestabilan komparatif di Bab 15.</p>
   </details>
 
 </details>
@@ -3405,230 +1947,128 @@
 <details>
 <summary><h2>Bab 15: Menaksir kestabilan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir kestabilan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memadukan tanda visual, nulklina, dan uji sederhana untuk menilai ketahanan kesetimbangan terhadap gangguan kecil (Strogatz, 2018).</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Membandingkan model stabil dan tak stabil secara visual</h3></summary>
+  <p><strong>Catatan:</strong> Pengamatan langsung respons sistem terhadap pergeseran kecil kondisi awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir kestabilan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan kesetimbangan stabil asimtotik, netral, dan tak stabil (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir kestabilan</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Uji gangguan kecil di sekeliling titik tetap</li>
+    <li>Perbedaan orbit tetap dekat vs kembali ke titik</li>
+    <li>Pembanding bandul teredam dibanding ideal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir kestabilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Titik tetap stabil Lyapunov jika lintasan dekat tetap berada dekat; stabil asimtotik jika kembali menuju titik itu saat <em>t &rarr; &infin;</em> (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bayangkan lingkaran tipis berjari-jari <em>&delta;</em> di sekitar titik tetap; periksa apakah arus di dalamnya tinggal, masuk, atau keluar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kestabilan diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: <em>dx/dt = &minus;2x, dy/dt = &minus;y</em> stabil asimtotik; <em>dx/dt = y, dy/dt = &minus;x</em> netral; <em>dx/dt = x, dy/dt = &minus;2y</em> tak stabil. Latihan: kelompokkan ketiganya lewat panah lingkaran uji.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir kestabilan. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukti formal epsilon-delta stabilitas Lyapunov dipelajari di Persamaan Diferensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir kestabilan. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir kestabilan dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menggabungkan pola Bab 5 dengan konteks kepekaan gangguan Bab 7.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Pengaruh perubahan kecil parameter terhadap kestabilan</h3></summary>
+  <p><strong>Catatan:</strong> Pengenalan intuitif efek menggeser satu koefisien pada arah panah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi kepekaan kestabilan saat konstanta redaman berubah tanda (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Transisi redaman negatif, nol, dan positif</li>
+    <li>Pergeseran posisi nulklina akibat parameter</li>
+    <li>Konsep ambang batas atau bifurkasi secara gambar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perubahan kualitatif jumlah atau kestabilan titik tetap akibat variasi parameter disebut bifurkasi (Blanchard, Devaney &amp; Hall, 2002).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan dua sketsa nulklina berdampingan pada dua nilai parameter berbeda, lalu catat perubahan titik potong dan arah panah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada <em>dx/dt = &mu;x + y, dy/dt = &minus;x + &mu;y</em>, <em>&mu; &lt; 0</em> pusaran stabil, <em>&mu; = 0</em> pusat, dan <em>&mu; &gt; 0</em> pusaran tak stabil. Latihan: hitung tanda <em>xf + yg</em> untuk ketiga kasus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi lengkap bifurkasi pelana-simpul dan Hopf berada di cabang lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi fondasi kewaspadaan saat menerapkan model pada kebijakan di Bab 16.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Uji kewajaran antara sketsa dan intuisi fisik</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi kontradiksi antara kestabilan matematika dan sifat fisik masalah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa apakah kesimpulan stabilitas masuk akal bagi fenomena nyata (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sistem pasif berenergi gesek wajib meluruh</li>
+    <li>Tanda bahaya bila model tertutup tumbuh tanpa batas</li>
+    <li>Arah gaya pemulih terhadap simpangan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Model fisik terisolasi dengan disipasi tidak mungkin menghasilkan pusaran tak stabil tanpa sumber energi eksternal (Boyce &amp; DiPrima, 2017).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah wajar peubah terus membesar tanpa masukan energi baru; bila tidak, audit kembali tanda koefisien redaman.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila model pegas teredam menghasilkan <em>xf + yg &gt; 0</em>, pasti ada salah tanda pada koefisien <em>&minus;(b/m)v</em>. Latihan: koreksi tanda <em>dv/dt = &minus;5x + 2v</em> agar menggambarkan gesekan pasif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sistem aktif seperti penguat elektronik dapat mengambil energi dari catu daya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih nalar rekayasa sebelum mengambil keputusan di Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pembanding, kekeliruan khas pembaca adalah tertukar antara contoh pembanding dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menerima hasil pusaran tak stabil pada pendinginan pasif tanpa mengecek tanda koefisien.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>D. Merangkum tingkat keyakinan penilaian stabilitas</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan kesimpulan visual pasti dari kasus batas yang butuh Jacobian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir kestabilan. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir kestabilan.</p>
-
+  <p>Melaporkan hasil kestabilan secara jujur beserta batas kepastiannya (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir kestabilan</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Label stabil kuat, tak stabil kuat, atau kasus batas</li>
+    <li>Kapan gambar tangan saja tidak memadai</li>
+    <li>Rekomendasi verifikasi lanjutan yang tepat</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Matematika Terapan: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir kestabilan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada kasus batas seperti pusat atau pusaran beredaman sangat lemah, metode gambar wajib didampingi uji tanda radial atau linearisasi (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tambahkan catatan di bawah tiap kesimpulan kestabilan apakah sudah teruji oleh <em>xf + yg</em> atau baru dugaan visual awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pusat ideal <em>dx/dt = y, dy/dt = &minus;x</em> sensitif terhadap gangguan karena redaman sekecil apa pun mengubahnya menjadi spiral. Latihan: beri label kepastian untuk tiga model contoh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kestabilan. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Metode nilai eigen matriks 2 &times; 2 dirujuk ke cabang Persamaan Diferensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
-
+  <p>Menegaskan kejujuran epistemik sesuai standar analisis matematis.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>E. Latihan diagnosis kestabilan lintas skenario</h3></summary>
+  <p><strong>Catatan:</strong> Pengujian terpadu menafsirkan kestabilan tiga sistem dari peta nulklina.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir kestabilan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menentukan kestabilan tiap titik tetap dan dampak gangguan kecilnya (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir kestabilan</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tiga kasus: simpul, pelana, dan osilasi teredam</li>
+    <li>Simpulan singkat dampak pergeseran 5%</li>
+    <li>Perbandingan ketahanan antar sistem</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Matematika Terapan: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir kestabilan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Diagnosis kestabilan lengkap menghubungkan pola panah lokal, daerah tarikan, dan respons terhadap pergeseran awal tipis (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Evaluasi tiap skenario dengan lokasi titik tetap, arah panah sekitar, dan apakah sistem pulih dari gangguan 5%.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pegas teredam yang disimpangkan 5% kembali menuju (0, 0) secara spiral sehingga pulih stabil. Latihan: tulis diagnosis serupa bagi sistem persaingan Bab 7 di sekitar (1, 1) dan (3, 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kestabilan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup simulasi stokastik terhadap gangguan acak kontinu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir kestabilan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir kestabilan</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir kestabilan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kestabilan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kestabilan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir kestabilan dengan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menggambar arah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar arah secara tepat dalam rangkaian menaksir kestabilan. Pada akhir subbab, pembaca sanggup membedakan latihan menggambar arah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir kestabilan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menggambar arah dalam menaksir kestabilan</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menggambar arah dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Istilah penyusunnya — latihan menggambar arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir kestabilan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menggambar arah bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menggambar arah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kestabilan diambil kasus yang memuat latihan menggambar arah, lalu latihan menggambar arah dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menggambar arah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menggambar arah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kestabilan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar arah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir kestabilan untuk dipakai pada bab berikutnya, "Bidang fase dan keputusan". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan menaksir kestabilan dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menggambar arah, kekeliruan khas pembaca adalah tertukar antara latihan menggambar arah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menutup Bab 15 dan menjadi jembatan menuju keputusan berbasis bidang fase di Bab 16.</p>
   </details>
 
 </details>
@@ -3636,267 +2076,150 @@
 <details>
 <summary><h2>Bab 16: Bidang fase dan keputusan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bidang fase dan keputusan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan batas daerah tarikan dan puncak transien menjadi pedoman pengambilan keputusan yang terukur di lapangan (Blanchard, Devaney &amp; Hall, 2002).</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Memilih titik operasi aman di dalam daerah tarikan</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan jarak pengaman dari garis pemisah separatris.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bidang fase dan keputusan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menilai apakah suatu target operasi memiliki ruang aman memadai terhadap gangguan (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam bidang fase dan keputusan</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemilihan kondisi awal jauh dari separatris</li>
+    <li>Estimasi jarak minimum ke batas daerah tarikan</li>
+    <li>Perbedaan target efisien dan target tahan gangguan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada bidang fase dan keputusan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Titik operasi tangguh berada di interior daerah tarikan yang diinginkan dengan margin jarak <em>d(p<sub>0</sub>, S) &ge; d<sub>min</sub></em> terhadap separatris <em>S</em> (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Plot posisi saat ini pada peta daerah tarikan Bab 7, ukur jarak terdekat ke batas pelana, lalu pertimbangkan apakah fluktuasi data mampu mendorongnya menyeberang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada sistem persaingan dengan separatris dekat <em>y = x</em>, kondisi (2,0; 0,5) jauh lebih aman untuk mempertahankan spesies <em>x</em> dibanding (1,2; 1,0). Latihan: bandingkan margin aman titik (2,5; 0,8) dan (1,1; 0,9).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bidang fase dan keputusan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengukuran margin stokastik berbasis variansi berada di cabang Probabilitas dan Statistika.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian bidang fase dan keputusan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Matematika Terapan ditopang oleh pakem reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Menerapkan peta daerah tarikan Bab 7 ke keputusan praktis.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Mengendalikan risiko puncak transien</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan lintasan tidak melampaui ambang kerusakan sebelum stabil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bidang fase dan keputusan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguji apakah jalur menuju titik tetap stabil melewati zona terlarang kapasitas (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam bidang fase dan keputusan</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penggambaran garis batas kapasitas maksimum <em>x<sub>maks</sub></em> dan <em>y<sub>maks</sub></em></li>
+    <li>Identifikasi lintasan yang menembus zona merah sebelum berbelok</li>
+    <li>Pemilihan jalur awal alternatif yang tetap di zona aman</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bidang fase dan keputusan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Meskipun limit akhir berada di zona aman, suatu lintasan tetap tidak layak bila <em>sup<sub>t&ge;0</sub> y(t) &gt; y<sub>maks</sub></em> pada fase transien (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tambahkan garis lurus batas kapasitas pada bidang fase, lacak arah gerak dari kondisi awal melewati nulklina, dan cek potensi pelampauan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bidang fase dan keputusan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada reaksi seri Bab 9 Subbab B, meski <em>y(&infin;) = 0</em>, jika kapasitas bejana untuk zat antara hanya 4 unit dan lintasan memuncak di 5 unit, operasi harus diubah. Latihan: usulkan batas kondisi awal aman <em>x(0)</em> agar puncak tetap terkendali.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bidang fase dan keputusan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kontrol optimal dengan kendala keadaan dipelajari pada mata kuliah Teori Kontrol.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan bidang fase dan keputusan dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyambung pembacaan puncak transien Bab 10 Subbab D dengan batas rekayasa.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Menilai intervensi pemulihan menuju wilayah baik</h3></summary>
+  <p><strong>Catatan:</strong> Merancang perubahan keadaan awal minimum agar sistem berpindah daerah tarikan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bidang fase dan keputusan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bidang fase dan keputusan.</p>
-
+  <p>Menentukan arah dan besar intervensi yang cukup untuk menggeser titik melintasi separatris (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam bidang fase dan keputusan</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penggeseran horizontal (tambah <em>x</em>) vs vertikal (kurangi <em>y</em>)</li>
+    <li>Pencegahan intervensi terlalu kecil yang kembali jatuh ke titik lama</li>
+    <li>Dokumentasi biaya relatif kedua arah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bidang fase dan keputusan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Intervensi pemulihan berhasil bila titik pasca-intervensi <em>p<sub>baru</sub> = p<sub>lama</sub> + &Delta;p</em> terletak tegas di dalam daerah tarikan target (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Dari titik awal bermasalah, tarik panah mendatar dan tegak menuju batas separatris terdekat, lalu pilih arah terpendek atau termurah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bidang fase dan keputusan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem program linier titik pojok, infeasible-unbounded, simpleks slack-surplus diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dari kondisi (0,8; 1,2) pada sistem persaingan Bab 7, menambah <em>x</em> sebesar 0,6 menjadi (1,4; 1,2) dapat mendorong melintasi separatris menuju domain spesies <em>x</em>. Latihan: usulkan intervensi vertikal untuk kasus sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bidang fase dan keputusan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis finansial rinci biaya intervensi tidak dibahas pada buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Nash tanggapan terbaik dan strategi campuran titik pelana dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memanfaatkan langsung konsep peka batas Bab 7 Subbab C.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Komunikasi visual rekomendasi kepada pengambil keputusan</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun satu lembar penjelasan diagram fase tanpa jargon berlebihan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian bidang fase dan keputusan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyajikan temuan bidang fase dalam bahasa yang mudah dipahami pemangku kepentingan (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam bidang fase dan keputusan</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Struktur tiga bagian: situasi sekarang, arah alami, opsi intervensi</li>
+    <li>Penyorotan warna sederhana: zona aman vs zona risiko</li>
+    <li>Pencantuman asumsi dan batas model secara jujur</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bidang fase dan keputusan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ringkasan eksekutif diagram fase memadukan satu peta bersih berlabel satuan dengan maksimal tiga poin keputusan terukur (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hapus garis bantu yang tidak perlu, pertahankan hanya nulklina utama, batas zona aman, dan dua lintasan pembanding (tanpa intervensi vs dengan intervensi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bidang fase dan keputusan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: laporan tangki menuliskan konsentrasi akhir 0,2 kg/L beserta syarat pencampuran tertutup tanpa kehilangan massa. Latihan: ringkas rekomendasi Bab 14 dalam tiga kalimat lugas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bidang fase dan keputusan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Desain grafis publikasi atau dasbor interaktif berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menggambar arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempersiapkan penyajian laporan akhir kajian kasus Bab 18.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menggambar arah</h3></summary>
-
+  <summary><h3>E. Latihan menyusun memo keputusan dari potret fase</h3></summary>
+  <p><strong>Catatan:</strong> Praktik merumuskan pilihan tindakan berdasarkan tiga opsi titik awal berbeda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menggambar arah secara tepat dalam rangkaian bidang fase dan keputusan. Pada akhir subbab, pembaca sanggup membedakan latihan menggambar arah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bidang fase dan keputusan.</p>
-
+  <p>Memilih satu dari tiga rencana operasi berdasarkan kriteria aman transien dan tahan gangguan (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menggambar arah dalam bidang fase dan keputusan</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perbandingan tiga skenario awal pada peta yang sama</li>
+    <li>Evaluasi risiko puncak dan jarak ke separatris</li>
+    <li>Pemilihan skenario terbaik disertai alasan kuantitatif</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menggambar arah, dibaca persis dalam pakem cabang Matematika Terapan: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — latihan menggambar arah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bidang fase dan keputusan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pemilihan keputusan berbasis bidang fase menuntut uji tiga indikator serentak: tujuan akhir, margin separatris, dan puncak transien (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menggambar arah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menggambar arah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Susun matriks 3 &times; 3 (skenario vs indikator), beri skor kualitatif jujur, lalu tuliskan rekomendasi beserta satu tindakan pantauan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bidang fase dan keputusan yang memuat latihan menggambar arah: diketahui dan ditanyakan ditulis lebih dulu, pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi diterapkan pada latihan menggambar arah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menggambar arah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menggambar arah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: skenario A stabil namun puncak transien melebihi batas; skenario B aman penuh dengan margin 0,8 unit sehingga dipilih. Latihan: evaluasi tiga kondisi awal berbeda pada sistem Subbab A.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bidang fase dan keputusan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengambilan keputusan multikriteria formal dibahas pada rumpun Analisis Keputusan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menggambar arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menggambar arah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghubungkan kemampuan analisis grafis dengan keputusan nyata.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa isoklin</h3></summary>
-
+  <summary><h3>F. Catatan keterbatasan model deterministik dalam keputusan</h3></summary>
+  <p><strong>Catatan:</strong> Pengingat bahwa model bidang fase bebas gangguan acak tidak menjamin kepastian mutlak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian bidang fase dan keputusan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa isoklin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengidentifikasi asumsi utama yang perlu dipantau saat menerapkan rekomendasi model planar (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa isoklin dalam bidang fase dan keputusan</li>
-    <li>Kerangka: EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV; kerangka kerja terkait: Nash tanggapan terbaik dan strategi campuran titik pelana</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengaruh ketidakpastian parameter dan cuaca atau pasar</li>
+    <li>Perlunya pemantauan ulang berkala</li>
+    <li>Kapan harus beralih ke model stokastik atau berdimensi lebih tinggi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa isoklin dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — memeriksa isoklin — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bidang fase dan keputusan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap rekomendasi dari model deterministik planar wajib disertai catatan sensitivitas parameter dan batas validitas data kalibrasi (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa isoklin bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa isoklin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tuliskan minimal dua faktor luar yang diabaikan model dan sebutkan bagaimana faktor itu dapat menggeser posisi nulklina.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bidang fase dan keputusan diambil kasus yang memuat memeriksa isoklin, lalu memeriksa isoklin dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa isoklin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa isoklin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: penguapan air pada tangki terbuka mengubah volume <em>V</em> sehingga persamaan dua tangki tertutup perlu dikoreksi. Latihan: sebutkan dua gangguan nyata pada model persaingan spesies.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bidang fase dan keputusan. Ruang subbab sebelumnya ("Latihan menggambar arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pemodelan stokastik dan deret waktu dibahas di cabang Statistika dan Probabilitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menggambar arah" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bidang fase dan keputusan untuk dipakai pada bab berikutnya, "Gabungan medan dan isoklin". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan bidang fase dan keputusan dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 16 dan membuka sintesis penuh medan serta isoklin di Bab 17.</p>
   </details>
 
 </details>
@@ -3904,230 +2227,126 @@
 <details>
 <summary><h2>Bab 17: Gabungan medan dan isoklin</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui membaca soal; Menggambar; Menganalisis; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan medan dan isoklin sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan medan arah kisi, nulklina, isoklin miring, dan tabel tanda menjadi satu alur kerja analisis planar lengkap (Herman, 2024).</p>
 
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
-
+  <summary><h3>A. Membaca soal dan merencanakan lapisan gambar</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan elemen minimum yang perlu digambar agar potret fase utuh dan bersih.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian gabungan medan dan isoklin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca soal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merancang urutan pelapisan kisi, nulklina, dan isoklin dari soal utuh (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam gabungan medan dan isoklin</li>
-    <li>Kerangka: Nash tanggapan terbaik dan strategi campuran titik pelana; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Identifikasi sifat otonom, domain fisik, dan satuan</li>
+    <li>Pemilihan rentang jendela agar semua titik tetap tampak</li>
+    <li>Penentuan isoklin tambahan di daerah paling kosong</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca soal dipahami mengikuti pakem cabang Matematika Terapan — Nash tanggapan terbaik dan strategi campuran titik pelana. Pembaca dikenalkan pada kosakata pokoknya — membaca soal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan medan dan isoklin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Alur kerja terpadu dimulai dari lapisan geometri tetap (nulklina dan titik tetap), diikuti lapisan penuntun (isoklin dan panah kisi), lalu lapisan solusi (lintasan contoh) (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca soal bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca soal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Sebelum menggambar, tulis satu paragraf rencana: persamaan, domain sumbu, daftar nulklina, dan dua nilai isoklin bantu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan medan dan isoklin diambil kasus yang memuat membaca soal, lalu membaca soal dikerjakan mengikuti pakem siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca soal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca soal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk <em>dx/dt = x(2 &minus; x &minus; y)</em>, <em>dy/dt = y(x &minus; 1)</em>, jendela [0, 3] &times; [0, 3] memuat seluruh titik tetap (0, 0), (2, 0), dan (1, 1). Latihan: rancang jendela dan lapisan gambar untuk <em>dx/dt = y &minus; x<sup>2</sup></em>, <em>dy/dt = 1 &minus; x</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan medan dan isoklin. Ruang subbab berikutnya ("Menggambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Otomasi grafik memakai kode perangkat lunak berada di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian gabungan medan dan isoklin. Ke depan, hasilnya diteruskan ke "Menggambar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan medan dan isoklin dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membaca soal, kekeliruan khas pembaca adalah tertukar antara membaca soal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyatukan teknik Bab 2, Bab 3, dan Bab 8 menjadi satu protokol kerja.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menggambar</h3></summary>
-
+  <summary><h3>B. Menggambar lapisan nulklina, isoklin, dan kisi</h3></summary>
+  <p><strong>Catatan:</strong> Eksekusi rapi menggabungkan tiga unsur bantu pada satu bidang Kartesius.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar secara tepat dalam rangkaian gabungan medan dan isoklin. Pada akhir subbab, pembaca sanggup membedakan menggambar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan medan dan isoklin.</p>
-
+  <p>Menyusun peta gabungan tanpa tumpang tindih label atau keruwetan garis (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menggambar dalam gabungan medan dan isoklin</li>
-    <li>Kerangka: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi; kerangka kerja terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Urutan warna/gaya garis dari tipis ke tebal</li>
+    <li>Pengisian panah kisi hanya pada titik luar nulklina</li>
+    <li>Penambahan panah tegak/mendatar pada semua segmen nulklina</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggambar dipahami mengikuti pakem cabang Matematika Terapan — kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Pembaca dikenalkan pada kosakata pokoknya — menggambar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan medan dan isoklin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keakuratan sketsa gabungan meningkat tajam ketika segmen isoklin <em>c = &plusmn;1</em> ditempatkan di daerah transisi antara kedua nulklina (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar bertumpu pada pakem cabang ini: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menggambar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gambar nulklina tipis putus-putus, tambahkan titik tetap berlabel jelas, isi segmen panah pada 8 sampai 12 titik kisi representatif, lalu lengkapi arah nulklina.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan medan dan isoklin diambil kasus yang memuat menggambar, lalu menggambar dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggambar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggambar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada sistem Subbab A, <em>x</em>-nulklina <em>x + y = 2</em> dan <em>y</em>-nulklina <em>x = 1</em> berpotongan di (1, 1); titik uji (0,5; 0,5) memberi (+, &minus;0,25) ke kanan-bawah. Latihan: tambahkan lima titik kisi tambahan pada kuadran I.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan medan dan isoklin. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penggunaan lebih dari tiga kurva isoklin biasanya mengaburkan sketsa manual.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, menggambar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan medan dan isoklin dengan pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menggambar, kekeliruan khas pembaca adalah tertukar antara menggambar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyiapkan dasar visual lengkap untuk analisis lintasan di Subbab C.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menganalisis</h3></summary>
-
+  <summary><h3>C. Menganalisis orbit utama dan daerah tarikan</h3></summary>
+  <p><strong>Catatan:</strong> Menarik lintasan solusi representatif dari sudut dan sekitar titik tetap.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian gabungan medan dan isoklin. Pada akhir subbab, pembaca sanggup membedakan menganalisis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan medan dan isoklin.</p>
-
+  <p>Menyimpulkan struktur global potret fase dari peta gabungan medan dan isoklin (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menganalisis dalam gabungan medan dan isoklin</li>
-    <li>Kerangka: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; dimensi hitung terkait: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penelusuran orbit dari empat daerah monoton</li>
+    <li>Identifikasi arah rotasi jika arus mengelilingi titik interior</li>
+    <li>Penentuan nasib akhir tiap titik awal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganalisis, dibaca persis dalam pakem cabang Matematika Terapan: Nash tanggapan terbaik dan strategi campuran titik pelana. Unsur istilah yang menyusunnya (menganalisis) diurai lebih dulu, sebab kekeliruan pada gabungan medan dan isoklin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada sistem Subbab A di sekitar titik (1, 1), panah berputar berlawanan jarum jam karena di (1,5; 1) <em>dy/dt = 0,5 &gt; 0</em> dan di (1; 1,5) <em>dx/dt = &minus;0,5 &lt; 0</em> (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganalisis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganalisis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Tarik tiga lintasan contoh dari sisi berbeda menggunakan pensil tebal sambil menjaga agar selalu menyinggung segmen panah kisi dan memotong nulklina tegak/mendatar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan medan dan isoklin yang memuat menganalisis: diketahui dan ditanyakan ditulis lebih dulu, pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu diterapkan pada menganalisis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganalisis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganalisis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: dari (0,5; 1,5) pada sistem Subbab A, lintasan bergerak ke bawah-kanan hingga memotong garis <em>x = 1</em> secara mendatar lalu naik menuju (1, 1). Latihan: sketsa lintasan dari (2,5; 0,5) dan (0,5; 0,5).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan medan dan isoklin. Ruang subbab sebelumnya ("Menggambar") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembuktian formal apakah spiral menutup atau menyusut memerlukan uji Jacobian/Lyapunov.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menganalisis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghubungkan kemampuan Bab 6 (putaran) dan Bab 10 (asimtotik) dalam satu diagram.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Memeriksa konsistensi tiga lapis gambar</h3></summary>
+  <p><strong>Catatan:</strong> Verifikasi bahwa panah kisi, panah nulklina, dan lintasan tidak saling bertentangan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian gabungan medan dan isoklin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menemukan dan memperbaiki setiap ketidaksinkronan arah di antara tiga lapisan gambar (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dalam gabungan medan dan isoklin</li>
-    <li>Kerangka: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu; kerangka kerja terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Cek kecocokan sudut lintasan di atas segmen panah kisi</li>
+    <li>Cek tidak adanya silangan antar lintasan di titik biasa</li>
+    <li>Cek residu nol pada semua titik tetap</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa, dibaca persis dalam pakem cabang Matematika Terapan: siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan medan dan isoklin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ketidaksinkronan satu tanda saja terlihat segera bila sebuah lintasan menembus segmen panah kisi pada sudut lancip besar atau berbelok tajam di luar nulklina (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: reliabilitas RBD seri AND paralel redundansi dan Weibull beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Telusuri satu lintasan pilihan dari awal sampai akhir, cocokkan dengan minimal tiga segmen panah kisi dan satu titik potong nulklina.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan medan dan isoklin yang memuat memeriksa: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada memeriksa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: bila lintasan melewati (1; 1,5) ke arah kanan-atas, terjadi kontradiksi karena di titik itu <em>dx/dt = &minus;0,5 &lt; 0</em> (seharusnya ke kiri-atas). Latihan: lakukan audit tiga lapis pada sketsa lengkap Subbab C.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan medan dan isoklin. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Memeriksa isoklin") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemeriksaan galat pemotongan integrasi komputer.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa isoklin", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menegakkan standar kontrol mutu Bab 11 sebelum kajian kasus puncak di Bab 18.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa isoklin</h3></summary>
-
+  <summary><h3>E. Latihan sintesis satu halaman utuh</h3></summary>
+  <p><strong>Catatan:</strong> Mengerjakan satu persoalan penuh dari persamaan hingga ringkasan tiga kalimat keputusan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa isoklin secara tepat dalam rangkaian gabungan medan dan isoklin. Pada akhir subbab, pembaca sanggup membedakan memeriksa isoklin dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan medan dan isoklin.</p>
-
+  <p>Menghasilkan satu lembar kerja potret fase lengkap beserta kesimpulan kualitatif yang dapat dibaca mandiri (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa isoklin dalam gabungan medan dan isoklin</li>
-    <li>Kerangka: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kelengkapan judul, sumbu bersatuan, legenda, dan tabel tanda</li>
+    <li>Kejelasan koordinat seluruh titik tetap</li>
+    <li>Ringkasan perilaku jangka panjang dan batas model</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa isoklin dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa isoklin — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan medan dan isoklin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Lembar kerja gabungan siap pakai menyatukan seluruh tahapan Bab 1 sampai Bab 16 dalam satu artefak visual terverifikasi (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa isoklin bertumpu pada pakem cabang ini: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa isoklin dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan satu lembar kertas berpetak: separuh kiri untuk peta gabungan, separuh kanan untuk tabel tanda, titik tetap, dan simpulan tiga kalimat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan medan dan isoklin diambil kasus yang memuat memeriksa isoklin, lalu memeriksa isoklin dikerjakan mengikuti pakem antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa isoklin dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa isoklin harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ringkasan sistem Subbab A menyatakan keberadaan simpul tak stabil di asal, pelana di (2, 0), dan penarik berosilasi di (1, 1). Latihan: susun satu halaman penuh untuk <em>dx/dt = x(3 &minus; x &minus; y)</em>, <em>dy/dt = y(x &minus; 1)</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan medan dan isoklin. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Evaluasi numerik presisi tinggi dapat dilanjutkan menggunakan perangkat komputasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, memeriksa isoklin kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan medan dan isoklin untuk dipakai pada bab berikutnya, "Kajian kasus dua kolam budidaya". Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan gabungan medan dan isoklin dengan pakem kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 17 dan membuka kajian kasus penutup dua kolam budidaya pada Bab 18.</p>
   </details>
 
 </details>
@@ -4135,233 +2354,134 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus dua kolam budidaya</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Dinamik Planar: Medan Arah dan Isoklin" (Bidang Matematika, cabang Matematika Terapan, kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan). Isi bab bergerak melalui membaca data; Menggambar medan; Menganalisis; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus dua kolam budidaya sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup menerapkan seluruh metode bidang fase, medan arah, nulklina, dan penilaian risiko pada kajian dua kolam budidaya terhubung (Boyce &amp; DiPrima, 2017).</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Membaca data dan menyusun model dua kolam</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan persamaan dinamika biomassa atau nutrien antar dua kolam dengan kanal pertukaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus dua kolam budidaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menerjemahkan parameter budidaya nyata ke sistem diferensial otonom planar (Boyce &amp; DiPrima, 2017).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus dua kolam budidaya</li>
-    <li>Kerangka: reliabilitas RBD seri AND paralel redundansi dan Weibull beta; dimensi hitung terkait: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Laju tumbuh logistik lokal pada kolam 1 (kapasitas 20 ton) dan kolam 2 (kapasitas 15 ton)</li>
+    <li>Suku pertukaran aliran <em>0,1(x &minus; y)</em> antar kanal penghubung</li>
+    <li>Verifikasi satuan ton/bulan dan domain kuadran pertama</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Matematika Terapan — program linier titik pojok, infeasible-unbounded, simpleks slack-surplus. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus dua kolam budidaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Model dua kolam budidaya ditulis sebagai <em>dx/dt = 0,4x(1 &minus; x/20) &minus; 0,1(x &minus; y)</em> dan <em>dy/dt = 0,3y(1 &minus; y/15) + 0,1(x &minus; y)</em> untuk <em>x, y &ge; 0</em> (Boyce &amp; DiPrima, 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Identifikasi pertumbuhan bersih tiap kolam terlebih dulu, tambahkan perpindahan proporsional selisih kepadatan, lalu periksa tanda fisik di batas <em>x = 0</em> dan <em>y = 0</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus dua kolam budidaya diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada (<em>x, y</em>) = (10, 5) ton, diperoleh <em>dx/dt = 2,0 &minus; 0,5 = 1,5</em> ton/bulan dan <em>dy/dt = 1,0 + 0,5 = 1,5</em> ton/bulan (kemiringan +1). Latihan: hitung vektor arah pada titik (15, 15).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dua kolam budidaya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menggambar medan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Model mengasumsikan suhu air, pakan, dan panen musiman tetap selama periode analisis.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus dua kolam budidaya. Ke depan, hasilnya diteruskan ke "Menggambar medan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus dua kolam budidaya dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membaca data, kekeliruan khas pembaca adalah tertukar antara membaca data dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggabungkan keterampilan perumusan Bab 9 dan Bab 14 ke dalam studi kasus puncak.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menggambar medan</h3></summary>
-
+  <summary><h3>B. Menggambar medan arah dan kedua nulklina parabola</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan dua parabola nulklina serta segmen arah pada kisi kuadran pertama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar medan secara tepat dalam rangkaian kajian kasus dua kolam budidaya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menggambar medan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menyusun peta nulklina non-linear dan panah kisi bersih untuk domain [0, 25] &times; [0, 20] (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menggambar medan dalam kajian kasus dua kolam budidaya</li>
-    <li>Kerangka: program linier titik pojok, infeasible-unbounded, simpleks slack-surplus; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menyatakan <em>x</em>-nulklina eksplisit <em>y = x &minus; 4x(1 &minus; x/20)</em></li>
+    <li>Menyatakan <em>y</em>-nulklina eksplisit <em>x = y &minus; 3y(1 &minus; y/15)</em></li>
+    <li>Plot lima titik kunci per kurva parabola dan evaluasi kisi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menggambar medan dipahami mengikuti pakem cabang Matematika Terapan — siklus pemodelan Blum tujuh tahap: konstruksi hingga validasi. Istilah penyusunnya — menggambar medan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dua kolam budidaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kedua nulklina model dua kolam membentuk kurva parabola miring yang berpotongan di (0, 0) dan satu titik kesetimbangan interior positif (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menggambar medan bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menggambar medan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Susun tabel lima nilai <em>x</em> (0, 5, 10, 15, 20) untuk <em>x</em>-nulklina dan lima nilai <em>y</em> (0, 5, 10, 15) untuk <em>y</em>-nulklina, gambar kurva halus, lalu isi 9 panah kisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus dua kolam budidaya diambil kasus yang memuat menggambar medan, lalu menggambar medan dikerjakan mengikuti pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menggambar medan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menggambar medan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada <em>x</em>-nulklina saat <em>x = 10</em>, didapat <em>y = 10 &minus; 20 = &minus;10</em> (di luar kuadran I); saat <em>x = 20</em>, didapat <em>y = 20</em>. Latihan: hitung nilai <em>y</em> di <em>x = 15</em> pada <em>x</em>-nulklina dan cek arah vertikalnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dua kolam budidaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Persamaan kuadratik tingkat tinggi untuk titik potong interior presisi dapat diselesaikan secara numerik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menggambar medan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus dua kolam budidaya dengan pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menggambar medan, kekeliruan khas pembaca adalah tertukar antara menggambar medan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menerapkan teknik Bab 12 Subbab C dan Bab 17 pada data riil budidaya.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menganalisis</h3></summary>
-
+  <summary><h3>C. Menganalisis kesetimbangan, daerah aliran, dan tren waktu</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan lokasi kira-kira kesetimbangan positif dan membandingkan skenario tebar awal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus dua kolam budidaya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menganalisis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menafsirkan pergerakan stok kedua kolam dari tiga kondisi tebar awal berbeda (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menganalisis dalam kajian kasus dua kolam budidaya</li>
-    <li>Kerangka: dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; dimensi hitung terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Evaluasi arus pada titik (15, 15), (10, 5), dan (20, 18)</li>
+    <li>Pembuktian invariansi kuadran pertama (aliran selalu masuk dari sumbu)</li>
+    <li>Pelacakan lintasan menuju kesetimbangan di dekat kapasitas 15 sampai 20 ton</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganalisis, dibaca persis dalam pakem cabang Matematika Terapan: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop. Istilah penyusunnya — menganalisis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dua kolam budidaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Di sepanjang sumbu <em>x = 0</em> dengan <em>y &gt; 0</em>, nilai <em>dx/dt = 0,1y &gt; 0</em> mengarah ke dalam kuadran I; hal serupa berlaku di <em>y = 0</em> sehingga stok positif tidak pernah menjadi negatif (Blanchard, Devaney &amp; Hall, 2002).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganalisis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganalisis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ambil tiga titik tebar awal: rendah (5, 5), timpang (18, 4), dan padat (22, 18), lalu lacak panah masing-masing menuju zona perpotongan kedua nulklina.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dua kolam budidaya yang memuat menganalisis: diketahui dan ditanyakan ditulis lebih dulu, pakem EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV diterapkan pada menganalisis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganalisis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganalisis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada (15, 15), diperoleh <em>dx/dt = 1,5</em> ton/bulan dan <em>dy/dt = 0</em> sehingga lintasan bergerak mendatar ke kanan menuju kesetimbangan dengan <em>x* &gt; 15</em>. Latihan: taksir arah dari titik awal timpang (18, 4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dua kolam budidaya. Ruang subbab sebelumnya ("Menggambar medan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Estimasi waktu pasti menuju 95% kapasitas stabil dilakukan dengan integrasi numerik di luar buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar medan" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Matematika Terapan, pokok ini bertumpu pada pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menganalisis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggabungkan analisis titik tetap Bab 13 dan skenario awal Bab 10.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Menyimpulkan strategi pengelolaan dan ambang risiko</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan rekomendasi operasional budidaya berdasarkan bacaan potret fase.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus dua kolam budidaya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyusun saran batas tebar dan pertukaran kanal untuk menjaga produktivitas kedua kolam (Herman, 2024).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus dua kolam budidaya</li>
-    <li>Kerangka: CPM deterministik lawan PERT (a+4m+b)/6 dan Johnson untuk flow-shop; kerangka kerja terkait: kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Evaluasi dampak pembukaan atau penutupan kanal pertukaran</li>
+    <li>Pencegahan kelebihan beban sesaat di kolam kecil (kapasitas 15 ton)</li>
+    <li>Pencatatan asumsi cuaca dan kualitas air yang perlu dipantau</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dua kolam budidaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pertukaran aliran antar dua kolam menyetarakan kepadatan tetapi dapat menaikkan beban kolam berkapasitas lebih kecil melewati kapasitas alaminya (Herman, 2024).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kesamaan geometrik faktor skala dan Buckingham-Pi Re = rho V L/mu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan nilai kesetimbangan saat kanal ditutup (<em>x* = 20, y* = 15</em>) dengan saat kanal dibuka (<em>x* &lt; 20, y* &gt; 15</em>), lalu jelaskan keuntungan dan risiko biologisnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus dua kolam budidaya diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: tanpa kanal, kolam kecil berhenti di 15 ton; dengan kanal terbuka, aliran dari kolam besar mendorong kolam kecil di atas 15 ton sehingga aerasi tambahan disarankan. Latihan: usulkan satu indikator lapangan untuk memantau asumsi model.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dua kolam budidaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis keekonomian pakan, harga jual, dan risiko penyakit dibahas pada kajian bisnis perikanan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus dua kolam budidaya dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menerapkan prinsip memo keputusan Bab 16 dalam konteks nyata.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Mencatat hasil akhir dan jembatan ke buku berikutnya</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Buku 11 dengan ringkasan artefak kajian kasus dan peta jalan menuju model diskrit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus dua kolam budidaya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mendokumentasikan seluruh hasil perhitungan, diagram, asumsi, dan kaitan Buku 11 terhadap Buku 12 (Strogatz, 2018).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus dua kolam budidaya</li>
-    <li>Kerangka: antrean M/M/1 L = rho/(1-rho) hukum Little L = lambda W; dimensi hitung terkait: Malthus lawan logistik daya dukung K dan Lotka-Volterra predator-mangsa</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Daftar kelengkapan: persamaan, dua nulklina, tabel tanda, dan memo saran</li>
+    <li>Refleksi keunggulan metode gambar dibanding hanya membaca angka</li>
+    <li>Jembatan konseptual menuju persamaan beda diskrit di Buku 12</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Matematika Terapan — EOQ akar(2DS/H), ROP = d.L + stok pengaman, dan pohon keputusan EMV. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dua kolam budidaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Buku 11 berfokus pada sistem dinamik kontinu planar; apabila pengamatan waktu dicatat secara bertahap diskret (<em>t = 0, 1, 2, &hellip;</em>), model beralih ke persamaan beda pada Buku 12 (Strogatz, 2018).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Nash tanggapan terbaik dan strategi campuran titik pelana. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Susun satu lembar indeks kajian kasus yang menautkan gambar, tabel verifikasi, dan keterbatasan model, lalu tutup dengan catatan kesiapan beralih ke waktu diskret.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus dua kolam budidaya diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kalibrasi-verifikasi: NSE dan R-squared, kuadrat terkecil minim residu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pemantauan biomassa kolam yang dicatat satu kali tiap awal bulan secara alami cocok dimodelkan ulang memakai persamaan beda orde satu. Latihan: tuliskan satu pertanyaan lanjutan yang cocok dijawab dengan Buku 12.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dua kolam budidaya. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengenalan formal peta iterasi dan chaos diskrit dimulai pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 02. Model Pertumbuhan, Populasi, dan Perubahan. Dalam susunan cabang Matematika Terapan, subbab ini menempati simpul yang menghubungkan kajian kasus dua kolam budidaya dengan pakem dualitas kuat dan complementary slackness, Hungarian Diversifikasi n x n; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup seluruh rangkaian 18 bab Buku 11 dan mengantar pembaca menuju Buku 12 (Persamaan Beda).</p>
   </details>
 
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ol>
+<li>Strogatz, S. H. (2018). <em>Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering</em> (ed. ke-2). CRC Press. <a href="https://www.biodyn.ro/course/literatura/Nonlinear_Dynamics_and_Chaos_2018_Steven_H._Strogatz.pdf">PDF</a></li>
+<li>Boyce, W. E., &amp; DiPrima, R. C. (2017). <em>Elementary Differential Equations and Boundary Value Problems</em> (ed. ke-11). Wiley. <a href="https://scienceclopedia.wordpress.com/wp-content/uploads/2019/09/william-e.-boyceelementary-differential-equations-and-boundary-value-problems-wiley-2017.pdf">PDF</a></li>
+<li>Blanchard, P., Devaney, R. L., &amp; Hall, G. R. (2002). <em>Differential Equations</em> (ed. ke-2). Brooks/Cole. <a href="https://books.google.com/books/about/Differential_Equations.html?id=Gh-SFmNOQj0C">Tautan</a></li>
+<li>Herman, R. (2024). <em>A First Course in Differential Equations for Scientists and Engineers</em> (Bab 6: Linear Systems) dan <em>A Second Course in Ordinary Differential Equations</em> (Bab 2.2: Equilibrium Solutions). Mathematics LibreTexts. <a href="https://math.libretexts.org/Bookshelves/Differential_Equations/A_First_Course_in_Differential_Equations_for_Scientists_and_Engineers_(Herman)/06%3A_Linear_Systems/6.01%3A_Linear_Systems">LibreTexts</a></li>
+</ol>
