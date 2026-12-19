@@ -14,6 +14,8 @@
   <details>
   <summary><h3>A. Model harus diuji bukan dipercaya</h3></summary>
 
+  <p><strong>Catatan:</strong> Subbab Bab 1.A membahas 'model harus diuji bukan dipercaya' secara praktis dalam rangkaian Bab 1: Gagasan validasi.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -34,10 +36,10 @@
   <p>Galat prediksi pada titik uji ke-k didefinisikan sebagai e_k = y_pred,k - y_obs,k. Jika e_k sistematis satu tanda (bias != 0), maka terdapat struktur fisik yang belum tertangkap oleh model.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Model waktu tempuh M1: t = 6 + 1,6*d (menit, d dalam km). Pada data latih (5-25 km), galat mutlak rata-rata hanya 0,50 menit. Namun, ketika dipakai tanpa uji pada rute lebih padat (12-35 km), galat rata-rata melonjak menjadi 3,67 menit dengan bias -3,67 menit. Latihan mandiri: terapkan prinsip 'model harus diuji bukan dipercaya' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 1.</p>
+  <p>Model waktu tempuh M1: t = 6 + 1,6*d (menit, d dalam km). Pada data latih (5-25 km), galat mutlak rata-rata hanya 0,50 menit. Namun, ketika dipakai tanpa uji pada rute lebih padat (12-35 km), galat rata-rata melonjak menjadi 3,67 menit dengan bias -3,67 menit. Latihan terarah (Bab 1.A): terapkan perhitungan 'model harus diuji bukan dipercaya' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 1, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.A berfokus khusus pada 'model harus diuji bukan dipercaya' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 1.A berhenti pada aspek 'model harus diuji bukan dipercaya'; konsep pendahulunya berada di formulasi dasar model pada Buku 01 hingga Buku 06, sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 1.B (Contoh kasus).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan tahap pencocokan parameter pada Buku 06 menuju pengujian kelayakan pakai.</p>
@@ -49,6 +51,8 @@
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 1.B membahas 'contoh kasus' secara praktis dalam rangkaian Bab 1: Gagasan validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -70,10 +74,10 @@
   <p>Tabel uji minimum memuat lima kolom: d (km), y_obs (menit), y_pred (menit), e = y_pred - y_obs, dan |e|/y_obs (untuk y_obs != 0) (%).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada rute d = 35 km, M1 memprediksi 6 + 1,6(35) = 62,00 menit, sedangkan waktu aktual adalah 70,00 menit (galat -8,00 menit atau 11,43%). Latihan mandiri: terapkan prinsip 'contoh kasus' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 1.</p>
+  <p>Pada rute d = 35 km, M1 memprediksi 6 + 1,6(35) = 62,00 menit, sedangkan waktu aktual adalah 70,00 menit (galat -8,00 menit atau 11,43%). Latihan terarah (Bab 1.B): terapkan perhitungan 'contoh kasus' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 1, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.B berfokus khusus pada 'contoh kasus' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 1.B berhenti pada aspek 'contoh kasus'; konsep pendahulunya berada di subbab Bab 1.A (Model harus diuji bukan dipercaya), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 1.C (Memeriksa hasil).</p>
 
   <h4>Keterkaitan</h4>
   <p>Data d_train dan d_test ini dipakai kembali secara konsisten pada Bab 2, Bab 8, dan Bab 10.</p>
@@ -85,6 +89,8 @@
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 1.C membahas 'memeriksa hasil' secara praktis dalam rangkaian Bab 1: Gagasan validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -103,13 +109,13 @@
   <p>Metrik agregat merangkum kinerja model pada banyak pengamatan menjadi beberapa angka yang mudah dibandingkan antar versi model (Giordano et al., 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>MAE = (1/m)*sum|e_k|; RMSE = sqrt((1/m)*sum(e_k^2)); MAPE = (1/m)*sum|e_k/y_obs,k|; Bias = (1/m)*sum(e_k).</p>
+  <p>MAE = (1/m)*sum|e_k|; RMSE = sqrt((1/m)*sum(e_k^2)); MAPE = (1/m)*sum|e_k/y_obs,k| (untuk y_obs,k != 0); Bias = (1/m)*sum(e_k).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk M1 pada data uji: MAE = 3,67 mnt, RMSE = 4,61 mnt, MAPE = 6,70%, dan Bias = -3,67 mnt. Perbedaan RMSE &gt; MAE menandakan adanya satu titik dengan galat jauh lebih besar. Latihan mandiri: terapkan prinsip 'memeriksa hasil' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 1.</p>
+  <p>Untuk M1 pada data uji: MAE = 3,67 mnt, RMSE = 4,61 mnt, MAPE = 6,70%, dan Bias = -3,67 mnt. Perbedaan RMSE &gt; MAE menandakan adanya satu titik dengan galat jauh lebih besar. Latihan terarah (Bab 1.C): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'memeriksa hasil' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.C berfokus khusus pada 'memeriksa hasil' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 1.C berhenti pada aspek 'memeriksa hasil'; konsep pendahulunya berada di subbab Bab 1.B (Contoh kasus), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 1.D (Menyimpulkan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjembatani penilaian teknis menuju ambang kelayakan pemakai di Bab 7.</p>
@@ -121,6 +127,8 @@
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 1.D membahas 'menyimpulkan' secara praktis dalam rangkaian Bab 1: Gagasan validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -142,10 +150,10 @@
   <p>Kriteria umum: Lulus jika semua uji satuan/kewajaran lolos dan MAE/galat maks di bawah ambang; Tolak/Revisi jika terdapat bias sistematis atau pelanggaran batas fisik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Putusan untuk M1: Ditolak untuk rute di atas 25 km karena galat mencapai 8,00 menit dan seluruh titik uji menunjukkan bias negatif (-3,67 menit). Lulus terbatas untuk rute pendek 5-20 km. Latihan mandiri: terapkan prinsip 'menyimpulkan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 1.</p>
+  <p>Putusan untuk M1: Ditolak untuk rute di atas 25 km karena galat mencapai 8,00 menit dan seluruh titik uji menunjukkan bias negatif (-3,67 menit). Lulus terbatas untuk rute pendek 5-20 km. Latihan terarah (Bab 1.D): terapkan perhitungan 'menyimpulkan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 1, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.D berfokus khusus pada 'menyimpulkan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 1.D berhenti pada aspek 'menyimpulkan'; konsep pendahulunya berada di subbab Bab 1.C (Memeriksa hasil), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 1.E (Latihan menguji model).</p>
 
   <h4>Keterkaitan</h4>
   <p>Diperluas menjadi kerangka keputusan pemakaian penuh di Bab 16.</p>
@@ -157,6 +165,8 @@
 
   <details>
   <summary><h3>E. Latihan menguji model</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 1.E membahas 'latihan menguji model' secara praktis dalam rangkaian Bab 1: Gagasan validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -178,10 +188,10 @@
   <p>Gunakan model uji y = 2*x + 5 pada titik (4, 14), (8, 22), (12, 33).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Prediksi berturut-turut: 13, 21, 29. Galat e_k: -1, -1, -4. MAE = 2,00 dan Bias = -2,00. Pola seluruh galat negatif mengindikasikan kemiringan atau konstanta terlalu kecil. Latihan mandiri: terapkan prinsip 'latihan menguji model' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 1.</p>
+  <p>Prediksi berturut-turut: 13, 21, 29. Galat e_k: -1, -1, -4. MAE = 2,00 dan Bias = -2,00. Pola seluruh galat negatif mengindikasikan kemiringan atau konstanta terlalu kecil. Latihan terarah (Bab 1.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'latihan menguji model' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.E berfokus khusus pada 'latihan menguji model' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 1.E berhenti pada aspek 'latihan menguji model'; konsep pendahulunya berada di subbab Bab 1.D (Menyimpulkan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 1.F (Memeriksa ketepatan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi pemanasan menuju bank soal validasi data baru di Bab 12.</p>
@@ -193,6 +203,8 @@
 
   <details>
   <summary><h3>F. Memeriksa ketepatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 1.F membahas 'memeriksa ketepatan' secara praktis dalam rangkaian Bab 1: Gagasan validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -214,10 +226,10 @@
   <p>Hitung rasio degradasi rho = RMSE_uji / RMSE_latih. Jika rho &gt; 2,0, selidiki kemungkinan overfitting atau pergeseran rezim data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M1: RMSE_latih = 0,67 mnt dan RMSE_uji = 4,61 mnt, sehingga rho = 6,88 (sinyal kuat perlunya uji data baru dan revisi struktur). Latihan mandiri: terapkan prinsip 'memeriksa ketepatan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 1.</p>
+  <p>Pada M1: RMSE_latih = 0,67 mnt dan RMSE_uji = 4,61 mnt, sehingga rho = 6,88 (sinyal kuat perlunya uji data baru dan revisi struktur). Latihan terarah (Bab 1.F): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'memeriksa ketepatan' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 1.F berfokus khusus pada 'memeriksa ketepatan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 1.F berhenti pada aspek 'memeriksa ketepatan'; konsep pendahulunya berada di subbab Bab 1.E (Latihan menguji model), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 2 (Validasi dengan data baru).</p>
 
   <h4>Keterkaitan</h4>
   <p>Konsep rasio degradasi ini dibahas langsung dalam pemisahan data di Bab 2.</p>
@@ -236,6 +248,8 @@
 
   <details>
   <summary><h3>A. Memisahkan data latih dan uji</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 2.A membahas 'memisahkan data latih dan uji' secara praktis dalam rangkaian Bab 2: Validasi dengan data baru.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -257,10 +271,10 @@
   <p>Pastikan irisan D_latih cap D_uji = himpunan kosong dan setiap statistik normalisasi dihitung hanya dari D_latih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kasus waktu tempuh, 5 titik (5-25 km) dipakai membangun M1, sementara 4 titik baru (12, 18, 28, 35 km) disimpan khusus sebagai data uji yang tidak disentuh saat menentukan konstanta 6 dan 1,6. Latihan mandiri: terapkan prinsip 'memisahkan data latih dan uji' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 2.</p>
+  <p>Pada kasus waktu tempuh, 5 titik (5-25 km) dipakai membangun M1, sementara 4 titik baru (12, 18, 28, 35 km) disimpan khusus sebagai data uji yang tidak disentuh saat menentukan konstanta 6 dan 1,6. Latihan terarah (Bab 2.A): terapkan perhitungan 'memisahkan data latih dan uji' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 2, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 2.A berfokus khusus pada 'memisahkan data latih dan uji' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 2.A berhenti pada aspek 'memisahkan data latih dan uji'; konsep pendahulunya berada di Bab 1 (Gagasan validasi), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 2.B (Contoh kasus).</p>
 
   <h4>Keterkaitan</h4>
   <p>Teknik validasi silang (k-fold) dasar sudah diperkenalkan di Buku 06; di sini fokusnya adalah protokol uji independen.</p>
@@ -272,6 +286,8 @@
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 2.B membahas 'contoh kasus' secara praktis dalam rangkaian Bab 2: Validasi dengan data baru.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -293,10 +309,10 @@
   <p>M2 menambahkan suku kuadratik kemacetan: t = 6 + 1,5*d + 0,009*d^2. Evaluasi dilakukan pada himpunan uji yang persis sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada data uji: M1 memberi MAE = 3,67 mnt dan RMSE = 4,61 mnt; M2 menurunkan MAE menjadi 0,45 mnt dan RMSE menjadi 0,52 mnt (penurunan RMSE sekitar 88,8%). Latihan mandiri: terapkan prinsip 'contoh kasus' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 2.</p>
+  <p>Pada data uji: M1 memberi MAE = 3,67 mnt dan RMSE = 4,61 mnt; M2 menurunkan MAE menjadi 0,45 mnt dan RMSE menjadi 0,52 mnt (penurunan RMSE sekitar 88,8%). Latihan terarah (Bab 2.B): terapkan perhitungan 'contoh kasus' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 2, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 2.B berfokus khusus pada 'contoh kasus' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 2.B berhenti pada aspek 'contoh kasus'; konsep pendahulunya berada di subbab Bab 2.A (Memisahkan data latih dan uji), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 2.C (Memeriksa hasil).</p>
 
   <h4>Keterkaitan</h4>
   <p>Hasil perbandingan ini mendasari langkah iterasi perbaikan dua putaran di Bab 10.</p>
@@ -308,6 +324,8 @@
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 2.C membahas 'memeriksa hasil' secara praktis dalam rangkaian Bab 2: Validasi dengan data baru.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -329,10 +347,10 @@
   <p>Cek max_k |e_k| dan bandingkan dengan MAE; bila max|e_k| &gt; 2,5 * MAE, periksa titik tersebut sebagai kandidat outlier atau batas domain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M2 data uji, galat maksimum adalah 0,70 mnt dan bias hanya -0,43 mnt. Rasio max|e|/MAE = 1,55, menunjukkan galat merata dan sehat. Latihan mandiri: terapkan prinsip 'memeriksa hasil' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 2.</p>
+  <p>Pada M2 data uji, galat maksimum adalah 0,70 mnt dan bias hanya -0,43 mnt. Rasio max|e|/MAE = 1,55, menunjukkan galat merata dan sehat. Latihan terarah (Bab 2.C): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'memeriksa hasil' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 2.C berfokus khusus pada 'memeriksa hasil' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 2.C berhenti pada aspek 'memeriksa hasil'; konsep pendahulunya berada di subbab Bab 2.B (Contoh kasus), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 2.D (Menyimpulkan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi dasar pengisian kolom putusan pada tabel uji validasi Bab 9.</p>
@@ -344,6 +362,8 @@
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 2.D membahas 'menyimpulkan' secara praktis dalam rangkaian Bab 2: Validasi dengan data baru.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -365,10 +385,10 @@
   <p>Tambahkan parameter baru hanya jika penurunan RMSE_uji signifikan relatif terhadap variabilitas pengukuran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena M2 hanya menambah 1 parameter namun memangkas RMSE_uji dari 4,61 menjadi 0,52 menit, penambahan suku kuadratik terbukti dibenarkan secara empiris. Latihan mandiri: terapkan prinsip 'menyimpulkan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 2.</p>
+  <p>Karena M2 hanya menambah 1 parameter namun memangkas RMSE_uji dari 4,61 menjadi 0,52 menit, penambahan suku kuadratik terbukti dibenarkan secara empiris. Latihan terarah (Bab 2.D): terapkan perhitungan 'menyimpulkan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 2, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 2.D berfokus khusus pada 'menyimpulkan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 2.D berhenti pada aspek 'menyimpulkan'; konsep pendahulunya berada di subbab Bab 2.C (Memeriksa hasil), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 2.E (Memeriksa ketepatan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Prinsip parsimoni ini diuji kembali dalam kasus perbandingan model di Bab 15.</p>
@@ -380,6 +400,8 @@
 
   <details>
   <summary><h3>E. Memeriksa ketepatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 2.E membahas 'memeriksa ketepatan' secara praktis dalam rangkaian Bab 2: Validasi dengan data baru.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -401,10 +423,10 @@
   <p>Bandingkan MAE penuh dengan MAE tanpa satu titik ekstrem (trimmed check) untuk mengetahui apakah skor didominasi satu pengamatan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M1 data uji, menghapus titik d = 35 km (galat 8,00 mnt) menurunkan MAE dari 3,67 menjadi 2,23 menit; hal ini membuktikan bahwa titik jarak jauh sangat menentukan kesimpulan. Latihan mandiri: terapkan prinsip 'memeriksa ketepatan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 2.</p>
+  <p>Pada M1 data uji, menghapus titik d = 35 km (galat 8,00 mnt) menurunkan MAE dari 3,67 menjadi 2,23 menit; hal ini membuktikan bahwa titik jarak jauh sangat menentukan kesimpulan. Latihan terarah (Bab 2.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'memeriksa ketepatan' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 2.E berfokus khusus pada 'memeriksa ketepatan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 2.E berhenti pada aspek 'memeriksa ketepatan'; konsep pendahulunya berada di subbab Bab 2.D (Menyimpulkan), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 3 (Validasi dengan kewajaran).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperkuat kewaspadaan sebelum memasuki uji kewajaran dan kasus ekstrem di Bab 3 sampai Bab 5.</p>
@@ -423,6 +445,8 @@
 
   <details>
   <summary><h3>A. Tanda hasil masuk akal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 3.A membahas 'tanda hasil masuk akal' secara praktis dalam rangkaian Bab 3: Validasi dengan kewajaran.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -444,10 +468,10 @@
   <p>Untuk model waktu tempuh t(d), syarat kewajaran fisik adalah t(d) &gt; 0 dan dt/dd &gt; 0 pada seluruh domain d &ge; 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M2: dt/dd = 1,5 + 0,018*d. Untuk semua d &ge; 0, turunannya selalu bernilai positif (&ge; 1,5 menit/km), sehingga penambahan jarak selalu menambah waktu tempuh secara masuk akal. Latihan mandiri: terapkan prinsip 'tanda hasil masuk akal' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 3.</p>
+  <p>Pada M2: dt/dd = 1,5 + 0,018*d. Untuk semua d &ge; 0, turunannya selalu bernilai positif (&ge; 1,5 menit/km), sehingga penambahan jarak selalu menambah waktu tempuh secara masuk akal. Latihan terarah (Bab 3.A): terapkan perhitungan 'tanda hasil masuk akal' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 3, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 3.A berfokus khusus pada 'tanda hasil masuk akal' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 3.A berhenti pada aspek 'tanda hasil masuk akal'; konsep pendahulunya berada di Bab 2 (Validasi dengan data baru), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 3.B (Contoh hasil negatif).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi pemeriksaan empiris Bab 2 dengan saringan logika struktural.</p>
@@ -459,6 +483,8 @@
 
   <details>
   <summary><h3>B. Contoh hasil negatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 3.B membahas 'contoh hasil negatif' secara praktis dalam rangkaian Bab 3: Validasi dengan kewajaran.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -480,10 +506,10 @@
   <p>Untuk model linear y = a + b*x dengan b &lt; 0, batas aman non-negatifnya adalah x &le; -a/b.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika model pendinginan/penyusutan suhu linear memprediksi T(t) = 80 - 6*t (derajat C), maka pada t = 15 menit diperoleh T = -10 C pada ruang bersuhu 25 C. Model linear wajib diganti model peluruhan eksponensial yang asimtotik ke suhu ruang. Latihan mandiri: terapkan prinsip 'contoh hasil negatif' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 3.</p>
+  <p>Jika model pendinginan/penyusutan suhu linear memprediksi T(t) = 80 - 6*t (derajat C), maka pada t = 15 menit diperoleh T = -10 C pada ruang bersuhu 25 C. Model linear wajib diganti model peluruhan eksponensial yang asimtotik ke suhu ruang. Latihan terarah (Bab 3.B): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'contoh hasil negatif' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 3.B berfokus khusus pada 'contoh hasil negatif' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 3.B berhenti pada aspek 'contoh hasil negatif'; konsep pendahulunya berada di subbab Bab 3.A (Tanda hasil masuk akal), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 3.C (Memeriksa hasil).</p>
 
   <h4>Keterkaitan</h4>
   <p>Berkaitan erat dengan analisis kasus ekstrem di Bab 5.</p>
@@ -495,6 +521,8 @@
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 3.C membahas 'memeriksa hasil' secara praktis dalam rangkaian Bab 3: Validasi dengan kewajaran.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -516,10 +544,10 @@
   <p>Untuk rute kota dengan kecepatan rata-rata 30-45 km/jam (1,33-2,0 menit/km), waktu tempuh wajar untuk 20 km berkisar 27-40 menit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>M1 memprediksi 6 + 1,6(20) = 38 menit (masuk rentang wajar). Bila sebuah kesalahan rumus memberi hasil 3,8 menit atau 380 menit, uji orde besaran langsung menolaknya. Latihan mandiri: terapkan prinsip 'memeriksa hasil' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 3.</p>
+  <p>M1 memprediksi 6 + 1,6(20) = 38 menit (masuk rentang wajar). Bila sebuah kesalahan rumus memberi hasil 3,8 menit atau 380 menit, uji orde besaran langsung menolaknya. Latihan terarah (Bab 3.C): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'memeriksa hasil' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 3.C berfokus khusus pada 'memeriksa hasil' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 3.C berhenti pada aspek 'memeriksa hasil'; konsep pendahulunya berada di subbab Bab 3.B (Contoh hasil negatif), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 3.D (Menyimpulkan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Sejalan dengan uji taksiran kelayakan model di Bab 15.</p>
@@ -531,6 +559,8 @@
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 3.D membahas 'menyimpulkan' secara praktis dalam rangkaian Bab 3: Validasi dengan kewajaran.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -552,10 +582,10 @@
   <p>Format pernyataan: Model valid untuk [rentang x], [satuan], dengan asumsi [daftar kondisi].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Amplop validitas M2: berlaku untuk jarak d dalam [0, 40] km pada kondisi lalu lintas perkotaan normal tanpa penutupan jalan total. Latihan mandiri: terapkan prinsip 'menyimpulkan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 3.</p>
+  <p>Amplop validitas M2: berlaku untuk jarak d dalam [0, 40] km pada kondisi lalu lintas perkotaan normal tanpa penutupan jalan total. Latihan terarah (Bab 3.D): terapkan perhitungan 'menyimpulkan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 3, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 3.D berfokus khusus pada 'menyimpulkan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 3.D berhenti pada aspek 'menyimpulkan'; konsep pendahulunya berada di subbab Bab 3.C (Memeriksa hasil), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 3.E (Mencatat hasil).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi bagian wajib laporan akhir pada Bab 18.</p>
@@ -567,6 +597,8 @@
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 3.E membahas 'mencatat hasil' secara praktis dalam rangkaian Bab 3: Validasi dengan kewajaran.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -588,10 +620,10 @@
   <p>Setiap baris daftar periksa harus memiliki bukti angka uji konkret, bukan sekadar tanda centang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh baris: Uji kemonotonan M2 | d: 10->30 km | t: 21,9->59,1 mnt | Naik wajar | LOLOS. Latihan mandiri: terapkan prinsip 'mencatat hasil' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 3.</p>
+  <p>Contoh baris: Uji kemonotonan M2 | d: 10->30 km | t: 21,9->59,1 mnt | Naik wajar | LOLOS. Latihan terarah (Bab 3.E): terapkan perhitungan 'mencatat hasil' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 3, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 3.E berfokus khusus pada 'mencatat hasil' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 3.E berhenti pada aspek 'mencatat hasil'; konsep pendahulunya berada di subbab Bab 3.D (Menyimpulkan), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 4 (Validasi satuan dan dimensi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Dipadukan ke dalam format Tabel Uji Validasi di Bab 9.</p>
@@ -610,6 +642,8 @@
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.A membahas 'contoh kasus' secara praktis dalam rangkaian Bab 4: Validasi satuan dan dimensi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -631,10 +665,10 @@
   <p>C tak berdimensi, I dalam mm/jam (= 10^(-3) m / 3600 s), A dalam km^2 (= 10^6 m^2). Produk I*A = (10^3 / 3600) m^3/s = (1 / 3,6) m^3/s.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan I = 80 mm/jam, A = 2,4 km^2, C = 0,65: Q = 0,65 * 80 * 2,4 / 3,6 = 34,67 m^3/s. Tanpa pembagi 3,6, hasil meleset menjadi 124,8 (salah skala satuan). Latihan mandiri: terapkan prinsip 'contoh kasus' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 4.</p>
+  <p>Dengan I = 80 mm/jam, A = 2,4 km^2, C = 0,65: Q = 0,65 * 80 * 2,4 / 3,6 = 34,67 m^3/s. Tanpa pembagi 3,6, hasil meleset menjadi 124,8 (salah skala satuan). Latihan terarah (Bab 4.A): terapkan perhitungan 'contoh kasus' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 4, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.A berfokus khusus pada 'contoh kasus' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 4.A berhenti pada aspek 'contoh kasus'; konsep pendahulunya berada di Bab 3 (Validasi dengan kewajaran), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 4.B (Memeriksa hasil).</p>
 
   <h4>Keterkaitan</h4>
   <p>Dasar dimensi ini krusial saat membahas kajian kasus banjir kota di Bab 18.</p>
@@ -646,6 +680,8 @@
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.B membahas 'memeriksa hasil' secara praktis dalam rangkaian Bab 4: Validasi satuan dan dimensi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -667,10 +703,10 @@
   <p>Pada M2 (t dalam menit, d dalam km): a bersatuan [menit], b bersatuan [menit/km], dan c bersatuan [menit/km^2].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika jarak d diberikan dalam 5.000 meter (5 km), angka 5.000 tidak boleh langsung dimasukkan ke t = 6 + 1,6*d; konversikan dahulu ke km sehingga t = 6 + 1,6(5) = 14 menit. Latihan mandiri: terapkan prinsip 'memeriksa hasil' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 4.</p>
+  <p>Jika jarak d diberikan dalam 5.000 meter (5 km), angka 5.000 tidak boleh langsung dimasukkan ke t = 6 + 1,6*d; konversikan dahulu ke km sehingga t = 6 + 1,6(5) = 14 menit. Latihan terarah (Bab 4.B): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'memeriksa hasil' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.B berfokus khusus pada 'memeriksa hasil' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 4.B berhenti pada aspek 'memeriksa hasil'; konsep pendahulunya berada di subbab Bab 4.A (Contoh kasus), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 4.C (Menyimpulkan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mencegah salah satuan yang juga dibahas sebagai kesalahan umum validasi di Bab 11.</p>
@@ -682,6 +718,8 @@
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.C membahas 'menyimpulkan' secara praktis dalam rangkaian Bab 4: Validasi satuan dan dimensi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -703,10 +741,10 @@
   <p>Aturan emas: hitung selalu dalam satu sistem satuan baku, lalu konversi di keluaran akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada model rasional Q = C*I*A/3,6, tulis tegas: Q [m^3/s], I [mm/jam], A [km^2], C [tak berdimensi]. Latihan mandiri: terapkan prinsip 'menyimpulkan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 4.</p>
+  <p>Pada model rasional Q = C*I*A/3,6, tulis tegas: Q [m^3/s], I [mm/jam], A [km^2], C [tak berdimensi]. Latihan terarah (Bab 4.C): terapkan perhitungan 'menyimpulkan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 4, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.C berfokus khusus pada 'menyimpulkan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 4.C berhenti pada aspek 'menyimpulkan'; konsep pendahulunya berada di subbab Bab 4.B (Memeriksa hasil), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 4.D (Mencatat hasil).</p>
 
   <h4>Keterkaitan</h4>
   <p>Aturan ini menjadi syarat wajib dalam laporan kasus Bab 14 dan Bab 18.</p>
@@ -718,6 +756,8 @@
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.D membahas 'mencatat hasil' secara praktis dalam rangkaian Bab 4: Validasi satuan dan dimensi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -739,10 +779,10 @@
   <p>Pastikan setiap simbol dalam persamaan utama terdaftar tepat satu kali dalam kamus variabel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh baris kamus M2: d | Jarak tempuh rute | [L] | km | 0 &le; d &le; 40; t | Waktu tempuh total | [T] | menit | t &ge; 6. Latihan mandiri: terapkan prinsip 'mencatat hasil' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 4.</p>
+  <p>Contoh baris kamus M2: d | Jarak tempuh rute | [L] | km | 0 &le; d &le; 40; t | Waktu tempuh total | [T] | menit | t &ge; 6. Latihan terarah (Bab 4.D): terapkan perhitungan 'mencatat hasil' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 4, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.D berfokus khusus pada 'mencatat hasil' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 4.D berhenti pada aspek 'mencatat hasil'; konsep pendahulunya berada di subbab Bab 4.C (Menyimpulkan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 4.E (Latihan menguji model).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mendukung dokumentasi tabel uji validasi di Bab 9.</p>
@@ -754,6 +794,8 @@
 
   <details>
   <summary><h3>E. Latihan menguji model</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.E membahas 'latihan menguji model' secara praktis dalam rangkaian Bab 4: Validasi satuan dan dimensi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -775,10 +817,10 @@
   <p>Dalam exp(-k*t), karena t berdimensi [T], konstanta peluruhan k wajib berdimensi [T^(-1)].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika sebuah model menulis P(t) = P_0 * exp(-r*t) dengan t dalam tahun dan r diberikan dalam satuan '% per bulan', maka satuan harus disamakan dulu (r_tahunan = 12 * r_bulanan) sebelum dikalikan t. Latihan mandiri: terapkan prinsip 'latihan menguji model' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 4.</p>
+  <p>Jika sebuah model menulis P(t) = P_0 * exp(-r*t) dengan t dalam tahun dan r diberikan dalam satuan '% per bulan', maka satuan harus disamakan dulu (r_tahunan = 12 * r_bulanan) sebelum dikalikan t. Latihan terarah (Bab 4.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'latihan menguji model' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.E berfokus khusus pada 'latihan menguji model' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 4.E berhenti pada aspek 'latihan menguji model'; konsep pendahulunya berada di subbab Bab 4.D (Mencatat hasil), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 4.F (Memeriksa ketepatan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menguatkan penguasaan analisis dimensi sebelum uji ekstrem di Bab 5.</p>
@@ -790,6 +832,8 @@
 
   <details>
   <summary><h3>F. Memeriksa ketepatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 4.F membahas 'memeriksa ketepatan' secara praktis dalam rangkaian Bab 4: Validasi satuan dan dimensi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -811,10 +855,10 @@
   <p>Contoh: t = 6 + 1,6*d (km) setara dengan t = 6 + 0,0016*d_m (meter).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk d = 20 km = 20.000 m: 6 + 1,6(20) = 38 menit, dan 6 + 0,0016(20.000) = 38 menit. Hasil identik membuktikan konsistensi konversi. Latihan mandiri: terapkan prinsip 'memeriksa ketepatan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 4.</p>
+  <p>Untuk d = 20 km = 20.000 m: 6 + 1,6(20) = 38 menit, dan 6 + 0,0016(20.000) = 38 menit. Hasil identik membuktikan konsistensi konversi. Latihan terarah (Bab 4.F): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'memeriksa ketepatan' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 4.F berfokus khusus pada 'memeriksa ketepatan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 4.F berhenti pada aspek 'memeriksa ketepatan'; konsep pendahulunya berada di subbab Bab 4.E (Latihan menguji model), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 5 (Validasi kasus ekstrem).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menutup bab dimensi sebelum menguji perilaku batas ekstrem di Bab 5.</p>
@@ -833,6 +877,8 @@
 
   <details>
   <summary><h3>A. Masukan nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 5.A membahas 'masukan nol' secara praktis dalam rangkaian Bab 5: Validasi kasus ekstrem.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -854,10 +900,10 @@
   <p>Substitusikan x = 0 ke rumus dan periksa limit lim_{x -> 0^+} f(x).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada model banjir rasional Q = C*I*A/3,6: saat I = 0, diperoleh Q = 0 m^3/s (benar secara fisik). Pada model waktu tempuh M2: saat d = 0, diperoleh t = 6 menit (waktu naik-turun dan lampu merah dasar). Latihan mandiri: terapkan prinsip 'masukan nol' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 5.</p>
+  <p>Pada model banjir rasional Q = C*I*A/3,6: saat I = 0, diperoleh Q = 0 m^3/s (benar secara fisik). Pada model waktu tempuh M2: saat d = 0, diperoleh t = 6 menit (waktu naik-turun dan lampu merah dasar). Latihan terarah (Bab 5.A): terapkan perhitungan 'masukan nol' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 5, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 5.A berfokus khusus pada 'masukan nol' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 5.A berhenti pada aspek 'masukan nol'; konsep pendahulunya berada di Bab 4 (Validasi satuan dan dimensi), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 5.B (Masukan sangat besar).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi saringan tanda fisik di Bab 3.</p>
@@ -869,6 +915,8 @@
 
   <details>
   <summary><h3>B. Masukan sangat besar</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 5.B membahas 'masukan sangat besar' secara praktis dalam rangkaian Bab 5: Validasi kasus ekstrem.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -890,10 +938,10 @@
   <p>Evaluasi lim_{x -> infinity} f(x) dan laju pertumbuhan relatif f(x)/x.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M2 (t = 6 + 1,5*d + 0,009*d^2), jika diekstrapolasi ke d = 200 km, suku kuadratik memberi 0,009*(40.000) = 360 menit sendiri sehingga total 666 menit (>11 jam), jelas tidak realistis untuk jalan tol luar kota. Latihan mandiri: terapkan prinsip 'masukan sangat besar' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 5.</p>
+  <p>Pada M2 (t = 6 + 1,5*d + 0,009*d^2), jika diekstrapolasi ke d = 200 km, suku kuadratik memberi 0,009*(40.000) = 360 menit sendiri sehingga total 666 menit (>11 jam), jelas tidak realistis untuk jalan tol luar kota. Latihan terarah (Bab 5.B): terapkan perhitungan 'masukan sangat besar' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 5, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 5.B berfokus khusus pada 'masukan sangat besar' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 5.B berhenti pada aspek 'masukan sangat besar'; konsep pendahulunya berada di subbab Bab 5.A (Masukan nol), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 5.C (Contoh kasus).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjelaskan secara matematis mengapa amplop validitas (Bab 3D) wajib dicantumkan.</p>
@@ -905,6 +953,8 @@
 
   <details>
   <summary><h3>C. Contoh kasus</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 5.C membahas 'contoh kasus' secara praktis dalam rangkaian Bab 5: Validasi kasus ekstrem.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -926,10 +976,10 @@
   <p>Untuk setiap parameter p dalam [p_min, p_max], hitung f(p_min) dan f(p_max) secara terpisah maupun bersamaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada A = 2,4 km^2, I = 80 mm/jam: saat C = 0, Q = 0 m^3/s; saat C = 1, Q = 80*2,4/3,6 = 53,33 m^3/s. Kedua batas ekstrem sesuai hukum konservasi massa air. Latihan mandiri: terapkan prinsip 'contoh kasus' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 5.</p>
+  <p>Pada A = 2,4 km^2, I = 80 mm/jam: saat C = 0, Q = 0 m^3/s; saat C = 1, Q = 80*2,4/3,6 = 53,33 m^3/s. Kedua batas ekstrem sesuai hukum konservasi massa air. Latihan terarah (Bab 5.C): terapkan perhitungan 'contoh kasus' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 5, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 5.C berfokus khusus pada 'contoh kasus' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 5.C berhenti pada aspek 'contoh kasus'; konsep pendahulunya berada di subbab Bab 5.B (Masukan sangat besar), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 5.D (Menyimpulkan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi bagian inti pengujian kajian kasus banjir kota di Bab 18.</p>
@@ -941,6 +991,8 @@
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 5.D membahas 'menyimpulkan' secara praktis dalam rangkaian Bab 5: Validasi kasus ekstrem.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -962,10 +1014,10 @@
   <p>Tetapkan aturan peringatan otomatis: jika d &gt; 40 km, tampilkan pesan 'Di luar rentang validasi'.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Model M2 aman di [0, 40] km dan gagal melambung di d &gt; 100 km; oleh karena itu guardrail d &le; 40 km wajib ditanam dalam perangkat lunak pengguna. Latihan mandiri: terapkan prinsip 'menyimpulkan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 5.</p>
+  <p>Model M2 aman di [0, 40] km dan gagal melambung di d &gt; 100 km; oleh karena itu guardrail d &le; 40 km wajib ditanam dalam perangkat lunak pengguna. Latihan terarah (Bab 5.D): terapkan perhitungan 'menyimpulkan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 5, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 5.D berfokus khusus pada 'menyimpulkan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 5.D berhenti pada aspek 'menyimpulkan'; konsep pendahulunya berada di subbab Bab 5.C (Contoh kasus), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 5.E (Memeriksa ketepatan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menentukan kriteria kesiapan pemakaian pada Bab 16.</p>
@@ -977,6 +1029,8 @@
 
   <details>
   <summary><h3>E. Memeriksa ketepatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 5.E membahas 'memeriksa ketepatan' secara praktis dalam rangkaian Bab 5: Validasi kasus ekstrem.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -998,10 +1052,10 @@
   <p>Pada M2, menyetel koefisien kuadratik c = 0 harus mereduksi model kembali tepat menjadi model garis lurus M1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Saat c = 0 dan b = 1,6 pada M2, waktu tempuh untuk d = 20 km kembali tepat ke 38,00 menit (sama dengan M1). Latihan mandiri: terapkan prinsip 'memeriksa ketepatan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 5.</p>
+  <p>Saat c = 0 dan b = 1,6 pada M2, waktu tempuh untuk d = 20 km kembali tepat ke 38,00 menit (sama dengan M1). Latihan terarah (Bab 5.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'memeriksa ketepatan' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 5.E berfokus khusus pada 'memeriksa ketepatan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 5.E berhenti pada aspek 'memeriksa ketepatan'; konsep pendahulunya berada di subbab Bab 5.D (Menyimpulkan), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 6 (Ketepatan dan ketelitian).</p>
 
   <h4>Keterkaitan</h4>
   <p>Teknik verifikasi ini melengkapi uji akurasi numerik di Bab 6.</p>
@@ -1020,6 +1074,8 @@
 
   <details>
   <summary><h3>A. Beda kedua istilah</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 6.A membahas 'beda kedua istilah' secara praktis dalam rangkaian Bab 6: Ketepatan dan ketelitian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1041,10 +1097,10 @@
   <p>Dekomposisi galat kuadrat rata-rata: MSE = Bias^2 + Varians. Menurunkan varians tidak otomatis menghapus bias.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M1 data uji: seluruh galat negatif (-0,80 s.d. -8,00 mnt), memberi Bias = -3,67 mnt. Artinya bias kuadrat menyumbang 13,51 dari MSE = 21,29 (63,4% dari total galat!). Latihan mandiri: terapkan prinsip 'beda kedua istilah' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 6.</p>
+  <p>Pada M1 data uji: seluruh galat negatif (-0,80 s.d. -8,00 mnt), memberi Bias = -3,67 mnt. Artinya bias kuadrat menyumbang 13,51 dari MSE = 21,29 (63,4% dari total galat!). Latihan terarah (Bab 6.A): terapkan perhitungan 'beda kedua istilah' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 6, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 6.A berfokus khusus pada 'beda kedua istilah' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 6.A berhenti pada aspek 'beda kedua istilah'; konsep pendahulunya berada di Bab 5 (Validasi kasus ekstrem), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 6.B (Contoh pengukuran).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menentukan diagnosis penyebab galat sebelum iterasi perbaikan di Bab 10.</p>
@@ -1056,6 +1112,8 @@
 
   <details>
   <summary><h3>B. Contoh pengukuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 6.B membahas 'contoh pengukuran' secara praktis dalam rangkaian Bab 6: Ketepatan dan ketelitian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1077,10 +1135,10 @@
   <p>Varians residu = (1/m) * sum (e_k - Bias)^2, sehingga RMSE = sqrt(Bias^2 + Varians).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika Model A memiliki Bias = 0 dan SD = 3,0, maka RMSE = 3,0. Jika Model B memiliki Bias = 4,0 dan SD = 1,0, maka RMSE = sqrt(16+1) = 4,12. Mengkalibrasi konstanta Model B agar bias nol akan langsung memangkas RMSE-nya menjadi 1,0 (unggul jauh atas A!). Latihan mandiri: terapkan prinsip 'contoh pengukuran' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 6.</p>
+  <p>Jika Model A memiliki Bias = 0 dan SD = 3,0, maka RMSE = 3,0. Jika Model B memiliki Bias = 4,0 dan SD = 1,0, maka RMSE = sqrt(16+1) = 4,12. Mengkalibrasi konstanta Model B agar bias nol akan langsung memangkas RMSE-nya menjadi 1,0 (unggul jauh atas A!). Latihan terarah (Bab 6.B): terapkan perhitungan 'contoh pengukuran' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 6, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 6.B berfokus khusus pada 'contoh pengukuran' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 6.B berhenti pada aspek 'contoh pengukuran'; konsep pendahulunya berada di subbab Bab 6.A (Beda kedua istilah), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 6.C (Memeriksa hasil).</p>
 
   <h4>Keterkaitan</h4>
   <p>Konsep dekomposisi MSE dipakai kembali pada pemilihan perbaikan di Bab 10.</p>
@@ -1092,6 +1150,8 @@
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 6.C membahas 'memeriksa hasil' secara praktis dalam rangkaian Bab 6: Ketepatan dan ketelitian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1113,10 +1173,10 @@
   <p>Jika kesalahan pengukuran data input sebesar +-5%, laporkan hasil akhir maksimal 2-3 angka signifikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk debit banjir yang koefisien C-nya ditaksir +-0,05, menulis Q = 34,7 m^3/s (atau sekitar 35 m^3/s) jauh lebih jujur secara ilmiah daripada menulis 34,6666667 m^3/s. Latihan mandiri: terapkan prinsip 'memeriksa hasil' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 6.</p>
+  <p>Untuk debit banjir yang koefisien C-nya ditaksir +-0,05, menulis Q = 34,7 m^3/s (atau sekitar 35 m^3/s) jauh lebih jujur secara ilmiah daripada menulis 34,6666667 m^3/s. Latihan terarah (Bab 6.C): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'memeriksa hasil' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 6.C berfokus khusus pada 'memeriksa hasil' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 6.C berhenti pada aspek 'memeriksa hasil'; konsep pendahulunya berada di subbab Bab 6.B (Contoh pengukuran), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 6.D (Menyimpulkan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Sejalan dengan standar pembulatan pada ambang ketepatan Bab 7.</p>
@@ -1128,6 +1188,8 @@
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 6.D membahas 'menyimpulkan' secara praktis dalam rangkaian Bab 6: Ketepatan dan ketelitian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1149,10 +1211,10 @@
   <p>Hitung fraksi bias f_B = Bias^2 / MSE. Bila f_B &ge; 0,5, fokus pada kalibrasi atau bentuk fungsional model.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M1 data uji, f_B = 63,43%, sehingga prioritas mutlak adalah memperbaiki bentuk fungsional (menjadi M2), bukan sekadar menambah jumlah data latih berjarak pendek. Latihan mandiri: terapkan prinsip 'menyimpulkan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 6.</p>
+  <p>Pada M1 data uji, f_B = 63,43%, sehingga prioritas mutlak adalah memperbaiki bentuk fungsional (menjadi M2), bukan sekadar menambah jumlah data latih berjarak pendek. Latihan terarah (Bab 6.D): terapkan perhitungan 'menyimpulkan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 6, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 6.D berfokus khusus pada 'menyimpulkan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 6.D berhenti pada aspek 'menyimpulkan'; konsep pendahulunya berada di subbab Bab 6.C (Memeriksa hasil), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 6.E (Mencatat hasil).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi dasar langsung bagi langkah diagnosis Bab 10A.</p>
@@ -1164,6 +1226,8 @@
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 6.E membahas 'mencatat hasil' secara praktis dalam rangkaian Bab 6: Ketepatan dan ketelitian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1185,10 +1249,10 @@
   <p>Selalu cek ulang identitas Bias^2 + SD^2 = RMSE^2 pada setiap baris tabel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M2 data uji: Bias = -0,43 mnt, RMSE = 0,52 mnt, sehingga porsi Bias^2 turun drastis dibandingkan M1. Latihan mandiri: terapkan prinsip 'mencatat hasil' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 6.</p>
+  <p>Pada M2 data uji: Bias = -0,43 mnt, RMSE = 0,52 mnt, sehingga porsi Bias^2 turun drastis dibandingkan M1. Latihan terarah (Bab 6.E): terapkan perhitungan 'mencatat hasil' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 6, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 6.E berfokus khusus pada 'mencatat hasil' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 6.E berhenti pada aspek 'mencatat hasil'; konsep pendahulunya berada di subbab Bab 6.D (Menyimpulkan), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 7 (Ambang ketepatan yang cukup).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyiapkan dasar penilaian kecukupan ambang ketepatan di Bab 7.</p>
@@ -1207,6 +1271,8 @@
 
   <details>
   <summary><h3>A. Menetapkan toleransi keputusan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 7.A membahas 'menetapkan toleransi keputusan' secara praktis dalam rangkaian Bab 7: Ambang ketepatan yang cukup.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1228,10 +1294,10 @@
   <p>Syarat kelayakan dasar: metrik galat uji &le; ambang keputusan (misalnya MAPE_uji &le; 5% atau galat maksimum &le; 3,0 menit).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika pengelola kurir kota menetapkan batas MAPE &le; 5,0%, maka M1 pada data uji (MAPE = 6,70%) belum memenuhi ambang, sedangkan M2 (MAPE = 1,27%) lolos dengan margin aman. Latihan mandiri: terapkan prinsip 'menetapkan toleransi keputusan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 7.</p>
+  <p>Jika pengelola kurir kota menetapkan batas MAPE &le; 5,0%, maka M1 pada data uji (MAPE = 6,70%) belum memenuhi ambang, sedangkan M2 (MAPE = 1,27%) lolos dengan margin aman. Latihan terarah (Bab 7.A): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menetapkan toleransi keputusan' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 7.A berfokus khusus pada 'menetapkan toleransi keputusan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 7.A berhenti pada aspek 'menetapkan toleransi keputusan'; konsep pendahulunya berada di Bab 6 (Ketepatan dan ketelitian), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 7.B (Biaya galat yang tidak simetris).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan pemisahan ketepatan dan ketelitian di Bab 6 serta menjadi kriteria lulus pada tabel uji Bab 9.</p>
@@ -1243,6 +1309,8 @@
 
   <details>
   <summary><h3>B. Biaya galat yang tidak simetris</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 7.B membahas 'biaya galat yang tidak simetris' secara praktis dalam rangkaian Bab 7: Ambang ketepatan yang cukup.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1264,10 +1332,10 @@
   <p>Biaya rata-rata = (1/n) * jumlah[w_+ * max(e_i, 0) + w_- * max(-e_i, 0)], dengan w_- &gt; w_+ jika under-prediction lebih berbahaya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada perencanaan drainase banjir, taksiran debit terlalu rendah 2 m^3/s berisiko meluap dan merusak jalan, sehingga bobot penalti negatif jauh lebih besar daripada kelebihan desain 2 m^3/s. Latihan mandiri: terapkan prinsip 'biaya galat yang tidak simetris' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 7.</p>
+  <p>Pada perencanaan drainase banjir, taksiran debit terlalu rendah 2 m^3/s berisiko meluap dan merusak jalan, sehingga bobot penalti negatif jauh lebih besar daripada kelebihan desain 2 m^3/s. Latihan terarah (Bab 7.B): terapkan perhitungan 'biaya galat yang tidak simetris' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 7, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 7.B berfokus khusus pada 'biaya galat yang tidak simetris' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 7.B berhenti pada aspek 'biaya galat yang tidak simetris'; konsep pendahulunya berada di subbab Bab 7.A (Menetapkan toleransi keputusan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 7.C (Ambang bertingkat untuk pemakaian).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan metrik bias Bab 6 dengan analisis keputusan pemakaian di Bab 16.</p>
@@ -1279,6 +1347,8 @@
 
   <details>
   <summary><h3>C. Ambang bertingkat untuk pemakaian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 7.C membahas 'ambang bertingkat untuk pemakaian' secara praktis dalam rangkaian Bab 7: Ambang ketepatan yang cukup.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1300,10 +1370,10 @@
   <p>Contoh aturan: MAPE &le; 3% layak penuh; 3% &lt; MAPE &le; 8% layak bersyarat (hanya estimasi awal); MAPE &gt; 8% wajib iterasi perbaikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan kriteria ini, M1 pada data uji (MAPE = 6,70%) masuk zona kuning (layak bersyarat), sedangkan M2 (MAPE = 1,27%) naik ke zona hijau (layak penuh). Latihan mandiri: terapkan prinsip 'ambang bertingkat untuk pemakaian' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 7.</p>
+  <p>Dengan kriteria ini, M1 pada data uji (MAPE = 6,70%) masuk zona kuning (layak bersyarat), sedangkan M2 (MAPE = 1,27%) naik ke zona hijau (layak penuh). Latihan terarah (Bab 7.C): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'ambang bertingkat untuk pemakaian' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 7.C berfokus khusus pada 'ambang bertingkat untuk pemakaian' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 7.C berhenti pada aspek 'ambang bertingkat untuk pemakaian'; konsep pendahulunya berada di subbab Bab 7.B (Biaya galat yang tidak simetris), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 7.D (Membandingkan galat dengan biaya penyempurnaan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi format keputusan standar pada Bab 15 dan Bab 16.</p>
@@ -1315,6 +1385,8 @@
 
   <details>
   <summary><h3>D. Membandingkan galat dengan biaya penyempurnaan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 7.D membahas 'membandingkan galat dengan biaya penyempurnaan' secara praktis dalam rangkaian Bab 7: Ambang ketepatan yang cukup.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1336,10 +1408,10 @@
   <p>Evaluasi rasio manfaat = (penurunan RMSE) / (tambahan jumlah parameter atau biaya data per iterasi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Peralihan dari M1 ke M2 hanya menambah 1 koefisien kuadratik tetapi memangkas RMSE data uji dari 4,61 mnt menjadi 0,52 mnt, sehingga sangat sepadan. Latihan mandiri: terapkan prinsip 'membandingkan galat dengan biaya penyempurnaan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 7.</p>
+  <p>Peralihan dari M1 ke M2 hanya menambah 1 koefisien kuadratik tetapi memangkas RMSE data uji dari 4,61 mnt menjadi 0,52 mnt, sehingga sangat sepadan. Latihan terarah (Bab 7.D): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'membandingkan galat dengan biaya penyempurnaan' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 7.D berfokus khusus pada 'membandingkan galat dengan biaya penyempurnaan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 7.D berhenti pada aspek 'membandingkan galat dengan biaya penyempurnaan'; konsep pendahulunya berada di subbab Bab 7.C (Ambang bertingkat untuk pemakaian), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 7.E (Mencatat kriteria kelulusan tertulis).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi pengarah penghentian siklus iterasi pada Bab 10.</p>
@@ -1351,6 +1423,8 @@
 
   <details>
   <summary><h3>E. Mencatat kriteria kelulusan tertulis</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 7.E membahas 'mencatat kriteria kelulusan tertulis' secara praktis dalam rangkaian Bab 7: Ambang ketepatan yang cukup.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1372,10 +1446,10 @@
   <p>Struktur tabel: Aspek Uji | Metrik | Batas Lulus | Rentang Data | Penanggung Jawab.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk model waktu tempuh: uji dimensi wajib LULUS, bias absolut &le; 1,5 mnt, MAPE uji &le; 5,0%, dan galat maksimum &le; 3,0 mnt pada rute 5-35 km. Latihan mandiri: terapkan prinsip 'mencatat kriteria kelulusan tertulis' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 7.</p>
+  <p>Untuk model waktu tempuh: uji dimensi wajib LULUS, bias absolut &le; 1,5 mnt, MAPE uji &le; 5,0%, dan galat maksimum &le; 3,0 mnt pada rute 5-35 km. Latihan terarah (Bab 7.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'mencatat kriteria kelulusan tertulis' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 7.E berfokus khusus pada 'mencatat kriteria kelulusan tertulis' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 7.E berhenti pada aspek 'mencatat kriteria kelulusan tertulis'; konsep pendahulunya berada di subbab Bab 7.D (Membandingkan galat dengan biaya penyempurnaan), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 8 (Analisis kepekaan sederhana).</p>
 
   <h4>Keterkaitan</h4>
   <p>Digunakan langsung sebagai kepala kolom pada tabel uji validasi di Bab 9.</p>
@@ -1394,6 +1468,8 @@
 
   <details>
   <summary><h3>A. Gagasan perubahan satu parameter</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 8.A membahas 'gagasan perubahan satu parameter' secara praktis dalam rangkaian Bab 8: Analisis kepekaan sederhana.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1415,10 +1491,10 @@
   <p>Rentang dampak: Delta y = y(p_tinggi) - y(p_rendah); koefisien kepekaan elastis S = (Delta y / y_0) / (Delta p / p_0).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M1 (t = 6 + 1,6d) di d = 25 km (t_0 = 46,00 mnt), menggeser kemiringan b sebesar +-10% (1,44 hingga 1,76) menghasilkan t = 42,00 hingga 50,00 mnt (rentang 8,00 mnt). Latihan mandiri: terapkan prinsip 'gagasan perubahan satu parameter' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 8.</p>
+  <p>Pada M1 (t = 6 + 1,6d) di d = 25 km (t_0 = 46,00 mnt), menggeser kemiringan b sebesar +-10% (1,44 hingga 1,76) menghasilkan t = 42,00 hingga 50,00 mnt (rentang 8,00 mnt). Latihan terarah (Bab 8.A): terapkan perhitungan 'gagasan perubahan satu parameter' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 8, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 8.A berfokus khusus pada 'gagasan perubahan satu parameter' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 8.A berhenti pada aspek 'gagasan perubahan satu parameter'; konsep pendahulunya berada di Bab 7 (Ambang ketepatan yang cukup), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 8.B (Kepekaan relatif dan elastisitas).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menggunakan dasar komputasi yang dilatih kembali secara mendalam pada Bab 13.</p>
@@ -1430,6 +1506,8 @@
 
   <details>
   <summary><h3>B. Kepekaan relatif dan elastisitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 8.B membahas 'kepekaan relatif dan elastisitas' secara praktis dalam rangkaian Bab 8: Analisis kepekaan sederhana.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1445,16 +1523,16 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kepekaan relatif (elastisitas) S(y, p) = (dy/dp) * (p/y) menyatakan persen perubahan keluaran untuk setiap 1% perubahan parameter (Meerschaert, 2013).</p>
+  <p>Kepekaan relatif (elastisitas) S(y, p) = (dy/dp) * (p/y) (dengan p != 0 dan y != 0) menyatakan persen perubahan keluaran untuk setiap 1% perubahan parameter (Meerschaert, 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Pendekatan numerik diskret: S approx ((y_+ - y_-) / (2 * y_0)) / ((p_+ - p_-) / (2 * p_0)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M1 di d = 25 km (t_0 = 46,00 mnt), elastisitas terhadap b sebesar S_b = 40/46 = 0,87, sedangkan terhadap intersep a hanya S_a = 6/46 = 0,13 (rentang 45,40-46,60 mnt). Latihan mandiri: terapkan prinsip 'kepekaan relatif dan elastisitas' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 8.</p>
+  <p>Pada M1 di d = 25 km (t_0 = 46,00 mnt), elastisitas terhadap b sebesar S_b = 40/46 = 0,87, sedangkan terhadap intersep a hanya S_a = 6/46 = 0,13 (rentang 45,40-46,60 mnt). Latihan terarah (Bab 8.B): terapkan perhitungan 'kepekaan relatif dan elastisitas' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 8, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 8.B berfokus khusus pada 'kepekaan relatif dan elastisitas' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 8.B berhenti pada aspek 'kepekaan relatif dan elastisitas'; konsep pendahulunya berada di subbab Bab 8.A (Gagasan perubahan satu parameter), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 8.C (Memilih rentang uji yang realistis).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi konsep dimensi di Bab 4 dengan perbandingan bebas satuan.</p>
@@ -1466,6 +1544,8 @@
 
   <details>
   <summary><h3>C. Memilih rentang uji yang realistis</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 8.C membahas 'memilih rentang uji yang realistis' secara praktis dalam rangkaian Bab 8: Analisis kepekaan sederhana.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1487,10 +1567,10 @@
   <p>Rentang empiris lazim: [p_rata - 2*s_p, p_rata + 2*s_p] atau batas bawah-atas berdasarkan catatan operasional.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada model debit banjir (Bab 18), koefisien limpasan C bervariasi realistis antara 0,60 hingga 0,78 seiring perubahan tutupan lahan perkotaan. Latihan mandiri: terapkan prinsip 'memilih rentang uji yang realistis' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 8.</p>
+  <p>Pada model debit banjir (Bab 18), koefisien limpasan C bervariasi realistis antara 0,60 hingga 0,78 seiring perubahan tutupan lahan perkotaan. Latihan terarah (Bab 8.C): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'memilih rentang uji yang realistis' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 8.C berfokus khusus pada 'memilih rentang uji yang realistis' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 8.C berhenti pada aspek 'memilih rentang uji yang realistis'; konsep pendahulunya berada di subbab Bab 8.B (Kepekaan relatif dan elastisitas), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 8.D (Tabel dan grafik tornado sederhana).</p>
 
   <h4>Keterkaitan</h4>
   <p>Terhubung dengan uji kasus ekstrem Bab 5 yang menguji batas luar rentang.</p>
@@ -1502,6 +1582,8 @@
 
   <details>
   <summary><h3>D. Tabel dan grafik tornado sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 8.D membahas 'tabel dan grafik tornado sederhana' secara praktis dalam rangkaian Bab 8: Analisis kepekaan sederhana.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1523,10 +1605,10 @@
   <p>Kolom wajib: Parameter | Nilai Dasar | Batas Rendah-Tinggi | Keluaran Rendah | Keluaran Tinggi | Lebar Rentang | Elastisitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada M1 (d = 25 km), lebar rentang parameter b (8,00 mnt) hampir tujuh kali lebih besar daripada lebar rentang parameter a (1,20 mnt), sehingga b berada di puncak tabel tornado. Latihan mandiri: terapkan prinsip 'tabel dan grafik tornado sederhana' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 8.</p>
+  <p>Pada M1 (d = 25 km), lebar rentang parameter b (8,00 mnt) hampir tujuh kali lebih besar daripada lebar rentang parameter a (1,20 mnt), sehingga b berada di puncak tabel tornado. Latihan terarah (Bab 8.D): terapkan perhitungan 'tabel dan grafik tornado sederhana' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 8, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 8.D berfokus khusus pada 'tabel dan grafik tornado sederhana' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 8.D berhenti pada aspek 'tabel dan grafik tornado sederhana'; konsep pendahulunya berada di subbab Bab 8.C (Memilih rentang uji yang realistis), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 8.E (Kepekaan interaksi dan batas uji OAT).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyiapkan bukti visual untuk pembahasan risiko pada Bab 15 dan Bab 16.</p>
@@ -1538,6 +1620,8 @@
 
   <details>
   <summary><h3>E. Kepekaan interaksi dan batas uji OAT</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 8.E membahas 'kepekaan interaksi dan batas uji oat' secara praktis dalam rangkaian Bab 8: Analisis kepekaan sederhana.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1559,10 +1643,10 @@
   <p>Uji gabungan: bandingkan y(p1_tinggi, p2_tinggi) terhadap jumlah perubahan tunggal y_0 + Delta y1 + Delta y2.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika C naik +10% dan I naik +10% secara serentak pada rumus rasional banjir, debit Q naik 1,10 x 1,10 = 1,21 (+21%), melampaui jumlah naiknya secara tunggal (+20%). Latihan mandiri: terapkan prinsip 'kepekaan interaksi dan batas uji oat' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 8.</p>
+  <p>Jika C naik +10% dan I naik +10% secara serentak pada rumus rasional banjir, debit Q naik 1,10 x 1,10 = 1,21 (+21%), melampaui jumlah naiknya secara tunggal (+20%). Latihan terarah (Bab 8.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'kepekaan interaksi dan batas uji oat' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 8.E berfokus khusus pada 'kepekaan interaksi dan batas uji oat' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 8.E berhenti pada aspek 'kepekaan interaksi dan batas uji oat'; konsep pendahulunya berada di subbab Bab 8.D (Tabel dan grafik tornado sederhana), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 9 (Tabel uji validasi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengarahkan pembaca menuju kajian kasus banjir terpadu di Bab 18.</p>
@@ -1581,6 +1665,8 @@
 
   <details>
   <summary><h3>A. Merancang struktur tabel uji lengkap</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 9.A membahas 'merancang struktur tabel uji lengkap' secara praktis dalam rangkaian Bab 9: Tabel uji validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1602,10 +1688,10 @@
   <p>Format kolom inti: Kode Uji | Jenis Pemeriksaan | Target/Ambang | Nilai Aktual | Status | Tindak Lanjut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Baris U1 (Dimensi): LULUS; U2 (Ekstrem d=0): 6,0 mnt LULUS; U3 (MAPE Uji M1): 6,70% GAGAL terhadap ambang 5,0%. Latihan mandiri: terapkan prinsip 'merancang struktur tabel uji lengkap' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 9.</p>
+  <p>Baris U1 (Dimensi): LULUS; U2 (Ekstrem d=0): 6,0 mnt LULUS; U3 (MAPE Uji M1): 6,70% GAGAL terhadap ambang 5,0%. Latihan terarah (Bab 9.A): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'merancang struktur tabel uji lengkap' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 9.A berfokus khusus pada 'merancang struktur tabel uji lengkap' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 9.A berhenti pada aspek 'merancang struktur tabel uji lengkap'; konsep pendahulunya berada di Bab 8 (Analisis kepekaan sederhana), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 9.B (Mengisi bukti numerik yang dapat diulang).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengintegrasikan hasil dari Bab 2 hingga Bab 8 ke dalam satu dokumen ringkas.</p>
@@ -1617,6 +1703,8 @@
 
   <details>
   <summary><h3>B. Mengisi bukti numerik yang dapat diulang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 9.B membahas 'mengisi bukti numerik yang dapat diulang' secara praktis dalam rangkaian Bab 9: Tabel uji validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1638,10 +1726,10 @@
   <p>Setiap baris metrik memuat catatan singkat: sumber data, n titik, rumus metrik, dan tanggal pengujian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Baris U3 mencatat: data uji 4 rute baru (d = 12, 18, 28, 35 km), MAPE = 6,70%, RMSE = 4,61 mnt, Bias = -3,67 mnt. Latihan mandiri: terapkan prinsip 'mengisi bukti numerik yang dapat diulang' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 9.</p>
+  <p>Baris U3 mencatat: data uji 4 rute baru (d = 12, 18, 28, 35 km), MAPE = 6,70%, RMSE = 4,61 mnt, Bias = -3,67 mnt. Latihan terarah (Bab 9.B): terapkan perhitungan 'mengisi bukti numerik yang dapat diulang' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 9, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 9.B berfokus khusus pada 'mengisi bukti numerik yang dapat diulang' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 9.B berhenti pada aspek 'mengisi bukti numerik yang dapat diulang'; konsep pendahulunya berada di subbab Bab 9.A (Merancang struktur tabel uji lengkap), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 9.C (Mengenali pola kegagalan dari matriks).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mendukung verifikasi silang antar revisi model di Bab 10.</p>
@@ -1653,6 +1741,8 @@
 
   <details>
   <summary><h3>C. Mengenali pola kegagalan dari matriks</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 9.C membahas 'mengenali pola kegagalan dari matriks' secara praktis dalam rangkaian Bab 9: Tabel uji validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1674,10 +1764,10 @@
   <p>Urutan perbaikan baku: (1) uji dimensi & satuan, (2) kewajaran & ekstrem, (3) bias sistematis, (4) keragaman/presisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika M1 lulus dimensi dan rute pendek namun GAGAL di rute 28 km dan 35 km dengan bias negatif, pola ini menunjuk kuat pada absennya suku kemacetan nonlinier. Latihan mandiri: terapkan prinsip 'mengenali pola kegagalan dari matriks' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 9.</p>
+  <p>Jika M1 lulus dimensi dan rute pendek namun GAGAL di rute 28 km dan 35 km dengan bias negatif, pola ini menunjuk kuat pada absennya suku kemacetan nonlinier. Latihan terarah (Bab 9.C): terapkan perhitungan 'mengenali pola kegagalan dari matriks' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 9, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 9.C berfokus khusus pada 'mengenali pola kegagalan dari matriks' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 9.C berhenti pada aspek 'mengenali pola kegagalan dari matriks'; konsep pendahulunya berada di subbab Bab 9.B (Mengisi bukti numerik yang dapat diulang), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 9.D (Perbandingan versi berdampingan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjembatani hasil pengujian menuju siklus perbaikan di Bab 10.</p>
@@ -1689,6 +1779,8 @@
 
   <details>
   <summary><h3>D. Perbandingan versi berdampingan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 9.D membahas 'perbandingan versi berdampingan' secara praktis dalam rangkaian Bab 9: Tabel uji validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1710,10 +1802,10 @@
   <p>Delta metrik = Nilai_M2 - Nilai_M1; perbaikan positif jika MAE, RMSE, dan MAPE turun serta uji regresi tetap LULUS.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada data uji rute baru: MAE turun dari 3,67 menjadi 0,45 mnt, RMSE turun dari 4,61 menjadi 0,52 mnt, dan MAPE turun dari 6,70% ke 1,27%. Latihan mandiri: terapkan prinsip 'perbandingan versi berdampingan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 9.</p>
+  <p>Pada data uji rute baru: MAE turun dari 3,67 menjadi 0,45 mnt, RMSE turun dari 4,61 menjadi 0,52 mnt, dan MAPE turun dari 6,70% ke 1,27%. Latihan terarah (Bab 9.D): terapkan perhitungan 'perbandingan versi berdampingan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 9, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 9.D berfokus khusus pada 'perbandingan versi berdampingan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 9.D berhenti pada aspek 'perbandingan versi berdampingan'; konsep pendahulunya berada di subbab Bab 9.C (Mengenali pola kegagalan dari matriks), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 9.E (Ringkasan status siap pakai).</p>
 
   <h4>Keterkaitan</h4>
   <p>Dipakai sebagai bukti utama penutupan iterasi pada Bab 10 dan Bab 17.</p>
@@ -1725,6 +1817,8 @@
 
   <details>
   <summary><h3>E. Ringkasan status siap pakai</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 9.E membahas 'ringkasan status siap pakai' secara praktis dalam rangkaian Bab 9: Tabel uji validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1746,10 +1840,10 @@
   <p>Format baku: Status | Dasar Skor Utama | Batas Operasi | Tindak Lanjut Berikutnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>M2 dinyatakan Layak Penuh untuk rute 5-35 km karena seluruh 5 uji wajib LULUS dan MAPE uji turun di bawah batas 5,0%. Latihan mandiri: terapkan prinsip 'ringkasan status siap pakai' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 9.</p>
+  <p>M2 dinyatakan Layak Penuh untuk rute 5-35 km karena seluruh 5 uji wajib LULUS dan MAPE uji turun di bawah batas 5,0%. Latihan terarah (Bab 9.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'ringkasan status siap pakai' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 9.E berfokus khusus pada 'ringkasan status siap pakai' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 9.E berhenti pada aspek 'ringkasan status siap pakai'; konsep pendahulunya berada di subbab Bab 9.D (Perbandingan versi berdampingan), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 10 (Iterasi perbaikan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi templat laporan penutup pada Bab 16 dan Bab 18.</p>
@@ -1768,6 +1862,8 @@
 
   <details>
   <summary><h3>A. Diagnosis akar masalah dari galat</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 10.A membahas 'diagnosis akar masalah dari galat' secara praktis dalam rangkaian Bab 10: Iterasi perbaikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1789,10 +1885,10 @@
   <p>Peta cepat: residu melengkung -> tambah suku nonlinier; bias konstan -> kalibrasi intersep; residu acak lebar -> periksa peubah baru atau kualitas data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>M1 mencatat bias uji -3,67 mnt dengan galat makin negatif pada d = 28 km dan 35 km, menandakan perlunya tambahan efek kemacetan kuadratik terhadap jarak. Latihan mandiri: terapkan prinsip 'diagnosis akar masalah dari galat' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 10.</p>
+  <p>M1 mencatat bias uji -3,67 mnt dengan galat makin negatif pada d = 28 km dan 35 km, menandakan perlunya tambahan efek kemacetan kuadratik terhadap jarak. Latihan terarah (Bab 10.A): terapkan perhitungan 'diagnosis akar masalah dari galat' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 10, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 10.A berfokus khusus pada 'diagnosis akar masalah dari galat' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 10.A berhenti pada aspek 'diagnosis akar masalah dari galat'; konsep pendahulunya berada di Bab 9 (Tabel uji validasi), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 10.B (Merumuskan revisi minimal yang terarah).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengambil masukan langsung dari Bab 6D dan pola matriks Bab 9C.</p>
@@ -1804,6 +1900,8 @@
 
   <details>
   <summary><h3>B. Merumuskan revisi minimal yang terarah</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 10.B membahas 'merumuskan revisi minimal yang terarah' secara praktis dalam rangkaian Bab 10: Iterasi perbaikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1825,10 +1923,10 @@
   <p>Bentuk revisi M2: t = a + b*d + c*d^2, dengan c &gt; 0 bernilai kecil berdimensi menit/km^2 untuk menangkap efek perlambatan pada jarak jauh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menambah suku 0,009*d^2 dengan b disesuaikan ke 1,50 menit/km langsung mempertahankan makna fisis jarak dasar sekaligus memodelkan kenaikan kemacetan. Latihan mandiri: terapkan prinsip 'merumuskan revisi minimal yang terarah' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 10.</p>
+  <p>Menambah suku 0,009*d^2 dengan b disesuaikan ke 1,50 menit/km langsung mempertahankan makna fisis jarak dasar sekaligus memodelkan kenaikan kemacetan. Latihan terarah (Bab 10.B): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'merumuskan revisi minimal yang terarah' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 10.B berfokus khusus pada 'merumuskan revisi minimal yang terarah' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 10.B berhenti pada aspek 'merumuskan revisi minimal yang terarah'; konsep pendahulunya berada di subbab Bab 10.A (Diagnosis akar masalah dari galat), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 10.C (Kalibrasi ulang tanpa mengintip data uji).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperkuat prinsip parsimoni yang dibahas pada Bab 7D.</p>
@@ -1840,6 +1938,8 @@
 
   <details>
   <summary><h3>C. Kalibrasi ulang tanpa mengintip data uji</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 10.C membahas 'kalibrasi ulang tanpa mengintip data uji' secara praktis dalam rangkaian Bab 10: Iterasi perbaikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1861,10 +1961,10 @@
   <p>Alur ketat: Diagnosis -> Revisi pada data latih -> Kunci parameter -> Uji ulang pada data uji -> Catat di tabel Bab 9.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Setelah parameter M2 dikunci (a = 6, b = 1,5, c = 0,009), baru seluruh 4 rute uji dievaluasi ulang untuk memperoleh skor objektif. Latihan mandiri: terapkan prinsip 'kalibrasi ulang tanpa mengintip data uji' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 10.</p>
+  <p>Setelah parameter M2 dikunci (a = 6, b = 1,5, c = 0,009), baru seluruh 4 rute uji dievaluasi ulang untuk memperoleh skor objektif. Latihan terarah (Bab 10.C): terapkan perhitungan 'kalibrasi ulang tanpa mengintip data uji' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 10, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 10.C berfokus khusus pada 'kalibrasi ulang tanpa mengintip data uji' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 10.C berhenti pada aspek 'kalibrasi ulang tanpa mengintip data uji'; konsep pendahulunya berada di subbab Bab 10.B (Merumuskan revisi minimal yang terarah), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 10.D (Verifikasi ulang semua gerbang validasi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjaga konsistensi aturan data baru sejak Bab 2.</p>
@@ -1876,6 +1976,8 @@
 
   <details>
   <summary><h3>D. Verifikasi ulang semua gerbang validasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 10.D membahas 'verifikasi ulang semua gerbang validasi' secara praktis dalam rangkaian Bab 10: Iterasi perbaikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1897,10 +1999,10 @@
   <p>Jalankan cek berurutan: satuan -> d=0 -> d=50 (batas atas) -> MAPE/RMSE/Bias uji -> kepekaan parameter c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>M2 memperbaiki MAPE uji dari 6,70% menjadi 1,27% dan Bias dari -3,67 menjadi -0,43 mnt, serta tetap wajar pada d = 0 (6,0 mnt). Latihan mandiri: terapkan prinsip 'verifikasi ulang semua gerbang validasi' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 10.</p>
+  <p>M2 memperbaiki MAPE uji dari 6,70% menjadi 1,27% dan Bias dari -3,67 menjadi -0,43 mnt, serta tetap wajar pada d = 0 (6,0 mnt). Latihan terarah (Bab 10.D): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'verifikasi ulang semua gerbang validasi' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 10.D berfokus khusus pada 'verifikasi ulang semua gerbang validasi' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 10.D berhenti pada aspek 'verifikasi ulang semua gerbang validasi'; konsep pendahulunya berada di subbab Bab 10.C (Kalibrasi ulang tanpa mengintip data uji), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 10.E (Kriteria berhenti dan pencatatan versi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghasilkan baris pembanding baru pada tabel validasi Bab 9D.</p>
@@ -1912,6 +2014,8 @@
 
   <details>
   <summary><h3>E. Kriteria berhenti dan pencatatan versi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 10.E membahas 'kriteria berhenti dan pencatatan versi' secara praktis dalam rangkaian Bab 10: Iterasi perbaikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1933,10 +2037,10 @@
   <p>Aturan stop: (semua uji wajib LULUS AND MAPE &le; ambang) OR (biaya revisi &gt; nilai manfaat perbaikan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Iterasi dihentikan di versi M2 karena galat maksimum sudah sangat kecil, semua gerbang lulus, dan penambahan suku pangkat tiga tidak lagi relevan secara fisik. Latihan mandiri: terapkan prinsip 'kriteria berhenti dan pencatatan versi' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 10.</p>
+  <p>Iterasi dihentikan di versi M2 karena galat maksimum sudah sangat kecil, semua gerbang lulus, dan penambahan suku pangkat tiga tidak lagi relevan secara fisik. Latihan terarah (Bab 10.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'kriteria berhenti dan pencatatan versi' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 10.E berfokus khusus pada 'kriteria berhenti dan pencatatan versi' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 10.E berhenti pada aspek 'kriteria berhenti dan pencatatan versi'; konsep pendahulunya berada di subbab Bab 10.D (Verifikasi ulang semua gerbang validasi), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 11 (Kesalahan umum validasi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menutup siklus iterasi yang kelak digabung menyeluruh pada Bab 17.</p>
@@ -1955,6 +2059,8 @@
 
   <details>
   <summary><h3>A. Overfitting dan hafalan data latih</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 11.A membahas 'overfitting dan hafalan data latih' secara praktis dalam rangkaian Bab 11: Kesalahan umum validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1976,10 +2082,10 @@
   <p>Indikator awal: rasio RMSE_uji / RMSE_latih >> 1,5 disertai bentuk kurva bergelombang tidak wajar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menghubungkan 5 titik latih rute dengan polinomial derajat 4 menghasilkan galat latih 0,00 mnt tetapi prediksi di d = 35 km bisa melenceng puluhan menit. Latihan mandiri: terapkan prinsip 'overfitting dan hafalan data latih' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 11.</p>
+  <p>Menghubungkan 5 titik latih rute dengan polinomial derajat 4 menghasilkan galat latih 0,00 mnt tetapi prediksi di d = 35 km bisa melenceng puluhan menit. Latihan terarah (Bab 11.A): terapkan perhitungan 'overfitting dan hafalan data latih' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 11, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 11.A berfokus khusus pada 'overfitting dan hafalan data latih' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 11.A berhenti pada aspek 'overfitting dan hafalan data latih'; konsep pendahulunya berada di Bab 10 (Iterasi perbaikan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 11.B (Kebocoran data ke proses pelatihan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi antitesis prinsip parsimoni pada Bab 7D.</p>
@@ -1991,6 +2097,8 @@
 
   <details>
   <summary><h3>B. Kebocoran data ke proses pelatihan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 11.B membahas 'kebocoran data ke proses pelatihan' secara praktis dalam rangkaian Bab 11: Kesalahan umum validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2012,10 +2120,10 @@
   <p>Protokol aman: Split dulu -> hitung parameter/rata-rata hanya di data latih -> terapkan transformasi itu ke data uji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika model banjir memakai data tinggi muka air hilir jam t+1 untuk memprediksi debit jam t, skor uji tampak tinggi tetapi tidak dapat dipakai untuk peringatan dini. Latihan mandiri: terapkan prinsip 'kebocoran data ke proses pelatihan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 11.</p>
+  <p>Jika model banjir memakai data tinggi muka air hilir jam t+1 untuk memprediksi debit jam t, skor uji tampak tinggi tetapi tidak dapat dipakai untuk peringatan dini. Latihan terarah (Bab 11.B): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'kebocoran data ke proses pelatihan' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 11.B berfokus khusus pada 'kebocoran data ke proses pelatihan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 11.B berhenti pada aspek 'kebocoran data ke proses pelatihan'; konsep pendahulunya berada di subbab Bab 11.A (Overfitting dan hafalan data latih), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 11.C (Mengabaikan uji dimensi dan batas fisik).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperkuat prosedur pengujian data baru di Bab 2.</p>
@@ -2027,6 +2135,8 @@
 
   <details>
   <summary><h3>C. Mengabaikan uji dimensi dan batas fisik</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 11.C membahas 'mengabaikan uji dimensi dan batas fisik' secara praktis dalam rangkaian Bab 11: Kesalahan umum validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2048,10 +2158,10 @@
   <p>Checklist singkat: periksa satuan tiap suku, cek tanda keluaran, cek perilaku di titik nol dan batas atas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rumus empiris yang memberi prediksi debit -4,2 m^3/s saat hujan ringan jelas cacat struktural walaupun MAE rata-ratanya mungkin tampak sedang. Latihan mandiri: terapkan prinsip 'mengabaikan uji dimensi dan batas fisik' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 11.</p>
+  <p>Rumus empiris yang memberi prediksi debit -4,2 m^3/s saat hujan ringan jelas cacat struktural walaupun MAE rata-ratanya mungkin tampak sedang. Latihan terarah (Bab 11.C): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'mengabaikan uji dimensi dan batas fisik' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 11.C berfokus khusus pada 'mengabaikan uji dimensi dan batas fisik' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 11.C berhenti pada aspek 'mengabaikan uji dimensi dan batas fisik'; konsep pendahulunya berada di subbab Bab 11.B (Kebocoran data ke proses pelatihan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 11.D (Bias konfirmasi dan pemilihan metrik sepihak).</p>
 
   <h4>Keterkaitan</h4>
   <p>Merangkum risiko kegagalan yang dicegah oleh Bab 4 dan Bab 5.</p>
@@ -2063,6 +2173,8 @@
 
   <details>
   <summary><h3>D. Bias konfirmasi dan pemilihan metrik sepihak</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 11.D membahas 'bias konfirmasi dan pemilihan metrik sepihak' secara praktis dalam rangkaian Bab 11: Kesalahan umum validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2084,10 +2196,10 @@
   <p>Standar pelaporan: selalu tampilkan Bias, MAE, RMSE, MAPE, dan Galat Maksimum bersama-sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Model bisa memiliki MAPE rendah karena dominasi rute panjang, padahal meleset besar secara relatif pada rute pendek 5 km. Latihan mandiri: terapkan prinsip 'bias konfirmasi dan pemilihan metrik sepihak' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 11.</p>
+  <p>Model bisa memiliki MAPE rendah karena dominasi rute panjang, padahal meleset besar secara relatif pada rute pendek 5 km. Latihan terarah (Bab 11.D): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'bias konfirmasi dan pemilihan metrik sepihak' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 11.D berfokus khusus pada 'bias konfirmasi dan pemilihan metrik sepihak' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 11.D berhenti pada aspek 'bias konfirmasi dan pemilihan metrik sepihak'; konsep pendahulunya berada di subbab Bab 11.C (Mengabaikan uji dimensi dan batas fisik), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 11.E (Daftar periksa anti-jebakan validasi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjaga objektivitas lembar kriteria tertulis pada Bab 7E.</p>
@@ -2099,6 +2211,8 @@
 
   <details>
   <summary><h3>E. Daftar periksa anti-jebakan validasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 11.E membahas 'daftar periksa anti-jebakan validasi' secara praktis dalam rangkaian Bab 11: Kesalahan umum validasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2121,10 +2235,10 @@
   <p>Beri status centang [OK] atau [PERBAIKI] pada setiap butir sebelum lanjut ke keputusan pemakaian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada evaluasi M2, kelima butir anti-jebakan terpenuhi sebelum model disetujui untuk estimasi waktu tempuh kurir. Latihan mandiri: terapkan prinsip 'daftar periksa anti-jebakan validasi' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 11.</p>
+  <p>Pada evaluasi M2, kelima butir anti-jebakan terpenuhi sebelum model disetujui untuk estimasi waktu tempuh kurir. Latihan terarah (Bab 11.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'daftar periksa anti-jebakan validasi' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 11.E berfokus khusus pada 'daftar periksa anti-jebakan validasi' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 11.E berhenti pada aspek 'daftar periksa anti-jebakan validasi'; konsep pendahulunya berada di subbab Bab 11.D (Bias konfirmasi dan pemilihan metrik sepihak), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 12 (Latihan uji data baru).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi persiapan terakhir menuju latihan uji terapan di Bab 12 hingga Bab 14.</p>
@@ -2143,6 +2257,8 @@
 
   <details>
   <summary><h3>A. Menyiapkan lembar hitung data uji</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 12.A membahas 'menyiapkan lembar hitung data uji' secara praktis dalam rangkaian Bab 12: Latihan uji data baru.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2164,10 +2280,10 @@
   <p>Definisi baku: e_i = y_hat_i - y_i (positif = terlalu tinggi, negatif = terlalu rendah).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Empat rute uji baru: d = [12, 18, 28, 35] km dengan waktu aktual y = [26,0; 36,5; 55,0; 70,0] menit. Latihan mandiri: terapkan prinsip 'menyiapkan lembar hitung data uji' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 12.</p>
+  <p>Empat rute uji baru: d = [12, 18, 28, 35] km dengan waktu aktual y = [26,0; 36,5; 55,0; 70,0] menit. Latihan terarah (Bab 12.A): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menyiapkan lembar hitung data uji' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 12.A berfokus khusus pada 'menyiapkan lembar hitung data uji' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 12.A berhenti pada aspek 'menyiapkan lembar hitung data uji'; konsep pendahulunya berada di Bab 11 (Kesalahan umum validasi), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 12.B (Menghitung prediksi dan residu model awal).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengoperasionalkan prosedur evaluasi data baru dari Bab 2.</p>
@@ -2179,6 +2295,8 @@
 
   <details>
   <summary><h3>B. Menghitung prediksi dan residu model awal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 12.B membahas 'menghitung prediksi dan residu model awal' secara praktis dalam rangkaian Bab 12: Latihan uji data baru.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2200,10 +2318,10 @@
   <p>Substitusi langsung: pada d=12 -> 25,20; d=18 -> 34,80; d=28 -> 50,80; d=35 -> 62,00 menit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Residu M1: [-0,80; -1,70; -4,20; -8,00] menit; seluruhnya bertanda negatif dan membesar cepat saat d &ge; 28 km. Latihan mandiri: terapkan prinsip 'menghitung prediksi dan residu model awal' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 12.</p>
+  <p>Residu M1: [-0,80; -1,70; -4,20; -8,00] menit; seluruhnya bertanda negatif dan membesar cepat saat d &ge; 28 km. Latihan terarah (Bab 12.B): terapkan perhitungan 'menghitung prediksi dan residu model awal' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 12, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 12.B berfokus khusus pada 'menghitung prediksi dan residu model awal' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 12.B berhenti pada aspek 'menghitung prediksi dan residu model awal'; konsep pendahulunya berada di subbab Bab 12.A (Menyiapkan lembar hitung data uji), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 12.C (Menghitung metrik ringkas M1).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memberi bukti empiris untuk diagnosis bias pada Bab 6 dan Bab 10A.</p>
@@ -2215,6 +2333,8 @@
 
   <details>
   <summary><h3>C. Menghitung metrik ringkas M1</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 12.C membahas 'menghitung metrik ringkas m1' secara praktis dalam rangkaian Bab 12: Latihan uji data baru.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2236,10 +2356,10 @@
   <p>Hitung: Bias = sum(e_i)/n; MAE = sum(|e_i|)/n; RMSE = sqrt(sum(e_i^2)/n); MAPE = (1/n)*sum(|e_i|/y_i).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hasil M1 pada data uji: Bias = -3,67 mnt, MAE = 3,67 mnt, RMSE = 4,61 mnt, MAPE = 6,70%, Galat Maks = 8,00 mnt. Latihan mandiri: terapkan prinsip 'menghitung metrik ringkas m1' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 12.</p>
+  <p>Hasil M1 pada data uji: Bias = -3,67 mnt, MAE = 3,67 mnt, RMSE = 4,61 mnt, MAPE = 6,70%, Galat Maks = 8,00 mnt. Latihan terarah (Bab 12.C): terapkan perhitungan 'menghitung metrik ringkas m1' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 12, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 12.C berfokus khusus pada 'menghitung metrik ringkas m1' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 12.C berhenti pada aspek 'menghitung metrik ringkas m1'; konsep pendahulunya berada di subbab Bab 12.B (Menghitung prediksi dan residu model awal), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 12.D (Menguji model revisi M2 pada data yang sama).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengisi baris data uji pada matriks validasi Bab 9.</p>
@@ -2251,6 +2371,8 @@
 
   <details>
   <summary><h3>D. Menguji model revisi M2 pada data yang sama</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 12.D membahas 'menguji model revisi m2 pada data yang sama' secara praktis dalam rangkaian Bab 12: Latihan uji data baru.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2272,10 +2394,10 @@
   <p>Substitusi M2: pada d=12 -> 25,30; d=18 -> 35,92; d=28 -> 55,06; d=35 -> 69,53 menit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hasil M2 pada data uji: Bias = -0,43 mnt, MAE = 0,45 mnt, RMSE = 0,52 mnt, MAPE = 1,27%, Galat Maks = 0,70 mnt. Latihan mandiri: terapkan prinsip 'menguji model revisi m2 pada data yang sama' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 12.</p>
+  <p>Hasil M2 pada data uji: Bias = -0,43 mnt, MAE = 0,45 mnt, RMSE = 0,52 mnt, MAPE = 1,27%, Galat Maks = 0,70 mnt. Latihan terarah (Bab 12.D): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menguji model revisi m2 pada data yang sama' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 12.D berfokus khusus pada 'menguji model revisi m2 pada data yang sama' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 12.D berhenti pada aspek 'menguji model revisi m2 pada data yang sama'; konsep pendahulunya berada di subbab Bab 12.C (Menghitung metrik ringkas M1), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 12.E (Menyusun putusan latihan data baru).</p>
 
   <h4>Keterkaitan</h4>
   <p>Membuktikan efektivitas revisi nonlinier yang dibahas di Bab 10.</p>
@@ -2287,6 +2409,8 @@
 
   <details>
   <summary><h3>E. Menyusun putusan latihan data baru</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 12.E membahas 'menyusun putusan latihan data baru' secara praktis dalam rangkaian Bab 12: Latihan uji data baru.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2308,10 +2432,10 @@
   <p>Simpulan memuat: versi terbaik, bukti metrik kunci, status terhadap ambang, dan batas rentang berlaku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>M2 dipilih karena memangkas RMSE sebesar 88,82% dan membawa MAPE turun jauh di bawah 5,0% pada rute 12-35 km. Latihan mandiri: terapkan prinsip 'menyusun putusan latihan data baru' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 12.</p>
+  <p>M2 dipilih karena memangkas RMSE sebesar 88,82% dan membawa MAPE turun jauh di bawah 5,0% pada rute 12-35 km. Latihan terarah (Bab 12.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menyusun putusan latihan data baru' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 12.E berfokus khusus pada 'menyusun putusan latihan data baru' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 12.E berhenti pada aspek 'menyusun putusan latihan data baru'; konsep pendahulunya berada di subbab Bab 12.D (Menguji model revisi M2 pada data yang sama), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 13 (Latihan kepekaan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi landasan langsung bagi latihan kepekaan pada Bab 13.</p>
@@ -2330,6 +2454,8 @@
 
   <details>
   <summary><h3>A. Menyusun titik dasar dan variasi parameter</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 13.A membahas 'menyusun titik dasar dan variasi parameter' secara praktis dalam rangkaian Bab 13: Latihan kepekaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2351,10 +2477,10 @@
   <p>p_rendah = p_0 * (1 - 0,10); p_tinggi = p_0 * (1 + 0,10).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada model banjir Q = C*I*A/3,6 di titik dasar C = 0,65, I = 80 mm/jam, A = 2,4 km^2, diperoleh Q_0 = 34,67 m^3/s. Latihan mandiri: terapkan prinsip 'menyusun titik dasar dan variasi parameter' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 13.</p>
+  <p>Pada model banjir Q = C*I*A/3,6 di titik dasar C = 0,65, I = 80 mm/jam, A = 2,4 km^2, diperoleh Q_0 = 34,67 m^3/s. Latihan terarah (Bab 13.A): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menyusun titik dasar dan variasi parameter' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 13.A berfokus khusus pada 'menyusun titik dasar dan variasi parameter' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 13.A berhenti pada aspek 'menyusun titik dasar dan variasi parameter'; konsep pendahulunya berada di Bab 12 (Latihan uji data baru), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 13.B (Menghitung dampak parameter satu per satu).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan kerangka kepekaan Bab 8 ke latihan hitung terpandu.</p>
@@ -2366,6 +2492,8 @@
 
   <details>
   <summary><h3>B. Menghitung dampak parameter satu per satu</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 13.B membahas 'menghitung dampak parameter satu per satu' secara praktis dalam rangkaian Bab 13: Latihan kepekaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2387,10 +2515,10 @@
   <p>Pada M1 (d = 25 km, t_0 = 46,00 mnt): Delta t(b +-10%) = 4,00 mnt * 2 = 8,00 mnt; Delta t(a +-10%) = 0,60 mnt * 2 = 1,20 mnt.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rentang keluaran M1: b menghasilkan [42,00; 50,00] mnt (lebar 8,00 mnt), sedangkan a menghasilkan [45,40; 46,60] mnt (lebar 1,20 mnt). Latihan mandiri: terapkan prinsip 'menghitung dampak parameter satu per satu' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 13.</p>
+  <p>Rentang keluaran M1: b menghasilkan [42,00; 50,00] mnt (lebar 8,00 mnt), sedangkan a menghasilkan [45,40; 46,60] mnt (lebar 1,20 mnt). Latihan terarah (Bab 13.B): terapkan perhitungan 'menghitung dampak parameter satu per satu' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 13, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 13.B berfokus khusus pada 'menghitung dampak parameter satu per satu' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 13.B berhenti pada aspek 'menghitung dampak parameter satu per satu'; konsep pendahulunya berada di subbab Bab 13.A (Menyusun titik dasar dan variasi parameter), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 13.C (Menghitung elastisitas tanpa satuan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghasilkan bahan baku numerik untuk penyusunan peringkat tornado.</p>
@@ -2402,6 +2530,8 @@
 
   <details>
   <summary><h3>C. Menghitung elastisitas tanpa satuan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 13.C membahas 'menghitung elastisitas tanpa satuan' secara praktis dalam rangkaian Bab 13: Latihan kepekaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2423,10 +2553,10 @@
   <p>Elastisitas diskret: S = ((y_tinggi - y_rendah) / (2*y_0)) / 0,10.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk M1 di d = 25 km: S_b = 0,87, S_a = 0,13. Untuk model banjir Q, S_C = S_I = S_A = 1,00. Latihan mandiri: terapkan prinsip 'menghitung elastisitas tanpa satuan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 13.</p>
+  <p>Untuk M1 di d = 25 km: S_b = 0,87, S_a = 0,13. Untuk model banjir Q, S_C = S_I = S_A = 1,00. Latihan terarah (Bab 13.C): terapkan perhitungan 'menghitung elastisitas tanpa satuan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 13, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 13.C berfokus khusus pada 'menghitung elastisitas tanpa satuan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 13.C berhenti pada aspek 'menghitung elastisitas tanpa satuan'; konsep pendahulunya berada di subbab Bab 13.B (Menghitung dampak parameter satu per satu), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 13.D (Menguji skenario gabungan terburuk).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menegaskan mengapa prioritas pengumpulan data harus berbasis elastisitas lokal.</p>
@@ -2438,6 +2568,8 @@
 
   <details>
   <summary><h3>D. Menguji skenario gabungan terburuk</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 13.D membahas 'menguji skenario gabungan terburuk' secara praktis dalam rangkaian Bab 13: Latihan kepekaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2459,10 +2591,10 @@
   <p>Contoh banjir (+10% pada C dan I serentak): Q_gab = (0,65*1,1)*(80*1,1)*2,4/3,6 = 41,95 m^3/s (+21,0%).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kenaikan 10% pada koefisien limpasan C bersama hujan 10% lebih deras menaikkan debit puncak dari 34,67 menjadi 41,95 m^3/s, melampaui penjumlahan dua dampak tunggal (+6,93 m^3/s). Latihan mandiri: terapkan prinsip 'menguji skenario gabungan terburuk' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 13.</p>
+  <p>Kenaikan 10% pada koefisien limpasan C bersama hujan 10% lebih deras menaikkan debit puncak dari 34,67 menjadi 41,95 m^3/s, melampaui penjumlahan dua dampak tunggal (+6,93 m^3/s). Latihan terarah (Bab 13.D): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menguji skenario gabungan terburuk' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 13.D berfokus khusus pada 'menguji skenario gabungan terburuk' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 13.D berhenti pada aspek 'menguji skenario gabungan terburuk'; konsep pendahulunya berada di subbab Bab 13.C (Menghitung elastisitas tanpa satuan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 13.E (Menarik prioritas pengukuran lapangan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi latihan OAT sebelum diterapkan pada kasus angkutan Bab 14 dan banjir Bab 18.</p>
@@ -2474,6 +2606,8 @@
 
   <details>
   <summary><h3>E. Menarik prioritas pengukuran lapangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 13.E membahas 'menarik prioritas pengukuran lapangan' secara praktis dalam rangkaian Bab 13: Latihan kepekaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2495,10 +2629,10 @@
   <p>Skor prioritas kualitatif = Elastisitas Relatif x Tingkat Ketidakpastian Data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada model waktu tempuh jarak jauh, memperbaiki estimasi kemiringan b dan suku kemacetan c jauh lebih berdampak daripada mengukur ulang waktu tetap a. Latihan mandiri: terapkan prinsip 'menarik prioritas pengukuran lapangan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 13.</p>
+  <p>Pada model waktu tempuh jarak jauh, memperbaiki estimasi kemiringan b dan suku kemacetan c jauh lebih berdampak daripada mengukur ulang waktu tetap a. Latihan terarah (Bab 13.E): terapkan perhitungan 'menarik prioritas pengukuran lapangan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 13, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 13.E berfokus khusus pada 'menarik prioritas pengukuran lapangan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 13.E berhenti pada aspek 'menarik prioritas pengukuran lapangan'; konsep pendahulunya berada di subbab Bab 13.D (Menguji skenario gabungan terburuk), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 14 (Soal cerita menguji model angkutan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengantarkan pembaca ke soal cerita pengujian model angkutan pada Bab 14.</p>
@@ -2517,6 +2651,8 @@
 
   <details>
   <summary><h3>A. Memahami konteks dan klaim model angkutan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 14.A membahas 'memahami konteks dan klaim model angkutan' secara praktis dalam rangkaian Bab 14: Soal cerita menguji model angkutan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2538,10 +2674,10 @@
   <p>Komponen masalah: Model M1 (t = 6 + 1,6d), target layanan MAPE &le; 5,0%, data uji 4 rute baru (12-35 km).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Operator logistik mengklaim M1 akurat untuk semua rute dalam kota; uji independen pada 4 rute baru langsung menguji klaim tersebut di rentang jarak panjang. Latihan mandiri: terapkan prinsip 'memahami konteks dan klaim model angkutan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 14.</p>
+  <p>Operator logistik mengklaim M1 akurat untuk semua rute dalam kota; uji independen pada 4 rute baru langsung menguji klaim tersebut di rentang jarak panjang. Latihan terarah (Bab 14.A): terapkan perhitungan 'memahami konteks dan klaim model angkutan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 14, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 14.A berfokus khusus pada 'memahami konteks dan klaim model angkutan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 14.A berhenti pada aspek 'memahami konteks dan klaim model angkutan'; konsep pendahulunya berada di Bab 13 (Latihan kepekaan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 14.B (Uji kewajaran, dimensi, dan ekstrem rute).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menggabungkan seluruh konsep Bab 2 hingga Bab 12 dalam satu skenario angkutan.</p>
@@ -2553,6 +2689,8 @@
 
   <details>
   <summary><h3>B. Uji kewajaran, dimensi, dan ekstrem rute</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 14.B membahas 'uji kewajaran, dimensi, dan ekstrem rute' secara praktis dalam rangkaian Bab 14: Soal cerita menguji model angkutan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2574,10 +2712,10 @@
   <p>Pada M1 di d = 25 km: t = 46,00 mnt, sehingga kecepatan rata-rata termasuk tunggu = 25 / (46/60) = 32,6 km/jam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada d = 0 km, M1 memberi 6,0 menit (wajar sebagai waktu muat awal); dimensi konsisten dan kecepatan 32,6 km/jam masuk akal untuk jalan kota biasa. Latihan mandiri: terapkan prinsip 'uji kewajaran, dimensi, dan ekstrem rute' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 14.</p>
+  <p>Pada d = 0 km, M1 memberi 6,0 menit (wajar sebagai waktu muat awal); dimensi konsisten dan kecepatan 32,6 km/jam masuk akal untuk jalan kota biasa. Latihan terarah (Bab 14.B): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'uji kewajaran, dimensi, dan ekstrem rute' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 14.B berfokus khusus pada 'uji kewajaran, dimensi, dan ekstrem rute' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 14.B berhenti pada aspek 'uji kewajaran, dimensi, dan ekstrem rute'; konsep pendahulunya berada di subbab Bab 14.A (Memahami konteks dan klaim model angkutan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 14.C (Menemukan kelemahan M1 di rute panjang).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menerapkan disiplin Bab 3, Bab 4, dan Bab 5 pada kasus transportasi.</p>
@@ -2589,6 +2727,8 @@
 
   <details>
   <summary><h3>C. Menemukan kelemahan M1 di rute panjang</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 14.C membahas 'menemukan kelemahan m1 di rute panjang' secara praktis dalam rangkaian Bab 14: Soal cerita menguji model angkutan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2610,10 +2750,10 @@
   <p>M1 data uji: Bias = -3,67 mnt, MAE = 3,67 mnt, RMSE = 4,61 mnt, MAPE = 6,70%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pelanggaran ambang MAPE 5,0% dan galat -8,00 mnt pada rute 35 km cukup kuat untuk menolak pemakaian M1 pada rute panjang tanpa perbaikan. Latihan mandiri: terapkan prinsip 'menemukan kelemahan m1 di rute panjang' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 14.</p>
+  <p>Pelanggaran ambang MAPE 5,0% dan galat -8,00 mnt pada rute 35 km cukup kuat untuk menolak pemakaian M1 pada rute panjang tanpa perbaikan. Latihan terarah (Bab 14.C): terapkan perhitungan 'menemukan kelemahan m1 di rute panjang' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 14, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 14.C berfokus khusus pada 'menemukan kelemahan m1 di rute panjang' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 14.C berhenti pada aspek 'menemukan kelemahan m1 di rute panjang'; konsep pendahulunya berada di subbab Bab 14.B (Uji kewajaran, dimensi, dan ekstrem rute), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 14.D (Menguji perbaikan M2 dan kepekaan rute).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengulang diagnosis residu Bab 10A dalam konteks soal cerita.</p>
@@ -2625,6 +2765,8 @@
 
   <details>
   <summary><h3>D. Menguji perbaikan M2 dan kepekaan rute</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 14.D membahas 'menguji perbaikan m2 dan kepekaan rute' secara praktis dalam rangkaian Bab 14: Soal cerita menguji model angkutan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2646,10 +2788,10 @@
   <p>M2 data uji: Bias = -0,43 mnt, MAE = 0,45 mnt, RMSE = 0,52 mnt, MAPE = 1,27%, Maks = 0,70 mnt.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Perubahan c sebesar +-10% pada d = 35 km hanya menggeser waktu tempuh +-1,10 menit, sehingga jadwal M2 tergolong stabil dan aman dipakai. Latihan mandiri: terapkan prinsip 'menguji perbaikan m2 dan kepekaan rute' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 14.</p>
+  <p>Perubahan c sebesar +-10% pada d = 35 km hanya menggeser waktu tempuh +-1,10 menit, sehingga jadwal M2 tergolong stabil dan aman dipakai. Latihan terarah (Bab 14.D): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menguji perbaikan m2 dan kepekaan rute' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 14.D berfokus khusus pada 'menguji perbaikan m2 dan kepekaan rute' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 14.D berhenti pada aspek 'menguji perbaikan m2 dan kepekaan rute'; konsep pendahulunya berada di subbab Bab 14.C (Menemukan kelemahan M1 di rute panjang), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 14.E (Menulis rekomendasi untuk operator angkutan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mempersiapkan penaksiran kelayakan menyeluruh pada Bab 15.</p>
@@ -2661,6 +2803,8 @@
 
   <details>
   <summary><h3>E. Menulis rekomendasi untuk operator angkutan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 14.E membahas 'menulis rekomendasi untuk operator angkutan' secara praktis dalam rangkaian Bab 14: Soal cerita menguji model angkutan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2682,10 +2826,10 @@
   <p>Format pesan: Status | Rekomendasi | Batas Berlaku | Pemicu Evaluasi Ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan M2 untuk estimasi rute 5-35 km dengan buffer 2 menit; evaluasi ulang setiap enam bulan atau ketika muncul jalur alternatif utama. Latihan mandiri: terapkan prinsip 'menulis rekomendasi untuk operator angkutan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 14.</p>
+  <p>Gunakan M2 untuk estimasi rute 5-35 km dengan buffer 2 menit; evaluasi ulang setiap enam bulan atau ketika muncul jalur alternatif utama. Latihan terarah (Bab 14.E): terapkan perhitungan 'menulis rekomendasi untuk operator angkutan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 14, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 14.E berfokus khusus pada 'menulis rekomendasi untuk operator angkutan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 14.E berhenti pada aspek 'menulis rekomendasi untuk operator angkutan'; konsep pendahulunya berada di subbab Bab 14.D (Menguji perbaikan M2 dan kepekaan rute), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 15 (Menaksir kelayakan model).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi latihan komunikasi sebelum Bab 16 membahas keputusan pemakaian formal.</p>
@@ -2704,6 +2848,8 @@
 
   <details>
   <summary><h3>A. Rubrik penilaian empat pilar kelayakan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 15.A membahas 'rubrik penilaian empat pilar kelayakan' secara praktis dalam rangkaian Bab 15: Menaksir kelayakan model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2725,10 +2871,10 @@
   <p>Empat pilar: (1) Akurasi data baru, (2) Dimensi & kewajaran, (3) Stabilitas kepekaan, (4) Parsimoni & kemudahan audit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>M2 memperoleh status Layak pada keempat pilar untuk rentang 5-35 km; M1 berstatus Bersyarat karena gagal pada pilar akurasi rute panjang. Latihan mandiri: terapkan prinsip 'rubrik penilaian empat pilar kelayakan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 15.</p>
+  <p>M2 memperoleh status Layak pada keempat pilar untuk rentang 5-35 km; M1 berstatus Bersyarat karena gagal pada pilar akurasi rute panjang. Latihan terarah (Bab 15.A): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'rubrik penilaian empat pilar kelayakan' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 15.A berfokus khusus pada 'rubrik penilaian empat pilar kelayakan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 15.A berhenti pada aspek 'rubrik penilaian empat pilar kelayakan'; konsep pendahulunya berada di Bab 14 (Soal cerita menguji model angkutan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 15.B (Menilai keandalan di luar domain data).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyempurnakan matriks teknis Bab 9 menjadi alat penilaian manajerial.</p>
@@ -2740,6 +2886,8 @@
 
   <details>
   <summary><h3>B. Menilai keandalan di luar domain data</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 15.B membahas 'menilai keandalan di luar domain data' secara praktis dalam rangkaian Bab 15: Menaksir kelayakan model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2761,10 +2909,10 @@
   <p>Nyatakan domain secara eksplisit: contoh 5 km &le; d &le; 35 km pada kondisi lalu lintas perkotaan normal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Meskipun M2 akurat di 12-35 km, mengekstrapolasi suku 0,009*d^2 ke d = 150 km memberi tambahan 202,5 menit hanya dari kemacetan, yang jelas melampaui domain validitas. Latihan mandiri: terapkan prinsip 'menilai keandalan di luar domain data' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 15.</p>
+  <p>Meskipun M2 akurat di 12-35 km, mengekstrapolasi suku 0,009*d^2 ke d = 150 km memberi tambahan 202,5 menit hanya dari kemacetan, yang jelas melampaui domain validitas. Latihan terarah (Bab 15.B): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menilai keandalan di luar domain data' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 15.B berfokus khusus pada 'menilai keandalan di luar domain data' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 15.B berhenti pada aspek 'menilai keandalan di luar domain data'; konsep pendahulunya berada di subbab Bab 15.A (Rubrik penilaian empat pilar kelayakan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 15.C (Membandingkan model sederhana vs kompleks).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperkuat peringatan kasus ekstrem dari Bab 5.</p>
@@ -2776,6 +2924,8 @@
 
   <details>
   <summary><h3>C. Membandingkan model sederhana vs kompleks</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 15.C membahas 'membandingkan model sederhana vs kompleks' secara praktis dalam rangkaian Bab 15: Menaksir kelayakan model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2797,10 +2947,10 @@
   <p>Bandingkan: delta RMSE, delta MAPE, tambahan jumlah parameter, dan risiko ekstrapolasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>M2 hanya menambah 1 parameter dibandingkan M1 namun memangkas RMSE uji sebesar 88,82%, sehingga tambahan kompleksitasnya sangat terjustifikasi. Latihan mandiri: terapkan prinsip 'membandingkan model sederhana vs kompleks' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 15.</p>
+  <p>M2 hanya menambah 1 parameter dibandingkan M1 namun memangkas RMSE uji sebesar 88,82%, sehingga tambahan kompleksitasnya sangat terjustifikasi. Latihan terarah (Bab 15.C): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'membandingkan model sederhana vs kompleks' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 15.C berfokus khusus pada 'membandingkan model sederhana vs kompleks' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 15.C berhenti pada aspek 'membandingkan model sederhana vs kompleks'; konsep pendahulunya berada di subbab Bab 15.B (Menilai keandalan di luar domain data), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 15.D (Mendeteksi kerapuhan terhadap pergeseran data).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menerapkan kembali prinsip parsimoni Bab 7D pada tahap seleksi akhir.</p>
@@ -2812,6 +2962,8 @@
 
   <details>
   <summary><h3>D. Mendeteksi kerapuhan terhadap pergeseran data</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 15.D membahas 'mendeteksi kerapuhan terhadap pergeseran data' secara praktis dalam rangkaian Bab 15: Menaksir kelayakan model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2833,10 +2985,10 @@
   <p>Pemicu revisi contoh: bila MAPE tiga bulan berturut-turut melampaui ambang 5,0%, mulai siklus validasi ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada model drainase kota (Bab 18), peningkatan kawasan kedap air akan menaikkan koefisien limpasan C sehingga memerlukan kalibrasi berkala setiap beberapa tahun. Latihan mandiri: terapkan prinsip 'mendeteksi kerapuhan terhadap pergeseran data' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 15.</p>
+  <p>Pada model drainase kota (Bab 18), peningkatan kawasan kedap air akan menaikkan koefisien limpasan C sehingga memerlukan kalibrasi berkala setiap beberapa tahun. Latihan terarah (Bab 15.D): terapkan perhitungan 'mendeteksi kerapuhan terhadap pergeseran data' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 15, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 15.D berfokus khusus pada 'mendeteksi kerapuhan terhadap pergeseran data' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 15.D berhenti pada aspek 'mendeteksi kerapuhan terhadap pergeseran data'; konsep pendahulunya berada di subbab Bab 15.C (Membandingkan model sederhana vs kompleks), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 15.E (Menyusun kartu kelayakan satu halaman).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjembatani penilaian kelayakan menuju tata kelola pemakaian di Bab 16.</p>
@@ -2848,6 +3000,8 @@
 
   <details>
   <summary><h3>E. Menyusun kartu kelayakan satu halaman</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 15.E membahas 'menyusun kartu kelayakan satu halaman' secara praktis dalam rangkaian Bab 15: Menaksir kelayakan model.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2863,16 +3017,16 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kartu model (model card) mendokumentasikan kemampuan dan keterbatasan model secara transparan bagi pengambil keputusan maupun pengguna baru (Dym, 2004).</p>
+  <p>Lembar ringkasan validasi model mendokumentasikan kemampuan dan keterbatasan model secara transparan bagi pengambil keputusan maupun pengguna baru (Dym, 2004).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Lima blok wajib: Identitas & Tujuan | Bukti Uji | Domain Berlaku | Batas & Risiko | Rencana Pemantauan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kartu kelayakan M2 menegaskan status Layak Penuh untuk rute 5-35 km, melarang ekstrapolasi &gt; 45 km, dan menjadwalkan audit ulang semesteran. Latihan mandiri: terapkan prinsip 'menyusun kartu kelayakan satu halaman' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 15.</p>
+  <p>Kartu kelayakan M2 menegaskan status Layak Penuh untuk rute 5-35 km, melarang ekstrapolasi &gt; 45 km, dan menjadwalkan audit ulang semesteran. Latihan terarah (Bab 15.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menyusun kartu kelayakan satu halaman' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 15.E berfokus khusus pada 'menyusun kartu kelayakan satu halaman' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 15.E berhenti pada aspek 'menyusun kartu kelayakan satu halaman'; konsep pendahulunya berada di subbab Bab 15.D (Mendeteksi kerapuhan terhadap pergeseran data), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 16 (Validasi dan keputusan pemakaian).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi dokumen pendukung langsung bagi keputusan pemakaian di Bab 16.</p>
@@ -2891,6 +3045,8 @@
 
   <details>
   <summary><h3>A. Tiga pilihan keputusan pemakaian</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 16.A membahas 'tiga pilihan keputusan pemakaian' secara praktis dalam rangkaian Bab 16: Validasi dan keputusan pemakaian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2912,10 +3068,10 @@
   <p>Aturan keputusan: Go jika semua uji wajib LULUS & risiko terkendali; Conditional Go jika galat sedang namun masih aman dengan batas operasi; No-Go jika uji fisik gagal atau galat kritis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>M1 cocok diberi status Conditional Go hanya untuk rute &le; 18 km, sedangkan M2 dapat diberi status Go pada rentang 5-35 km. Latihan mandiri: terapkan prinsip 'tiga pilihan keputusan pemakaian' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 16.</p>
+  <p>M1 cocok diberi status Conditional Go hanya untuk rute &le; 18 km, sedangkan M2 dapat diberi status Go pada rentang 5-35 km. Latihan terarah (Bab 16.A): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'tiga pilihan keputusan pemakaian' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 16.A berfokus khusus pada 'tiga pilihan keputusan pemakaian' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 16.A berhenti pada aspek 'tiga pilihan keputusan pemakaian'; konsep pendahulunya berada di Bab 15 (Menaksir kelayakan model), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 16.B (Merancang pengaman operasional).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengoperasionalkan ambang bertingkat dari Bab 7C ke tata kelola nyata.</p>
@@ -2927,6 +3083,8 @@
 
   <details>
   <summary><h3>B. Merancang pengaman operasional</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 16.B membahas 'merancang pengaman operasional' secara praktis dalam rangkaian Bab 16: Validasi dan keputusan pemakaian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2942,16 +3100,16 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengaman operasional (operational guardrails) menjaga agar keterbatasan model yang sudah diketahui tidak berubah menjadi kegagalan lapangan (Albright & Fox, 2019).</p>
+  <p>Batas kendali operasional menjaga agar keterbatasan model yang sudah diketahui tidak berubah menjadi kegagalan lapangan (Albright & Fox, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Contoh guardrail: jika d &gt; 35 km, tampilkan peringatan 'di luar rentang uji' dan aktifkan estimasi manual.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada sistem peringatan banjir, ambang kapasitas saluran dikurangi margin cadangan 15% untuk mengantisipasi ketidakpastian koefisien limpasan C. Latihan mandiri: terapkan prinsip 'merancang pengaman operasional' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 16.</p>
+  <p>Pada sistem peringatan banjir, ambang kapasitas saluran dikurangi margin cadangan 15% untuk mengantisipasi ketidakpastian koefisien limpasan C. Latihan terarah (Bab 16.B): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'merancang pengaman operasional' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 16.B berfokus khusus pada 'merancang pengaman operasional' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 16.B berhenti pada aspek 'merancang pengaman operasional'; konsep pendahulunya berada di subbab Bab 16.A (Tiga pilihan keputusan pemakaian), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 16.C (Mengomunikasikan ketidakpastian secara jujur).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan analisis biaya asimetris Bab 7B dengan praktik lapangan.</p>
@@ -2963,6 +3121,8 @@
 
   <details>
   <summary><h3>C. Mengomunikasikan ketidakpastian secara jujur</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 16.C membahas 'mengomunikasikan ketidakpastian secara jujur' secara praktis dalam rangkaian Bab 16: Validasi dan keputusan pemakaian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2984,10 +3144,10 @@
   <p>Interval sederhana: prediksi +- 1,5 * RMSE_uji (atau +- galat maksimum uji untuk batas konservatif).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan M2 (RMSE uji = 0,52 mnt), prediksi rute 28 km sebaiknya disampaikan sebagai 'sekitar 55 menit (rentang 54-56 menit)', bukan angka kaku '55,06 menit'. Latihan mandiri: terapkan prinsip 'mengomunikasikan ketidakpastian secara jujur' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 16.</p>
+  <p>Dengan M2 (RMSE uji = 0,52 mnt), prediksi rute 28 km sebaiknya disampaikan sebagai 'sekitar 55 menit (rentang 54-56 menit)', bukan angka kaku '55,06 menit'. Latihan terarah (Bab 16.C): terapkan perhitungan 'mengomunikasikan ketidakpastian secara jujur' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 16, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 16.C berfokus khusus pada 'mengomunikasikan ketidakpastian secara jujur' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 16.C berhenti pada aspek 'mengomunikasikan ketidakpastian secara jujur'; konsep pendahulunya berada di subbab Bab 16.B (Merancang pengaman operasional), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 16.D (Menyusun rencana pemantauan pasca-rilis).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyambungkan prinsip angka signifikan Bab 6C ke komunikasi keputusan.</p>
@@ -2999,6 +3159,8 @@
 
   <details>
   <summary><h3>D. Menyusun rencana pemantauan pasca-rilis</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 16.D membahas 'menyusun rencana pemantauan pasca-rilis' secara praktis dalam rangkaian Bab 16: Validasi dan keputusan pemakaian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3020,10 +3182,10 @@
   <p>Alur: Prediksi lapangan -> catat aktual -> hitung residu bulanan -> bandingkan dengan ambang -> putuskan lanjut atau revisi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika operator mencatat rata-rata keterlambatan &gt; 3 menit selama dua minggu berturut-turut, model segera masuk antrean kalibrasi ulang. Latihan mandiri: terapkan prinsip 'menyusun rencana pemantauan pasca-rilis' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 16.</p>
+  <p>Jika operator mencatat rata-rata keterlambatan &gt; 3 menit selama dua minggu berturut-turut, model segera masuk antrean kalibrasi ulang. Latihan terarah (Bab 16.D): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menyusun rencana pemantauan pasca-rilis' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 16.D berfokus khusus pada 'menyusun rencana pemantauan pasca-rilis' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 16.D berhenti pada aspek 'menyusun rencana pemantauan pasca-rilis'; konsep pendahulunya berada di subbab Bab 16.C (Mengomunikasikan ketidakpastian secara jujur), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 16.E (Dokumentasi keputusan resmi).</p>
 
   <h4>Keterkaitan</h4>
   <p>Melanjutkan gagasan deteksi pergeseran data dari Bab 15D.</p>
@@ -3035,6 +3197,8 @@
 
   <details>
   <summary><h3>E. Dokumentasi keputusan resmi</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 16.E membahas 'dokumentasi keputusan resmi' secara praktis dalam rangkaian Bab 16: Validasi dan keputusan pemakaian.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3056,10 +3220,10 @@
   <p>Isi minimum: Versi | Status (Go/Conditional/No-Go) | Dasar Metrik | Batas Domain | Jadwal Audit Ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Catatan keputusan mencatat M2 sebagai model resmi rute 5-35 km per evaluasi tahun berjalan, menggantikan M1 yang melanggar ambang rute panjang. Latihan mandiri: terapkan prinsip 'dokumentasi keputusan resmi' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 16.</p>
+  <p>Catatan keputusan mencatat M2 sebagai model resmi rute 5-35 km per evaluasi tahun berjalan, menggantikan M1 yang melanggar ambang rute panjang. Latihan terarah (Bab 16.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'dokumentasi keputusan resmi' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 16.E berfokus khusus pada 'dokumentasi keputusan resmi' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 16.E berhenti pada aspek 'dokumentasi keputusan resmi'; konsep pendahulunya berada di subbab Bab 16.D (Menyusun rencana pemantauan pasca-rilis), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 17 (Gabungan uji dan perbaikan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi standar penutup sebelum latihan sintesis penuh di Bab 17.</p>
@@ -3078,6 +3242,8 @@
 
   <details>
   <summary><h3>A. Peta alur kerja validasi end-to-end</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 17.A membahas 'peta alur kerja validasi end-to-end' secara praktis dalam rangkaian Bab 17: Gabungan uji dan perbaikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3102,7 +3268,7 @@
   <p>Pada latihan model angkutan, mengikuti keenam langkah tersebut membawa kinerja dari M1 (belum layak penuh) ke M2 (layak penuh) hanya dalam satu putaran terarah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 17.A berfokus khusus pada 'peta alur kerja validasi end-to-end' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 17.A berhenti pada aspek 'peta alur kerja validasi end-to-end'; konsep pendahulunya berada di Bab 16 (Validasi dan keputusan pemakaian), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 17.B (Mengelola dua putaran iterasi berurutan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menyatukan seluruh bab teknis Buku 07 menjadi satu kerangka operasional.</p>
@@ -3114,6 +3280,8 @@
 
   <details>
   <summary><h3>B. Mengelola dua putaran iterasi berurutan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 17.B membahas 'mengelola dua putaran iterasi berurutan' secara praktis dalam rangkaian Bab 17: Gabungan uji dan perbaikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3135,10 +3303,10 @@
   <p>Tabel log: Versi | Perubahan Utama | Bias | MAE | RMSE | MAPE | Keputusan Lanjut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika M1 memperbaiki bias namun menaikkan galat ekstrem pada batas atas, catatan log memandu tim merancang M2 yang menjaga kedua aspek seimbang. Latihan mandiri: terapkan prinsip 'mengelola dua putaran iterasi berurutan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 17.</p>
+  <p>Jika M1 memperbaiki bias namun menaikkan galat ekstrem pada batas atas, catatan log memandu tim merancang M2 yang menjaga kedua aspek seimbang. Latihan terarah (Bab 17.B): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'mengelola dua putaran iterasi berurutan' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 17.B berfokus khusus pada 'mengelola dua putaran iterasi berurutan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 17.B berhenti pada aspek 'mengelola dua putaran iterasi berurutan'; konsep pendahulunya berada di subbab Bab 17.A (Peta alur kerja validasi end-to-end), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 17.C (Uji regresi sebelum mengunci versi final).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memperluas disiplin pengelolaan versi dari Bab 10E.</p>
@@ -3150,6 +3318,8 @@
 
   <details>
   <summary><h3>C. Uji regresi sebelum mengunci versi final</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 17.C membahas 'uji regresi sebelum mengunci versi final' secara praktis dalam rangkaian Bab 17: Gabungan uji dan perbaikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3171,10 +3341,10 @@
   <p>Syarat kunci final: nol regresi pada uji wajib AND semua metrik utama lebih baik atau sama dengan versi sebelumnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>M2 lulus uji regresi penuh: d = 0 tetap 6,0 mnt, dimensi tetap konsisten, dan semua 4 titik uji memiliki galat absolut jauh lebih rendah dari M1. Latihan mandiri: terapkan prinsip 'uji regresi sebelum mengunci versi final' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 17.</p>
+  <p>M2 lulus uji regresi penuh: d = 0 tetap 6,0 mnt, dimensi tetap konsisten, dan semua 4 titik uji memiliki galat absolut jauh lebih rendah dari M1. Latihan terarah (Bab 17.C): terapkan perhitungan 'uji regresi sebelum mengunci versi final' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 17, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 17.C berfokus khusus pada 'uji regresi sebelum mengunci versi final' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 17.C berhenti pada aspek 'uji regresi sebelum mengunci versi final'; konsep pendahulunya berada di subbab Bab 17.B (Mengelola dua putaran iterasi berurutan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 17.D (Menyiapkan ringkasan audit untuk peninjau).</p>
 
   <h4>Keterkaitan</h4>
   <p>Memvalidasi hasil akhir sebelum masuk ke studi kasus puncak Bab 18.</p>
@@ -3186,6 +3356,8 @@
 
   <details>
   <summary><h3>D. Menyiapkan ringkasan audit untuk peninjau</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 17.D membahas 'menyiapkan ringkasan audit untuk peninjau' secara praktis dalam rangkaian Bab 17: Gabungan uji dan perbaikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3207,10 +3379,10 @@
   <p>Struktur 4 bagian: Tujuan & Ambang | Ringkasan Data | Tabel Komparasi Versi | Putusan & Batas Berlaku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Peninjau dapat mengulang 4 substitusi rumus M1 dan M2 di Bab 12 untuk memverifikasi seluruh klaim angka penurunan RMSE dan MAPE. Latihan mandiri: terapkan prinsip 'menyiapkan ringkasan audit untuk peninjau' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 17.</p>
+  <p>Peninjau dapat mengulang 4 substitusi rumus M1 dan M2 di Bab 12 untuk memverifikasi seluruh klaim angka penurunan RMSE dan MAPE. Latihan terarah (Bab 17.D): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'menyiapkan ringkasan audit untuk peninjau' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 17.D berfokus khusus pada 'menyiapkan ringkasan audit untuk peninjau' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 17.D berhenti pada aspek 'menyiapkan ringkasan audit untuk peninjau'; konsep pendahulunya berada di subbab Bab 17.C (Uji regresi sebelum mengunci versi final), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 17.E (Daftar periksa kesiapan sebelum kajian kasus).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi format pelaporan standar yang dipakai langsung pada Bab 18.</p>
@@ -3222,6 +3394,8 @@
 
   <details>
   <summary><h3>E. Daftar periksa kesiapan sebelum kajian kasus</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 17.E membahas 'daftar periksa kesiapan sebelum kajian kasus' secara praktis dalam rangkaian Bab 17: Gabungan uji dan perbaikan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3244,10 +3418,10 @@
   <p>Cek mandiri: setiap butir harus dapat dilakukan ulang dengan kalkulator atau lembar kerja tanpa melihat kunci.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Lima keterampilan tersebut langsung digunakan serentak untuk menguji dan memperbaiki model debit banjir perkotaan di Bab 18. Latihan mandiri: terapkan prinsip 'daftar periksa kesiapan sebelum kajian kasus' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 17.</p>
+  <p>Lima keterampilan tersebut langsung digunakan serentak untuk menguji dan memperbaiki model debit banjir perkotaan di Bab 18. Latihan terarah (Bab 17.E): terapkan perhitungan 'daftar periksa kesiapan sebelum kajian kasus' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 17, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 17.E berfokus khusus pada 'daftar periksa kesiapan sebelum kajian kasus' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 17.E berhenti pada aspek 'daftar periksa kesiapan sebelum kajian kasus'; konsep pendahulunya berada di subbab Bab 17.D (Menyiapkan ringkasan audit untuk peninjau), sedangkan tindak lanjut pengembangannya diserahkan ke Bab 18 (Kajian kasus model banjir kota).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menutup persiapan sintesis dan membuka kajian kasus akhir Bab 18.</p>
@@ -3266,6 +3440,8 @@
 
   <details>
   <summary><h3>A. Deskripsi masalah dan model rasional awal</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.A membahas 'deskripsi masalah dan model rasional awal' secara praktis dalam rangkaian Bab 18: Kajian kasus model banjir kota.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3287,10 +3463,10 @@
   <p>Cek dimensi: (1) * (mm/jam) * (km^2) = (10^-3 m / 3600 s) * (10^6 m^2) = (10^3 / 3600) m^3/s = (1/3,6) m^3/s.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada I = 80 mm/jam, C = 0,65, dan A = 2,4 km^2, model awal Q_M1 memprediksi debit puncak sebesar 34,67 m^3/s. Latihan mandiri: terapkan prinsip 'deskripsi masalah dan model rasional awal' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 18.</p>
+  <p>Pada I = 80 mm/jam, C = 0,65, dan A = 2,4 km^2, model awal Q_M1 memprediksi debit puncak sebesar 34,67 m^3/s. Latihan terarah (Bab 18.A): terapkan perhitungan 'deskripsi masalah dan model rasional awal' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 18, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.A berfokus khusus pada 'deskripsi masalah dan model rasional awal' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 18.A berhenti pada aspek 'deskripsi masalah dan model rasional awal'; konsep pendahulunya berada di Bab 17 (Gabungan uji dan perbaikan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 18.B (Uji kewajaran, ekstrem, dan data pengamatan).</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengintegrasikan uji dimensi Bab 4 dengan kasus nyata infrastruktur publik.</p>
@@ -3302,6 +3478,8 @@
 
   <details>
   <summary><h3>B. Uji kewajaran, ekstrem, dan data pengamatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.B membahas 'uji kewajaran, ekstrem, dan data pengamatan' secara praktis dalam rangkaian Bab 18: Kajian kasus model banjir kota.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3323,10 +3501,10 @@
   <p>Prediksi Q_M1: [17,33; 26,00; 34,67; 43,33] m^3/s; Bias = -1,79 m^3/s; MAE = 1,79 m^3/s; RMSE = 2,12 m^3/s; MAPE = 5,18%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Walaupun Q(I=0) = 0 wajar dan MAPE (5,18%) masih di bawah batas 6,0%, model awal gagal pada syarat bias karena terus meramal terlalu rendah di keempat kejadian hujan dengan bias sistematis -1,79 m^3/s (berisiko membuat saluran meluap). Latihan mandiri: terapkan prinsip 'uji kewajaran, ekstrem, dan data pengamatan' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 18.</p>
+  <p>Walaupun Q(I=0) = 0 wajar dan MAPE (5,18%) masih di bawah batas 6,0%, model awal gagal pada syarat bias karena terus meramal terlalu rendah di keempat kejadian hujan dengan bias sistematis -1,79 m^3/s (berisiko membuat saluran meluap). Latihan terarah (Bab 18.B): terapkan perhitungan 'uji kewajaran, ekstrem, dan data pengamatan' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 18, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.B berfokus khusus pada 'uji kewajaran, ekstrem, dan data pengamatan' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 18.B berhenti pada aspek 'uji kewajaran, ekstrem, dan data pengamatan'; konsep pendahulunya berada di subbab Bab 18.A (Deskripsi masalah dan model rasional awal), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 18.C (Diagnosis dan iterasi kalibrasi koefisien C).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjalankan prosedur pengujian Bab 2, Bab 5, dan Bab 6 pada kasus hidrologi.</p>
@@ -3338,6 +3516,8 @@
 
   <details>
   <summary><h3>C. Diagnosis dan iterasi kalibrasi koefisien C</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.C membahas 'diagnosis dan iterasi kalibrasi koefisien c' secara praktis dalam rangkaian Bab 18: Kajian kasus model banjir kota.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3359,10 +3539,10 @@
   <p>Prediksi Q_M2 (C=0,72): [19,20; 28,80; 38,40; 48,00] m^3/s; Bias = 1,47 m^3/s; MAE = 1,47 m^3/s; RMSE = 1,63 m^3/s; MAPE = 5,03%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pembaruan C ke 0,72 memangkas MAE dari 1,79 menjadi 1,47 m^3/s dan membawa MAPE turun dari 5,18% ke 5,03%, lolos ambang 6,0%. Latihan mandiri: terapkan prinsip 'diagnosis dan iterasi kalibrasi koefisien c' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 18.</p>
+  <p>Pembaruan C ke 0,72 memangkas MAE dari 1,79 menjadi 1,47 m^3/s dan membawa MAPE turun dari 5,18% ke 5,03%, lolos ambang 6,0%. Latihan terarah (Bab 18.C): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'diagnosis dan iterasi kalibrasi koefisien c' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.C berfokus khusus pada 'diagnosis dan iterasi kalibrasi koefisien c' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 18.C berhenti pada aspek 'diagnosis dan iterasi kalibrasi koefisien c'; konsep pendahulunya berada di subbab Bab 18.B (Uji kewajaran, ekstrem, dan data pengamatan), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 18.D (Analisis kepekaan dan skenario hujan ekstrem).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menunjukkan iterasi perbaikan minimal yang efektif sesuai Bab 10.</p>
@@ -3374,6 +3554,8 @@
 
   <details>
   <summary><h3>D. Analisis kepekaan dan skenario hujan ekstrem</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.D membahas 'analisis kepekaan dan skenario hujan ekstrem' secara praktis dalam rangkaian Bab 18: Kajian kasus model banjir kota.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3395,10 +3577,10 @@
   <p>Pada I = 80 mm/jam dengan C = 0,72: Q_0 = 38,40 m^3/s. Jika C naik +10% (0,792) dan I naik +10% (88 mm/jam) serentak, Q = 46,46 m^3/s (+21,0%).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hasil skenario gabungan ini memberi dasar kuantitatif untuk merancang kapasitas saluran dengan margin aman terhadap pertumbuhan kota dan hujan ekstrem. Latihan mandiri: terapkan prinsip 'analisis kepekaan dan skenario hujan ekstrem' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 18.</p>
+  <p>Hasil skenario gabungan ini memberi dasar kuantitatif untuk merancang kapasitas saluran dengan margin aman terhadap pertumbuhan kota dan hujan ekstrem. Latihan terarah (Bab 18.D): terapkan perhitungan 'analisis kepekaan dan skenario hujan ekstrem' pada satu pasangan data baru di luar contoh utama (uji satu kasus ekstrem atas dan satu bawah), bandingkan hasilnya terhadap ambang keputusan Bab 18, lalu simpulkan tindakan perbaikan model.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.D berfokus khusus pada 'analisis kepekaan dan skenario hujan ekstrem' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 18.D berhenti pada aspek 'analisis kepekaan dan skenario hujan ekstrem'; konsep pendahulunya berada di subbab Bab 18.C (Diagnosis dan iterasi kalibrasi koefisien C), sedangkan tindak lanjut pengembangannya diserahkan ke subbab Bab 18.E (Keputusan akhir dan penutupan Buku 07).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menerapkan langsung latihan kepekaan gabungan Bab 13D.</p>
@@ -3410,6 +3592,8 @@
 
   <details>
   <summary><h3>E. Keputusan akhir dan penutupan Buku 07</h3></summary>
+
+  <p><strong>Catatan:</strong> Subbab Bab 18.E membahas 'keputusan akhir dan penutupan buku 07' secara praktis dalam rangkaian Bab 18: Kajian kasus model banjir kota.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3431,10 +3615,10 @@
   <p>Format putusan: Q_M2 (C = 0,72) -> Layak Penuh (Go) untuk A = 2,4 km^2 dan I &le; 100 mm/jam; tinjau ulang bila tutupan lahan kedap air bertambah &gt; 10%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kajian banjir kota menutup seluruh siklus validasi Buku 07: dari model awal yang bias negatif menjadi model terkalibrasi, teruji, dan dilengkapi margin keamanan operasional. Latihan mandiri: terapkan prinsip 'keputusan akhir dan penutupan buku 07' pada dataset sederhana 5 titik pengamatan (uji dengan parameter digeser +-10%), lalu catat metrik, status uji, dan satu kalimat simpulan untuk Bab 18.</p>
+  <p>Kajian banjir kota menutup seluruh siklus validasi Buku 07: dari model awal yang bias negatif menjadi model terkalibrasi, teruji, dan dilengkapi margin keamanan operasional. Latihan terarah (Bab 18.E): buat daftar periksa singkat berisi tiga butir verifikasi untuk 'keputusan akhir dan penutupan buku 07' pada studi kasus baru (misalnya model pendinginan suhu atau laju pertumbuhan penduduk), sertakan satu bukti pendukung dari data pengamatan, dan nyatakan status lulus atau perlu revisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab Bab 18.E berfokus khusus pada 'keputusan akhir dan penutupan buku 07' dalam kerangka validasi model Buku 07. Formulasi dasar dan klasifikasi model berada di Buku 01, pencocokan regresi berada di Buku 06, serta studi kasus lintas bidang penuh berada di Buku 08.</p>
+  <p>Bahasan Bab 18.E berhenti pada aspek 'keputusan akhir dan penutupan buku 07'; konsep pendahulunya berada di subbab Bab 18.D (Analisis kepekaan dan skenario hujan ekstrem), sedangkan tindak lanjut pengembangannya diserahkan ke integrasi studi kasus lintas bidang penuh pada Buku 08.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menjadi jembatan langsung menuju studi kasus lintas bidang pada Buku 08.</p>
