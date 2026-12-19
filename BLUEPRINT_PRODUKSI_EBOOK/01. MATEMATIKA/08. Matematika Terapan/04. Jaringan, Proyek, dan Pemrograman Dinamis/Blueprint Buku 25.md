@@ -61,14 +61,14 @@
   <p>Pembangunan gudang terdiri dari 10 kegiatan berurutan mulai desain hingga serah terima.</p>
   <ul>
     <li>Sebutkan tiga karakteristik utama suatu proyek.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 1A berfokus pada pengertian proyek dan keterbatasan sumber daya tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 1A mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 1A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 1A berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -102,14 +102,14 @@
   <p>Renovasi rutin memakai CPM, sedangkan pengembangan produk baru cocok memakai PERT.</p>
   <ul>
     <li>Kapan keduanya digabungkan dalam satu proyek besar?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 1B berfokus pada perbedaan cpm deterministik dan pert probabilistik tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 1B terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 1B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 1B menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -143,14 +143,14 @@
   <p>Pengecoran fondasi wajib selesai sebelum pemasangan rangka dinding dimulai.</p>
   <ul>
     <li>Berikan contoh dua kegiatan yang boleh berjalan paralel.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 1C berfokus pada ketergantungan pendahulu (precedence) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 1C tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 1C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 1C dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -184,14 +184,14 @@
   <p>Bagan Gantt mudah dibaca mandor, sedangkan jaringan kerja memudahkan perhitungan slack.</p>
   <ul>
     <li>Mengapa perubahan satu tugas sulit dilacak hanya dari bagan Gantt polos?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 1D berfokus pada peran bagan gantt dibanding jaringan kerja tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 1D dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 1D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 1D memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -225,14 +225,14 @@
   <p>Lanjut ke penyusunan daftar kegiatan pada Bab 2.</p>
   <ul>
     <li>Lanjut ke daftar kegiatan pada Bab 2.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 1E berfokus pada peta langkah penjadwalan proyek tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 1E mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 1E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 1E berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -273,14 +273,14 @@
   <p>Proyek gudang dipecah menjadi 4 fase: izin, struktur, utilitas, dan penyelesaian.</p>
   <ul>
     <li>Tentukan 3 kegiatan utama dalam fase struktur.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 2A berfokus pada struktur pemecahan pekerjaan (wbs) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 2A terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 2A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 2A menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -314,14 +314,14 @@
   <p>Jika fondasi mendahului dinding dan dinding mendahului atap, atap cukup menulis 'pred: dinding'.</p>
   <ul>
     <li>Mengapa menulis 'pred: fondasi, dinding' membuat gambar terlalu ramai?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 2B berfokus pada menetapkan pendahulu langsung (immediate predecessor) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 2B tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 2B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 2B dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -355,14 +355,14 @@
   <p>Jangan mencampur satu kegiatan dalam minggu (2 minggu) dan lainnya dalam hari (10 hari).</p>
   <ul>
     <li>Konversikan seluruh daftar kegiatan ke satuan hari kerja.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 2C berfokus pada menetapkan durasi kerja realistis tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 2C dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 2C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 2C memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -396,14 +396,14 @@
   <p>Persetujuan desain oleh klien berdurasi 0 hari sebagai gerbang sebelum beli bahan.</p>
   <ul>
     <li>Berikan dua contoh milestone dalam proyek perangkat lunak.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 2D berfokus pada menangani tonggak capaian (milestone) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 2D mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 2D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 2D berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -437,14 +437,14 @@
   <p>Tabel bersih 7 kegiatan siap diubah menjadi diagram kerja di Bab 3.</p>
   <ul>
     <li>Lanjut ke menggambar jaringan kerja di Bab 3.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 2E berfokus pada validasi tabel kegiatan sebelum menggambar tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 2E terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 2E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 2E menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -485,14 +485,14 @@
   <p>Kotak A berisi kode, durasi, ES, EF, LS, LF, dan slack sekaligus.</p>
   <ul>
     <li>Mengapa perangkat lunak proyek modern hampir semuanya memakai AON?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 3A berfokus pada diagram activity-on-node (aon) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 3A tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 3A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 3A dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -526,14 +526,14 @@
   <p>Pada AOA, aktivitas paralel A dan B menuju C memerlukan dummy untuk keunikan identitas.</p>
   <ul>
     <li>Kapan diagram AOA wajib memakai aktivitas dummy?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 3B berfokus pada diagram activity-on-arrow (aoa) &amp; dummy tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 3B dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 3B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 3B memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -567,14 +567,14 @@
   <p>Dua tugas awal A dan B sama-sama dihubungkan keluar dari kotak Start.</p>
   <ul>
     <li>Cek gambar Anda tidak memiliki simpul tanpa panah masuk kecuali Start.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 3C berfokus pada menambah simpul mulai dan selesai tunggal tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 3C mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 3C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 3C berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -608,14 +608,14 @@
   <p>Menempatkan Start di kiri dan Finish di kanan mempercepat perhitungan forward pass.</p>
   <ul>
     <li>Susun ulang dua kotak yang menyebabkan panah melangkah mundur.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 3D berfokus pada aturan tata letak asiklik kiri ke kanan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 3D terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 3D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 3D menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -649,14 +649,14 @@
   <p>Jaringan tanpa siklus menjamin seluruh nilai ES/EF dapat dihitung satu kali lewat.</p>
   <ul>
     <li>Lanjut ke waktu mulai dan selesai tercepat di Bab 4.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 3E berfokus pada pemeriksaan akhir topologi graf tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 3E tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 3E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 3E dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -697,14 +697,14 @@
   <p>Kegiatan A (d=4 hari) yang mulai di t=0 selesai paling cepat pada EF = 4.</p>
   <ul>
     <li>Mengapa aturan konvensi ES mulai dari 0 lebih praktis dari 1?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 4A berfokus pada pengertian earliest start (es) dan finish (ef) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 4A dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 4A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 4A memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -738,14 +738,14 @@
   <p>Jika A selesai hari ke-4 dan B selesai hari ke-7, maka C baru boleh mulai pada hari ke-7.</p>
   <ul>
     <li>Hitung ES_C jika A selesai hari ke-9 dan B tetap hari ke-7.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 4B berfokus pada aturan nilai maksimum pada titik temu (merge) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 4B mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 4B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 4B berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -779,14 +779,14 @@
   <p>Proyek A(4), B(6), C(pred A, 5), D(pred B, 3) memberi selesai proyek pada max(9, 9) = 9 hari.</p>
   <ul>
     <li>Tambahkan kegiatan E(pred C,D, 2) dan perbarui T.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 4C berfokus pada menelusuri forward pass proyek 6 kegiatan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 4C terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 4C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 4C menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -820,14 +820,14 @@
   <p>Durasi total proyek 14 hari berarti proyek tidak bisa tuntas sebelum hari ke-14.</p>
   <ul>
     <li>Apa pengaruh penambahan tugas paralel berdurasi pendek terhadap T?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 4D berfokus pada menentukan total durasi proyek t tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 4D tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 4D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 4D dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -861,14 +861,14 @@
   <p>Pemeriksaan lima detik ini menangkap kesalahan memilih min alih-alih max.</p>
   <ul>
     <li>Lanjut ke waktu mulai dan selesai terlambat di Bab 5.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 4E berfokus pada validasi cepat forward pass tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 4E dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 4E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 4E memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -909,14 +909,14 @@
   <p>Jika T = 14 dan tugas F berdurasi 3, maka LS_F = 14 - 3 = 11.</p>
   <ul>
     <li>Mengapa menunda F melewati hari ke-11 langsung menunda selesai proyek?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 5A berfokus pada pengertian latest finish (lf) dan start (ls) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 5A mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 5A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 5A berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -950,14 +950,14 @@
   <p>Jika C mulai paling lambat hari ke-8 dan D hari ke-6, maka B wajib selesai paling lambat hari ke-6.</p>
   <ul>
     <li>Hitung LF_B jika D bergeser ke LS = 5.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 5B berfokus pada aturan nilai minimum pada percabangan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 5B terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 5B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 5B menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -991,14 +991,14 @@
   <p>Mendapat LS(Start) = 0 adalah bukti kuat bahwa forward dan backward pass konsisten.</p>
   <ul>
     <li>Lakukan koreksi segera bila LS(Start) bernilai negatif atau positif.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 5C berfokus pada menelusuri backward pass proyek 6 kegiatan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 5C tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 5C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 5C dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -1032,14 +1032,14 @@
   <p>Jika proyek 14 hari diminta tuntas 12 hari, slack jalur kritis menjadi -2 hari.</p>
   <ul>
     <li>Strategi apa yang dipakai untuk menghapus slack negatif?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 5D berfokus pada menghadapi batas tenggat lebih ketat dari t tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 5D dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 5D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 5D memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -1073,14 +1073,14 @@
   <p>Pemeriksaan ganda mencegah kekeliruan memilih max saat melangkah mundur.</p>
   <ul>
     <li>Lanjut ke kelonggaran kegiatan di Bab 6.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 5E berfokus pada validasi cepat backward pass tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 5E mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 5E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 5E berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -1121,14 +1121,14 @@
   <p>Tugas ber-ES=2, LS=5 memiliki total slack TF = 3 hari.</p>
   <ul>
     <li>Apakah tugas ber-TF=0 selalu berada di jalur kritis?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 6A berfokus pada rumus total slack (total float) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 6A terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 6A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 6A menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -1162,14 +1162,14 @@
   <p>Jika tugas B selesai EF=4 dan penerus C mulai ES=6, maka FF_B = 2 hari.</p>
   <ul>
     <li>Bedakan FF dan TF saat menggeser jadwal tukang bangunan.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 6B berfokus pada rumus free slack (free float) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 6B tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 6B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 6B dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -1203,14 +1203,14 @@
   <p>Jika A dan B sama-sama punya TF=3 lalu A ditunda 2 hari, sisa TF B tinggal 1 hari.</p>
   <ul>
     <li>Mengapa penting mencatat sisa slack tiap minggu?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 6C berfokus pada efek berantai penggunaan total slack tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 6C dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 6C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 6C memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -1244,14 +1244,14 @@
   <p>Meratakan 2 tugas non-kritis memangkas puncak kebutuhan pekerja dari 10 menjadi 6 orang.</p>
   <ul>
     <li>Bagaimana menjaga agar tugas tidak berubah menjadi jalur kritis baru?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 6D berfokus pada memanfaatkan slack untuk perataan tenaga kerja tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 6D mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 6D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 6D berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -1285,14 +1285,14 @@
   <p>Daftar tugas ber-slack nol langsung membentuk jalur kritis Bab 7.</p>
   <ul>
     <li>Lanjut ke jalur kritis di Bab 7.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 6E berfokus pada ringkasan tanda slack tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 6E terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 6E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 6E menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -1333,14 +1333,14 @@
   <p>Pada proyek 14 hari, rantai A(4)→C(6)→F(4) berjumlah tepat 14 hari dan seluruhnya ber-TF=0.</p>
   <ul>
     <li>Buktikan jalur lain pasti berjumlah &lt; 14 hari.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 7A berfokus pada definisi jalur kritis (critical path) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 7A tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 7A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 7A dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -1374,14 +1374,14 @@
   <p>Proyek dengan dua jalur paralel sama-sama 14 hari memiliki risiko keterlambatan lebih tinggi.</p>
   <ul>
     <li>Apa akibatnya bila manajer hanya mempercepat salah satu jalur kritis?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 7B berfokus pada jalur kritis ganda (multiple critical paths) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 7B dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 7B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 7B memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -1415,14 +1415,14 @@
   <p>Jalur 13 hari (TF=1) langsung mengambil alih posisi kritis jika terlambat 2 hari.</p>
   <ul>
     <li>Urutkan prioritas pantauan manajer proyek.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 7C berfokus pada mengenali jalur hampir kritis (near-critical) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 7C mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 7C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 7C berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -1456,14 +1456,14 @@
   <p>Keterlambatan 3 hari di tugas non-kritis ber-TF=2 menggeser jalur kritis proyek.</p>
   <ul>
     <li>Mengapa jalur kritis bersifat dinamis sepanjang masa proyek?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 7D berfokus pada perubahan jalur kritis saat proyek berjalan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 7D terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 7D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 7D menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -1497,14 +1497,14 @@
   <p>Mempercepat tugas non-kritis sama sekali tidak mempercepat tanggal selesai proyek.</p>
   <ul>
     <li>Lanjut ke umur proyek di Bab 8.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 7E berfokus pada prioritas manajemen di jalur kritis tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 7E tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 7E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 7E dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -1545,14 +1545,14 @@
   <p>Proyek 5 tugas berjumlah kerja 25 hari dapat selesai dalam 14 hari berkat pengerjaan paralel.</p>
   <ul>
     <li>Hitung efisiensi paralelisme (25 - 14) / 25 = 44%.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 8A berfokus pada umur proyek sebagai panjang jalur terpanjang tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 8A dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 8A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 8A memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -1586,14 +1586,14 @@
   <p>Proyek 15 hari kerja yang mulai Senin selesai dalam tepat 3 minggu kalender (21 hari).</p>
   <ul>
     <li>Sesuaikan tanggal selesai bila terdapat 2 hari libur nasional.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 8B berfokus pada konversi hari kerja ke tanggal kalender tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 8B mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 8B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 8B berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -1627,14 +1627,14 @@
   <p>Menunda tugas C (+2 hari) langsung menggeser umur proyek dari 14 menjadi 16 hari.</p>
   <ul>
     <li>Apakah hal sama terjadi bila tugas non-kritis ber-TF=3 mundur 2 hari?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 8C berfokus pada dampak memperpanjang satu tugas kritis tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 8C terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 8C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 8C menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -1668,14 +1668,14 @@
   <p>Pada T=14 hari, buffer 2 hari menetapkan tanggal komitmen di hari ke-16.</p>
   <ul>
     <li>Lanjut ke penaksiran tiga waktu PERT di Bab 9.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 8D berfokus pada menambahkan cadangan waktu (project buffer) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 8D tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 8D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 8D dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -1709,14 +1709,14 @@
   <p>Banyak proyek gagal tepat waktu karena memakai angka tunggal terlalu optimis.</p>
   <ul>
     <li>Lanjut ke penaksiran tiga waktu PERT di Bab 9.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 8E berfokus pada transisi menuju ketidakpastian pert tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 8E dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 8E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 8E memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -1757,14 +1757,14 @@
   <p>Pengecatan gedung: optimis a=4 hari, paling mungkin m=6 hari, pesimis b=14 hari.</p>
   <ul>
     <li>Mengapa b - m biasanya lebih lebar daripada m - a (miring kanan)?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 9A berfokus pada pengertian taksiran a, m, dan b tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 9A mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 9A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 9A berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -1798,14 +1798,14 @@
   <p>Untuk a=4, m=6, b=14: t_e = (4 + 24 + 14)/6 = 7,0 hari (lebih panjang dari modus 6!).</p>
   <ul>
     <li>Hitung t_e bila taksiran simetris a=4, m=6, b=8.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 9B berfokus pada rumus waktu harapan t_e (expected time) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 9B terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 9B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 9B menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -1839,14 +1839,14 @@
   <p>Pada a=4, b=14: σ = 10/6 = 1,67 hari dan varians σ² = 2,78.</p>
   <ul>
     <li>Bandingkan risiko tugas (4,6,14) vs tugas (5,7,9) yang sama-sama t_e=7.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 9C berfokus pada rumus varians dan simpangan baku tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 9C tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 9C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 9C dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -1880,14 +1880,14 @@
   <p>Tiga tugas kritis dengan varians (2,78 + 1,00 + 0,22) memberi Var(T)=4,00 dan SD(T)=2,00 hari.</p>
   <ul>
     <li>Mengapa simpangan baku tidak boleh dijumlahkan secara langsung?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 9D berfokus pada menjumlahkan varians jalur kritis tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 9D dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 9D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 9D memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -1921,14 +1921,14 @@
   <p>Tabel PERT siap diteruskan ke perhitungan skor-z di Bab 10.</p>
   <ul>
     <li>Lanjut ke peluang selesai tepat waktu di Bab 10.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 9E berfokus pada menyusun tabel lengkap pert tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 9E mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 9E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 9E berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -1969,14 +1969,14 @@
   <p>Untuk T_e=20, SD=2,0, tenggat D=23 memberi z = (23-20)/2 = +1,50.</p>
   <ul>
     <li>Hitung skor-z bila tenggat diperketat menjadi D = 18 hari.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 10A berfokus pada skor-z terhadap target tenggat d tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 10A terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 10A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 10A menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -2010,14 +2010,14 @@
   <p>Skor z = +1,50 menghasilkan peluang tepat waktu Φ(1,50) ≈ 93,32%.</p>
   <ul>
     <li>Berapa peluang proyek selesai pada tenggat 18 hari (z = -1,00)?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 10B berfokus pada membaca peluang dari tabel normal baku tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 10B tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 10B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 10B dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -2051,14 +2051,14 @@
   <p>Dengan T_e=20 dan SD=2,0, keyakinan 95% menuntut D = 20 + 1,645×2 = 23,29 (24 hari).</p>
   <ul>
     <li>Hitung tanggal janji untuk keyakinan 90%.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 10C berfokus pada menentukan tanggal janji untuk keyakinan 95% tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 10C dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 10C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 10C memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -2092,14 +2092,14 @@
   <p>Proyek ber-jalur kembar menuntut cadangan waktu ekstra dibanding jalur tunggal.</p>
   <ul>
     <li>Mengapa PERT polos cenderung agak optimis?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 10D berfokus pada waspada bias jalur paralel (merge event bias) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 10D mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 10D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 10D berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -2133,14 +2133,14 @@
   <p>Menyampaikan rentang peluang menghindari janji tenggat terlalu kaku.</p>
   <ul>
     <li>Lanjut ke tabel kegiatan proyek di Bab 11.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 10E berfokus pada ringkasan manajemen risiko jadwal tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 10E terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 10E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 10E menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -2181,14 +2181,14 @@
   <p>Tabel 6 baris rapi langsung menonjolkan 3 kegiatan ber-status Ya pada kolom Kritis.</p>
   <ul>
     <li>Tambahkan kolom FF (free float) untuk tim pelaksana.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 11A berfokus pada kolom wajib tabel cpm tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 11A tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 11A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 11A dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -2222,14 +2222,14 @@
   <p>Kegiatan A (Rp10 jt→16 jt, 6→4 hari) memiliki slope biaya Rp3 juta/hari.</p>
   <ul>
     <li>Hitung slope untuk kegiatan B (Rp5 jt→8 jt, 5→2 hari).</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 11B berfokus pada menambahkan kolom biaya percepatan (crash) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 11B dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 11B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 11B memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -2263,14 +2263,14 @@
   <p>Tugas kritis C baru 40% di pertengahan waktu menandakan risiko keterlambatan.</p>
   <ul>
     <li>Tentukan tindakan koreksi cepat bila TF tinggal 0.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 11C berfokus pada pelacakan progres mingguan (actual vs plan) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 11C mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 11C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 11C berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -2304,14 +2304,14 @@
   <p>Uji silang mencegah salah salin angka antar lembar kerja.</p>
   <ul>
     <li>Lanjut ke strategi mempercepat proyek di Bab 12.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 11D berfokus pada validasi silang tabel dan diagram tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 11D terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 11D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 11D menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -2345,14 +2345,14 @@
   <p>Lanjut ke teknik crashing di Bab 12.</p>
   <ul>
     <li>Lanjut ke mempercepat proyek di Bab 12.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 11E berfokus pada standar dokumentasi laporan proyek tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 11E tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 11E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 11E dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -2393,14 +2393,14 @@
   <p>Tugas B dapat dipangkas dari 6 menjadi 4 hari (maksimal potong 2 hari).</p>
   <ul>
     <li>Mengapa memangkas tugas non-kritis hanya membuang uang?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 12A berfokus pada pengertian crashing dan batas waktu crash tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 12A dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 12A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 12A memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -2434,14 +2434,14 @@
   <p>A (Rp3 jt/hari) lebih murah di-crash daripada D (Rp5 jt/hari) sehingga A dipilih dulu.</p>
   <ul>
     <li>Apakah slope selalu konstan atau makin mahal di hari terakhir?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 12B berfokus pada menghitung crash cost per hari (slope) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 12B mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 12B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 12B berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -2475,14 +2475,14 @@
   <p>Memangkas 2 hari pada jalur kritis A→C menjadikan jalur paralel B→D ikut kritis.</p>
   <ul>
     <li>Hitung biaya tambahan hari ke-3 saat kedua jalur wajib di-crash serentak.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 12C berfokus pada langkah crashing satu hari demi satu hari tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 12C terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 12C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 12C menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -2516,14 +2516,14 @@
   <p>Jika overhead Rp4 jt/hari, crashing A (Rp3 jt/hari) menguntungkan tetapi D (Rp5 jt/hari) merugikan.</p>
   <ul>
     <li>Hitung penghematan bersih 2 hari crashing pada kasus tersebut.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 12D berfokus pada menemukan titik biaya total minimum tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 12D tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 12D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 12D dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -2557,14 +2557,14 @@
   <p>Memulai instalasi listrik di lantai 1 saat lantai 2 masih dicor adalah contoh fast-tracking.</p>
   <ul>
     <li>Lanjut ke kesalahan umum PERT/CPM di Bab 13.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 12E berfokus pada fast-tracking sebagai alternatif non-biaya tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 12E dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 12E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 12E memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -2605,14 +2605,14 @@
   <p>Salah mengambil min saat forward membuat tugas dimulai sebelum prasyarat terlama selesai.</p>
   <ul>
     <li>Buat cara mengingat sederhana: maju=max, mundur=min.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 13A berfokus pada memakai min saat forward pass atau max saat backward pass tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 13A mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 13A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 13A berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -2646,14 +2646,14 @@
   <p>Dua tugas SD=3 memberi SD gabungan √18 = 4,24 (bukan 6,00).</p>
   <ul>
     <li>Berapa besar galat bila salah menjumlahkan langsung?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 13B berfokus pada menjumlahkan simpangan baku alih-alih varians tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 13B terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 13B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 13B menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -2687,14 +2687,14 @@
   <p>Mempercepat tugas ber-TF=4 sama sekali tidak mengurangi umur proyek.</p>
   <ul>
     <li>Tunjukkan bagaimana mengaudit usulan lembur tim.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 13C berfokus pada melakukan crashing pada tugas non-kritis tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 13C tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 13C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 13C dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -2728,14 +2728,14 @@
   <p>Berhenti memeriksa jalur paralel membuat proyek tetap telat meski uang sudah keluar.</p>
   <ul>
     <li>Hitung contoh dua jalur kritis paralel di Bab 12C.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 13D berfokus pada lupa memperbarui jalur kritis kedua saat crashing tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 13D dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 13D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 13D memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -2769,14 +2769,14 @@
   <p>Menjanjikan tepat di T_e memberi risiko keterlambatan 50-50.</p>
   <ul>
     <li>Hitung tambahan hari untuk beralih dari 50% ke 90%.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 13E berfokus pada mengira proyek pasti selesai tepat di t_e (100%) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 13E mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 13E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 13E berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -2810,14 +2810,14 @@
   <p>Menyebut 20 hari kerja sama dengan 20 hari kalender membuat jadwal meleset 1 minggu.</p>
   <ul>
     <li>Lanjut ke latihan jalur kritis di Bab 14.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 13F berfokus pada mencampur hari kerja dan hari kalender tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 13F terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 13F terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 13F menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -2858,14 +2858,14 @@
   <p>Hasil: A[0,4], B[0,6], C[4,9], D[6,9], E[9,11], F[11,15] → T = 15 hari.</p>
   <ul>
     <li>Cek EF mana yang menentukan ES_F.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 14A berfokus pada forward pass proyek 6 kegiatan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 14A tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 14A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 14A dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -2899,14 +2899,14 @@
   <p>Hasil: F[11,15], E[9,11], D[8,11], C[4,9], B[2,8], A[0,4].</p>
   <ul>
     <li>Pastikan LS_A = 0 sebagai bukti konsistensi.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 14B berfokus pada backward pass proyek 6 kegiatan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 14B dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 14B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 14B memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -2940,14 +2940,14 @@
   <p>Jalur kritis adalah A→C→E→F (4+5+2+4 = 15 hari). B dan D memiliki TF = 2 hari.</p>
   <ul>
     <li>Tandai jalur B→D sebagai jalur hampir kritis.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 14C berfokus pada menghitung slack dan menentukan jalur kritis tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 14C mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 14C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 14C berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -2981,14 +2981,14 @@
   <p>Mundur 1 hari tidak mengubah T=15; mundur 4 hari mendorong T menjadi 17 hari.</p>
   <ul>
     <li>Jalur mana yang menjadi kritis baru saat D mundur 4 hari?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 14D berfokus pada menguji dampak keterlambatan tugas d tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 14D terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 14D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 14D menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -3022,14 +3022,14 @@
   <p>Seluruh 6 tugas Bab 14 terverifikasi tanpa selisih.</p>
   <ul>
     <li>Lanjut ke latihan penaksiran waktu PERT di Bab 15.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 14E berfokus pada audit kunci bab 14 tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 14E tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 14E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 14E dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -3070,14 +3070,14 @@
   <p>Hasil: t_e = 7,0 hari dan σ² = 2,78.</p>
   <ul>
     <li>Ulangi untuk a=2, m=5, b=8.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 15A berfokus pada latihan t_e dan σ² tugas pertama tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 15A dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 15A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 15A memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -3111,14 +3111,14 @@
   <p>Rata-rata proyek 20 hari dengan SD tepat 2,00 hari.</p>
   <ul>
     <li>Mengapa angka SD ini mudah dipakai untuk menghitung skor-z?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 15B berfokus pada menggabungkan varians 3 tugas kritis tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 15B mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 15B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 15B berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -3152,14 +3152,14 @@
   <p>Peluang selesai dalam 23 hari mencapai 93,32%.</p>
   <ul>
     <li>Hitung peluang selesai dalam 24 hari (z=+2,00).</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 15C berfokus pada latihan peluang tuntas di hari ke-23 tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 15C terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 15C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 15C menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -3193,14 +3193,14 @@
   <p>Tenggat aman 95% adalah 23,29 → tetapkan 24 hari.</p>
   <ul>
     <li>Tentukan tenggat bila standar dinaikkan ke 99% (z=2,33).</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 15D berfokus pada latihan mencari tenggat keyakinan 95% tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 15D tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 15D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 15D dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -3234,14 +3234,14 @@
   <p>Keempat latihan Bab 15 terverifikasi penuh.</p>
   <ul>
     <li>Lanjut ke soal cerita pembangunan gudang di Bab 16.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 15E berfokus pada audit kunci bab 15 tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 15E dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 15E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 15E memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -3282,14 +3282,14 @@
   <p>Pekerjaan struktur mendominasi jalur kritis dari awal hingga atap tertutup.</p>
   <ul>
     <li>Identifikasi dua pekerjaan yang aman berjalan paralel.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 16A berfokus pada daftar tahapan pembangunan gudang tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 16A mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 16A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 16A berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -3323,14 +3323,14 @@
   <p>Tanpa percepatan, gudang siap digunakan mulai minggu ke-21.</p>
   <ul>
     <li>Apa dampak denda keterlambatan Rp10 jt/minggu bila mundur ke minggu 23?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 16B berfokus pada menetapkan jadwal dasar dan tanggal buka tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 16B terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 16B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 16B menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -3364,14 +3364,14 @@
   <p>Memangkas 2 minggu menghemat biaya bersih 2 × (10 - 6) = Rp8 juta.</p>
   <ul>
     <li>Cek apakah ada jalur paralel yang ikut menjadi kritis.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 16C berfokus pada memilih paket percepatan (crashing) tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 16C tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 16C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 16C dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -3405,14 +3405,14 @@
   <p>Pengaturan jadwal sebelum musim hujan menurunkan risiko varians secara drastis.</p>
   <ul>
     <li>Lanjut ke teknik menaksir percepatan proyek di Bab 17.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 16D berfokus pada menyiapkan rencana cadangan hujan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 16D dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 16D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 16D memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -3446,14 +3446,14 @@
   <p>Lanjut ke menaksir percepatan proyek di Bab 17.</p>
   <ul>
     <li>Lanjut ke Bab 17.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 16E berfokus pada daftar periksa serah terima gudang tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 16E mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 16E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 16E berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -3494,14 +3494,14 @@
   <p>Slope Rp3 jt terhadap denda Rp5 jt jelas menguntungkan Rp2 jt/hari.</p>
   <ul>
     <li>Uji titik impas saat slope tepat sama dengan denda.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 17A berfokus pada aturan saringan slope vs overhead tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 17A terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 17A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 17A menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -3535,14 +3535,14 @@
   <p>Memangkas pengecoran beton terlalu cepat justru membahayakan kekuatan struktur.</p>
   <ul>
     <li>Sebutkan alternatif fast-tracking untuk kasus ini.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 17B berfokus pada menaksir batas aman pemangkasan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 17B tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 17B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 17B dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -3576,14 +3576,14 @@
   <p>Dua jalur masing-masing Rp3 jt menghasilkan beban Rp6 jt/hari (di atas overhead Rp5 jt).</p>
   <ul>
     <li>Berhenti crashing tepat sebelum biaya gabungan melampaui manfaat.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 17C berfokus pada mengenali lonjakan biaya di jalur kembar tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 17C dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 17C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 17C memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -3617,14 +3617,14 @@
   <p>Menurunkan nilai b pada tugas berisiko menaikkan peluang tepat waktu secara berarti.</p>
   <ul>
     <li>Lanjut ke kajian kasus renovasi sekolah di Bab 18.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 17D berfokus pada menaksir pengurangan varians lewat lembur tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 17D mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 17D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 17D berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -3658,14 +3658,14 @@
   <p>Keempat aturan mencegah pembengkakan biaya proyek tanpa hasil.</p>
   <ul>
     <li>Lanjut ke kajian kasus renovasi sekolah di Bab 18.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 17E berfokus pada ringkasan disiplin percepatan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 17E terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 17E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 17E menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -3706,14 +3706,14 @@
   <p>Kegiatan non-kritis seperti perbaikan pagar diberi fleksibilitas slack.</p>
   <ul>
     <li>Verifikasi tidak ada tugas melebihi tanggal masuk kelas.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Periksa apakah kelonggaran (total float) tugas non-kritis berubah ketika durasi pendahulu bertambah 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 18A berfokus pada spesifikasi jadwal libur sekolah tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 18A tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 18A terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 18A dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
@@ -3747,14 +3747,14 @@
   <p>Tanpa intervensi, peluang renovasi tuntas di hari ke-25 hanya ≈ 30,85% (terlalu berisiko!).</p>
   <ul>
     <li>Berapa hari perlu dipotong agar peluang mencapai minimal 84% (z=+1)?</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Hitung dampak penambahan satu pekerja pada durasi kegiatan kritis serta perubahan jadwal akhir.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 18B berfokus pada analisis jalur kritis dan varians pert tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 18B dikhususkan bagi proyek asiklik dengan hubungan finish-to-start baku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 18B terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 18B memperkuat transisi dari teori CPM deterministik menuju estimasi probabilistik PERT.</p>
 
   </details>
 
@@ -3788,14 +3788,14 @@
   <p>Dengan T_e=23 hari, peluang selesai tepat waktu melonjak dari 30,85% menjadi 84,13%!</p>
   <ul>
     <li>Pastikan tidak ada jalur hampir kritis lain yang menjadi penghalang.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Catat apakah jalur paralel kedua berubah menjadi kritis saat tugas terpanjang dipangkas 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 18C berfokus pada usulan crashing 3 hari termurah tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 18C mempertahankan fokus pada penjadwalan proyek (CPM/PERT) dan ketergantungan antarkegiatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 18C terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 18C berperan menyiapkan parameter jadwal bagi tahap analisis jalur kritis dan pengendalian proyek.</p>
 
   </details>
 
@@ -3829,14 +3829,14 @@
   <p>Perataan menjaga jumlah tukang stabil sehingga koordinasi lapangan lebih aman.</p>
   <ul>
     <li>Susun kriteria peringatan dini bila satu tugas kritis telat 1 hari.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Bandingkan biaya tambahan lembur terhadap penghematan overhead harian apabila kegiatan dipercepat 1 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 18D berfokus pada perataan tenaga kerja dan pemantauan mingguan tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 18D terbatas pada analisis waktu, float, jalur kritis, dan trade-off biaya percepatan proyek.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 18D terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 18D menyambungkan struktur kegiatan dengan evaluasi ketepatan waktu dan alokasi sumber daya.</p>
 
   </details>
 
@@ -3870,14 +3870,14 @@
   <p>Kombinasi jadwal terukur dan cadangan keyakinan 84% mengamankan hari pertama sekolah.</p>
   <ul>
     <li>Tutup Buku 25 dan bersiap beralih ke Buku 26.</li>
-    <li>Periksa apakah solusi tetap optimal ketika satu bobot ruas dinaikkan 2 satuan.</li>
+    <li>Evaluasi ulang tanggal selesai proyek apabila satu kegiatan kritis tertunda 2 hari.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Cakupan 18E berfokus pada rekomendasi akhir dan penutup buku 25 tanpa memasukkan model stokastik acak.</p>
+  <p>Cakupan 18E tidak mencakup penjadwalan multi-proyek lintas divisi maupun simulasi Monte Carlo penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab 18E terhubung ke pemodelan terpadu pada bab berikutnya dalam buku ini.</p>
+  <p>Subbab 18E dipakai langsung saat menyusun tabel audit kegiatan maupun skenario percepatan proyek.</p>
 
   </details>
 
