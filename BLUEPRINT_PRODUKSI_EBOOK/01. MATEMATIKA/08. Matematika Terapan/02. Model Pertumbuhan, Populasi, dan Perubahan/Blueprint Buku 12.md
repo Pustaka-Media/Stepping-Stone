@@ -3,7 +3,7 @@
 <p><strong>Cabang:</strong> 08. Matematika Terapan &nbsp;|&nbsp; <strong>Rumpun:</strong> 02. Model Pertumbuhan, Populasi, dan Perubahan &nbsp;|&nbsp; <strong>Berkas:</strong> Blueprint Buku 12.md &nbsp;|&nbsp; <strong>Struktur:</strong> 18 Bab, 92 Subbab</p>
 
 <h2>Ringkasan Eksekutif &amp; Deskripsi Buku</h2>
-<p>Buku ini membahas pemodelan dinamika waktu diskret menggunakan persamaan beda (<em>difference equations</em>) dari dasar perumusan transisi satu langkah, penyelesaian eksplisit persamaan beda linear orde satu dan orde tinggi, analisis titik tetap dan kestabilan lokal, konstruksi diagram sarang laba-laba (<em>cobweb plot</em>), sistem linear dua dimensi dan model matriks Leslie, hingga dinamika nonlinear satu dimensi (model Ricker, Beverton–Holt, logistik diskret, bifurkasi penggandaan periode, dan kekacauan Li–Yorke), model ekonomi diskret (jaring laba-laba Ezekiel dan interaksi pengganda–akselerator Samuelson), serta perbandingan sistematis terhadap persamaan diferensial biasa dan simulasi numerik berbasis spreadsheet/Python.</p>
+<p>Buku ini membahas pemodelan dinamika waktu diskret menggunakan persamaan beda (<em>difference equations</em>) dari dasar perumusan transisi satu langkah, penyelesaian eksplisit persamaan beda linear orde satu dan orde tinggi, analisis titik tetap dan kestabilan lokal, konstruksi diagram sarang laba-laba (<em>cobweb plot</em>), sistem linear dua dimensi dan model matriks Leslie, hingga dinamika nonlinear satu dimensi (model Ricker, Beverton–Holt, logistik diskret, bifurkasi penggandaan periode, dan kekacauan Li–Yorke), model ekonomi diskret (jaring laba-laba Ezekiel dan interaksi pengganda–akselerator Samuelson), serta perbandingan sistematis terhadap persamaan diferensial biasa dan tabel iterasi teraudit dan analisis galat pembulatan.</p>
 
 <h2>Batas Cakupan</h2>
 <ul>
@@ -113,7 +113,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Daftar periksa pemilihan model: (1) periksa apakah peristiwa terjadi serentak per musim atau terus-menerus; (2) periksa frekuensi pelaporan data; (3) uji apakah diskretisasi Euler menghasilkan artefak negatif bila h terlalu besar.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: model peluruhan dx/dt = -0,8x dengan h = 1 memberi x_{n+1} = (1 - 0,8)x_n = 0,2x_n (monoton turun), tetapi dengan h = 2,5 memberi x_{n+1} = -1,5x_n (berosilasi tak stabil dan melompat negatif, berbeda dari ODE). Latihan: tentukan batas maksimum h agar diskretisasi Euler dx/dt = -0,4x tetap positif dan monoton.</p>
+<p>Contoh: model peluruhan dx/dt = -0,8x dengan h = 1 memberi x_{n+1} = (1 - 0,8)x_n = 0,2x_n (monoton turun), tetapi dengan h = 3,125 memberi x_{n+1} = -1,5x_n (berosilasi tak stabil dan melompat negatif, berbeda dari ODE). Latihan: tentukan batas maksimum h agar diskretisasi Euler dx/dt = -0,4x tetap positif dan monoton.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak mengulas penyelesaian analitik ODE karena hal tersebut menjadi cakupan Buku 09 (pertumbuhan/peluruhan) dan Buku 11 (medan arah).</p>
 <h4>Keterkaitan</h4>
@@ -883,7 +883,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Penyelesaian eksak: (1) substitusi u_n = 1/N_n; (2) bentuk linear u_{n+1} = (1/R_0) u_n + α/R_0; (3) selesaikan u_n dengan rumus Bab 3B; (4) balikkan N_n = 1/u_n.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: stok ikan dengan R_0 = 3 dan K = 1.000 memenuhi N_{n+1} = 3N_n / (1 + 0,002 N_n). Dari N_0 = 200 didapat N_1 = 600/1,4 ≈ 428,6, N_2 ≈ 692,3, N_3 ≈ 852,6 (selalu naik mulus menuju 1.000). Latihan: turunkan rumus eksplisit N_n untuk contoh tersebut dan verifikasi N_2.</p>
+<p>Contoh: stok ikan dengan R_0 = 3 dan K = 1.000 memenuhi N_{n+1} = 3N_n / (1 + 0,002 N_n). Dari N_0 = 200 didapat N_1 = 600/1,4 ≈ 428,6, N_2 ≈ 692,3, N_3 ≈ 871,0 (selalu naik mulus menuju 1.000). Latihan: turunkan rumus eksplisit N_n untuk contoh tersebut dan verifikasi N_2.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas model biomassa kontinu perikanan berbasis umur (yield-per-recruit penuh).</p>
 <h4>Keterkaitan</h4>
@@ -1606,7 +1606,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur: (1) periksa apakah g = r; (2) bila g ≠ r pakai selisih eksponensial dibagi (r - g); (3) bila g = r pakai rumus resonansi n d_0 (1+r)^{n-1}; (4) cek di n = 1 dan n = 2.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: setoran akhir bulan naik 0,5%/bulan (g = 0,005) sama persis dengan bunga r = 0,005, dimulai dari d_0 = Rp1.000.000 selama n = 12 bulan. Dengan rumus resonansi: P_{12} = 12(1.000.000)(1,005)^{11} ≈ Rp12.676.820. Latihan: hitung P_{12} jika g = 0,003 ≠ r = 0,005.</p>
+<p>Contoh: setoran akhir bulan naik 0,5%/bulan (g = 0,005) sama persis dengan bunga r = 0,005, dimulai dari d_0 = Rp1.000.000 selama n = 12 bulan. Dengan rumus resonansi: P_{12} = 12(1.000.000)(1,005)^{11} ≈ Rp12.676.750. Latihan: hitung P_{12} jika g = 0,003 ≠ r = 0,005.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak membahas model setoran bertumbuh acak atau penyesuaian pajak penghasilan.</p>
 <h4>Keterkaitan</h4>
@@ -1632,7 +1632,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah reduksi: (1) tulis solusi tertutup lengkap; (2) tentukan suku dengan basis mutlak terbesar |λ_i|; (3) pastikan koefisien suku tersebut tak nol; (4) bagi seluruh ekspresi dengan suku dominan dan ambil limit n → ∞.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk x_n = 3·2^n - 5(-1)^n + 7n(0,5)^n, karena |2| &gt; |-1| &gt; |0,5| maka x_n ~ 3·2^n. Pada n = 10, suku utama 3.072 sudah menyumbang 99,84% total nilai. Latihan: tentukan bentuk asimtotik dari x_n = 4(0,8)^n - 2(-0,9)^n + 10 dan taksir x_{20}.</p>
+<p>Contoh: untuk x_n = 3·2^n - 5(-1)^n + 7n(0,5)^n, karena |2| &gt; |-1| &gt; |0,5| maka x_n ~ 3·2^n. Pada n = 10, suku utama 3.072 hanya berselisih 0,16% dari nilai total 3.067,07. Latihan: tentukan bentuk asimtotik dari x_n = 4(0,8)^n - 2(-0,9)^n + 10 dan taksir x_{20}.</p>
 <h4>Batas Cakupan</h4>
 <p>Berbeda dari notasi Big-O algoritma komputer (Matematika Diskrit); di sini fokus pada koefisien konstan eksak.</p>
 <h4>Keterkaitan</h4>
@@ -1742,7 +1742,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Penurunan: (1) substitusi C_t dan C_{t-1} ke I_t = αβ(Y_{t-1} - Y_{t-2}); (2) masukkan ke identitas Y_t = C_t + I_t + G; (3) susun ke bentuk baku Y_t - α(1+β)Y_{t-1} + αβ Y_{t-2} = G; (4) cari Y* = G/(1-α).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh: untuk α = 0,5, β = 1, dan G = 1 diperoleh Y_t = Y_{t-1} - 0,5 Y_{t-2} + 1 (contoh klasik Tabel 1 Samuelson 1939!) dengan Y* = 2. Dari Y_0 = 0, Y_1 = 1 didapat Y_2 = 2, Y_3 = 2,5, Y_4 = 2,5, Y_5 = 2,0, Y_6 = 1,5 (osilasi teredam menuju 2!). Latihan: hitung Y_2 hingga Y_5 bila β dinaikkan menjadi 2.</p>
+<p>Contoh: untuk α = 0,5, β = 1, dan G = 1 diperoleh Y_t = Y_{t-1} - 0,5 Y_{t-2} + 1 (contoh klasik Tabel 1 Samuelson 1939!) dengan Y* = 2. Dari Y_0 = 0, Y_1 = 1 didapat Y_2 = 2, Y_3 = 2,5, Y_4 = 2,5, Y_5 = 2,25, Y_6 = 2,0 (osilasi teredam menuju 2!). Latihan: hitung Y_2 hingga Y_5 bila β dinaikkan menjadi 2.</p>
 <h4>Batas Cakupan</h4>
 <p>Model linier tertutup tanpa sektor luar negeri, suku bunga, maupun batas kapasitas penuh produksi.</p>
 <h4>Keterkaitan</h4>
@@ -2046,7 +2046,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Langkah penyusunan laporan akhir: (1) bangun tabel 6 baris dengan kolom cek untuk tiap skenario; (2) jalankan uji kejut N_0 = 200; (3) rangkum trade-off dalam satu tabel keputusan; (4) nyatakan asumsi dan batas berlakunya rekomendasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Contoh hasil simulasi kejut N_0 = 200: pada S1 (Q=250), f(200) = 600/1,4 ≈ 428,6 → setelah panen 250 sisa 178,6 → turun ke 134,9 → 61,5 → punah. Pada S2 (h=0,40), f(200) ≈ 428,6 → sisa 257,1 → 337,1 → 374,9 (pulih kuat ke 400!). Latihan: lengkapkan simulasi S3 (h=0,60) selama 4 musim dari N_0 = 200 dan tafsirkan ketahanannya.</p>
+<p>Contoh hasil simulasi kejut N_0 = 200: pada S1 (Q=250), f(200) = 600/1,4 ≈ 428,6 → setelah panen 250 sisa 178,6 → 144,7 → 86,7 → -28,3 (punah). Pada S2 (h=0,40), f(200) ≈ 428,6 → sisa 257,1 → 305,7 → 341,5 (pulih kuat menuju 400!). Latihan: lengkapkan simulasi S3 (h=0,60) selama 4 musim dari N_0 = 200 dan tafsirkan ketahanannya.</p>
 <h4>Batas Cakupan</h4>
 <p>Rekomendasi hanya sah di bawah asumsi parameter Beverton–Holt tetap; data empiris lokal wajib dipakai sebelum penerapan kebijakan nyata.</p>
 <h4>Keterkaitan</h4>
